@@ -46,7 +46,9 @@ export async function rozpakuj(j, { plynnie = true } = {}) {
   const vint = () => { let r = 0, m = 1, b; do { b = od[io++]; r += (b & 127) * m; m *= 128 } while (b & 128); return r }
   const mx = Math.max(...j.ob.map(o => o.nv)), mt = Math.max(...j.ob.map(o => o.nt)), Q = new Int32Array(mx * 3), st6 = new Float64Array(6)
   const ga = new Int32Array(mt * 3 + 9), gb = new Int32Array(mt * 3 + 9), gc = new Int32Array(mt * 3 + 9), nx = new Int32Array(mt * 3 + 9), pv = new Int32Array(mt * 3 + 9), zyje = new Uint8Array(mt * 3 + 9), stos = new Int32Array(mt * 3 + 9)
-  const kan = [S.a0, S.a1, S.a2, S.w0, S.w1, S.w2, S.w3]
+  const kan = [S.a0, S.a1, S.a2, S.w0, S.w1, S.w2, S.w3], lustra = []
+  const opis = (o, str, v, n, t, l) => { let a = [1e9, 1e9, 1e9], b = [-1e9, -1e9, -1e9], r = 0; for (let i = v * 3; i < (v + n) * 3; i += 3) for (let k = 0; k < 3; k++) { const q = poz[i + k]; if (q < a[k]) a[k] = q; if (q > b[k]) b[k] = q } const c = a.map((q, k) => (q + b[k]) / 2); for (let i = v * 3; i < (v + n) * 3; i += 3) r = Math.max(r, Math.hypot(poz[i] - c[0], poz[i + 1] - c[1], poz[i + 2] - c[2]))
+    const { id, n: nz, la, g, mat, gleb } = o; obiekty.push({ id, n: nz, la, g, mat, gleb, str, ...o.d, t: [t, o.nt * 3], w: [v, n], b: [...c, r], ...(l ? { lustro: true } : {}) }) }
   for (const o of j.ob) {
     const v0 = V, t0 = T, W = !!o.w, nrob = obiekty.length; let n = 0, m = 0, g = 0, s = 0
     // nowy punkt: przewidywanie z trójkąta (a,b,c) albo z poprzedniego punktu
@@ -84,14 +86,13 @@ export async function rozpakuj(j, { plynnie = true } = {}) {
       const a = st6[0] * X + st6[3] * Y + x * Z, b = st6[1] * X + st6[4] * Y + y * Z, c = st6[2] * X + st6[5] * Y + z * Z, d = Math.hypot(a, b, c) || 1; nor[i] = a / d; nor[i + 1] = b / d; nor[i + 2] = c / d
     }
     nr.fill(nrob, v0, v0 + n); V += n
-    const opis = (str, v, t, l) => { let a = [1e9, 1e9, 1e9], b = [-1e9, -1e9, -1e9], r = 0; for (let i = v * 3; i < (v + n) * 3; i += 3) for (let k = 0; k < 3; k++) { const q = poz[i + k]; if (q < a[k]) a[k] = q; if (q > b[k]) b[k] = q } const c = a.map((q, k) => (q + b[k]) / 2); for (let i = v * 3; i < (v + n) * 3; i += 3) r = Math.max(r, Math.hypot(poz[i] - c[0], poz[i + 1] - c[1], poz[i + 2] - c[2]))
-      const { id, n: nz, la, g, mat, gleb } = o; obiekty.push({ id, n: nz, la, g, mat, gleb, str, ...o.d, t: [t, o.nt * 3], w: [v, n], b: [...c, r], ...(l ? { lustro: true } : {}) }) }
-    opis(o.str || 'S', v0, t0)
-    if (o.l != null) {       // prawa strona = odbicie lewej w płaszczyźnie x = l/2
-      const d = V - v0, t1 = T; for (let i = v0 * 3, k = V * 3, e = V * 3; i < e; i += 3, k += 3) { poz[k] = o.l - poz[i]; poz[k + 1] = poz[i + 1]; poz[k + 2] = poz[i + 2]; nor[k] = -nor[i]; nor[k + 1] = nor[i + 1]; nor[k + 2] = nor[i + 2] }
-      ao.copyWithin(V, v0, v0 + n); go.copyWithin(V, v0, v0 + n); kr.copyWithin(V, v0, v0 + n); if (wl) wl.copyWithin(V * 4, v0 * 4, (v0 + n) * 4); nr.fill(nrob + 1, V, V + n)
-      for (let i = t0; i < t1; i += 3) { idx[T++] = idx[i] + d; idx[T++] = idx[i + 2] + d; idx[T++] = idx[i + 1] + d } V += n; opis('P', V - n, t1, 1)
-    }
+    opis(o, o.str || 'S', v0, n, t0); if (o.l != null) lustra.push([o, v0, n, t0, T])
+    if (plynnie && performance.now() - czas > 9) { await oddech(); czas = performance.now() }
+  }
+  for (const [o, v0, n, t0, t1] of lustra) {       // prawa strona = odbicie lewej w płaszczyźnie x = l/2. Osobno i na końcu: wtedy lewe strony całej warstwy leżą w siatce obok siebie i rysują się jednym poleceniem
+    const v1 = V, d = v1 - v0, tp = T; for (let i = v0 * 3, k = v1 * 3, e = (v0 + n) * 3; i < e; i += 3, k += 3) { poz[k] = o.l - poz[i]; poz[k + 1] = poz[i + 1]; poz[k + 2] = poz[i + 2]; nor[k] = -nor[i]; nor[k + 1] = nor[i + 1]; nor[k + 2] = nor[i + 2] }
+    ao.copyWithin(v1, v0, v0 + n); go.copyWithin(v1, v0, v0 + n); kr.copyWithin(v1, v0, v0 + n); if (wl) wl.copyWithin(v1 * 4, v0 * 4, (v0 + n) * 4); nr.fill(obiekty.length, v1, v1 + n)
+    for (let i = t0; i < t1; i += 3) { idx[T++] = idx[i] + d; idx[T++] = idx[i + 2] + d; idx[T++] = idx[i + 1] + d } V += n; opis(o, 'P', v1, n, tp, 1)
     if (plynnie && performance.now() - czas > 9) { await oddech(); czas = performance.now() }
   }
   return { pak: j.pak, n: nv, poz, nor, ao, go, kr, wl, nr, idx, obiekty }

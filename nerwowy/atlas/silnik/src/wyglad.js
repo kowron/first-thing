@@ -10,7 +10,7 @@ export const WYGLAD = {
   kule: {
     wlaczone: true, nerwAutonomiczny: '#E9C2A6',
     material: { kosc: 'porcelana', chrzastka: 'porcelana', skora: 'ametyst', oko: 'porcelana', narzad: 'miesien', naczynie: 'miesien', zyla: 'miesien', miesien: 'miesien', sciegno: 'porcelana', mozg: 'ametyst', rdzen: 'ametyst', jadro: 'porcelana', wlokna: 'zloto', plyn: 'porcelana', opona: 'porcelana' },
-    barwy: { chrzastka: '#EEF0FA', miesien: '#EE94A6', sciegno: '#F6EFEA', narzad: '#EBC2B4', naczynie: '#D8707C', zyla: '#8FA2D8', jadro: '#A78BE6', plyn: '#8FD3E6' },
+    barwy: { chrzastka: '#EEF0FA', miesien: '#EC859D', sciegno: '#F6EFEA', narzad: '#EBC2B4', naczynie: '#D8707C', zyla: '#8FA2D8', jadro: '#A78BE6', plyn: '#8FD3E6' },
   },
 
   // widok wyjściowy: nigdy na wprost (mózgowie widziane dokładnie z przodu przypomina maskę)
@@ -26,7 +26,7 @@ export const WYGLAD = {
   // NIĆ GŁĘBOKOŚCI: węzły od góry; każdy mówi, co zmienia względem zwykłego widoku. Okolica może mieć własne (pole glebokosc= w pliku okolicy)
   glebokosc: [
     { id: 'skora', n: 'skóra', tlo: { skora: 1.6 }, pola: true },
-    { id: 'miesnie', n: 'mięśnie', tlo: { miesien: .62 } },
+    { id: 'miesnie', n: 'mięśnie', tlo: { miesien: .66 } },
     { id: 'kosci', n: 'kości', tlo: {} },
     { id: 'nerwy', n: 'nerwy', tlo: { kosc: 'brak', czaszka: 'brak', twarz: 'brak', klatka: 'brak', kregoslup: 'brak', lopatka: 'brak', obojczyk: 'brak', kosci_reki: 'brak', kosci_nogi: 'brak', skora: .7 } },
   ],

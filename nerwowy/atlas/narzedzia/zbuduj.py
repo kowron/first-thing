@@ -188,7 +188,7 @@ def zbior(ok):
     return ZBIOR.get(ok) or sceny().get(ok, {}).get('rejestr') or ok.replace('_', '-').removeprefix('o-')
 
 
-POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
+POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 'segr', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
 ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}                              # rejestry zmysłów (gdy scena sama nie mówi, do którego trybu należy)
 def tryb_sceny(sc): return sc.get('tryb') or ('zmysly' if sc.get('rejestr') in ZMYSLY else 'uklad')
 def tryb_struktury(id):
@@ -209,7 +209,9 @@ def inne(id):
     q = rejestr().get(id) or {}; return [x for x in [*(q.get('inne_pl') or []), *(q.get('inne_la') or [])] if isinstance(x, str)]
 def skr_rej(q): return None if q.get('nazwa') else (rejestr().get(q['id']) or {}).get('skr')                       # krótki napis na scenę podany w rejestrze
 def opis(q):
-    q.setdefault('mies', miesnie_z_bochenka().get(q['id'])); d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skr_rej(q) or skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
+    q.setdefault('mies', miesnie_z_bochenka().get(q['id'])); r_ = rejestr().get(q['id']) or {}
+    if q.get('cz') is None and r_.get('segmenty') and r_['segmenty'] != q.get('seg'): q['segr'] = r_['segmenty']                 # na karcie segmenty z rejestru; `seg` z pliku okolicy decyduje tylko, które korzenie świecą
+    d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skr_rej(q) or skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
 
 
 def zapisz(nazwa, meta, dane=b''):
@@ -307,8 +309,8 @@ def nerwy():
         if 'poziom' not in q and k != 'o-cala-postac' and sum(S[i]['poziom'] <= 2 for i in q.get('st', [])) < 4 and q.get('st'): q['poziom'] = 3
     ok = {**{k: ok[k] for k in SC if k in ok}, **ok}; import cialo as Z; uz = {m for q in S for m in q.get('miesnie') or []}; nb = {i: o['n'] for (i, s_), (p_, o) in Z.spis().items() if i in uz}
     wej = [n for n, p in pacz.items() if p.get('wejscie')]
-    def czyje(p):                                                              # nerw, którego jest pole skóry: najdrobniejszy z tych, które je wymieniają
-        L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), -q['poziom']), default=None); return q and q['k']
+    def czyje(p):                                                              # nerw, którego jest pole skóry: ten, który ma najmniej innych pól, a z równych – ważniejszy (nerw przed swoją gałęzią)
+        L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), q['poziom'], not q['id'].startswith('nerw')), default=None); return q and q['k']
     barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or []}; zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
     w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw

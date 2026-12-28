@@ -26,7 +26,7 @@ export const Wybor = {
   najazdNa(e) { const k = e && e.S ? e.S.klucz + '|' + e.str : ''; if (k === this.najK) return; this.najK = k; this.najC.fill(0); if (e && e.S) for (const n of [...(e.S.nry[e.str] || []), ...e.S.nry.S]) this.najC[n] = 1; this.na.najazd && this.na.najazd(e && e.S ? e.S : null, e && e.str); this.zadanie(); },
   klik(p, typ, dwa, cel) {
     const n = cel && cel.closest && cel.closest('[data-napis]'); if (dwa) { const w = this.punktPod(p[0], p[1]); this.K.lec({ cel: [0, 1, 2].map(i => this.K.cel[i] + (w[i] - this.K.cel[i]) * .75), skala: Math.min(this.K.skala * 2.1, Math.exp(this.K.granice()[1])) }, 460); return; }
-    if (n && n.dataset.dokad) { const [, , d] = this.D.spis.okolice['o-cala-postac'].nazwy[+n.dataset.dokad]; if (Array.isArray(d)) this.lec(d[0], d[1]); else if (d) this.lec(d); else this.wybierz(n.dataset.napis, { skad: 'spis' }); return; }
+    if (n && n.dataset.dokad != null) { const e = [...this.napisy.M.values()].find(q => q.el === n), d = e && e.dokad; if (Array.isArray(d)) this.lec(d[0], d[1]); else if (d) this.lec(d); else this.wybierz(n.dataset.napis, { skad: 'spis' }); return; }
     if (n) { this.wybierz(n.dataset.napis, { str: n.dataset.str, skad: 'napis' }); return; } if (this.mapaS > .5 && !this.wyb) { const q = this.polePod(p[0], p[1]); if (q) { this.wybierz(q, { str: 'L', skad: 'model' }); return; } } const t = this.traf(p[0], p[1], typ === 'touch' ? (this.urz === 'telefon' ? 26 : 20) : 11);
     if (t) { this.wybierz(t.e.S.klucz, { str: t.e.str, skad: 'model', p: t.p }); return; }
     const b = this.trafBryle(p[0], p[1]); if (b && this.brylaStruktura(b)) { this.wybierz(this.brylaStruktura(b), { str: b.str, skad: 'model' }); return; }

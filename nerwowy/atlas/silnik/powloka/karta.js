@@ -4,6 +4,7 @@ import { h, ik, ZNAK, Wielka, ile } from './ui.js';
 
 const KOLEJ = ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12', 'L1', 'L2', 'L3', 'L4', 'L5', 'S1', 'S2', 'S3', 'S4', 'S5', 'Co'], INDEKS = '₀₁₂₃₄₅₆₇₈₉';
 const WLOKNA = { r: 'ruchowe', c: 'czuciowe', w: 'współczulne', p: 'przywspółczulne', s: 'smakowe' };
+const twarda = t => (typeof t === 'string' ? t.replace(/(^|[\s(])(nn?|gg?|zww?|mm?|tt?|żż?|k|s|w|z|i|o|u|a)(\.?) /g, '$1$2$3\u00a0') : t);                 // skrót ani jedna litera nie zostają na końcu wiersza
 const lista = L => (L.length < 2 ? L[0] || '' : L.slice(0, -1).join(', ') + ' i ' + L[L.length - 1]);
 /** 'C5–C7, Th1' → ['C5', 'C6', 'C7', 'Th1'] */
 export function segmenty(t) { const W = []; for (const cz of String(t || '').replace(/[()]/g, '').split(/[,;]\s*/)) { const [a, b] = cz.trim().split(/[–-]/), i = KOLEJ.indexOf(a), j = KOLEJ.indexOf(b || a); if (i < 0 || j < i) return []; for (let k = i; k <= j; k++) W.push(KOLEJ[k]); } return W; }
@@ -29,7 +30,7 @@ export function opisStruktury(A, { L, G, klucz }) {
   if (K.droga && K.droga.length) W.push({ znak: 'trasa', tytul: 'Którędy biegnie', zdanie: K.droga[0] + (K.droga.length > 1 ? '…' : ''), lista: K.droga.length > 1 ? K.droga : null }); else if (miej.length) W.push({ znak: 'trasa', tytul: 'Biegnie przez', zdanie: miej.length === 1 ? nz(miej[0]) : lista(miej.slice(0, 2).map(nz)).length < 58 && miej.length === 2 ? lista(miej.map(nz)) : ile(miej.length, 'miejsce', 'miejsca', 'miejsc'), lista: miej.map(odn) });
   if (K.uszkodzenie) W.push({ znak: 'brak', tytul: 'Po uszkodzeniu', zdanie: K.uszkodzenie });
   const zr = rodz.filter(s => !(S.seg && (s.cz != null || s.rodzaj === 'korzen'))), skad = [K.skad || (!S.p && !bryla && zr.length ? lista(zr.slice(0, 4).map(nz)) : null), wl.length && !G ? 'włókna ' + lista(wl) : null].filter(Boolean);
-  return { tytul: Wielka(G ? G.pl : ser ? S.pl : nz(S)), la: ((G || S).la || '').replace(/^~/, ''), segmenty: G ? null : S.seg, skad, uwaga: K.uwaga, opis: K.opis, wiersze: W, zrodlo: strony(K.strony || (G || S).s) };
+  return { tytul: Wielka(G ? G.pl : ser ? S.pl : nz(S)), la: ((G || S).la || '').replace(/^~/, ''), segmenty: G ? null : S.segr || S.seg, skad, uwaga: K.uwaga, opis: K.opis, wiersze: W, zrodlo: strony(K.strony || (G || S).s) };
 }
 /** opis karty dla struktury, która jest tylko w rejestrze (na schemacie, nie na postaci); R = id → [pl, la, skr, segmenty, włókna, strona, rodzic, inne nazwy] */
 export function opisZRejestru(R, id) {
@@ -38,8 +39,8 @@ export function opisZRejestru(R, id) {
 
 /** wypełnia element karty; o = {zamknij, dalej(id), przyciski: [elementy]} */
 export function rysujKarte(el, d, o) {
-  const punkt = x => h('li', {}, typeof x === 'string' ? x : x.id ? h('button', { type: 'button', class: 'an-odsylacz', onclick: () => o.dalej(x.id) }, x.t) : x.t), wiersz = w => {
-    const L = w.lista && w.lista.length ? w.lista : null, stoi = !L && !w.na, e = h('details', { class: 'an-co' + (L ? '' : ' an-stoi'), open: w.otwarte && L ? true : null }, h('summary', { html: ZNAK[w.znak] || ZNAK.czesci, tabindex: stoi ? -1 : null }, h('h3', {}, w.tytul), w.zdanie && h('p', {}, w.zdanie), L && ik('nizej')), L && h('ul', {}, L.map(punkt))); if (stoi || !L) e.addEventListener('click', z => { if (z.target.closest('summary')) z.preventDefault(); }); if (w.na) e.addEventListener('click', z => { if (z.target.closest('summary')) w.na(); }); return e; };
-  const tr = h('div', { class: 'an-tresc', tabindex: -1 }, d.segmenty || (d.skad && d.skad.length) || d.uwaga ? h('div', { class: 'an-skad' }, krazki(d.segmenty), [].concat(d.skad || []).map(t => h('p', {}, t)), d.uwaga && h('p', { class: 'an-uwaga' }, d.uwaga)) : null, d.opis && h('p', { class: 'an-opis' }, d.opis), (d.wiersze || []).map(wiersz), d.zrodlo && h('p', { class: 'an-zrodlo' }, /^Bochenek/.test(d.zrodlo) ? d.zrodlo : 'Bochenek, ' + d.zrodlo));
+  const punkt = x => h('li', {}, typeof x === 'string' ? twarda(x) : x.id ? h('button', { type: 'button', class: 'an-odsylacz', onclick: () => o.dalej(x.id) }, x.t) : x.t), wiersz = w => {
+    const L = w.lista && w.lista.length ? w.lista : null, stoi = !L && !w.na, e = h('details', { class: 'an-co' + (L ? '' : ' an-stoi'), open: w.otwarte && L ? true : null }, h('summary', { html: ZNAK[w.znak] || ZNAK.czesci, tabindex: stoi ? -1 : null }, h('h3', {}, w.tytul), w.zdanie && h('p', {}, twarda(w.zdanie)), L && ik('nizej')), L && h('ul', {}, L.map(punkt))); if (stoi || !L) e.addEventListener('click', z => { if (z.target.closest('summary')) z.preventDefault(); }); if (w.na) e.addEventListener('click', z => { if (z.target.closest('summary')) w.na(); }); return e; };
+  const tr = h('div', { class: 'an-tresc', tabindex: -1 }, d.segmenty || (d.skad && d.skad.length) || d.uwaga ? h('div', { class: 'an-skad' }, krazki(d.segmenty), [].concat(d.skad || []).map(t => h('p', {}, twarda(t))), d.uwaga && h('p', { class: 'an-uwaga' }, d.uwaga)) : null, d.opis && h('p', { class: 'an-opis' }, d.opis), (d.wiersze || []).map(wiersz), d.zrodlo && h('p', { class: 'an-zrodlo' }, /^Bochenek/.test(d.zrodlo) ? d.zrodlo : 'Bochenek, ' + d.zrodlo));
   el.replaceChildren(h('button', { type: 'button', class: 'an-zamknij', 'aria-label': 'Zamknij', onclick: o.zamknij }, ik('zamknij')), h('h2', { class: d.tytul.length > 42 ? 'an-dlugi' : null }, d.tytul), ...(d.la ? [h('p', { class: 'an-la', lang: 'la' }, d.la)] : []), tr, ...(o.przyciski && o.przyciski.length ? [h('div', { class: 'an-przejscia' }, o.przyciski)] : []));
 }

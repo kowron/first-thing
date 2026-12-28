@@ -48,4 +48,6 @@ O.pole('udo-boczne', [((156, -92, 812), (152, -92, 620), 44), ((152, -92, 620), 
 O.pole('udo-przednie', [((78, -160, 775), (82, -152, 440), 46), ((42, -140, 715), (44, -128, 440), 34)], obok=['udo-boczne', 'udo-tylne', 'udo-przysrodkowe', 'golen-przysrodkowa'], s_='109')
 O.pole('udo-przysrodkowe', [((16, -82, 600), (22, -80, 430), 31)], obok=['udo-przednie', 'udo-tylne', 'golen-przysrodkowa'], s_='114–115')
 O.pole('udo-tylne', [((80, -4, 735), (72, -14, 560), 48), ((72, -14, 560), (74, -18, 360), 40)], obok=['udo-boczne', 'udo-przednie', 'udo-przysrodkowe', 'posladek-dolny', 'lydka', 'golen-boczna', 'golen-przysrodkowa'], s_='120–121')
+O.karta('nerw kulszowy', skad='przedłużenie splotu krzyżowego', porusza='wszystkie zginacze uda', czuje='przez gałęzie końcowe: podudzie i stopa', strony='120–125',
+        droga=['wychodzi z miednicy przez otwór podgruszkowy', 'między guzem kulszowym a krętarzem większym', 'na m. przywodzicielu wielkim, przykryty zginaczami uda', 'nad dołem podkolanowym dzieli się na dwa nerwy końcowe'])
 if __name__ == '__main__': O.zapisz()

@@ -41,4 +41,13 @@ O.pole('przedramie-tylne', [((234, -36, 1020), (258, -84, 812), 34)], obok=['prz
 # ——— miejsca, przez które nerw przechodzi blisko kości ———
 O.miejsce('bruzda nerwu łokciowego', pkt('bruzda-nerwu-lokciowego'), prom=6, poziom=2, od='nerw łokciowy', widok=[150, 5])
 O.miejsce('bruzda nerwu promieniowego', pkt('bruzda-nerwu-promieniowego'), prom=9, poziom=2, od='nerw promieniowy', widok=[165, 3])
+# karty: tylko to, czego nie ma w rejestrze (mięśnie, segmenty i gałęzie dochodzą same)
+O.karta('nerw promieniowy', skad='pęczek tylny splotu ramiennego', porusza='mięśnie tylne ramienia i przedramienia', czuje='tył ramienia i przedramienia, bok grzbietu ręki', uszkodzenie='ręka opadająca – nie da się wyprostować ręki i palców', strony='72–82',
+        droga=['w jamie pachowej – za tętnicą pachową', 'na tyle ramienia – w bruździe n. promieniowego kości ramiennej', 'przebija przegrodę międzymięśniową boczną', 'w dole łokciowym dzieli się na gałąź głęboką i powierzchowną'])
+O.karta('nerw pośrodkowy', skad='pęczek boczny i przyśrodkowy', porusza='zginacze przedramienia, kłąb kciuka', czuje='boczna część dłoni', uszkodzenie='ręka błogosławiąca – nie da się zacisnąć pięści po stronie kciuka', strony='51–61',
+        droga=['dwa korzenie obejmują od przodu tętnicę pachową', 'na ramieniu – w bruździe przyśrodkowej m. dwugłowego, przy t. ramiennej', 'przechodzi przez dół łokciowy, między głowami m. nawrotnego obłego', 'przez kanał nadgarstka na dłoń'])
+O.karta('nerw łokciowy', skad='pęczek przyśrodkowy splotu ramiennego', porusza='drobne mięśnie ręki', czuje='przyśrodkowa część ręki', uszkodzenie='ręka szponiasta', strony='62–68',
+        droga=['po przyśrodkowej stronie tętnicy pachowej', 'przebija przegrodę międzymięśniową przyśrodkową', 'w bruździe za nadkłykciem przyśrodkowym', 'między głowami zginacza łokciowego, dalej przy t. łokciowej na rękę'])
+O.karta('nerw mięśniowo-skórny', skad='pęczek boczny splotu ramiennego', porusza='przednie mięśnie ramienia', czuje='boczna strona przedramienia', uszkodzenie='słabsze zginanie w łokciu', strony='47–51',
+        droga=['przebija m. kruczo-ramienny', 'biegnie między m. dwugłowym a m. ramiennym', 'nad łokciem wychodzi pod skórę jako n. skórny boczny przedramienia'])
 if __name__ == '__main__': O.zapisz()

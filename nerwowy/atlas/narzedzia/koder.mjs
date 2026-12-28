@@ -48,6 +48,6 @@ const gz = a => zlib.gzipSync(Uint8Array.from(a), { level: 9, memLevel: 9 }), s 
 daj('sy', syb); daj('od', od); daj('pl', pl); daj('ph', ph); daj('no', no); kan.forEach((a, i) => daj(i < 3 ? 'a' + i : 'w' + (i - 3), a))
 const J = { v: 2, pak: D.pak, ...(wlk ? { wl: 1 } : {}), ob, s }; fs.writeFileSync(wy, JSON.stringify(J))
 const d = await rozpakuj(J, { plynnie: false }); let blad = 0, i = 0; if (d.idx.length !== d.obiekty.reduce((a, o) => a + o.t[1], 0)) throw Error('liczba trójkątów')
-for (const [o, kol] of kontr) { const P = new Float32Array(B, o.p, o.nv * 3), w = d.obiekty[i]; i += o.l != null ? 2 : 1; kol.forEach((x, k) => { for (let c = 0; c < 3; c++) blad = Math.max(blad, Math.abs(d.poz[(w.w[0] + k) * 3 + c] - P[x * 3 + c]) / o.krok) }) }
+for (const [o, kol] of kontr) { const P = new Float32Array(B, o.p, o.nv * 3), w = d.obiekty[i++]; kol.forEach((x, k) => { for (let c = 0; c < 3; c++) blad = Math.max(blad, Math.abs(d.poz[(w.w[0] + k) * 3 + c] - P[x * 3 + c]) / o.krok) }) }
 console.log(JSON.stringify({ pak: D.pak, kB: Math.round(fs.statSync(wy).size / 1024), punkty: d.n, trojkaty: d.idx.length / 3, zapisane: ob.reduce((a, o) => a + o.nv, 0), blad_kroku: +blad.toFixed(3), waga }))
 if (blad > .51) throw Error('dekoder nie oddaje tych samych punktów')

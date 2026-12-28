@@ -15,4 +15,6 @@ M('gałęzie policzkowe nerwu twarzowego', ['Buccal branch of left facial nerve'
 M('gałąź brzeżna żuchwy', ['Marginal mandibular branch of left facial nerve'], start=(45, -105, 1445), od=('nerw twarzowy', 1.), r=(.85, .4), s_='219', dodaj=[(47, -94, 1462)], **FAC)
 M('gałąź szyi', ['Cervical branch of left facial nerve'], start=(45, -104, 1445), od=('nerw twarzowy', 1.), r=(.85, .4), s_='219', dodaj=[(46.5, -93, 1460)], **{**FAC, 'miesnie': ['szeroki-szyi']})
 M('nerw uszny tylny', ['Trunk of left posterior auricular nerve'], start=(41, -79, 1494), od=('nerw twarzowy', .85), r=(.75, .4), poziom=3, wlokna='r', s_='217–218', seg='VII')
+O.karta('nerw twarzowy', skad='most, kąt mostowo-móżdżkowy', porusza='mięśnie wyrazowe', czuje='smak z przednich 2/3 języka', uszkodzenie='szpara powiek się nie zamyka, twarz jest przeciągnięta w stronę zdrową', strony='210–220',
+        droga=['otwór słuchowy wewnętrzny', 'kanał nerwu twarzowego: kolanko, potem w dół', 'otwór rylcowo-sutkowy', 'w śliniance przyusznej dzieli się na splot przyuszniczy'])
 if __name__ == '__main__': O.zapisz()

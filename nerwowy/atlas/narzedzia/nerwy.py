@@ -299,6 +299,17 @@ class Okolica:
         for z, pole in [(z, 'od') for z in Z0]+[(z, 'do') for z in Z1]: c.setdefault(pole, []).append({k: z[k] for k in ('id', 'cz', 'k', 'u') if z[k] is not None})
         if w_kosci: c['kosc'] = [list(w) for w in w_kosci]
         q['krzywe'].append(c)
+    KARTA = dict(skad=70, porusza=60, czuje=60, pobudza=90, uszkodzenie=90, opis=140, uwaga=140, strony=30)       # pole → najwięcej znaków (WIZJA, p. 10)
+    def karta(s, pl, cz=None, **k):
+        """treść karty struktury – tylko to, czego nie ma w rejestrze; każde zdanie z Bochenka: skad='pęczek tylny splotu ramiennego', porusza='mięśnie tylne ramienia i przedramienia' (pełna lista mięśni dochodzi sama ze scen),
+        czuje='tył ramienia i przedramienia', droga=['w jamie pachowej – za tętnicą pachową', …] (3–6 punktów, każdy do 90 znaków), uszkodzenie='ręka opadająca – nie da się …', pobudza, opis, uwaga, strony='72–82'"""
+        q = next((x for x in s.S if x['id'] == slug(pl) and (cz is None or x.get('cz') == cz)), None)
+        if q is None: s.uw.append(f'karta „{pl}”: nie ma takiej struktury w tej okolicy'); return
+        for n, v in k.items():
+            if n not in s.KARTA and n not in ('droga', 'miesnie'): s.uw.append(f'karta „{pl}”: nieznane pole {n}'); continue
+            for x in v if isinstance(v, (list, tuple)) else [v]:
+                if len(x) > s.KARTA.get(n, 90): s.uw.append(f'karta „{pl}”: {n} ma {len(x)} znaków, zmieści się {s.KARTA.get(n, 90)}: „{x[:40]}…”')
+        q['karta'] = {n: list(v) if isinstance(v, tuple) else v for n, v in k.items() if v}
     def pole(s, nazwa, kreski, obok=(), s_=None, opis=None):
         """obszar unerwienia skóry, malowany po wyborze nerwu (nerw wskazuje go przez skora=[nazwa]). kreski: [(początek, koniec, promień mm), …] – „pociągnięcia pędzla” blisko skóry, lewa strona;
         obok: nazwy sąsiednich pól – granica biegnie w połowie między nimi, więc pola nie zachodzą na siebie"""

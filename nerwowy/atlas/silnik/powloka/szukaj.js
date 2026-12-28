@@ -4,7 +4,7 @@ const GRUPY = { obwodowy: 'Nerwy', kresomozgowie: 'Mózgowie', miedzymozgowie: '
 
 export class Szukaj {
   constructor(P) {
-    this.P = P; this.pole = h('input', { type: 'search', placeholder: 'Polska albo łacińska nazwa', 'aria-label': 'Szukaj w atlasie', autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false', enterkeyhint: 'search', oninput: () => this.pokaz() }); this.lista = h('div', { class: 'an-wyniki' }); this.gora = h('div', { class: 'an-pole' }); this.stopka = h('div', { class: 'an-opcje' });
+    this.P = P; this.pole = h('input', { type: 'search', placeholder: 'Polska albo łacińska nazwa', 'aria-label': 'Szukaj w atlasie', autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false', enterkeyhint: 'search', oninput: () => this.pokaz() }); this.lista = h('div', { class: 'an-wyniki' }); this.gora = h('div', { class: 'an-szukane' }); this.stopka = h('div', { class: 'an-opcje' });
     this.okno = h('div', { class: 'an-okno an-mleko', role: 'dialog', 'aria-label': 'Szukaj i spis' }, this.gora, this.lista, this.stopka); this.el = h('div', { class: 'an-warstwa an-zaslona', hidden: true, onclick: e => e.target === this.el && this.zamknij() }, this.okno); P.el.append(this.el);
     this.el.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === this.pole) { const w = this.lista.querySelector('.an-wynik'); if (w) w.click(); else this.pole.blur(); } });
   }
