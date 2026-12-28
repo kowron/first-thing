@@ -6,7 +6,7 @@ import { rysujKarte } from '../../silnik/powloka/karta.js';
 import { petla } from './petla.js';
 import { sterowanie } from './sterowanie.js';
 import { swiat, SW, SKALA } from './swiat.js';
-import { napisy } from './napisy.js';
+import { napisy, zapas } from './napisy.js';
 import * as THREE from 'three';
 
 const ww = (q, p) => q.map(x => x / SKALA[p]), PI = Math.PI;
@@ -87,12 +87,12 @@ export async function otworz(el, o = {}) {
   /** najlepsze miejsce napisu struktury: tu, gdzie jesteśmy, a jak nie – w innym pomieszczeniu */
   function gdzie(id) { const kol = [S.m.p, 'j', 'v', 'p', 'l'], L_ = dane.napisy.filter(q => q.i === id && q.p !== 'z'); if (!L_.length) return null; const q = kol.map(p => L_.find(x => x.p === p)).find(Boolean); return { ...q, m: q.p === 'l' ? (S.m.p === 'l' ? S.m : MIEJSCA[q.x[0] > -3.4 ? 5 : 4]) : MIEJSCA.find(m => m.p === q.p && (q.p !== 'j' || (m.id === 'sutkowa') === (q.x[0] < -4 && q.x[1] > 3.2))) }; }
   const wA = new THREE.Vector3(), wB = new THREE.Vector3(); /** czy strukturę widać stąd; duch: liczy się też prześwitywanie przez ścianę */
-  function widacStad(id, duch) { const q = N.N.find(q => q.i === id && q.p === S.m.p); if (!q) return false; if (S.m.orb) return true; wA.copy(q.v).project(L.kam); if (wA.z > 1 || Math.abs(wA.x) > .9 || Math.abs(wA.y) > .85) return false; wB.copy(q.v).sub(L.kam.position); const d = wB.length(); return (duch && d < 9 && S.m.p !== 'v' && sw.maDucha(id)) || L.FZ.droga(L.g, L.kam.position, wB.divideScalar(d), d + .3, 0) >= d - .4; }
+  function widacStad(id, duch) { const q = N.N.find(q => q.i === id && q.p === S.m.p); if (!q) return false; if (S.m.orb) return true; wA.copy(q.v).project(L.kam); if (wA.z > 1 || Math.abs(wA.x) > .9 || Math.abs(wA.y) > .85) return false; wB.copy(q.v).sub(L.kam.position); const d = wB.length(); return (duch && d < 9 && S.m.p !== 'v' && sw.maDucha(id)) || L.FZ.droga(L.g, L.kam.position, wB.divideScalar(d), d + .3, 0) >= d - zapas(q); }
   /** staje tam, skąd strukturę widać, i patrzy na nią */
   function pokaz(id) {
     const g = gdzie(id); if (!g) return false; const q = N.N.find(x => x.i === id && x.p === g.p); wybierz(id); if (g.m.orb) { if (S.m !== g.m) return idz(g.m.id).then(() => wybierz(id)); return true; }
     const o_ = q.o || g.m.x, k = q.x.map((v, i) => v - o_[i] - (i === 1 ? 1.1 * SKALA[g.p] : 0)), kat_ = Math.atan2(k[0], -k[2]), pit = Math.max(-1.1, Math.min(.95, -Math.atan2(k[1], Math.hypot(k[0], k[2]))));
-    return idz(g.m.id, o_, kat_, pit).then(async () => { wybierz(id); for (let i = 0; i < 24; i++) await klatkaNa(.02); if (!widacStad(id)) { L.c.zoom = .5; S.blisko = true; for (let i = 0; i < 16; i++) await klatkaNa(.02); } if (S.wyb === id) rysKarte(id, S.etyk); return widacStad(id, true); });                  // gdy ściana zasłania zza pleców maskotki, patrzymy jej oczami, aż ruszy
+    return idz(g.m.id, o_, kat_, pit).then(async () => { wybierz(id); for (let i = 0; i < 24; i++) await klatkaNa(.02); if (q.b || !widacStad(id)) { L.c.zoom = .5; S.blisko = true; for (let i = 0; i < 16; i++) await klatkaNa(.02); } if (S.wyb === id) rysKarte(id, S.etyk); return widacStad(id, true); });                  // gdy ściana zasłania zza pleców maskotki, patrzymy jej oczami, aż ruszy
   }
   const klatkaNa = dt => (o.reczny ? L.krok(dt) : new Promise(r => requestAnimationFrame(r)));
   function cofnij() { if (S.wyb) { const p = S.hist.pop(); if (p) { S.wyb = null; wybierz(p); } else wybierz(null); return true; } return false; }

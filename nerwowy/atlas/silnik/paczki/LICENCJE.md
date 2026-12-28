@@ -9,5 +9,7 @@ Każda paczka w `silnik/paczki/` zawiera dane z jednego źródła; jego skrót j
 | pozostałe `nerwy*.js`, `bryly-wlasne.js` | opracowanie własne według opisu w podręczniku, na bryłach BodyParts3D | jak BodyParts3D: CC BY 4.0 |
 | `*-za.js` (jeśli są) | Z-Anatomy – The libre 3D atlas of anatomy (Gauthier Kervyn i in.), migawka z 16.12.2026 – https://github.com/Z-Anatomy/Models-of-human-anatomy | **CC BY-SA 4.0** – https://creativecommons.org/licenses/by-sa/4.0/ – na tej samej licencji |
 | `*-o3d.js` (jeśli są) | Open3DModel (AnatomyTOOL.org), na podstawie Z-Anatomy i BodyParts3D – https://anatomytool.org/open3dmodel-about | **CC BY-SA 4.0** – na tej samej licencji |
+| `../../spacer/dane/ucho-model.json` (na stronie: `spacer/ucho-dane.js`), `dane/nerwy/bryly/ucho.npz` i zbudowane z niej paczki brył | The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing, D. Sieber i in., doi:10.1038/sdata.2018.297; dane https://zenodo.org/records/1473724 (obrót, uproszczenie, podział na części, dobudowane ściany, więzadła, mięśnie i nerwy) | CC BY 4.0 – https://creativecommons.org/licenses/by/4.0/ |
+| `spacer/spacer.js` zawiera bibliotekę three.js | © three.js authors – https://threejs.org | MIT – https://github.com/mrdoob/three.js/blob/dev/LICENSE |
 
 Z Z-Anatomy nie wolno brać ucha ani nerki (mają inne źródło i licencję niekomercyjną). Migawki nie aktualizować po 1.01.2027.

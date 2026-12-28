@@ -28,6 +28,7 @@ Stronę `index.html` otwiera się dwuklikiem, bez serwera. Ustawienia z adresu: 
 | nerwy jako rurki, okolice, szkło, napisy, pola skóry | nowe, własny kod bez bibliotek |
 | powłoka: przyciski, nić głębokości, karta, szukanie, miejsce na schematy | według wzorca `wizja/` |
 | schematy | osobny podsystem w `schematy/`, wczytywany dopiero przy pierwszym schemacie |
+| spacer po uchu | osobny ekran w `spacer/`, wczytywany dopiero po dotknięciu „Ucho” (rozdział 12) |
 
 Stare atlasy są nietknięte.
 
@@ -49,6 +50,7 @@ silnik/powloka/               powłoka: powloka.js (całość), karta.js, szukaj
 silnik/paczki/                dane dla przeglądarki i LICENCJE.md
 silnik/proba.html             szablon próbnej strony
 schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
+spacer/                       spacer po uchu: model ucha, świat do chodzenia, próby (rozdział 12)
 ```
 
 ## 4. Skąd co się bierze
@@ -113,7 +115,7 @@ const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/
 
 | Opcja | Znaczenie |
 |---|---|
-| `baza`, `schematy`, `wersja` | katalog paczek; katalog schematów (domyślnie obok paczek; `false` – bez schematów); dopisek do adresu |
+| `baza`, `schematy`, `spacer`, `wersja` | katalog paczek; katalog schematów i katalog spaceru (domyślnie obok paczek; `false` – bez nich); dopisek do adresu |
 | `tryb`, `motyw` | `'uklad'` albo `'zmysly'`; `'dzien'` albo `'noc'` |
 | `powloka` | `true` – przyciski, karta, szukanie, schematy; `false` – samo płótno i napisy |
 | `wejscie` | `false` – bez animacji otwarcia |
@@ -214,3 +216,23 @@ Niesprawdzone i ograniczenia:
 - Kość krzyżowa w modelu nie ma kanału, a kanał wzrokowy jest zamknięty. Korzenie krzyżowe i n. wzrokowy przechodzą więc przez kość; widać je dzięki szkłu.
 - „Mózgowie” na całej postaci – nazwa i samo dotknięcie mózgu – prowadzi do `o-jadra-podstawne`. Pierwszą okolicę zmienia się w dwóch miejscach `dane/nerwy/okolice.json`: przy nazwie i w polu `warstwy`. Kolejne okolice mózgowia wchodzą do spisu same.
 - Silnik wymaga WebGL 2 (Android i iPad z ostatnich lat). Bez niego `otworz` zgłasza błąd `brak-webgl` ze zrozumiałym opisem.
+
+## 12. Spacer po uchu
+
+Tryb Zmysły → **Ucho** otwiera osobny ekran: maskotka chodzi po prawym uchu (przewód słuchowy → błona bębenkowa → jama bębenkowa → jama sutkowa i przedsionek), a kanały półkoliste i ślimak ogląda się z zewnątrz, obracając palcem. Dotknięcie struktury podświetla ją i otwiera kartę; dotknięcie ściany pokazuje też to, co leży za nią. Do struktury ucha prowadzi także szukanie. Gdy powstanie okolica ucha, kamea otworzy okolicę, a do spaceru wejdzie się z niej przyciskiem „Wejdź do ucha” – powłoka robi to sama dla okolic z rejestru `ucho`.
+
+| Plik | Co w nim jest |
+|---|---|
+| `spacer/model/` | budowa modelu: `buduj_model.py` (z siatek OpenEar i opisu ścian w `jama.py`), `pakuj.py` (cienie, światło, zapis), `karty.py` (nazwy i karty – wyłącznie z rejestrów), `do_okolic.py` (bryły dla zwykłych okolic) |
+| `spacer/dane/` | wynik: `ucho-model.json`, `ucho-karty.json`, `spis.json` (szukanie i źródła w atlasie) |
+| `spacer/silnik/` | ruch, fizyka, kamera i maskotka przeniesione z gry; skąd i co zmienione: `SKAD.md` |
+| `spacer/src/` | `spacer.js` – ekran, `swiat.js` – obraz i dotykanie, `napisy.js`, `petla.js`, `sterowanie.js` |
+| `silnik/powloka/spacer.js` | wejście z atlasu i powrót |
+
+**Budowanie.** `node spacer/buduj.mjs` składa trzy pliki: `spacer.js`, `ucho-dane.js`, `spacer.css` (razem 1,25 MB, 0,6 MB po spakowaniu). `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/spacer/`. Do zmiany nazw, kart albo opisu wystarczy `python3 spacer/model/karty.py`. Przeliczenie całego modelu (ok. 2 minut) wymaga siatek OpenEar w katalogu roboczym; ścieżka jest w `spacer/model/zrodlo.py`.
+
+**Osobno od atlasu:** `SpacerUcho.otworz(element, { jezyk: 'pl' | 'la', struktura, na: { wyjscie } })` zwraca `{ cofnij(), pokaz(id), idz(miejsce), zwolnij() }`. Element ma być na wierzchu i mieć rozmiar. Styl przycisków i kart bierze z `atlas.css`.
+
+**Bryły ucha dla autorów okolic** `o-ucho`, `o-blednik` i `o-kosc-skroniowa`: `wczytaj_bryly('ucho')` – 41 brył z identyfikatorami z rejestru, układ ciała, strona lewa, bez dziur; źródło `zr='openear'`.
+
+**Próby** (`spacer/proby/`): `strona.py` składa próbną stronę, `trasa.mjs [tablet|pion|telefon|komputer]` przechodzi całą trasę prawdziwym dotykiem, `struktury.mjs [rozmiar] [od] [ile]` dotyka każdej struktury i sprawdza kartę, `kadry.mjs` robi arkusz ujęć, `stanowiska.mjs` po zmianie modelu szuka miejsc, w których maskotka może stać (potem `karty.py`).

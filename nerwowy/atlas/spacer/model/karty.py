@@ -2,7 +2,7 @@
 
 karta: pl, la, skr (krótki napis), r (należy do), cz (części), za (co za ścianą), lacz (co łączy albo do czego się przyczepia), zam (co zamyka), wym (wymiary), czyn (czynność), s (strona)
 napis: {i: identyfikator, p: pomieszczenie, x: punkt na powierzchni – taki, który widać z największej liczby miejsc, n: normalna, o: gdzie stanąć, żeby go zobaczyć (stanowiska.json), r: wielkość obszaru w mm, w: waga (mniejsza – ważniejsza), t: 1 – tylko „w tym miejscu także”}"""
-import glob, json
+import glob, json, sys
 from pathlib import Path
 import numpy as np, trimesh
 from zrodlo import ROB, ATLAS
@@ -43,22 +43,27 @@ for q, war in (('p', ('p', 'pj', 'j')), ('j', ('j', 'pj', 'p')), ('v', ('v',))):
     for k, c in enumerate(D['czesci']):
         if c['pok'] in war and c['mat'] != 'cienka' and not (c['n'] == 'blona' and q == 'p'): v.append(Z[f'v{k}']); t.append(Z[f't{k}'] + n); n += len(v[-1])
     SC[q] = rtcs.EmbreeScene(); TriangleMesh(SC[q], np.vstack(v).astype(np.float32), np.vstack(t).astype(np.int32))
-N = []; slepe = []
+N = []; slepe = []; KAN = {}; UJ = Path(__file__).parent / 'ujecia.json'; UJ = json.loads(UJ.read_text()) if UJ.exists() and '--kandydaci' not in sys.argv else {}
 for (q, i, wt), L in ob.items():
     if wt and (q, i, 0) in ob: continue
     v, n, a = (np.concatenate([x[k] for x in L]) for k in range(3)); sr = (v * a[:, None]).sum(0) / a.sum(); od = np.linalg.norm(v - sr, axis=1); rr = float(np.sqrt((od ** 2 * a).sum() / a.sum())); w = dict(i=i, p=q, r=round(rr, 2), w=WAZ.get(i, 2 if not wt else 3), **({'t': 1} if wt and i not in WAZ else {})); x = od.argmin(); o = None
     if q in ST:                                                                             # punkt widoczny z jak największej liczby stanowisk, a przy tym blisko środka obszaru
-        oko = ST[q] + (0, 1.15 * SK[q], 0); kand = np.argsort(od)[np.unique(np.linspace(0, len(v) - 1, min(len(v), 160)).astype(int))]; naj = -1e9
+        oko = ST[q] + (0, 1.15 * SK[q], 0); kand = np.argsort(od)[np.unique(np.linspace(0, len(v) - 1, min(len(v), 160)).astype(int))]; T = []
         for c in kand:
             k = v[c] + n[c] * .06 - oko; dl = np.linalg.norm(k, axis=1); D_ = k / dl[:, None]; prz = -(D_ @ n[c]); ok = np.where((dl > 1.1 * SK[q]) & (dl < 13) & (prz > .18) & (np.abs(D_[:, 1]) < .93))[0]
             if not len(ok): continue
-            ok = ok[SC[q].run(oko[ok].astype(np.float32), D_[ok].astype(np.float32), query='DISTANCE') > dl[ok] - .16]
+            ok = ok[SC[q].run(oko[ok].astype(np.float32), D_[ok].astype(np.float32), query='DISTANCE') > dl[ok] - .01]
             if not len(ok): continue
-            oc = 1.6 * min(len(ok), 30) / 30 - od[c] / max(rr, .4)
-            if oc > naj: naj = oc; x = c; ide = np.clip(2.2 * rr + 2.2 * SK[q], 2.6 * SK[q], 7 * SK[q]); kos = np.abs(dl[ok] - ide) / SK[q] + 3 * (1 - prz[ok]) + 3 * np.clip(np.abs(D_[ok, 1]) - .55, 0, 1); o = ST[q][ok[kos.argmin()]]
+            ide = np.clip(2.2 * rr + 2.2 * SK[q], 2.6 * SK[q], 7 * SK[q]); kos = np.abs(dl[ok] - ide) / SK[q] + 3 * (1 - prz[ok]) + 3 * np.clip(np.abs(D_[ok, 1]) - .55, 0, 1); T.append((1.6 * min(len(ok), 30) / 30 - od[c] / max(rr, .4), c, [ST[q][s] for s in ok[np.argsort(kos)[:40]]]))
+        for _, c, S_ in sorted(T, key=lambda a: -a[0])[:40:8]:                                                      # kandydaci: do 5 punktów, do każdego po 6 różnych stanowisk; najlepszego wybiera proby/ujecia.mjs, patrząc naprawdę
+            W_ = []
+            for s in S_:
+                if all(np.linalg.norm(s - r_) > 1.1 * SK[q] for r_ in W_): W_.append(s)
+            KAN.setdefault(q + '|' + i, []).extend([[*map(lambda a: np.round(a, 2).tolist(), (v[c], n[c], s))] for s in W_[:6]])
+        if T: _, x, S_ = max(T, key=lambda a: a[0]); o = S_[0]
         if o is None: slepe.append((q, i))
-    w |= dict(x=v[x].round(2).tolist(), n=n[x].round(2).tolist()) | ({'o': o.round(2).tolist()} if o is not None else {}); N.append(w)
-print('nie widać z żadnego stanowiska:', slepe)
+    w |= dict(x=v[x].round(2).tolist(), n=n[x].round(2).tolist()) | ({'o': o.round(2).tolist()} if o is not None else {}); u = UJ.get(q + '|' + i); w |= dict(zip('xno', u[:3])) | ({'b': 1} if u[3] else {}) if u else {}; N.append(w)
+print('nie widać z żadnego stanowiska:', slepe); Path(ROB + '/kandydaci.json').write_text(json.dumps(KAN)) if '--kandydaci' in sys.argv else None
 wy = dict(karty=K, napisy=sorted(N, key=lambda q: (q['p'], q['w'], q['i']))); p = Path(__file__).parent.parent / 'dane' / 'ucho-karty.json'; p.write_text(json.dumps(wy, ensure_ascii=False, separators=(',', ':'))); print('karty', len(K), 'napisy', len(N), p.stat().st_size // 1024, 'KB')
 ZR = {k: {a: z[a] for a in ('n', 'lic', 'licUrl', 'zmiany') if a in z} for k, z in json.load(open(ATLAS + '/dane/nerwy/zrodla.json')).items() if z.get('spacer')}
 (p.parent / 'spis.json').write_text(json.dumps(dict(st=[[i, K[i]['pl'], K[i].get('la'), *([R[i]['inne_pl']] if R[i].get('inne_pl') else [])] for i in sorted(K) if not K[i].get('tylko')], zr=ZR), ensure_ascii=False, separators=(',', ':')))                          # dla atlasu: szukanie i „Źródła modeli”

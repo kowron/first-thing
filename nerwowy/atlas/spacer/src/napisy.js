@@ -3,11 +3,13 @@ import * as THREE from 'three';
 import { h } from '../../silnik/powloka/ui.js';
 import { SKALA } from './swiat.js';
 const LIMIT = { telefon: 4, tablet: 7, komputer: 11 }, ZASIEG = [40, 17, 9, 5.5], V = () => new THREE.Vector3();
+/** o ile głębiej niż ściana, o którą opiera się kamera, może leżeć napis; ujścia kanałów w przedsionku są dla maskotki zatkane, a widać w głąb */
+export const zapas = q => (q.p === 'v' && /^(odnoga|banka|banki|kanal-pol|kanaly|otwor-przeds)/.test(q.i) ? 3.4 : .34);
 /** o: {el, L: pętla, dane: {karty, napisy}, urz(), jezyk(), stuk(id), zajete() → prostokąty, za() → identyfikatory prześwitujące, wyb() → wybrany} */
 export function napisy(o) {
   const warstwa = h('div', { class: 'su-napisy' }); o.el.append(warstwa); const K = o.dane.karty, N = o.dane.napisy.map(q => ({ ...q, v: new THREE.Vector3(...q.x).divideScalar(SKALA[q.p]), nn: new THREE.Vector3(...q.n) })), M = new Map(), a = V(), b = V(), d = V(); let pok = 'p', cz = 1, miary = new Map();
   const tekst = q => { const k = K[q.i]; return o.jezyk() === 'la' && k.la ? k.la : q.i.startsWith('sciana-') || q.w === 0 ? (k.skr || k.pl) : k.skr && q.p !== 'l' && /^(głowa|szyjka|podstawa|trzon|rękojeść|odnoga|wyrostek|część|cieśń)/.test(k.skr) ? k.pl.replace(/ (przewodu słuchowego zewnętrznego|przewodu słuchowego)$/, '') : k.skr || k.pl; };
-  const widac = (q, D, dl, duch) => { if (q.p === 'l') return o.przeslona(q, D, dl); if (duch) return true; const L = o.L; return L.FZ.droga(L.g, L.kam.position, D, dl + .3, 0) >= dl - .32; };
+  const widac = (q, D, dl, duch) => { if (q.p === 'l') return o.przeslona(q, D, dl); if (duch) return true; const L = o.L; return L.FZ.droga(L.g, L.kam.position, D, dl + .3, 0) >= dl - zapas(q); };
   function el(q) { let e = M.get(q.i); if (!e) { const t = h('span', {}), n = h('button', { type: 'button', class: 'su-nap' + (q.w === 0 ? ' su-gl' : ''), tabindex: -1, onclick: () => o.stuk(q.i) }, h('i', {}), t); warstwa.append(n); M.set(q.i, e = { n, t, q }); } const tt = tekst(q); if (e.tt !== tt) { e.tt = tt; e.t.textContent = tt; e.n.lang = o.jezyk() === 'la' && K[q.i].la ? 'la' : 'pl'; e.w = 0; } e.q = q; return e; }
   function dobierz() {
     const L = o.L, kam = L.kam, W = o.el.clientWidth, H = o.el.clientHeight, za = new Set(o.za()), wyb = o.wyb(), kand = [], tel = o.urz() === 'telefon'; kam.getWorldDirection(b);

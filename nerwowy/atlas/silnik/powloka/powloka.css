@@ -111,3 +111,6 @@
 .an .an-n span { display: block; font: 600 var(--an-n-rozmiar)/1.15 var(--tekst); } .an .an-n i { display: block; font: italic 500 15px/1.15 var(--tytuly); color: var(--an-n-podpis); } .an .an-n.an-lewy { text-align: right; } .an .an-n::after { content: ''; position: absolute; inset: -5px -8px; }
 .an .an-n.an-okolica span { font: 520 var(--an-n-okolica)/1.1 var(--tytuly); letter-spacing: .002em; } .an .an-n.an-wybrany span { font: 560 var(--an-n-wybrany)/1.12 var(--tytuly); } .an-tel .an-n { padding: 4px 2px; }
 @media (prefers-reduced-motion: reduce) { .an *, .an *::before, .an *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* spacer po uchu: własny ekran nad atlasem (spacer/src/spacer.css); tutaj tylko oczekiwanie na pliki */
+.an-spacer { z-index: 30; background: #1b1210; } .an .an-spacer-czeka { position: absolute; inset: 0; display: grid; place-items: center; font: 330 32px/1.1 var(--tytuly); color: #F3EAFB; }
