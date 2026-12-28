@@ -10,7 +10,7 @@
 - Pozostałe rodziny (naczynia, sploty, drogi, przekroje, połączenia) rysują się piksel w piksel jak przed zmianą.
 
 ## Część 2: paczka `p-dwa-neurony` (39 schematów)
-Gotowe (28): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`. Dalej: `s-nerw-sromowy`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, `s-petla-szyjna` (jako schemat połączeń – dwa ramiona łączą się w pętlę, czego drzewko nie umie; w kolejce scen forma „drzewko”).
+Gotowe (30): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`. Dalej: `s-nerw-sromowy`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, `s-petla-szyjna` (jako schemat połączeń – dwa ramiona łączą się w pętlę, czego drzewko nie umie; w kolejce scen forma „drzewko”).
 Dopisane we wspólnym kodzie przy okazji: wiersz wcięty pod linią `<` (otwór na drodze jednego początku), nazwa rozwidlenia przy rozwidleniu także na szerokim ekranie (tylko drzewka nerwów), kilka pni na jednym schemacie: każdy początek zasila pień, pod którym stoi w tekście.
 Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, VI) i zbaczania języka (XII); porażenia opisane w kartach.
 
@@ -25,4 +25,5 @@ Dalej gotowe: `s-nerw-oczny`, `s-nerw-szczekowy`, `s-nerw-zuchwowy` (dalsze gał
 
 ### Następny krok
 Gotowe też `s-nerw-trojdzielny` (przegląd bez otworów – są w kartach i na schematach V1–V3) i `s-cztery-zwoje` (schemat połączeń: tylko włókna przywspółczulne, pozostałe korzenie w kartach).
-`s-nerw-wzrokowy`, `s-nerwy-wechowe`, gardło i krtań, przegląd autonomiczny i pień współczulny (`node zeszyt.mjs p-dwa-neurony`).
+Gotowe też `s-gardlo-i-podniebienie` (schemat połączeń) i `s-nerwy-krtani`.
+`s-nerw-wzrokowy`, `s-nerwy-wechowe`, `s-splot-bebenkowy`, `s-dwa-neurony`, przegląd autonomiczny i pień współczulny (`node zeszyt.mjs p-dwa-neurony`).
