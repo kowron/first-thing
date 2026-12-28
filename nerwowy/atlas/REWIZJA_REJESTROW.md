@@ -237,6 +237,10 @@ Zasada (pole `zasada` w opisie każdego pliku scen): powierzchnie, położenie i
 
 Najbliższa, ale nie w pełni pasująca okolica (uwaga przy widoku): `s-osrodki-autonomiczne-rdzenia`, `s-komory-uklad`, `s-tetnice-mozdzku`.
 
+Mapy skóry i mięśni: skórę powierzchni ciała (pola nerwów, dermatomy, pola Heada) i mięśnie barwione według nerwu pokazuje postać 3D – 9 scen stało się widokami (6 ze stylem „pola”, 3 ze stylem „mięśnie według nerwu”).
+Pola unerwienia w narządzie i na błonie (język, jama nosowa, zęby, opona twarda, przepona z błonami surowiczymi) zostają schematami; zostają też cztery plansze skóry, które nie są mapami unerwienia (bruzdy i kaletki, linie napięcia, gruczoły, włosy).
+Po tej zmianie: 123 widoki, 331 schematów, w tym 9 z rodziny Mapa skóry (jedna paczka).
+
 ### Tabele, które zostały schematami
 
 - `s-cztery-zwoje` → Drzewko nerwu

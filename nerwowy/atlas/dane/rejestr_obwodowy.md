@@ -43,25 +43,25 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - pochewka korzeniowa – *vagina radicularis* · s. 14 · p4 · 3D+S · bryły brak · `pochewka-korzeniowa`
   - ogon koński – *cauda equina* · s. 14 · p2 · 3D+S · mieszane · bryła jest · `ogon-konski`
   - gałęzie grzbietowe nerwów rdzeniowych – *rami dorsales nervorum spinalium* · s. 18 · p2 · 3D+S · mieszane · nazwa zbiorcza · `galezie-grzbietowe-nerwow-rdzeniowych`
-    - nerw podpotyliczny – *nervus suboccipitalis* · s. 20 · p3 · 3D+S · ruchowe · C1 · bryły brak · `nerw-podpotyliczny`
+    - nerw podpotyliczny – *nervus suboccipitalis* · s. 20 · p3 · 3D · ruchowe · C1 · bryły brak · `nerw-podpotyliczny`
       - trójkąt podpotyliczny · s. 21 · p4 · 3D · miejsce · `trojkat-podpotyliczny`
-    - nerw potyliczny większy – *nervus occipitalis major* · s. 21 · p2 · 3D+S · mieszane · C2 · bryły brak · `nerw-potyliczny-wiekszy`
-    - nerw potyliczny trzeci – *nervus occipitalis tertius* · s. 21 · p3 · 3D+S · mieszane · C3 · bryły brak · `nerw-potyliczny-trzeci`
+    - nerw potyliczny większy – *nervus occipitalis major* · s. 21 · p2 · 3D · mieszane · C2 · bryły brak · `nerw-potyliczny-wiekszy`
+    - nerw potyliczny trzeci – *nervus occipitalis tertius* · s. 21 · p3 · 3D · mieszane · C3 · bryły brak · `nerw-potyliczny-trzeci`
     - splot szyjny tylny – *plexus cervicalis posterior* · s. 21 · p4 · 3D · mieszane · C1–C3 · bryły brak · `splot-szyjny-tylny`
-    - gałęzie skórne przyśrodkowe gałęzi grzbietowych – *rami cutanei mediales ramorum dorsalium* · s. 22 · p3 · 3D+S · czuciowe · bryły brak · `galezie-skorne-przysrodkowe-galezi-grzbietowych`
-    - gałęzie skórne boczne gałęzi grzbietowych – *rami cutanei laterales ramorum dorsalium* · s. 22 · p3 · 3D+S · czuciowe · bryły brak · `galezie-skorne-boczne-galezi-grzbietowych`
-    - nerwy skórne górne pośladków – *nervi clunium superiores* · s. 22 · p3 · 3D+S · czuciowe · L1–L3 · bryła jest · `nerwy-skorne-gorne-posladkow`
+    - gałęzie skórne przyśrodkowe gałęzi grzbietowych – *rami cutanei mediales ramorum dorsalium* · s. 22 · p3 · 3D · czuciowe · bryły brak · `galezie-skorne-przysrodkowe-galezi-grzbietowych`
+    - gałęzie skórne boczne gałęzi grzbietowych – *rami cutanei laterales ramorum dorsalium* · s. 22 · p3 · 3D · czuciowe · bryły brak · `galezie-skorne-boczne-galezi-grzbietowych`
+    - nerwy skórne górne pośladków – *nervi clunium superiores* · s. 22 · p3 · 3D · czuciowe · L1–L3 · bryła jest · `nerwy-skorne-gorne-posladkow`
     - splot krzyżowy tylny – *plexus sacralis posterior* · s. 23 · p4 · 3D · mieszane · bryły brak · `splot-krzyzowy-tylny`
-      - nerwy skórne środkowe pośladków – *nervi clunium medii* · s. 23 · p3 · 3D+S · czuciowe · S1–S3 · bryły brak · `nerwy-skorne-srodkowe-posladkow`
-    - obszar skórny gałęzi grzbietowych · s. 20 · p4 · 3D+S · czuciowe · bryły brak · `obszar-skorny-galezi-grzbietowych`
+      - nerwy skórne środkowe pośladków – *nervi clunium medii* · s. 23 · p3 · 3D · czuciowe · S1–S3 · bryły brak · `nerwy-skorne-srodkowe-posladkow`
+    - obszar skórny gałęzi grzbietowych · s. 20 · p4 · 3D · czuciowe · bryły brak · `obszar-skorny-galezi-grzbietowych`
   - gałęzie brzuszne nerwów rdzeniowych – *rami ventrales nervorum spinalium* · s. 23 · p2 · 3D+S · mieszane · nazwa zbiorcza · `galezie-brzuszne-nerwow-rdzeniowych`
     - nerwy międzyżebrowe – *nervi intercostales* · s. 89 · p1 · 3D+S · mieszane · Th1–Th11 · ×11 · bryła jest · `nerwy-miedzyzebrowe`
       - gałęzie mięśniowe nerwów międzyżebrowych – *rami musculares nervorum intercostalium* · s. 92 · p3 · 3D+S · ruchowe · bryły brak · `galezie-miesniowe-nerwow-miedzyzebrowych`
       - gałęzie skórne boczne piersiowe – *rami cutanei laterales pectorales* · s. 92 · p3 · 3D+S · czuciowe · bryła częściowa · `galezie-skorne-boczne-piersiowe`
         - gałęzie sutkowe boczne – *rami mammarii laterales* · s. 93 · p4 · 3D+S · czuciowe · bryły brak · `galezie-sutkowe-boczne`
       - gałęzie skórne boczne brzuszne – *rami cutanei laterales abdominales* · s. 92 · p3 · 3D+S · czuciowe · bryły brak · `galezie-skorne-boczne-brzuszne`
-      - gałąź przednia gałęzi skórnej bocznej – *ramus anterior rami cutanei lateralis* · s. 92 · p4 · S · czuciowe · `galaz-przednia-galezi-skornej-bocznej`
-      - gałąź tylna gałęzi skórnej bocznej – *ramus posterior rami cutanei lateralis* · s. 92 · p4 · S · czuciowe · `galaz-tylna-galezi-skornej-bocznej`
+      - gałąź przednia gałęzi skórnej bocznej – *ramus anterior rami cutanei lateralis* · s. 92 · p4 · 3D+S · czuciowe · bryły brak · `galaz-przednia-galezi-skornej-bocznej`
+      - gałąź tylna gałęzi skórnej bocznej – *ramus posterior rami cutanei lateralis* · s. 92 · p4 · 3D+S · czuciowe · bryły brak · `galaz-tylna-galezi-skornej-bocznej`
       - gałęzie skórne przednie nerwów międzyżebrowych – *rami cutanei anteriores nervorum intercostalium* · s. 94 · p3 · 3D+S · czuciowe · bryła częściowa · `galezie-skorne-przednie-nerwow-miedzyzebrowych`
         - gałęzie sutkowe przyśrodkowe – *rami mammarii mediales* · s. 94 · p4 · 3D+S · czuciowe · bryły brak · `galezie-sutkowe-przysrodkowe`
       - gałęzie opłucnowe nerwów międzyżebrowych – *rami pleurales nervorum intercostalium* · s. 94 · p4 · S · czuciowe · `galezie-oplucnowe-nerwow-miedzyzebrowych`
@@ -86,7 +86,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - nerwy nadobojczykowe przyśrodkowe – *nervi supraclaviculares mediales* · s. 29 · p3 · 3D+S · czuciowe · bryła częściowa · `nerwy-nadobojczykowe-przysrodkowe`
     - nerwy nadobojczykowe pośrednie – *nervi supraclaviculares intermedii* · s. 29 · p3 · 3D+S · czuciowe · bryła częściowa · `nerwy-nadobojczykowe-posrednie`
     - nerwy nadobojczykowe tylne – *nervi supraclaviculares posteriores* · s. 29 · p3 · 3D+S · czuciowe · bryła częściowa · `nerwy-nadobojczykowe-tylne`
-  - gałęzie krótkie splotu szyjnego · s. 30 · p4 · S · ruchowe · `galezie-krotkie-splotu-szyjnego`
+  - gałęzie krótkie splotu szyjnego · s. 30 · p4 · 3D+S · ruchowe · bryły brak · `galezie-krotkie-splotu-szyjnego`
   - gałąź do mięśnia mostkowo-obojczykowo-sutkowego – *ramus sternocleidomastoideus* · s. 30 · p3 · 3D+S · czuciowe · C2, C3 · bryły brak · `galaz-do-miesnia-mostkowo-obojczykowo-sutkowego`
   - gałąź do mięśnia czworobocznego – *ramus trapezius* · s. 30 · p3 · 3D+S · ruchowe · C3, C4 · bryły brak · `galaz-do-miesnia-czworobocznego`
   - pętla szyjna – *ansa cervicalis* · s. 30 · p2 · 3D+S · ruchowe · C1–C3 · bryły brak · `petla-szyjna`
@@ -124,7 +124,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - nerw podobojczykowy – *nervus subclavius* · s. 42 · p3 · 3D+S · ruchowe · C5 (C4, C6) · bryła jest · `nerw-podobojczykowy`
     - nerw nadłopatkowy – *nervus suprascapularis* · s. 43 · p2 · 3D+S · mieszane · C5, C6 (C4) · bryła jest · `nerw-nadlopatkowy`
       - wcięcie łopatki · s. 43 · p3 · 3D+S · miejsce · `wciecie-lopatki`
-    - nerwy piersiowe przednie · s. 44 · p4 · S · ruchowe · nazwa zbiorcza · `nerwy-piersiowe-przednie`
+    - nerwy piersiowe przednie · s. 44 · p4 · 3D+S · ruchowe · nazwa zbiorcza · `nerwy-piersiowe-przednie`
       - nerw piersiowy przyśrodkowy – *nervus pectoralis medialis* · s. 44 · p2 · 3D+S · ruchowe · C8, Th1 · bryła jest · `nerw-piersiowy-przysrodkowy`
       - nerw piersiowy boczny – *nervus pectoralis lateralis* · s. 44 · p2 · 3D+S · ruchowe · C5–C7 · bryła jest · `nerw-piersiowy-boczny`
     - nerwy podłopatkowe – *nervi subscapulares* · s. 44 · p2 · 3D+S · ruchowe · C5–C7 · bryła jest · `nerwy-podlopatkowe`
@@ -185,13 +185,13 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - gałąź skórna dłoniowa – *ramus cutaneus palmaris* · s. 64 · p4 · 3D+S · czuciowe · bryła jest · `galaz-skorna-dloniowa`
     - nerw skórny przyśrodkowy ramienia – *nervus cutaneus brachii medialis* · s. 68 · p2 · 3D+S · czuciowe · C8, Th1 · bryła jest · `nerw-skorny-przysrodkowy-ramienia`
     - nerw skórny przyśrodkowy przedramienia – *nervus cutaneus antebrachii medialis* · s. 70 · p2 · 3D+S · czuciowe · C8, Th1 · bryła jest · `nerw-skorny-przysrodkowy-przedramienia`
-      - gałęzie skórne ramienia – *rami cutanei brachii* · s. 70 · p4 · 3D+S · czuciowe · bryły brak · `galezie-skorne-ramienia`
-      - gałąź przednia nerwu skórnego przyśrodkowego przedramienia – *ramus anterior nervi cutanei antebrachii medialis* · s. 70 · p3 · 3D+S · czuciowe · bryła jest · `galaz-przednia-nerwu-skornego-przysrodkowego-przedramienia`
-      - gałąź łokciowa nerwu skórnego przyśrodkowego przedramienia – *ramus ulnaris nervi cutanei antebrachii medialis* · s. 70 · p3 · 3D+S · czuciowe · bryła jest · `galaz-lokciowa-nerwu-skornego-przysrodkowego-przedramienia`
+      - gałęzie skórne ramienia – *rami cutanei brachii* · s. 70 · p4 · 3D · czuciowe · bryły brak · `galezie-skorne-ramienia`
+      - gałąź przednia nerwu skórnego przyśrodkowego przedramienia – *ramus anterior nervi cutanei antebrachii medialis* · s. 70 · p3 · 3D · czuciowe · bryła jest · `galaz-przednia-nerwu-skornego-przysrodkowego-przedramienia`
+      - gałąź łokciowa nerwu skórnego przyśrodkowego przedramienia – *ramus ulnaris nervi cutanei antebrachii medialis* · s. 70 · p3 · 3D · czuciowe · bryła jest · `galaz-lokciowa-nerwu-skornego-przysrodkowego-przedramienia`
     - nerw promieniowy – *nervus radialis* · s. 70 · p1 · 3D+S · mieszane · C5–Th1 · bryła jest · `nerw-promieniowy`
       - bruzda nerwu promieniowego · s. 73 · p2 · 3D+S · miejsce · `bruzda-nerwu-promieniowego`
       - nerw skórny tylny ramienia – *nervus cutaneus brachii posterior* · s. 75 · p2 · 3D+S · czuciowe · bryła jest · `nerw-skorny-tylny-ramienia`
-      - nerw skórny boczny dolny ramienia – *nervus cutaneus lateralis inferior brachii* · s. 75 · p4 · S · czuciowe · `nerw-skorny-boczny-dolny-ramienia`
+      - nerw skórny boczny dolny ramienia – *nervus cutaneus lateralis inferior brachii* · s. 75 · p4 · 3D+S · czuciowe · bryły brak · `nerw-skorny-boczny-dolny-ramienia`
       - gałęzie do tylnej grupy mięśni ramienia · s. 75 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-do-tylnej-grupy-miesni-ramienia`
         - gałąź poboczna łokciowa nerwu promieniowego – *ramus collateralis ulnaris nervi radialis* · s. 75 · p4 · 3D+S · ruchowe · bryły brak · `galaz-poboczna-lokciowa-nerwu-promieniowego`
       - nerw skórny tylny przedramienia – *nervus cutaneus antebrachii posterior* · s. 75 · p2 · 3D+S · czuciowe · bryła jest · `nerw-skorny-tylny-przedramienia`
@@ -266,7 +266,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - splot guziczny – *plexus coccygeus* · s. 117 · p3 · 3D+S · mieszane · S4, S5, Co1 · bryła częściowa · `splot-guziczny`
       - nerwy odbytowo-guziczne – *nervi anococcygei* · s. 146 · p4 · 3D+S · czuciowe · bryły brak · `nerwy-odbytowo-guziczne`
       - gałęzie mięśniowe splotu guzicznego · s. 146 · p4 · S · ruchowe · `galezie-miesniowe-splotu-guzicznego`
-    - gałęzie krótkie splotu krzyżowego · s. 117 · p4 · S · ruchowe · nazwa zbiorcza · `galezie-krotkie-splotu-krzyzowego`
+    - gałęzie krótkie splotu krzyżowego · s. 117 · p4 · 3D+S · ruchowe · nazwa zbiorcza · `galezie-krotkie-splotu-krzyzowego`
       - gałąź do mięśnia gruszkowatego · s. 117 · p4 · 3D+S · ruchowe · S1, S2 · bryła jest · `galaz-do-miesnia-gruszkowatego`
       - gałąź do mięśnia zasłaniacza wewnętrznego i bliźniaczego górnego · s. 117 · p4 · 3D+S · ruchowe · L5, S1, S2 · bryła jest · `galaz-do-miesnia-zaslaniacza-wewnetrznego-i-blizniaczego-gornego`
       - gałąź do mięśnia czworobocznego uda i bliźniaczego dolnego · s. 117 · p4 · 3D+S · ruchowe · L4, L5, S1 · bryła jest · `galaz-do-miesnia-czworobocznego-uda-i-blizniaczego-dolnego`
@@ -276,7 +276,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - nerw skórny tylny uda – *nervus cutaneus femoris posterior* · s. 120 · p2 · 3D+S · czuciowe · S1–S3 · bryła jest · `nerw-skorny-tylny-uda`
         - nerwy skórne dolne pośladków – *nervi clunium inferiores* · s. 120 · p3 · 3D+S · czuciowe · bryła jest · `nerwy-skorne-dolne-posladkow`
         - gałęzie kroczowe – *rami perineales* · s. 120 · p3 · 3D+S · czuciowe · bryły brak · `galezie-kroczowe`
-        - gałęzie skórne tylne uda – *rami cutanei femoris posteriores* · s. 120 · p3 · 3D+S · czuciowe · bryła częściowa · `galezie-skorne-tylne-uda`
+        - gałęzie skórne tylne uda – *rami cutanei femoris posteriores* · s. 120 · p3 · 3D · czuciowe · bryła częściowa · `galezie-skorne-tylne-uda`
       - nerw kulszowy – *nervus ischiadicus* · s. 121 · p1 · 3D+S · mieszane · L4–S3 · bryła jest · `nerw-kulszowy`
         - składnik piszczelowy nerwu kulszowego · s. 124 · p3 · 3D+S · mieszane · bryły brak · `skladnik-piszczelowy-nerwu-kulszowego`
           - gałęzie nerwu kulszowego do mięśni zginaczy uda · s. 124 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-nerwu-kulszowego-do-miesni-zginaczy-uda`
@@ -412,7 +412,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - zwój rzęskowy – *ganglion ciliare* · s. 189 · p2 · 3D+S · przywspółczulne · bryła jest · `zwoj-rzeskowy`
         - korzeń współczulny zwoju rzęskowego – *radix sympathica ganglii ciliaris* · s. 189 · p3 · 3D+S · współczulne · bryły brak · `korzen-wspolczulny-zwoju-rzeskowego`
         - nerwy rzęskowe krótkie – *nervi ciliares breves* · s. 189 · p3 · 3D+S · czuciowe, przywspółczulne, współczulne · bryła jest · `nerwy-rzeskowe-krotkie`
-      - pole skóry nerwu ocznego · s. 209 · p4 · S · czuciowe · `pole-skory-nerwu-ocznego`
+      - pole skóry nerwu ocznego · s. 209 · p4 · 3D+S · czuciowe · miejsce · `pole-skory-nerwu-ocznego`
     - część większa nerwu trójdzielnego – *portio major nervi trigemini* · s. 181 · p2 · 3D+S · czuciowe · bryła częściowa · `czesc-wieksza-nerwu-trojdzielnego`
     - część mniejsza nerwu trójdzielnego – *portio minor nervi trigemini* · s. 181 · p2 · 3D+S · ruchowe · bryły brak · `czesc-mniejsza-nerwu-trojdzielnego`
     - zwój troisty – *ganglion trigeminale* · s. 181 · p2 · 3D+S · czuciowe · bryły brak · `zwoj-troisty`
@@ -462,7 +462,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - nerwy podniebienne mniejsze – *nervi palatini minores* · s. 196 · p3 · 3D+S · czuciowe, przywspółczulne, współczulne · bryły brak · `nerwy-podniebienne-mniejsze`
         - gałęzie oczodołowe zwoju skrzydłowo-podniebiennego – *rami orbitales ganglii pterygopalatini* · s. 196 · p4 · 3D+S · czuciowe, przywspółczulne, współczulne · bryła jest · `galezie-oczodolowe-zwoju-skrzydlowo-podniebiennego`
         - gałąź gardłowa zwoju skrzydłowo-podniebiennego – *ramus pharyngeus ganglii pterygopalatini* · s. 196 · p4 · 3D+S · czuciowe, przywspółczulne, współczulne · bryła jest · `galaz-gardlowa-zwoju-skrzydlowo-podniebiennego`
-      - pole skóry nerwu szczękowego · s. 209 · p4 · S · czuciowe · `pole-skory-nerwu-szczekowego`
+      - pole skóry nerwu szczękowego · s. 209 · p4 · 3D+S · czuciowe · miejsce · `pole-skory-nerwu-szczekowego`
     - nerw żuchwowy – *nervus mandibularis* · s. 198 · p2 · 3D+S · ruchowe, czuciowe · bryła jest · `nerw-zuchwowy`
       - otwór owalny – *foramen ovale* · s. 198 · p2 · 3D+S · miejsce · `otwor-owalny`
       - dół podskroniowy · s. 198 · p2 · 3D+S · miejsce · `dol-podskroniowy`
@@ -513,7 +513,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - gałąź łącząca zwoju usznego z nerwem uszno-skroniowym – *ramus communicans cum nervo auriculotemporali* · s. 206 · p4 · S · przywspółczulne · `galaz-laczaca-zwoju-usznego-z-nerwem-uszno-skroniowym`
         - gałęzie ruchowe zwoju usznego · s. 207 · p4 · S · ruchowe · `galezie-ruchowe-zwoju-usznego`
         - gałąź łącząca zwoju usznego z nerwem policzkowym – *ramus communicans cum nervo buccali* · s. 207 · p4 · S · przywspółczulne · `galaz-laczaca-zwoju-usznego-z-nerwem-policzkowym`
-      - pole skóry nerwu żuchwowego · s. 209 · p4 · S · czuciowe · `pole-skory-nerwu-zuchwowego`
+      - pole skóry nerwu żuchwowego · s. 209 · p4 · 3D+S · czuciowe · miejsce · `pole-skory-nerwu-zuchwowego`
   - nerw twarzowy – *nervus facialis* · s. 161 · p1 · 3D+S · ruchowe, smakowe, czuciowe, przywspółczulne · bryła jest · `nerw-twarzowy`
     - nerw pośredni – *nervus intermedius* · s. 213 · p2 · 3D+S · smakowe, czuciowe, przywspółczulne · bryły brak · `nerw-posredni`
       - zwój kolanka – *ganglion geniculi* · s. 212 · p2 · 3D+S · smakowe, czuciowe · bryły brak · `zwoj-kolanka`
@@ -705,7 +705,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - splot podsurowiczy – *plexus subserosus* · s. 266 · p4 · S · współczulne, przywspółczulne · `splot-podsurowiczy`
   - włókna przedzwojowe – *fibrae preganglionares* · s. 251 · p4 · 3D+S · współczulne, przywspółczulne · bryły brak · `wlokna-przedzwojowe`
   - włókna zazwojowe – *fibrae postganglionares* · s. 252 · p4 · S · współczulne, przywspółczulne · `wlokna-zazwojowe`
-  - włókna dośrodkowe trzewne · s. 252 · p4 · S · czuciowe · `wlokna-dosrodkowe-trzewne`
+  - włókna dośrodkowe trzewne · s. 252 · p4 · 3D+S · czuciowe · bryły brak · `wlokna-dosrodkowe-trzewne`
   - sploty układu autonomicznego – *plexus autonomici* · s. 260 · p1 · 3D+S · współczulne, przywspółczulne · nazwa zbiorcza · `sploty-ukladu-autonomicznego`
     - sploty okołotętnicze – *plexus periarteriales* · s. 261 · p4 · S · współczulne · nazwa zbiorcza · `sploty-okolotetnicze`
     - splot sercowy – *plexus cardiacus* · s. 281 · p2 · 3D+S · współczulne, przywspółczulne · bryły brak · `splot-sercowy`
@@ -759,14 +759,14 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - nerwy pochwowe – *nervi vaginales* · s. 294 · p4 · 3D+S · współczulne, przywspółczulne · tylko kobiety · bryły brak · `nerwy-pochwowe`
         - sploty jamiste łechtaczki – *plexus cavernosi clitoridis* · s. 294 · p4 · 3D+S · współczulne, przywspółczulne · tylko kobiety · bryły brak · `sploty-jamiste-lechtaczki`
           - nerwy jamiste łechtaczki – *nervi cavernosi clitoridis* · s. 294 · p4 · 3D+S · współczulne, przywspółczulne · tylko kobiety · bryły brak · `nerwy-jamiste-lechtaczki`
-  - pola Heada · s. 297 · p4 · S · czuciowe · `pola-heada`
+  - pola Heada · s. 297 · p4 · 3D · czuciowe · miejsce · `pola-heada`
   - łuk odruchowy autonomiczny · s. 295 · p4 · S · współczulne, przywspółczulne, czuciowe · `luk-odruchowy-autonomiczny`
 
 ## pozostałe
 
-- dermatomy · s. 155 · p4 · S · czuciowe · ×29 · `dermatomy`
-  - linia graniczna dermatomów · s. 155 · p4 · S · `linia-graniczna-dermatomow`
-  - linia szczytowo-uszno-bródkowa · s. 158 · p4 · S · `linia-szczytowo-uszno-brodkowa`
+- dermatomy · s. 155 · p4 · 3D · czuciowe · ×29 · miejsce · `dermatomy`
+  - linia graniczna dermatomów · s. 155 · p4 · 3D · miejsce · `linia-graniczna-dermatomow`
+  - linia szczytowo-uszno-bródkowa · s. 158 · p4 · 3D · miejsce · `linia-szczytowo-uszno-brodkowa`
 - splot gardłowy – *plexus pharyngeus* · s. 227 · p2 · 3D+S · ruchowe, czuciowe, przywspółczulne, współczulne · bryły brak · `splot-gardlowy`
 
 ## Odsyłacze

@@ -56,7 +56,7 @@ SLOWA = {
         'twór', 'typ neuronu', 'układ', 'warstwa', 'wcięcie', 'wiązka', 'wieczko', 'więzadło', 'włókna', 'włókna mięśniowe', 'włoski', 'włosy', 'wstęga', 'wyniosłość', 'wypustka', 'wypustka opony',
         'wyrostek', 'wzór listewek', 'zachyłek', 'zagłębienie', 'zakończenia nerwowe', 'zakręt', 'zatoka', 'zbiornik', 'złogi', 'zwój', 'żyła'],
 }
-SLOWA_SCEN = {'forma': FORMY, 'styl': ['powierzchnia', 'szkło', 'miejsca', 'pola'], 'rodzaj': ['widok'], 'kolejnosc': [1, 2, 3], 'praca': ['mała', 'średnia', 'duża'], 'tryb': ['zmysly', 'uklad']}
+SLOWA_SCEN = {'forma': FORMY, 'styl': ['powierzchnia', 'szkło', 'miejsca', 'pola', 'mięśnie według nerwu'], 'rodzaj': ['widok'], 'kolejnosc': [1, 2, 3], 'praca': ['mała', 'średnia', 'duża'], 'tryb': ['zmysly', 'uklad']}
 
 # ---------------------------------------------------------------------------- pola
 
