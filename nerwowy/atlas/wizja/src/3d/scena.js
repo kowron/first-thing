@@ -1,6 +1,6 @@
 // Scena 3D wzorca: jedna postać, kamera na palec, rysowanie tylko wtedy, gdy coś się zmienia.
-import { WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, BufferGeometry, BufferAttribute, DataTexture, RGBAFormat, FloatType, NearestFilter, LinearFilter, Vector2, Vector3, WebGLRenderTarget, DepthTexture, UnsignedIntType, TextureLoader, NoColorSpace, LinearSRGBColorSpace, NoBlending } from 'three';
-import { matBryl, matNerwu, matSkory, MOTYWY } from './materialy.js';
+import { WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, BufferGeometry, BufferAttribute, DataTexture, RGBAFormat, FloatType, NearestFilter, LinearFilter, Vector2, Vector3, WebGLRenderTarget, DepthTexture, UnsignedIntType, TextureLoader, NoColorSpace, LinearSRGBColorSpace, NoBlending, Color } from 'three';
+import { matBryl, matNerwu, matSkory, matPola, matGlebi, MOTYWY } from './materialy.js';
 import { geometriaNerwow } from './nerwy.js';
 export { MOTYWY };
 const lad = new TextureLoader();
@@ -11,11 +11,11 @@ export class Scena {
   constructor(el, { motyw = 'dzien', mc, dpr } = {}) {
     this.el = el; this.motyw = motyw; this.mc = mc;
     const g = this.g = new WebGLRenderer({ antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'high-performance' }); g.outputColorSpace = LinearSRGBColorSpace; g.autoClear = false; g.setClearColor(0, 0); g.info.autoReset = false;
-    this.dprMax = dpr || Math.min(devicePixelRatio || 1, 2); el.appendChild(g.domElement); g.domElement.className = 'plotno';
+    this.dprMax = dpr || Math.min(devicePixelRatio || 1, 2); this.dprRuch = Math.min(this.dprMax, Math.max(1, this.dprMax * .62)); el.appendChild(g.domElement); g.domElement.className = 'plotno';
     this.sc = new Scene(); this.sc3 = new Scene(); this.root = new Group(); this.root.rotation.x = -Math.PI / 2; this.root.updateMatrixWorld(true); this.sc.add(this.root);
     this.kam = new PerspectiveCamera(20, 1, 40, 14000);
     this.rt = new WebGLRenderTarget(4, 4, { depthBuffer: true }); this.rt.depthTexture = new DepthTexture(4, 4, UnsignedIntType);
-    this.wsp = { glebia: { value: this.rt.depthTexture }, rozm: { value: new Vector2(1, 1) }, zakres: { value: new Vector2(40, 14000) }, pxMm: { value: 1 }, minPx: { value: .8 }, grub: { value: 1 }, skoraK: { value: 1 }, czas: { value: 0 } };
+    this.wsp = { glebia: { value: this.rt.depthTexture }, rozm: { value: new Vector2(1, 1) }, zakres: { value: new Vector2(40, 14000) }, pxMm: { value: 1 }, minPx: { value: .8 }, grub: { value: 1 }, skoraK: { value: 1 }, wzrost: { value: 1e5 }, impuls: { value: -1e4 } }; this.sc4 = new Scene(); this.rt2 = new WebGLRenderTarget(320, 200);
     // kamera: cel (mm, układ ciała), azymut, wysokość, odległość; to samo jako cel lotu
     this.k = { cx: 0, cy: 10, cz: 850, az: -14, el: 4, d: 4700 }; this.kc = { ...this.k }; this.prz = { x: 0, y: 0 };   // prz – przesunięcie kadru (ułamek ekranu), gdy z boku leży karta
     this.brud = true; this.sluch = []; this.anim = new Set(); this.w = this.h = 1; this.paczki = {};
@@ -24,14 +24,14 @@ export class Scena {
   rozmiar() { const r = this.el.getBoundingClientRect(); if (!r.width || !r.height) return; this.w = r.width; this.h = r.height; this.ustDpr(this.dpr || this.dprMax); }
   ustDpr(d) { this.dpr = d; this.g.setPixelRatio(d); this.g.setSize(this.w, this.h); const W = Math.max(2, Math.round(this.w * d / 2)), H = Math.max(2, Math.round(this.h * d / 2)); this.rt.setSize(W, H); this.wsp.rozm.value.set(this.w * d, this.h * d); this.odrysuj(); }
   odrysuj() { this.brud = true; }
-  bryly(nazwa, p, { mcap = 'porcelana', skora = false } = {}) {
-    const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(p.poz, 3, true)); g.setAttribute('oc', new BufferAttribute(p.nor, 2, true)); g.setAttribute('ao', new BufferAttribute(p.ao, 1, true)); g.setIndex(new BufferAttribute(p.idx, 1));
+  bryly(nazwa, p, { mcap = 'porcelana', skora = false, tylkoSzklo = false, barwa, cienAO, jasnosc = 1, zaslania = false } = {}) {
+    const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(p.poz, 3, true)); g.setAttribute('oc', new BufferAttribute(p.nor, 2, true)); g.setAttribute('ao', new BufferAttribute(p.ao, 1, true)); g.setIndex(new BufferAttribute(p.idx.slice(), 1));
     const ob = new Float32Array(p.n); p.o.forEach((o, i) => ob.fill(i, o.v[0], o.v[0] + o.v[1])); g.setAttribute('ob', new BufferAttribute(ob, 1));
     const n = p.o.length, w = 32, h = Math.ceil(n / w), st = new Float32Array(w * h * 4); for (let i = 0; i < n; i++) st.set([1, 0, 0, 0], i * 4); const tex = new DataTexture(st, w, h, RGBAFormat, FloatType); tex.minFilter = tex.magFilter = NearestFilter; tex.needsUpdate = true;
     const q = { p, st, tex, siatki: [] }; this.paczki[nazwa] = q;
-    const dodaj = (m, kol) => { m.uniforms.uMin.value.fromArray(p.min); m.uniforms.uSk.value = p.skala; const s = new Mesh(g, m); s.frustumCulled = false; s.renderOrder = kol; this.root.add(s); q.siatki.push(s); return s; };
+    const dodaj = (m, kol, gg = g) => { m.uniforms.uMin.value.fromArray(p.min); m.uniforms.uSk.value = p.skala; const s = new Mesh(gg, m); s.frustumCulled = false; s.renderOrder = kol; this.root.add(s); q.siatki.push(s); return s; };
     if (skora) { const m = matSkory({ szklo: this.mc.ametyst, motyw: this.motyw, wspolne: this.wsp }), d = m.clone(); d.uniforms = m.uniforms; d.colorWrite = false; d.depthWrite = true; d.blending = NoBlending; q.przed = dodaj(d, 20); dodaj(m, 21); }
-    else { const op = { mcap: this.mc[mcap], motyw: this.motyw, wspolne: this.wsp, stan: tex, wst: [w, h] }; dodaj(matBryl(op), 1); q.szkl = dodaj(matBryl({ ...op, szklo: true }), 12); q.szkl.visible = false; }
+    else { const op = { mcap: this.mc[mcap], motyw: this.motyw, wspolne: this.wsp, stan: tex, wst: [w, h], barwa, cienAO, jasnosc }; const g2 = new BufferGeometry(); for (const a of ['position', 'oc', 'ao', 'ob']) g2.setAttribute(a, g.getAttribute(a)); g2.setIndex(new BufferAttribute(new Uint32Array(p.idx.length), 1)); if (!tylkoSzklo) q.pel = dodaj(matBryl(op), 1); q.szkl = dodaj(matBryl({ ...op, szklo: true }), 12, g2); q.szkl.visible = false; if (zaslania) { const g3 = new BufferGeometry(); for (const a of ['position', 'ob']) g3.setAttribute(a, g.getAttribute(a)); g3.setIndex(new BufferAttribute(p.idx, 1)); const m = matGlebi(op), s = new Mesh(g3, m), r = new Group(); m.uniforms.uMin.value.fromArray(p.min); m.uniforms.uSk.value = p.skala; s.frustumCulled = false; r.rotation.x = -Math.PI / 2; r.add(s); this.sc4.add(r); } }
     this.odrysuj(); return q;
   }
   nerwy(D) {
@@ -39,8 +39,17 @@ export class Scena {
     const sia = (m, kol, sc) => { const s = new Mesh(N.g, m); s.frustumCulled = false; s.renderOrder = kol; if (sc) { const r = new Group(); r.rotation.x = -Math.PI / 2; r.add(s); sc.add(r); } else this.root.add(s); return s; };
     N.s = sia(matNerwu(op), 2); N.x = sia(matNerwu({ ...op, przeswit: true }), 6); N.g3 = sia(matNerwu({ ...op, glebia: true }), 0, this.sc3); this.odrysuj(); return N;
   }
+  /** pola skóry: jedna siatka z etykietą nerwu na wierzchołek; granicę wygładza kilka uśrednień po sąsiadach */
+  pola(p, etykiety) {
+    const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(p.poz, 3, true)); g.setAttribute('oc', new BufferAttribute(p.nor, 2, true)); g.setIndex(new BufferAttribute(p.idx, 1)); const wg = new Float32Array(p.n), at = new BufferAttribute(wg, 1); g.setAttribute('waga', at);
+    const m = matPola({ wspolne: this.wsp, szklo: this.mc.ametyst }); m.uniforms.uMin.value.fromArray(p.min); m.uniforms.uSk.value = p.skala; const s = new Mesh(g, m); s.frustumCulled = false; s.renderOrder = 23; s.visible = false; this.root.add(s); const T = p.idx;
+    this.pole = { s, m, ustaw: nr => { const ma = new Uint8Array(256); nr.forEach(i => ma[i] = 1); let a = Float32Array.from(etykiety, e => ma[e]), ile = new Float32Array(p.n); for (let k = 0; k < 9; k++) { const b = new Float32Array(p.n); ile.fill(0); for (let i = 0; i < T.length; i += 3) { const x = T[i], y = T[i + 1], z = T[i + 2], su = a[x] + a[y] + a[z]; b[x] += su; b[y] += su; b[z] += su; ile[x] += 3; ile[y] += 3; ile[z] += 3; } for (let i = 0; i < p.n; i++) b[i] = ile[i] ? b[i] / ile[i] : a[i]; a = b; } wg.set(a); at.needsUpdate = true; } };
+  }
+  wartosc(u, cel, czas = 500, po) { const a = u.value, t0 = performance.now(), f = t => { const k = Math.min(1, (t - t0) / czas), q = k * k * (3 - 2 * k); u.value = a + (cel - a) * q; if (k >= 1 && po) po(); return k < 1; }; this.anim.add(f); this.odrysuj(); return f; }
+  /** mapa głębi kości (do napisów): zwraca fn(x, y) → odległość od kamery albo Infinity */
+  mapaGlebi() { const g = this.g, W = 320, H = 200, B = new Uint8Array(W * H * 4); this.ustawKamere(); g.setRenderTarget(this.rt2); const c = g.getClearColor(new Color()), a = g.getClearAlpha(); g.setClearColor(0, 0); g.clear(); g.render(this.sc4, this.kam); g.readRenderTargetPixels(this.rt2, 0, 0, W, H, B); g.setRenderTarget(null); g.setClearColor(c, a); return (x, y) => { const i = Math.floor(x / this.w * W), j = Math.floor((1 - y / this.h) * H); if (i < 0 || j < 0 || i >= W || j >= H) return Infinity; const o = (j * W + i) * 4; return B[o + 3] ? (B[o] + B[o + 1] / 255) / 255 * 8192 : Infinity; }; }
   /** krycie obiektów paczki: fn(obiekt) → 0–1 (mniej niż 1 = szkło) */
-  krycie(nazwa, fn) { const q = this.paczki[nazwa]; if (!q) return; let sz = false; q.p.o.forEach((o, i) => { const k = fn(o); q.st[i * 4] = k; if (k > .003 && k < .996) sz = true; }); q.tex.needsUpdate = true; if (q.szkl) q.szkl.visible = sz; this.odrysuj(); }
+  krycie(nazwa, fn) { const q = this.paczki[nazwa]; if (!q) return; let a = 0, b = 0; const I = q.p.idx, A = q.pel && q.pel.geometry.index, B = q.szkl && q.szkl.geometry.index; q.p.o.forEach((o, i) => { const k = fn(o), x = o.t[0] * 3, y = x + o.t[1] * 3; q.st[i * 4] = k; if (k <= .003) return; if (k >= .996 && A) { A.array.set(I.subarray(x, y), a); a += y - x; } else if (B) { B.array.set(I.subarray(x, y), b); b += y - x; } }); q.tex.needsUpdate = true; if (A) { A.needsUpdate = true; q.pel.geometry.setDrawRange(0, a); q.pel.visible = a > 0; } if (B) { B.needsUpdate = true; q.szkl.geometry.setDrawRange(0, b); q.szkl.visible = b > 0; } this.odrysuj(); }
   /** stan nerwów: fn(oś) → [widoczność, wybranie, przygaszenie] */
   stanNerwow(fn, czas = 0) {
     const N = this.N, cel = new Float32Array(N.st.length); N.D.e.forEach((e, i) => { const s = fn(e); cel.set([s[0], s[1], s[2], 1], i * 4); });
@@ -59,7 +68,8 @@ export class Scena {
     if (this.N) { this.wsp.glebia.value = null; g.setRenderTarget(this.rt); g.clear(true, true, false); g.render(this.sc3, this.kam); this.wsp.glebia.value = this.rt.depthTexture; }
     g.setRenderTarget(null); g.clear(true, true, false); g.render(this.sc, this.kam); this.klatek = (this.klatek || 0) + 1; for (const f of this.sluch) f(this);
   }
-  petla(t) { requestAnimationFrame(this.petla); for (const f of [...this.anim]) { this.brud = true; if (!f(t)) this.anim.delete(f); } if (this.brud) { this.brud = false; this.rysuj(); } }
+  petla(t) { requestAnimationFrame(this.petla); for (const f of [...this.anim]) { this.brud = true; if (!f(t)) this.anim.delete(f); } if (!this.brud) { if (this.dpr < this.dprMax && t - this.tR > 130) { this.ustDpr(this.dprMax); this.brud = false; this.rysuj(); } return; }
+    this.brud = false; const dt = t - (this.tR || 0); if (dt < 90 && this.dpr === this.dprMax && this.dprMax > this.dprRuch) { this.srk = (this.srk || dt) * .8 + dt * .2; if (this.srk > 20) this.ustDpr(this.dprRuch); } else if (dt > 130) this.srk = 0; this.brud = false; this.tR = t; this.rysuj(); }
   /** punkt ciała (mm) → ekran [x, y, głębia] */
-  rzut(x, y, z) { const v = new Vector3(x, z, -y).project(this.kam); return [(v.x * .5 + .5) * this.w, (-v.y * .5 + .5) * this.h, v.z]; }
+  rzut(x, y, z) { const v = new Vector3(x, z, -y), d = v.clone().applyMatrix4(this.kam.matrixWorldInverse).z; v.project(this.kam); return [(v.x * .5 + .5) * this.w, (-v.y * .5 + .5) * this.h, -d]; }
 }

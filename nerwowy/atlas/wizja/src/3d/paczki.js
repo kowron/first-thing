@@ -9,5 +9,5 @@ export async function siatki(json) {
 /** Osie nerwów: punkty mm (Float32), u 0–1 wzdłuż osi */
 export async function osie(json) {
   const b = await rozprez(json.z), q = new Int32Array(b, 0, json.n * 3), u = new Uint16Array(b, json.n * 12, json.n), P = new Float32Array(json.n * 3); for (let i = 0; i < q.length; i++) P[i] = q[i] / 20;
-  return { P, U: u, nazwy: json.nazwy, e: json.e.map(([i, s, p, od, gal, r, dl, o, n], nr) => ({ nr, i, s, p, od, gal, r, dl, o, n })) };
+  return { P, U: u, nazwy: json.nazwy, e: json.e.map(([i, s, p, od, gal, r, dl, o, n], nr) => ({ nr, i, s, p, od, gal, r, dl, o, n, g: json.nazwy[i][2] })) };
 }

@@ -13,7 +13,7 @@ export function geometriaNerwow(D) {
     for (let i = 0; i < e.n; i++) {
       const p = P(i), q0 = P(Math.max(0, i - 1)), q1 = P(Math.min(e.n - 1, i + 1)); T.copy(q1).sub(q0).normalize();
       if (!ost) { N.set(Math.abs(T.x) > .8 ? 0 : 1, 0, Math.abs(T.x) > .8 ? 1 : 0); N.addScaledVector(T, -N.dot(T)).normalize(); } else { N.copy(ost).addScaledVector(T, -ost.dot(T)).normalize(); } ost = N.clone(); B.crossVectors(T, N);
-      const u = D.U[e.o + i] / 65535, r = e.r[0] + (e.r[1] - e.r[0]) * Math.pow(u, .8);
+      const u = D.U[e.o + i] / 65535, r9 = e.r[0] + (e.r[1] - e.r[0]) * Math.pow(u, .8), q = e.r[2] ? Math.exp(-u * e.dl / 9) : 0, r = r9 + ((e.r[2] || 0) - r9) * q;   // przedłużenie zaczyna się tą samą grubością, którą kończy się pień
       for (let j = 0; j <= k; j++) { const f = j / k * Math.PI * 2, c = Math.cos(f), s = Math.sin(f); poz.set([p.x, p.y, p.z], v * 3); nor.set([(N.x * c + B.x * s) * 127, (N.y * c + B.y * s) * 127, (N.z * c + B.z * s) * 127, 0], v * 4); sty.set([T.x * 127, T.y * 127, T.z * 127, 0], v * 4); dan.set([r, e.s0 + u * e.dl, e.nr, j / k], v * 4); v++; }
     }
     const p = P(e.n - 1); poz.set([p.x, p.y, p.z], v * 3); nor.set([T.x * 127, T.y * 127, T.z * 127, 127], v * 4); sty.set([T.x * 127, T.y * 127, T.z * 127, 0], v * 4); dan.set([e.r[1], e.s0 + e.dl, e.nr, 0], v * 4); const kon = v++;

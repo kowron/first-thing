@@ -1,0 +1,2 @@
+import { ekranPostac } from './ekran_postac.js'; import { przygotuj } from './przejscie.js';
+const q = new URLSearchParams(location.search); ekranPostac(document.getElementById('s'), { dane: 'dane/', motyw: q.get('m') || 'dzien' }).then(async r => { window.R = r; window.przygotuj = () => przygotuj(r.S, r.D); await r.pozniej; await document.fonts.ready; setTimeout(() => window.gotowe = 1, 300); });

@@ -17,18 +17,18 @@ export const MOTYWY = {
 };
 
 /** Bryły ciała: kość, mózgowie, zwoje. Stan obiektu w teksturze: krycie, zabarwienie, (wolne), szkło */
-export function matBryl({ mcap, motyw, wspolne, stan, wst, szklo = false }) {
+export function matBryl({ mcap, motyw, wspolne, stan, wst, szklo = false, barwa = '#ffffff', cienAO, jasnosc = 1 }) {
   const m = MOTYWY[motyw];
   return new ShaderMaterial({
     transparent: szklo, depthWrite: true, side: FrontSide,
-    uniforms: { ...wspolne, mcap: { value: mcap }, uMin: { value: new Vector3() }, uSk: { value: 1 }, cien: { value: new Color(m.cien).convertLinearToSRGB() }, silaC: { value: m.silaCienia }, stan: { value: stan }, wst: { value: new Vector2(...wst) }, barwa: { value: new Color(1, 1, 1) }, cienN: { value: new Color(m.cienN).convertLinearToSRGB() } },
+    uniforms: { ...wspolne, mcap: { value: mcap }, uMin: { value: new Vector3() }, uSk: { value: 1 }, cien: { value: new Color(cienAO || m.cien).convertLinearToSRGB() }, silaC: { value: m.silaCienia }, stan: { value: stan }, wst: { value: new Vector2(...wst) }, barwa: { value: new Color(barwa).convertLinearToSRGB().multiplyScalar(jasnosc) }, cienN: { value: new Color(m.cienN).convertLinearToSRGB() } },
     vertexShader: `attribute vec2 oc; attribute float ao, ob; uniform vec3 uMin; uniform float uSk; uniform sampler2D stan; uniform vec2 wst; varying vec3 vN, vV; varying float vA; varying vec4 vS;
       vec3 dek(vec2 e){ vec3 n = vec3(e, 1. - abs(e.x) - abs(e.y)); if (n.z < 0.) n.xy = (1. - abs(n.yx)) * vec2(n.x >= 0. ? 1. : -1., n.y >= 0. ? 1. : -1.); return normalize(n); }
       void main(){ vS = texture2D(stan, (vec2(mod(ob, wst.x), floor(ob / wst.x)) + .5) / wst); vec4 p = modelViewMatrix * vec4(uMin + position * uSk, 1.); vN = normalMatrix * dek(oc); vV = -p.xyz; vA = ao; gl_Position = projectionMatrix * p; if (vS.x < .004) gl_Position = vec4(2., 2., 2., 1.); }`,
     fragmentShader: `uniform sampler2D mcap; uniform vec3 cien, barwa, cienN; uniform float silaC, pxMm; varying vec3 vN, vV; varying float vA; varying vec4 vS; ${MC} ${GLEB}
       void main(){ ${szklo ? 'if (vS.x > .995) discard;' : 'if (vS.x <= .995) discard;'}
         vec3 n = normalize(vN), v = normalize(vV); vec3 c = texture2D(mcap, mcUV(n, v)).rgb * barwa; float z = vV.z, nv = clamp(dot(n, v), 0., 1.);
-        float a = smoothstep(.06, .9, vA); c *= mix(cien, vec3(1.), mix(1., a, .92)); 
+        float a = smoothstep(.04, .86, vA); c *= mix(cien, vec3(1.), mix(1., a, .92)); 
         float s = cienNerwu(z, z * pxMm); c *= mix(vec3(1.), cienN, s * silaC);
         ${szklo ? 'float f = pow(1. - nv, 2.2); gl_FragColor = vec4(c, clamp(vS.x * (.35 + 1.2 * f), 0., 1.));' : 'gl_FragColor = vec4(c, 1.);'} }`,
   });
@@ -40,12 +40,12 @@ export function matNerwu({ zloto, porcelana, motyw, wspolne, stan, wst, przeswit
   return new ShaderMaterial({
     transparent: przeswit, depthWrite: !przeswit, ...(przeswit ? { depthFunc: GreaterDepth } : {}), side: FrontSide,
     uniforms: { ...wspolne, zloto: { value: zloto }, porc: { value: porcelana }, stan: { value: stan }, wst: { value: new Vector2(...wst) }, duch: { value: new Color(m.duch).convertLinearToSRGB() }, noc: { value: motyw === 'noc' ? 1 : 0 } },
-    vertexShader: `attribute vec4 nn, tt, dd; uniform sampler2D stan; uniform vec2 wst; uniform float pxMm, minPx, grub; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx;
+    vertexShader: `attribute vec4 nn, tt, dd; uniform sampler2D stan; uniform vec2 wst; uniform float pxMm, minPx, grub, wzrost; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx;
       void main(){ vS = texture2D(stan, (vec2(mod(dd.z, wst.x), floor(dd.z / wst.x)) + .5) / wst); vec4 p = modelViewMatrix * vec4(position, 1.); float px = -p.z * pxMm; vec3 n = normalize(normalMatrix * nn.xyz);
-        float r = dd.x * grub * mix(1., .72, vS.z) * mix(1., 1.16, vS.y); r = max(r, minPx * px * mix(1., .6, vS.z) * (dd.x > 1.4 ? 1.25 : dd.x > .8 ? 1. : .72)) * vS.x;
+        float r = dd.x * grub * mix(1., .72, vS.z) * mix(1., 1.16, vS.y); r = max(r, minPx * px * mix(1., .6, vS.z) * (dd.x > 1.4 ? 1.25 : dd.x > .8 ? 1. : .72)) * vS.x * smoothstep(wzrost, wzrost - 90., dd.y);
         ${glebia ? 'r = max(r, px * 1.1);' : ''}
-        p.xyz += n * r; vN = n; vV = -p.xyz; vT = normalMatrix * tt.xyz; vS0 = dd.y; vK = dd.w; vR = r / px; vPx = px; gl_Position = projectionMatrix * p; if (vS.x < .01) gl_Position = vec4(2., 2., 2., 1.); }`,
-    fragmentShader: glebia ? `void main(){ gl_FragColor = vec4(1.); }` : `uniform sampler2D zloto, porc; uniform vec3 duch; uniform float noc, czas; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx; ${MC}
+        p.xyz += n * r; vN = n; vV = -p.xyz; vT = normalMatrix * tt.xyz; vS0 = dd.y; vK = dd.w; vR = r / px; vPx = px; gl_Position = projectionMatrix * p; if (vS.x < .01 || dd.y > wzrost) gl_Position = vec4(2., 2., 2., 1.); }`,
+    fragmentShader: glebia ? `void main(){ gl_FragColor = vec4(1.); }` : `uniform sampler2D zloto, porc; uniform vec3 duch; uniform float noc, impuls; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx; ${MC}
       void main(){ vec3 n = normalize(vN), v = normalize(vV), t = normalize(vT), b = cross(t, n);
         float blisko = smoothstep(3.2, 9., vR), k = vK * 6.28318;                                   // pęczki włókien: dopiero z bliska
         float w = sin(k * 7. + vS0 * .035) * .55 + sin(k * 13. - vS0 * .05 + 1.7) * .3 + sin(k * 23. + vS0 * .02) * .15; float dw = cos(k * 7. + vS0 * .035) * .55 + cos(k * 13. - vS0 * .05 + 1.7) * .45 + cos(k * 23. + vS0 * .02) * .4;
@@ -54,7 +54,7 @@ export function matNerwu({ zloto, porcelana, motyw, wspolne, stan, wst, przeswit
         z *= 1. - .16 * blisko * (.5 - .5 * w); z += .045 * blisko * smoothstep(.2, 1., sin(vS0 * .55 + sin(k * 3. + vS0 * .04) * 1.6 + sin(vS0 * .13) * 2.));   // poprzeczny połysk jedwabiu
         float nv = clamp(dot(normalize(vN), v), 0., 1.); z *= mix(1., mix(.62, .9, noc), pow(1. - nv, 2.6));                 // ciemniejszy brzeg trzyma nerw na jasnym tle
         p = mix(p, duch, noc > .5 ? .55 : .42);
-        vec3 c = mix(z, p, vS.z);
+        vec3 c = mix(z, p, vS.z); float fi = exp(-pow((vS0 - impuls) / 26., 2.)) * vS.y; c = mix(c, vec3(1., .98, .88), fi * .85);
         ${przeswit ? 'gl_FragColor = vec4(mix(c, duch, .55), mix(.20, .46, vS.y) * (1. - vS.z * .7));' : 'gl_FragColor = vec4(c, 1.);'} }`,
   });
 }
@@ -74,4 +74,20 @@ export function matSkory({ szklo, motyw, wspolne }) {
         float a = (f * .62 + g * .35 + .035) * sila; vec3 c = mix(barwa, vec3(1.), noc > .5 ? bl * .5 : bl * .85); a = max(a, bl * mix(.22, .12, noc));
         gl_FragColor = vec4(c, a * skoraK); }`,
   });
+}
+
+/** Pole skóry, które czuje wybrany nerw: błękitna glazura z jasnym brzegiem */
+export function matPola({ wspolne, szklo }) {
+  return new ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { ...wspolne, szklo: { value: szklo }, uMin: { value: new Vector3() }, uSk: { value: 1 }, kr: { value: 0 }, wypel: { value: .22 }, barwa: { value: new Color('#2C6BC9').convertLinearToSRGB() } },
+    vertexShader: `attribute vec2 oc; attribute float waga; uniform vec3 uMin; uniform float uSk; varying vec3 vN, vV; varying float vW;
+      vec3 dek(vec2 e){ vec3 n = vec3(e, 1. - abs(e.x) - abs(e.y)); if (n.z < 0.) n.xy = (1. - abs(n.yx)) * vec2(n.x >= 0. ? 1. : -1., n.y >= 0. ? 1. : -1.); return normalize(n); }
+      void main(){ vec4 p = modelViewMatrix * vec4(uMin + position * uSk, 1.); vN = normalMatrix * dek(oc); vV = -p.xyz; vW = waga; gl_Position = projectionMatrix * p; }`,
+    fragmentShader: `uniform sampler2D szklo; uniform vec3 barwa; uniform float kr, wypel; varying vec3 vN, vV; varying float vW; ${MC}
+      void main(){ vec3 n = normalize(vN), v = normalize(vV); float nv = clamp(dot(n, v), 0., 1.), w = smoothstep(.44, .56, vW), b = 1. - smoothstep(.0, .11, abs(vW - .5)); if (w + b < .01) discard;
+        vec3 s = texture2D(szklo, mcUV(n, v)).rgb; float bl = smoothstep(.8, 1., dot(s, vec3(.3, .5, .2))); vec3 c = mix(barwa, vec3(1.), max(bl * .5 * w, 0.)); float a = w * wypel * (.42 + .5 * pow(1. - nv, 1.8)) + b * mix(.62, .85, wypel) + w * bl * .12; gl_FragColor = vec4(c, clamp(a, 0., .9) * kr); }` });
+}
+/** Głębia kości zakodowana w barwie – do sprawdzania, czy kropka napisu nie wskazuje czegoś zasłoniętego */
+export function matGlebi({ wspolne, stan, wst }) {
+  return new ShaderMaterial({ uniforms: { ...wspolne, stan: { value: stan }, wst: { value: new Vector2(...wst) }, uMin: { value: new Vector3() }, uSk: { value: 1 } }, vertexShader: `attribute float ob; uniform vec3 uMin; uniform float uSk; uniform sampler2D stan; uniform vec2 wst; varying float vZ; void main(){ vec4 S = texture2D(stan, (vec2(mod(ob, wst.x), floor(ob / wst.x)) + .5) / wst); vec4 p = modelViewMatrix * vec4(uMin + position * uSk, 1.); vZ = -p.z; gl_Position = projectionMatrix * p; if (S.x < .8) gl_Position = vec4(2., 2., 2., 1.); }`,
+    fragmentShader: `varying float vZ; void main(){ float v = clamp(vZ / 8192., 0., .9999) * 255.; float a = floor(v), b = floor(fract(v) * 255.); gl_FragColor = vec4(a / 255., b / 255., 0., 1.); }` });
 }
