@@ -22,7 +22,7 @@ export const ZNAK = {
 };
 /** znak przy wyniku szukania */
 export const ZNACZEK = { nerw: Z('<path d="M3 18C9 18 10 8 23 8" fill="none" stroke="#9A640F" stroke-width="5" stroke-linecap="round"/><path d="M3 18C9 18 10 8 23 8" fill="none" stroke="#F1BE4C" stroke-width="3" stroke-linecap="round"/>'), komorki: Z('<circle cx="13" cy="13" r="8" fill="#A98BDD" stroke="#5B3C92" stroke-width="1.400"/><circle cx="10.400" cy="10" r="2.400" fill="#fff" opacity=".75"/>'), miejsce: Z('<ellipse cx="13" cy="13" rx="5.500" ry="8.500" fill="#EFE8F8" stroke="#8E78BC" stroke-width="3.200"/>') };
-export const guzik = (ikona, napis, na, a = {}) => { const { class: kl, ...r } = a; return h('button', { type: 'button', class: 'an-guzik an-szklo' + (napis ? '' : ' an-sam') + (kl ? ' ' + kl : ''), onclick: na, ...r }, ik(ikona), napis && h('span', {}, napis)); };
+export const guzik = (ikona, napis, na, a = {}) => { const { class: kl, ...r } = a; return h('button', { type: 'button', class: 'an-guzik an-szklo' + (napis ? '' : ' an-sam') + (kl ? ' ' + kl : ''), onclick: na, 'aria-label': napis || null, ...r }, ik(ikona), napis && h('span', {}, napis)); };
 export const Wielka = t => (t ? t[0].toUpperCase() + t.slice(1) : t), bezOgonkow = t => t.toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 /** polska liczba mnoga: ile(5, 'gałąź', 'gałęzie', 'gałęzi') → „5 gałęzi” */
 export const ile = (n, a, b, c) => n + ' ' + (n === 1 ? a : n % 10 > 1 && n % 10 < 5 && (n % 100 < 10 || n % 100 > 20) ? b : c);

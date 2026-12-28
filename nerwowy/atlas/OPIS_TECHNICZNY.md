@@ -121,6 +121,7 @@ const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/
 | `margines({prawy:336})` | ile miejsca zajmują nakładki – środek obrazu się przesuwa |
 | `stan()`, `ustaw(stan)` | zapis i odtworzenie widoku |
 | `rozwijanie.*`, `osNerwu(id, 'L')`, `naEkran([x,y,z])` | dla schematu, który wyrasta z postaci (`UMOWA_SCHEMATY.md`, p. 8) |
+| `zdjecie({px, az, el, cel, szer, tlo, punkty})` | obraz sceny na białym tle z miejscami struktur, bez ruszania widoku użytkownika (`silnik/src/zdjecie.js`; opis w `UMOWA_SCHEMATY.md`, p. 4) |
 | `uspij(true)` | zatrzymuje rysowanie pod schematem |
 | `diag()`, `napisy.lista()` | liczby do pomiarów; położenie napisów (do testów nakładania) |
 | `zwolnij()` | zamknięcie i zwolnienie pamięci |
@@ -178,7 +179,7 @@ Pomiary na tej maszynie: obraz liczy zwykły procesor, bez karty graficznej, wi�
 
 Cel z wizji to 500 tys. trójkątów, górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–90 zamiast 10); zmniejszenie ich to osobne zadanie. Pomiar wszystkich okolic: `node narzedzia/pomiar.mjs KATALOG wynik.json` (robi go też `scal`).
 
-Wejście waży 411 KB po spakowaniu: silnik z powłoką 128, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików, 3,9 MB na dysku i 2,3 MB po spakowaniu.
+Wejście waży 412 KB po spakowaniu: silnik z powłoką 129, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików, 3,9 MB na dysku i 2,3 MB po spakowaniu.
 
 ## 11. Sprawdzone i niesprawdzone
 

@@ -95,7 +95,7 @@
   - Gotowe w silniku dla okolic wzorcowych: krycie 0–1 dla warstwy, bryły, struktury i grupy; szklana bryła w szklanym mózgowiu; własne węzły nici głębokości; suwak rozsuwania brył; materiały jądro, włókna (dwa kierunki prążków), płyn, opona; tylko lewa połowa głowy; tryb Zmysły z kameami. Sprawdzone na dwóch próbnych okolicach (usunięte).
   - Rejestry i sceny wczytują się same, także nowe. Tryb rozstrzyga pole `tryb` sceny; schematy okolicy idą z `schematy` i `schematy_z_innych_plikow`.
   - Karty dziewięciu nerwów z wzorca są przeniesione do plików okolic (`O.karta`). Pozostałe struktury mają na karcie to, co jest w rejestrach.
-  - Schematy: sprawdzone z trzema gotowymi. Do umowy doszły „Zmiany” (p. 10); autorzy schematów nie muszą nic poprawiać.
+  - Schematy: sprawdzone z trzema gotowymi. Uwagi z `schematy/UWAGI_DO_UMOWY.md` są zrobione w powłoce, a do umowy doszło `P.zdjecie` – zatrzymany obraz sceny 3D z miejscami na kropki, dla rodziny „tablica powierzchni” (p. 4 i 10). W gotowych schematach nic nie trzeba poprawiać.
   - `mózgowie` na postaci prowadzi na razie do zwykłego zbliżenia – po powstaniu okolic mózgowia wpisać identyfikator pierwszej w `dane/nerwy/okolice.json`.
   - Licznik płynności: `?miernik=1` albo słowo „miernik” w szukaniu; dotknięcie uruchamia próbę obrotu. Prawdziwy tablet i Safari nadal niesprawdzone.
 - 28.12, 15:51 – REJESTR-SMAK-WECH i REJESTR-SKORA: gotowe – ostatnie dwa rejestry, zakres atlasu zamknięty. `dane/rejestr_smak-wech.*` (71 struktur) z `dane/sceny_smak-wech.json` (3 okolice, 12 schematów, fale 7/5) i `dane/rejestr_skora.*` (145 struktur) z `dane/sceny_skora.json` (1 okolica, 18 schematów, fale 1/10/7). Tryb Zmysły; nowych schematów jest 10 i 18.

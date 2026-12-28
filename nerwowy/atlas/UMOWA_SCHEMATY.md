@@ -68,7 +68,7 @@ self.AtlasSchematy = {
 | `motyw` | `'dzien'` / `'noc'`. Kartka zostaje jasna w obu; to tylko informacja |
 | `ekran` | `{ urz, w, h, pion, wolne: { x, y, w, h }, karta }` – patrz p. 5 |
 | `ruch` | `false`, gdy w systemie włączone „mniej ruchu”: bez animacji |
-| `baza`, `wersja` | katalog plików schematów i dopisek `?v=` do własnych paczek |
+| `baza`, `wersja` | katalog plików schematów i numer wersji (sam numer; do adresu dopisujesz `?v=` + wersja) |
 | `P` | polecenia powłoki – patrz p. 4 |
 
 `otworz` zwraca obiekt schematu:
@@ -77,6 +77,7 @@ self.AtlasSchematy = {
 |---|---|
 | `wybierz(id)` | ma zaznaczyć strukturę (z karty, z szukania); `null` – odznaczyć. Zwraca `false`, gdy tej struktury nie ma na rysunku. **Nie woła wtedy `P.wybrano`** |
 | `rozmiar(ekran)` | zmienił się ekran albo wysunęła się karta |
+| `dodatki(id)` | *(nieobowiązkowe)* to samo, co schemat podaje w `P.wybrano(id, dodatki)` – powłoka pyta o to, gdy sama otwiera kartę (wejście z wybraną strukturą, odsyłacz, „Wróć”) |
 | `cofnij()` | *(nieobowiązkowe)* użytkownik nacisnął „Wróć”. `true` = schemat sam cofnął coś swojego (np. wyłączył „Przetnij”); `false` = powłoka wraca do poprzedniego zaznaczenia na tym schemacie, a gdy go nie było – wychodzi ze schematu |
 | `motyw(m)` | *(nieobowiązkowe)* |
 | `zwolnij()` | koniec: zatrzymaj animacje, odłącz nasłuchy |
@@ -93,8 +94,21 @@ self.AtlasSchematy = {
 | `P.zamknij()` | wyjście tam, skąd użytkownik przyszedł |
 | `P.struktura(id)` | wpis struktury: `{ id, pl, la, skr, segmenty, wlokna, strona }` albo `null` |
 | `P.jestNaPostaci(id)` | czy ma swoje miejsce w 3D |
+| `P.zdjecie({…})` | zatrzymany obraz sceny 3D dla rodziny „tablica powierzchni” – patrz niżej |
 | `P.blad(e)` | zgłoszenie błędu |
 | `P.ui` | gotowe klocki: `h` (tworzenie elementów), `ik` (ikony), `ZNAK` (wrzecionko, płatek, kropla, gałąź, trasa, brak). Te same co w `wizja/src/ui.js` |
+
+**Zdjęcie sceny.** `P.zdjecie(o)` ustawia na chwilę postać, która i tak śpi pod schematem, robi obraz i przywraca poprzedni widok. Użytkownik tego nie widzi.
+
+```js
+const z = await o.P.zdjecie({ px: [900, 640],                     // wielkość obrazu w px (ostrość ekranu dobiera się sama)
+  az: 90, el: 6, cel: [0, -80, 1550], szer: 230,                  // skąd patrzymy: 90 = lewa strona ciała; środek i szerokość kadru w mm. Zamiast tego: okolica: 'o-reka'
+  tlo: { mozg: 'pelny', skora: 'brak', czaszka: 'brak', twarz: 'brak', kregoslup: 'brak', kosc: 'brak' },      // warstwy, bryły, struktury: 'pelny', 'brak' albo 0–1
+  nerwy: false, punkty: ['zakret-przedsrodkowy', 'most'] });      // dla tych struktur policzy miejsce na kropkę
+if (z) { el.append(z.obraz); z.punkty['most']; z.rzut([x, y, z]); }   // canvas na białym tle; [x, y] w px obrazu; null, gdy tej części nie widać
+```
+
+Wynik `null` znaczy, że schemat zdążono zamknąć. Obraz ma białe tło: na kartce daj mu `mix-blend-mode: multiply`. `punkty` przyjmują identyfikatory struktur, a gdy części nie ma jeszcze w żadnej okolicy – nazwę bryły (`punkt.py szukaj zakret`). To samo polecenie dostaje miniatura: `miniatura(id, el, { zdjecie })`. Dotyk na obrazie obsługuje schemat: najbliższy punkt z `punkty` albo własne pola.
 
 Opis karty (`P.karta` i `dodatki`):
 
@@ -163,3 +177,12 @@ Zmiana w umowie: najpierw wpis tutaj i w `STAN.md`, potem kod.
 - Spis schematów okolicy bierze też pola `schematy` i `schematy_z_innych_plikow` z plików scen, w tej kolejności; pole `okolice` schematu działa jak dotąd.
 - Schemat należy do trybu „Zmysły”, gdy jego scena ma `tryb: "zmysly"`; bez tego pola – do „Układu nerwowego”.
 - Miniatura dostaje pojemnik z `position: relative`, w proporcji 1280 × 800.
+
+**28.12, po `schematy/UWAGI_DO_UMOWY.md`.** Zrobione w powłoce, w schematach nic się nie zmienia:
+
+- karta otwarta przez powłokę pyta schemat o `dodatki(id)`; wiersze z `gdyBrak: true` ustępują pełniejszym z rejestru;
+- na tablecie w pionie karta na schemacie wysuwa się od dołu;
+- trzy przyciski na telefonie pokazują się jako same ikony;
+- miniatury, które odjechały poza ekran, znikają ze strony i rysują się ponownie po powrocie;
+- `P.karta` z polem `id` ustawia cel przycisku „Na postaci”;
+- **nowe polecenie `P.zdjecie`** (p. 4) dla tablic powierzchni.
