@@ -1,4 +1,4 @@
-// Kontrola schematów: node kontrola.mjs s-nerw-udowy --zrzuty [KATALOG]   ·   node kontrola.mjs wszystko [--zrzuty [KATALOG]] [--szybko] [--czesc 1/4] [--json plik]
+// Kontrola schematów: node kontrola.mjs s-nerw-udowy --zrzuty [KATALOG]   ·   node kontrola.mjs p-splot-szyjny (gotowe, a niesprawdzone schematy paczki)   ·   node kontrola.mjs wszystko [--zrzuty [KATALOG]] [--szybko] [--czesc 1/4] [--json plik]
 // Zrzuty bez podanego katalogu trafiają do _robocze/zrzuty/; <id>-arkusz.png to wszystkie naraz: zwykły widok, wybrana struktura, przecięcie albo dalsze piętro (dalej), noc.
 // Sprawdza: identyfikatory z rejestru, pokrycie listy struktur sceny, napisy (na sobie, na niciach, poza kartką, za małe), pola dotyku, wybór każdego celu, „Przetnij” w trzech miejscach,
 // „Puść impuls”, miejsce obok karty, błędy w konsoli, obce adresy, nazwy we wzornikach, wycieki przy wielokrotnym otwieraniu. BŁĄD trzeba poprawić; uwagę – przeczytać i zdecydować.
