@@ -19,14 +19,16 @@
    "pecherz-miesniowka"
   ],
   "drogi-moczowe/cewka-moczowa-meska/krzywizny": [
-   "cewka-m-zgiecia"
+   "cewka-m-zgiecia",
+   "cewka-m-calosc"
   ],
   "drogi-moczowe/cewka-moczowa-meska/czesci": [
    "cewka-m-calosc"
   ],
   "drogi-moczowe/cewka-moczowa-meska/zwezenia-i-rozszerzenia": [
    "cewka-m-zwezenia",
-   "cewka-m-rozszerzenia"
+   "cewka-m-rozszerzenia",
+   "cewka-m-calosc"
   ],
   "drogi-moczowe/cewka-moczowa-zenska/przebieg-i-czesci": [
    "cewka-zenska"
@@ -55,6 +57,9 @@
   "gardlo/granice-sciany-i-czesci": [
    "gardlo-sciany"
   ],
+  "gardlo/budowa-sciany": [
+   "gardlo-sciany"
+  ],
   "gardlo/blona-sluzowa-i-rzezba-scian/czesc-nosowa-ujscie-gardlowe-trabki-sluchowej": [
    "ujscie-trabki"
   ],
@@ -69,6 +74,12 @@
   ],
   "gardlo/naczynia-gardla-s-154-t-v-s-286-290-292-299-313-314-485": [
    "unaczynienie-gardla"
+  ],
+  "jajnik-jajowod/jajnik/ksztalt-i-wymiary": [
+   "budowa-jajnika"
+  ],
+  "jajnik-jajowod/jajnik/wyglad-powierzchni": [
+   "budowa-jajnika"
   ],
   "jajnik-jajowod/umocowanie-jajnika": [
    "wiezadla-jajnika"
@@ -104,6 +115,9 @@
   "jelito-cienkie/dwunastnica-otrzewna-i-sasiedztwo/stosunek-do-otrzewnej-i-umocowanie": [
    "dwunastnica"
   ],
+  "jelito-cienkie/dwunastnica-blona-sluzowa": [
+   "dwunastnica"
+  ],
   "jelito-cienkie/jelito-czcze-i-jelito-krete/roznice-miedzy-jelitem-czczym-a-kretym": [
    "czcze-a-krete"
   ],
@@ -115,10 +129,12 @@
    "unaczynienie-jelita-cienkiego"
   ],
   "jelito-cienkie/naczynia-jelita-cienkiego-s-264-265-t-v-s-376-382/dwunastnica": [
-   "unaczynienie-dwunastnicy"
+   "unaczynienie-dwunastnicy",
+   "dwunastnica"
   ],
   "jelito-grube/cechy-charakterystyczne-jelita-grubego": [
-   "jelito-grube-a-cienkie"
+   "jelito-grube-a-cienkie",
+   "unaczynienie-jelita-grubego"
   ],
   "jelito-grube/cechy-charakterystyczne-jelita-grubego/jelito-grube-a-jelito-cienkie": [
    "jelito-grube-a-cienkie"
@@ -130,10 +146,14 @@
    "katnica-otrzewna"
   ],
   "jelito-grube/okreznica": [
-   "okreznica-polozenie"
+   "okreznica-polozenie",
+   "unaczynienie-jelita-grubego"
   ],
   "jelito-grube/okreznica/okreznica-poprzeczna": [
    "okreznica-polozenie"
+  ],
+  "jelito-grube/sciana-okreznicy": [
+   "unaczynienie-jelita-grubego"
   ],
   "jelito-grube/naczynia-jelita-slepego-i-okreznicy": [
    "unaczynienie-jelita-grubego"
@@ -151,6 +171,9 @@
   "jelito-grube/naczynia-jelita-slepego-i-okreznicy/zespolenia-tetnicze-wzdluz-calego-przewodu-pokar": [
    "zespolenia-tetnicze"
   ],
+  "jelito-grube/odbytnica-podzial-i-ksztalt": [
+   "odbytnica-budowa"
+  ],
   "jelito-grube/odbytnica-budowa-sciany": [
    "odbytnica-budowa"
   ],
@@ -166,8 +189,12 @@
   "jezyk/budowa-ogolna": [
    "jezyk-budowa"
   ],
+  "jezyk/blona-sluzowa": [
+   "jezyk-budowa"
+  ],
   "jezyk/miesnie-jezyka": [
-   "miesnie-jezyka"
+   "miesnie-jezyka",
+   "jezyk-budowa"
   ],
   "jezyk/naczynia-jezyka-s-117-118-t-v-s-287-289-485": [
    "jezyk-budowa"
@@ -202,10 +229,12 @@
   ],
   "macica-pochwa/sciana-macicy": [
    "macica-calosc",
-   "macica-warstwy"
+   "macica-warstwy",
+   "budowa-narzadow-plciowych"
   ],
   "macica-pochwa/naczynia-macicy-s-354-365-366-t-v-s-406-407-536": [
-   "unaczynienie-plciowych"
+   "unaczynienie-plciowych",
+   "macica-calosc"
   ],
   "macica-pochwa/naczynia-macicy-s-354-365-366-t-v-s-406-407-536/tetnica-maciczna": [
    "unaczynienie-macicy"
@@ -238,6 +267,10 @@
   "narzady-meskie/droga-nasienia": [
    "droga-plemnika"
   ],
+  "narzady-meskie/jadro/ksztalt-i-wymiary": [
+   "budowa-jadra",
+   "budowa-narzadow-plciowych"
+  ],
   "narzady-meskie/budowa-jadra": [
    "budowa-jadra",
    "budowa-narzadow-plciowych"
@@ -256,6 +289,9 @@
   ],
   "narzady-meskie/nasieniowod/czesci-i-zgiecia": [
    "nasieniowod-odcinki"
+  ],
+  "narzady-meskie/banka-nasieniowodu-i-przewod-wytryskowy-s-260-263-297-301-303-t-v-s-406/banka-nasieniowodu": [
+   "budowa-nasieniowodu"
   ],
   "narzady-meskie/banka-nasieniowodu-i-przewod-wytryskowy-s-260-263-297-301-303-t-v-s-406/przewod-wytryskowy": [
    "nasieniowod-odcinki"
@@ -318,6 +354,9 @@
   "podniebienie/podniebienie-budowa-ogolna": [
    "jama-ustna-sciany"
   ],
+  "podniebienie/podniebienie-twarde/budowa-warstwowa-podniebienia-twardego": [
+   "podniebienie-miesnie"
+  ],
   "podniebienie/podniebienie-miekkie/budowa-warstwowa": [
    "podniebienie-miesnie"
   ],
@@ -330,8 +369,16 @@
   "podniebienie/naczynia-podniebienia-s-133-t-v-s-290-292-299-478-485": [
    "unaczynienie-podniebienia"
   ],
+  "przelyk/polozenie-i-czesci": [
+   "przelyk-budowa",
+   "odbytnica-budowa"
+  ],
   "przelyk/polozenie-i-czesci/trzy-czesci": [
    "czesci-przelyku"
+  ],
+  "przelyk/swiatlo-i-zwezenia": [
+   "przelyk-budowa",
+   "odbytnica-budowa"
   ],
   "przelyk/swiatlo-i-zwezenia/trzy-zwezenia": [
    "zwezenia-przelyku"
@@ -352,8 +399,20 @@
   "slinianki/gruczoly-slinowe-przeglad": [
    "slinianki"
   ],
+  "slinianki/slinianka-przyuszna": [
+   "slinianki"
+  ],
+  "slinianki/slinianka-podszczekowa": [
+   "slinianki"
+  ],
+  "slinianki/slinianka-podjezykowa": [
+   "slinianki"
+  ],
   "srom/skladniki-sromu": [
    "srom-skladniki"
+  ],
+  "trzustka/budowa-zewnetrzna": [
+   "trzustka"
   ],
   "trzustka/przewody-trzustki": [
    "trzustka"
@@ -390,6 +449,18 @@
   ],
   "zeby/rodzaje-zebow-i-wzor-uzebienia": [
    "wzor-uzebienia"
+  ],
+  "zoladek/czesci-zoladka": [
+   "unaczynienie-zoladka"
+  ],
+  "zoladek/wielkosc-i-ksztalt/ksztalt-na-zwlokach": [
+   "unaczynienie-zoladka"
+  ],
+  "zoladek/wielkosc-i-ksztalt/ksztalt-u-zywego": [
+   "unaczynienie-zoladka"
+  ],
+  "zoladek/wielkosc-i-ksztalt/ksztalt-a-wypelnienie-i-napiecie": [
+   "unaczynienie-zoladka"
   ],
   "zoladek/budowa-sciany": [
    "unaczynienie-zoladka"
