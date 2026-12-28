@@ -56,6 +56,8 @@ Zasady:
 5. Cień jest zawsze fioletowy, nigdy szary: `rgba(74, 46, 136, …)`.
 6. Kontrast tekstu na tle: co najmniej 4,5 : 1.
 
+**Uwaga: nowe okolice robi się z tkanki, nie ze szkła – punkt 20.** Odcienie poniżej są teraz akcentami: pełne dopiero po wybraniu.
+
 **Jądra w głębi mózgowia** mają odcienie od fiołka do różu, żeby sąsiednie się nie zlewały: jądro ogoniaste `#9A78EA`, skorupa `#C584DF`, gałka blada `#EFB3DC`, wzgórze `#8088EA`, hipokamp `#B4A9F1`, ciało migdałowate `#A85BB0`, podwzgórze `#D6B9EF`. Nowe jądro: weź odcień z tego przedziału, różny od obu sąsiadów. Nie używaj błękitu (to czucie) ani złota (to włókna).
 
 ---
@@ -192,13 +194,15 @@ To są górne granice. Listy `podpisy` z rejestru są dłuższe – bierzemy z n
 
 ## 7. Mózgowie i rdzeń
 
+> Wygląd struktur i przekrojów w 3D określa **punkt 20** (tkanka); ma pierwszeństwo przed tym, co niżej o ametyście, emalii i złocie.
+
 - Trzy węzły głębokości: **kora → jądra → komory**. W „jądrach” kora staje się szkłem (krycie 0,20) i zostaje na miejscu, więc zawsze widać, gdzie leży to, co w środku.
 - Szkło kory rysujemy **jedną warstwą** (tylko powierzchnia najbliżej oka). Szkło z wieloma warstwami wygląda jak brudny lód.
 - Spoidła i drogi są złote, z delikatnym prążkowaniem wzdłuż włókien. Jądra są emaliowane, komory z wody.
 - Po wybraniu jednego jądra pozostałe zostają jako ślad (krycie 0,2).
 - Naraz pokazujemy najwyżej ósemkę nazwanych brył. Reszta jest, ale milczy, dopóki się do niej nie zbliżymy.
-- **Przekroje** są rysowane, nie wycinane z bryły. Wszystkie korzystają z tych samych płytek (`przekroje.js`: śródmózgowie, most, rdzeń przedłużony, skrzyżowanie piramid, część szyjna, piersiowa, lędźwiowa; `polkule.js`: przekrój czołowy półkul). Potrzebujesz innego poziomu – dodaj płytkę do tego pliku, nie rysuj własnej w schemacie.
-- W przekroju istota szara jest ametystowa, biała porcelanowa, pola czucia chabrowe, ruchu malinowe. Lewa połowa bez napisów, prawa z napisami w jednej kolumnie.
+- **Przekroje w 3D** wyglądają jak plaster prawdziwego mózgu (punkt 20). **Przekroje na schematach** są rysowane. Wszystkie korzystają z tych samych płytek (`przekroje.js`: śródmózgowie, most, rdzeń przedłużony, skrzyżowanie piramid, część szyjna, piersiowa, lędźwiowa; `polkule.js`: przekrój czołowy półkul). Potrzebujesz innego poziomu – dodaj płytkę do tego pliku, nie rysuj własnej w schemacie.
+- W przekroju na schemacie istota szara jest ametystowa, biała porcelanowa, pola czucia chabrowe, ruchu malinowe. Lewa połowa bez napisów, prawa z napisami w jednej kolumnie.
 
 ---
 
@@ -433,3 +437,63 @@ Warte próby, ale atlas jest kompletny i bez nich. Obok – co zrobić, jeśli s
 - [ ] Nic nie przypomina twarzy ani stworka – obejrzane także w miniaturze.
 - [ ] Każda informacja ma stronę Bochenka.
 - [ ] Wybranie, zamknięcie i powrót działają z każdego miejsca.
+
+---
+
+## 20. Tkanka: realne struktury wyglądają jak prawdziwy narząd
+
+Obowiązuje każdą nową okolicę. Szkło jest motywem strony, a nie materiałem narządów: w atlasie ma go być **ok. 40%**.
+
+| Szkło | Tkanka |
+|---|---|
+| ramki, karty, przyciski, przełącznik, nić głębokości | jądra, kora, pień, móżdżek, rdzeń, nerwy, naczynia, narządy zmysłów |
+| to, przez co się patrzy: zarys półkul wokół jąder (krycie .10–.16) | **wszystko, na co się patrzy** |
+
+### Co robi z bryły narząd
+
+Wzorem jest wątroba ze starszego atlasu. Pięć rzeczy naraz; gdy brakuje jednej, wychodzi plastik albo kolorowanka:
+
+1. **Jedna naturalna barwa** z tabeli niżej, lekko złamana (nigdy czysty kolor z palety strony).
+2. **Drobne plamki i ziarno**, jaśniejsze i ciemniejsze o kilka procent – żadna powierzchnia nie jest równa.
+3. **Matowe, miękkie światło** z góry z lewej; zagłębienia ciemnieją na ciepły brąz, nie na fiolet.
+4. **Wilgotny połysk rozbity na ziarnie**: małe, połamane bliki zamiast gładkiego lustra.
+5. **Żadnej poświaty na brzegu** i żadnej przezroczystości.
+
+Robi to jeden materiał: `tkanka` (`silnik/src/tkanka.js`; siła światła i połysku: `motywy.*.tkanka` w `wyglad.js`).
+
+### Barwy tkanek
+
+Pełna lista i jedyne miejsce zmian: `TKANKI` w `narzedzia/mozgowie_tkanka.py`.
+
+| Tkanka | Barwa | | Tkanka | Barwa |
+|---|---|---|---|---|
+| kora na przekroju | `#C6A194` | | istota biała półkul | `#F3E4D6` |
+| kora z zewnątrz | `#CFA898` | | torebka wewnętrzna, ciało modzelowate | `#F9EFE4` |
+| skorupa, jądro ogoniaste | `#AB8273` | | gałka blada boczna / przyśrodkowa | `#CBA290` / `#D3AF9B` |
+| wzgórze (jądra boczne) | `#C8A391` | | wzgórze: przyśrodkowe / przednie | `#B99281` / `#B58E7D` |
+| przedmurze | `#B08A7D` | | ciało migdałowate, hipokamp | `#BF998B` |
+| istota czarna | `#6A5650` | | jądro czerwienne | `#D0957F` |
+| pień z zewnątrz | `#E3CDBA` | | móżdżek z zewnątrz | `#C89E8D` |
+| komora (w głębi) | `#3B2826` | | splot naczyniówkowy | `#CF9184` na `#6B3230` |
+
+Nowa struktura: weź barwę sąsiada o podobnej budowie i zmień jasność o 3–6%. Istota szara zawsze ciemniejsza od białej, im więcej włókien, tym jaśniej.
+
+### Podział ma być bardzo widoczny – ale nie kolorami
+
+W tej kolejności:
+
+1. różnica jasności taka jak w preparacie (skorupa – gałka blada – torebka wewnętrzna);
+2. cienka, czysta granica: ciemniejszy brzeg jądra, jasna blaszka między jądrami;
+3. inna materia: włókna w istocie białej, pęczki w skorupie i gałce, ziarno w korze;
+4. dopiero gdy dwa szare jądra 3D nadal się zlewają – domieszka akcentu, najwyżej 28%;
+5. podpisy.
+
+**Pełna barwa akcentu wchodzi tylko na strukturę dotkniętą albo wybraną.** Reszta zostaje naturalna, lekko przygaszona. Tęcza pól na przekroju jest błędem.
+
+### Przekrój
+
+Cały plaster jest naturalny, po obu stronach, a mózg za nim – z tkanki. Zanim pokażesz obraz, zapytaj: czy to mogłoby być zdjęcie z atlasu preparatów? Porównaj z ryciną Bochenka: ten sam układ, te same różnice jasności.
+
+Wzór: widoki `przekrój czołowy` i `przekrój poziomy` w `o-jadra-podstawne`; przed i po: `wizja/przekroj-przed-po.png`.
+
+![Przekroje przed zmianą i po niej](wizja/przekroj-przed-po.png)

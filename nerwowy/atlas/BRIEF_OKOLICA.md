@@ -183,6 +183,18 @@ Pustych pól karta nie pokazuje. Pisz krótko, małą literą, bez kropki na ko�
 
 **Szkielet: `dane/nerwy/jadra_podstawne.py`.** Skopiuj go pod nazwą swojej okolicy, zostaw układ (kadr i nić → bryły → drogi → miejsca → widoki) i podstaw swoje struktury. Część 2a pomiń – to kształty potrzebne tylko tam. Zwykła okolica to 60–120 krótkich linii.
 
+**0. Tkanka, nie szkło** (`WIZJA.md`, p. 20 – przeczytaj, zanim zaczniesz). Struktury mają wyglądać jak prawdziwe: naturalna barwa, mat, wilgotny połysk. Szkłem jest tylko zarys półkul, przez który patrzymy na jądra. W każdej nowej okolicy mózgowia, pnia i móżdżku:
+
+```python
+O = Okolica('…', '…', widok=dict(podstawa=True, tkanka=True, …))      # tkanka=True: wszystkie bryły dostają naturalne barwy i materiał tkanki, we wszystkich widokach
+O.bryla('…', v, t, mat='tkanka', …)                                     # pojedyncza bryła z tkanki w okolicy, która nie ma tkanka=True
+O.dodaj_widok('…', '…', tkanka=False, …)                                # wyjątek: jeden widok bez tkanki
+```
+
+- `barwa=` przy bryle albo polu to teraz **akcent**: pełny dopiero po wybraniu struktury, wcześniej tylko domieszka (28% w jądrach, 12% we włóknach). Naturalną barwę dobiera się sama po nazwie; gdy nie pasuje, dopisz wiersz w `TKANKI` (`narzedzia/mozgowie_tkanka.py`) – nie w swoim pliku.
+- `o-jadra-podstawne` jest wzorem **przekrojów i układu pliku**. Jej pozostałe widoki są sprzed tej zasady (fiolet, złoto) – z nich barw nie kopiuj.
+- Dwa sąsiednie jądra się zlewają? Najpierw jasność w `TKANKI` (3–6%), potem inny akcent. Nigdy odwrotnie.
+
 **1. Podstawa jest wspólna.** `widok=dict(podstawa=True, …)` daje szklane mózgowie ustawione w głowie postaci i chowa resztę ciała. W `tlo` używasz grup `kora`, `istota-biala`, `mozdzek`, `pien`, `komory` i pojedynczych brył (`wzgorze`, `hipokamp`, `cialo-modzelowate`, `k-zakret-katowy`…; spis: `dane/nerwy/mozgowie_podstawa.py`). Mają już nazwy i karty – nie buduj ich drugi raz. Płaty składają się same z zakrętów. Inną nazwę na gotowych bryłach nadajesz przez `O.z_podstawy('wieczko czołowe', 'k-wieczko-czolowe')`. Rdzeń i narządy zmysłów robi się tak samo, tylko bez `podstawa=True`.
 
 **2. Brakującą bryłę bierzesz z wolumenu** – mózgowia podzielonego na 158 etykiet, dopasowanego do naszej głowy:
@@ -192,7 +204,7 @@ python3 narzedzia/mozgowie.py szukaj wzgórz                       # etykiety, o
 python3 narzedzia/mozgowie.py przekroj czolowy=-9 -o /tmp/x.png   # podpisany przekrój: co gdzie leży; też poziomy=6 pochyl=-13, strzalkowy=5
 ```
 ```python
-O.z_mozgowia('jądro czerwienne', 'red nucleus', trojkaty=1400)                    # nazwa z rejestru, etykiety; barwa jest wspólna dla całego atlasu (M.POLA), inną podajesz w barwa=
+O.z_mozgowia('jądro czerwienne', 'red nucleus', trojkaty=1400)                    # nazwa z rejestru, etykiety; akcent jest wspólny dla całego atlasu (M.POLA), inny podajesz w barwa=
 O.czesci_z_mozgowia({'jądra poduszki': ['pulvinar of thalamus'], …}, trojkaty=5000, barwa={…})      # jedna gładka powierzchnia, nazwane części
 ```
 
@@ -218,7 +230,8 @@ O.przekroj('przekroj-czolowy', 'przekrój czołowy', czolowy=-10.5, strona=1, po
 
 - Pierwszy na przełączniku jest zawsze zwykły widok okolicy (`nazwa='całość'` w `widok`); razem najwyżej 6–7, nazwy do 24 znaków. Pole, którego nie podasz, jest takie jak w okolicy. Własny kadr na telefon i pion: `tel=`, `pion=`.
 - Pole `styl` w scenie: „powierzchnia” i „pola” same robią pełną korę, móżdżek i pień, więc zwykle wystarczy podać `az` i `el`. Do „pól” dodaj barwy tylko tego widoku: `barwy={'zakret-przedsrodkowy': '#8C8CEC', 'zakret-zasrodkowy': '#D891B6'}`.
-- Przekrój rysuje się sam, z gotowymi polami i barwami. Dokładniejszy podział: `pola={'jądra poduszki': (['pulvinar of thalamus'], '#7C7CE0')}`; niepotrzebne pole: `bez=('wieniec promienisty',)`. Poziom i pochylenie dobierz tak, żeby obraz odpowiadał rycinie z Bochenka podanej w scenie; `y` z pola `ciecia` to układ ciała, na milimetry od spoidła przelicza `M.do_mozgowia`.
+- **Przekrój wygląda jak plaster prawdziwego mózgu i robi się sam**: budowanie liczy jego zdjęcie z wolumenu (kora, jądra, włókna, naczynia, komory ze splotem, bruzdy), a pola tylko mówią, co się dotyka i podpisuje. Dokładniejszy podział: `pola={'jądra poduszki': (['pulvinar of thalamus'], '#7C7CE0')}` (barwa = akcent po wybraniu); niepotrzebne pole: `bez=('wieniec promienisty',)`. Poziom i pochylenie dobierz tak, żeby obraz odpowiadał rycinie z Bochenka podanej w scenie; `y` z pola `ciecia` to układ ciała, na milimetry od spoidła przelicza `M.do_mozgowia`.
+- Samo zdjęcie, bez atlasu (20 s): `python3 narzedzia/mozgowie_tkanka.py czolowy=-10.5 -o /tmp/a.png`. Nowe etykiety z własnego podziału wolumenu są białe, gdy nazwa mówi o włóknach (blaszka, torebka, pęczek, droga, pole Forela…), inaczej szare. Nie nakładaj na przekrój barw przez `barwy=`.
 - Własny widok spoza listy scen dostaje identyfikator bez „s-” i `podpisy=`. Wymień go w sprawozdaniu.
 
 **6. Napisy** idą z początku listy `podpisy` (telefon 4, tablet 7, komputer 10): najpierw to, po co się tu wchodzi. Całość przed częściami – po zbliżeniu części zastąpią ją same. Brakuje nazwy? Struktura jest zasłonięta albo ma szkło poniżej .3.
@@ -234,7 +247,7 @@ Oba arkusze obejrzyj sam: kształt i położenie porównaj z ryciną, a na mały
 
 ### Szczegóły brył
 
-- **Materiały**: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem; włókna biegną góra–dół i w bok, a z `prazki='przod-tyl'` – z przodu do tyłu), `pasmo` (włókna w odcieniu z `barwa=`), `biala` (istota biała półkul), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne barwy z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
+- **Materiały**: `tkanka` – domyślny wybór w nowych okolicach (sam `tkanka=True` w `widok` zamienia na nią wszystkie niżej wymienione materiały mózgowia; włókna zachowują prążki). Starsze, sprzed zasady 40% szkła: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem; włókna biegną góra–dół i w bok, a z `prazki='przod-tyl'` – z przodu do tyłu), `pasmo` (włókna w odcieniu z `barwa=`), `biala` (istota biała półkul), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne akcenty z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
 - **Krycie**: `'pelny'`, `'brak'` albo liczba 0–1 (szkło). Działa dla warstwy (`mozg`), grupy (`kora`), bryły, struktury i wzoru (`'jadro-*'`); pierwszeństwo ma węzeł nici, potem widok, potem okolica. Twoje własne bryły są w Twojej okolicy zawsze pełne, dopóki nie wymienisz ich wprost – ustawienie warstwy (`mozg='brak'`) ich nie chowa. Dobre wartości: kora wokół jąder .10–.16, bryły w tle .2, sąsiad ważny dla tematu .3–.4. Osobnych szkieł może być naraz 14; kora, móżdżek, pień, prawa strona i części jednej powierzchni liczą się po jednym.
 - **Rozsuwanie**: `rozsun={'skorupa': (64, 0, 0), …}` w `widok` – o ile mm odjeżdża bryła na końcu suwaka; `rozsunNazwy=['złożone', 'rozłożone']`. Gdy okolica ma widoki, suwak pojawia się tylko w tym, który ma `rozsun=1` albo `0`. Rurek suwak nie przesuwa.
 - **Własna siatka** musi być zamknięta i bez śmieci (sprawdza kontrola). Policz ją raz, osobnym skryptem, i zapisz: `zapisz_bryly('siatkowka', {'plamka': (v, t), …})` → `dane/nerwy/bryly/siatkowka.npz` (do ok. 1,5 MB); w okolicy: `B = wczytaj_bryly('siatkowka')`, `O.bryla('plamka żółta', *B['plamka'], mat='jadro', strona='L+P', poziom=2, s_='t. IV, s. …')`. Siatka z otwartego modelu: dodaj `zr='za'` (albo `'bp43'`, `'o3d'`, `'allen'`) – trafi do osobnej paczki z licencją.
@@ -315,6 +328,8 @@ W sprawozdaniu: co zrobione, czego z rejestru brakuje i dlaczego, które przebie
 | Dziura albo guz przy zlaniu korzeni | Ostatnie punkty korzeni i pierwszy punkt pnia muszą leżeć w tym samym miejscu. |
 | Nerw skórny wskoczył na ramię | `na('skora', …)` na tułowiu trafia w wiszącą obok rękę. Podaj punkt bliżej właściwej powierzchni. |
 | „brak rodzica” | Rodzic jest w cudzej, niescalonej okolicy: `--z sasiad`. Nowy plik dopisz w `kolejnosc.txt` po okolicach, z których korzysta. |
+| Struktura wygląda jak plastik albo szkło | Brak `tkanka=True` w `widok`, krycie mniejsze niż `'pelny'` albo barwa nadana przez `barwy=`. |
+| Przekrój jest płaski i kolorowy | Paczka bez zdjęcia: przebuduj okolicę (`zbuduj.py okolica …`), a po zmianach w silniku najpierw `node silnik/zbuduj.mjs`. |
 | Jądra nie widać, choć ma krycie | W tym samym miejscu jest ponad 14 osobnych szkieł, bryła ma `poziom` 3–4 i nie wyszła jeszcze na tym powiększeniu, albo chowa ją `tlo` węzła nici lub widoku (`'*': 'brak'`). |
 | Bryła jest częściowo dziurawa albo ma ciemne plamy | Część trójkątów jest odwrócona albo siatka nie jest zamknięta. Kontrola pokaże, ile krawędzi jest wolnych. |
 | Obraz pełen drutów | Nerwy przechodzące trafiły do tematu. Powinny być w `przechodzace` w scenie – napisz o tym; na szybko ukryjesz je zmianą kadru. |

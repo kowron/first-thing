@@ -28,11 +28,12 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  if(ro==1.||ro==3.){vec2 u=ro==3.?vec2(vW.z*.8+vW.x*.6,vW.y):vW.yx;float w=sin(u.x*3.4+sin(u.y*.35)*.9+sin(u.x*.7)*2.)*.5+sin(u.x*8.1+u.y*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota; 1 – włókna góra–dół i w bok, 3 – przód–tył
  if(ro==5.){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=pow(1.+w*.075,2.2);}                                 // włókna biegną wzdłuż linii równej wartości zapisanej w bryle (np. promieniście)
  float a=smoothstep(.04,.86,vC.x);
- if(ro==6.)return tkanka(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV));                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
+ if(ro==7.&&vC.y<.995){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=1.+w*.055;}
+ if(ro>=6.)return tkanka(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV));                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
-vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==6.){float l=dot(c,vec3(.3,.55,.15));c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
+vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
 const FPEL = `${WSP}
 void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA

@@ -55,6 +55,13 @@ def barwa_tkanki(nazwa, grupa=None, mat=None):
     n = (nazwa or '').lower(); w = TKANKI.get(n) or TKANKI.get(next((k for r, k in RDZENIE if r in n), None)) or next((w for k, w in TKANKI.items() if n.startswith(k) or n.endswith(k)), None)
     return w[1] if w else '#F4E9DA' if mat in ('wlokna', 'pasmo') or any(x in n for x in BIALE) else '#C3A18F'
 
+MATERIALY = {'tkanka', 'mozg', 'rdzen', 'jadro', 'biala', 'wlokna', 'pasmo', 'plyn', 'opona'}                  # bryły o tych materiałach dostają naturalną barwę w okolicy albo widoku z tkanka=True
+def barwa_bryly(nazwa, grupa=None, mat=None, akcent=None):
+    """barwa bryły 3D z tkanki: naturalna z domieszką jej akcentu (jądra 28%, włókna 12%) – dość, żeby dwa sąsiednie szare jądra się nie zlały, a za mało na kolorowankę"""
+    n = barwa_tkanki(nazwa, grupa, mat)
+    if not akcent or grupa in POWIERZCHNIE: return n
+    k = .12 if mat in ('wlokna', 'pasmo', 'biala') else .28; return '#%02X%02X%02X' % tuple(int(round(255*v)) for v in rgb(n)*(1-k)+rgb(akcent)*k)
+
 
 # ——— szumy ———
 def szum(ks, mm, rng):
@@ -99,7 +106,7 @@ def obraz(pl, W, ziarno=7, jakosc=86):
         q = Image.new('1', im.size); [ImageDraw.Draw(q).polygon([tuple(x) for x in (o-lo)/PX*2], fill=1) for o in O[:1]]; z = np.asarray(q).copy()
         for o in O[1:]: q = Image.new('1', im.size); ImageDraw.Draw(q).polygon([tuple(x) for x in (o-lo)/PX*2], fill=1); z ^= np.asarray(q)
         a |= z
-    plaster = nd.binary_closing(np.pad(a, 4), iterations=2)[4:-4, 4:-4].T; plaster = plaster[::2, ::2] & plaster[1::2, 1::2]
+    plaster = nd.binary_closing(np.pad(a, 4), iterations=2)[4:-4, 4:-4].T; plaster = plaster[::2, ::2] & plaster[1::2, 1::2]; dz, ile = nd.label(nd.binary_fill_holes(plaster) & ~plaster); plaster |= (np.bincount(dz.ravel(), minlength=ile+1)*PX*PX < 2.5)[dz] & (dz > 0)                  # drobne luki między etykietami to nie otwory
     # wagi etykiet: miękkie przejścia ok. 0,4 mm, bez schodków wolumenu
     N = [int(k) for k in np.unique(L) if k]; S = .52/PX; suma = np.zeros(ks, 'f4'); kol = np.zeros((*ks, 3), 'f4'); rodz = {}; najw = np.zeros(ks, 'f4'); kto = np.zeros(ks, 'i4')
     for k in N:

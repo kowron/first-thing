@@ -44,6 +44,7 @@ dane/nerwy/punkty.json        punkty orientacyjne na kościach
 dane/nerwy/zrodla.json        podpisy i licencje modeli („Źródła modeli” w atlasie)
 dane/rejestr_*.json, sceny_*.json   rejestry struktur i scen (czytane automatycznie, także nowe)
 narzedzia/                    narzędzia autora, budowanie, pomiar; przyklad_bryly.py – bryła obrotowa i błona kulista
+  mozgowie_tkanka.py          naturalne barwy tkanek i zdjęcia przekrojów
   mozgowie.py                 bryły i przekroje z wolumenu mózgowia; mozgowie_podstawa.py i mozgowie_objetosc.py – jednorazowe przygotowanie danych
 silnik/src/                   silnik;  wyglad.js – wszystko, co da się stroić w obrazie
 silnik/powloka/               powłoka: powloka.js (całość), karta.js, szukaj.js, schematy.js, miernik.js, ui.js, powloka.css, zmienne.css
@@ -69,6 +70,7 @@ spacer/                       spacer po uchu: model ucha, świat do chodzenia, p
 - **Wolumen** (`mozgowie_objetosc.py`): atlas mózgowia z etykietami co 0,5 mm, wpasowany w głowę naszej postaci przekształceniem liniowym i gładką siatką przesunięć. Średnia odległość od brył postaci po dopasowaniu: kora, jądra podstawne i komory 1–2,8 mm, wzgórze 3,6 mm, móżdżek 4,2 mm. Istotę białą wokół jądra soczewkowatego (sześć części torebki wewnętrznej, torebki, blaszki rdzenne, wieniec promienisty) podzieliliśmy sami według opisu.
 - **Podstawa** (`mozgowie_podstawa.py` → `dane/nerwy/mozgowie_podstawa.py`): półkule podzielone na zakręty, istota biała, komory, wzgórze, spoidła, hipokamp; pień, móżdżek i pasmo wzrokowe wzięte z modelu postaci, bo do nich dochodzą nerwy. Okolica z `podstawa=True` dostaje ją gotową, a stare, uproszczone mózgowie na ten czas znika.
 - **Bryły i przekroje okolicy** (`mozgowie.py`): powierzchnie z etykiet, wygładzone i uproszczone; pole przekroju to płaska siatka z tego samego wolumenu, więc zawsze zgadza się z bryłami.
+- **Zdjęcie przekroju** (`mozgowie_tkanka.py`): obraz powierzchni cięcia, 0,1 mm na piksel, ok. 100–150 KB, policzony z tych samych etykiet. Włókna idą po polu potencjału od ciała modzelowatego i torebki wewnętrznej do kory; granice, warstwy kory, bruzdy, naczynia i splot są namalowane w obrazie. W przeglądarce rysuje go `silnik/src/tkanka.js` (`Plaster`): pola wycinają z niego swój kawałek, a barwa akcentu wchodzi tylko na wybrane. Ten sam plik ma materiał `tkanka` dla brył i zawiera całe światło tkanek. Tabela barw: `TKANKI`.
 
 Jedna bryła może mieć kilka nazw (część i całość). Z daleka podpisana jest całość, po zbliżeniu części; dotknięcie wybiera to, co jest podpisane, a drugie dotknięcie – część.
 
@@ -85,6 +87,7 @@ Jedna bryła może mieć kilka nazw (część i całość). Z daleka podpisana j
 | `bryly-<zbiór>` | własne bryły okolic – zawsze i tylko w ich okolicy |
 | `bryly-mozgowie`, `-istota-biala`, `-srodek`, `-pien` | wspólna podstawa: po wejściu w pierwszą okolicę mózgowia, potem jest gotowa dla wszystkich |
 | `bryly-ciecia-<okolica>` | pola przekrojów jednej okolicy |
+| `bryly-zdjecie-<okolica>-<widok>` | zdjęcie jednego przekroju; najpierw to, na które się patrzy, pozostałe w tle. W pamięci karty najwyżej 4 |
 | `kosci-*`, `mozg` | dokładniejsze bryły przy zbliżeniu |
 | `miesnie*`, `narzady` | gdy ktoś włączy tę warstwę albo wybierze nerw, który ma mięśnie |
 | `rejestr` | przy pierwszym szukaniu albo schemacie: nazwy i strony wszystkiego, czego nie ma na postaci |
