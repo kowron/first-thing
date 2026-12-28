@@ -75,8 +75,15 @@ export class Ekran {
     const k = { ...(this.spec.karty || {})[id] }, m = (this.spec.dane?.miesnie || {})[id], W = []; if (!k.porusza && m) k.porusza = m;
     for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...wiersz(k[pole]), gdyBrak: true });     // gdyBrak: powłoka może zostawić swój wiersz, jeśli go ma
     if (k.wiersze) W.push(...k.wiersze);
-    const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 });
+    if (this.spec.rodzina === 'naczynia') { if (k.konce !== false) W.push(...this.wierszeNaczynia(id)); }
+    else { const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); }
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;
+  }
+  /** wiersze karty naczynia z drzewka: tętnica – „Zaopatruje” i „Gałęzie”, żyła albo zatoka – „Uchodzi do” i „Dopływy”; miejsce (otwór, płat) nie ma żadnego */
+  wierszeNaczynia(id) {
+    const q = this.R.naczynia?.[id]; if (!q) return []; const W = [], dodaj = (znak, tytul, lista, a = {}) => { if (lista.length) W.push({ znak, tytul, lista, otwarte: lista.length < 11, ...a }); }, L = X => [...new Set(X)].filter(c => c !== id).map(c => ({ t: this.nazwa(c), id: c }));
+    if (q.zyla) { dodaj('trasa', 'Uchodzi do', L(q.ujscie)); dodaj('galaz', 'Dopływy', L(q.galezie)); } else { dodaj('czesci', 'Zaopatruje', q.zap); dodaj('galaz', 'Gałęzie', L(q.galezie), { gdyBrak: true }); }     // gdyBrak: pełniejszy spis gałęzi z postaci ma pierwszeństwo
+    return W;
   }
   /** użytkownik dotknął struktury */
   wybrano(id) { this.zaznacz(id); const d = this.dodatki(id); if (d.tytul) this.P.karta?.({ id, ...d }); else this.P.wybrano?.(id, d); this.doWybranego(); }

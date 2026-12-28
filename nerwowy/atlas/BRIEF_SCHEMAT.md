@@ -61,7 +61,7 @@ export default drzewko({                              // s/s-nerw-udowy.js
 ```
 
 - `= napis` – własny, krótszy napis · `> dokąd` – co stoi przy końcu gałęzi · `// …` – komentarz.
-- W nawiasie: `^` w górę, `v` w dół, `pien` prosto dalej; znak na końcu: `miesien skora gruczol staw nerw zwoj`; liczba nici: `r3` ruch, `c2` czucie, `s1` smak, `p1` przywspółczulne, `w1` współczulne; `1` nazwa od razu, `2` dopiero po dotknięciu; `miejsce`, `zwoj`, `galaz` – czym struktura jest, gdy rejestr mówi co innego; `~` – za zwojem (nić kreskowana).
+- W nawiasie: `^` w górę, `v` w dół, `pien` prosto dalej; znak na końcu: `miesien skora gruczol staw nerw zwoj`; liczba nici: `r3` ruch, `c2` czucie, `s1` smak, `p1` przywspółczulne, `w1` współczulne; `1` nazwa od razu, `2` dopiero po dotknięciu; `miejsce`, `zwoj`, `galaz` – czym struktura jest, gdy rejestr mówi co innego; `~` – za zwojem (nić kreskowana). W naczyniach nazwa każdej gałęzi stoi od razu (bez `1`, a `2` kontrola odrzuca), a `> dokąd` jest mniejszym pismem pod nazwą.
 - Wiersz „poza pniem” na końcu szkicu: przenieś te struktury w drzewo tam, gdzie należą, albo skasuj.
 - Naczynia: `naczynia({ … })`, wzór `s/s-tetnica-oczna.js`; dla żył `zyly: true` – groty płyną wtedy do pnia. `<` to naczynie, od którego odchodzi pień (w żyłach: do którego uchodzi).
 - Splot autonomiczny bez korzeni (sercowy, trzewny) to też drzewko: `<` nerwy, które do niego dochodzą, pień – splot, gałęzie – dokąd idą.
@@ -166,7 +166,7 @@ export default narzad({                               // s/s-galka-przekroj.js; 
 | komunikat | co zrobić |
 |---|---|
 | brakuje struktur, które muszą tu być | dopisz wiersz albo pole; bez własnego miejsca → `grupy`; z ważnego powodu → `bez` |
-| napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`), daj nazwie `2`; w połączeniach przestaw węzły |
+| napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`), daj nazwie `2` (nie w naczyniach); w połączeniach przestaw węzły |
 | napis nie mieści się w oknie | za dużo wierszy albo węzłów w rzędzie: połącz drobne w jedną nazwę zbiorczą |
 | litery mniejsze niż … px | to samo: schemat jest za duży na telefon |
 | napis inny niż nazwa w rejestrze | sprawdź, czy identyfikator jest właściwy |
