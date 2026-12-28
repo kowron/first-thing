@@ -39,6 +39,13 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Kolejność: najważniejsze najpierw, trzecia fala schematów na końcu (zapas, gdyby budżet się kończył).
 - Po pierwszych kilku schematach zmierzyć, ile naprawdę kosztuje jeden na max i na xhigh, i przeliczyć plan; tempo sprawdzać co ok. 10% limitu.
 
+## Sprawdzanie i postęp (właściciel, 28.12)
+
+- Właściciel ma sprawdzać jak najmniej: wszystko testujemy sami, **oczami studenta** (przejście po atlasie na tablecie i telefonie: czy da się znaleźć, przeczytać, dotknąć, wrócić; czy treść zgadza się z Bochenkiem) i **od strony kodu** (błędy w konsoli, nieudane żądania, waga, liczba trójkątów, pamięć, czas wczytania). Każda partia okolic i schematów dostaje osobną kontrolę (Opus xhigh), nie tylko samokontrolę autora.
+- Pod koniec: **dwóch Opusów do przeglądu kodu i szukania błędów** (niezależnie od siebie), potem poprawki.
+- Jedyne, czego nie da się sprawdzić tutaj: płynność na prawdziwym tablecie (brak karty graficznej) – to jedna krótka próba po stronie właściciela.
+- **W każdej wiadomości do właściciela podać szacunek, ile procent całej roboty jest zrobione.** Liczony wagami kosztu (przy podziale wysiłku jak wyżej): fundamenty 4 · zakresy 6 · scalenie 2 · okolice 3D 19 · schematy 45 · kontrole i poprawki 16 · końcówka (przejścia artystyczne, płynność, przegląd kodu, komplet) 8. Stan 28.12 po wizji i rejestrze pnia: ok. 6%.
+
 ## Etapy
 
 1. **Podstawy** (28.12): WIZJA (wygląd i obsługa, wzorce, warianty do wyboru) · SILNIK + cała postać z głównymi nerwami · rejestry struktur: obwodowy, ośrodkowy, zmysły · skrót dawnych decyzji · rozpoznanie otwartych modeli 3D.
