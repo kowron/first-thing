@@ -12,17 +12,17 @@ export default drzewko({
       otwor-szyjny [miejsce]
       zwoj-gorny-nerwu-jezykowo-gardlowego
       zwoj-dolny-nerwu-jezykowo-gardlowego
-        nerw-bebenkowy
-          splot-bebenkowy [otwarta]
-            nerw-skalisty-mniejszy
-              szczelina-klinowo-skalista
-              zwoj-uszny [zwoj]
-                nerw-uszno-skroniowy > ślinianka przyuszna [~ gruczol p1]
-            galezie-bebenkowe > jama bębenkowa [skora]
-            galaz-trabkowa > trąbka słuchowa [skora]
+      nerw-bebenkowy
+        splot-bebenkowy [otwarta]
+          nerw-skalisty-mniejszy
+            szczelina-klinowo-skalista
+            zwoj-uszny [zwoj]
+              nerw-uszno-skroniowy > ślinianka przyuszna [~ gruczol p1]
+          galezie-bebenkowe > jama bębenkowa [skora]
+          galaz-trabkowa > trąbka słuchowa [skora]
       galaz-zatoki-tetnicy-szyjnej > zatoka i kłębek szyjny
       galezie-gardlowe-nerwu-jezykowo-gardlowego > splot gardłowy
-      galaz-miesnia-rylcowo-gardlowego = g. do m. rylcowo-gardłowego [miesien]
+      galaz-miesnia-rylcowo-gardlowego > m. rylcowo-gardłowy [miesien]
       galezie-migdalkowe > splot migdałkowy
       galezie-jezykowe-nerwu-jezykowo-gardlowego > tylna część języka [pien skora]
   `,
