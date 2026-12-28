@@ -1,0 +1,12 @@
+"""Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych (Bochenek, t. V, s. 161–242)."""
+from _wspolne import *
+from nerwy import *
+O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(cel=(0, -95, 1518), szer=150, wys=130, az=20, el=38))
+M = O.z_modelu
+# ——— V (s. 180–207) ———
+ZT = (21, -87.5, 1517)
+# ——— I, II (s. 166–169) ———
+M('nerwy węchowe', ['Left olfactory nerve'], start=(4, -140, 1535), r=(.7, .3), poziom=3, wlokna='c', s_='166', seg='I')
+O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
+O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
+if __name__ == '__main__': O.zapisz()

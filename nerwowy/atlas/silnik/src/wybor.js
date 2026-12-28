@@ -2,6 +2,7 @@
 import { ogr, SRODEK } from './kamera.js';
 import { os, suma } from './rury.js';
 import { obszarNaSkorze } from './skora.js';
+import { odbijPunkt } from './dane.js';
 
 const KOLEJ = ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12', 'L1', 'L2', 'L3', 'L4', 'L5', 'S1', 'S2', 'S3', 'S4', 'S5', 'Co'];
 /** 'C5–C7, Th1' → zbiór numerów odcinków rdzenia */
@@ -46,12 +47,15 @@ export const Wybor = {
   // ——— wybór ———
   /** klucz struktury (id albo id#numer), albo samo id serii (wszystkie numery), albo null */
   async wybierz(k, o = {}) {
-    if (k && !this.D.st.has(k)) { const S = [...this.D.st.values()].filter(s => s.id === k); if (!S.length) { if (!o.cicho) this.blad(new Error('Nie ma struktury: ' + k)); return false; } if (S.length === 1) k = S[0].klucz; }
-    if (this.na.wybor && !o.cicho && this.na.wybor(k ? this.D.st.get(k) || { id: k, seria: true } : null, { str: o.str, skad: o.skad }) === false) return false;
-    if (!k) { this.wyb = null; this.rola.fill(0); this.wyrC.fill(0); this.przC.fill(0); this.oknoC = 0; this.imp = null; this.obszar(null); this.przelicz(); this.zadanie(); return true; }
-    const S = this.D.st.get(k), L = S ? [S] : [...this.D.st.values()].filter(s => s.id === k); for (const s of L) if (!s.jest && s.pak) await this.wczytaj(s.pak); let str = o.str; if (str !== 'L' && str !== 'P') str = this.wyb && this.wyb.str !== 'S' ? this.wyb.str : this.K.F[1] < 0 ? (this.K.cel[0] < -20 ? 'P' : 'L') : this.K.cel[0] < -20 ? 'P' : 'L';
-    if (L.every(s => !s.nry[str].length && !s.nry.S.length)) str = L.some(s => s.nry.L.length) ? 'L' : L.some(s => s.nry.P.length) ? 'P' : 'S'; this.wyb = { klucz: k, str, L }; this.pokazWybor(); if (!o.cicho) this.impulsPusc(); if (o.lot !== false) this.kadruj(o); this.przelicz(); this.zadanie(); return true;
+    if (k && !this.D.st.has(k) && k.includes('.')) { const [i, c] = [k.slice(0, k.indexOf('.')), k.slice(k.indexOf('.') + 1).toLowerCase()], S = [...this.D.st.values()].find(s => s.id === i && (String(s.cz) === c || String(s.ozn || '').toLowerCase().replace('–', '-') === c)); if (S) k = S.klucz; }
+    const G = k && this.D.grupy.get(k); if (k && !G && !this.D.st.has(k)) { const S = [...this.D.st.values()].filter(s => s.id === k); if (!S.length) { if (!o.cicho) this.blad(new Error('Nie ma struktury: ' + k)); return false; } if (S.length === 1) k = S[0].klucz; }
+    if (this.na.wybor && !o.cicho && this.na.wybor(k ? G || this.D.st.get(k) || this.seria(k) : null, { str: o.str, skad: o.skad }) === false) return false;
+    if (!k) { this.wyb = null; this.rola.fill(0); this.wyrC.fill(0); this.przygas(); this.oknoC = 0; this.imp = null; this.obszar(null); this.przelicz(); this.zadanie(); return true; }
+    const S = this.D.st.get(k), L = G ? G.czl.map(x => this.D.st.get(x)).filter(Boolean) : S ? [S] : [...this.D.st.values()].filter(s => s.id === k); await Promise.all([...new Set(L.filter(s => !s.jest && s.pak).map(s => s.pak))].map(p => this.wczytaj(p))); let str = o.str; if (str !== 'L' && str !== 'P') str = this.wyb && this.wyb.str !== 'S' ? this.wyb.str : this.K.F[1] < 0 ? (this.K.cel[0] < -20 ? 'P' : 'L') : this.K.cel[0] < -20 ? 'P' : 'L';
+    if (L.every(s => !s.nry[str].length && !s.nry.S.length && !s.p)) str = L.some(s => s.nry.L.length) ? 'L' : L.some(s => s.nry.P.length) ? 'P' : 'S'; this.wyb = { klucz: k, str, L, grupa: G || null }; if (this.sk && !L.some(s => this.sk.has(s.klucz))) this.ustOkolice(null); this.pokazWybor(); if (!o.cicho) this.impulsPusc(); if (o.lot !== false) this.kadruj(o); this.przelicz(); this.zadanie(); return true;
   },
+  /** wszystkie numery jednej serii (np. nerwy międzyżebrowe I–XI) jako jedna pozycja */
+  seria(k) { const S = [...this.D.st.values()].filter(s => s.id === k), a = S[0]; return a ? { id: k, klucz: k, pl: a.pl, la: a.la, skr: a.pl, okolica: a.okolica, poziom: a.poziom, seria: true, czl: S.map(s => s.klucz) } : { id: k, seria: true }; },
   /** role odcinków: 1 wybrany, 2 droga od korzeni, 3 dalsze gałęzie; reszta przygasa */
   pokazWybor() {
     const y = this.wyb, E = this.D.E, R = this.rola; R.fill(0); const s = this.sN, wpad = this.D.wpad || [], gal = this.D.gal || []; let b = null; const wlasne = []; for (const S of y.L) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) wlasne.push(n); const seg = odcinki(y.L[0].seg);
@@ -60,10 +64,11 @@ export const Wybor = {
     const wDol = (n, gl) => { if (gl > 40) return; for (const q of gal[n] || []) if (!R[q]) { ust(q, 3, 0, E[q].dl); wDol(q, gl + 1); } };
     for (const n of wlasne) { R[n] = 1; this.odM[n] = 0; this.doM[n] = E[n].dl; b = b ? suma(b, E[n].b) : E[n].b.slice(); } for (const n of wlasne) { const e = E[n]; if (e.odN >= 0 && E[e.odN]) wGore(e.odN, E[e.odN].dl * e.odU, 0); for (const q of wpad[n] || []) if (wspolne(seg, odcinki(E[q].S.seg)) && E[q].doU < .6) wGore(q, E[q].dl, 0); } for (const n of wlasne) wDol(n, 0);
     const dol = y.L.some(S => /splot|pien|peczek|czesc|korzen/.test(S.rodzaj)); y.b = b; this.oknoC = this.W.okno.wlaczone && b ? 1 : 0;
-    for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r === 1 ? 1 : r === 2 ? .72 : r === 3 ? (dol ? .3 : .6) : 0; this.przC[n] = r ? 0 : 1; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, r === 1 ? this.W.grubosc.wybrany : 1); s.ust(n, 7, r ? e.D0 : -1); }
+    for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r === 1 ? 1 : r === 2 ? .72 : r === 3 ? (dol ? .3 : .6) : 0; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, r === 1 ? this.W.grubosc.wybrany : 1); s.ust(n, 7, r ? e.D0 : -1); } this.przygas();
     // unerwiane mięśnie: własne i wszystkich gałęzi
     const mi = new Set(), poz = new Set(), strony = y.str === 'S' ? ['L', 'P', 'S'] : [y.str, 'S']; const zb = S => { for (const m of S.miesnie || []) for (const q of strony) mi.add(m + '|' + q); }; y.L.forEach(zb); for (let n = 0; n < R.length; n++) if (R[n] === 3 && E[n]) zb(E[n].S);
     y.miesnie = mi; for (const m of mi) for (const p of (this.gdzieBryla && this.gdzieBryla.get(m.split('|')[0])) || []) if (!(this.D.spis.paczki[p].lod > 0)) poz.add(p); y.pakMiesni = poz; y.bryly = new Set(y.L.flatMap(S => (S.bryly || []).flatMap(b => strony.map(q => b + '|' + q)))); for (const S of y.L) for (const b of S.bryly || []) for (const q of strony) { const B = this.bl.get(b + '|' + q); if (B) y.b = y.b ? suma(y.b, B.b) : B.b.slice(); }
+    for (const S of y.L) if (S.p) { const q = this.punktMiejsca(S, y.str); y.b = y.b ? suma(y.b, [...q, S.prom || 6]) : [...q, S.prom || 6]; }
     this.obszar(y); this.tloCele(); this.dociagnij();
   },
   /** obszar unerwienia skóry malowany na powierzchni ciała */
@@ -83,5 +88,6 @@ export const Wybor = {
     if (zModelu) { const o2 = K.rzut(...cel, []), [sx, sy] = K.srodekEkranu(), wid = Math.abs(o2[0] - sx) < fw * .28 && Math.abs(o2[1] - sy) < fh * .3; if (wid && K.skala >= pas * .72) return; K.lec({ cel: K.skala > pas * 1.15 ? [0, 1, 2].map(i => K.cel[i] + ((o.p ? o.p[i] : cel[i]) - K.cel[i]) * .6) : cel, skala: Math.max(K.skala, Math.min(pas, K.skala * 1.9)) }, 620); return; }
     K.lec({ az, el, cel, skala: Math.max(K.calosc(), Math.min(pas, K.calosc() * 9)) });
   },
-  punktyWyboru() { const y = this.wyb, W = []; for (const S of y.L) { for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) { const o = os(this.D.E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) W.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); } for (const b of S.bryly || []) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + v * B.b[3] * .7)); } } return W; },
+  punktMiejsca(S, str) { return str === 'P' && S.strona !== 'S' ? odbijPunkt(S.p) : S.p; },
+  punktyWyboru() { const y = this.wyb, W = []; for (const S of y.L) { if (S.p) { const q = this.punktMiejsca(S, y.str), r = (S.prom || 6) * 5; for (const d of [[r, 0, 0], [-r, 0, 0], [0, 0, r], [0, 0, -r]]) W.push(d.map((v, i) => q[i] + v)); } for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) { const o = os(this.D.E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) W.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); } for (const b of S.bryly || []) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + v * B.b[3] * .7)); } } return W; },
 };

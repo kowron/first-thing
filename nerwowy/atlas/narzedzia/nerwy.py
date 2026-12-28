@@ -155,7 +155,9 @@ class Struktura(dict): pass
 
 
 class Okolica:
-    def __init__(s, plik, nazwa): s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None
+    def __init__(s, plik, nazwa, widok=None, scena=None, tlo=None):
+        """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry)) · tlo – tło po wejściu, tylko to, co inne niż zwykle, np. dict(kosc='duch', miesien='brak'); wartości: 'pelny', 'duch', 'brak'"""
+        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
     # rodzice: najpierw w tej okolicy, potem w gotowych plikach pozostałych
     def _znajdz(s, id, cz=None):
         L = [q for q in s.S if q['id'] == id and (cz is None or q.get('cz') == cz)]
@@ -253,7 +255,7 @@ class Okolica:
         q['krzywe'].append(c)
     def zapisz(s, druk=True):
         GOTOWE.mkdir(parents=True, exist_ok=True); f = GOTOWE/f'{s.plik}.json'
-        f.write_text('{"okolica":%s,"nazwa":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.plik), json.dumps(s.nazwa, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
+        f.write_text('{"okolica":%s,"nazwa":%s,"widok":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
         if druk:
             print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f.relative_to(ATLAS)}")
             for u in s.uw: print('  UWAGA', u)

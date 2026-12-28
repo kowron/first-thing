@@ -56,20 +56,22 @@ export const WYGLAD = {
   grubosc: { mnoznik: 1, minPx: { telefon: 1.15, tablet: 1.25, komputer: 1.2 }, wybrany: 1.25 },
 
   // kiedy pojawia się struktura o danym poziomie: krotność przybliżenia (1 = cała postać), od której zaczyna wyrastać, i ile razy dalej jest w pełni
-  odkrywanie: { progi: { 1: 0, 2: 1.35, 3: 2.3, 4: 4 }, dorasta: 1.38, odSrodka: .8, telefon: 1.12, tablet: 1.08, gasGalezie: 1 },
+  // (poziomy pochodzą z rejestru struktur); wOkolicy – to samo po wejściu w okolicę, licząc od jej kadru: 0 = od razu
+  odkrywanie: { progi: { 1: 0, 2: 1.5, 3: 2.5, 4: 4.2 }, wOkolicy: { 1: 0, 2: 0, 3: 1.28, 4: 2.1 }, dorasta: 1.38, odSrodka: .9, telefon: 1.12, tablet: 1.08 },
 
   // ile nazw naraz (cała postać → po przybliżeniu) i jak się zachowują
   napisy: {
-    ile: { telefon: [4, 6], tablet: [6, 9], komputer: [10, 14] },
+    ile: { telefon: [5, 7], tablet: [8, 10], komputer: [11, 15] },
     uklad: 'boki',                                                                                               // 'boki' – dwie kolumny z odnośnikami; 'przy' – nazwa obok nerwu
     odstep: { telefon: 8, tablet: 26, komputer: 34 },                                                            // odstęp kolumny od tego, co oglądane (px)
+    kolumny: { telefon: 0, tablet: .19, komputer: .2 },                                                          // po przybliżeniu: kolumny nazw nie bliżej środka niż ta część szerokości od brzegu (0 = tuż przy nerwach)
     rozmiar: { telefon: 12, tablet: 14.5, komputer: 14 }, szerokosc: { telefon: 108, tablet: 190, komputer: 210 },
     wRuchu: 'zostaja',                                                                                           // podczas obracania: 'zostaja' | 'bledna' | 'znikaja'
     linia: 1, kropka: 2.4, przejscie: 220,                                                                       // px, px, ms
   },
 
   // tło na start: co widać i jak (pełny / duch / brak)
-  warstwy: { kosc: 'pelny', czaszka: 'duch', kregoslup: 'pelny', miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 'duch' },
+  warstwy: { kosc: 'pelny', czaszka: 'duch', kregoslup: 'duch', klatka: 'duch', miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 'duch' },
   poWyborze: { kosc: 'pelny', skora: 'duch', miesienie: 'wyroznione' },                                            // co się dzieje z tłem po wybraniu nerwu
 
   // „okno”: to, co zasłania wybrany nerw, zamienia się wokół niego w szkło (wygląd szkła: duch)

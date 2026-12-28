@@ -16,6 +16,7 @@ export class Paczki {
 }
 /** odbicie na prawą stronę: tułów, szyja i głowa modelu mają płaszczyznę pośrodkową x = −0,65 mm, kończyny i miednica x = 0 (tak samo w narzedzia/zbuduj.py) */
 const g = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+export const odbijPunkt = p => [odbicieX(p[0], p[2]), p[1], p[2]];
 export const odbicieX = (x, z) => -x - 1.3 * (1 - g(105, 150, Math.abs(x))) * g(950, 1010, z);
 const blad = (n, co) => Object.assign(new Error(`Paczka „${n}”: ${co}.`), { kod: 'dane' });
 

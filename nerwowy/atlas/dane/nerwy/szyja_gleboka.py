@@ -1,0 +1,21 @@
+"""Szyja – nerwy IX, X i XII, krtań, gardło (t. V, s. 221–242, 266–273)."""
+from _wspolne import *
+from nerwy import *
+O = Okolica('szyja_gleboka', 'Szyja – nerwy IX, X i XII, krtań, gardło', widok=dict(cel=(12, -94, 1420), szer=165, wys=195, az=32, el=3))
+M = O.z_modelu
+# ——— IX–XII (s. 221–242); n. błędny i dodatkowy schodzą do szyi – w pliku szyja.py ———
+M('nerw językowo-gardłowy', ['Left glossopharyngeal nerve'], start=(11, -72, 1501), koniec=(12, -126, 1453), r=(1.05, .6), poziom=2, wlokna='rcps', s_='221–226', seg='IX', skr='n. językowo-gardłowy (IX)', miesnie=['rylcowo-gardlowy'])
+M('nerw podjęzykowy', ['Trunk of left hypoglossal nerve'], start=(7, -74, 1492), r=(1.25, .6), poziom=2, wlokna='r', s_='239–242', seg='XII', skr='n. podjęzykowy (XII)', miesnie=['jezyk', 'gnykowo-jezykowy', 'brodkowo-jezykowy'])
+# ——— n. błędny (s. 227–237): w szyi z tyłu między ż. szyjną wewnętrzną a t. szyjną wewnętrzną i wspólną; po lewej przed łukiem aorty, po prawej przed t. podobojczykową; za korzeniem płuca na przełyk ———
+sz = [(11.5, -69, 1497.5), (17.5, -74, 1500), (24.5, -79.5, 1499), (27, -87, 1489), (25.2, -90, 1480), (22.8, -89.4, 1462), (24.6, -89.8, 1446), (25.6, -92.6, 1429), (24.2, -94.4, 1412), (24.2, -98, 1395), (24.6, -100.4, 1378)]
+q = O.nerw('nerw błędny', [*sz, (24, -102, 1362), (23.4, -100.8, 1345), (24.5, -100.5, 1325), (31.8, -98.5, 1307), (33.6, -92.5, 1296), (31.5, -83.5, 1286), (30.5, -75.5, 1276), (24.5, -70.8, 1269.5), (15, -71.8, 1261.5), (10.6, -75, 1251), (10, -78.2, 1236)], r=(1.75, 1.35), poziom=1, seg='X', s_='227–237', wlokna='rcps', widok=[20, 2], skr='n. błędny (X)', omin=False)
+O.prawa(q, [*[odbicie(np.array(p, float)) for p in sz], (-25.6, -103.6, 1363), (-25.8, -104, 1350), (-20.5, -99.5, 1335), (-14.6, -93.2, 1320), (-13.4, -87.8, 1306), (-14.4, -81.5, 1296), (-13.6, -74.4, 1286), (-11, -70.5, 1276), (-8.4, -66.6, 1265), (-4.5, -64.8, 1253), (-2, -65.4, 1240)], omin=False)
+O.nerw('nerw krtaniowy górny', [(19, -94, 1467), (16.8, -101, 1453), (16.4, -106.5, 1437), (15.2, -110.4, 1425.5), (11, -110, 1417)], od=('nerw błędny', .175), r=(.95, .5), poziom=3, seg='X', s_='230–233', wlokna='rc', miesnie=['pierscienno-tarczowy'], widok=[55, 0], omin=False)
+O.nerw('gałąź zewnętrzna nerwu krtaniowego górnego', [(17.2, -105, 1428), (15.6, -107, 1412), (13, -110.5, 1399)], od=('nerw krtaniowy górny', .5), r=(.6, .4), poziom=4, seg='X', s_='232–233', wlokna='r', miesnie=['pierscienno-tarczowy', 'zwieracz-dolny-gardla'], omin=False)
+q = O.nerw('nerw krtaniowy wsteczny', [(31.4, -96.5, 1298), (28, -93, 1291.8), (20, -90, 1291.2), (14.8, -87, 1297), (12.6, -85.8, 1309), (11.9, -88, 1330), (11.8, -91.5, 1350), (12, -95.4, 1372), (12.4, -99, 1388), (12.6, -101.6, 1397)], od=('nerw błędny', .5), r=(1.05, .65), poziom=2, seg='X', s_='234', wlokna='rcp', miesnie=['chrzastki-nalewkowate'], widok=[40, 0], omin=False)
+O.prawa(q, [(-25.4, -101.5, 1346), (-23, -97.5, 1341.6), (-18.4, -93.6, 1344), (-14.4, -92, 1353), (-13.4, -93.6, 1364), (-13.6, -96.6, 1377), (-13.8, -100, 1390), (-13.8, -101.6, 1397)], od=('nerw błędny', None), omin=False)
+K, PN, NM, PW = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe', 'pień współczulny'
+U = lambda z: O.u(PW, z=z)
+O.nerw('nerw szyjno-tętniczy wewnętrzny', [(25.2, -93.4, 1495), (24.6, -89, 1504), (19.5, -91.5, 1510), (14, -99, 1517)], od=(PW, 0.), r=(1., .55), poziom=2, wlokna='w', s_='270', w_kosci=[(.3, 1)], omin=False, widok=[70, 5])
+O.nerw('pętla podobojczykowa', [(24, -94.5, 1367), (28.5, -95.3, 1354), (30, -90.5, 1345.5), (27, -84, 1347.5)], od=(PW, U(1383)), do=(PW, U(1356)), r=.65, poziom=3, wlokna='w', s_='267', omin=False)
+if __name__ == '__main__': O.zapisz()

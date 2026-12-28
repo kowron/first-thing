@@ -201,6 +201,7 @@ export class Kamera {
     }
     this.licz(); return r;
   }
+  leci() { return !!this.lot; }
   wRuchu() { return !!this.lot || !!this.mag || this.lnC != null || (this.pal.size && this.ruszone) || Math.abs(this.v.az) + Math.abs(this.v.el) + Math.abs(this.v.x) + Math.abs(this.v.y) > .004; }
   rozmiar(W, H) { const m = this.m, pierw = this.W <= 1; this.W = Math.max(1, W); this.H = Math.max(1, H); if (pierw || !isFinite(m) || m <= 0) { this.lnS = Math.log(this.calosc()); this.cel = SRODEK.slice(); } else this.lnS = Math.log(m * this.calosc()); this.licz(); }
   /** m = marginesy zajęte przez panele; stoj: obraz zostaje na miejscu (karta wysuwa się po wyborze); baz = marginesy bez karty – od nich liczy się powiększenie */

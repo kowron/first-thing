@@ -9,9 +9,23 @@ export const Odkrywanie = {
     // próg w logarytmie przybliżenia; dalej od środka kadru – później, ale rodzic nigdy nie później niż jego gałąź
     if (!this.D.kolej || this.D.zmiana) { this.D.kolej = E.filter(Boolean).map(e => e.nr).sort((a, b) => E[b].D0 - E[a].D0); this.D.zmiana = false; }
     for (const n of this.D.kolej) { const e = E[n], m0 = O.progi[e.poziom] || 0; let w = m0 ? Math.log(m0 * urz) + ogr((Math.max(0, Math.hypot(e.b[0] - c[0], e.b[1] - c[1], e.b[2] - c[2]) - e.b[3] * .5) * sk - .7) * O.odSrodka, 0, .9) : -9; if (w < prog[n]) prog[n] = w; w = prog[n]; if (e.odN >= 0 && w < prog[e.odN]) prog[e.odN] = w; const wp = this.D.wpad[n]; if (wp) for (const q of wp) if (E[q].poziom <= e.poziom + 1 && w < prog[q]) prog[q] = w; }
-    const dr = Math.log(O.dorasta); for (const e of E) if (e) { const n = e.nr; let g = this.tryb !== 'uklad' && e.S.tryb !== this.tryb ? 0 : prog[n] < -5 ? 1 : sm(prog[n], prog[n] + dr, lm); if (this.wyb) { const r = this.rola[n]; if (r) g = 1; else if (e.poziom > 2 && !this.wyb.szeroko) g = Math.min(g, prog[n] < lm - .7 ? 1 : 0); } if (this.tylkoPnie && e.poziom > this.tylkoPnie) g = 0; this.wzC[n] = g; if (odRazu && this.wejF == null) { this.wz[n] = g; this.sN.ust(n, 0, g); } }
+    const dr = Math.log(O.dorasta), ok = this.okolicaTeraz(); this.odjazd(ok); const zb = this.sk, lo = zb ? lm - Math.log(this.okM) : 0, po = O.wOkolicy;
+    for (const e of E) if (e) { const n = e.nr; let g = this.tryb !== 'uklad' && e.S.tryb !== this.tryb ? 0 : prog[n] < -5 ? 1 : sm(prog[n], prog[n] + dr, lm);
+      // okolica: jej własne struktury od razu, drobniejsze przy dalszym zbliżaniu; z reszty ciała zostają tylko główne pnie, przygaszone
+      if (zb) { const p0 = po[e.poziom] || 0; g = zb.has(e.S.klucz) ? (p0 <= 0 ? 1 : sm(Math.log(p0), Math.log(p0) + dr, lo)) : e.poziom === 1 ? 1 : 0; } if (this.wyb) { const r = this.rola[n]; if (r) g = 1; else if (e.poziom > 2 && !this.wyb.szeroko) g = Math.min(g, prog[n] < lm - .7 ? 1 : 0); } if (this.tylkoPnie && e.poziom > this.tylkoPnie) g = 0; this.wzC[n] = g; if (odRazu && this.wejF == null) { this.wz[n] = g; this.sN.ust(n, 0, g); } }
     this.lodWys = this.lodWys ? K.m > 1.9 : K.m > 2.2; this.tloCele(odRazu); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna();
   },
+  okolicaTeraz() { return this.okol && this.D.spis && this.D.spis.okolice[this.okol]; },
+  /** kto odjedzie od okolicy (oddali albo przesunie kadr daleko w bok), wraca do całej postaci bez pytania */
+  odjazd(q) { if (!q || !this.sk || this.K.leci()) return; const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); if (K.m < this.okM * .5 || d > r * .8 + 40) this.ustOkolice(null); },
+  ustOkolice(id) {
+    const q = id && this.D.spis && (this.D.spis.okolice || {})[id], n = q ? id : null; if (n === this.okol) return; this.okol = n; const kl = this.D.spis ? this.D.spis.st : []; this.sk = q && q.st && n !== 'o-cala-postac' ? new Set(q.st.map(i => (kl[i].cz != null ? kl[i].id + '#' + kl[i].cz : kl[i].id))) : null;
+    this.podp = null; if (q) { const [w, h] = this.K.wolne(); this.okM = Math.max(1, Math.min(w / q.szer, h / (q.wys || q.szer)) / this.K.calosc()); } const t = q && q.tlo; if (this.tloPrzed && !t) { Object.assign(this.warstwy, this.tloPrzed); this.tloPrzed = null; } if (t) { if (!this.tloPrzed) this.tloPrzed = { ...this.warstwy }; else Object.assign(this.warstwy, this.tloPrzed); Object.assign(this.warstwy, t); } if (t || this.tloPrzed === null) this.na.warstwy && this.na.warstwy({ ...this.warstwy }); this.przygas(); this.napisy.trzeba = true; this.na.okolica && this.na.okolica(n, q || null);
+  },
+  /** okolica najbliższa temu, na co patrzy kamera (do podpowiedzi w panelu) */
+  okolicaPod() { const K = this.K, W = this.D.spis && this.D.spis.okolice; if (!W || K.m < 1.4) return null; const [w, h] = K.wolne(), sz = w / K.skala, wy = h / K.skala; let nb = null, nw = 1e9; for (const [id, q] of Object.entries(W)) { if (id === 'o-cala-postac' || !(q.st || []).length) continue; const dx = Math.min(Math.abs(q.cel[0] - K.cel[0]), Math.abs(-q.cel[0] - K.cel[0])), d = Math.hypot(dx, q.cel[1] - K.cel[1], q.cel[2] - K.cel[2]) / Math.max(sz, wy), r = Math.abs(Math.log(Math.max(q.szer / sz, (q.wys || q.szer) / wy))), v = d * 1.6 + r; if (v < nw) { nw = v; nb = id; } } return nw < 1.1 ? nb : null; },
+  /** co ma być przygaszone: przy wyborze – wszystko poza drogą wybranego nerwu, w okolicy – to, co do niej nie należy */
+  przygas() { const R = this.rola, w = !!this.wyb, sk = this.sk; for (const e of this.D.E) if (e) this.przC[e.nr] = w ? (R[e.nr] ? 0 : 1) : sk && !sk.has(e.S.klucz) ? 1 : 0; },
   odjechal() { const a = this.celS, c = this.K.cel; return !a || Math.hypot(a[0] - c[0], a[1] - c[1], a[2] - c[2]) * this.K.skala > 26; },
   /** krycie brył: warstwa + wyjątki po wyborze (unerwiane mięśnie, struktura-bryła) */
   tloCele(odRazu) {
@@ -28,7 +42,7 @@ export const Odkrywanie = {
     for (const [n, p] of Object.entries(sp.paczki)) {
       if (this.gotowe.has(n) || this.wToku.has(n)) continue; if (p.tryb && p.tryb !== this.tryb) continue; const wid = !p.b || K.wKadrze(p.b), blisko = !p.b || Math.hypot(p.b[0] * (p.lustro && K.cel[0] < 0 ? -1 : 1) - K.cel[0], p.b[1] - K.cel[1], p.b[2] - K.cel[2]) < p.b[3] + 160 / Math.max(.4, m / 3);
       if (p.typ === 'nerwy') { if (m > (p.od || 1.5) && wid && blisko) chce.push([n, 1]); continue; }
-      const war = (p.war || []).some(w => (this.warstwy[w] && this.warstwy[w] !== 'brak') || (w === 'kosc' && (this.warstwy.czaszka !== 'brak' || this.warstwy.kregoslup !== 'brak'))) || (this.wyb && this.wyb.pakMiesni && this.wyb.pakMiesni.has(n)); if (war && (!p.lod || (m > 1.75 && wid && blisko))) chce.push([n, p.lod ? 2 : 0]);
+      const war = (p.war || []).some(w => (this.warstwy[w] && this.warstwy[w] !== 'brak') || (w === 'kosc' && ['czaszka', 'kregoslup', 'klatka'].some(x => this.warstwy[x] !== 'brak'))) || (this.wyb && this.wyb.pakMiesni && this.wyb.pakMiesni.has(n)); if (war && (!p.lod || (m > 1.75 && wid && blisko))) chce.push([n, p.lod ? 2 : 0]);
     }
     chce.sort((a, b) => a[1] - b[1]); for (const [n] of chce.slice(0, 2)) this.wczytaj(n).then(() => this.dociagnij(), () => {});
   },

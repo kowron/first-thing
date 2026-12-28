@@ -1,7 +1,7 @@
 """Nerwy rdzeniowe: 31 par – korzenie, zwoje, pnie i gałęzie grzbietowe (Bochenek, t. V, s. 10–23). Gałęzie brzuszne należą do okolic (sploty, nn. międzyżebrowe)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('rdzeniowe', 'Nerwy rdzeniowe')
+O = Okolica('rdzeniowe', 'Nerwy rdzeniowe', scena='o-tulow')
 v, _ = siatka('rdzen-kregowy'); _z = np.arange(1034, 1472, 8.); _y = np.array([v[np.abs(v[:, 2]-z) < 5, 1].mean() for z in _z]); _x = np.array([np.ptp(v[np.abs(v[:, 2]-z) < 5, 0])/2 for z in _z])
 yr = lambda z: float(np.interp(z, _z, _y)); xr = lambda z: float(np.interp(z, _z, _x))
 KANAL = ([820, 830, 844, 856, 868, 880, 892, 905, 915, 930, 975, 1010, 1036], [-2, -3, -3, -5, -11, -21, -31, -40, -46, -54, -69, -73, yr(1036)])     # środek kanału kręgowego i krzyżowego poniżej rdzenia

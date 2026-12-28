@@ -1,0 +1,23 @@
+# kolejność budowania okolic (najpierw rodzice, potem gałęzie); nowe pliki dopisuj na końcu, każdy w osobnym wierszu
+rdzeniowe
+uklad_autonomiczny
+splot_ramienny
+podstawa_czaszki
+twarz_gleboka
+oczodol
+nos_i_podniebienie
+twarz
+kosc_skroniowa
+szyja_gleboka
+szyja_splot_szyjny
+tulow
+splot_ledzwiowo_krzyzowy
+galezie_laczace
+klatka_piersiowa
+jama_brzuszna
+udo
+miednica_i_krocze
+podudzie
+stopa
+ramie_i_przedramie
+reka

@@ -1,0 +1,16 @@
+"""Szczęka, żuchwa i język – okolice głębokie twarzy (t. V, s. 180–207)."""
+from _wspolne import *
+from nerwy import *
+O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(cel=(26, -118, 1488), szer=150, wys=135, az=72, el=4))
+M = O.z_modelu
+# ——— V (s. 180–207) ———
+ZT = (21, -87.5, 1517)
+M('nerw szczękowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.45, 1.25), poziom=2, wlokna='c', s_='190–196', seg='V', skr='n. szczękowy (V2)', obetnij=(7, 44))
+M('nerw jarzmowy', ['Left zygomatic nerve'], start=(15, -131, 1516), od=('nerw szczękowy', .8), r=(.8, .45), poziom=3, wlokna='c', s_='190–191', seg='V')
+M('nerw żuchwowy', ['Left mandibular nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.6, 1.3), poziom=2, wlokna='rc', s_='198–207', seg='V', skr='n. żuchwowy (V3)', obetnij=(7, 22), miesnie=['zwacz', 'skroniowy', 'skrzydlowy-boczny', 'skrzydlowy-przysrodkowy', 'zuchwowo-gnykowy', 'dwubrzuscowy', 'naprezacz-podniebienia'])
+M('nerw zębodołowy dolny', ['Trunk of left inferior alveolar nerve'], start=(38, -113, 1481), od=('nerw żuchwowy', 1.), r=(1.05, .7), poziom=2, wlokna='rc', s_='203–204', seg='V')
+M('nerw językowy', ['Trunk of left lingual nerve'], start=(37, -114, 1478), od=('nerw żuchwowy', 1.), r=(1.05, .6), poziom=2, wlokna='cs', s_='200–202', seg='V')
+M('nerw policzkowy', ['Left buccal nerve'], start=(35, -108, 1496), od=('nerw żuchwowy', .6), r=(.75, .4), poziom=3, wlokna='c', s_='199–200', seg='V')
+M('nerw żwaczowy', ['Left masseteric nerve'], start=(37, -110, 1493), od=('nerw żuchwowy', .65), r=(.7, .4), poziom=4, wlokna='r', s_='199', seg='V', miesnie=['zwacz'])
+M('nerw żuchwowo-gnykowy', ['Trunk of left mylohyoid nerve'], start=(37, -111, 1473), od=('nerw zębodołowy dolny', .15), r=(.6, .4), poziom=4, wlokna='r', s_='204', seg='V', miesnie=['zuchwowo-gnykowy', 'dwubrzuscowy'], galezie=False)
+if __name__ == '__main__': O.zapisz()

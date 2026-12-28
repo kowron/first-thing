@@ -49,11 +49,11 @@ class C:                                                                   # odc
 
 def zloz(druk=True):
     """wszystkie okolice → odcinki z ustalonymi połączeniami"""
-    S, L, uw = [], [], []; ix = {}
+    S, L, uw = [], [], []; ix = {}; RJ = rejestr()
     for f in sorted(GOTOWE.glob('*.json')):
         d = json.loads(f.read_text())
         for q in d['struktury']:
-            q['okolica'] = d['okolica']; k = q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
+            wr = RJ.get(q['id'], {}); q['plik'] = f.stem; q['okolica'] = q.get('okolica') or (d['okolica'] if q['id'] == 'galaz-brzuszna-nerwu-rdzeniowego' else wr.get('okolica') or d['okolica']); q['poziom'] = wr.get('poziom', q['poziom']) if not q.get('poziom_wlasny') else q['poziom']; k = q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
             if k in ix: uw.append(f'{k}: ta sama struktura w dwóch okolicach ({S[ix[k]]["okolica"]}, {q["okolica"]})'); continue
             ix[k] = len(S); q['k'] = k; q['odc'] = []; S.append(q)
     kl = lambda z: z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '')
@@ -100,6 +100,16 @@ def zloz(druk=True):
         if o.do and o.kon == 0:
             p = cel(o.do[0], o)
             if p is not None: o.kon, o.doC, o.doS = 2, p, o.do[0][2]*p.L0
+    # poziom odcinka: droga głównego nerwu do kanału kręgowego (pnie, pęczki, gałęzie brzuszne) jest widoczna razem z nim, choć sama ma poziom głębszy
+    wpad = {}
+    for o in L:
+        if o.doC is not None: wpad.setdefault(id(o.doC), []).append(o)
+    def wyzej(o, p, gl=0):
+        for q in ([o.odC] if o.odC is not None else [])+wpad.get(id(o), []):
+            s = S[q.si]
+            if gl < 12 and q.poziom > p and s['rodzaj'] not in ('zwoj', 'korzen') and s['id'] != 'pien-nerwu-rdzeniowego': q.poziom = p; wyzej(q, p, gl+1)
+    for o in list(L):
+        if o.poziom == 1: wyzej(o, 1)
     # 3. numery i ułamki po zmianach długości
     nr = 0
     for o in L: o.nr = nr; nr += 2 if o.str == 'LP' else 1; o.L = dlugosci(o.P)[-1]
@@ -113,6 +123,26 @@ def zloz(druk=True):
 # źródła modeli: każda paczka zawiera dane z jednego źródła i niesie jego podpis i licencję
 ZRODLA = {'wlasne': dict(n='opracowanie własne według Bochenka na bryłach BodyParts3D', lic=None)}
 def zrodla(): f = DANE/'zrodla.json'; return {**ZRODLA, **(json.loads(f.read_text()) if f.exists() else {})}
+
+
+# okolice z rejestru zebrane w paczki pobierane razem (mało plików, mało czekania); nieznana okolica dostaje paczkę o swojej nazwie
+ZBIOR = {'o-podstawa-czaszki': 'glowa', 'o-oczodol': 'glowa', 'o-twarz': 'glowa', 'o-twarz-gleboka': 'glowa', 'o-nos-i-podniebienie': 'glowa', 'o-kosc-skroniowa': 'glowa', 'o-szyja-splot-szyjny': 'szyja', 'o-szyja-gleboka': 'szyja', 'o-splot-ramienny': 'kg', 'o-ramie-i-przedramie': 'kg', 'o-reka': 'kg',
+         'o-splot-ledzwiowo-krzyzowy': 'kd', 'o-udo': 'kd', 'o-podudzie': 'kd', 'o-stopa': 'kd', 'o-miednica-i-krocze': 'tulow', 'o-tulow': 'tulow', 'o-klatka-piersiowa': 'tulow', 'o-jama-brzuszna': 'tulow', 'o-uklad-autonomiczny': 'tulow'}
+def rejestr():
+    """dane/rejestr_*.json: id → wpis (rejestr decyduje o poziomie i okolicy głównej; nazwę i stronę bierze się z niego, gdy autor okolicy ich nie podał)"""
+    W = {}
+    for f in sorted((ATLAS/'dane').glob('rejestr_*.json')):
+        for q in json.loads(f.read_text()).get('struktury', []): W.setdefault(q['id'], q)
+    return W
+def sceny():
+    W = {}
+    for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
+        d = json.loads(f.read_text())
+        for k, v in d.items():
+            if isinstance(v, list):
+                for q in v:
+                    if isinstance(q, dict) and q.get('forma') == '3d' and q.get('id'): W[q['id']] = q
+    return W
 
 
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb')
@@ -132,10 +162,20 @@ def prawy(o):
     return W if W[0] >= 0 or W[2] >= 0 else None
 
 
+def kolejnosc():
+    k = [w.strip() for w in (DANE/'kolejnosc.txt').read_text().splitlines() if w.strip() and w[0] != '#']; return [f for f in k if (DANE/f'{f}.py').exists()]+sorted(f.stem for f in DANE.glob('[a-z]*.py') if f.stem not in k)
+def okolice(od=None):
+    """buduje wszystkie okolice po kolei (z podaną: tylko ją i te, które stoją po niej)"""
+    K = kolejnosc(); K = K[K.index(od):] if od else K
+    for f in K:
+        r = subprocess.run([sys.executable, str(DANE/f'{f}.py')])
+        if r.returncode: raise SystemExit(f'okolica {f}: błąd')
+
+
 def nerwy():
     S, L, uw = zloz(); grupy = {}
     for f in PACZKI.glob('nerwy*.js'): f.unlink()
-    for o in L: q = S[o.si]; g = 'nerwy' if o.poziom <= 2 else 'nerwy-'+q['okolica'].replace('_', '-'); grupy.setdefault(g+('' if o.zr == 'wlasne' else '-'+o.zr), []).append(o)
+    for o in L: q = S[o.si]; g = 'nerwy' if o.poziom <= 2 else 'nerwy-'+ZBIOR.get(q['okolica'], q['okolica'].replace('_', '-').removeprefix('o-')); grupy.setdefault(g+('' if o.zr == 'wlasne' else '-'+o.zr), []).append(o)
     pacz = {}; ile = {}
     for g, O in grupy.items():
         idx = {}; st = []; od = []; dane = bytearray(); wej = O[0].poziom <= 2
@@ -154,7 +194,31 @@ def nerwy():
     st = []
     for i, q in enumerate(S): d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl']); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
     czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
-    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, paczki=pacz, okolice=czyt('okolice.json'), skora=czyt('skora.json').get('pola', {}), zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    RJ, SC = rejestr(), sceny(); mam = {}
+    for i, q in enumerate(S): mam.setdefault(q['id'], []).append(i)
+    # nazwy zbiorcze (sploty jako całość, „nerwy czaszkowe” itp.): z jakich gotowych struktur się składają
+    dz = {}
+    for q in RJ.values(): dz.setdefault(q.get('rodzic'), []).append(q['id'])
+    for i, q in enumerate(S):
+        if q.get('splot') and (q['rodzaj'] in ('korzen', 'pien', 'peczek', 'czesc', 'petla', 'splot') or q['id'] == 'galaz-brzuszna-nerwu-rdzeniowego'): mam.setdefault('+'+q['splot'], []).append(i)
+    mam['korzenie-splotu-ramiennego'] = [i for i, q in enumerate(S) if q['id'] == 'galaz-brzuszna-nerwu-rdzeniowego' and q.get('splot') == 'splot-ramienny']; mam.setdefault('+splot-ledzwiowo-krzyzowy', mam.get('+splot-ledzwiowy', [])+mam.get('+splot-krzyzowy', []))
+    def czesci(i, gl=0):
+        if i in mam: return set(mam[i])
+        if '+'+i in mam: return set(mam['+'+i])
+        q = RJ.get(i, {}); W = set()
+        if gl < 8:
+            for c in q.get('czesci') or dz.get(i, []): W |= czesci(c, gl+1)
+        return W
+    gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c)) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
+    # okolice: kamera z pliku okolicy albo z okolice.json, lista struktur i kolejność podpisów z dane/sceny_*.json
+    ok = czyt('okolice.json')
+    for f in sorted(GOTOWE.glob('*.json')):
+        d = json.loads(f.read_text())
+        if d.get('widok') and d['okolica'] not in ok: ok[d['okolica']] = d['widok']
+    for k, sc in SC.items():
+        if k not in ok: continue
+        idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)]}
+    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, gr=gr, paczki=pacz, okolice=ok, skora=czyt('skora.json').get('pola', {}), zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
 
 
@@ -238,6 +302,7 @@ if __name__ == '__main__':
     co = sys.argv[1] if len(sys.argv) > 1 else 'wszystko'
     if co == 'bryly': bryly(set(sys.argv[2:]) or None)
     if co == 'wszystko':
-        for f in ['rdzeniowe']+sorted(f.stem for f in DANE.glob('[a-z]*.py') if f.stem != 'rdzeniowe'): subprocess.run([sys.executable, str(DANE/f'{f}.py')], check=True)
+        okolice()
+    if co == 'okolice': okolice(sys.argv[2] if len(sys.argv) > 2 else None)
     if co in ('nerwy', 'wszystko'): nerwy()
     if co in ('strona', 'wszystko'): strona()
