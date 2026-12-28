@@ -10,7 +10,7 @@
 - Pozostałe rodziny (naczynia, sploty, drogi, przekroje, połączenia) rysują się piksel w piksel jak przed zmianą.
 
 ## Część 2: paczka `p-dwa-neurony` (39 schematów)
-Gotowe (10): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`.
+Gotowe (15): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`.
 Dopisane we wspólnym kodzie przy okazji: wiersz wcięty pod linią `<` (otwór na drodze jednego początku), nazwa rozwidlenia przy rozwidleniu także na szerokim ekranie (tylko drzewka nerwów), kilka pni na jednym schemacie: każdy początek zasila pień, pod którym stoi w tekście.
 Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, VI) i zbaczania języka (XII); porażenia opisane w kartach.
 
@@ -21,4 +21,4 @@ Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, V
 4. Dodatkowy: korzenie czaszkowe -> gałąź wewnętrzna, rdzeniowe -> zewnętrzna (w książce gałąź wewnętrzna „głównie” z części czaszkowej); część rdzeniowa podświetla się z korzeniami rdzeniowymi.
 
 ### Następny krok
-Dalej: `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`, `s-nerw-sromowy`, `s-petla-szyjna`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, potem nerwy czaszkowe i autonomiczne (`node zeszyt.mjs p-dwa-neurony`).
+Dalej: `s-nerw-sromowy`, `s-petla-szyjna`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, potem nerwy czaszkowe i autonomiczne (`node zeszyt.mjs p-dwa-neurony`).
