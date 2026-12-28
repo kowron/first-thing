@@ -79,7 +79,7 @@ export class EkranDrogi extends Ekran {
     this.opis.replaceChildren(h('h2', {}, p.tytul), h('p', { class: 'gdzie' }, p.podtytul || ''), ...(p.opis || []).map(t => h('p', { class: 'zdanie' }, pogrub(t))), h('p', { class: 'zrodlo' }, 'Bochenek, ' + (/^t\./.test(p.str) ? '' : 's. ') + p.str)); this.opis.scrollTop = 0;
     this.lista.querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.pietro === id ? 'step' : 'false')); this.ster.children[0].disabled = i === 0; this.ster.children[1].disabled = i === P.length - 1; if (this.wyb != null) this.pokazCiche(this.wyb); return true;
   }
-  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15 }; }
+  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
   /** nazwa poziomu 2–3 pojawia się, gdy wybrano ją samą albo coś z jej listy „przy” */
   przyWyborze(q) { const s = this.rozwin(this.wyb); return s.has(q.cel) || (q.przy || []).some(c => s.has(c)); }
   duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746 } }); }
@@ -89,7 +89,9 @@ export class EkranDrogi extends Ekran {
   celePietra(p) { return [...p.plytka.pola.map(q => q.cel), ...(p.drogi || []), ...(p.dodaj || []).map(q => q.cel)].filter(Boolean); }
   pokazCiche(id) { const p = this.pietra.find(q => q.id === this.akt); if (this.R2 && p && (p.dodaj || []).some(q => q.poziom > 1)) this.duzy(p); super.pokazCiche(id); }
   zaznacz(id) { const L = [...this.rozwin(id)].map(c => this.naPietrach(c)).find(x => x.length); if (L && L[0] !== this.akt) this.ustaw(L[0]); super.zaznacz(id); }
-  klik(e) { const g = e.target.closest?.('g[data-pietro]'); if (g) { this.impulsStop(); this.ustaw(g.dataset.pietro); return; } super.klik(e); }
+  /** na szkiełku w stosie: komórka albo nić tuż pod palcem, a poza tym całe piętro */
+  traf(x, y, cel = document.elementFromPoint(x, y), mapa) { const id = super.traf(x, y, cel, mapa); return id && cel?.closest?.('g[data-pietro]') && this.trafD > 7 ? null : id; }
+  klik(e) { const g = e.target.closest?.('g[data-pietro]'); if (g && !this.traf(e.clientX, e.clientY, e.target)) { this.impulsStop(); this.ustaw(g.dataset.pietro); return; } super.klik(e); }
   klawisz(e) { const g = e.target.closest?.('g[data-pietro]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.ustaw(g.dataset.pietro); return; } super.klawisz(e); }
 
   // ——— impuls: iskry biegną przez piętra, a obok zmieniają się przekroje ———

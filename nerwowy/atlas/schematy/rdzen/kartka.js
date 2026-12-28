@@ -63,7 +63,7 @@ export class Kartka {
   /** nagłówki kolumn: [[x od, x do, tekst albo [wiersz, cel][], cel?, odcinki?]…] z kreskami między nimi */
   naglowki(y, L) {
     const lin = el('g', { class: 'linijka' }, this.napisy);
-    L.forEach(([a, b, t, cel, odcinek], i) => { const x = (a + b) / 2, W = Array.isArray(t) ? t : [[t, cel, odcinek]]; W.forEach(([s, c, o], j) => this.napis(x, y + (W.length > 1 ? j * 17 - 8 : 0), 'nap-cz', s, { kot: 'middle', cel: c, odcinek: o, ...(c ? {} : { r: lin }) })); if (i) el('path', { d: `M${a} ${y - 14}V${y + 8}` }, lin); });
+    L.forEach(([a, b, t, cel, odcinek], i) => { const x = (a + b) / 2, W = Array.isArray(t) ? t : [[t, cel, odcinek]]; W.forEach(([s, c, o], j) => this.napis(x, y + (W.length > 1 ? j * 21 - 16 : 0), 'nap-cz', s, { kot: 'middle', cel: c, odcinek: o, ...(c ? {} : { r: lin }) })); if (i) el('path', { d: `M${a} ${y - 14}V${y + 8}` }, lin); });
   }
 
   // ——— końce nici i znaki ———

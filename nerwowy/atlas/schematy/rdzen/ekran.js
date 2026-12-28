@@ -6,13 +6,14 @@ import { Kartka } from './kartka.js';
 /** element HTML; klasy bez przedrostka */
 export const h = (t, a = {}, ...d) => { const e = document.createElement(t); for (const k in a) { if (k === 'class') e.className = kl(a[k]); else if (k.startsWith('on')) e.addEventListener(k.slice(2), a[k]); else if (k === 'html') e.innerHTML = a[k]; else if (a[k] != null && a[k] !== false) e.setAttribute(k, a[k] === true ? '' : a[k]); } for (const x of d.flat()) if (x != null && x !== false) e.append(x.nodeType ? x : document.createTextNode(x)); return e; };
 const PALEC = 24;                                                     // tyle px od palca szukamy najbliższej rzeczy (pole dotyku 48 px)
+const ZNAK = 30;                                                      // mały znak (kula, pierścień) łapie palec na co najmniej tylu px
 const GORA = 84;                                                      // górny pas kartki zajęty przez tytuł (WIZJA.md, p. 8: treść od y = 84)
 const PUSTE = 62;                                                     // tyle z góry rysunku odcinamy na wstędze, bo tytuł jest tam na pasku
 
 export class Ekran {
   constructor(host, o, spec) {
     this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set();
-    this.w = h('div', { class: 'sch rodzina-' + spec.rodzina + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
+    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
   }
@@ -68,7 +69,7 @@ export class Ekran {
     const k = { ...(this.spec.karty || {})[id] }, m = (this.spec.dane?.miesnie || {})[id], W = []; if (!k.porusza && m) k.porusza = m;
     for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...(Array.isArray(k[pole]) ? { lista: k[pole] } : { zdanie: k[pole] }), otwarte: true });
     if (k.wiersze) W.push(...k.wiersze);
-    const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 8 });
+    const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 });
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;
   }
   /** użytkownik dotknął struktury */
@@ -85,16 +86,21 @@ export class Ekran {
   naRysunek(R, x, y) { const r = R.svg.getBoundingClientRect(), [px, py, pw, ph] = R.svg.getAttribute('viewBox').split(' ').map(Number), k = Math.min(r.width / pw, r.height / ph) || 1; return { x: px + (x - r.left - (r.width - k * pw) / 2) / k, y: py + (y - r.top - (r.height - k * ph) / 2) / k, k }; }
   /** prostokąty napisów i znaków każdego celu, w px okna: [{ id, g, x, y, r, b }] */
   ramki(R, widoczne = true) {
-    const W = []; for (const g of R.svg.querySelectorAll('.sch-cel')) { const wyb = g.classList.contains('sch-wyb') && R.svg.classList.contains('sch-jest-wybor'); for (const e of g.querySelectorAll('text, .sch-wrzeciono, .sch-kropla, .sch-platek, .sch-zwoj, .sch-krazek, .sch-traf, .sch-pierscien, .sch-kropka')) { if (widoczne && !wyb && e.classList.contains('sch-szcz')) continue; const r = e.getBoundingClientRect(); if (r.width) W.push({ id: g.dataset.cel, g, e, x: r.left, y: r.top, r: r.right, b: r.bottom }); } } return W;
+    const W = []; for (const g of R.svg.querySelectorAll('.sch-cel')) { const wyb = g.classList.contains('sch-wyb') && R.svg.classList.contains('sch-jest-wybor'); for (const e of g.querySelectorAll('text, .sch-wrzeciono, .sch-kropla, .sch-platek, .sch-zwoj, .sch-krazek, .sch-traf, .sch-pierscien, .sch-kropka')) { if (widoczne && !wyb && e.classList.contains('sch-szcz')) continue; const r = e.getBoundingClientRect(); if (!r.width) continue; const px = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.width) / 2, py = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.height) / 2; W.push({ id: g.dataset.cel, g, e, x: r.left - px, y: r.top - py, r: r.right + px, b: r.bottom + py }); } }
+    // drobne pola przekroju (kanał środkowy, małe jądra) palec też ma trafić
+    for (const g of R.svg.querySelectorAll('.sch-pole')) for (const e of g.children) { const r = e.tagName === 'clipPath' ? { width: 0 } : e.getBoundingClientRect(); if (!r.width || (r.width > ZNAK && r.height > ZNAK)) continue; const px = Math.max(0, ZNAK - r.width) / 2, py = Math.max(0, ZNAK - r.height) / 2; W.push({ id: g.dataset.cel, g, e, x: r.left - px, y: r.top - py, r: r.right + px, b: r.bottom + py }); }
+    return W;
   }
+  /** położenie wszystkiego, co da się trafić; liczone raz na dotknięcie (kontrola liczy raz na tysiące punktów) */
+  mapa() { return this.kartki.map(R => ({ R, ramki: this.ramki(R), p0: this.naRysunek(R, 0, 0), nici: R.wszystkieNici().filter(n => n.cel).map(n => { this.doNici(n, { x: 0, y: 0 }); if (!n.zasieg) { const X = n.P.map(p => p[0]), Y = n.P.map(p => p[1]); n.zasieg = [Math.min(...X), Math.min(...Y), Math.max(...X), Math.max(...Y)]; } return n; }) })); }
   /** co leży pod palcem: napis albo znak, potem nić, potem pole; w zasięgu PALEC px wygrywa to, co najbliżej */
-  traf(x, y, cel = document.elementFromPoint(x, y)) {
+  traf(x, y, cel = document.elementFromPoint(x, y), mapa = this.mapa()) {
     const wprost = cel?.closest?.('[data-cel]'), pole = wprost && wprost.classList.contains('sch-pole') ? wprost.dataset.cel : null; let naj = { d: PALEC }, wys = 1e9;
-    for (const R of this.kartki) {
-      for (const q of this.ramki(R)) { const dx = Math.max(q.x - x, 0, x - q.r), dy = Math.max(q.y - y, 0, y - q.b), d = Math.hypot(dx, dy), s = Math.hypot((q.x + q.r) / 2 - x, (q.y + q.b) / 2 - y); if (d < naj.d - .01 || (d <= naj.d && d < PALEC && s < wys)) { naj = { d, id: q.id, napis: 1 }; wys = s; } }
-      const p = this.naRysunek(R, x, y); for (const n of R.wszystkieNici()) { const d = this.doNici(n, p) * p.k; if (d < naj.d - (naj.napis ? 2 : 0) && d < PALEC) naj = { d, id: n.cel }; }
+    for (const { ramki, nici, p0 } of mapa) {
+      for (const q of ramki) { const dx = Math.max(q.x - x, 0, x - q.r), dy = Math.max(q.y - y, 0, y - q.b), d = Math.hypot(dx, dy), s = Math.hypot((q.x + q.r) / 2 - x, (q.y + q.b) / 2 - y); if (d < naj.d - .01 || (d <= naj.d && d < PALEC && s < wys)) { naj = { d, id: q.id, napis: 1 }; wys = s; } }
+      const p = { x: p0.x + x / p0.k, y: p0.y + y / p0.k, k: p0.k }, z = PALEC / p.k + 12; for (const n of nici) { const [a, b, c, e] = n.zasieg; if (p.x < a - z || p.x > c + z || p.y < b - z || p.y > e + z) continue; const d = this.doNici(n, p) * p.k; if (d < naj.d - (naj.napis ? 2 : 0) && d < PALEC) naj = { d, id: n.cel }; }
     }
-    if (pole && naj.d > 8) return pole; if (naj.id) return naj.id; return wprost ? wprost.dataset.cel : null;
+    this.trafD = naj.d; if (pole && naj.d > 8) return pole; if (naj.id) return naj.id; return wprost ? wprost.dataset.cel : null;
   }
   doNici(n, p) { if (!n.cel) return 1e9; if (!n.P) { const L = n.sciezka.getTotalLength(), m = Math.max(2, Math.round(L / 6)); n.P = Array.from({ length: m + 1 }, (_, i) => { const q = n.sciezka.getPointAtLength(L * i / m); return [q.x, q.y]; }); } return Math.max(0, doLamanej(n.P, p.x, p.y).d - (n.szer || this.szerNici(n)) / 2); }
   szerNici(n) { for (const R of this.kartki) for (const S of R.zestawy) if (S.o.nici.includes(n)) return S.o.szer; return 4; }
@@ -104,6 +110,7 @@ export class Ekran {
   zagoj() { if (!this.ciecie) return; for (const S of this.R.zestawy) S.przetnij(null); for (const n of this.R.nitki) n.E[0].classList.remove('sch-zgaszona'); this.ciecie = null; }
   /** gdzie ciąć, gdy ktoś dotknął nazwy odcinka albo otworu */
   miejsceCelu(id) { const z = this.R.zwiazki.get(id); if (z?.odc.size === 1) return { odc: [...z.odc][0], t: z.t ?? .55 }; if (z?.odc.size) return null; for (const S of this.R.zestawy) { const n = S.o.nici.find(q => q.cel === id); if (n) return { odc: n.droga[n.droga.length - 1], t: .3 }; } return null; }
+  ramkaCiecia() { const S = this.R.zestawy.find(q => q.ciecie); if (!S) return null; const r = S.ciecie.getBoundingClientRect(); return { x: r.left, y: r.top, r: r.right, b: r.bottom }; }
   trafCiecia(x, y, cel) {
     const g = cel?.closest?.('.sch-cel'); if (g && this.miejsceCelu(g.dataset.cel)) return this.miejsceCelu(g.dataset.cel);
     const p = this.naRysunek(this.R, x, y); let N = null; for (const S of this.R.zestawy) { const q = S.najblizsza(p.x, p.y); if (q.d * p.k < PALEC && (!N || q.d < N.d)) N = { ...q, S }; } if (!N) return null;
@@ -152,7 +159,7 @@ export class Ekran {
   rozmiar(e) {
     this.ekran = e; const wst = this.czyWstega(e), zmiana = wst !== this.wst; this.wst = wst; this.klasyEkranu(e, wst); if (e.karta !== 'dol') this.dol0 = Math.max(0, e.h - e.wolne.y - e.wolne.h); if (zmiana) this.bezPrzejscia(); const u = this.ukladNa(e); if (u.klucz !== this.uklad.klucz) { const w = this.wyb; this.ciecie = null; this.narysuj(u); this.wyb = w; if (w != null) this.zaznacz(w); }
     (u.pion ? this.ulozPion : wst ? this.ulozWstege : this.ulozCaly).call(this, e);
-    if (this.wyb != null && e.karta) this.doWybranego();
+    if ((this.wyb != null || this.ciecie) && e.karta) this.doWybranego();
   }
   /** przy zmianie układu rysunek ma stanąć od razu, bez przejazdu */
   bezPrzejscia() { this.w.classList.add('sch-skok'); this.w.getBoundingClientRect(); requestAnimationFrame(() => requestAnimationFrame(() => this.w.classList.remove('sch-skok'))); }
@@ -163,8 +170,8 @@ export class Ekran {
     Object.assign(S.style, { left: x + 'px', top: y + 'px', width: s * pw + 'px', height: s * ph + 'px', margin: 0 });
     let f = 1; if (e.karta === 'bok') { const wazne = Math.max(this.spec.wazne ?? .866 * pw, this.prawyBrzeg() + 6) * s; f = Math.max(.7, Math.min(1, (e.wolne.x + e.wolne.w - 10 - x) / wazne)); } S.style.transform = f < 1 ? `scale(${f.toFixed(4)})` : '';
   }
-  /** prawy brzeg nazwy wybranej struktury, w jednostkach rysunku: karta nie może jej zasłonić */
-  prawyBrzeg() { if (this.wyb == null) return 0; const r = this.R.svg.getBoundingClientRect(), k = r.width / this.R.pole[2]; if (!k) return 0; const s = this.rozwin(this.wyb); if (s.size > 1) return 0; return Math.max(0, ...this.ramki(this.R).filter(q => s.has(q.id) && q.e.tagName === 'text').map(q => (q.r - r.left) / k)); }
+  /** prawy brzeg nazw, o których teraz mowa (wybranej struktury, odciętych nerwów), w jednostkach rysunku: karta nie może ich zasłonić */
+  prawyBrzeg() { if (this.wyb == null && !this.ciecie) return 0; const r = this.R.svg.getBoundingClientRect(), k = r.width / this.R.pole[2]; return k ? Math.max(0, ...this.ramki(this.R).filter(q => q.g.classList.contains('sch-wyb') && q.e.tagName === 'text').map(q => (q.r - r.left) / k)) : 0; }
   /** wstęga: rysunek na pełną wysokość, przesuwany w bok; napisów nie zmniejszamy */
   ulozWstege(e) {
     const R = this.R, [px, py, pw, ph] = R.pole, S = R.svg, hw = e.h - e.wolne.y - (this.dol0 ?? 74), ph2 = ph - PUSTE, wys = e.urz === 'telefon' ? Math.max(hw, .83 * ph2) : Math.min(hw, 1.05 * ph2), k = wys / ph2, gora = e.wolne.y + Math.max(0, (hw - wys) / 2), dol = e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h + 10 : Math.max(this.dol0 ?? 74, e.h - gora - wys);
@@ -178,9 +185,9 @@ export class Ekran {
   }
   /** wstęga sama przesuwa się do wybranej struktury, nad kartę; na dużym ekranie rysunek robi miejsce karcie */
   doWybranego() {
-    const e = this.ekran; if (!e || this.wyb == null) return; if (!this.wst) { if (e.karta === 'bok') this.ulozCaly(e); return; }
+    const e = this.ekran; if (!e || (this.wyb == null && !this.ciecie)) return; if (!this.wst) { if (e.karta === 'bok') this.ulozCaly(e); return; }
     cancelAnimationFrame(this.dw); this.dw = requestAnimationFrame(() => {
-      if (!this.R || this.wyb == null) return; const s = this.rozwin(this.wyb), Q = this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || s.size > 7) return; const r = this.pl.getBoundingClientRect(), x0 = Math.min(...Q.map(q => q.x)), x1 = Math.max(...Q.map(q => q.r)), y0 = Math.min(...Q.map(q => q.y)), y1 = Math.max(...Q.map(q => q.b)), sv = this.R.svg.getBoundingClientRect(), koniec = (x1 - sv.left) / sv.width > .7;
+      if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0] || s.size > 7) return; const r = this.pl.getBoundingClientRect(), x0 = Math.min(...Q.map(q => q.x)), x1 = Math.max(...Q.map(q => q.r)), y0 = Math.min(...Q.map(q => q.y)), y1 = Math.max(...Q.map(q => q.b)), sv = this.R.svg.getBoundingClientRect(), koniec = !this.ciecie && (x1 - sv.left) / sv.width > .7;
       this.pl.scrollTo({ left: this.pl.scrollLeft + (koniec ? x1 - r.right + 18 : (x0 + x1) / 2 - (r.left + r.right) / 2), top: this.pl.scrollTop + (y0 + y1) / 2 - r.top - (this.ekran.wolne.y + this.ekran.wolne.h * .5), behavior: this.ruch ? 'smooth' : 'auto' });
     });
   }

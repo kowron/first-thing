@@ -69,7 +69,7 @@ export default schemat({
     // nerwy: przekrój na końcu i nazwa
     for (const c in DLUGIE) R.koniec(NERWY[c][0], { odcinek: c, nazwa: DLUGIE[c][0], la: DLUGIE[c][1] });
     for (const c in KROTKIE) R.koniec(NERWY[c][0], { odcinek: c, nazwa: KROTKIE[c][0], nx: KROTKIE[c][1], ny: KROTKIE[c][2], kot: 'middle', klasa: 'nap-m' });
-    R.napis(804, 778, 'nap-m', 'górny', { cel: 'nerw-podlopatkowy-gorny', nici: 'podl', kot: 'middle', poziom: 2 }); R.napis(852, 778, 'nap-m', 'i dolny', { cel: 'nerw-podlopatkowy-dolny', nici: 'podl', kot: 'middle', poziom: 2 });
+    R.napis(823, 778, 'nap-m', 'górny', { cel: 'nerw-podlopatkowy-gorny', nici: 'podl', kot: 'end', poziom: 2 }); R.napis(828, 778, 'nap-m', 'i dolny', { cel: 'nerw-podlopatkowy-dolny', nici: 'podl', poziom: 2 });
   },
   karty: {
     ...Object.fromEntries(Object.values(NERWY).map(([id, , porusza, czuje, opis]) => [id, { porusza, czuje, opis }])),

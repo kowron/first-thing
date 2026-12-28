@@ -1,8 +1,8 @@
 /* Schematy: jeden język rysunku (nici, zwoje, pierścienie, wrzecionka). Przeniesione z wizja/src/styl/schemat.css i atlas.css.
    Każda reguła zaczyna się od .an-schemat, każda klasa ma przedrostek sch- (dopisuje go rdzeń). Barwy i kroje: zmienne atlasu, własnych nie dodajemy.
    Układ zależy od klas sch-tel, sch-tab, sch-komp, sch-pion, sch-wstega, sch-z-karta (ustawia je ekran.js), nigdy od @media. */
-.an-schemat .sch { position: absolute; inset: 0; overflow: hidden; color: var(--sliwka); font: 400 16.5px/1.38 var(--tekst); text-align: left; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
-.an-schemat .sch *, .an-schemat .sch *::before { box-sizing: border-box; }
+.an-schemat .sch-ekran { position: absolute; inset: 0; overflow: hidden; color: var(--sliwka); font: 400 16.5px/1.38 var(--tekst); text-align: left; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.an-schemat .sch-ekran *, .an-schemat .sch-ekran *::before { box-sizing: border-box; }
 .an-schemat .sch-plansza, .an-schemat .sch-plansza-duza { position: absolute; inset: 0; }
 .an-schemat .sch-plansza-duza { pointer-events: none; }
 /* strona, na której leży atlas, maluje gołe znaczniki svg po swojemu (kreska 2 px bez wypełnienia) – tutaj wracamy do zwykłych ustawień */
@@ -54,7 +54,7 @@
 
 /* ——— co się da wybrać ——— */
 .an-schemat .sch-cel, .an-schemat .sch-pole { cursor: pointer; transition: opacity .35s; outline: none; } .an-schemat .sch-nic[data-cel] { cursor: pointer; } .an-schemat .sch-traf { fill: transparent; stroke: transparent; stroke-width: 18px; pointer-events: all; }
-.an-schemat .sch-jest-wybor .sch-cel:not(.sch-wyb), .an-schemat .sch-jest-ciecie .sch-cel:not(.sch-wyb) { opacity: .34; } .an-schemat .sch-tlem { transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-tlem { opacity: .36; }
+.an-schemat .sch-jest-wybor .sch-cel:not(.sch-wyb) { opacity: .34; } .an-schemat .sch-cel text { transition: opacity .35s; } .an-schemat .sch-jest-ciecie .sch-cel:not(.sch-wyb) text { opacity: .34; } .an-schemat .sch-tlem { transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-tlem { opacity: .36; }
 .an-schemat .sch-pole.sch-ukryte { opacity: 0; } .an-schemat .sch-jest-wybor .sch-pole:not(.sch-wyb):not(.sch-ukryte) { opacity: .42; } .an-schemat .sch-jest-wybor .sch-pole.sch-ukryte.sch-wyb { opacity: 1; }
 .an-schemat .sch-cel:focus-visible, .an-schemat .sch-pietro:focus-visible, .an-schemat .sch-przystanek:focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; border-radius: 12px; }
 .an-schemat .sch-tnie .sch-cel, .an-schemat .sch-tnie .sch-nic { cursor: crosshair; }
