@@ -252,13 +252,13 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-wzgorze-wejscia-wyjscia` | `s-wzgorze-specyficzne` | 11 | 21% | 65% | tak |
 | `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | tak |
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
-| `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | tak |
+| `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
 | `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | tak |
 | `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | tak |
 | `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | tak |
 | `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | tak |
 | `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | tak |
-| `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | tak |
+| `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | nie |
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
 | `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | tak |
 | `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | tak |
@@ -294,6 +294,15 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (0)
+## Ostrzeżenia skryptu (10)
 
-Brak.
+- `s-splot-ledzwiowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-nerw-udowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-cialo-suteczkowate`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-drogi-rdzeniowo-opuszkowe`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-droga-czerwienno-rdzeniowa`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-przekroj-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-galka-przekroj`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-droga-lez`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-tetnica-oczna`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-skora-warstwy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
