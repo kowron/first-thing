@@ -21,3 +21,5 @@ podudzie
 stopa
 ramie_i_przedramie
 reka
+mozgowie_podstawa
+jadra_podstawne

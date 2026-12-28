@@ -26,5 +26,12 @@
   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "url": "https://anatomytool.org/open3dmodel-about",
   "zmiany": "przeniesienie do układu ciała atlasu, odbicie na lewą stronę, osie i grubości wyznaczone z siatek; pliki *-o3d* na tej samej licencji"
+ },
+ "allen": {
+  "n": "Wnętrze mózgowia i zakręty: Allen Human Reference Atlas – 3D, 2020 (Ding i in.), RRID:SCR_017764, v1.0.0, © Allen Institute for Brain Science",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/",
+  "zmiany": "wpasowanie w głowę postaci, wygładzone i uproszczone siatki policzone z etykiet, dodany podział istoty białej (torebki, blaszki rdzenne, wieniec promienisty), rysunki przekrojów, kolory, nazwy; pliki *-allen*"
  }
 }

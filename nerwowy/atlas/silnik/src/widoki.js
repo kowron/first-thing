@@ -1,0 +1,37 @@
+// WIDOKI OKOLICY: kilka nazwanych spojrzeń na tę samą okolicę (z boku, z góry, przekrój czołowy…), wybieranych jednym dotknięciem.
+// Widok to kilka wierszy danych w pliku okolicy (O.widok, O.przekroj – BRIEF_OKOLICA.md): ustawienie kamery, to, co odsłonięte, własny zestaw podpisów i ewentualnie płaszczyzna cięcia.
+// Wszystko, czego widok nie podaje, bierze się z okolicy. Pierwszy na liście jest widok podstawowy.
+import { ogr } from './kamera.js';
+
+export const Widoki = {
+  /** widoki bieżącej okolicy (pusta lista = okolica ma jedno spojrzenie) */
+  widokiOkolicy() { const q = this.sk && this.okolicaTeraz(); return (q && q.widoki) || []; },
+  /** bieżący widok albo null */
+  widokTeraz() { const W = this.widokiOkolicy(); return W.find(w => w.id === this.wid) || W[0] || null; },
+  /** pole okolicy z nałożonym widokiem: kadr, strona napisów, poziom… (kadr na telefon i na ekran pionowy z okolicy nie obowiązuje, gdy widok ma własny) */
+  zWidokiem(q, w = q && this.okol && q === this.okolicaTeraz() ? this.widokTeraz() : null) { if (!w) return q; const wl = w.cel || w.szer || w.az != null; return { ...q, ...w, tlo: q.tlo, n: q.n, pod: w.pod || q.pod, st: q.st, tel: w.tel || (wl ? null : q.tel), pion: w.pion || (wl ? null : q.pion) }; },
+  /** przejście do widoku: kamera leci, warstwy przenikają się, płaszczyzna cięcia wsuwa się w bryły. o: {lot: false – od razu} */
+  ustWidok(id, o = {}) {
+    const q = this.sk && this.okolicaTeraz(), W = this.widokiOkolicy(), w = W.find(x => x.id === id) || W[0]; if (!q || !w) return Promise.resolve(false); const zmiana = this.wid !== w.id; this.wid = w.id; const k = this.kadrOkolicy(q); this.okM = Math.max(1, k.skala / this.K.calosc());
+    if (w.gleb && this.wezlyGl().some(g => g.id === w.gleb)) this.gleb = w.gleb; else if (zmiana && w.gleb === undefined && this.wlasneGl) this.gleb = this.wezelStart(this.wezlyGl()); if (q.rozsun) { this.rozsuniecie = w.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); }
+    if (zmiana && this.wyb && ![...this.wyb.L, ...(this.wyb.grupa ? [this.wyb.grupa] : [])].some(S => this.widacS(S))) this.wybierz(null, { skad: 'widok' });
+    this.napisy.kolK = null; this.ustCiecie(w.ciecie || null, o.lot === false); this.trzymaj = true; this.dociagnij(k.cel, k.skala / this.K.calosc()); const l = o.lot === false ? (this.przelicz(true), Promise.resolve(true)) : this.K.lec(k, o.czas ?? this.W.ruch.lot); this.przelicz(); this.trzymaj = false; this.glebia.nieaktualna(); this.na.widok && this.na.widok(w); this.zadanie(); return l;
+  },
+  /** czy strukturę widać w bieżącym widoku: ma bryłę trójwymiarową, nerw, miejsce – albo pole na tym przekroju */
+  widacS(S, w = this.widokTeraz()) { const B = S.bryly || [], P = B.filter(b => this.plyty.has(b)); if (w && w.ciecie && w.plyta) return P.some(b => this.plyty.get(b) === w.id); return !P.length || P.length < B.length || S.grupa || S.nry.L.length + S.nry.P.length + S.nry.S.length > 0 || !!S.p; },
+  /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
+  widokDla(L) { const W = this.widokiOkolicy(), teraz = this.widokTeraz(); if (!teraz || L.some(S => this.widacS(S, teraz))) return null; return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null; },
+
+  // ——— płaszczyzna cięcia widoku ———
+  /** pl: {n, d} – znika strona, w którą pokazuje n; płaszczyzna wsuwa się od zewnątrz, a gdy dojdzie na miejsce, pojawia się rysunek przekroju (pola struktur policzone przy budowaniu) */
+  ustCiecie(pl, odRazu) {
+    const c = this.ciecie; if (!pl) { if (!c) return; if (odRazu || this.bez) { this.ciecie = null; this.przekroj(null); } else Object.assign(c, { t: 0, T: 420, od: c.s, do: 1, koniec: true }); return; }
+    const ten = c && !c.koniec && c.n.every((v, i) => Math.abs(v - pl.n[i]) < 1e-3) && Math.abs(c.d - pl.d) < .01; if (ten) return; const od = odRazu || this.bez ? 0 : 1; this.ciecie = { n: pl.n, d: pl.d, droga: pl.droga || 95, s: od, od, do: 0, t: 0, T: 1150, koniec: false }; this.tnijTeraz();
+  },
+  tnijTeraz() { const c = this.ciecie, d = c.d - c.s * c.droga; this.przekroj({ n: c.n, d, nerwy: 'cale', widok: true }); },
+  /** czy rysunek przekroju ma być widoczny (płaszczyzna jest już prawie na miejscu) */
+  naMiejscu() { const c = this.ciecie; return !!c && !c.koniec && c.s < .05; },
+  krokCiecia(dt) {
+    const c = this.ciecie; if (!c || c.s === c.do) { if (c && c.koniec) { this.ciecie = null; this.przekroj(null); this.tloCele(); } return false; } const bylo = this.naMiejscu(); c.t += dt; const x = ogr(c.t / c.T, 0, 1), e = x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; c.s = x >= 1 ? c.do : c.od + (c.do - c.od) * e; this.tnijTeraz(); if (this.naMiejscu() !== bylo) this.tloCele(); return true;
+  },
+};

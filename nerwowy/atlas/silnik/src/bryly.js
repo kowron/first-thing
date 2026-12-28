@@ -6,31 +6,33 @@ import { suma } from './rury.js';
 import { KULA_GLSL } from './kule.js';
 import { CIEN_GLSL } from './cien.js';
 
-export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, –] [barwa cienia rgb, –] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, –]
+export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, –] [barwa cienia rgb, –] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, 1 = nie tnij]
 const ATR = ['aP', 'aN', 'aS', 'aW'];
 const VS = `${STAN_GLSL}
 in vec3 aP;in vec4 aN;in vec4 aS;in vec4 aW;uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uNr0;
-out vec3 vP;out vec3 vN;out vec3 vC;out vec4 vL;out vec3 vW;flat out vec4 vA;flat out vec4 vB;flat out vec4 vD;flat out vec4 vE;
+out vec3 vP;out vec3 vN;out vec3 vC;out vec4 vL;out vec3 vW;flat out vec4 vA;flat out vec4 vB;flat out vec4 vD;flat out vec4 vE;flat out float vNT;
 void main(){int nr=int(aS.w*255.+.5)+256*int(aN.w*127.+.5)+int(uNr0+.5);vA=stan(uStan,nr,${KOL_BRYL},0);vB=stan(uStan,nr,${KOL_BRYL},1);vD=stan(uStan,nr,${KOL_BRYL},2);vE=stan(uStan,nr,${KOL_BRYL},3);
- vec3 p=aP+stan(uStan,nr,${KOL_BRYL},4).xyz;vec4 e=uV*vec4(p,1.);vP=e.xyz;vW=p;vN=mat3(uV)*aN.xyz;vC=aS.xyz;vL=aW;gl_Position=uPV*vec4(p,1.);
+ vec4 o=stan(uStan,nr,${KOL_BRYL},4);vNT=o.w;vec3 p=aP+o.xyz;vec4 e=uV*vec4(p,1.);vP=e.xyz;vW=p;vN=mat3(uV)*aN.xyz;vC=aS.xyz;vL=aW;gl_Position=uPV*vec4(p,1.);
 #ifdef DUCH
  vA.x=vA.w;
 #endif
  if(vA.x<=.002)gl_Position=vec4(2.,2.,2.,1.);}`;
 const WSP = `${SRGB_GLSL}${TNIJ_GLSL}${KULA_GLSL}${CIEN_GLSL}
-in vec3 vP;in vec3 vN;in vec3 vC;in vec4 vL;in vec3 vW;flat in vec4 vA;flat in vec4 vB;flat in vec4 vD;flat in vec4 vE;out vec4 wy;
+in vec3 vP;in vec3 vN;in vec3 vC;in vec4 vL;in vec3 vW;flat in vec4 vA;flat in vec4 vB;flat in vec4 vD;flat in vec4 vE;flat in float vNT;out vec4 wy;
 uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float uJasnB,uWyroznM,uPrzygasM,uKuleM;
 uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
 float okno(){if(uOkno<=0.)return 1.;vec4 m=texture(uMaska,gl_FragCoord.xy/uEkran);if(m.a<.01)return 1.;float z=uZakres.x+(uZakres.y-uZakres.x)*m.g/m.a;return 1.-uOkno*smoothstep(.02,.75,m.r)*smoothstep(-.5,2.,z+vP.z);}
 vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.125);vec3 b=vB.rgb;
  if(mod(q,2.)>=1.){float s=smoothstep(.35,.65,vL.w),f=sin(vL.y*37.+sin(vL.x*9.)*.6)*.5+sin(vL.z*31.+vL.y*11.)*.5;b=mix(b*(1.+.06*f),vec3(.93,.90,.90),s*.8);}       // mięsień: włókna i ścięgno
  if(ro==1.||ro==3.){vec2 u=ro==3.?vec2(vW.z*.8+vW.x*.6,vW.y):vW.yx;float w=sin(u.x*3.4+sin(u.y*.35)*.9+sin(u.x*.7)*2.)*.5+sin(u.x*8.1+u.y*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota; 1 – włókna góra–dół i w bok, 3 – przód–tył
+ if(ro==5.){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=pow(1.+w*.075,2.2);}                                 // włókna biegną wzdłuż linii równej wartości zapisanej w bryle (np. promieniście)
  float a=smoothstep(.04,.86,vC.x);
+ if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
 vec3 stany(vec3 c,float nv){c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
 const FPEL = `${WSP}
-void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
+void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA
  // pojawianie się warstwy: pokrycie próbek (MSAA) z drobnym rozrzutem; okno: gładki, wąski brzeg, a w środku tej powierzchni nie ma (rysuje ją przebieg „szkło”)
  a=vA.x;if(a<.995){float q=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));a=clamp(a+(q-.5)*.22,0.,1.);}a*=smoothstep(.42,.58,okno());if(a<.06)discard;
@@ -39,7 +41,7 @@ void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);fl
 // szkło: uRodz 0 – zwykłe (kość, mięsień), 1 – z odbiciami (mózgowie), 2 – skóra: cienka błona, widać tylko brzeg i odbicia
 const FDUCH = `${WSP}
 uniform float uRodz,uBlysk,uBlyskM,uSkoraM;uniform vec3 uSkoraB;
-void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),f=pow(1.-nv,2.2),a;vec3 c;
+void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),f=pow(1.-nv,2.2),a;vec3 c;
  if(uRodz>1.5){vec3 s=sr(kula(1.,N,V));float bl=smoothstep(.78,1.,dot(s,vec3(.3,.5,.2)));c=mix(uSkoraB,vec3(1.),bl*uBlysk);a=max((pow(1.-nv,2.4)*.62+pow(1.-nv,9.)*.35+.035)*uSkoraM,bl*uBlyskM)*vA.x;wy=vec4(c,clamp(a,0.,1.));return;}
  c=sr(stany(cieniuj(N,V),nv));
  if(uRodz>.5){float bl=smoothstep(.80,1.,dot(sr(kula(1.,N,V)),vec3(.3,.5,.2)));c=mix(c,vec3(1.),bl*uBlysk);a=vA.x*(.30+1.5*f+.5*(1.-smoothstep(.04,.86,vC.x)))+bl*uBlyskM*(.4*smoothstep(0.,.1,vA.x)+.6*smoothstep(.12,.42,vA.x));}
@@ -50,14 +52,14 @@ void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);fl
  a*=mix(okno(),1.,.45);
 #endif
  wy=vec4(c,clamp(a,0.,1.));}`;
-const FPUSTY = `${WSP}void main(){tnij(vW);
+const FPUSTY = `${WSP}void main(){if(vNT<.5)tnij(vW);
 #ifdef SZKLO
  if(okno()>.58)discard;
 #endif
  wy=vec4(0.);}`;
 // głębokość (dotyk, zasłonięte napisy)
-const FNR = `${TNIJ_GLSL}in vec3 vP;in vec3 vW;flat in vec4 vA;out vec4 wy;uniform vec2 uZakres;
-void main(){tnij(vW);float z=clamp((-vP.z-uZakres.x)/(uZakres.y-uZakres.x),0.,.99999);vec3 e=fract(z*vec3(1.,255.,65025.));e.xy-=e.yz/255.;wy=vec4(e,1.);}`;
+const FNR = `${TNIJ_GLSL}in vec3 vP;in vec3 vW;flat in vec4 vA;flat in float vNT;out vec4 wy;uniform vec2 uZakres;
+void main(){if(vNT<.5)tnij(vW);float z=clamp((-vP.z-uZakres.x)/(uZakres.y-uZakres.x),0.,.99999);vec3 e=fract(z*vec3(1.,255.,65025.));e.xy-=e.yz/255.;wy=vec4(e,1.);}`;
 
 export const PROGRAMY_B = { bryly: [VS, FPEL, {}, ATR], brylyOkno: [VS, FPEL, { SIATKA: 1 }, ATR], duch: [VS, FDUCH, { DUCH: 1 }, ATR], szklo: [VS, FDUCH, { SZKLO: 1 }, ATR], szkloPuste: [VS, FPUSTY, { SZKLO: 1 }, ATR], pusty: [VS, FPUSTY, { DUCH: 1 }, ATR], pelnyPusty: [VS, FPUSTY, {}, ATR], glebia: [VS, FNR, {}, ATR] };
 

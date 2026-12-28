@@ -197,13 +197,17 @@ def pod_skore(P, r, zapas=.8, rundy=5):
 
 
 def zapisz_bryly(okolica, B, krok=.01):
-    """własne siatki okolicy jako źródło w repozytorium: dane/nerwy/bryly/<okolica>.npz. B: {nazwa: (wierzchołki, trójkąty)}, krok – dokładność w mm. Zapisuje się raz, po policzeniu; plik okolicy tylko je wczytuje"""
+    """własne siatki okolicy jako źródło w repozytorium: dane/nerwy/bryly/<okolica>.npz. B: {nazwa: (wierzchołki, trójkąty[, normalne, zacienienie 0–1])}, krok – dokładność w mm. Zapisuje się raz, po policzeniu; plik okolicy tylko je wczytuje"""
     f = DANE/'bryly'/f'{okolica}.npz'; f.parent.mkdir(exist_ok=True); D = {}
-    for n, (v, t) in B.items(): v = np.asarray(v, 'f8'); o = v.mean(0); q = np.rint((v-o)/krok); D[f'{n}|v'] = q.astype('i2' if np.abs(q).max() < 32000 else 'i4'); D[f'{n}|t'] = np.asarray(t, 'u2' if len(v) < 65536 else 'u4'); D[f'{n}|o'] = np.array([*o, krok])
+    for n, (v, t, *r) in B.items():
+        v = np.asarray(v, 'f8'); o = v.mean(0); q = np.rint((v-o)/krok); D[f'{n}|v'] = q.astype('i2' if np.abs(q).max() < 32000 else 'i4'); D[f'{n}|t'] = np.asarray(t, 'u2' if len(v) < 65536 else 'u4'); D[f'{n}|o'] = np.array([*o, krok])
+        if len(r) and r[0] is not None: D[f'{n}|n'] = np.rint(np.asarray(r[0])*127).astype('i1')
+        if len(r) > 1 and r[1] is not None: D[f'{n}|a'] = np.rint(np.clip(r[1], 0, 1)*255).astype('u1')
     b = io.BytesIO(); np.savez_compressed(b, **D); zapisz_plik(f, b.getvalue()); print(f'{f}: {len(B)} brył, {f.stat().st_size/1024:.0f} KB'); return f
-def wczytaj_bryly(okolica):
-    """{nazwa: (v, t)} z dane/nerwy/bryly/<okolica>.npz"""
-    z = np.load(DANE/'bryly'/f'{okolica}.npz'); return {k[:-2]: (z[k]*z[k[:-1]+'o'][3]+z[k[:-1]+'o'][:3], z[k[:-1]+'t'].astype('u4')) for k in z.files if k.endswith('|v')}
+def wczytaj_bryly(okolica, pelne=False):
+    """{nazwa: (v, t)} z dane/nerwy/bryly/<okolica>.npz; pelne=True: {nazwa: dict(v, t, n, a)} – razem z zapisanymi normalnymi i zacienieniem"""
+    z = np.load(DANE/'bryly'/f'{okolica}.npz'); N = [k[:-2] for k in z.files if k.endswith('|v')]; W = {k: (z[f'{k}|v']*z[f'{k}|o'][3]+z[f'{k}|o'][:3], z[f'{k}|t'].astype('u4')) for k in N}
+    return W if not pelne else {k: dict(v=v, t=t, n=z[f'{k}|n']/127. if f'{k}|n' in z.files else None, a=z[f'{k}|a']/255. if f'{k}|a' in z.files else None) for k, (v, t) in W.items()}
 
 
 @functools.lru_cache(None)
@@ -211,12 +215,20 @@ def bryly_ciala(): return {i for i, _ in C.spis(True)}
 
 
 class Struktura(dict): pass
+# okolica mózgowia (podstawa=True): co widać, dopóki autor nie powie inaczej. Grupy brył podstawy: kora (zakręty), istota-biala, mozdzek, pien, komory
+PODSTAWA_WIDOK = {}
+PODSTAWA_TLO = {**dict.fromkeys(('czaszka', 'twarz', 'kregoslup', 'klatka', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'mozg', 'oko', 'skora'), 'brak'), 'kora': .15, 'mozdzek': .2, 'pien': .28}
+
+
+# barwy przekroju, gdy autor nie podał innych: kora ametystowa, istota biała porcelanowa, komory z wody
+CIECIE = {'kora': '#B9A3E3', 'istota-biala': '#FBF5EA'}
 
 
 class Okolica:
     def __init__(s, plik, nazwa, widok=None, scena=None, tlo=None):
-        """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry), poziom=3 – gdy od razu mają być widoczne także struktury poziomu 3, np. w ręce, strona=1/-1/0 – gdzie stoją napisy, tel=/pion= – poprawki na telefon i ekran pionowy) · tlo – co z ciała widać inaczej niż zwykle, np. dict(klatka=.22, miesien='brak'): 'pelny', liczba 0–1 (szkło), 'brak'. Pozostałe pola: BRIEF_OKOLICA.md"""
-        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s.kat = None if os.environ.get('ATLAS_SCALANIE') else katalog_autora(plik); s._obce = None; s.pola = {}; s.B = {}; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
+        """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry), poziom=3 – gdy od razu mają być widoczne także struktury poziomu 3, np. w ręce, strona=1/-1/0 – gdzie stoją napisy, tel=/pion= – poprawki na telefon i ekran pionowy) · tlo – co z ciała widać inaczej niż zwykle, np. dict(klatka=.22, miesien='brak'): 'pelny', liczba 0–1 (szkło), 'brak'. podstawa=True – okolica mózgowia: wspólne półkule, pień, móżdżek i komory zamiast dawnego mózgowia i czaszki. Pozostałe pola: BRIEF_OKOLICA.md"""
+        if widok and widok.get('podstawa'): widok, tlo = PODSTAWA_WIDOK | widok, PODSTAWA_TLO | (tlo or {})
+        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s.kat = None if os.environ.get('ATLAS_SCALANIE') else katalog_autora(plik); s._obce = None; s.pola = {}; s.B = {}; s.widok = {**widok, **({'tlo': tlo} if tlo else {}), 'widoki': []} if widok else None; s.PL = {}; s.scena = scena or 'o-'+plik.replace('_', '-')
     # rodzice: najpierw w tej okolicy, potem w gotowych plikach pozostałych
     def _znajdz(s, id, cz=None):
         L = [q for q in s.S if q['id'] == id and (cz is None or q.get('cz') == cz)]
@@ -328,13 +340,53 @@ class Okolica:
         """obszar unerwienia skóry, malowany po wyborze nerwu (nerw wskazuje go przez skora=[nazwa]). kreski: [(początek, koniec, promień mm), …] – „pociągnięcia pędzla” blisko skóry, lewa strona;
         obok: nazwy sąsiednich pól – granica biegnie w połowie między nimi, więc pola nie zachodzą na siebie"""
         s.pola[nazwa] = dict(k=[[round(float(v), 1) for v in (*a, *b, r)] for a, b, r in kreski], obok=list(obok), **({'s': s_} if s_ else {}), **({'opis': opis} if opis else {}))
-    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, zr='wlasne', prazki=None, **kw):
+    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, zr='wlasne', prazki=None, n=None, a=None, w=None, czesc=False, bryla_=None, grupa=None, paczka=None, **kw):
         """struktura z własną bryłą (jądro, zwój o nieregularnym kształcie, przewód…): v – wierzchołki n×3 w mm, t – trójkąty (zwrócone na zewnątrz), mat – materiał z wyglad.js (mozg, rdzen, jadro – emalia, wlokna – złoto z prążkami, plyn, opona, oko, narzad, kosc, chrzastka, miesien, naczynie, zyla), barwa – własny odcień '#RRGGBB' (np. jądro: WIZJA, p. 2),
-        strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. prazki='przod-tyl' – materiał wlokna z włóknami biegnącymi z przodu do tyłu (domyślnie góra–dół i w bok), zr – 'za', 'bp43' albo 'o3d', gdy siatka pochodzi z otwartego modelu (osobna paczka z licencją). Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
-        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); v, t = np.asarray(v, 'f4'), np.asarray(t, 'u4'); b = i+'-wlasna' if i in bryly_ciala() else i                                        # w modelu ciała jest już bryła o tej nazwie (np. dawna, uproszczona rogówka): obie istnieją obok siebie, w tej okolicy widać własną
-        if np.einsum('ij,ij->i', v[t[:, 0]].astype('f8'), np.cross(v[t[:, 1]].astype('f8'), v[t[:, 2]].astype('f8'))).sum() < 0: t = t[:, ::-1]                 # trójkąty zwrócone do środka
-        s.B[b] = dict(v=v, t=t, mat=mat, strona=strona, blad=blad, n=pl, zr=zr)
-        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[b], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'prz': 1} if prazki == 'przod-tyl' else {}), **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
+        strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. prazki='przod-tyl' – materiał wlokna z włóknami biegnącymi z przodu do tyłu (domyślnie góra–dół i w bok), zr – 'za', 'bp43' albo 'o3d', gdy siatka pochodzi z otwartego modelu (osobna paczka z licencją). Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py).
+        n, a – gotowe normalne i zacienienie (0–1) wierzchołków; w – dla mat='pasmo': liczba 0–1 w każdym wierzchołku, stała wzdłuż włókna (włókna = linie równej wartości); czesc=True – to tylko płat większej powierzchni (np. zakręt), więc nie musi być zamknięta; grupa – nazwa zbioru brył, którego można użyć w tlo= (np. 'kora')"""
+        wr = rejestry().get(id or slug(pl or '')); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl or ''); v, t = np.asarray(v, 'f4'), np.asarray(t, 'u4'); b = bryla_ or (i+'-wlasna' if i in bryly_ciala() else i)                                        # w modelu ciała jest już bryła o tej nazwie (np. dawna, uproszczona rogówka): obie istnieją obok siebie, w tej okolicy widać własną
+        if np.einsum('ij,ij->i', v[t[:, 0]].astype('f8'), np.cross(v[t[:, 1]].astype('f8'), v[t[:, 2]].astype('f8'))).sum() < 0 and not czesc: t = t[:, ::-1]                 # trójkąty zwrócone do środka
+        s.B[b] = dict(v=v, t=t, mat=mat, strona=strona, blad=blad, n=pl, zr=zr, **{k: w for k, w in dict(barwa=barwa, gr=grupa, paczka=paczka, cz=1 if czesc else None, prz=1 if prazki == 'przod-tyl' else None).items() if w}); s.PL[b] = {k: np.asarray(w, 'f4') for k, w in dict(n=n, a=a, w=w).items() if w is not None}
+        if pl is None: return b                                             # sama bryła, bez nazwy
+        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[b], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'prz': 1} if prazki == 'przod-tyl' else {}), **({'s': st} if (st := s_ or (wr or {}).get('strona') or (st0 and str(st0))) else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
+
+    # ——— bryły mózgowia: wszystko z jednego wolumenu (narzedzia/mozgowie.py) ———
+    def z_mozgowia(s, pl, *etykiety, trojkaty=2400, gladko=1.6, mat='jadro', obie=None, okruchy=.04, **kw):
+        """struktura z wolumenu mózgowia: O.z_mozgowia('przedmurze', 'claustrum', barwa='#7E63C9'). etykiety – nazwy z „mozgowie.py szukaj …” (kilka = jedna bryła); bez etykiet – etykieta o tej samej nazwie. trojkaty – ile najwyżej; gladko – 1 cienkie blaszki, 1.6 jądra, 2 duże gładkie bryły. Pozostałe pola jak w bryla()"""
+        import mozgowie as M; b = M.siatka(*(etykiety or [pl]), trojkaty=trojkaty, gladko=gladko, obie=obie, okruchy=okruchy); return s.bryla(pl, b['v'], b['t'], n=b['n'], mat=mat, strona=b['strona'], zr='allen', **kw)
+    def czesci_z_mozgowia(s, czesci, trojkaty=4000, gladko=1.6, mat='jadro', barwa=None, wlokna_=None, **kw):
+        """jedna gładka powierzchnia podzielona na nazwane części: {'głowa jądra ogoniastego': ['head of caudate'], …}; barwa – jedna albo {część: barwa}; wlokna_ – funkcja wierzchołki → współrzędna włókien (mat='pasmo')"""
+        import mozgowie as M; W = M.siatka(*[e for L in czesci.values() for e in L], trojkaty=trojkaty, gladko=gladko, czesci=czesci); kw.setdefault('grupa', slug(next(iter(czesci))).split('-', 1)[-1]+'-calosc'); return [s.bryla(k, b['v'], b['t'], n=b['n'], czesc=True, mat=mat, strona=b['strona'], zr='allen', barwa=barwa.get(k) if isinstance(barwa, dict) else barwa, w=wlokna_(b['v']) if wlokna_ else None, **kw) for k, b in W.items()]
+    def droga(s, pl, pasma, r=1., **kw):
+        """droga nerwowa z kilku równoległych pasm (złote nici). pasma – lista przebiegów; punkt: (x, y, z) w układzie mózgowia (mm od spoidła przedniego: w lewo, do przodu, w górę) albo gotowy punkt z M.srodek('etykieta', z=…). r – promień pasma: liczba albo (początek, koniec)"""
+        import mozgowie as M; X = [[q if isinstance(q, np.ndarray) else M.do_ciala([q])[0] for q in P] for P in pasma]; q = s.nerw(pl, X[0], r=r, omin=False, **{'rodzaj': 'droga', **kw})
+        for P in X[1:]: s._krzywa(q, P, np.atleast_1d(np.array(r, float)), [], [], (), False, None, None)
+        return q
+    def z_podstawy(s, pl, *bryly, **kw):
+        """nazwa dla brył wspólnej podstawy (zakręty 'k-…', 'istota-biala', 'mozdzek'… – spis: dane/nerwy/mozgowie_podstawa.py); kształt już jest, dochodzi podpis i karta"""
+        return s._nazwa(pl, bryly, **kw)
+    def _nazwa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
+        i = id or slug(pl); wr = rejestry().get(i) or {}; la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=i, pl=pl, la=la or la0 or wr.get('la'), rodzaj='bryla', poziom=poziom, strona=strona, bryly=list(bryly), od=[], krzywe=[], **({'s': st} if (st := s_ or wr.get('strona') or (st0 and str(st0))) else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
+
+    def dolacz(s, pl, bryla_, v, t, **kw):
+        """dodatkowa bryła struktury, która ma już kształt gdzie indziej (np. w podstawie): inny jej obraz potrzebny tylko w tej okolicy – widać ją dopiero, gdy ktoś poda ją w tlo="""
+        s.bryla(None, v, t, bryla_=bryla_, **kw); s.pola_ciecia = getattr(s, 'pola_ciecia', {}); s.pola_ciecia.setdefault(slug(pl), [pl, []])[1].append(bryla_)
+    # ——— widoki okolicy ———
+    def dodaj_widok(s, id, n=None, **pola):
+        """nazwane spojrzenie na okolicę, wybierane jednym dotknięciem. id – identyfikator z listy `widoki` w plikach scen ('s-…'; wtedy podpisy i struktury biorą się stamtąd) albo własny; n – krótka nazwa na przełącznik (do 24 znaków).
+        Pola (wszystko, czego nie podasz, jest takie jak w okolicy): az, el, cel, szer, wys, strona, tel, pion – kadr; tlo – co widać inaczej; gleb – węzeł nici głębokości albo False (bez nici); podpisy – kolejność nazw; poziom, prawa, rozsun. Pierwszy widok na liście to zawsze zwykły widok okolicy: jego nazwę podaje się w widok=dict(nazwa=…)"""
+        s.widok['widoki'].append({'id': id, **({'n': n} if n else {}), **pola})
+    def przekroj(s, id, n, spis, barwy=None, czolowy=None, poziomy=None, strzalkowy=None, pochyl=0., od_tylu=False, tlo=None, obrot=(13, 5), szer=None, wys=None, cel=None, podpisy=None, **pola):
+        """widok z płaszczyzną cięcia: bryły przed nią znikają, a na niej pojawia się rysunek przekroju (policzony z wolumenu, więc zgadza się z bryłami). czolowy / poziomy / strzalkowy – mm od spoidła przedniego: do przodu, w górę, w lewo; pochyl – odchylenie w stopniach.
+        spis – co pokazać osobno: {'skorupa': ['skorupa'], …} (nazwa polska → etykiety wolumenu); kolejność = kolejność podpisów, chyba że podasz podpisy=. Kora i istota biała dochodzą same. barwy – {nazwa: barwa}, zwykle te same co brył. obrot – o ile stopni patrzymy z boku i z góry (lekki skos, żeby było widać głębię)."""
+        import mozgowie as M; pl = M.plaszczyzna(czolowy, poziomy, strzalkowy, pochyl, od_tylu); barwy = barwy or {}; W = M._zamek(('przekroj', repr(pl), repr(spis), M._wersja(1)), lambda: M.przekroj(pl, spis)); nn = np.array(pl['n']); pod, X = [], []; ile = {}
+        kolory = {'kora': 'kora', 'istota-biala': 'biala'}
+        for w in sorted(W, key=lambda w: w['nazwa'] != 'istota-biala'):
+            nz, st = w['nazwa'], w['str']; i = slug(nz); b = f"{s.scena[2:]}/{id}/{i}" + ('/p' if st == 'P' else ''); wys_ = 0. if nz == 'istota-biala' else .06; X.append(w['v']); v = w['v']+nn*wys_
+            s.B[b] = dict(v=v.astype('f4'), t=w['t'].astype('u4'), mat='ciecie', strona=st, blad=0., n=nz, zr='allen', wid=id, cz=1, barwa=barwy.get(nz) or CIECIE[nz] if nz in barwy or nz in CIECIE else None, pk=[[round(float(x), 1) for x in p+nn*wys_] for p in w['pkt']], blada=1 if st == 'P' else 0, wys=wys_, pole=w['pole']); s.PL[b] = dict(n=np.tile(nn.astype('f4'), (len(v), 1)))
+            if nz in spis: ile.setdefault(nz, []).append(b)
+        s.przek = getattr(s, 'przek', {}); [s.przek.setdefault(slug(k), [k, []])[1].extend(L) for k, L in ile.items()]; X = np.concatenate(X); u, v = (X-pl['p'])@pl['u'], (X-pl['p'])@pl['v']; sr = np.array(pl['p'])+pl['u']*(u.min()+u.max())/2+pl['v']*(v.min()+v.max())/2; od = X-sr
+        s.widok['widoki'].append({'id': id, 'n': n, 'ciecie': dict(n=pl['n'], d=round(float(-nn@pl['p']), 2)), 'plyta': 1, 'cel': [round(float(x), 1) for x in (sr if cel is None else cel)], 'szer': szer or round(float(np.ptp(u))*1.04, 0), 'wys': wys or round(float(np.ptp(v))*1.2, 0), 'az': round(pl['az']+obrot[0], 1), 'el': round(min(88., max(-88., pl['el']+obrot[1])), 1), 'gleb': False, 'tlo': {'skora': 'brak', 'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny', **(tlo or {})}, 'pod': [slug(x) for x in (podpisy or spis)], **pola})
     def gotowa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
         """nazwa dla brył, które już są w modelu ciała (części mózgowia, kość, mięsień): dzięki temu można je podpisać i wybrać. bryly – identyfikatory z „punkt.py szukaj”; same bryły pokazuje ich warstwa (pole tlo okolicy)"""
         from cialo import spis
@@ -346,9 +398,13 @@ class Okolica:
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='miejsce', poziom=poziom, strona=strona, p=[round(float(v), 1) for v in p], prom=prom, od=[dict(id=slug(od))] if od else [], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
     def zapisz(s, druk=True):
         do = s.kat/'gotowe' if s.kat else GOTOWE; do.mkdir(parents=True, exist_ok=True); f, g = do/f'{s.plik}.json', do/f'{s.plik}.npz'
-        if s.B: b = io.BytesIO(); np.savez_compressed(b, opis=json.dumps({i: {k: w for k, w in b_.items() if k not in 'vt'} for i, b_ in s.B.items()}, ensure_ascii=False), **{f'{i}|{k}': b_[k] for i, b_ in s.B.items() for k in 'vt'}); zapisz_plik(g, b.getvalue())
+        for i, (pl, L) in getattr(s, 'przek', {}).items():                   # pole na przekroju należy do tej samej struktury co bryła; struktura z innej okolicy (np. wzgórze) dostaje je przez spis „pola”
+            q = next((q for q in s.S if q['id'] == i and q.get('cz') is None), None)
+            if q is not None: m = q.get('bryly') or []; q['bryly'] = m+[b for b in L if b not in m]
+            else: s.pola_ciecia = getattr(s, 'pola_ciecia', {}); s.pola_ciecia.setdefault(i, [pl, []])[1].extend(L)
+        if s.B: b = io.BytesIO(); np.savez_compressed(b, opis=json.dumps({i: {k: w for k, w in b_.items() if k not in ('v', 't')} for i, b_ in s.B.items()}, ensure_ascii=False), **{f'{i}|{k}': b_[k] for i, b_ in s.B.items() for k in 'vt'}, **{f'{i}|{k}': w for i, D in s.PL.items() for k, w in D.items()}); zapisz_plik(g, b.getvalue())
         else: g.unlink(missing_ok=True)
-        zapisz_plik(f, '{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok, ensure_ascii=False), json.dumps(s.pola, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
+        wd = {k: v for k, v in s.widok.items() if k != 'widoki' or v} if s.widok else None; ci = getattr(s, 'pola_ciecia', {}); zapisz_plik(f, '{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,%s"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(wd, ensure_ascii=False), json.dumps(s.pola, ensure_ascii=False), '"ciecia":%s,' % json.dumps(ci, ensure_ascii=False) if ci else '', ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
         if druk:
             print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f}")
             for u in s.uw: print('  UWAGA', u)

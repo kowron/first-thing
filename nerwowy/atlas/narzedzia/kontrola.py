@@ -13,7 +13,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cialo as C
 from cialo import ATLAS, bryla, dlugosci, na_osi, spis
-from nerwy import DANE, Sasiedztwo, katalog_autora, kosci, lacina, najblizszy, odbicie, pliki_gotowe, poza_skora, rejestry, sceny
+from nerwy import DANE, Sasiedztwo, katalog_autora, kosci, lacina, najblizszy, odbicie, pliki_gotowe, poza_skora, rejestry, sceny, slug
 
 
 KAT = None                                                                 # katalog autora; None = wspólne wyniki
@@ -48,7 +48,7 @@ def galezie(id, cz, wszystko):
         if k in byl: continue
         byl.add(k); W += [np.array(c['os'], float) for q in galezie.po.get(k, []) for c in q['krzywe'] if c.get('strona', q['strona']) != 'P'] or [np.array(c['os'], float)*[-1, 1, 1] for q in galezie.po.get(k, []) for c in q['krzywe']]; kol += galezie.dz.get(k, [])
     return np.concatenate(W) if W else None
-MATERIALY = {'mozg', 'rdzen', 'jadro', 'wlokna', 'plyn', 'opona', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
+MATERIALY = {'biala', 'pasmo', 'ciecie', 'mozg', 'rdzen', 'jadro', 'wlokna', 'plyn', 'opona', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
 def sprawdz_bryly(plik):
     """własne bryły okolicy (O.bryla): zamknięte, zwrócone na zewnątrz, wewnątrz ciała, rozsądnej wielkości"""
     f = pliki_gotowe(KAT)[plik].with_suffix('.npz'); B, U = [], []
@@ -58,27 +58,46 @@ def sprawdz_bryly(plik):
         k = f'bryła {i}'; v, t = z[f'{i}|v'].astype(float), z[f'{i}|t'].astype(np.int64); w, m = np.unique(v.round(3), axis=0, return_inverse=True); q = m.ravel()[t]; q = q[(q[:, 0] != q[:, 1]) & (q[:, 1] != q[:, 2]) & (q[:, 0] != q[:, 2])]; e = np.concatenate([q[:, [0, 1]], q[:, [1, 2]], q[:, [2, 0]]]); N = len(w); tam, zp = e[:, 0]*N+e[:, 1], e[:, 1]*N+e[:, 0]
         ot = int((~np.isin(tam, zp)).sum()); podw = len(tam)-len(np.unique(tam)); obj = np.einsum('ij,ij->i', w[q[:, 0]], np.cross(w[q[:, 1]], w[q[:, 2]])).sum()/6000
         if not np.isfinite(v).all() or not len(q): B.append(f'{k}: pusta albo zepsuta siatka'); continue
-        if ot: (B if ot > .01*len(e) else U).append(f'{k}: siatka nie jest zamknięta ({ot} wolnych krawędzi) – przekrój będzie dziurawy')
-        if podw: U.append(f'{k}: {podw} krawędzi ma więcej niż dwa trójkąty')
-        if obj < 0: B.append(f'{k}: trójkąty są zwrócone do środka – odwróć kolejność wierzchołków (t[:, ::-1])')
+        if ot and not b.get('cz'): (B if ot > .01*len(e) else U).append(f'{k}: siatka nie jest zamknięta ({ot} wolnych krawędzi) – przekrój będzie dziurawy')
+        if podw and not b.get('cz'): U.append(f'{k}: {podw} krawędzi ma więcej niż dwa trójkąty')
+        if obj < 0 and not b.get('cz'): B.append(f'{k}: trójkąty są zwrócone do środka – odwróć kolejność wierzchołków (t[:, ::-1])')
         if b['mat'] not in MATERIALY: B.append(f"{k}: nieznany materiał „{b['mat']}”")
-        if len(t) > 12000 and not b.get('blad'): U.append(f'{k}: {len(t)} trójkątów – podaj blad=.1–.4 (mm), żeby siatka się uprościła')
+        if len(t) > 25000 and not b.get('blad'): U.append(f'{k}: {len(t)} trójkątów – podaj blad=.1–.4 (mm), żeby siatka się uprościła')
+        if b.get('wid'): continue
         zle = poza_skora(w[::max(1, N//400)], Sasiedztwo(('skora',), 2.)(w[::max(1, N//400)])[0])
         if zle.any(): B.append(f'{k}: {zle.mean():.0%} bryły leży poza skórą')
         if b['strona'] == 'L+P' and (w[:, 0]+.65 < -1.5).any(): U.append(f'{k}: część bryły leży po prawej stronie, a prawa i tak powstaje z odbicia')
     return B, U
 
 
-POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
+POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa'}; POLA_SPOJRZENIA = {'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
 def sprawdz_widok(D):
     """literówki w widoku i tle okolicy: silnik nieznaną nazwę po prostu pominie, więc trzeba je złapać tutaj"""
-    w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []}
+    w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []} | set(nazwy_brył()) | GRUPY
     if not w: return W
     W += [f'widok: nieznane pole „{k}”' for k in set(w)-POLA_WIDOKU]
-    for gdzie, tlo in [('tlo', w.get('tlo') or {})]+[(f"glebokosc/{g.get('id')}", g.get('tlo') or {}) for g in w.get('glebokosc') or []]:
+    for gdzie, tlo in [('tlo', w.get('tlo') or {})]+[(f"glebokosc/{g.get('id')}", g.get('tlo') or {}) for g in w.get('glebokosc') or []]+[(f"widok {g.get('id')}", g.get('tlo') or {}) for g in w.get('widoki') or []]:
         for k, v in tlo.items():
             if '*' not in k and k not in WARSTWY and k not in bry: W.append(f'{gdzie}: nie ma warstwy, bryły ani struktury „{k}”')
+            if '*' in k and k != '*' and w.get('podstawa') and not any(re.match('^'+k.replace('*', '.*')+'$', x) for x in bry): W.append(f'{gdzie}: wzór „{k}” do niczego nie pasuje')
             if not (v in ('pelny', 'duch', 'brak') or isinstance(v, (int, float)) and 0 <= v <= 2): W.append(f'{gdzie}: „{k}”: {v!r} – dozwolone: pelny, liczba 0–1, brak')
+    from zbuduj import widoki_scen; WI = widoki_scen(); R = rejestry(); znane = {slug(q['pl']) for q in R.values()} | set(R)
+    for g in w.get('widoki') or []:
+        W += [f"widok {g['id']}: nieznane pole „{k}”" for k in set(g)-POLA_SPOJRZENIA]; n = g.get('n') or WI.get(g['id'], {}).get('tytul', g['id']).split(' – ')[0]
+        if g['id'].startswith('s-') and g['id'] not in WI: W.append(f"widok {g['id']}: nie ma go na liście widoki w plikach scen")
+        if len(n) > 24: W.append(f"widok {g['id']}: nazwa „{n}” ma {len(n)} znaków, na przełączniku mieszczą się 24")
+        W += [f"widok {g['id']}: podpis „{x}” – nie ma takiej nazwy w rejestrze" for x in g.get('podpisy') or g.get('pod') or [] if slug(x) not in znane]
+    return W
+def widoki_do_zrobienia(D):
+    """widoki tej okolicy z plików scen, których plik okolicy jeszcze nie ustawia"""
+    from zbuduj import widoki_scen; mam = {g['id'] for g in (D.get('widok') or {}).get('widoki') or []}; return [w for w in widoki_scen().values() if w.get('okolica') == D['okolica'] and w['id'] not in mam]
+@functools.lru_cache(None)
+def nazwy_brył():
+    """identyfikatory własnych brył i struktur ze wszystkich okolic (do sprawdzania tlo=)"""
+    W = set()
+    for f in pliki_gotowe(KAT).values():
+        d = json.loads(f.read_text()); W |= {q['id'] for q in d['struktury']} | {b for q in d['struktury'] for b in q.get('bryly') or []}; x = f.with_suffix('.npz')
+        if x.exists(): W |= set(json.loads(str(np.load(x, allow_pickle=False)['opis'])))
     return W
 
 
@@ -156,5 +175,6 @@ if __name__ == '__main__':
         for x in B: print('  BŁĄD  ', x)
         for x in U: print('  UWAGA ', x)
         for x in I: print('  przez ', x)
+        if (wd := widoki_do_zrobienia(W[o])): print('  widoki ze scen bez ujęcia (O.dodaj_widok): '+', '.join(f"{w['id']} „{w['tytul']}”" for w in wd))
         if br: print('  brakuje z rejestru: '+', '.join(f"{w['pl']} (p{w['poziom']}{', miejsce' if w.get('model') == 'nie dotyczy' else ''})" for w in sorted(br, key=lambda w: w['poziom'])))
     sys.exit(1 if lb else 0)
