@@ -10,10 +10,14 @@
 - Pozostałe rodziny (naczynia, sploty, drogi, przekroje, połączenia) rysują się piksel w piksel jak przed zmianą.
 
 ## Część 2: paczka `p-dwa-neurony` (39 schematów)
-(uzupełniane na bieżąco)
+Gotowe (4): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`.
+Dopisane we wspólnym kodzie przy okazji: wiersz wcięty pod linią `<` (otwór na drodze jednego początku), nazwa rozwidlenia przy rozwidleniu także na szerokim ekranie (dotyczy tylko drzewek nerwów).
 
 ### Lista „do sprawdzenia” (anatomia)
-(uzupełniane na bieżąco)
+1. Błędny: gałąź sercowa narysowana jako dziecko nerwu krtaniowego górnego (w książce odchodzi od gałęzi zewnętrznej, od pnia tego nerwu albo od błędnego).
+2. Błędny: granica unerwienia na okrężnicy narysowana na końcu gałęzi trzewnych (w książce: błędny zaopatruje okrężnicę do granicy ostatniej 1/3 poprzecznicy).
+3. Podjęzykowy: zespolenia ze zwojem szyjnym i nerwem językowym narysowane jak gałęzie boczne, choć doprowadzają włókna; przydział włókien C1–C2 do gałęzi pętli i tarczowo-gnykowej jest przybliżony.
+4. Dodatkowy: korzenie czaszkowe -> gałąź wewnętrzna, rdzeniowe -> zewnętrzna (w książce gałąź wewnętrzna „głównie” z części czaszkowej); część rdzeniowa podświetla się z korzeniami rdzeniowymi.
 
 ### Następny krok
-Zacząć schematy paczki po kolei (`node zeszyt.mjs p-dwa-neurony`).
+Kolejny schemat według `node zeszyt.mjs p-dwa-neurony`: `s-nerw-przedsionkowo-slimakowy` (przeczytane: t. V, s. 170–172).

@@ -13,7 +13,7 @@ export class Peczki extends Nici {
     // kawałki osłonki: odcinki i przejścia między kolejnymi odcinkami którejkolwiek nici
     const K = new Map(), kawalek = (klucz, P, w, n, czesc) => { let q = K.get(klucz); if (!q) K.set(klucz, q = { P, w, nici: [], ...czesc }); q.nici.push(n); return q; };
     for (const n of nici) n.droga.forEach((id, i) => {
-      const q = odcinki[id], nast = n.droga[i + 1]; if (id.startsWith('pocz')) return;     // włókna z jąder wchodzą w pień nagie, jak korzonki
+      const q = odcinki[id], nast = n.droga[i + 1]; if (id.startsWith('pocz') && !q.nerw) return;     // włókna z jąder wchodzą w pień nagie, jak korzonki
       kawalek(id, q.P, q.szer, n, { odc: id });
       if (nast) { const b = odcinki[nast], a = q.P[q.P.length - 1], c = b.P[0]; if (Math.hypot(a[0] - c[0], a[1] - c[1]) > 1.5) kawalek(id + '>' + nast, [a, ...hermit(a, styczna(q.P, q.P.length - 1), c, styczna(b.P, 0), krok, b.sila || .42), c], Math.min(q.szer, b.szer), n, { od: id, doo: nast }); }
     });
