@@ -50,3 +50,10 @@ export function daneSchematu(sc, cele = []) {
 export function esbuild() { for (const k of [process.env.ATLAS_ROB, '/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/silnik', '/tmp/claude-0/s/560123589124/scratchpad/t3d', TU].filter(Boolean)) try { return createRequire(path.join(k, 'x.js'))('esbuild'); } catch { /* następny katalog */ } throw new Error('Brak esbuild: npm i --prefix KATALOG esbuild, potem ATLAS_ROB=KATALOG'); }
 export function przegladarka() { for (const k of ['/opt/node22/lib/node_modules/', TU + '/']) try { return createRequire(k)('playwright').chromium; } catch { /* następny katalog */ } throw new Error('Brak Playwright.'); }
 export const nazwa = id => { const { baza, czlon } = rozbij(id), q = rejestry().get(baza); return q ? q.pl + (czlon ? ' ' + czlon.toUpperCase() : '') : id; };
+
+// node dane.mjs – zestawienie słów „forma” ze wszystkich plików scen: ile schematów i do jakiej rodziny trafiają (tabela w RODZINY.md)
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const F = {}, L = {}; for (const s of sceny().values()) { const f = String(s.forma).toLowerCase(), r = RODZINY[rodzinaSceny(s)] || 'BRAK RODZINY'; (F[f] ||= {})[r] = (F[f][r] || 0) + 1; L[r] = (L[r] || 0) + 1; }
+  const suma = o => Object.values(o).reduce((a, b) => a + b, 0), wg = o => Object.entries(o).sort((a, b) => (typeof b[1] === 'number' ? b[1] - a[1] : suma(b[1]) - suma(a[1])));
+  console.log(`schematów: ${sceny().size}\n\n| słowo | schematów | rodzina |\n|---|---|---|\n` + wg(F).map(([f, o]) => `| ${f} | ${suma(o)} | ${wg(o).map(([r, n]) => (Object.keys(o).length > 1 ? `${r} (${n})` : r)).join(', ')} |`).join('\n') + `\n\n| rodzina | schematów |\n|---|---|\n` + wg(L).map(([r, n]) => `| ${r} | ${n} |`).join('\n'));
+}
