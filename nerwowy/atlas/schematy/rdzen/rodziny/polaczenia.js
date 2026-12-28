@@ -3,7 +3,7 @@
 //   ramki:      { 'identyfikator-całości': ['część-1', 'część-2'] } – obwódka z nazwą wokół węzłów jednej struktury; połączenie może iść od ramki albo do niej;
 //               ramka może obejmować wcześniej zapisaną ramkę
 //   ta sama struktura w drugim miejscu rysunku (np. po drugiej stronie): „identyfikator#2 = napis” – wybranie zapala oba
-//   rysunek komórki nad napisem węzła: uwaga [kom1], [kom2], [komp], [komw] albo [komk]
+//   rysunek nad napisem węzła – komórki: [kom1], [kom2], [komp], [komw], [komk]; tkanka: [jadro], [pole], [blaszka], [peczek], [droga], [skrzyzowanie], [rzutowa], [kojarzeniowa], [spoidlowa]
 //   ukladSzeroki: inne rozmieszczenie tych samych węzłów na szeroki ekran (gdy „uklad” jest ułożony wąsko i wysoko dla telefonu)
 //   polaczenia: a -> b (pobudza) · a -| b (hamuje) · a - b (bez kierunku) · a <-> b (jedna linia, groty na obu końcach);  po „:” identyfikator drogi;  [ruch czucie czucie2 przyw wspol z2 · x3 – trzy nici · 1 – nazwa drogi od razu · przer – linia przerywana: połączenie niepewne]
 import { schemat } from '../opis.js';
@@ -35,12 +35,23 @@ const KOMORKI = {
   komp: [['M0 -12V8H-44L-54 -2M-44 8L-56 10M-44 8L-52 20'], ['M0 8H44'], [52, 8], [0, -12]],
   komw: [['M-30 -6L-40 -18L-52 -20M-40 -18L-40 -26M-34 2L-48 6L-58 2M-48 6L-54 16M-28 8L-30 18L-40 24M-30 18L-22 24M-22 -8L-16 -20L-20 -26M-16 -20L-6 -24'], ['M-14 0H46'], [54, 0], [-26, 0]],
   komk: [['M-30 -6L-40 -18L-52 -20M-40 -18L-40 -26M-34 2L-48 6L-58 2M-48 6L-54 16M-28 8L-30 18L-40 24M-30 18L-22 24M-22 -8L-16 -20L-20 -26M-16 -20L-6 -24'], ['M-14 0H6L20 -12M6 0H24M6 0L20 12'], null, [-26, 0]],
+  // skupiska komórek i włókien: piąta pozycja to drobne ciała komórek
+  jadro: [['M-30 0C-30 -30 30 -30 30 0C30 30 -30 30 -30 0Z'], [], null, null, [[-12, -8], [3, -12], [15, -3], [-16, 6], [-1, 1], [12, 11], [-4, 13]]],
+  pole: [['M-54 4C-50 -24 -10 -18 8 -22C34 -28 58 -8 52 8C46 26 16 18 -8 22C-34 26 -56 22 -54 4Z'], [], null, null, [[-36, 4], [-18, -8], [0, 8], [18, -10], [34, 4], [-20, 14], [14, 12]]],
+  blaszka: [['M-54 -16C-20 -26 20 -6 54 -16', 'M-54 18C-20 8 20 28 54 18'], [], null, null, [[-42, -2], [-24, -4], [-6, 0], [12, 4], [30, 2], [46, -2], [-33, 6], [21, 12]]],
+  peczek: [[], ['M-52 -10H52', 'M-52 0H52', 'M-52 10H52'], null, null],
+  droga: [[], ['M-52 -12C-20 -12 -10 0 14 0', 'M-52 0H44', 'M-52 12C-20 12 -10 0 14 0'], [52, 0], null],
+  skrzyzowanie: [['M0 -26V26'], ['M-52 -16C-16 -16 16 16 46 16', 'M-52 16C-16 16 16 -16 46 -16'], [[54, 16], [54, -16]], null],
+  rzutowa: [['M-52 22H52', 'M-52 -22H52'], ['M0 22V-12'], [[0, -20, -90]], null],
+  kojarzeniowa: [['M0 -26V26'], ['M-46 14C-46 -18 -14 -18 -14 8'], [[-14, 14, 90]], null, [[-46, 16]]],
+  spoidlowa: [['M0 -26V26'], ['M-40 0H40'], [[48, 0], [-48, 0, 180]], null],
 };
 function komorka(R, q, x, y, a) {
   const [cienkie, grube, grot, cialo] = KOMORKI[q.ik], g = R.el('g', { transform: `translate(${x} ${y})`, fill: 'none', stroke: '#8F72C9', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, R.cel(q.id, a));
   for (const d of cienkie) R.el('path', { d, 'stroke-width': 1.6 }, g); for (const d of grube) R.el('path', { d, 'stroke-width': 3.6 }, g);
-  if (grot) R.el('path', { d: `M${grot[0] + 4} ${grot[1]}l-10 -6v12z`, fill: '#8F72C9', stroke: 'none' }, g);
-  R.zwoj(x + cialo[0], y + cialo[1], 10, 'zwoj', { ...a, sp: 1 });
+  for (const [gx, gy, kat = 0] of !grot ? [] : typeof grot[0] === 'number' ? [grot] : grot) R.el('path', { d: 'M4 0l-10 -6v12z', fill: '#8F72C9', stroke: 'none', transform: `translate(${gx} ${gy}) rotate(${kat})` }, g);
+  if (cialo) R.zwoj(x + cialo[0], y + cialo[1], 10, 'zwoj', { ...a, sp: 1 });
+  for (const [dx, dy] of KOMORKI[q.ik][4] || []) R.zwoj(x + dx, y + dy, 4.6, 'zwoj', { ...a, sp: 1 });
 }
 
 function rysuj(R, o, pole = null) {
