@@ -16,7 +16,7 @@ export const WYGLAD = {
   // to, co zasłania, tylko po lewej stronie ciała – prawa zostaje odsłonięta (nie dotyczy mięśni unerwianych przez wybrany nerw)
   jednaStrona: ['miesien'],
   // jak mocne jest szkło poszczególnych warstw (mnożnik krycia ducha)
-  krycieDucha: { czaszka: .6, klatka: .85, kregoslup: 1, skora: 1 },
+  krycieDucha: { czaszka: .6, klatka: .85, kregoslup: 1, obojczyk: 1, skora: 1, skoraZBliska: .5 /* w okolicy i po wybraniu nerwu skóra słabnie */ },
 
   motywy: {
     dzien: {
@@ -47,7 +47,7 @@ export const WYGLAD = {
       duchSkory: { barwa: '#D9CDEA', brzeg: '#A794CC', krycieSrodka: .03, krycieBrzegu: .42, ostrosc: 2.6, barwaBryly: .1, swiatlo: 0 },
       cienNerwu: { barwa: '#7A5A86', moc: .62 },                                                                 // miękki cień, który nerw rzuca na kość
       wyroznionaBryla: { barwa: '#E0607F', moc: .75 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .65 },
-      obszarSkory: { barwa: '#4F9ED6', moc: 1, brzeg: .14 },                                                      // skóra unerwiana przez wybrany nerw: szklana plama z jaśniejszym brzegiem
+      obszarSkory: { barwa: '#4F9ED6', moc: 1, obrysPx: 2.6, krycie: .22 },                                          // skóra unerwiana przez wybrany nerw: równy obrys (px) i lekkie wypełnienie
       napisy: { barwa: '#2A1A47', podpis: '#57467A', linia: '#7B68A3', liniaMoc: .75, kropka: '#6A4BA3', wybrany: '#4B3182', wybranyTlo: '#FFFFFF', halo: '#F6F3FA' },
     },
     noc: {
@@ -62,7 +62,7 @@ export const WYGLAD = {
       cienWZaglebieniach: .95, krzywizna: .25, brzeg: .22,
       duch: { barwa: '#6B5A96', brzeg: '#B7A3EA', krycieSrodka: .06, krycieBrzegu: .55, ostrosc: 2.2, barwaBryly: .25, swiatlo: .2 }, duchSkory: { barwa: '#5B4B86', brzeg: '#9C86D6', krycieSrodka: .03, krycieBrzegu: .45, ostrosc: 2.7, barwaBryly: .1, swiatlo: 0 },
       cienNerwu: { barwa: '#0A0418', moc: .75 },
-      wyroznionaBryla: { barwa: '#E8607F', moc: .75 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .6 }, obszarSkory: { barwa: '#6CC0F2', moc: 1, brzeg: .14 },
+      wyroznionaBryla: { barwa: '#E8607F', moc: .75 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .6 }, obszarSkory: { barwa: '#6CC0F2', moc: 1, obrysPx: 2.6, krycie: .24 },
       napisy: { barwa: '#F3EDFB', podpis: '#C3B5E0', linia: '#A692D0', liniaMoc: .7, kropka: '#FFC861', wybrany: '#2A1A47', wybranyTlo: '#FFD27A', halo: '#171027' },
     },
   },
@@ -77,6 +77,7 @@ export const WYGLAD = {
   // ile nazw naraz (cała postać → po przybliżeniu) i jak się zachowują
   napisy: {
     ile: { telefon: [5, 4, 5], tablet: [9, 7, 8], komputer: [9, 10, 14] },                                       // cała postać / wejście do okolicy / po zbliżeniu i po wyborze
+    calosc: 'okolice',                                                                                           // na całej postaci: 'okolice' – nazwy, które prowadzą w głąb (lista: dane/nerwy/okolice.json); 'nerwy' – nazwy głównych nerwów (lista z rejestru)
     uklad: 'boki',                                                                                               // 'boki' – dwie kolumny z odnośnikami; 'przy' – nazwa obok nerwu
     odstep: { telefon: 8, tablet: 26, komputer: 34 },                                                            // odstęp kolumny od tego, co oglądane (px)
     kolumny: { telefon: 0, tablet: .19, komputer: .2 },                                                          // po przybliżeniu: kolumny nazw nie bliżej środka niż ta część szerokości od brzegu (0 = tuż przy nerwach)
@@ -87,7 +88,7 @@ export const WYGLAD = {
   },
 
   // tło na start: co widać i jak (pełny / duch / brak)
-  warstwy: { kosc: 'pelny', czaszka: 'duch', kregoslup: 'duch', klatka: 'duch', miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 'duch' },
+  warstwy: { kosc: 'pelny', obojczyk: 'duch' /* można podać też pojedynczą bryłę */, czaszka: 'duch', kregoslup: 'duch', klatka: 'duch', miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 'duch' },
 // co się dzieje po wybraniu nerwu: unerwiane mięśnie ('duch' – szklane, 'pelny' – pełne; powyżej podanej liczby nie pokazują się wcale, np. dla całego splotu), pozostałe nerwy ('glowne' – tylko główne pnie, blado; 'wszystkie'; 'brak'),
   // kadr ('przebieg' – od splotu do końca, 'nerw' – sam wybrany odcinek)
   poWyborze: { miesnie: 'duch', miesniNajwyzej: 26, reszta: 'glowne', kadr: 'przebieg' },

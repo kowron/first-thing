@@ -30,12 +30,12 @@ export async function rozpakujNerwy([nazwa, m, b64], D) {
     for (let j = 0; j < ile; j++) { x += dv.getInt16(i, true); y += dv.getInt16(i + 2, true); w += dv.getInt16(i + 4, true); r[j] = dv.getUint8(i + 6) * .04; i += 7; K[3 * j] = x * .05; K[3 * j + 1] = y * .05; K[3 * j + 2] = w * .05; }
     const S = D.st.get(klucze[si]), dod = (nr, st, K2, odb) => {
       let a = [1e9, 1e9, 1e9], b = [-1e9, -1e9, -1e9]; for (let j = 0; j < ile; j++) for (let k = 0; k < 3; k++) { a[k] = Math.min(a[k], K2[3 * j + k]); b[k] = Math.max(b[k], K2[3 * j + k]); } const c = a.map((v, k) => (v + b[k]) / 2);
-      const e = { nr, S, str: st, K: K2, r, rs: r.reduce((p, v) => p + v, 0) / ile, pocz, odN: odb && odNP >= 0 ? odNP : odN < 0 ? -1 : odN + (odb && para & 1 ? 1 : 0), odU: odb && odNP >= 0 ? odUP : odU, kon, doN: odb && doNP >= 0 ? doNP : doN < 0 ? -1 : doN + (odb && para & 2 ? 1 : 0), doU: odb && doNP >= 0 ? doUP : doU, poziom: poz, b: [...c, Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / 2 + 3], pz: Math.min(4, poz), kom: Math.max(0, Math.floor((c[2] + 100) / 260)) * 4 + (c[0] < -130 ? 0 : c[0] > 130 ? 2 : 1), gr: S.gr };
+      const e = { nr, S, str: st, K: K2, r, rs: r.reduce((p, v) => p + v, 0) / ile, pocz, odN: odb && odNP >= 0 ? odNP : odN < 0 ? -1 : odN + (odb && para & 1 ? 1 : 0), odU: odb && odNP >= 0 ? odUP : odU, kon, doN: odb && doNP >= 0 ? doNP : doN < 0 ? -1 : doN + (odb && para & 2 ? 1 : 0), doU: odb && doNP >= 0 ? doUP : doU, zl: !!(para & 4), poziom: poz, b: [...c, Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / 2 + 3], pz: Math.min(4, poz), kom: Math.max(0, Math.floor((c[2] + 100) / 260)) * 4 + (c[0] < -130 ? 0 : c[0] > 130 ? 2 : 1), gr: S.gr };
       D.E[nr] = e; S.nry[st].push(nr); nowe.push(e);
     };
     if (str === 'LP') { D.para[n0] = n0 + 1; D.para[n0 + 1] = n0; const K2 = K.slice(); for (let j = 0; j < ile; j++) K2[3 * j] = odbicieX(K[3 * j], K[3 * j + 2]); dod(n0, 'L', K, false); dod(n0 + 1, 'P', K2, true); } else dod(n0, str, K, false);
   }
-  for (const e of nowe) { const o = os(e); e.dl = o.dl; }
+  for (const e of nowe) e.R = (e.odN >= 0 && D.E[e.odN]) || null; for (const e of nowe) { const o = os(e); e.dl = o.dl; }
   for (const k of klucze) { const S = D.st.get(k); S.rodzice = (S.od || []).map(o => (typeof o === 'string' ? o : o)); for (const r of S.rodzice) { const R = D.st.get(r); if (R) R.dzieci.add(k); } }
   for (const [k, S] of D.st) for (const r of S.rodzice || []) { const R = D.st.get(r); if (R) R.dzieci.add(k); }
   return nowe;

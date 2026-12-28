@@ -1,3 +1,12 @@
 {
- "o-cala-postac": { "cel": [0, -90, 785], "szer": 900, "wys": 1790, "az": 0, "el": 0 }
+ "o-cala-postac": {"cel": [0, -90, 785], "szer": 900, "wys": 1790, "az": 24, "el": 4, "nazwy": [
+  ["mózgowie", [29.0, -149.0, 1596.0], {"cel": [0, -82, 1570], "szer": 260, "wys": 230, "az": 66, "el": 8}],
+  ["splot ramienny", "splot-ramienny", "o-splot-ramienny"],
+  ["rdzeń kręgowy", "rdzen-kregowy", "o-tulow"],
+  ["nerwy międzyżebrowe", "nerwy-miedzyzebrowe", "o-klatka-piersiowa"],
+  ["nerw kulszowy", "nerw-kulszowy", ["o-udo", {"az": 158, "el": 3}]],
+  ["nerwy czaszkowe", "nerw-twarzowy", "o-podstawa-czaszki"],
+  ["nerwy kończyny górnej", "nerw-posrodkowy", "o-ramie-i-przedramie"],
+  ["splot lędźwiowo-krzyżowy", "nerw-udowy", "o-splot-ledzwiowo-krzyzowy"],
+  ["pień współczulny", "pien-wspolczulny", "o-uklad-autonomiczny"]]}
 }

@@ -19,11 +19,11 @@ export function gesto(K, r, tol = .03) {
 }
 
 /** styczna i ramka równoległa (N, B) w każdym punkcie osi */
-export function ramka(o) {
+export function ramka(o, n0) {
   const { P, n } = o, T = new Float32Array(3 * n), N = new Float32Array(3 * n), B = new Float32Array(3 * n); let nx = 0, ny = 0, nz = 0;
   for (let i = 0; i < n; i++) {
     const a = 3 * Math.max(0, i - 1), b = 3 * Math.min(n - 1, i + 1), j = 3 * i; let x = P[b] - P[a], y = P[b + 1] - P[a + 1], z = P[b + 2] - P[a + 2], l = Math.hypot(x, y, z) || 1; x /= l; y /= l; z /= l;
-    if (!i) { if (Math.abs(z) < .9) { nx = y; ny = -x; nz = 0; } else { nx = 0; ny = z; nz = -y; } }
+    if (!i && n0) { [nx, ny, nz] = n0; } else if (!i) { if (Math.abs(z) < .9) { nx = y; ny = -x; nz = 0; } else { nx = 0; ny = z; nz = -y; } }
     const k = nx * x + ny * y + nz * z; nx -= k * x; ny -= k * y; nz -= k * z; l = Math.hypot(nx, ny, nz); if (l < 1e-4) { nx = y; ny = -x; nz = 1e-3; l = Math.hypot(nx, ny, nz) || 1; } nx /= l; ny /= l; nz /= l;
     T[j] = x; T[j + 1] = y; T[j + 2] = z; N[j] = nx; N[j + 1] = ny; N[j + 2] = nz; B[j] = y * nz - z * ny; B[j + 1] = z * nx - x * nz; B[j + 2] = x * ny - y * nx;
   }

@@ -13,7 +13,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cialo as C
 from cialo import ATLAS, bryla, dlugosci, na_osi, spis
-from nerwy import DANE, GOTOWE, Sasiedztwo, kosci, lacina, najblizszy, odbicie, poza_skora, rejestry
+from nerwy import DANE, GOTOWE, Sasiedztwo, kosci, lacina, najblizszy, odbicie, poza_skora, rejestry, sceny
 
 
 def okolice(): return {f.stem: json.loads(f.read_text()) for f in sorted(GOTOWE.glob('*.json'))}
@@ -27,6 +27,27 @@ def zakresy(m, u):
         if x and s is None: s = i
         if s is not None and (not x or i == len(m)-1): W.append((u[s], u[i if x else i-1])); s = None
     return W
+
+
+MATERIALY = {'mozg', 'rdzen', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
+def sprawdz_bryly(plik):
+    """własne bryły okolicy (O.bryla): zamknięte, zwrócone na zewnątrz, wewnątrz ciała, rozsądnej wielkości"""
+    f = GOTOWE/f'{plik}.npz'; B, U = [], []
+    if not f.exists(): return B, U
+    z = np.load(f, allow_pickle=False)
+    for i, b in json.loads(str(z['opis'])).items():
+        k = f'bryła {i}'; v, t = z[f'{i}|v'].astype(float), z[f'{i}|t'].astype(np.int64); w, m = np.unique(v.round(3), axis=0, return_inverse=True); q = m.ravel()[t]; q = q[(q[:, 0] != q[:, 1]) & (q[:, 1] != q[:, 2]) & (q[:, 0] != q[:, 2])]; e = np.concatenate([q[:, [0, 1]], q[:, [1, 2]], q[:, [2, 0]]]); N = len(w); tam, zp = e[:, 0]*N+e[:, 1], e[:, 1]*N+e[:, 0]
+        ot = int((~np.isin(tam, zp)).sum()); podw = len(tam)-len(np.unique(tam)); obj = np.einsum('ij,ij->i', w[q[:, 0]], np.cross(w[q[:, 1]], w[q[:, 2]])).sum()/6000
+        if not np.isfinite(v).all() or not len(q): B.append(f'{k}: pusta albo zepsuta siatka'); continue
+        if ot: (B if ot > .01*len(e) else U).append(f'{k}: siatka nie jest zamknięta ({ot} wolnych krawędzi) – przekrój będzie dziurawy')
+        if podw: U.append(f'{k}: {podw} krawędzi ma więcej niż dwa trójkąty')
+        if obj < 0: B.append(f'{k}: trójkąty są zwrócone do środka – odwróć kolejność wierzchołków (t[:, ::-1])')
+        if b['mat'] not in MATERIALY: B.append(f"{k}: nieznany materiał „{b['mat']}”")
+        if len(t) > 12000 and not b.get('blad'): U.append(f'{k}: {len(t)} trójkątów – podaj blad=.1–.4 (mm), żeby siatka się uprościła')
+        zle = poza_skora(w[::max(1, N//400)], Sasiedztwo(('skora',), 2.)(w[::max(1, N//400)])[0])
+        if zle.any(): B.append(f'{k}: {zle.mean():.0%} bryły leży poza skórą')
+        if b['strona'] == 'L+P' and (w[:, 0]+.65 < -1.5).any(): U.append(f'{k}: część bryły leży po prawej stronie, a prawa i tak powstaje z odbicia')
+    return B, U
 
 
 def sprawdz(plik, wszystko, miesnie=False):
@@ -70,6 +91,7 @@ def sprawdz(plik, wszystko, miesnie=False):
             if q['rodzaj'] != 'zwoj' and r[-1] > r[0]*1.15: U.append(f'{kk}: grubieje ku końcowi ({r[0]:.2f} → {r[-1]:.2f})')
             if r.max() > 5.5 or r.min() < .22: U.append(f'{kk}: nietypowa grubość r={r.min():.2f}–{r.max():.2f} mm')
             if miesnie: I += w_miesniach(kk, P, u, d[-1])
+    for a, b in zip((B, U), sprawdz_bryly(plik)): a += b
     mam = {q['id'] for d in wszystko.values() for q in d['struktury']}; br = [w for w in R.values() if w.get('okolica') == D['okolica'] and w['id'] not in mam and w.get('gdzie') != 'schemat' and not w.get('grupa')]
     return B, U, I, br
 
@@ -88,6 +110,8 @@ def w_miesniach(kk, P, u, dl):
 if __name__ == '__main__':
     A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--miesnie', action='store_true'); A.add_argument('--krotko', action='store_true', help='tylko liczby'); a = A.parse_args(); W = okolice(); lb = 0
     for o in a.okolice or W:
+        if o not in W and (ok := 'o-'+o.replace('_', '-')) in sceny():
+            mam = {q['id'] for d in W.values() for q in d['struktury']}; br = [w for w in rejestry().values() if w.get('okolica') == ok and w['id'] not in mam and w.get('gdzie') != 'schemat' and not w.get('grupa')]; print(f'—— {o}: „{sceny()[ok]["tytul"]}” – jeszcze bez pliku dane/nerwy/{o}.py · z rejestru do zrobienia {len(br)}: '+', '.join(f"{w['pl']} (p{w['poziom']}{', miejsce' if w.get('model') == 'nie dotyczy' else ''})" for w in sorted(br, key=lambda w: w['poziom']))); continue
         if o not in W: print(f'nie ma okolicy {o}; są: '+', '.join(W)); sys.exit(2)
         B, U, I, br = sprawdz(o, W, a.miesnie); lb += len(B); print(f"—— {o}: {len(W[o]['struktury'])} struktur · błędy {len(B)} · uwagi {len(U)} · z rejestru brakuje {len(br)}")
         if a.krotko: continue

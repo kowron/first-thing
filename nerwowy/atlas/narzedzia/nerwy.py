@@ -38,13 +38,28 @@ def lacina():
 
 @functools.lru_cache(None)
 def rejestry():
-    """id → wpis ze wszystkich rejestrów struktur (dane/rejestr_*.json), jeśli już są"""
+    """id → wpis ze wszystkich rejestrów struktur (dane/rejestr_*.json – nowe dochodzą same). Ta sama struktura w kilku rejestrach: pełny wpis wygrywa z odsyłaczem,
+    wpis własny ze wspólnym (`wspolne`), a z dwóch równych ten, który przewiduje bryłę 3D, ma niższy poziom i więcej scen. Lista scen jest sumą, pole `rejestr` mówi, skąd wpis pochodzi."""
     W = {}
     for f in sorted((ATLAS/'dane').glob('rejestr_*.json')):
-        try: d = json.loads(f.read_text())
-        except Exception: continue
-        L = d if isinstance(d, list) else next((v for k, v in d.items() if isinstance(v, list) and v and isinstance(v[0], dict) and 'id' in v[0]), [])
-        for q in L: W[q['id']] = q
+        d = json.loads(f.read_text())
+        for pole, pelny in (('struktury', 1), ('odsylacze', 0)):
+            for q in d.get(pole) or []: W.setdefault(q['id'], []).append((pelny, f.stem.removeprefix('rejestr_'), q))
+    R = {}
+    for i, L in W.items():
+        p, rej, q = max(L, key=lambda x: (x[0], not x[2].get('wspolne'), x[2].get('gdzie') in ('3d', 'oba'), -x[2].get('poziom', 9), len(x[2].get('sceny') or []), len(x[2])))
+        if p: R[i] = {**q, 'rejestr': rej, 'sceny': list(dict.fromkeys([*(q.get('sceny') or []), *(s for x in L for s in x[2].get('sceny') or [])]))}
+    return R
+@functools.lru_cache(None)
+def sceny():
+    """id okolicy → scena 3D ze wszystkich dane/sceny_*.json; ta sama okolica w kilku plikach (np. cała postać): listy się łączą, podpisy na przemian. Pole `rejestr`: z którego pliku"""
+    W = {}
+    for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
+        for v in json.loads(f.read_text()).values():
+            for q in v if isinstance(v, list) else []:
+                if not (isinstance(q, dict) and q.get('forma') == '3d' and q.get('id')): continue
+                if q['id'] in W: a = W[q['id']]; a['struktury'] = list(dict.fromkeys([*a.get('struktury', []), *q.get('struktury', [])])); A, B = a.get('podpisy', []), q.get('podpisy', []); a['podpisy'] = list(dict.fromkeys(x for k in range(max(len(A), len(B))) for L in (A, B) for x in L[k:k+1]))
+                else: W[q['id']] = {**q, 'rejestr': f.stem.removeprefix('sceny_')}
     return W
 
 
@@ -281,6 +296,12 @@ class Okolica:
         strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); s.B[i] = dict(v=np.asarray(v, 'f4'), t=np.asarray(t, 'u4'), mat=mat, strona=strona, blad=blad, n=pl)
         q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[i], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
+    def gotowa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
+        """nazwa dla brył, które już są w modelu ciała (części mózgowia, kość, mięsień): dzięki temu można je podpisać i wybrać. bryly – identyfikatory z „punkt.py szukaj”; same bryły pokazuje ich warstwa (pole tlo okolicy)"""
+        from cialo import spis
+        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); nie = [b for b in bryly if not any(i == b for i, _ in spis())]
+        if nie: s.uw.append(f"{pl}: w modelu nie ma brył {', '.join(nie)}")
+        q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='bryla', poziom=poziom, strona=strona, bryly=list(bryly), od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
     def miejsce(s, pl, p, prom=6., poziom=3, strona='L+P', od=None, la=None, id=None, s_=None, **kw):
         """miejsce bez własnej bryły (otwór, kanał, trójkąt, przestrzeń): podpis z kropką w punkcie p, prom – wielkość kółka w mm"""
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='miejsce', poziom=poziom, strona=strona, p=[round(float(v), 1) for v in p], prom=prom, od=[dict(id=slug(od))] if od else [], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q

@@ -60,7 +60,7 @@ def zloz(druk=True):
     kl = lambda z: z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '')
     for si, q in enumerate(S):
         for k, c in enumerate(q['krzywe']):
-            o = C(); o.si, o.k, o.P = si, k, np.array(c['os'], float); d = dlugosci(o.P); rr = np.array(c['r'], float); o.r = np.interp(d/d[-1], np.linspace(0, 1, len(rr)), rr); o.przes = 0.; o.L0 = d[-1]; sr = c.get('strona', q['strona']); o.str = {'L+P': 'LP'}.get(sr, sr); o.para = None; o.kpara = c.get('para'); o.pocz = o.kon = 0; o.odC = o.doC = None; o.odS = o.doS = 0.
+            o = C(); o.si, o.k, o.P = si, k, np.array(c['os'], float); d = dlugosci(o.P); rr = np.array(c['r'], float); o.r = np.interp(d/d[-1], np.linspace(0, 1, len(rr)), rr); o.przes = 0.; o.L0 = d[-1]; sr = c.get('strona', q['strona']); o.str = {'L+P': 'LP'}.get(sr, sr); o.para = None; o.kpara = c.get('para'); o.pocz = o.kon = 0; o.odC = o.doC = None; o.zlanie = False; o.odS = o.doS = 0.
             o.od = [(kl(z), z.get('k', 0), z['u']) for z in c.get('od', [])]; o.do = [(kl(z), z.get('k', 0), z['u']) for z in c.get('do', [])]; o.zwoj = q['rodzaj'] == 'zwoj'; o.poziom = c.get('poziom', q['poziom']); o.zr = c.get('zr', q.get('zr', 'wlasne')); L.append(o); q['odc'].append(o)
     for q in S:
         for o in q['odc']:
@@ -68,17 +68,29 @@ def zloz(druk=True):
     def cel(z, co):
         if z[0] not in ix: uw.append(f'{S[co.si]["k"]}: brak w danych {z[0]}'); return None
         A = S[ix[z[0]]]['odc']; p = A[min(z[1], len(A)-1)] if A else None; return p.para if p is not None and co.str == 'P' and p.str == 'L' and p.para is not None else p
-    # 1. kilka początków = zlanie: końce rodziców wchodzą w początek dziecka
+    kier0 = lambda P: (lambda v: v/max(np.linalg.norm(v), 1e-9))(P[min(4, len(P)-1)]-P[0]); kierK = lambda P: (lambda v: v/max(np.linalg.norm(v), 1e-9))(P[-1]-P[max(0, len(P)-4)])
+    def przedluz(o, p, wstecz=False):
+        """o jest dalszym ciągiem p: początek o przechodzi stycznie w koniec p, grubość zmienia się płynnie, a krótka zakładka chowa się wewnątrz p (o włos cieńsza – nie ma szpary, szwu ani migotania dwóch powierzchni). wstecz: o wychodzi z początku p w przeciwną stronę (np. nerw szyjno-tętniczy z górnego końca pnia współczulnego)"""
+        pP, pr = (p.P[::-1], p.r[::-1]) if wstecz else (p.P, p.r); rp, Lp, X, T = pr[-1], dlugosci(pP)[-1], pP[-1], kierK(pP); P = o.P; d = dlugosci(P); L = d[-1]; s1 = min(5.5*rp, .4*L); Q = na_osi(P, s1/L); T1 = na_osi(P, min(1, (s1+.5)/L))-na_osi(P, max(0, (s1-.5)/L)); T1 /= max(np.linalg.norm(T1), 1e-9); h = np.linalg.norm(Q-X); n = max(4, int(s1/.7)); x = np.linspace(0, 1, n+1)[:-1, None]
+        N = np.vstack([(2*x**3-3*x**2+1)*X+(x**3-2*x**2+x)*h*T+(3*x**2-2*x**3)*Q+(x**3-x**2)*h*T1, Q[None], P[d > s1+.3]]); e = dlugosci(N); rr = np.interp(e/e[-1], d/L, o.r); rd = .985*rp; o.r = rr+(rd-rr[0])*np.exp(-e/(2.6*max(rp, rr[0]))); z = min(.7*rp, .3*Lp)
+        o.P = np.vstack([na_osi(pP, np.array([Lp-z, Lp-z/2])/Lp), N]); o.r = np.r_[rd, rd, o.r]; o.przes += z; o.pocz, o.odC, o.odS = 1, p, (z if wstecz else Lp-z)-p.przes
+        if wstecz: p.pocz = 3                                                # początek p jest zajęty, więc się nie domyka
+        else: p.kon = 1
+    # 1. kilka początków = zlanie: jeden rodzic (najgrubszy i najbardziej na wprost) przechodzi w dziecko bez szwu, pozostali wchodzą w nie z boku
     for o in L:
         if len(o.od) > 1:
-            d = dlugosci(o.P); rc = o.r[0]; T = o.P[min(3, len(o.P)-1)]-o.P[0]; T /= np.linalg.norm(T); o.r = o.r*(1-.22*np.exp(-d/(1.3*rc)))
-            for z in o.od:
-                p = cel(z, o)
-                if p is None: continue
-                if z[2] < .97: uw.append(f'{S[o.si]["k"]}: zlanie z {z[0]} w środku długości (u={z[2]})'); continue
-                p.zlane = True; dp = dlugosci(p.P); m = max(3, int(np.searchsorted(dp, dp[-1]-1.1*p.r[-1]))); b = p.P[m-1]-o.P[0]; b -= T*(b@T); lb = np.linalg.norm(b); b = b/lb if lb > .05 else b*0
-                sc = [.9*rc, 2.1*rc]; X = [na_osi(o.P, s/max(d[-1], 1e-6)) for s in sc]; X = [X[0]+b*.42*rc, X[1]+b*.22*rc]; from nerwy import krzywa; ogon = krzywa(np.vstack([p.P[max(0, m-4)], p.P[m-1], *X]), 1.); j = int(np.argmin(np.linalg.norm(ogon-p.P[m-1], axis=1))); ogon = ogon[j+1:]
-                p.P = np.vstack([p.P[:m], ogon]); p.r = np.r_[p.r[:m], np.linspace(p.r[min(m, len(p.r)-1)], p.r[-1]*.86, len(ogon))]; p.kon, p.doC, p.doS = 2, o, sc[1]
+            R = [(p, z) for z in o.od if (p := cel(z, o)) is not None]; T = kier0(o.P); rc = float(np.interp(4, dlugosci(o.P), o.r)); g = None
+            for p, z in R:
+                if z[2] < .97: uw.append(f'{S[o.si]["k"]}: zlanie z {z[0]} w środku długości (u={z[2]})')
+            R = [p for p, z in R if z[2] >= .97]; M = [p for p in R if kierK(p.P)@T > .45 and p.kon == 0 and np.linalg.norm(p.P[-1]-o.P[0]) < 3]
+            if M: g = max(M, key=lambda p: kierK(p.P)@T+.5*p.r[-1]/max(q.r[-1] for q in R)); przedluz(o, g); o.zlanie = True
+            else: d = dlugosci(o.P); o.r = o.r*(1-.22*np.exp(-d/(1.3*rc)))
+            d = dlugosci(o.P); s0 = o.przes if g is not None else 0.
+            for p in R:
+                if p is g: continue
+                p.zlane = True; dp = dlugosci(p.P); rp = p.r[-1]; m = max(3, int(np.searchsorted(dp, dp[-1]-min(3.4*rp, .3*dp[-1])))); sc = [s0+1.3*rc, s0+3.8*rc]; X = [na_osi(o.P, min(1, s/d[-1])) for s in sc]; b = p.P[m-1]-X[0]; b -= T*(b@T); lb = np.linalg.norm(b); b = b/lb if lb > .05 else b*0
+                from nerwy import krzywa; ogon = krzywa(np.vstack([p.P[max(0, m-4)], p.P[m-1], X[0]+b*.5*rc, X[1]+b*.08*rc]), .8); j = int(np.argmin(np.linalg.norm(ogon-p.P[m-1], axis=1))); ogon = ogon[j+1:]; x = np.linspace(0, 1, len(ogon)+1)[1:]
+                kr = min(.52*rc, .8*rp); p.P = np.vstack([p.P[:m], ogon]); p.r = np.r_[p.r[:m], p.r[m-1]+(kr-p.r[m-1])*x*x*(3-2*x)]; p.kon, p.doC, p.doS = 2, o, sc[1]-s0                  # czubek w całości wewnątrz dziecka
     # 2. jeden początek: przy końcu rodzica – przedłużenie albo rozwidlenie; po drodze – zwykła gałąź
     konc = {}
     for o in L:
@@ -87,20 +99,53 @@ def zloz(druk=True):
             if p is None: continue
             if o.zwoj: o.pocz = 0; o.odC, o.odS = p, o.od[0][2]*p.L0; continue
             if o.od[0][2] > .985 and not getattr(p, 'zlane', False): konc.setdefault(id(p), (p, []))[1].append(o)
+            elif o.od[0][2] < .012 and p.pocz == 0 and not p.od and kier0(o.P)@kier0(p.P) < -.45 and np.linalg.norm(o.P[0]-p.P[0]) < 2.5: przedluz(o, p, True)
             else: o.pocz, o.odC, o.odS = 2, p, o.od[0][2]*p.L0
     for p, D in konc.values():
-        D.sort(key=lambda o: -o.r[0]); rp, Lp = p.r[-1], dlugosci(p.P)[-1]; g = D[0]; kier = lambda P: (lambda v: v/max(np.linalg.norm(v), 1e-9))(P[min(4, len(P)-1)]-P[0]); Tp = p.P[-1]-p.P[-3]; Tp /= np.linalg.norm(Tp)
-        dalej = g.r[0] > .4*rp and kier(g.P)@Tp > (.15 if len(D) == 1 else .75) and (len(D) == 1 or g.r[0] > 1.35*D[1].r[0]) and np.linalg.norm(g.P[0]-p.P[-1]) < 1
+        D.sort(key=lambda o: -o.r[0]); rp, Lp = p.r[-1], dlugosci(p.P)[-1]; kier = lambda P: (lambda v: v/max(np.linalg.norm(v), 1e-9))(P[min(4, len(P)-1)]-P[0]); Tp = p.P[-1]-p.P[-3]; Tp /= np.linalg.norm(Tp)
+        g = max([o for o in D if o.r[0] > .72*D[0].r[0]], key=lambda o: kier(o.P)@Tp+.6*o.r[0]/D[0].r[0]); prosto = kier(g.P)@Tp
+        dalej = g.r[0] > .4*rp and kier(g.P)@Tp > (.15 if len(D) == 1 else .75) and (len(D) == 1 or prosto > .9 or g.r[0] > 1.35*max(o.r[0] for o in D if o is not g)) and np.linalg.norm(g.P[0]-p.P[-1]) < 1
         if not dalej:                                                      # rozwidlenie: koniec rodzica zwęża się łagodnie między odnogami (kształt w danych, więc odnogi stykają się z prawdziwą powierzchnią)
             d = dlugosci(p.P); z = 1.6*rp; x = np.clip((d-(Lp-z))/z, 0, 1); p.r = p.r*np.sqrt(np.maximum(.03, 1-x**2)); p.kon = 1
         for o in D:
-            if dalej and o is g:                                           # przedłużenie: ta sama grubość na styku i krótka zakładka, żeby nie było szpary
-                d = dlugosci(o.P); o.r = o.r+(rp-o.r[0])*np.exp(-d/(2.5*rp)); z = min(.7*rp, .3*Lp); pre = na_osi(p.P, np.array([Lp-z, Lp-z/2])/Lp); o.P = np.vstack([pre, o.P]); o.r = np.r_[rp, rp, o.r]; o.przes += z; o.pocz, o.odC, o.odS, p.kon = 1, p, Lp-z, 1; continue
-            cof = min(2.2*rp, .45*Lp); s = np.linspace(Lp-cof, Lp, 4)[:-1]; pre = na_osi(p.P, s/Lp); styk = np.linalg.norm(o.P[0]-p.P[-1]) < 1.5; o.r = np.r_[np.repeat(o.r[0], len(pre)), o.r[1:] if styk else o.r]; o.P = np.vstack([pre, o.P[1:] if styk else o.P]); o.przes += cof; o.pocz, o.odC, o.odS = 2, p, Lp-cof
+            if dalej and o is g: przedluz(o, p); continue
+            cof = min(2.2*rp, .45*Lp); s = np.linspace(Lp-cof, Lp, 4)[:-1]; pre = na_osi(p.P, s/Lp); styk = np.linalg.norm(o.P[0]-p.P[-1]) < 1.5; o.r = np.r_[np.repeat(o.r[0], len(pre)), o.r[1:] if styk else o.r]; o.P = np.vstack([pre, o.P[1:] if styk else o.P]); o.przes += cof; o.pocz, o.odC, o.odS = 2, p, Lp-cof-p.przes
     for o in L:
         if o.do and o.kon == 0:
             p = cel(o.do[0], o)
             if p is not None: o.kon, o.doC, o.doS = 2, p, o.do[0][2]*p.L0
+    # 2b. końce, które dotykają innego nerwu, choć nikt nie wpisał połączenia (typowe w splotach autonomicznych): spajamy je, żeby nie było przerw
+    from nerwy import najblizszy
+    auto = lambda q: bool(q.get('wlokna')) and not set(q['wlokna']) & set('rc') or q['id'].startswith(('splot-', 'nerwy-podbrzuszne', 'nerw-trzewny', 'nerwy-trzewne', 'pien-wspolczulny')) and q['id'] not in ('splot-szyjny', 'splot-ramienny', 'splot-ledzwiowy', 'splot-krzyzowy')
+    pudla = [(o, o.P.min(0)-4, o.P.max(0)+4) for o in L]
+    def boczny(o, c, k):                                                   # koniec o wchodzi w c z boku tuż za jego początkiem
+        d = dlugosci(c.P); rc = float(np.interp(4, d, c.r)); s0 = c.przes; X = [na_osi(c.P, min(1, (s0+f*rc)/d[-1])) for f in (1.3, 3.8)]; m = max(3, len(o.P)-4) if len(o.P) > 6 else len(o.P)-1; n = len(X); o.P = np.vstack([o.P[:m], *X]); o.r = np.r_[o.r[:m], np.linspace(o.r[m-1], min(.52*rc, .8*o.r[-1]), n)]; o.kon, o.doC, o.doS = 2, c, 3.8*rc
+    for o in L:
+        q = S[o.si]
+        if q['rodzaj'] in ('zwoj', 'korzen') or q['id'] in ('nic-koncowa', 'pien-nerwu-rdzeniowego'): continue
+        for k in (0, -1):
+            if (o.pocz or o.od) if k == 0 else (o.kon or o.do): continue
+            X = o.P[k]; T = kier0(o.P) if k == 0 else -kierK(o.P); W = []           # T – od końca w głąb o
+            for p, lo, hi in pudla:
+                s = S[p.si]
+                if p is o or s['rodzaj'] == 'korzen' or (X < lo).any() or (X > hi).any() or not (p.str == o.str or 'S' in (p.str, o.str)): continue
+                u, Q, d = najblizszy(p.P, X); rp = float(np.interp(u, np.linspace(0, 1, len(p.r)), p.r)); kraj = u < .02 or u > .98; styk = d < .7 and kraj
+                if d-rp > .25 or not (styk or s['rodzaj'] == 'zwoj' or s['id'] == q['id'] or auto(s) and auto(q)): continue
+                W.append(((0 if s['rodzaj'] == 'zwoj' else 1 if styk else 2), -(kierK(p.P) if u > .5 else -kier0(p.P))@T, d, p, u))
+            if not W: continue
+            _, _, d, p, u = min(W, key=lambda w: w[:3]); s = S[p.si]; dl = dlugosci(p.P)[-1]
+            if s['rodzaj'] == 'zwoj':                                       # do środka zwoju, bo sam zwój zwęża się ku końcom
+                if u < .15 or u > .85: G = na_osi(p.P, np.array([.5, .28 if u < .5 else .72])); o.P, o.r = (np.vstack([G, o.P]), np.r_[o.r[0], o.r[0], o.r]) if k == 0 else (np.vstack([o.P, G[::-1]]), np.r_[o.r, o.r[-1], o.r[-1]]); o.przes += np.linalg.norm(G[1]-o.P[2])+np.linalg.norm(G[0]-G[1]) if k == 0 else 0
+            elif k == 0 and u > .98 and p.kon == 0 and kierK(p.P)@T > -.2: przedluz(o, p)
+            elif k == 0 and u < .02 and p.pocz == 0 and not p.od and -kier0(p.P)@T > -.2: przedluz(o, p, True)
+            elif k == -1 and u > .98 and p.kon == 0 and not p.do:           # dwa końce naprzeciw siebie (pętla): zakładka wewnątrz p
+                z = min(.8*p.r[-1], .3*dl); o.P = np.vstack([o.P, na_osi(p.P, np.array([dl-z/2, dl-z])/dl)]); o.r = np.r_[o.r[:-1], .95*p.r[-1], .95*p.r[-1], .95*p.r[-1]]; o.kon = p.kon = 1
+            elif k == -1 and u < .02 and p.pocz == 0 and not p.od and kier0(p.P)@-T > -.2: przedluz(p, o)
+            elif k == -1 and (u > .98 and p.kon == 1 or u < .02 and p.pocz == 1):
+                c = next((c for c in L if c.odC is p and c.pocz == 1), None) if u > .98 else p
+                if c is not None and c is not o: boczny(o, c, k)
+            elif k == 0: o.pocz, o.odC, o.odS = 2, p, min(max(u*dl, .6), dl-.6)-p.przes
+            else: o.kon, o.doC, o.doS = 2, p, min(max(u*dl, .6), dl-.6)-p.przes
     # poziom odcinka: droga głównego nerwu do kanału kręgowego (pnie, pęczki, gałęzie brzuszne) jest widoczna razem z nim, choć sama ma poziom głębszy
     wpad = {}
     for o in L:
@@ -129,24 +174,11 @@ def zrodla(): f = DANE/'zrodla.json'; return {**ZRODLA, **(json.loads(f.read_tex
 # okolice z rejestru zebrane w paczki pobierane razem (mało plików, mało czekania); nieznana okolica dostaje paczkę o swojej nazwie
 ZBIOR = {'o-podstawa-czaszki': 'glowa', 'o-oczodol': 'glowa', 'o-twarz': 'glowa', 'o-twarz-gleboka': 'glowa', 'o-nos-i-podniebienie': 'glowa', 'o-kosc-skroniowa': 'glowa', 'o-szyja-splot-szyjny': 'szyja', 'o-szyja-gleboka': 'szyja', 'o-splot-ramienny': 'kg', 'o-ramie-i-przedramie': 'kg', 'o-reka': 'kg',
          'o-splot-ledzwiowo-krzyzowy': 'kd', 'o-udo': 'kd', 'o-podudzie': 'kd', 'o-stopa': 'kd', 'o-miednica-i-krocze': 'tulow', 'o-tulow': 'tulow', 'o-klatka-piersiowa': 'tulow', 'o-jama-brzuszna': 'tulow', 'o-uklad-autonomiczny': 'tulow'}
-def rejestr():
-    """dane/rejestr_*.json: id → wpis (rejestr decyduje o poziomie i okolicy głównej; nazwę i stronę bierze się z niego, gdy autor okolicy ich nie podał)"""
-    W = {}
-    for f in sorted((ATLAS/'dane').glob('rejestr_*.json')):
-        for q in json.loads(f.read_text()).get('struktury', []): W.setdefault(q['id'], q)
-    return W
-def sceny():
-    W = {}
-    for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
-        d = json.loads(f.read_text())
-        for k, v in d.items():
-            if isinstance(v, list):
-                for q in v:
-                    if isinstance(q, dict) and q.get('forma') == '3d' and q.get('id'):
-                        if q['id'] in W:                                       # ta sama okolica w kilku rejestrach (np. cała postać): listy się łączą, podpisy na przemian
-                            a = W[q['id']]; a['struktury'] = [*a.get('struktury', []), *(s for s in q.get('struktury', []) if s not in a.get('struktury', []))]; A, B = a.get('podpisy', []), q.get('podpisy', []); a['podpisy'] = list(dict.fromkeys(x for i in range(max(len(A), len(B))) for L in (A, B) for x in L[i:i+1]))
-                        else: W[q['id']] = q
-    return W
+def rejestr(): from nerwy import rejestry; return rejestry()
+def sceny(): from nerwy import sceny as s; return s()
+def zbior(ok):
+    """do której paczki należy okolica: głowa, szyja, tułów, kończyny, a dla pozostałych jedna paczka na rejestr (pien, kresomozgowie…) – dzięki temu plików jest mało"""
+    return ZBIOR.get(ok) or sceny().get(ok, {}).get('rejestr') or ok.replace('_', '-').removeprefix('o-')
 
 
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb')
@@ -158,6 +190,9 @@ def zapisz(nazwa, meta, dane=b''):
     t = gl+'(self.ATLAS_P=self.ATLAS_P||[]).push(["%s",%s,"%s"]);\n' % (nazwa, json.dumps(meta, ensure_ascii=False, separators=(',', ':')), b); (PACZKI/f'{nazwa}.js').write_text(t); return len(gzip.compress(t.encode(), 9))
 
 
+def nr_dla(o, p):
+    """numer rodzica albo celu po tej samej stronie ciała: struktura rysowana obustronnie ma numery nr (lewa) i nr+1 (prawa)"""
+    return -1 if p is None else p.nr+(1 if o.str == 'P' and p.str == 'LP' else 0)
 def prawy(o):
     """gałąź rysowana po obu stronach, której rodzic ma osobny przebieg po prawej: numer i ułamek na prawym rodzicu"""
     if o.str != 'LP': return None
@@ -179,13 +214,13 @@ def okolice(od=None):
 def nerwy():
     S, L, uw = zloz(); grupy = {}
     for f in PACZKI.glob('nerwy*.js'): f.unlink()
-    for o in L: q = S[o.si]; g = 'nerwy' if o.poziom <= 2 else 'nerwy-'+ZBIOR.get(q['okolica'], q['okolica'].replace('_', '-').removeprefix('o-')); grupy.setdefault(g+('' if o.zr == 'wlasne' else '-'+o.zr), []).append(o)
+    for o in L: q = S[o.si]; g = 'nerwy' if o.poziom <= 2 else 'nerwy-'+zbior(q['okolica']); grupy.setdefault(g+('' if o.zr == 'wlasne' else '-'+o.zr), []).append(o)
     pacz = {}; ile = {}
     for g, O in grupy.items():
         idx = {}; st = []; od = []; dane = bytearray(); wej = O[0].poziom <= 2
         for o in O:
             if o.si not in idx: idx[o.si] = len(st); st.append(opis(S[o.si]))
-            od.append([o.nr, idx[o.si], o.str, len(o.K), o.pocz, o.odC.nr if o.odC is not None else -1, o.odU, o.kon, o.doC.nr if o.doC is not None else -1, o.doU, o.poziom, (1 if o.odC is not None and o.odC.str == 'LP' else 0)+(2 if o.doC is not None and o.doC.str == 'LP' else 0)]+(po if (po := prawy(o)) else [])); q = np.round(o.K/KROK).astype(int); d = np.diff(np.vstack([[0, 0, 0], q]), axis=0); rr = np.clip(np.round(o.kr/KROK_R), 2, 255).astype(int)
+            od.append([o.nr, idx[o.si], o.str, len(o.K), o.pocz, nr_dla(o, o.odC), o.odU, o.kon, nr_dla(o, o.doC), o.doU, o.poziom, (1 if o.odC is not None and o.odC.str == 'LP' else 0)+(2 if o.doC is not None and o.doC.str == 'LP' else 0)+(4 if o.zlanie else 0)]+(po if (po := prawy(o)) else [])); q = np.round(o.K/KROK).astype(int); d = np.diff(np.vstack([[0, 0, 0], q]), axis=0); rr = np.clip(np.round(o.kr/KROK_R), 2, 255).astype(int)
             for (x, y, z), r in zip(d, rr): dane += struct.pack('<hhhB', x, y, z, r)
         w = zapisz(g, dict(typ='nerwy', zr=O[0].zr, st=st, od=od), bytes(dane)); P = np.concatenate([o.K for o in O]); c = (P.min(0)+P.max(0))/2; lus = all(o.str == 'LP' for o in O)
         pacz[g] = dict(typ='nerwy', kB=round(w/1024, 1), ile=len(O), **({'zr': O[0].zr} if O[0].zr != 'wlasne' else {}), **({'wejscie': 1} if wej else {})); ile[g] = (len(O), sum(len(o.K) for o in O), w)
@@ -289,11 +324,11 @@ def wlasne():
         for i, b in op.items():
             v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
             s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); A = np.stack([ao*255, np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1')
-            lp = b['strona'] == 'L+P'; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+ZBIOR.get(RJ.get(i, {}).get('okolica') or d['okolica'], d['okolica'].removeprefix('o-')); g += '' if b.get('zr', 'wlasne') == 'wlasne' else '-'+b['zr']
+            lp = b['strona'] == 'L+P'; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok_ if (ok_ := RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica']); g += '' if b.get('zr', 'wlasne') == 'wlasne' else '-'+b['zr']
             e = dict(id=i, n=b['n'], la=po[i].get('la'), g={'rdzen': 'rdzen', 'mozg': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None); gr.setdefault((g, b.get('zr', 'wlasne'), pz == 1), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
     for n in [n for n in P if n.startswith('bryly-')]: del P[n]; (PACZKI/f'{n}.js').unlink(missing_ok=True)
     for (g, zr, wej), L in gr.items():
-        lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, **({'wejscie': 1} if wej else {}), **({'lustro': 1} if lus else {})))
+        lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, wlasne=1, **({'wejscie': 1} if wej else {'od': 1.5}), **({'lustro': 1} if lus else {})))
     f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
 
 

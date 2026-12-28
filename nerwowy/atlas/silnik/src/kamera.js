@@ -4,7 +4,7 @@
 //   stuknięcie dwoma palcami oddala · dwa stuknięcia przybliżają · dwa stuknięcia z przeciągnięciem = przybliżanie jednym palcem · przytrzymanie = lupa z nazwą
 //   dotknięcie w trakcie rozpędu tylko zatrzymuje · mysz i rysik: przeciąganie obraca, prawy przycisk przesuwa · gładzik: dwa palce przesuwają, rozsunięcie przybliża
 // Odległość kamery nigdy nie spada poniżej D_MIN (dalsze przybliżanie zwęża kąt), więc kamera nie wchodzi do wnętrza ciała.
-const D0 = 4200, D_MIN = 1150, RAD = Math.PI / 180;
+const D0 = 5420, D_MIN = 1150, RAD = Math.PI / 180;
 export const ogr = (x, a, b) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { const t = ogr((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 export const SRODEK = [0, -92, 782], WYS = 1735, SZER = 700;                 // środek i wymiary postaci (mm); szerokość z rękami przy ciele
 const PUDLO = [[-430, 430], [-240, 110], [-75, 1640]];

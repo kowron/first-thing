@@ -21,7 +21,8 @@ in vec3 vP;in vec3 vN;in vec3 vC;in vec4 vL;in vec3 vW;in float vZ;flat in vec4 
 uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float uJasnB,uAO,uBrzegB,uWyroznM,uPrzygasM,uKrzyw,uKuleM;
 uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
 // skóra: malowany obszar unerwienia (vZ > 0 wewnątrz), z miękkim brzegiem
-uniform vec3 uObszarB;uniform float uObszarM,uObszarK;
+uniform vec3 uObszarB;uniform float uObszarM,uObszarK,uObszarW;                                     // barwa, moc, grubość obrysu (piksele ekranu), krycie wypełnienia
+float obrysPola(float g){return 1.-smoothstep(uObszarK-.8,uObszarK+.8,abs(vZ)/g);}
 float okno(){if(uOkno<=0.)return 1.;vec4 m=texture(uMaska,gl_FragCoord.xy/uEkran);if(m.a<.01)return 1.;float z=uZakres.x+(uZakres.y-uZakres.x)*m.g/m.a;return 1.-uOkno*smoothstep(.02,.75,m.r)*smoothstep(-.5,2.,z+vP.z);}
 // miękki cień, który nerw rzuca na to, co pod nim leży: liczony z mapy głębi nerwów, więc działa przy każdym obrocie
 uniform highp sampler2D uGlN;uniform vec2 uZak;uniform float uCienNe,uPxMm;uniform vec3 uCienNb;
@@ -38,7 +39,7 @@ vec3 cieniuj(vec3 N,vec3 V,float nv){
  c*=s;c*=1.+uKrzyw*(vC.z-.5);
  c+=pow(max(dot(N,H),0.),mix(70.,9.,vD.w))*vB.w*ao;c+=k*pow(1.-nv,3.)*uBrzegB*ao;
  return c;}
-vec3 stany(vec3 c,float nv){c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);c=mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ),b=1.-smoothstep(0.,uObszarK,abs(vZ));c=mix(c,uObszarB*(.62+.46*nv)+b*b*.16,w*uObszarM*(.86+.14*b));}return c;}`;
+vec3 stany(vec3 c,float nv){c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);c=mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);if(uObszarM>0.){float g=fwidth(vZ)+1e-5,w=smoothstep(-g,g,vZ),b=obrysPola(g);c=mix(c,uObszarB*mix(.70+.46*nv,1.,b),w*uObszarM);}return c;}`;
 const FPEL = `${WSP}
 void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA
@@ -50,12 +51,12 @@ const FDUCH = `${WSP}
 uniform vec4 uDuch;uniform vec3 uDuchB,uDuchBrz;uniform float uDuchBarwa,uDuchSw;                 // [krycie środka, krycie brzegu, ostrość brzegu, −]
 void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),f=pow(1.-nv,uDuch.z);
  vec3 c=mix(mix(uDuchB,vB.rgb,uDuchBarwa),uDuchBrz,f);c=mix(c,cieniuj(N,V,nv),uDuchSw);
- float a=mix(uDuch.x,uDuch.y,f)*mix(1.,1.25,1.-vC.x);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ),b=1.-smoothstep(0.,uObszarK,abs(vZ));a=mix(a,max(a,.30+.38*b*b+.18*f),w*uObszarM);}
+ float a=mix(uDuch.x,uDuch.y,f)*mix(1.,1.25,1.-vC.x);float pole=0.;if(uObszarM>0.){float g=fwidth(vZ)+1e-5;pole=smoothstep(-g,g,vZ)*uObszarM;a=mix(a,max(a,uObszarW+(.92-uObszarW)*obrysPola(g)+.18*f),pole);}
  a=mix(a,max(a,.62),vA.y*uWyroznM)*mix(1.,.45,vA.z*uPrzygasM);
 #ifdef SZKLO
  a*=vB.w<0.?0.:(1.-smoothstep(.42,.58,okno()))*vA.x;if(a<.004)discard;
 #else
- a*=vA.x*mix(okno(),1.,.45);
+ a*=mix(vA.x,min(1.,vA.x*3.),pole)*mix(okno(),1.,.45);
 #endif
  wy=vec4(sr(stany(c,nv)),clamp(a,0.,1.));}`;
 const FPUSTY = `${WSP}void main(){tnij(vW);
