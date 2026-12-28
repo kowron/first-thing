@@ -1,6 +1,6 @@
 # Rejestr struktur: obwodowy układ nerwowy
 
-748 struktur – to samo co w `rejestr_obwodowy.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_obwodowy.json`.
+761 struktur – to samo co w `rejestr_obwodowy.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_obwodowy.json`.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (bez oznaczenia: tom V Bochenka) · p1–p4: poziom · gdzie (3D, S – schemat) · włókna · segmenty rdzenia · czy jest gotowa bryła 3D (przy nazwach zbiorczych: „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność gałęzi = kolejność odchodzenia lub opisu.
 
@@ -10,20 +10,20 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 |---|---|
 | nerwy rdzeniowe | 50 |
 | splot szyjny | 29 |
-| splot ramienny | 104 |
-| splot lędźwiowo-krzyżowy | 125 |
+| splot ramienny | 105 |
+| splot lędźwiowo-krzyżowy | 130 |
 | dermatomy | 3 |
-| nerwy czaszkowe | 304 |
+| nerwy czaszkowe | 305 |
 | splot gardłowy | 1 |
-| układ nerwowy autonomiczny | 132 |
+| układ nerwowy autonomiczny | 138 |
 
 ## nerwy rdzeniowe
 
 - nerwy rdzeniowe – *nervi spinales* · s. 10 · p1 · 3D+S · mieszane · nazwa zbiorcza · `nerwy-rdzeniowe`
   - nerwy szyjne – *nervi cervicales* · s. 10 · p2 · 3D+S · mieszane · ×8 · bryła jest · `nerwy-szyjne`
   - nerwy piersiowe – *nervi thoracici* · s. 10 · p2 · 3D+S · mieszane · ×12 · bryła częściowa · `nerwy-piersiowe`
-  - nerwy lędźwiowe – *nervi lumbales* · s. 10 · p2 · 3D+S · mieszane · ×5 · bryła jest · `nerwy-ledzwiowe`
-  - nerwy krzyżowe – *nervi sacrales* · s. 10 · p2 · 3D+S · mieszane · ×5 · bryła jest · `nerwy-krzyzowe`
+  - nerwy lędźwiowe – *nervi lumbales* · s. 10 · p2 · 3D+S · mieszane · ×5 · bryła częściowa · `nerwy-ledzwiowe`
+  - nerwy krzyżowe – *nervi sacrales* · s. 10 · p2 · 3D+S · mieszane · ×5 · bryła częściowa · `nerwy-krzyzowe`
   - nerw guziczny – *nervus coccygeus* · s. 10 · p2 · 3D+S · mieszane · bryła jest · `nerw-guziczny`
   - nerw rdzeniowy – *nervus spinalis* · s. 10 · p4 · S · mieszane · nazwa zbiorcza · `nerw-rdzeniowy`
     - nanerwie – *epineurium* · s. 4 · p4 · S · `nanerwie`
@@ -32,7 +32,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - pęczek włókien nerwowych · s. 3 · p4 · S · `peczek-wlokien-nerwowych`
     - korzeń brzuszny – *radix ventralis* · s. 10 · p2 · 3D+S · ruchowe · bryła jest · `korzen-brzuszny`
     - korzeń grzbietowy – *radix dorsalis* · s. 10 · p2 · 3D+S · czuciowe · bryła jest · `korzen-grzbietowy`
-      - zwój rdzeniowy – *ganglion spinale* · s. 10 · p2 · 3D+S · czuciowe · bryła jest · `zwoj-rdzeniowy`
+      - zwój rdzeniowy – *ganglion spinale* · s. 10 · p2 · 3D+S · czuciowe · bryła częściowa · `zwoj-rdzeniowy`
     - nici korzeniowe – *fila radicularia* · s. 13 · p3 · 3D+S · bryły brak · `nici-korzeniowe`
     - pień nerwu rdzeniowego – *truncus nervi spinalis* · s. 10 · p2 · 3D+S · mieszane · bryła częściowa · `pien-nerwu-rdzeniowego`
       - gałąź oponowa nerwu rdzeniowego – *ramus meningeus nervi spinalis* · s. 10 · p3 · 3D+S · czuciowe, współczulne · bryły brak · `galaz-oponowa-nerwu-rdzeniowego`
@@ -130,6 +130,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 ### nerwy krótkie splotu ramiennego
 
 - nerwy krótkie splotu ramiennego · s. 40 · p4 · S · mieszane · nazwa zbiorcza · `nerwy-krotkie-splotu-ramiennego`
+  - gałęzie splotu ramiennego do głębokich mięśni szyi · s. 42 · p4 · S · ruchowe · `galezie-splotu-ramiennego-do-glebokich-miesni-szyi`
   - nerw grzbietowy łopatki – *nervus dorsalis scapulae* · s. 42 · p2 · 3D+S · ruchowe · C5 (C4, C6) · bryła jest · `nerw-grzbietowy-lopatki`
   - nerw piersiowy długi – *nervus thoracicus longus* · s. 42 · p2 · 3D+S · ruchowe · C5–C7 · bryła jest · `nerw-piersiowy-dlugi`
   - nerw podobojczykowy – *nervus subclavius* · s. 42 · p3 · 3D+S · ruchowe · C5 (C4, C6) · bryła jest · `nerw-podobojczykowy`
@@ -248,18 +249,20 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - rozstęp naczyń · s. 102 · p4 · 3D+S · miejsce · `rozstep-naczyn`
   - nerw skórny boczny uda – *nervus cutaneus femoris lateralis* · s. 103 · p2 · 3D+S · czuciowe · L2, L3 · bryła jest · `nerw-skorny-boczny-uda`
     - gałąź przednia nerwu skórnego bocznego uda · s. 103 · p4 · 3D+S · czuciowe · bryła częściowa · `galaz-przednia-nerwu-skornego-bocznego-uda`
+    - gałąź tylna nerwu skórnego bocznego uda · s. 103 · p4 · 3D+S · czuciowe · bryły brak · `galaz-tylna-nerwu-skornego-bocznego-uda`
   - nerw udowy – *nervus femoralis* · s. 105 · p1 · 3D+S · mieszane · L2–L4 · bryła jest · `nerw-udowy`
     - rozstęp mięśni · s. 108 · p3 · 3D+S · miejsce · `rozstep-miesni`
-    - gałęzie mięśniowe bliższe nerwu udowego – *rami musculares proximales nervi femoralis* · s. 108 · p3 · 3D+S · ruchowe · bryła jest · `galezie-miesniowe-blizsze-nerwu-udowego`
+    - gałęzie mięśniowe bliższe nerwu udowego – *rami musculares proximales nervi femoralis* · s. 108 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-miesniowe-blizsze-nerwu-udowego`
     - gałęzie stawowe nerwu udowego – *rami articulares nervi femoralis* · s. 109 · p4 · S · czuciowe · `galezie-stawowe-nerwu-udowego`
     - gałąź do mięśnia grzebieniowego – *ramus pectineus* · s. 109 · p3 · 3D+S · mieszane · bryła częściowa · `galaz-do-miesnia-grzebieniowego`
     - gałęzie naczyniowe nerwu udowego – *rami vasculares nervi femoralis* · s. 109 · p4 · S · współczulne · `galezie-naczyniowe-nerwu-udowego`
     - gałęzie skórne przednie nerwu udowego – *rami cutanei anteriores nervi femoralis* · s. 109 · p2 · 3D+S · czuciowe · bryła jest · `galezie-skorne-przednie-nerwu-udowego`
     - gałęzie do mięśnia krawieckiego – *rami sartorii* · s. 110 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-do-miesnia-krawieckiego`
-    - gałęzie mięśniowe dalsze nerwu udowego – *rami musculares distales nervi femoralis* · s. 110 · p3 · 3D+S · ruchowe · bryła jest · `galezie-miesniowe-dalsze-nerwu-udowego`
+    - gałęzie mięśniowe dalsze nerwu udowego – *rami musculares distales nervi femoralis* · s. 110 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-miesniowe-dalsze-nerwu-udowego`
     - nerw udowo-goleniowy – *nervus saphenus* · s. 110 · p1 · 3D+S · czuciowe · bryła jest · `nerw-udowo-goleniowy`
       - kanał przywodzicieli · s. 110 · p3 · 3D+S · miejsce · `kanal-przywodzicieli`
         - błona przywodzicielowo-obszerna – *membrana vastoadductoria* · s. 110 · p4 · 3D+S · bryły brak · `blona-przywodzicielowo-obszerna`
+      - gałąź skórna uda nerwu udowo-goleniowego · s. 111 · p4 · S · czuciowe · `galaz-skorna-uda-nerwu-udowo-goleniowego`
       - gałąź stawowa nerwu udowo-goleniowego do stawu kolanowego · s. 111 · p4 · S · czuciowe · `galaz-stawowa-nerwu-udowo-goleniowego-do-stawu-kolanowego`
       - gałąź podrzepkowa – *ramus infrapatellaris* · s. 111 · p3 · 3D+S · czuciowe · bryła jest · `galaz-podrzepkowa`
       - gałęzie skórne przyśrodkowe goleni – *rami cutanei cruris mediales* · s. 111 · p3 · 3D+S · czuciowe · bryła jest · `galezie-skorne-przysrodkowe-goleni`
@@ -284,6 +287,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - splot sromowy – *plexus pudendus* · s. 117 · p4 · S · mieszane · S4, S5 · nazwa zbiorcza · `splot-sromowy`
   - splot guziczny – *plexus coccygeus* · s. 117 · p3 · 3D+S · mieszane · S4, S5, Co1 · bryła częściowa · `splot-guziczny`
     - nerwy odbytowo-guziczne – *nervi anococcygei* · s. 146 · p4 · 3D+S · czuciowe · bryły brak · `nerwy-odbytowo-guziczne`
+    - gałęzie mięśniowe splotu guzicznego · s. 146 · p4 · S · ruchowe · `galezie-miesniowe-splotu-guzicznego`
   - gałęzie krótkie splotu krzyżowego · s. 117 · p4 · S · ruchowe · nazwa zbiorcza · `galezie-krotkie-splotu-krzyzowego`
     - gałąź do mięśnia gruszkowatego · s. 117 · p4 · 3D+S · ruchowe · S1, S2 · bryła jest · `galaz-do-miesnia-gruszkowatego`
     - gałąź do mięśnia zasłaniacza wewnętrznego i bliźniaczego górnego · s. 117 · p4 · 3D+S · ruchowe · L5, S1, S2 · bryła jest · `galaz-do-miesnia-zaslaniacza-wewnetrznego-i-blizniaczego-gornego`
@@ -315,6 +319,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - gałęzie piętowe przyśrodkowe – *rami calcanei mediales* · s. 129 · p3 · 3D+S · czuciowe · bryła jest · `galezie-pietowe-przysrodkowe`
         - kanał kostki przyśrodkowej · s. 126 · p2 · 3D+S · miejsce · `kanal-kostki-przysrodkowej`
         - nerw podeszwowy przyśrodkowy – *nervus plantaris medialis* · s. 130 · p2 · 3D+S · mieszane · bryła jest · `nerw-podeszwowy-przysrodkowy`
+          - gałąź skórna nerwu podeszwowego przyśrodkowego · s. 131 · p4 · 3D+S · czuciowe · bryły brak · `galaz-skorna-nerwu-podeszwowego-przysrodkowego`
           - gałęzie mięśniowe nerwu podeszwowego przyśrodkowego · s. 131 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-miesniowe-nerwu-podeszwowego-przysrodkowego`
           - nerw podeszwowy właściwy palca pierwszego – *nervus digitalis plantaris proprius I* · s. 131 · p4 · 3D+S · czuciowe · bryła jest · `nerw-podeszwowy-wlasciwy-palca-pierwszego`
           - nerwy podeszwowe wspólne palców – *nervi digitales plantares communes* · s. 131 · p3 · 3D+S · mieszane · ×3 · bryła jest · `nerwy-podeszwowe-wspolne-palcow`
@@ -330,6 +335,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
         - szyjka strzałki · s. 134 · p3 · 3D+S · miejsce · `szyjka-strzalki`
         - gałęzie stawowe nerwu strzałkowego wspólnego – *rami articulares nervi peronei communis* · s. 135 · p4 · S · czuciowe · `galezie-stawowe-nerwu-strzalkowego-wspolnego`
         - nerw skórny boczny łydki – *nervus cutaneus surae lateralis* · s. 135 · p2 · 3D+S · czuciowe · bryła jest · `nerw-skorny-boczny-lydki`
+          - gałąź przednia nerwu skórnego bocznego łydki · s. 135 · p4 · 3D+S · czuciowe · bryła częściowa · `galaz-przednia-nerwu-skornego-bocznego-lydki`
           - gałąź łącząca strzałkowa – *ramus communicans peroneus* · s. 126 · p3 · 3D+S · czuciowe · bryła jest · `galaz-laczaca-strzalkowa`
         - nerw strzałkowy powierzchowny – *nervus peroneus superficialis* · s. 135 · p2 · 3D+S · mieszane · bryła jest · `nerw-strzalkowy-powierzchowny`
           - gałęzie mięśniowe nerwu strzałkowego powierzchownego – *rami musculares nervi peronei superficialis* · s. 135 · p3 · 3D+S · ruchowe · bryła częściowa · `galezie-miesniowe-nerwu-strzalkowego-powierzchownego`
@@ -386,7 +392,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - nerw przedsionkowo-ślimakowy – *nervus vestibulocochlearis* · s. 161 · p2 · 3D+S · czuciowe · bryła jest · `nerw-przedsionkowo-slimakowy`
   - korzeń górny nerwu przedsionkowo-ślimakowego – *radix superior nervi vestibulocochlearis* · s. 172 · p4 · S · czuciowe · `korzen-gorny-nerwu-przedsionkowo-slimakowego`
   - korzeń dolny nerwu przedsionkowo-ślimakowego – *radix inferior nervi vestibulocochlearis* · s. 172 · p4 · S · czuciowe · `korzen-dolny-nerwu-przedsionkowo-slimakowego`
-  - część przedsionkowa nerwu przedsionkowo-ślimakowego – *pars vestibularis nervi vestibulocochlearis* · s. 170 · p2 · 3D+S · czuciowe · bryła częściowa · `czesc-przedsionkowa-nerwu-przedsionkowo-slimakowego`
+  - część przedsionkowa nerwu przedsionkowo-ślimakowego – *pars vestibularis nervi vestibulocochlearis* · s. 170 · p2 · 3D+S · czuciowe · bryła jest · `czesc-przedsionkowa-nerwu-przedsionkowo-slimakowego`
     - zwój przedsionkowy – *ganglion vestibulare* · s. 170 · p2 · 3D+S · czuciowe · bryły brak · `zwoj-przedsionkowy`
       - gałąź górna nerwu przedsionka – *ramus superior nervi vestibuli* · s. 171 · p3 · 3D+S · czuciowe · bryły brak · `galaz-gorna-nerwu-przedsionka`
         - nerw bańkowy przedni – *nervus ampullaris anterior* · s. 170 · p4 · 3D+S · czuciowe · bryły brak · `nerw-bankowy-przedni`
@@ -466,7 +472,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - jądro czuciowe główne nerwu trójdzielnego – *nucleus sensorius principalis nervi trigemini* · s. 182 · p4 · S · czuciowe · `jadro-czuciowe-glowne-nerwu-trojdzielnego`
     - jądro pasma rdzeniowego nerwu trójdzielnego – *nucleus tractus spinalis nervi trigemini* · s. 182 · p4 · S · czuciowe · `jadro-pasma-rdzeniowego-nerwu-trojdzielnego`
     - jądro pasma śródmózgowiowego nerwu trójdzielnego – *nucleus tractus mesencephalici nervi trigemini* · s. 182 · p4 · S · czuciowe · `jadro-pasma-srodmozgowiowego-nerwu-trojdzielnego`
-  - część mniejsza nerwu trójdzielnego – *portio minor nervi trigemini* · s. 181 · p2 · 3D+S · ruchowe · bryły brak · `czesc-mniejsza-nerwu-trojdzielnego`
+  - część mniejsza nerwu trójdzielnego – *portio minor nervi trigemini* · s. 181 · p2 · 3D+S · ruchowe · bryła jest · `czesc-mniejsza-nerwu-trojdzielnego`
     - jądro ruchowe nerwu trójdzielnego – *nucleus motorius nervi trigemini* · s. 182 · p4 · S · ruchowe · `jadro-ruchowe-nerwu-trojdzielnego`
   - zwój troisty – *ganglion trigeminale* · s. 181 · p2 · 3D+S · czuciowe · bryły brak · `zwoj-troisty`
     - jama zwoju troistego – *cavum trigeminale* · s. 182 · p3 · 3D+S · miejsce · `jama-zwoju-troistego`
@@ -519,7 +525,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - nerw żuchwowy – *nervus mandibularis* · s. 198 · p2 · 3D+S · ruchowe, czuciowe · bryła jest · `nerw-zuchwowy`
     - otwór owalny – *foramen ovale* · s. 198 · p2 · 3D+S · miejsce · `otwor-owalny`
     - dół podskroniowy · s. 198 · p2 · 3D+S · miejsce · `dol-podskroniowy`
-    - gałąź oponowa nerwu żuchwowego – *ramus meningeus nervi mandibularis* · s. 198 · p3 · 3D+S · czuciowe · bryły brak · `galaz-oponowa-nerwu-zuchwowego`
+    - gałąź oponowa nerwu żuchwowego – *ramus meningeus nervi mandibularis* · s. 198 · p3 · 3D+S · czuciowe · bryła jest · `galaz-oponowa-nerwu-zuchwowego`
       - otwór kolcowy · s. 198 · p4 · 3D+S · miejsce · `otwor-kolcowy`
     - wspólny pień dla mięśni żwaczowych – *nervus masticatorius* · s. 198 · p4 · S · ruchowe · `wspolny-pien-dla-miesni-zwaczowych`
     - nerw żwaczowy – *nervus massetericus* · s. 199 · p3 · 3D+S · ruchowe · bryła jest · `nerw-zwaczowy`
@@ -544,7 +550,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - kanał żuchwy · s. 203 · p3 · 3D+S · miejsce · `kanal-zuchwy`
       - nerw żuchwowo-gnykowy – *nervus mylohyoideus* · s. 204 · p3 · 3D+S · ruchowe, czuciowe · bryła jest · `nerw-zuchwowo-gnykowy`
       - splot zębowy dolny – *plexus dentalis inferior* · s. 204 · p3 · 3D+S · czuciowe · bryły brak · `splot-zebowy-dolny`
-        - gałęzie zębowe dolne – *rami dentales inferiores* · s. 204 · p4 · 3D+S · czuciowe · bryła jest · `galezie-zebowe-dolne`
+        - gałęzie zębowe dolne – *rami dentales inferiores* · s. 204 · p4 · 3D+S · czuciowe · bryła częściowa · `galezie-zebowe-dolne`
         - gałęzie dziąsłowe dolne – *rami gingivales inferiores* · s. 204 · p4 · 3D+S · czuciowe · bryły brak · `galezie-dziaslowe-dolne`
       - nerw bródkowy – *nervus mentalis* · s. 204 · p2 · 3D+S · czuciowe · bryła jest · `nerw-brodkowy`
         - otwór bródkowy · s. 204 · p3 · 3D+S · miejsce · `otwor-brodkowy`
@@ -638,7 +644,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - część rdzeniowa nerwu dodatkowego – *nervus accessorius spinalis* · s. 238 · p3 · 3D+S · ruchowe · bryła częściowa · `czesc-rdzeniowa-nerwu-dodatkowego`
     - otwór wielki · s. 238 · p3 · 3D+S · miejsce · `otwor-wielki`
   - gałąź wewnętrzna nerwu dodatkowego – *ramus internus nervi accessorii* · s. 238 · p2 · 3D+S · ruchowe · bryły brak · `galaz-wewnetrzna-nerwu-dodatkowego`
-  - gałąź zewnętrzna nerwu dodatkowego – *ramus externus nervi accessorii* · s. 238 · p2 · 3D+S · ruchowe · bryła jest · `galaz-zewnetrzna-nerwu-dodatkowego`
+  - gałąź zewnętrzna nerwu dodatkowego – *ramus externus nervi accessorii* · s. 238 · p2 · 3D+S · ruchowe · bryła częściowa · `galaz-zewnetrzna-nerwu-dodatkowego`
 
 ### nerw podjęzykowy
 
@@ -666,6 +672,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - gałęzie gardłowe nerwu błędnego – *rami pharyngei nervi vagi* · s. 230 · p3 · 3D+S · ruchowe, czuciowe, przywspółczulne · bryły brak · `galezie-gardlowe-nerwu-blednego`
   - nerw krtaniowy górny – *nervus laryngeus superior* · s. 230 · p2 · 3D+S · ruchowe, czuciowe, smakowe, przywspółczulne · bryły brak · `nerw-krtaniowy-gorny`
     - gałąź zewnętrzna nerwu krtaniowego górnego – *ramus externus nervi laryngei superioris* · s. 232 · p3 · 3D+S · ruchowe, czuciowe · bryły brak · `galaz-zewnetrzna-nerwu-krtaniowego-gornego`
+    - gałąź sercowa nerwu krtaniowego górnego – *ramus cardiacus nervi laryngei superioris* · s. 233 · p4 · S · `galaz-sercowa-nerwu-krtaniowego-gornego`
     - gałąź wewnętrzna nerwu krtaniowego górnego – *ramus internus nervi laryngei superioris* · s. 233 · p3 · 3D+S · czuciowe · bryły brak · `galaz-wewnetrzna-nerwu-krtaniowego-gornego`
       - fałd nerwu krtaniowego – *plica nervi laryngei* · s. 233 · p4 · S · `fald-nerwu-krtaniowego`
       - gałęzie nagłośniowe – *rami epiglottici* · s. 233 · p4 · S · czuciowe · `galezie-naglosniowe`
@@ -683,7 +690,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - gałąź tylna nerwu krtaniowego dolnego – *ramus posterior nervi laryngei inferioris* · s. 234 · p3 · 3D+S · ruchowe · bryły brak · `galaz-tylna-nerwu-krtaniowego-dolnego`
   - gałęzie sercowe piersiowe – *rami cardiaci thoracici* · s. 235 · p3 · 3D+S · przywspółczulne · bryły brak · `galezie-sercowe-piersiowe`
   - gałęzie tchawicze dolne – *rami tracheales inferiores* · s. 235 · p4 · 3D+S · czuciowe, przywspółczulne · bryły brak · `galezie-tchawicze-dolne`
-  - gałęzie oskrzelowe – *rami bronchiales* · s. 235 · p3 · 3D+S · przywspółczulne, czuciowe · bryły brak · `galezie-oskrzelowe`
+  - gałęzie oskrzelowe – *rami bronchiales* · s. 235 · p3 · 3D+S · przywspółczulne, czuciowe · ×2 · bryły brak · `galezie-oskrzelowe`
   - splot przełykowy – *plexus esophageus* · s. 229 · p2 · 3D+S · przywspółczulne · bryły brak · `splot-przelykowy`
     - gałęzie przełykowe nerwu błędnego – *rami esophageales nervi vagi* · s. 235 · p4 · 3D+S · przywspółczulne, czuciowe · bryły brak · `galezie-przelykowe-nerwu-blednego`
     - pień błędny przedni – *truncus vagalis anterior* · s. 236 · p2 · 3D+S · przywspółczulne · bryła częściowa · `pien-bledny-przedni`
@@ -728,17 +735,21 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - splot szyjno-tętniczy wewnętrzny – *plexus caroticus internus* · s. 270 · p2 · 3D+S · współczulne · bryły brak · `splot-szyjno-tetniczy-wewnetrzny`
             - nerw skalisty głęboki – *nervus petrosus profundus* · s. 195 · p3 · 3D+S · współczulne · bryły brak · `nerw-skalisty-gleboki`
             - splot jamisty – *plexus cavernosus* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `splot-jamisty`
+              - gałęzie przysadkowe splotu jamistego – *rami hypophysei* · s. 271 · p4 · S · współczulne · `galezie-przysadkowe-splotu-jamistego`
               - gałęzie oczodołowe splotu jamistego – *rami orbitales plexus cavernosi* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `galezie-oczodolowe-splotu-jamistego`
             - splot oczny – *plexus ophthalmicus* · s. 271 · p4 · 3D+S · współczulne · bryły brak · `splot-oczny`
         - nerwy szyjno-tętnicze zewnętrzne – *nervi carotici externi* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `nerwy-szyjno-tetnicze-zewnetrzne`
           - splot szyjno-tętniczy zewnętrzny – *plexus caroticus externus* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `splot-szyjno-tetniczy-zewnetrzny`
             - splot szyjno-tętniczy wspólny – *plexus caroticus communis* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `splot-szyjno-tetniczy-wspolny`
             - splot tętnicy twarzowej – *plexus facialis* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `splot-tetnicy-twarzowej`
+            - splot tętnicy usznej tylnej – *plexus auricularis posterior* · s. 271 · p4 · S · współczulne · `splot-tetnicy-usznej-tylnej`
+            - splot tętnicy skroniowej powierzchownej – *plexus temporalis superficialis* · s. 271 · p4 · S · współczulne · `splot-tetnicy-skroniowej-powierzchownej`
             - splot tętnicy oponowej środkowej – *plexus meningeus medius* · s. 271 · p3 · 3D+S · współczulne · bryły brak · `splot-tetnicy-oponowej-srodkowej`
         - gałęzie krtaniowo-gardłowe – *rami laryngopharyngei* · s. 272 · p3 · 3D+S · współczulne · bryły brak · `galezie-krtaniowo-gardlowe`
       - zwój szyjny środkowy – *ganglion cervicale medium* · s. 258 · p2 · 3D+S · współczulne · bryły brak · `zwoj-szyjny-srodkowy`
         - nerwy szyjno-tętnicze wspólne – *nervi carotici communes* · s. 271 · p4 · S · współczulne · `nerwy-szyjno-tetnicze-wspolne`
         - gałęzie tarczowe – *rami thyroidei* · s. 272 · p4 · S · współczulne · `galezie-tarczowe`
+        - gałęzie przytarczowe – *rami parathyroidei* · s. 272 · p4 · S · współczulne · `galezie-przytarczowe`
       - zwój kręgowy – *ganglion vertebrale* · s. 258 · p3 · 3D+S · współczulne · bryły brak · `zwoj-kregowy`
       - zwój szyjny dolny – *ganglion cervicale inferius* · s. 258 · p4 · S · współczulne · `zwoj-szyjny-dolny`
       - zwój szyjno-piersiowy – *ganglion cervicothoracicum* · s. 258 · p2 · 3D+S · współczulne · bryły brak · `zwoj-szyjno-piersiowy`
@@ -746,6 +757,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - splot kręgowy – *plexus vertebralis* · s. 272 · p3 · 3D+S · współczulne · bryły brak · `splot-kregowy`
         - splot podobojczykowy – *plexus subclavius* · s. 272 · p3 · 3D+S · współczulne · bryły brak · `splot-podobojczykowy`
           - splot tarczowy dolny – *plexus thyroideus inferior* · s. 272 · p4 · S · współczulne · `splot-tarczowy-dolny`
+          - splot tętnicy piersiowej wewnętrznej – *plexus thoracicus internus* · s. 272 · p4 · S · współczulne · `splot-tetnicy-piersiowej-wewnetrznej`
         - gałęzie przełykowe pnia współczulnego – *rami esophagei trunci sympathici* · s. 272 · p4 · S · współczulne · `galezie-przelykowe-pnia-wspolczulnego`
         - gałęzie tchawicze pnia współczulnego – *rami tracheales trunci sympathici* · s. 272 · p4 · S · współczulne · `galezie-tchawicze-pnia-wspolczulnego`
       - pętla podobojczykowa – *ansa subclavia* · s. 267 · p3 · 3D+S · współczulne · bryły brak · `petla-podobojczykowa`
@@ -811,6 +823,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - zwój przeponowy – *ganglion phrenicum* · s. 288 · p4 · S · współczulne · `zwoj-przeponowy`
     - splot nadnerczowy – *plexus suprarenalis* · s. 288 · p3 · 3D+S · współczulne · bryły brak · `splot-nadnerczowy`
     - splot nerkowy – *plexus renalis* · s. 288 · p2 · 3D+S · współczulne, przywspółczulne · bryły brak · `splot-nerkowy`
+      - zwoje nerkowe – *ganglia renalia* · s. 288 · p4 · S · współczulne · `zwoje-nerkowe`
       - splot moczowodowy – *plexus uretericus* · s. 288 · p3 · 3D+S · współczulne, przywspółczulne · bryły brak · `splot-moczowodowy`
     - splot jądrowy – *plexus testicularis* · s. 288 · p3 · 3D+S · współczulne · tylko mężczyźni · bryły brak · `splot-jadrowy`
     - splot jajnikowy – *plexus ovaricus* · s. 288 · p3 · 3D+S · współczulne · tylko kobiety · bryły brak · `splot-jajnikowy`
