@@ -12,11 +12,21 @@ def ro(Z, T):
     """promień ściany w kierunku T (rad) na poziomie Z"""
     i = np.clip((np.asarray(Z)-ZZ[0])/.5, 0, len(ZZ)-1); j = (np.asarray(T) % (2*np.pi))/(2*np.pi)*len(TT); return map_coordinates(np.concatenate([RO, RO[:, :1]], 1), [i, j], order=1, mode='nearest')
 def biegun(P): A = os_(P[..., 2]); x, y = P[..., 0]-A[..., 0], P[..., 1]-A[..., 1]; return np.hypot(x, y), np.arctan2(y, x) % (2*np.pi)
+BAJTY = []
+def platy(a): a = np.asarray(a, np.int32); z = ((a << 1) ^ (a >> 31)).astype(np.uint32); BAJTY.extend([(z & 255).astype('u1').tobytes(), (z >> 8 & 255).astype('u1').tobytes()]); assert z.max(initial=0) < 65536
 def siec(id, m, **k):
-    """zapis siatki: punkty co 1/400 mm, trójkąty, ewentualnie współrzędne włókien"""
-    v = np.round(np.asarray(m.vertices)*400).astype('<i2'); f = np.asarray(m.faces).astype('<u2' if len(v) < 65536 else '<u4'); assert len(v) < 65536; o = dict(id=id, v=base64.b64encode(v.tobytes()).decode(), t=base64.b64encode(f.tobytes()).decode(), **{a: b for a, b in k.items() if a != 'uv'})
-    if 'uv' in k: o['uv'] = base64.b64encode(np.round(np.clip(k['uv'], 0, 1)*255).astype('u1').tobytes()).decode()
-    W['siatki'].append(o); print(f"{id:46} {len(v):6} punktów {len(f):6} trójkątów"); return m
+    """zapis siatki: punkty co 1/400 mm ułożone blisko siebie, różnice między kolejnymi, osobno młodsze i starsze bajty – tak gzip pakuje najlepiej"""
+    v = np.round(np.asarray(m.vertices)*400).astype(np.int32); f = np.asarray(m.faces).astype(np.int64); uv = k.pop('uv', None); obw = k.get('obw')
+    if not obw:                                                          # kolejność punktów wzdłuż krzywej Mortona (mięśni nie ruszamy: ich kolejność mówi, gdzie na długości leży punkt)
+        q = ((v-v.min(0))*1023//max(1, np.ptp(v, 0).max())).astype(np.int64); kod = np.zeros(len(v), np.int64)
+        for b in range(10):
+            for o in range(3): kod |= (q[:, o] >> b & 1) << (3*b+o)
+        por = np.argsort(kod, kind='stable'); nr = np.empty(len(v), np.int64); nr[por] = np.arange(len(v)); v = v[por]; f = nr[f]; uv = None if uv is None else np.asarray(uv)[por]
+    naj = f.argmin(1); f = np.stack([f[np.arange(len(f)), (naj+i) % 3] for i in range(3)], 1); f = f[np.lexsort((f[:, 2], f[:, 1], f[:, 0]))]
+    for o in range(3): platy(np.diff(v[:, o], prepend=0))
+    platy(np.diff(f[:, 0], prepend=0)); platy(f[:, 1]-f[:, 0]); platy(f[:, 2]-f[:, 0])
+    if uv is not None: u = np.round(np.clip(uv, 0, 1)*255).astype('u1'); BAJTY.extend([u[:, 0].tobytes(), u[:, 1].tobytes()])
+    W['siatki'].append(dict(id=id, n=len(v), t=len(f), **({'uv': 1} if uv is not None else {}), **k)); print(f"{id:46} {len(v):6} punktów {len(f):6} trójkątów"); return m
 def rurka(id, P, r, **k): W['rurki'].append(dict(id=id, P=np.round(np.asarray(P), 2).tolist(), r=[round(float(x), 3) for x in np.atleast_1d(r)], **k))
 # ——— kości: skorupa dokoła jamy; część nad mięśniami i od strony skroni osobno (do zdjęcia)
 def kosci():
@@ -68,6 +78,7 @@ def miesnie():
     S = np.array(S)
     for i in range(len(S)): t = S[min(i+1, len(S)-1), :3]-S[max(i-1, 0), :3]; q = np.cross(t, S[i, :3]); q /= np.linalg.norm(q); S[i, 3:6] = q
     Bm['miesien-skosny-dolny'] = bryla('', S, [(0, .2), (.08, 1), (.72, 1), (.88, .3), (.95, 0), (1, 0)])
+    G = Bm['miesien-skosny-gorny'][0].sek; d = np.linalg.norm(G[:, :3]-uklad([13.3, -163.8, 1534.0]), axis=1).argmin(); G = G[d-5:d+13].copy(); G[:, 6] += .30; G[:, 7] += .30; siec('pochewka-maziowa-bloczkowa', bryla('', G, [(0, 0), (1, 0)], n=18, m=30)[0], mat='blona')          # osłonka ścięgna przy bloczku
     for id, (g, uv) in Bm.items(): siec(id, g, uv=uv, mat='miesien', obw=len(g.vertices)//len(g.sek), od={'miesien-skosny-gorny': .60, 'miesien-skosny-dolny': .30}.get(id, .62))
     return Bm
 # ——— pozostałe bryły z modelu
@@ -118,4 +129,4 @@ def oslony(Bm):
 # nerw wzrokowy: od tarczy (3 mm ku nosowi, 0,7 mm w górę) łagodnym łukiem do kanału wzrokowego
 NERW = [(3.18, .74, -10.7), (4.4, .7, -14.0), (6.2, 1.4, -18.0), (8.6, 3.6, -22.4), (11.2, 6.6, -26.6), (14.4, 9.6, -31.0), (18.2, 12.6, -35.6)]
 if __name__ == '__main__':
-    kosci(); Bm = miesnie(); reszta(); osie(); rurka('nerw-wzrokowy', gladko(NERW, 50), [1.5], mat='nerwII'); oslony(Bm); f = DANE/'oczodol.json'; f.write_text(json.dumps(W, ensure_ascii=False, separators=(',', ':'))); import gzip; print(f, f.stat().st_size//1024, 'KB, spakowane', len(gzip.compress(f.read_bytes()))//1024, 'KB; rurek', len(W['rurki']))
+    kosci(); Bm = miesnie(); reszta(); osie(); rurka('nerw-wzrokowy', gladko(NERW, 50), [1.5], mat='nerwII'); oslony(Bm); import gzip; W['b'] = base64.b64encode(gzip.compress(b''.join(BAJTY), 9, mtime=0)).decode(); f = DANE/'oczodol.json'; f.write_text(json.dumps(W, ensure_ascii=False, separators=(',', ':'))); print(f, f.stat().st_size//1024, 'KB, spakowane', len(gzip.compress(f.read_bytes()))//1024, 'KB; rurek', len(W['rurki']))
