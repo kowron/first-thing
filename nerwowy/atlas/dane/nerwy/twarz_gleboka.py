@@ -1,7 +1,7 @@
 """Szczęka, żuchwa i język – okolice głębokie twarzy (t. V, s. 180–207)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(cel=(26, -118, 1488), szer=150, wys=135, az=72, el=4))
+O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(cel=(26, -118, 1488), szer=150, wys=135, az=72, el=4), tlo=dict(mozg='duch'))
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)

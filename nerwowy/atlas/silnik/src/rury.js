@@ -3,14 +3,15 @@
 import { gesto, ramka, wMiejscu, odRodzica } from './krzywe.js';
 import { Siatka, STAN_GLSL, SRGB_GLSL } from './gl.js';
 import { TNIJ_GLSL } from './przekroj.js';
+import { KULA_GLSL } from './kule.js';
 
-export const KOL_STANU = 4;                                                  // czwórki liczb na odcinek: [wzrost, przygaszenie, wyróżnienie, najazd] [barwa rgb, impuls] [od, do (mm wyróżnienia), grubość ×, faza] [długość, koniec wolny?, początek wolny?, zwężenie]
+export const KOL_STANU = 4;                                                  // czwórki liczb na odcinek: [wzrost, przygaszenie, wyróżnienie, najazd] [barwa rgb, impuls] [od, do (mm wyróżnienia), grubość ×, numer kuli materiałowej] [długość, koniec wolny?, początek wolny?, zwężenie]
 const ATR = ['aP', 'aN', 'aT', 'aQ'];
 
 const VS = `${STAN_GLSL}
 in vec3 aP;in vec4 aN;in vec4 aT;in vec3 aQ;
 uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uPx,uMinPx,uGrub,uObwodka,uWypukl;
-out vec3 vP;out vec3 vN;out vec3 vT;out vec4 vA;flat out vec4 vS;flat out vec4 vB;flat out vec2 vH;out vec3 vW;
+out vec3 vP;out vec3 vN;out vec3 vT;out vec4 vA;flat out vec4 vS;flat out vec4 vB;flat out vec3 vH;out vec3 vW;
 void main(){
  int nr=int(aQ.z+.5);vec4 a=stan(uStan,nr,${KOL_STANU},0),b=stan(uStan,nr,${KOL_STANU},1),c=stan(uStan,nr,${KOL_STANU},2),d=stan(uStan,nr,${KOL_STANU},3);
  vec4 e=uV*vec4(aP,1.);float px=uPx/max(1.,-e.z);                                          // piksele na mm w tym miejscu
@@ -20,16 +21,16 @@ void main(){
  float zw=d.w*max(r,R/px),kon=g*(d.x+(d.y>.5?0.:zw*1.05)),t=clamp((kon-s)/max(zw,.01),0.,1.),kap=sqrt(max(0.,1.-(1.-t)*(1.-t)));
  if(d.z>.5){float t0=clamp(s/max(zw,.01),0.,1.);kap*=mix(.25,1.,sqrt(max(0.,1.-(1.-t0)*(1.-t0))));}
  vec3 n=normalize(aN.xyz+1e-5),p=aP+n*((R/px)*kap-r);e=uV*vec4(p,1.);
- vP=e.xyz;vW=p;vN=mat3(uV)*n;vT=mat3(uV)*aT.xyz;vA=vec4(R*kap,s,aN.w,px);vS=a;vB=b;vH=c.xy;
+ vP=e.xyz;vW=p;vN=mat3(uV)*n;vT=mat3(uV)*aT.xyz;vA=vec4(R*kap,s,aN.w,px);vS=a;vB=b;vH=vec3(c.xy,c.w);
  gl_Position=uPV*vec4(p,1.);if(g<=.0005)gl_Position=vec4(2.,2.,2.,1.);}`;
 
 const WSPOLNE = `${SRGB_GLSL}${TNIJ_GLSL}
-in vec3 vP;in vec3 vN;in vec3 vT;in vec4 vA;flat in vec4 vS;flat in vec4 vB;flat in vec2 vH;in vec3 vW;out vec4 wy;
+in vec3 vP;in vec3 vN;in vec3 vT;in vec4 vA;flat in vec4 vS;flat in vec4 vB;flat in vec3 vH;in vec3 vW;out vec4 wy;
 uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uTloMgla,uWyrozn,uPrzygas,uCienN;uniform float uJasn,uPolysk,uChrop,uBrzeg,uObrysM,uObrysG,uWlokna,uWlGest,uPrzygM,uImp,uImpM,uImpD,uCzas;uniform vec3 uImpB;
 float wyrozn(){float m=vS.z;if(m<=0.)return 0.;float s=vA.y,q=min(3.,.12*(vH.y-vH.x)+.01);return m*smoothstep(vH.x-q,vH.x,s)*(1.-smoothstep(vH.y,vH.y+q,s));}
 float impuls(){if(uImpM<=0.||vB.w<0.)return 0.;float d=vB.w+vA.y-uImp;return uImpM*exp(-d*d/(uImpD*uImpD));}`;
 
-const FS = `${WSPOLNE}
+const FS = `${WSPOLNE}${KULA_GLSL}uniform float uKuleM,uNoc;
 #ifdef PRZEZ
 uniform float uPrzezA,uPrzezK;
 #endif
@@ -41,18 +42,24 @@ void main(){tnij(vW);
  float w=wyrozn(),na=vS.w,prz=vS.y*(1.-w);
  // delikatne pęczki włókien wzdłuż nerwu, widać je dopiero z bliska
  float wl=uWlokna*smoothstep(7.,26.,R);if(wl>.001){float f=vA.z*6.2832*uWlGest+sin(vA.y*.11+vB.x*9.)*1.6;float h=sin(f)*.6+sin(f*2.31+vA.y*.07)*.4;vec3 B=normalize(cross(T,N));N=normalize(N+B*h*wl);}
- vec3 L=normalize(uSwiatlo),H=normalize(L+V);
+ vec3 L=normalize(uSwiatlo),H=normalize(L+V),c;
  float d=clamp((dot(N,L)+.45)/1.45,0.,1.),nb=N.y*.5+.5,d2=clamp(dot(N,normalize(uSwiatlo2)),0.,1.);
- vec3 k=mix(vB.rgb,uWyrozn,.0);k=mix(k,uWyrozn,w);
- vec3 c=k*(mix(uZiemia,uNiebo,nb)*.55+d*d*(3.-2.*d)*uJasn+d2*.18);
+ vec3 k=mix(vB.rgb,uWyrozn,w);
+ if(uKuleM>0.){                                                                                 // jedwabny sznur: światło z kuli, pęczki włókien i poprzeczny połysk dopiero z bliska
+  float bl=smoothstep(3.2,9.,R),q=vA.z*6.28318,o=sin(q*7.+vA.y*.035)*.55+sin(q*13.-vA.y*.05+1.7)*.3+sin(q*23.+vA.y*.02)*.15,do_=cos(q*7.+vA.y*.035)*.55+cos(q*13.-vA.y*.05+1.7)*.45+cos(q*23.+vA.y*.02)*.3;
+  vec3 n=normalize(vN),B=normalize(cross(T,n));n=normalize(n+B*do_*.30*bl);n=normalize(mix(n,normalize(V+vec3(-.12,.22,0.)),smoothstep(1.7,.7,R)*.75));
+  vec3 z=kula(vH.z,n,V);z*=1.-.3*bl*(.5-.5*o);z+=.035*bl*smoothstep(.2,1.,sin(vA.y*.55+sin(q*3.+vA.y*.04)*1.6+sin(vA.y*.13)*2.));z*=pow(mix(1.,mix(.62,.9,uNoc),pow(1.-nv,2.6)),2.2);
+  c=z*(vH.z>2.5?mix(vec3(1.),vB.rgb,1.):vB.rgb);k=c;
+ }else{
+ c=k*(mix(uZiemia,uNiebo,nb)*.55+d*d*(3.-2.*d)*uJasn+d2*.18);
  // tkanka przepuszcza światło: cień jest cieplejszy i bardziej nasycony niż sama barwa
  c=mix(c,c*uCienN*1.25,(1.-d)*.55);
  float sp=pow(max(dot(N,H),0.),mix(90.,14.,uChrop))*uPolysk*smoothstep(1.2,5.,R);c+=sp*mix(vec3(1.),k,.25);
- c+=k*pow(1.-nv,3.)*uBrzeg;
- c=mix(c,k*.98,smoothstep(3.,1.,R)*.7);                                                      // cienkie na ekranie: czysta barwa zamiast cieniowania
+  c+=k*pow(1.-nv,3.)*uBrzeg;
+ c=mix(c,k*.98,smoothstep(3.,1.,R)*.7);}                                                      // cienkie na ekranie: czysta barwa zamiast cieniowania
  c=mix(c,uPrzygas*(.75+.35*d),prz*uPrzygM);c+=uWyrozn*na*.22;
  float im=impuls();c=mix(c,uImpB,clamp(im,0.,1.));
- float ob=smoothstep(1.-clamp(uObrysG*2./R,0.,.8),1.,1.-nv)*uObrysM*smoothstep(1.4,3.,R);c=mix(c,k*uCienN*.28,ob*(1.-.6*prz));
+ float ob=uKuleM>0.?0.:smoothstep(1.-clamp(uObrysG*2./R,0.,.8),1.,1.-nv)*uObrysM*smoothstep(1.4,3.,R);c=mix(c,k*uCienN*.28,ob*(1.-.6*prz));
  float al=1.;
 #ifdef BLADE
  al=mix(1.,uBladeA,clamp(prz*2.-1.,0.,1.));
@@ -69,7 +76,7 @@ void main(){tnij(vW);vec3 N=normalize(vN),V=normalize(-vP);float g=clamp(dot(N,V
 const FM = `${WSPOLNE}uniform vec2 uZakres;
 void main(){float w=wyrozn();if(w<.3)discard;float z=clamp((-vP.z-uZakres.x)/(uZakres.y-uZakres.x),0.,1.),g=clamp(dot(normalize(vN),normalize(-vP)),0.,1.);wy=vec4(smoothstep(0.,.8,g)*min(1.,w*1.6),z,0.,1.);}`;
 
-export const PROGRAMY = { nerwy: [VS, FS, {}, ATR], nerwyBlade: [VS, FS, { BLADE: 1 }, ATR], nerwyPrzez: [VS, FS, { PRZEZ: 1 }, ATR], poswiata: [VS, FP, {}, ATR], maska: [VS, FM, {}, ATR] };
+export const PROGRAMY = { nerwy: [VS, FS, {}, ATR], nerwyBlade: [VS, FS, { BLADE: 1 }, ATR], nerwyPrzez: [VS, FS, { PRZEZ: 1 }, ATR], poswiata: [VS, FP, {}, ATR], maska: [VS, FM, {}, ATR], glebiaN: [VS, `${WSPOLNE}void main(){tnij(vW);if(vS.y>.5&&vS.z<.5)discard;wy=vec4(1.);}`, {}, ATR] };
 
 const boki = r => (r > 1.9 ? 14 : r > 1.1 ? 12 : r > .6 ? 10 : 8);
 const LEJ = 5, W1 = new Float32Array(13), W2 = new Float32Array(6), W3 = new Float32Array(6);

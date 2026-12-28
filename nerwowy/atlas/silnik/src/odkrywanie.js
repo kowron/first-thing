@@ -17,7 +17,7 @@ export const Odkrywanie = {
   },
   okolicaTeraz() { return this.okol && this.D.spis && this.D.spis.okolice[this.okol]; },
   /** kto odjedzie od okolicy (oddali albo przesunie kadr daleko w bok), wraca do całej postaci bez pytania */
-  odjazd(q) { if (!q || !this.sk || this.K.leci()) return; const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); if (K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (d > r * .8 + 40 || K.m < this.okM * .5) this.ustOkolice(this.W.odkrywanie.samaOkolica ? this.okolicaPod(this.okol) : null); },
+  odjazd(q) { if (!q || !this.sk || this.K.leci()) return; const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); if (K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (d > r * .8 + 40 || K.m < this.okM * .5) this.ustOkolice(this.W.odkrywanie.samaOkolica && !this.wyb ? this.okolicaPod(this.okol) : null); },
   /** po zatrzymaniu kamery: kto sam przybliżył ciało palcami, jest już w jakiejś okolicy – pokazujemy jej nerwy, a resztę wyciszamy */
   spoczynek() { if (this.W.odkrywanie.samaOkolica && !this.okol && !this.wyb && this.tryb === 'uklad' && this.K.m > this.W.odkrywanie.progi[2] * 1.1) { const n = this.okolicaPod(); if (n) { this.ustOkolice(n); this.przelicz(); } } },
   ustOkolice(id) {
@@ -34,8 +34,9 @@ export const Odkrywanie = {
     const w = this.warstwy, y = this.wyb, mi = y && y.miesnie, zmLod = this.lodOst !== this.lodWys; this.lodOst = this.lodWys;
     for (const B of this.bl.values()) {
       let s = w[B.war] || 'brak', wy = 0, pr = 0; if (y) { const swoj = mi && mi.has(B.k), sam = y.bryly && y.bryly.has(B.k); if (swoj || sam) { s = swoj && B.war === 'miesien' && this.W.poWyborze.miesnie === 'duch' ? 'duch' : 'pelny'; wy = swoj ? 1 : 0; } else if (B.war === 'miesien' && s === 'pelny' && mi && mi.size) s = 'duch'; if (!swoj && !sam && B.war === 'mozg' && y.bryly && y.bryly.size) { s = s === 'brak' ? s : 'duch'; pr = 1; } }
+      if (!y && B.str === 'P' && s !== 'brak' && this.W.jednaStrona.includes(B.war)) s = 'brak';
       if (this.tryb !== 'uklad' && !(this.trybTlo && this.trybTlo(B))) s = B.war === 'skora' ? 'duch' : 'brak';
-      B.kpC = s === 'pelny' ? 1 : 0; B.kdC = s === 'duch' ? 1 : 0; B.wC = wy; B.pC = pr; if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = wy; B.p = pr; B.zmLod = true; }
+      B.kpC = s === 'pelny' ? 1 : 0; B.kdC = s === 'duch' ? (wy ? 1 : this.W.krycieDucha[B.war] ?? 1) : 0; B.wC = wy; B.pC = pr; if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = wy; B.p = pr; B.zmLod = true; }
     }
   },
   /** paczki potrzebne przy tym, co teraz widać: dokładniejsze kości, mięśnie, narządy, drobne nerwy okolicy */

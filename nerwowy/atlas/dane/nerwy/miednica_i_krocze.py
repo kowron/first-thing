@@ -1,7 +1,7 @@
 """Miednica i krocze – nerw sromowy, splot podbrzuszny dolny (t. V, s. 120, 142–146, 290–294)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('miednica_i_krocze', 'Miednica i krocze – nerw sromowy, splot podbrzuszny dolny', widok=dict(cel=(22, -55, 828), szer=190, wys=165, az=34, el=-6))
+O = Okolica('miednica_i_krocze', 'Miednica i krocze – nerw sromowy, splot podbrzuszny dolny', widok=dict(cel=(22, -55, 828), szer=190, wys=165, az=34, el=-6), tlo=dict(kosc='duch'))
 K, PN = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego'
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 PSO, BIO, GR = 'ledzwiowy-wiekszy', 'biodrowy', 'gruszkowaty'

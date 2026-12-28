@@ -1,7 +1,7 @@
 """Oczodół (t. V, s. 167–190, 208)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(26, -132, 1530), szer=95, wys=75, az=48, el=28, poziom=3))
+O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(26, -132, 1530), szer=95, wys=75, az=48, el=28, poziom=3), tlo=dict(oko='pelny', mozg='duch'))
 M = O.z_modelu
 M('nerw wzrokowy', ['Left optic nerve'], start=(6, -110, 1536), r=(2.3, 1.9), poziom=2, wlokna='c', s_='167–169', seg='II', skr='n. wzrokowy (II)', w_kosci=[(.15, .45)])
 # ——— III, IV, VI (s. 173–179, 208) ———
