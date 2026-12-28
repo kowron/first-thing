@@ -1,6 +1,6 @@
 # Atlas układu nerwowego i zmysłów – plan i stan (prowadzi koordynator)
 
-Termin: całość gotowa do 3 stycznia. Praca ciągła. Punkty: **najwyżej 7 naraz** (Opus 2, Sonnet 1), czyli najwyżej 3 Opusy i 1 Sonnet (decyzja właściciela z 28.12, bo limit schodził za szybko; wcześniej 8). Wysiłek według rozdziału „Tempo”.
+Termin: całość gotowa do 3 stycznia. Praca ciągła. Punkty: **od 28.12 wieczorem najwyżej 5 naraz** (dwóch Opusów i jeden Sonnet; nic nie przerywać, ale po zakończeniu któregoś z trzech pracujących Opusów nie uruchamiać następnego, dopóki nie zostanie dwóch). Wcześniej: najwyżej 7 naraz (Opus 2, Sonnet 1), czyli najwyżej 3 Opusy i 1 Sonnet (decyzja właściciela z 28.12, bo limit schodził za szybko; wcześniej 8). Wysiłek według rozdziału „Tempo”.
 Zasady i ścieżki: `ZLECENIE_WSPOLNE.md`. Dziennik agentów: `STAN.md`.
 
 Strony:
