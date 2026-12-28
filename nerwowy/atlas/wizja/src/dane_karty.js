@@ -8,7 +8,7 @@ export const OKOLICE = {
   tulow: { n: 'Nerwy międzyżebrowe', la: 'nervi intercostales', k: { cx: 0, cy: 0, cz: 1290, d: 1560, az: -24, el: 4 }, gr: ['tulow'], nerwy: ['nn-miedzyzebr', 'pien-wsp', 'korz-brz', 'korz-grz'] },
   wspolczulny: { n: 'Pień współczulny', la: 'truncus sympathicus', k: { cx: 0, cy: 20, cz: 1240, d: 1150, az: -26, el: 5 }, gr: ['tulow'], nerwy: ['pien-wsp', 'nn-wsp', 'nn-miedzyzebr', 'korz-brz', 'korz-grz'] },
   ledzwie: { n: 'Splot lędźwiowo-krzyżowy', la: 'plexus lumbosacralis', k: { cx: 24, cy: 0, cz: 950, d: 1180, az: 8, el: 6 }, gr: ['kd'], nerwy: ['n-udowy', 'n-zaslonowy', 'n-sk-b-uda', 'n-bp', 'n-bpach', 'n-pu', 'n-kulszowy', 'n-sromowy', 'n-posl-g'] },
-  noga: { n: 'Nerw kulszowy i jego gałęzie', k: { cx: 90, cy: 20, cz: 500, d: 2800, az: 158, el: 3 }, gr: ['kd'], nerwy: ['n-kulszowy', 'n-piszcz', 'n-strz-wsp', 'n-sk-t-uda', 'n-lydkowy', 'n-sk-pr-lydki', 'n-posl-g'] },
+  noga: { n: 'Nerw kulszowy', k: { cx: 90, cy: 20, cz: 500, d: 2800, az: 158, el: 3 }, gr: ['kd'], nerwy: ['n-kulszowy', 'n-piszcz', 'n-strz-wsp', 'n-sk-t-uda', 'n-lydkowy', 'n-sk-pr-lydki', 'n-posl-g'] },
 };
 /** napisy na całej postaci: nazwa, dokąd prowadzi, punkt na ciele, strona */
 export const NAPISY_CALOSCI = [

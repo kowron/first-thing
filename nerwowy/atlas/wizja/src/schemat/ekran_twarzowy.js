@@ -1,11 +1,11 @@
 // Ekran: drzewko nerwu twarzowego. Dotknięcie gałęzi zostawia jej włókna; „Przetnij” w dowolnym miejscu pnia pokazuje, czego zabraknie.
-import { rysuj, GALEZIE, SKUTKI } from './nerw_twarzowy.js'; import { h, ik, ZNAK, gora, guzik } from '../ui.js';
+import { rysuj, GALEZIE, SKUTKI } from './nerw_twarzowy.js'; import { h, ik, ZNAK, gora, guzik, doWybranego } from '../ui.js';
 export function ekranTwarzowy(host, { naPostaci, wroc } = {}) {
   const w = h('div', { class: 'warstwa kartka' }), pl = h('div', { class: 'warstwa plansza' }); const { svg, S, dod } = rysuj(pl); let tryb = 'ogladaj';
   const karta = h('aside', { class: 'karta mleko', 'aria-live': 'polite' }), noz = guzik('nozyczki', 'Przetnij', () => ustTryb(tryb === 'tnij' ? 'ogladaj' : 'tnij'), { 'aria-pressed': 'false' });
   w.append(pl, gora({ tytul: 'Nerw twarzowy', la: 'nervus facialis (VII)', wroc, prawe: [noz, guzik('postac', 'Na postaci', () => naPostaci && naPostaci('n7'))] }), karta); host.append(w);
   const wiersz = (z, t, L) => L && L.length ? h('section', { class: 'co', html: ZNAK[z] }, h('h3', {}, t), h('ul', {}, L.map(x => h('li', {}, x)))) : null;
-  const karte = (t, la, cz, str) => { karta.replaceChildren(h('button', { class: 'zamknij', 'aria-label': 'Zamknij', onclick: () => pokaz(null) }, ik('zamknij')), h('h2', {}, t), ...(la ? [h('p', { class: 'la', lang: 'la' }, la)] : []), h('div', { class: 'tresc' }, cz.filter(Boolean), str && h('p', { class: 'zrodlo' }, 'Bochenek, s. ' + str))); karta.classList.add('jest'); pl.classList.add('z-karta'); };
+  const karte = (t, la, cz, str) => { karta.replaceChildren(h('button', { class: 'zamknij', 'aria-label': 'Zamknij', onclick: () => pokaz(null) }, ik('zamknij')), h('h2', {}, t), ...(la ? [h('p', { class: 'la', lang: 'la' }, la)] : []), h('div', { class: 'tresc' }, cz.filter(Boolean), str && h('p', { class: 'zrodlo' }, 'Bochenek, s. ' + str))); karta.classList.add('jest'); pl.classList.add('z-karta'); doWybranego(pl, svg); };
   function ustTryb(t) { tryb = t; noz.setAttribute('aria-pressed', t === 'tnij'); svg.classList.toggle('tnie', t === 'tnij'); pokaz(null); }
   function czysc() { S.przetnij(null); S.wybierz(null); dod.forEach(e => e.classList.remove('cicha', 'zgaszona')); svg.querySelectorAll('.cel-n').forEach(e => e.classList.remove('cichy')); }
   function pokaz(cel) {
