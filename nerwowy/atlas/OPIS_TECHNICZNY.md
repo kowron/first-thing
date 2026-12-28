@@ -29,7 +29,7 @@ Stronę `index.html` otwiera się dwuklikiem, bez serwera. Ustawienia z adresu: 
 | powłoka: przyciski, nić głębokości, karta, szukanie, miejsce na schematy | według wzorca `wizja/` |
 | schematy | osobny podsystem w `schematy/`, wczytywany dopiero przy pierwszym schemacie |
 | spacer po uchu | osobny ekran w `spacer/`, wczytywany dopiero po dotknięciu „Ucho” (rozdział 12) |
-| rozkładana gałka oczna | osobny ekran w `oko/`, wczytywany dopiero po dotknięciu „Oko” (rozdział 13) |
+| oko: gałka i oczodół | osobny ekran w `oko/`, wczytywany dopiero po dotknięciu „Oko” (rozdział 13) |
 
 Stare atlasy są nietknięte.
 
@@ -53,7 +53,7 @@ silnik/paczki/                dane dla przeglądarki i LICENCJE.md
 silnik/proba.html             szablon próbnej strony
 schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
 spacer/                       spacer po uchu: model ucha, świat do chodzenia, próby (rozdział 12)
-oko/                          rozkładana gałka oczna: bryły, widoki, karty z rejestru, próby (rozdział 13)
+oko/                          ekran „Oko”: gałka i oczodół, widoki, karty z rejestru, próby (rozdział 13)
 ```
 
 ## 4. Skąd co się bierze
@@ -243,27 +243,36 @@ Tryb Zmysły → **Ucho** otwiera osobny ekran: maskotka chodzi po prawym uchu (
 
 **Próby** (`spacer/proby/`): `strona.py` składa próbną stronę, `trasa.mjs [tablet|pion|telefon|komputer]` przechodzi całą trasę prawdziwym dotykiem, `struktury.mjs [rozmiar] [od] [ile]` dotyka każdej struktury i sprawdza kartę, `pokrycie.py` sprawdza, czy nic z wycofanych scen nie zginęło, `wydanie.mjs` przechodzi spacer na gotowej stronie działu (dzień, noc, szukanie, „wstecz”), `kadry.mjs` robi arkusz ujęć. Po zmianie modelu `stanowiska.mjs` i `ujecia.mjs` wybierają na nowo, skąd widać każdą strukturę.
 
-## 13. Rozkładana gałka oczna
+## 13. Ekran „Oko”: gałka i oczodół
 
-Tryb Zmysły → **Oko** otwiera osobny ekran: okolicę `o-galka-oczna` z jej dwoma widokami, `s-dno-oka` i `s-twardowka`. To oryginalne oko ze wzorca wyglądu (`wizja/src/3d/oko.js`, `ekran_oko.js`), a nie bryły silnika: suwak składa je i rozkłada jak obiektyw, a wygląd dziewięciu warstw jest zatwierdzony i się nie zmienia (porównanie: `wizja/oko-wzorzec-i-atlas.png`, piksel w piksel poza górnym paskiem i jednym napisem). Dlatego w `dane/nerwy/` nie ma pliku `galka_oczna.py` i nie trzeba go robić.
+Tryb Zmysły → **Oko** otwiera osobny ekran z dwoma działami, między którymi przechodzi się bez wychodzenia (przełącznik „gałka · oczodół”):
+
+- **gałka** – okolica `o-galka-oczna` z widokami `s-dno-oka` i `s-twardowka`: warstwy, naczynia, kierunki, dno oka, twardówka;
+- **oczodół** – okolica `o-miesnie-oka` z widokami `s-miesnie-galki` („mięśnie”, „z góry”) i `s-przyczepy-miesni` („przyczepy”), a do tego nerwy, naczynia i osłony. Dotknięty mięsień pociąga gałkę w swoją stronę, a jego nerw świeci.
+
+Widok „warstwy” to oryginalne oko ze wzorca wyglądu (`wizja/src/3d/oko.js`, `ekran_oko.js`), a nie bryły silnika: suwak składa je i rozkłada jak obiektyw, a wygląd dziewięciu warstw jest zatwierdzony (porównanie: `wizja/oko-wzorzec-i-atlas.png`). Jedyna późniejsza zmiana to położenie tarczy, plamki i nerwu według Bochenka (`wizja/oko-dno-przed-i-po.png`). Dlatego w `dane/nerwy/` nie ma plików `galka_oczna.py` ani `miesnie_oka.py` i nie trzeba ich robić.
 
 | Plik | Co w nim jest |
 |---|---|
-| `oko/dane/struktury.json` | które struktury widać i gdzie: `w` – warstwa, `a` – miejsce napisu, `wid` – w których widokach, `gl` – widok, do którego prowadzi szukanie, `tlo: "duch"` – warstwa blednie, żeby było widać część w środku, `tez` – co zostaje obok, `m` – z jakich brył się składa, `k`, `kw` – skąd patrzeć |
-| `oko/karty.py` | karty i lista do szukania (`oko-karty.json`, `spis.json`) – wyłącznie z rejestrów; wypisuje też, czego ze sceny brakuje. Uruchomić po zmianie rejestru oka albo `struktury.json` |
+| `oko/dane/struktury.json` | które struktury widać i gdzie: `wid` – w których widokach (pierwszy – główny), `gl` – widok, do którego prowadzi szukanie, `w` – warstwa, `m`, `mo` – z jakich brył się składa (`mo` – w oczodole), `a`, `ao` – miejsce napisu (`{"b":1}` – samo znajdzie widoczny punkt bryły), `tlo: "duch"` – warstwa blednie, `tez` – co zostaje obok, `k`, `kw`, `ko` – skąd patrzeć po wybraniu |
+| `oko/src/widoki.js` | widoki obu działów: kadr, bryły z tkanki (`ma`), bryły przygaszone (`duch`), kolejność nazw (`L`); `RUCH` – dokąd mięsień obraca oko |
+| `oko/karty.py` | karty i lista do szukania (`oko-karty.json`, `spis.json`) – wyłącznie z rejestrów; wypisuje, czego ze scen brakuje. Uruchomić po zmianie rejestru oka albo `struktury.json` |
 | `oko/src/oko.js` | dziewięć warstw przeniesionych ze wzorca. Zmiany tylko za zgodą właściciela |
-| `oko/src/czesci.js` | części warstw, schowane do chwili wybrania: mięśnie źrenicy, mięsień rzęskowy, zatoka żylna, blaszka sitowa, komory, pochewki nerwu…; materiał tkanki `matTkanki` |
-| `oko/src/naczynia.js` | widoki „naczynia”, „kierunki” i „twardówka”: naczynia, nerwy rzęskowe, przyczepy mięśni, osie, równik |
-| `oko/src/dno.js` | dno oka namalowane raz na płótnie i położone na wklęsłej czaszy; zaznaczenie i dotyk liczą się z tych samych przebiegów naczyń |
-| `oko/src/ekran.js`, `napisy.js`, `scena.js` | ekran, wybór, kamera, widoki; napisy w dwóch kolumnach; pętla rysowania |
-| `silnik/powloka/oko.js` | wejście z atlasu, góra ekranu, powrót |
+| `oko/src/czesci.js` | części warstw, schowane do chwili wybrania; materiał tkanki `matTkanki` |
+| `oko/src/naczynia.js`, `dno.js` | naczynia, osie i twardówka z zewnątrz; dno oka namalowane na płótnie |
+| `oko/src/oczodol.js` | oczodół: rozpakowanie modelu, barwy tkanek, obrót gałki (gałka cała, mięsień tylko końcem przy przyczepie, nerw i naczynia coraz słabiej ku szczytowi) |
+| `oko/model/` | budowa oczodołu: `oczodol.py` (całość, ok. 20 s) → `oko/dane/oczodol.json`; `kosc.py` – mapa ścian, z której powstają kość, okostna i tłuszcz; `miesnie.py` – przekroje mięśni zmierzone na siatkach. Wymaga siatek BodyParts3D 4.0 w katalogu roboczym |
+| `oko/src/ekran.js`, `napisy.js`, `scena.js` | ekran, wybór, kamera; napisy w dwóch kolumnach; pętla rysowania |
+| `silnik/powloka/oko.js` | wejście z atlasu, góra ekranu, powrót, przejście na postać |
 
-**Budowanie.** `node oko/buduj.mjs` składa `oko.js` i `oko.css` (665 KB, 188 KB po spakowaniu, w tym biblioteka three.js); `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/oko/`. Okno próbne od razu na oku: `index.html?okolica=o-galka-oczna&wybrana=soczewka`.
+**Układ i skala.** Środek gałki = 0, +Z przód, +Y góra, +X nos; oko prawe. Gałka modelu ciała ma promień 13,13 mm, nasza 12, więc cały oczodół jest pomniejszony do 0,914. Ścięgna mięśni prostych kończą się 5,5 · 6,5 · 7 · 7,7 mm od rogówki.
 
-**Droga.** Dotknięcie warstwy przybliża ją i podpisuje jej części; dotknięcie części albo jej nazwy pokazuje kartę; strzałka cofa o jeden wybór, a potem do atlasu. Przycisk na karcie otwiera schemat nad okiem. Ze schematu do oka prowadzi „Pokaż w oku” – tylko przy strukturach, których nie ma na postaci. Szukanie zna wszystkie struktury oka.
+**Budowanie.** `node oko/buduj.mjs` składa `oko.js` z `oko.css` (198 KB po spakowaniu, w tym three.js) i `oczodol.js` (353 KB, pobierany przy pierwszym wejściu do oczodołu); `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/oko/`. Okno próbne: `index.html?okolica=o-galka-oczna&wybrana=soczewka`, `?okolica=o-miesnie-oka`.
 
-**Osobno od atlasu:** `AtlasOko.otworz(element, { motyw, bez, jezyk: () => 'pl', struktura, ui: { h, rysujKarte }, przyciski, na: { wybor } })` zwraca `{ wybierz(id), widok(nazwa), rozloz(0…1), cofnij(), motyw(m), diag(), zwolnij() }`.
+**Droga.** Dotknięcie warstwy przybliża ją i podpisuje jej części; strzałka cofa o jeden wybór, a potem do atlasu. Karta ma przejście na schemat, a przy nerwach także „Pokaż na postaci” – do okolicy `o-oczodol`, skąd strzałka wraca do tego samego nerwu w oku. Z `o-oczodol` do mięśni prowadzi przycisk „Mięśnie oka”. Ze schematu do oka: „Pokaż w oku” – tylko przy strukturach, których nie ma na postaci.
 
-**Pomiary:** warstwy 124 tys. trójkątów i 41–51 poleceń rysowania (tyle, co we wzorcu), naczynia 180 tys. i 32, twardówka 111 tys. i 31, kierunki 140 tys. i 56, dno oka 29 tys. i 1. W spoczynku nic się nie rysuje, a postać pod spodem śpi.
+**Osobno od atlasu:** `AtlasOko.otworz(element, { motyw, bez, jezyk: () => 'pl', struktura, widok, ui: { h, rysujKarte }, przyciski, dane: nazwa => obietnica, na: { wybor, widok, blad } })` zwraca `{ wybierz(id), widok(nazwa), rozloz(0…1), cofnij(), motyw(m), diag(), zwolnij() }`.
 
-**Próby** (`oko/proby/`): `droga.mjs` – złożenie, rozłożenie, karta, powrót; `przejscia.mjs` – szukanie, schemat nad okiem, noc, łacina, widoki, utrata karty graficznej; `struktury.mjs` – każda struktura po kolei, z arkuszem miniatur.
+**Pomiary** (tablet): warstwy 124 tys. trójkątów i 51 poleceń rysowania, naczynia 180 / 32, twardówka 111 / 31, kierunki 140 / 56, dno oka 29 / 1; oczodół: mięśnie 96 / 14, pozostałe widoki do 130 / 25. W spoczynku nic się nie rysuje, a postać pod spodem śpi.
+
+**Próby** (`oko/proby/`): `droga.mjs` – złożenie, rozłożenie, karta, powrót; `oczodol.mjs` – mięśnie, nerwy, postać i z powrotem; `przejscia.mjs` – szukanie, schemat nad okiem, noc, łacina, widoki, utrata karty graficznej; `struktury.mjs` – każda struktura po kolei, z arkuszem miniatur.
