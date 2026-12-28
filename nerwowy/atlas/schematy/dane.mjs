@@ -51,6 +51,9 @@ export const napis = q => q.skr || SKR.reduce((t, [a, b]) => t.replace(a, b), q.
 /** czym jest struktura na drzewku: m – miejsce, przez które się przechodzi, z – zwój, j – jądro, s – splot albo pęczek, k – korzeń, o – narząd, n – nerw, t v – naczynie */
 const CZYM = { m: ['przejście', 'otwór', 'kanał', 'szczelina', 'bruzda', 'miejsce', 'przestrzeń', 'dół', 'linia', 'zagłębienie', 'wcięcie', 'brzeg', 'błona', 'więzadło', 'powierzchnia', 'zachyłek', 'wyniosłość', 'fałd', 'blaszka'], z: ['zwój'], j: ['jądro', 'ośrodek', 'komórki', 'grupa jąder'], s: ['splot', 'pęczek', 'pień'], k: ['korzeń'], o: ['narząd', 'gruczoł', 'mięsień', 'pole'], t: ['tętnica', 'grupa tętnic'], v: ['żyła', 'zatoka', 'grupa żył'] };
 export const czym = q => Object.keys(CZYM).find(k => CZYM[k].includes(q?.rodzaj)) || 'n';
+/** rodzaj naczynia z rejestru: od niego zależy barwa na drzewku i słowa na karcie */
+const NACZYNIA = { tet: ['tętnica', 'grupa tętnic'], zyl: ['żyła', 'grupa żył', 'splot żylny'], zat: ['zatoka', 'grupa zatok'], chl: ['naczynia chłonne'] };
+export const naczynie = q => Object.keys(NACZYNIA).find(k => NACZYNIA[k].includes(q?.rodzaj)) || 0;
 const WLOKNA = { ruchowe: 'r', czuciowe: 'c', smakowe: 's', przywspółczulne: 'p', współczulne: 'w', mieszane: 'rc' };
 /** wygląda jak identyfikator z rejestru: małe litery bez ogonków spięte łącznikiem */
 const JAK_ID = /^[a-z0-9]+(-[a-z0-9]+)+([.#][a-z0-9-]+)?$/;
@@ -60,11 +63,11 @@ export function zaopatrywane(q) {
   for (const z of q?.zaopatruje || []) { const { baza, czlon } = rozbij(z), r = istnieje(z) && rejestry().get(baza); if (r) nazwy.push(napis({ ...r, skr: null }) + (czlon ? ' ' + czlon : '')); /* pełna nazwa: skrót z ryciny („ściana tylna”) bez swojego narządu nic nie mówi */ else if (JAK_ID.test(z)) zle.push(z); else nazwy.push(z); }
   return { nazwy: [...new Set(nazwy)], zle };
 }
-/** to, co schemat dostaje z danych: części nazw zbiorczych, mięśnie nerwów ze sceny, a schemat z tekstu (idy) – także nazwy: id → [napis, łacina, włókna, czym jest, 1 = nazwa dopiero po dotknięciu, co zaopatruje] */
+/** to, co schemat dostaje z danych: części nazw zbiorczych, mięśnie nerwów ze sceny, a schemat z tekstu (idy) – także nazwy: id → [napis, łacina, włókna, czym jest, 1 = nazwa dopiero po dotknięciu, co zaopatruje, rodzaj naczynia] */
 export function daneSchematu(sc, cele = [], idy = null) {
   const R = rejestry(), g = {}, dodaj = (id, gl = 0) => { const q = R.get(id); if (!q?.czesci?.length || g[id] || gl > 5) return; g[id] = q.czesci; q.czesci.forEach(c => dodaj(c, gl + 1)); };
   for (const id of [...(sc?.struktury || []), ...cele]) dodaj(id); const o = {}; if (Object.keys(g).length) o.grupy = g; if (sc?.miesnie && Object.keys(sc.miesnie).length) o.miesnie = sc.miesnie;
-  if (idy) { const pod = new Set(sc?.podpisy || idy); o.struktury = Object.fromEntries([...new Set(idy)].map(id => { const { baza, czlon } = rozbij(id), q = R.get(id) || R.get(baza); if (!q) return [id, [id]]; const zap = zaopatrywane(q).nazwy, w = [napis(q) + (czlon ? ' ' + czlon.replace(/^c(?=\d)/, 'C').replace(/^th/, 'Th').replace(/^([ls])(?=\d)/, (_, a) => a.toUpperCase()) : ''), lacina(q) || 0, [...new Set((q.wlokna || []).map(x => WLOKNA[x] || '').join(''))].join('') || 0, czym(q), sc && !pod.has(id) ? 1 : 0, zap.length ? zap : 0]; while (w.length > 1 && !w.at(-1)) w.pop(); return [id, w]; })); }
+  if (idy) { const pod = new Set(sc?.podpisy || idy); o.struktury = Object.fromEntries([...new Set(idy)].map(id => { const { baza, czlon } = rozbij(id), q = R.get(id) || R.get(baza); if (!q) return [id, [id]]; const zap = zaopatrywane(q).nazwy, w = [napis(q) + (czlon ? ' ' + czlon.replace(/^c(?=\d)/, 'C').replace(/^th/, 'Th').replace(/^([ls])(?=\d)/, (_, a) => a.toUpperCase()) : ''), lacina(q) || 0, [...new Set((q.wlokna || []).map(x => WLOKNA[x] || '').join(''))].join('') || 0, czym(q), sc && !pod.has(id) ? 1 : 0, zap.length ? zap : 0, naczynie(q)]; while (w.length > 1 && !w.at(-1)) w.pop(); return [id, w]; })); }
   return o;
 }
 

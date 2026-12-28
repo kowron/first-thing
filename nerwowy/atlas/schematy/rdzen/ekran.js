@@ -58,7 +58,7 @@ export class Ekran {
     const swoje = id == null ? null : this.rozwin(id);
     for (const R of this.kartki) {
       const N = swoje ? R.niciDla(id) : null, tu = swoje && (N.size || R.cele().some(c => swoje.has(c))), T = tu ? N : null;
-      R.svg.classList.toggle('sch-jest-wybor', !!tu); R.svg.classList.remove('sch-jest-ciecie');
+      R.svg.classList.toggle('sch-jest-wybor', !!tu); R.svg.classList.remove('sch-jest-ciecie'); for (const S of R.zestawy) S.stan?.(T, swoje);     // rury naczyń same przenoszą się między tłem a wierzchem
       for (const n of R.wszystkieNici()) { const t = !T || T.has(n); for (const e of n.E) { e.classList.toggle('sch-cicha', !t); e.classList.toggle('sch-wyb', !!T && t); } for (const e of n.ec) e.classList.toggle('sch-cicha', !t); }
       this.oznaczCele(R, T, c => !!tu && (swoje.has(c) || (R.przy.has(c) ? [...R.przy.get(c)].some(x => swoje.has(x)) : T.size > 0 && [...R.niciDla(c)].some(n => T.has(n)))));
     }

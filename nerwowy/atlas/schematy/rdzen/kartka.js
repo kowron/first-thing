@@ -2,6 +2,7 @@
 // Każda rzecz z polem „cel” (identyfikator z rejestru) sama staje się wybieralna: ma pole dotyku, cichnie z resztą i ożywa razem ze swoimi nićmi.
 // Lista poleceń z przykładami: BRIEF_SCHEMAT.md.
 import { Nici, el, kl, krzywa, sciezka, styczna } from './nici.js';
+import { Rury } from './rury.js';
 import * as Z from './znaki.js';
 import { rysujPlytke, podpisyPlytki, zamk, granice } from './plytki.js';
 import { wzorniki } from './wzorniki.js';
@@ -31,7 +32,10 @@ export class Kartka {
 
   // ——— nici ———
   /** nici w pęczkach: { szer, przerwa, odcinki, nici } – patrz nici.js */
-  nici(o) { const S = new Nici(o); S.rysuj(this.splot); this.zestawy.push(S); this.S ||= S; for (const id in S.o.odcinki) { const q = S.o.odcinki[id]; if (q.cel) this.zwiaz(q.cel, { odcinek: id }); } return S; }
+  nici(o) { return this.zestawNa(new Nici(o)); }
+  /** naczynia z objętością: { odcinki } – patrz rury.js */
+  rury(o) { return this.zestawNa(new Rury(o)); }
+  zestawNa(S) { S.rysuj(this.splot); this.zestawy.push(S); this.S ||= S; for (const id in S.o.odcinki) { const q = S.o.odcinki[id]; if (q.cel) this.zwiaz(q.cel, { odcinek: id }); } return S; }
   /** pojedyncza nić poza pęczkami. gdzie – punkty [[x,y]…] albo ścieżka 'M…'. przerywana – odcinek za zwojem. po – której nici jest dalszym ciągiem (id, cel albo skr; można kilka): cichnie i szarzeje razem z nią */
   nitka(gdzie, ton, { cel, po, przerywana = false, szer = 4.1, poziom, w = this.splot } = {}) {
     const d = typeof gdzie === 'string' ? gdzie : sciezka(krzywa(gdzie, 4)), g = el('g', { class: `nic nitka ton-${ton}${przerywana ? ' zazwojowe' : ''}${poziom > 1 ? ' szcz-nic' : ''}`, 'data-cel': cel }, w);
