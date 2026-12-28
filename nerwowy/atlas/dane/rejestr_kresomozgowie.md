@@ -1,6 +1,6 @@
 # Rejestr struktur: kresomózgowie
 
-377 struktur – to samo co w `rejestr_kresomozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_kresomozgowie.json`. Na końcu 99 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach kresomózgowia.
+377 struktur – to samo co w `rejestr_kresomozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_kresomozgowie.json`. Na końcu 100 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach kresomózgowia.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka) · p1–p4: poziom · gdzie (3D, S – schemat) · numer pola kory · czy jest gotowa bryła 3D („miejsce” – bruzda, brzeg, pole lub ośrodek do zaznaczenia na bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
 
@@ -581,6 +581,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - zrost międzywzgórzowy – *adhesio interthalamica* · t. IV, s. 270 · `zrost-miedzywzgorzowy`
 - poduszka wzgórza – *pulvinar* · t. IV, s. 266 · `poduszka-wzgorza`
 - jądra boczne wzgórza – *nuclei laterales thalami* · t. IV, s. 274 · `jadra-boczne-wzgorza`
+- jądra poduszki – *nuclei pulvinaris* · t. IV, s. 280 · `jadra-poduszki`
 
 ### drogi nerwowe, naczynia i opony
 

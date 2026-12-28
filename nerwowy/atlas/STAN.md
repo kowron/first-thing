@@ -23,3 +23,11 @@
   - Uwaga dla nerwów: osie w modelach stykają się także tam, gdzie nie ma gałęzi (np. n. sromowy z n. kulszowym). Lista takich par: `NIE_GALAZ` w `wizja/src/dane_karty.js`.
   - Próbne i do zastąpienia: granice pól skóry, dobór mięśni przy nerwach.
 - 28.12, 13:23 – WZORZEC NA STRONIE ROBOCZEJ: gotowe. W zakładce Atlas jest „Atlas – wzorzec wyglądu” (dzień, noc); w artefakcie strony roboczej leży `atlas-wzor/` (35 plików, 11,3 MB; na start ok. 8,7 MB), wersja `1798464182-e911`. We wzorcu przycisk „Wróć” na całej postaci wraca na stronę roboczą (`wizja/src/atlas.js`, przebudowany `atlas.js`). Przy następnej publikacji strony roboczej nie usuwać `atlas-wzor/`.
+- 28.12, 13:33 – REJESTR-KRESOMÓZGOWIE: gotowe. `dane/rejestr_kresomozgowie.json` (377 struktur; to samo jako drzewo w `dane/rejestr_kresomozgowie.md`) i `dane/sceny_kresomozgowie.json`: 9 okolic 3D i 67 schematów – powierzchnie i płaty, ośrodki i budowa kory, węchomózgowie i układ limbiczny, komora boczna ściana po ścianie, jądra podstawne z czterema przekrojami, istota biała z torebką wewnętrzną.
+  - Struktury z innych części (wzgórze i komora trzecia, pień, drogi, tętnice) stoją w polu `odsylacze` (100), tak samo jak w rejestrze pnia. 24 schematy z polem `wspolny` buduje się raz dla kilku części.
+  - Ośrodki korowe nie mają brył: `miejsce` mówi, na których zakrętach je namalować, `pola_kory` – jakie to numery pól, `czesci_ciala` – kolejność napisów (tylko napisy, bez ludzkiej postaci).
+  - `skr` to krótszy napis na rysunek dla 106 długich nazw („odnoga tylna” zamiast „odnoga tylna torebki wewnętrznej”).
+  - Bryły bez nazw zbiorczych: 70 gotowych, 28 częściowych, 32 do zbudowania, 71 to miejsca do zaznaczenia (bruzdy, brzegi, ośrodki). Do zbudowania głównie: pęczki kojarzeniowe i wieniec promienisty, torebka zewnętrzna i ostatnia, zakręt zębaty, trójkąt i prążki węchowe, wyniosłości na ścianach komory.
+  - Zakręty brać z BodyParts3D 4.0 i 4.3 razem – składają się w jedną powierzchnię naszego mózgowia. Zakręty z atlasu Allena i z Z-Anatomy mają inny kształt: nie mieszać ich z naszymi w jednej scenie.
+  - „Fusiform gyrus” i „lateral occipitotemporal gyrus” z modeli to u Bochenka zakręt potyliczno-skroniowy przyśrodkowy (s. 330).
+  - `ciecia` w czterech okolicach: przybliżone miejsca przekrojów na naszym ciele.
