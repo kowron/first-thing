@@ -1,7 +1,7 @@
 """Udo (t. V, s. 103–125)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('udo', 'Udo', widok=dict(cel=(82, -85, 655), szer=210, wys=470, az=12, el=2))
+O = Okolica('udo', 'Udo', widok=dict(cel=(92, -85, 655), szer=240, wys=500, az=12, el=2, strona=1, bok='L'), tlo=dict(kosci_reki='brak'))
 K, PN = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego'
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 PSO, BIO, GR = 'ledzwiowy-wiekszy', 'biodrowy', 'gruszkowaty'

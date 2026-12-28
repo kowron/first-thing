@@ -17,14 +17,15 @@ import { Pola } from './pola.js';
 import { Rozwijanie } from './rozwijanie.js';
 
 // kości dzielą się na warstwy, bo każda zasłania co innego: czaszka mózgowa, twarzoczaszka, klatka piersiowa, kręgosłup, łopatka, obojczyk, reszta (miednica i kończyny)
-const KOSCI = [['czaszka', /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)|malzowina-dolna|lemiesz)/], ['twarz', /^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)|malzowina-uszna|chrzastki-nosa)/], ['kregoslup', /^(kreg-|krazki-|kosc-krzyzowa|kosc-guziczna)/], ['klatka', /^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)/], ['lopatka', /^lopatka/], ['obojczyk', /^obojczyk/]];
+const KOSCI = [['czaszka', /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)$|malzowina-dolna|lemiesz)/], ['twarz', /^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)$|malzowina-uszna|chrzastki-nosa)/], ['kregoslup', /^(kreg-|krazki-|kosc-(krzyzowa|guziczna)$)/], ['klatka', /^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)/], ['lopatka', /^lopatka/], ['obojczyk', /^obojczyk/],
+  ['kosci_reki', /^(kosc-(ramienna|promieniowa|lokciowa|lodeczkowata|ksiezycowata|trojgraniasta|grochowata|czworoboczna|glowkowata|haczykowata|srodrecza)|paliczek-reki)/], ['kosci_nogi', /^(kosc-(udowa|skokowa|pietowa|lodkowata|klinowata|szescienna|srodstopia)|piszczel|strzalka|rzepka|paliczek-stopy|trzeszczki)/]];
 export const WARSTWY = { kosc: ['kosc', 'chrzastka'], miesien: ['miesien', 'sciegno'], narzad: ['narzad', 'zenskie'], naczynie: ['zyla', 'naczynie'], mozg: ['mozg', 'rdzen'], oko: ['oko'], skora: ['skora'] };
 const WARSTWA = Object.fromEntries(Object.entries(WARSTWY).flatMap(([w, g]) => g.map(x => [x, w])));
 export const KOSTNE = ['kosc', ...KOSCI.map(k => k[0])];
 /** do której warstwy należy bryła */
 export const warstwaBryly = (id, g) => { const w = WARSTWA[g] || 'narzad'; if (w !== 'kosc') return w; const k = KOSCI.find(([, r]) => r.test(id)); return k ? k[0] : 'kosc'; };
 // szkło rysuje się grupami; w każdej widać tylko powierzchnię najbliższą oka
-const SZKLO = [['mozg'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc'], ['czaszka', 'twarz'], ['naczynie', 'narzad', 'oko'], ['miesien']];
+const SZKLO = [['mozg'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad', 'oko'], ['miesien']];
 const MAKS_NERWOW = 6000, MAKS_BRYL = 1400, MATERIAL = { wlokna: 1, plyn: 2 };
 const kopia = x => JSON.parse(JSON.stringify(x));
 
@@ -224,9 +225,9 @@ export class Atlas {
   // ——— kamera z zewnątrz ———
   /** gotowe spojrzenia: przod, tyl, lewy, prawy, gora, dol */
   widok(n) { const [az, el] = { przod: [this.W.kamera.az, this.W.kamera.el], tyl: [180, 0], lewy: [90, 0], prawy: [-90, 0], gora: [0, 82], dol: [0, -82] }[n]; return this.K.lec({ az, el }, this.bez ? 0 : 700); }
-  /** kadr okolicy z danych (cel, szer, wys, az, el): na tablecie i komputerze zostaje pusta trzecia część ekranu po stronie napisów (strona: 1 prawa, -1 lewa, 0 obie); tel i pion – poprawki na wąskie ekrany */
+  /** kadr okolicy z danych (cel, szer, wys, az, el): na tablecie i komputerze temat odsuwa się od kolumny napisów (strona: 1 – napisy po prawej, -1 – po lewej, 0 – po obu); tel i pion – poprawki na wąskie ekrany */
   kadrOkolicy(q, uj = {}) {
-    const [w, h] = this.K.wolne(), waski = this.urz === 'telefon', pion = h > w, k = { ...q, ...(pion ? q.pion : null), ...(waski ? q.tel : null), ...uj }, st = waski ? 0 : k.strona || 0, uzyt = waski ? 1 : st ? (pion ? .80 : .68) : pion ? .84 : .74, skala = Math.min(w * uzyt / k.szer, h * (waski ? .8 : .94) / (k.wys || k.szer)), a = k.az * Math.PI / 180, dx = st * w * (1 - uzyt) / 2 / skala;
+    const [w, h] = this.K.wolne(), waski = this.urz === 'telefon', pion = h > w, k = { ...q, ...(pion ? q.pion : null), ...(waski ? q.tel : null), ...uj }, st = waski ? 0 : k.strona || 0, uzyt = waski ? 1 : st ? (pion ? .70 : .72) : pion ? .80 : .74, skala = Math.min(w * uzyt / k.szer, h * (waski ? .8 : .94) / (k.wys || k.szer)), a = k.az * Math.PI / 180, dx = st * Math.min(w * .11, 150) / skala;
     return { az: k.az, el: k.el, cel: [k.cel[0] + Math.cos(a) * dx, k.cel[1] + Math.sin(a) * dx, k.cel[2]], skala };
   }
   /** lot: 'calosc' | {cel:[x,y,z], szer, wys (mm), az, el} | nazwa okolicy ze spisu; o: czas w ms albo {czas, az, el} – inne ujęcie tej samej okolicy */
@@ -234,7 +235,7 @@ export class Atlas {
     const { czas, ...uj } = typeof o === 'object' && o ? o : { czas: o }, T = czas ?? this.W.ruch.lot; if (c === 'calosc' || c === 'o-cala-postac') { this.kadr = null; this.ustOkolice(null); this.przelicz(); const k = this.W.kamera; return this.K.lec({ az: Math.abs(this.K.az) > 95 ? 180 - k.az : k.az, el: k.el, cel: SRODEK, skala: this.K.calosc(), cal: true }, T); }
     if (typeof c === 'string') {
       const q = (this.D.spis.okolice || {})[c]; if (!q) return Promise.resolve(false); if (this.wyb && c !== this.okol && !this.wyb.L.some(S => (q.st || []).some(i => this.D.spis.st[i].id === S.id))) this.wybierz(null, { cicho: false, skad: 'okolica' });
-      this.kadr = c; this.ustOkolice(c); this.przelicz(); const k = this.kadrOkolicy(q, uj); this.dociagnij(q.cel, k.skala / this.K.calosc()); return this.K.lec(k, T);
+      this.kadr = c; this.ustOkolice(c); const k = this.kadrOkolicy(q, uj); this.trzymaj = true; this.dociagnij(q.cel, k.skala / this.K.calosc()); const l = this.K.lec(k, T); this.przelicz(); this.trzymaj = false; return l;
     }
     const [w, h] = this.K.wolne(), skala = Math.min(w / (c.szer || 300), h / (c.wys || c.szer || 300)); this.dociagnij(c.cel, skala / this.K.calosc()); return this.K.lec({ az: c.az, el: c.el, cel: c.cel, skala }, T);
   }

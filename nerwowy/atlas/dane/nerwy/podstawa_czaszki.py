@@ -1,7 +1,7 @@
 """Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych (Bochenek, t. V, s. 161–242)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(cel=(0, -88, 1512), szer=150, wys=170, az=14, el=-58), tlo=dict(czaszka='brak', kregoslup='brak', kosc='brak'))
+O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58), tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', obojczyk='brak', lopatka='brak', kosc='brak'))
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)

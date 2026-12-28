@@ -1,7 +1,7 @@
 """Stopa (t. V, s. 128–138)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('stopa', 'Stopa', widok=dict(cel=(98, -132, -32), szer=230, wys=185, az=62, el=22, poziom=3))
+O = Okolica('stopa', 'Stopa', widok=dict(cel=(98, -132, -30), szer=250, wys=200, az=62, el=22, poziom=3, bok='L'))
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 skora = lambda p, g=3.: na('skora', p, -g)
 GP = lambda i, u, **k: naczynie('tt-grzbietowe-palcow-stopy', u, i, **k)

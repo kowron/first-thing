@@ -1,7 +1,7 @@
 """Jama brzuszna – sploty na aorcie i pnie błędne (t. V, s. 236–237, 285–290)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('jama_brzuszna', 'Jama brzuszna – sploty na aorcie i pnie błędne', widok=dict(cel=(4, -110, 1030), szer=190, wys=235, az=10, el=4))
+O = Okolica('jama_brzuszna', 'Jama brzuszna – sploty na aorcie i pnie błędne', widok=dict(cel=(4, -110, 1030), szer=220, wys=260, az=10, el=4), tlo=dict(klatka=.16, kosci_reki=.12))
 O.nerw('pień błędny przedni', [(7.8, -81.4, 1224), (6.2, -84.8, 1209), (6, -89, 1194), (6, -94, 1180), (7.4, -101, 1165), (9.2, -111.5, 1150), (11.6, -115.4, 1140), (14.4, -125.8, 1127), na('zoladek', (20, -142, 1112), 1.), na('zoladek', (17, -152, 1092), 1.)], od=('nerw błędny', 1.), r=(1.25, .6), poziom=2, seg='X', s_='236', wlokna='cp', strona='L', omin=False)
 O.nerw('pień błędny tylny', [(0, -67, 1225), (1, -68.8, 1210), (2.2, -72.6, 1195), (3.6, -77, 1180), (3, -86, 1165), (1.4, -98.5, 1151), (5, -102.6, 1140), (12.6, -107.4, 1127), (14, -109.5, 1112), (9.5, -113, 1098), (8.5, -114, 1089)], od=('nerw błędny', 1.), r=(1.35, .8), poziom=2, seg='X', s_='236', wlokna='cp', strona='P', omin=False, widok=[165, 2])
 K, PN, NM, PW = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe', 'pień współczulny'

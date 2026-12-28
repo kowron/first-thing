@@ -26,8 +26,8 @@ export class Napisy {
   ustJezyk(j) { this.jezyk = j; for (const q of this.M.values()) q.w = 0; this.trzeba = true; this.A.zadanie(); }
   /** nazwa na scenę: krótka, a w okolicy i po wyborze bez tego, co już wiadomo („g. głęboka”, nie „g. głęboka nerwu promieniowego”) */
   tekst(S, rola) {
-    const A = this.A; let t = A.o.nazwa && A.o.nazwa(S, this.jezyk); if (!t && this.jezyk === 'la' && S.la) return S.la.replace(/^~/, ''); t = t || S.skr || S.nazwa || S.pl; const m = rola !== 1 && t.match(/^(\S+ .*?) ((?:nerwu|nerwów|n\.|splotu|pnia|pni) .+)$/);
-    if (m) { const K = []; if (A.wyb) K.push((A.wyb.grupa || A.wyb.L[0]).pl); const q = A.okolicaTeraz(); if (q && A.sk && q.n) K.push(q.n.split(/,| – | i /)[0]); const og = m[2].replace(/^n\. /, 'nerwu '); if (K.some(k => taSamaNazwa(og, k))) t = m[1]; }
+    const A = this.A; let t = A.o.nazwa && A.o.nazwa(S, this.jezyk); if (!t && this.jezyk === 'la' && S.la) return S.la.replace(/^~/, ''); t = t || S.skr || S.nazwa || S.pl; const m = t.match(/^(\S+ .*?) ((?:nerwu|nerwów|n\.|splotu|pnia|pni) .+)$/);
+    if (m) { const K = []; if (A.wyb && rola !== 1) K.push((A.wyb.grupa || A.wyb.L[0]).pl); const q = A.okolicaTeraz(); if (q && A.sk && q.n) K.push(q.n.split(/,| – | i /)[0]); const og = m[2].replace(/^n\. /, 'nerwu '); if (K.some(k => taSamaNazwa(og, k))) t = m[1]; }
     return t.replace(/(^|\s)(nn?|gg?|zww?|mm?|tt?|k)\. /g, '$1$2.\u00a0');                                                  // skrót nie zostaje sam na końcu wiersza
   }
   /** długa nazwa łamie się na dwie równe linie */
@@ -38,18 +38,21 @@ export class Napisy {
   /** na całej postaci zamiast nazw nerwów mogą stać nazwy okolic: [[nazwa, struktura albo punkt [x,y,z], dokąd prowadzi], …] */
   nazwyOkolic(q) { if (!q || !q.nazwy || this.A.W.napisy.calosc !== 'okolice') return null; return q.nazwy.map(([, z], i) => (Array.isArray(z) ? 'nazwa:' + i : z)); }
   /** gdzie na ekranie może stać kropka: [x0, y0, x1, y1] */
-  okno() { const A = this.A, K = A.K, m = K.marC, W = A.W.napisy, u = A.urz; return [m.lewy + 8, Math.max(m.gora, W.gora[u] - 14), K.W - m.prawy - 8, K.H - m.dol - 8]; }
+  okno() { const K = this.A.K, m = K.marC; return [m.lewy + 8, 18, K.W - (this.podKarta() ? 0 : m.prawy) - 8, K.H - m.dol - 8]; }
+  /** ekran pionowy: karta z boku nie sięga do dołu, więc napisy mogą stać pod nią */
+  podKarta() { return this.zajete.some(r => r.karta); }
+  zakryte(x, y) { for (const r of this.zajete) if (x > r.x - 3 && x < r.x + r.w + 3 && y > r.y - 3 && y < r.y + r.h + 3) return true; return false; }
 
   // ——— co podpisać i gdzie postawić kropkę ———
   zbierz() {
     const A = this.A, { K, D } = A; if (this.ukryte || A.wejscie || A.cialoK < .9) return []; const [x0, y0, x1, y1] = this.okno(), W = new Map(), o = [0, 0, 0], cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, rw = (x1 - x0) / 2, rh = (y1 - y0) / 2, sel = A.wyb, kol = this.kolej(), cala = !A.sk && kol, czG = new Map(), zmysly = A.tryb !== 'uklad';
     if (zmysly && !A.sk && !sel) return this.zOkolic(x0, y0, x1, y1); if (A.mapaPol && !sel && A.pola.n) return this.zPol(x0, y0, x1, y1);
     if (kol && !sel) for (const [id] of kol) { let G = D.grupy.get(id); if (!G && !D.st.has(id) && !(A.sk && K.m > A.okM * 1.35)) { G = A.seria(id); if (G.czl && G.czl.length > 1) G.klucz = id; else G = null; } if (G) for (const k of G.czl) if (!czG.has(k)) czG.set(k, G); }
-    const rodz = sel && !sel.grupa ? new Set(sel.L.flatMap(s => s.rodzice || [])) : null, tnij = A.tnie && A.tnie.nerwy !== 'cale' ? A.prze.uni.uTnij : null;
+    const blisko0 = !sel && A.sk && K.m < A.okM * 1.28, rodz = sel && !sel.grupa ? new Set(sel.L.flatMap(s => s.rodzice || [])) : null, tnij = A.tnie && A.tnie.nerwy !== 'cale' ? A.prze.uni.uTnij : null;
     for (const e of D.E) {
-      if (!e || A.wz[e.nr] < .55 || e.S.bezNapisu) continue; const rola = A.rola[e.nr]; if (sel ? !rola || (rola === 2 && !(rodz && rodz.has(e.S.klucz))) : A.sk && !A.sk.has(e.S.klucz)) continue; if (!K.wKadrze(e.b)) continue; const r = os(e), P = r.P, kl = e.S.klucz + '|' + e.str, stary = this.M.get(kl); let dl = 0, naj = -1e9, px = 0, py = 0; const T = [];
+      if (!e || A.wz[e.nr] < .55 || e.S.bezNapisu) continue; const rola = A.rola[e.nr]; if (sel ? !rola || (rola === 2 && !(rodz && rodz.has(e.S.klucz))) : A.sk && !A.sk.has(e.S.klucz)) continue; if (blisko0 && A.tlS && A.tlS.has(e.S.klucz)) continue; if (!K.wKadrze(e.b)) continue; const r = os(e), P = r.P, kl = e.S.klucz + '|' + e.str, stary = this.M.get(kl); let dl = 0, naj = -1e9, px = 0, py = 0; const T = [];
       const kon = r.dl * A.wz[e.nr], krok = Math.max(1, Math.floor(r.n / 18)); for (let i = 0; i < r.n && r.s[i] <= kon; i += krok) {
-        if (rola === 2 && (r.s[i] < A.odM[e.nr] || r.s[i] > A.doM[e.nr])) continue; K.rzut(P[3 * i], P[3 * i + 1], P[3 * i + 2], o); const w = o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1; if (i && w) dl += Math.min(90, Math.hypot(o[0] - px, o[1] - py)); px = o[0]; py = o[1]; if (!w || A.glebia.w(o[0], o[1]) < o[2] - r.r[i] - 5) continue;
+        if (rola === 2 && (r.s[i] < A.odM[e.nr] || r.s[i] > A.doM[e.nr])) continue; K.rzut(P[3 * i], P[3 * i + 1], P[3 * i + 2], o); const w = o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1; if (i && w) dl += Math.min(90, Math.hypot(o[0] - px, o[1] - py)); px = o[0]; py = o[1]; if (!w || this.zakryte(o[0], o[1]) || A.glebia.w(o[0], o[1]) < o[2] - r.r[i] - 5) continue;
         if (tnij && tnij[0] * P[3 * i] + tnij[1] * P[3 * i + 1] + tnij[2] * P[3 * i + 2] + tnij[3] > 0) continue; const u = r.s[i] / r.dl, q = 1 - Math.hypot((o[0] - cx) / rw, (o[1] - cy) / rh) * .6 + (u > .12 && u < .9 ? .25 : 0) - Math.abs(u - .5) * .3 + (stary && stary.nr === e.nr && Math.abs(stary.i - i) <= krok ? .35 : 0); if (q > naj) naj = q; T.push({ x: o[0], y: o[1], q, i, nr: e.nr });
       }
       if (!T.length || (dl < (czG.has(e.S.klucz) ? 4 : 14) && rola !== 1)) continue; const S = e.S, lm = Math.log(Math.max(1, K.m)), prog = Math.max(0, D.prog[e.nr]); let w = naj + ogr(dl / 150, 0, 1) * .7 + (stary ? .4 : 0) - (S.rodzaj === 'zwoj' ? .3 : 0) - (A.tlS && A.tlS.has(S.klucz) && !sel ? 1.6 : 0);
@@ -102,12 +105,12 @@ export class Napisy {
   }
   /** tablet i komputer: kolumny po bokach tematu; strona i odległość dobrane tak, żeby napisy nie leżały na nerwach ani na przyciskach */
   kolumny(Z) {
-    const A = this.A, K = A.K, W = A.W.napisy, u = A.urz, m = K.marC, X0 = m.lewy + W.brzeg[u], X1 = K.W - m.prawy - W.brzeg[u], Y0 = Math.max(m.gora, W.gora[u]), Y1 = K.H - m.dol - W.dol[u], g = W.odstep[u], pole = this.zajetosc(), q = A.sk && !A.wyb ? A.okolicaTeraz() : null, cala = !A.sk && !A.wyb && K.m < 1.5, wx = Math.max(...Z.map(e => e.w)), od = W.odTematu[u];
+    const A = this.A, K = A.K, W = A.W.napisy, u = A.urz, m = K.marC, X0 = m.lewy + W.brzeg[u], X1 = K.W - (this.podKarta() ? 0 : m.prawy) - W.brzeg[u], Y0 = Math.max(m.gora, W.gora[u]), Y1 = K.H - m.dol - W.dol[u], g = W.odstep[u], pole = this.zajetosc(), q = A.sk && !A.wyb ? A.okolicaTeraz() : null, cala = !A.sk && !A.wyb && K.m < 1.5, wx = Math.max(...Z.map(e => e.w)), od = W.odTematu[u];
     let a = Math.min(...Z.map(e => e.ax)), b = Math.max(...Z.map(e => e.ax)); if (A.wyb) { const [p, r] = this.zakres(); if (p < r) { a = Math.min(a, p); b = Math.max(b, r); } } if (cala) { const o = K.rzut(0, -92, 900, []), r = Math.max(150, 330 * K.skala) - od; a = Math.min(a, o[0] - r); b = Math.max(b, o[0] + r); }
     // najlepsze miejsce kolumny k (0 lewa, 1 prawa): jak najbliżej tematu, ale na pustym
     const srodek = (a + b) / 2, kolumna = (k, T) => { const L = T.length ? T : Z, w = Math.max(...L.map(e => e.w)), pocz = k ? Math.min(b + od, X1 - w) : Math.max(a - od, X0 + w), kon = k ? X1 - w : X0 + w; let nb = pocz, nw = 1e9; for (let x = pocz; k ? x <= kon + .5 : x >= kon - .5; x += k ? 14 : -14) { let c = Math.abs(x - pocz) / 260; for (const e of L) { const y = ogr(e.ay, Y0 + e.h / 2, Y1 - e.h / 2); c += Math.min(1.5, pole(k ? x : x - e.w, y - e.h / 2 + 3, k ? x + e.w : x, y + e.h / 2 - 3)) * 4 / L.length; } if (c < nw) { nw = c; nb = x; } } return nb; };
     // y dla kolumny: jak najbliżej kropek, bez nakładania (regresja izotoniczna) i bez krzyżowania linii
-    const pion = (T, k, X) => { let O = T.slice().sort((p, r) => p.ay - r.ay); const sz = Math.max(...O.map(e => e.w)), lx = k ? X : X - sz, px = k ? X + sz : X; let lo0 = Y0, hi0 = Y1; for (const r of this.zajete) if (r.x < px + 6 && r.x + r.w > lx - 6) { if (r.y + r.h / 2 > K.H / 2) hi0 = Math.min(hi0, r.y - 8); else lo0 = Math.max(lo0, r.y + r.h + 8); }
+    const pion = (T, k, X) => { let O = T.slice().sort((p, r) => p.ay - r.ay); const sz = Math.max(...O.map(e => e.w)), lx = k ? X : X - sz, px = k ? X + sz : X; let lo0 = Y0, hi0 = Y1; for (const r of this.zajete) if (r.y + r.h > Y0 && r.x < px + 6 && r.x + r.w > lx - 6) { if (r.y + r.h / 2 > K.H / 2) hi0 = Math.min(hi0, r.y - 8); else lo0 = Math.max(lo0, r.y + r.h + 8); }
       const licz = () => { const H = O.map(e => e.h), n = O.length, s = H.map((h, i) => (i ? (H[i - 1] + h) / 2 + g : 0)); let suma = 0; const off = s.map(v => (suma += v)), bl = []; for (let i = 0; i < n; i++) { bl.push([O[i].ay - off[i], 1]); while (bl.length > 1 && bl[bl.length - 2][0] / bl[bl.length - 2][1] > bl[bl.length - 1][0] / bl[bl.length - 1][1]) { const p = bl.pop(), r = bl[bl.length - 1]; r[0] += p[0]; r[1] += p[1]; } } const V = []; for (const [s0, ile] of bl) for (let i = 0; i < ile; i++) V.push(s0 / ile); const lo = lo0 + H[0] / 2, hi = Math.max(lo, hi0 - H[n - 1] / 2 - off[n - 1]); return V.map((v, i) => ogr(v, lo, hi) + off[i]); };
       let Y = licz(); const kx = k ? X - 24 : X + 24; for (let it = 0; it < 16; it++) { let zm = false; for (let i = 0; i < O.length && !zm; i++) for (let j = i + 1; j < O.length && !zm; j++) if (przecina([kx, Y[i]], [O[i].ax, O[i].ay], [kx, Y[j]], [O[j].ax, O[j].ay])) { [O[i], O[j]] = [O[j], O[i]]; zm = true; } if (!zm) break; Y = licz(); } return O.map((e, i) => [e, Y[i]]); };
     const pojemnosc = Math.max(1, Math.floor((Y1 - Y0) / (Z.reduce((s, e) => s + e.h, 0) / Z.length + g))), chce = q && q.strona; let str = Z.map(e => (chce ? (chce > 0 ? 1 : 0) : e.ax < srodek ? 0 : 1)), X = [0, 0], wyn = null, koszt = 1e9;

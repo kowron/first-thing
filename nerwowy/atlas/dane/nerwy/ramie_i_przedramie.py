@@ -1,7 +1,7 @@
 """Ramię i przedramię (t. V, s. 47–82)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('ramie_i_przedramie', 'Ramię i przedramię', widok=dict(cel=(196, -85, 1050), szer=230, wys=610, az=8, el=2))
+O = Okolica('ramie_i_przedramie', 'Ramię i przedramię', widok=dict(cel=(214, -85, 1055), szer=240, wys=600, az=10, el=2, strona=1, bok='L'), tlo=dict(klatka=.16, kregoslup=.2, kosc=.22, kosci_reki='pelny', kosci_nogi=.12, mozg='brak'))
 SPL = dict(splot='splot-ramienny')
 # ——— n. mięśniowo-skórny (s. 47–50): przebija m. kruczo-ramienny, dalej między m. dwugłowym a ramiennym ———
 q = O.nerw('nerw mięśniowo-skórny', [(141, -94.5, 1298), (147, -92.5, 1280), (152, -89.5, 1262), (160, -85.5, 1245), (170, -83.8, 1226), (184, -84.5, 1200), (195.5, -80.6, 1165), (206, -78.2, 1130), (217.5, -81.5, 1096), (224.5, -86, 1072)], od=('pęczek boczny splotu ramiennego', 1.), r=(1.6, 1.15), poziom=1, seg='C5–C7', s_='47–50', wlokna='rc', miesnie=['kruczo-ramienny', 'dwuglowy-ramienia-dluga', 'dwuglowy-ramienia-krotka', 'ramienny'], widok=[10, 2], skr='n. mięśniowo-skórny', skora=['przedramie-boczne'], **SPL)

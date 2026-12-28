@@ -189,8 +189,11 @@ def zbior(ok):
 
 
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
-# rejestry, które należą do trybu „Zmysły”; reszta to „Układ nerwowy”
-ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}
+ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}                              # rejestry zmysłów (gdy scena sama nie mówi, do którego trybu należy)
+def tryb_sceny(sc): return sc.get('tryb') or ('zmysly' if sc.get('rejestr') in ZMYSLY else 'uklad')
+def tryb_struktury(id):
+    """'zmysly' tylko wtedy, gdy struktura nie występuje w żadnej okolicy układu nerwowego (np. nerw wzrokowy należy do obu, więc pokazuje się i tu, i tu)"""
+    S = [sceny()[s] for s in (rejestr().get(id) or {}).get('sceny') or [] if s in sceny()]; return 'zmysly' if S and all(tryb_sceny(s) == 'zmysly' for s in S) or not S and (rejestr().get(id) or {}).get('rejestr') in ZMYSLY else 'uklad'
 def miesnie_z_bochenka():
     """nerw → mięśnie według Bochenka (pole `miesnie` w scenach; przy kilku scenach najdłuższy spis)"""
     if not hasattr(miesnie_z_bochenka, 'w'):
@@ -264,9 +267,9 @@ def nerwy():
     for g, O in grupy.items():
         for o in O: gdzie.setdefault(o.si, set()).add(g)
     bry = json.loads((PACZKI/'bryly.json').read_text()) if (PACZKI/'bryly.json').exists() else {}; pacz.update(bry.get('paczki', {}))
-    st = []; RJ_ = rejestr(); juz = set()
+    st = []; juz = set()
     for i, q in enumerate(S):
-        if (RJ_.get(q['id']) or {}).get('rejestr') in ZMYSLY: q.setdefault('tryb', 'zmysly')
+        if tryb_struktury(q['id']) == 'zmysly': q.setdefault('tryb', 'zmysly')
         d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skr_rej(q) or skrot(q.get('nazwa') or q['pl'])
         if (q.get('cz') is None or q['id'] not in juz) and (x := inne(q['id'])): d['inne'] = x
         juz.add(q['id'])
@@ -297,7 +300,7 @@ def nerwy():
         skora.update(d.get('pola') or {})
     for k, sc in SC.items():
         if k not in ok: continue
-        idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)], 'rej': sc['rejestr'], **({'tryb': 'zmysly'} if sc['rejestr'] in ZMYSLY else {}), **({'la': la_} if (la_ := lacina().get(sc['tytul'].split(' – ')[0].split(',')[0].lower(), (None,))[0] if ' – ' not in sc['tytul'] or ',' in sc['tytul'].split(' – ')[0] else lacina().get(sc['tytul'].split(' – ')[0].lower(), (None,))[0]) else {})}
+        idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)], 'rej': sc['rejestr'], **({'sch': x} if (x := list(dict.fromkeys([*(sc.get('schematy') or []), *(sc.get('schematy_z_innych_plikow') or [])]))) else {}), **({'tryb': 'zmysly'} if tryb_sceny(sc) == 'zmysly' else {}), **({'la': la_} if 'la' not in ok[k] and (la_ := lacina().get((ok[k].get('kr') or sc['tytul'].split(' – ')[0]).lower(), (None,))[0]) else {})}
         # tylko tędy przechodzą i nie są w podpisach: w tej okolicy to porcelanowe nici w tle, nie temat
         tlo_ = {x for s_ in sc.get('przechodzace', []) if s_ not in sc.get('podpisy', []) for x in mam.get(s_, [])} - {x for s_ in [*sc.get('wlasne', []), *sc.get('podpisy', [])] for x in [*mam.get(s_, []), *next((g_['cz'] for g_ in gr if g_['id'] == s_), [])]}; ok[k].update({'tl': sorted(tlo_)} if tlo_ and k != 'o-cala-postac' else {})
     for k, q in ok.items():                                                # okolica, w której prawie nic nie ma poziomu 1–2 (np. jądra wzgórza), pokazuje poziom 3 od razu
@@ -396,7 +399,7 @@ def wlasne():
 
 
 # kolejność brył w paczce: jedna warstwa obok drugiej, wtedy cała warstwa rysuje się jednym poleceniem
-KOLEJ_WARSTW = [r'^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)|malzowina-dolna|lemiesz)', r'^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)|malzowina-uszna|chrzastki-nosa)', r'^(kreg-|krazki-|kosc-krzyzowa|kosc-guziczna)', r'^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)', r'^lopatka', r'^obojczyk']
+KOLEJ_WARSTW = [r'^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)$|malzowina-dolna|lemiesz)', r'^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)$|malzowina-uszna|chrzastki-nosa)', r'^(kreg-|krazki-|kosc-(krzyzowa|guziczna)$)', r'^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)', r'^lopatka', r'^obojczyk', r'^(kosc-(ramienna|promieniowa|lokciowa|lodeczkowata|ksiezycowata|trojgraniasta|grochowata|czworoboczna|glowkowata|haczykowata|srodrecza)|paliczek-reki)', r'^(kosc-(udowa|skokowa|pietowa|lodkowata|klinowata|szescienna|srodstopia)|piszczel|strzalka|rzepka|paliczek-stopy|trzeszczki)']      # te same warstwy co KOSCI w silnik/src/atlas.js
 def wg_warstw(L): return sorted(L, key=lambda e: (e['g'] == 'skora', e['g'] == 'mozg', next((k for k, r in enumerate(KOLEJ_WARSTW) if re.match(r, e['id'])), len(KOLEJ_WARSTW)), e['l'] is None))
 def bryly(ktore=None):
     f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() else dict(paczki={}); P = J['paczki']

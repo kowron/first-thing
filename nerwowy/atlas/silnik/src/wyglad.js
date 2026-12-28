@@ -17,18 +17,18 @@ export const WYGLAD = {
   kamera: { az: 26, el: 4 },
 
   // CO WIDAĆ I JAK. 'pelny' – porcelana, liczba – szkło o takim kryciu, 'duch' – szkło o kryciu domyślnym, 'brak' – nie ma. Można podać też pojedynczą bryłę.
-  // calosc – cała postać; okolica – po wejściu w okolicę (na to nakłada się pole tlo= z pliku okolicy)
+  // calosc – cała postać; okolica – po wejściu w okolicę (na to nakłada się pole tlo= z pliku okolicy). Warstwy kosci_reki i kosci_nogi, gdy ich nie podano, idą za warstwą kosc
   szklo: {
     calosc: { kosc: 'pelny', czaszka: .13, twarz: .34, klatka: .24, kregoslup: .42, lopatka: .30, obojczyk: .55, miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 1 },
-    okolica: { czaszka: .16, twarz: 'pelny', klatka: 'pelny', kregoslup: 'pelny', lopatka: 'pelny', obojczyk: .42, skora: .5 },
-    domyslne: { czaszka: .16, twarz: .34, klatka: .22, kregoslup: .45, lopatka: .3, obojczyk: .45, kosc: .3, miesien: .5, narzad: .4, naczynie: .5, mozg: .22, oko: .4, skora: 1 },     // ile znaczy samo 'duch'
+    okolica: { czaszka: .13, twarz: .20, klatka: 'pelny', kregoslup: 'pelny', lopatka: 'pelny', obojczyk: .42, skora: .5 },
+    domyslne: { czaszka: .16, twarz: .34, klatka: .22, kregoslup: .45, lopatka: .3, obojczyk: .45, kosc: .3, kosci_reki: .3, kosci_nogi: .3, miesien: .5, narzad: .4, naczynie: .5, mozg: .22, oko: .4, skora: 1 },     // ile znaczy samo 'duch'
   },
   // NIĆ GŁĘBOKOŚCI: węzły od góry; każdy mówi, co zmienia względem zwykłego widoku. Okolica może mieć własne (pole glebokosc= w pliku okolicy)
   glebokosc: [
     { id: 'skora', n: 'skóra', tlo: { skora: 1.6 }, pola: true },
     { id: 'miesnie', n: 'mięśnie', tlo: { miesien: .62 } },
     { id: 'kosci', n: 'kości', tlo: {} },
-    { id: 'nerwy', n: 'nerwy', tlo: { kosc: 'brak', czaszka: 'brak', twarz: 'brak', klatka: 'brak', kregoslup: 'brak', lopatka: 'brak', obojczyk: 'brak', skora: .7 } },
+    { id: 'nerwy', n: 'nerwy', tlo: { kosc: 'brak', czaszka: 'brak', twarz: 'brak', klatka: 'brak', kregoslup: 'brak', lopatka: 'brak', obojczyk: 'brak', kosci_reki: 'brak', kosci_nogi: 'brak', skora: .7 } },
   ],
   glebokoscStart: 'kosci',
   // to, co zasłania, tylko po lewej stronie ciała – prawa zostaje odsłonięta (nie dotyczy mięśni unerwianych przez wybrany nerw)

@@ -1,7 +1,7 @@
 """Twarz i skóra głowy – nerwy powierzchowne (t. V, s. 185–220)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('twarz', 'Twarz i skóra głowy – nerwy powierzchowne', widok=dict(cel=(28, -122, 1510), szer=210, wys=220, az=58, el=3))
+O = Okolica('twarz', 'Twarz i skóra głowy – nerwy powierzchowne', widok=dict(cel=(20, -110, 1500), szer=230, wys=230, az=58, el=3, bok='L'), tlo=dict(czaszka='pelny', twarz='pelny', mozg='brak', kregoslup='pelny'))
 M = O.z_modelu
 FAC = dict(wlokna='r', seg='VII', poziom=2)
 M('nerw podoczodołowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw szczękowy', 1.), r=(1.25, .85), poziom=2, wlokna='c', s_='191–193', seg='V', obetnij=(45, 0), w_kosci=[(0, 1)])

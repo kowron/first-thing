@@ -28,7 +28,7 @@ export function opisStruktury(A, { L, G, klucz }) {
   const gal = dz.filter(s => !s.p), miej = dz.filter(s => s.p); if (gal.length) W.push({ znak: bryla ? 'czesci' : 'galaz', tytul: bryla ? 'Części' : 'Gałęzie', zdanie: gal.length === 1 ? nz(gal[0]) : ile(gal.length, 'gałąź', 'gałęzie', 'gałęzi'), lista: gal.map(odn) }); if (bryla && rodz.length) W.push({ znak: 'nalezy', tytul: 'Należy do', lista: rodz.map(odn), otwarte: true });
   if (K.droga && K.droga.length) W.push({ znak: 'trasa', tytul: 'Którędy biegnie', zdanie: K.droga[0] + (K.droga.length > 1 ? '…' : ''), lista: K.droga.length > 1 ? K.droga : null }); else if (miej.length) W.push({ znak: 'trasa', tytul: 'Biegnie przez', zdanie: miej.length === 1 ? nz(miej[0]) : lista(miej.slice(0, 2).map(nz)).length < 58 && miej.length === 2 ? lista(miej.map(nz)) : ile(miej.length, 'miejsce', 'miejsca', 'miejsc'), lista: miej.map(odn) });
   if (K.uszkodzenie) W.push({ znak: 'brak', tytul: 'Po uszkodzeniu', zdanie: K.uszkodzenie });
-  const skad = [K.skad || (!S.p && !bryla && rodz.length ? lista(rodz.slice(0, 5).map(nz)) : null), wl.length && !G ? 'włókna ' + lista(wl) : null].filter(Boolean);
+  const zr = rodz.filter(s => !(S.seg && (s.cz != null || s.rodzaj === 'korzen'))), skad = [K.skad || (!S.p && !bryla && zr.length ? lista(zr.slice(0, 4).map(nz)) : null), wl.length && !G ? 'włókna ' + lista(wl) : null].filter(Boolean);
   return { tytul: Wielka(G ? G.pl : ser ? S.pl : nz(S)), la: ((G || S).la || '').replace(/^~/, ''), segmenty: G ? null : S.seg, skad, uwaga: K.uwaga, opis: K.opis, wiersze: W, zrodlo: strony(K.strony || (G || S).s) };
 }
 /** opis karty dla struktury, która jest tylko w rejestrze (na schemacie, nie na postaci); R = id → [pl, la, skr, segmenty, włókna, strona, rodzic, inne nazwy] */

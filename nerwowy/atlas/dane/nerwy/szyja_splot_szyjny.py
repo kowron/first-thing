@@ -1,7 +1,7 @@
 """Szyja – splot szyjny, nerw dodatkowy i kark (t. V, s. 18–36, 238–239)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('szyja_splot_szyjny', 'Szyja – splot szyjny, nerw dodatkowy i kark', widok=dict(cel=(26, -84, 1420), szer=200, wys=190, az=62, el=4))
+O = Okolica('szyja_splot_szyjny', 'Szyja – splot szyjny, nerw dodatkowy i kark', widok=dict(kr='Szyja i kark', cel=(26, -84, 1412), szer=210, wys=215, az=62, el=4, bok='L'), tlo=dict(mozg=.16, twarz=.2))
 SPL = dict(splot='splot-szyjny'); K = 'gałąź brzuszna nerwu rdzeniowego'; PN = 'pień nerwu rdzeniowego'
 # ——— gałęzie brzuszne C1–C4 i pętle splotu (s. 23–26): przed mięśniami pochyłym środkowym i dźwigaczem łopatki ———
 P1, P2, P3, P4 = (32.5, -77.5, 1463), (33, -77, 1452), (34, -79, 1437), (33.5, -81.5, 1423)

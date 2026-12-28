@@ -13,7 +13,7 @@ export class Schematy {
   podsystem() { return (this.pod ||= (async () => { await Promise.all([self.AtlasSchematy ? null : skrypt(this.baza + 'schematy.js' + this.w), arkusz(this.baza + 'schematy.css' + this.w), this.P.wczytajRejestr()]); if (!self.AtlasSchematy) throw new Error('Plik schematów jest pusty'); return self.AtlasSchematy; })().catch(e => { this.pod = null; throw e; })); }
   wTrybie() { return this.spis.filter(s => (s.tryb || 'uklad') === this.P.A.tryb); }
   /** schematy okolicy: najpierw te, dla których jest okolicą główną */
-  okolicy(id) { return this.spis.filter(s => (s.okolice || []).includes(id)).sort((a, b) => a.okolice.indexOf(id) - b.okolice.indexOf(id)); }
+  okolicy(id) { const q = this.P.A.D.spis.okolice[id], L = (q && q.sch) || [], m = s => { const a = L.indexOf(s.id), b = (s.okolice || []).indexOf(id); return a >= 0 ? a : b >= 0 ? 100 + b : -1; }; return this.spis.filter(s => m(s) >= 0).sort((a, b) => m(a) - m(b)); }
   /** schemat dla struktury: ten, który jest o niej; potem z bieżącej okolicy; potem najmniejszy */
   dla(id) { const g = id && id.split('#')[0], W = this.spis.filter(s => [id, g].some(k => (s.temat || []).includes(k) || (s.cele || []).includes(k))); if (!W.length) return null; const ok = this.P.A.okol, w = s => ((s.temat || []).some(t => t === id || t === g) ? 0 : 10 + (ok && (s.okolice || []).includes(ok) ? 0 : 5) + Math.min(4, (s.cele || []).length / 20)); return W.sort((a, b) => w(a) - w(b))[0]; }
   get otwarty() { return !!this.akt; }

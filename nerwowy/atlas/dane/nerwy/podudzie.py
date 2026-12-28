@@ -1,7 +1,7 @@
 """Podudzie (t. V, s. 126–138)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('podudzie', 'Podudzie', widok=dict(cel=(84, -66, 195), szer=190, wys=470, az=150, el=2))
+O = Okolica('podudzie', 'Podudzie', widok=dict(cel=(84, -66, 200), szer=220, wys=510, az=150, el=2, bok='L'))
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 skora = lambda p, g=3.: na('skora', p, -g)
 US = lambda z: ('nerw udowo-goleniowy', O.u('nerw udowo-goleniowy', z=z))

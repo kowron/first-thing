@@ -1,7 +1,7 @@
 """Splot lędźwiowy i krzyżowy (t. V, s. 95–119)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('splot_ledzwiowo_krzyzowy', 'Splot lędźwiowy i krzyżowy', widok=dict(cel=(36, -78, 935), szer=250, wys=275, az=12, el=4))
+O = Okolica('splot_ledzwiowo_krzyzowy', 'Splot lędźwiowy i krzyżowy', widok=dict(kr='Splot lędźwiowo-krzyżowy', cel=(52, -78, 935), szer=300, wys=310, az=12, el=4, strona=1, tel=dict(cel=(40, -78, 935), szer=280, wys=330)), tlo=dict(klatka=.16, kosci_reki=.12))
 K, PN = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego'
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 PSO, BIO, GR = 'ledzwiowy-wiekszy', 'biodrowy', 'gruszkowaty'

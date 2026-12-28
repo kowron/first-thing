@@ -1,7 +1,7 @@
 """Klatka piersiowa – nerw przeponowy, nerwy trzewne, nerwy i splot sercowy (t. V, s. 32–36, 272–285)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('klatka_piersiowa', 'Klatka piersiowa – nerw przeponowy, nerwy trzewne, nerwy i splot sercowy', widok=dict(cel=(4, -96, 1255), szer=230, wys=265, az=14, el=4))
+O = Okolica('klatka_piersiowa', 'Klatka piersiowa – nerw przeponowy, nerwy trzewne, nerwy i splot sercowy', widok=dict(cel=(4, -96, 1255), szer=300, wys=330, az=14, el=4), tlo=dict(klatka=.16, lopatka=.24, kosci_reki=.2, mozg=.16, twarz=.13))
 SPL = dict(splot='splot-szyjny'); K = 'gałąź brzuszna nerwu rdzeniowego'; PN = 'pień nerwu rdzeniowego'
 # ——— n. przeponowy (s. 32–36): na m. pochyłym przednim, między t. a ż. podobojczykową, przed korzeniem płuca, z t. osierdziowo-przeponową ———
 szL = [(31.5, -87.5, 1412), (32.5, -92, 1398), (33.8, -94.8, 1383), (34, -97.8, 1369), (34, -100.5, 1356), (33.2, -106, 1344), (33, -114, 1329)]

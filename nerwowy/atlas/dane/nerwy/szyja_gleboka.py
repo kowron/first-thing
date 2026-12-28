@@ -1,7 +1,7 @@
 """Szyja – nerwy IX, X i XII, krtań, gardło (t. V, s. 221–242, 266–273)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('szyja_gleboka', 'Szyja – nerwy IX, X i XII, krtań, gardło', widok=dict(cel=(12, -94, 1420), szer=165, wys=195, az=32, el=3))
+O = Okolica('szyja_gleboka', 'Szyja – nerwy IX, X i XII, krtań, gardło', widok=dict(kr='Szyja głęboka', cel=(16, -94, 1412), szer=170, wys=220, az=32, el=3), tlo=dict(mozg=.16, twarz=.2, klatka=.24))
 M = O.z_modelu
 # ——— IX–XII (s. 221–242); n. błędny i dodatkowy schodzą do szyi – w pliku szyja.py ———
 M('nerw językowo-gardłowy', ['Left glossopharyngeal nerve'], start=(11, -72, 1501), koniec=(12, -126, 1453), r=(1.05, .6), poziom=2, wlokna='rcps', s_='221–226', seg='IX', skr='n. językowo-gardłowy (IX)', miesnie=['rylcowo-gardlowy'])
