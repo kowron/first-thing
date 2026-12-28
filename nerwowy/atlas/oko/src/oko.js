@@ -2,9 +2,9 @@
 // Trzy błony = trzy barwy: włóknista – porcelana, naczyniowa – burgund, nerwowa (siatkówka) – ametyst; włókna nerwu wzrokowego – złoto; ośrodki przezroczyste – szkło.
 // Ściana ma okno od strony widza: biegun tylny z tarczą nerwu i plamką zostaje cały i widać go przez okno.
 import { BufferGeometry, BufferAttribute, ShaderMaterial, Mesh, Color, Group, DoubleSide, CatmullRomCurve3, TubeGeometry, Vector3, LineSegments, LineBasicMaterial, PlaneGeometry } from 'three';
-const PI = Math.PI, A0 = 3.45, DA = 2 * PI - 1.72, CZASZA = PI - .56;
+export const PI = Math.PI, A0 = 3.45, DA = 2 * PI - 1.72, CZASZA = PI - .56;
 /** bryła obrotowa wokół osi Z z zamkniętego profilu [[r, z]…]; od kąta a0 na długości da (wycinek), z zaślepkami */
-function obrot(prof, a0 = 0, da = 2 * PI, n = 72, wz = null) {
+export function obrot(prof, a0 = 0, da = 2 * PI, n = 72, wz = null) {
   let pp = 0; prof.forEach((p, i) => { const q = prof[(i + 1) % prof.length]; pp += p[0] * q[1] - q[0] * p[1]; }); const P = pp < 0 ? prof.slice().reverse() : prof, m = P.length, pelny = da > 2 * PI - .01, V = [], N = [], U = [], I = []; const no = P.map((p, i) => { const a = P[(i + m - 1) % m], b = P[(i + 1) % m]; let x = b[1] - a[1], y = -(b[0] - a[0]); const d = Math.hypot(x, y) || 1; return [x / d, y / d]; });
   // ostre krawędzie: rozdwajamy wierzchołki, gdy profil się załamuje
   const L = []; for (let i = 0; i < m; i++) { const a = P[(i + m - 1) % m], p = P[i], b = P[(i + 1) % m], u = [p[0] - a[0], p[1] - a[1]], v = [b[0] - p[0], b[1] - p[1]], du = Math.hypot(...u) || 1, dv = Math.hypot(...v) || 1, c = (u[0] * v[0] + u[1] * v[1]) / du / dv; if (c < .6) { L.push([p, [u[1] / du, -u[0] / du], 1]); L.push([p, [v[1] / dv, -v[0] / dv], 0]); } else L.push([p, no[i], 0]); }
@@ -15,11 +15,11 @@ function obrot(prof, a0 = 0, da = 2 * PI, n = 72, wz = null) {
 }
 /** triangulacja prostego wielokąta (uszy) */
 function trojk(P) { const I = P.map((_, i) => i), T = [], pole = (a, b, c) => (P[b][0] - P[a][0]) * (P[c][1] - P[a][1]) - (P[b][1] - P[a][1]) * (P[c][0] - P[a][0]); let s = 0; P.forEach((p, i) => { const q = P[(i + 1) % P.length]; s += p[0] * q[1] - q[0] * p[1]; }); const zn = Math.sign(s) || 1; let ile = 0; while (I.length > 3 && ile++ < 5000) { let ok = false; for (let i = 0; i < I.length; i++) { const a = I[(i + I.length - 1) % I.length], b = I[i], c = I[(i + 1) % I.length]; if (pole(a, b, c) * zn <= 1e-9) continue; if (I.some(q => q !== a && q !== b && q !== c && pole(a, b, q) * zn >= 0 && pole(b, c, q) * zn >= 0 && pole(c, a, q) * zn >= 0)) continue; T.push([a, b, c]); I.splice(i, 1); ok = true; break; } if (!ok) break; } if (I.length === 3) T.push([I[0], I[1], I[2]]); return zn > 0 ? T : T.map(t => [t[0], t[2], t[1]]); }
-const luk = (r, z0, a, b, n) => Array.from({ length: n + 1 }, (_, i) => { const f = a + (b - a) * i / n; return [Math.max(0, r * Math.sin(f)), z0 + r * Math.cos(f)]; });   // kąt od przedniego bieguna
-const skorupa = (rz, rw, a, b, n = 44, z0 = 0) => [...luk(rz, z0, a, b, n), ...luk(rw, z0, b, a, n)];
+export const luk = (r, z0, a, b, n) => Array.from({ length: n + 1 }, (_, i) => { const f = a + (b - a) * i / n; return [Math.max(0, r * Math.sin(f)), z0 + r * Math.cos(f)]; });   // kąt od przedniego bieguna
+export const skorupa = (rz, rw, a, b, n = 44, z0 = 0) => [...luk(rz, z0, a, b, n), ...luk(rw, z0, b, a, n)];
 /** ściana z oknem: część przednia z wyciętym klinem + cała czasza tylna */
 const sciana = (rz, rw, a) => [obrot(skorupa(rz, rw, a, PI - .003, 56), A0, DA, 96), obrot(skorupa(rz, rw, CZASZA, PI - .003, 14), A0 + DA, 2 * PI - DA, 36)];
-const barwaE = (b, j = 1) => new Color(b).convertLinearToSRGB().multiplyScalar(j);
+export const barwaE = (b, j = 1) => new Color(b).convertLinearToSRGB().multiplyScalar(j);
 export function matOka(S, { mcap, barwa = '#fff', krycie = 1, szklo = 0, wzor = 0, jasnosc = 1, wnetrze = .70 }) {
   const m = new ShaderMaterial({ transparent: krycie < 1 || szklo > 0, depthWrite: !szklo, side: DoubleSide, uniforms: { mcap: { value: mcap }, barwa: { value: barwaE(barwa, jasnosc) }, kr: { value: krycie }, zgas: { value: 0 }, wne: { value: wnetrze } },
     vertexShader: `varying vec3 vN, vV; varying vec2 vU; varying vec3 vP; varying float vI; void main(){ vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalMatrix * normal; vV = -p.xyz; vU = uv; vP = position; vI = step(dot(normal, position), 0.); gl_Position = projectionMatrix * p; }`,
@@ -36,7 +36,7 @@ export function matOka(S, { mcap, barwa = '#fff', krycie = 1, szklo = 0, wzor = 
   m.userData.szklo = m.transparent; return m;
 }
 /** siatkówka od środka: punkt (mm w poziomie i pionie od bieguna tylnego) → miejsce na czaszy */
-const naDnie = (u, v, r = 10.33) => { const d = Math.hypot(u, v), t = d / r; return new Vector3(d ? r * Math.sin(t) * u / d : 0, d ? r * Math.sin(t) * v / d : 0, -r * Math.cos(t)); };
+export const naDnie = (u, v, r = 10.33) => { const d = Math.hypot(u, v), t = d / r; return new Vector3(d ? r * Math.sin(t) * u / d : 0, d ? r * Math.sin(t) * v / d : 0, -r * Math.cos(t)); };
 /** warstwy: [{id, g, rozsun}] – rozsun: przesunięcie wzdłuż osi (mm) przy pełnym rozłożeniu; oś: +Z = przód oka */
 export function oko(S) {
   const mc = S.mc, W = [], G = new Group(), Gw = new Group(); G.add(Gw); const kaw = (g, ge, op, kol = 1) => { const s = new Mesh(ge, matOka(S, op)); s.renderOrder = kol; g.add(s); return s; }, d = (id, rozsun, r, L) => { const g = new Group(); for (const [ge, op, kol] of L) for (const x of [ge].flat()) kaw(g, x, op, kol); Gw.add(g); W.push({ id, g, rozsun, r }); return g; };
@@ -53,20 +53,21 @@ export function oko(S) {
   d('naczyniowka', -23.5, 11.2, [[sciana(11.2, 10.82, .98), { ...po, barwa: '#A34B70', wzor: 3 }]]);
   d('twardowka', -35.5, 12, [[sciana(12, 11.24, LIM), { ...po, barwa: '#FFFFFF' }]]);
   // nerw wzrokowy: złoty pęczek włókien w porcelanowej osłonce; biegun leży tuż obok osi
-  const TX = 1.75, TY = -.75, gn = new Group(), go = new Group(); kaw(gn, obrot([[0, 0], [1.5, 0], [1.5, -14.9], [1.42, -15], [0, -15]], 0, 2 * PI, 48), { mcap: mc.zloto, barwa: '#fff', wzor: 4 }); kaw(gn, obrot([[1.62, -.5], [2.3, -.9], [2.3, -11.4], [2.2, -11.55], [1.62, -11.55]], 0, 2 * PI, 48), { ...po, barwa: '#FBF6FF' }); gn.position.set(TX * 1.06, TY * 1.06, -11.0); gn.rotation.set(-.07, -.16, 0); go.add(gn); Gw.add(go); W.push({ id: 'nerw-wzrokowy', g: go, rozsun: -43, r: 2.3 });
+  const TX = 1.75, TY = -.75, gn = new Group(), go = new Group(); kaw(gn, obrot([[0, 0], [1.5, 0], [1.5, -14.9], [1.42, -15], [0, -15]], 0, 2 * PI, 48), { mcap: mc.zloto, barwa: '#fff', wzor: 4 }); kaw(gn, obrot([[1.62, -.5], [2.3, -.9], [2.3, -11.4], [2.2, -11.55], [1.62, -11.55]], 0, 2 * PI, 48), { ...po, barwa: '#FBF6FF' }).userData.id = 'pochewka-zewnetrzna-nerwu-wzrokowego'; gn.position.set(TX * 1.06, TY * 1.06, -11.0); gn.rotation.set(-.07, -.16, 0); go.add(gn); Gw.add(go); W.push({ id: 'nerw-wzrokowy', g: go, rozsun: -43, r: 2.3 });
   // dno: tarcza nerwu wzrokowego, plamka żółta z dołkiem, drzewko naczyń siatkówki
   const plaski = (u, v, r, op, h = .1) => { const s = kaw(rs, obrot([[0, h], [r * .82, h], [r, 0], [0, 0]], 0, 2 * PI, 40), op); s.position.copy(naDnie(u, v, 10.36)); s.lookAt(0, 0, 0); return s; };
-  plaski(TX, TY, .95, { mcap: mc.zloto, barwa: '#FFF3D6' }); plaski(-1.9, .8, 1.35, { ...po, barwa: '#F2CF62' }, .05); plaski(-1.9, .8, .38, { ...po, barwa: '#8A4B22' }, .09);
+  plaski(TX, TY, .95, { mcap: mc.zloto, barwa: '#FFF3D6' }).userData.id = 'tarcza-nerwu-wzrokowego'; plaski(-1.9, .8, 1.35, { ...po, barwa: '#F2CF62' }, .05).userData.id = 'plamka-zolta'; plaski(-1.9, .8, .38, { ...po, barwa: '#8A4B22' }, .09).userData.id = 'dolek-srodkowy';
   const KA = Math.atan2(TY, TX), ob = (x, y) => { const c = Math.cos(KA + PI), s = Math.sin(KA + PI); return [TX + x * c - y * s, TY + x * s + y * c]; };   // x: od tarczy ku plamce
-  const nacz = (L, r0, r1, kol) => { const P = L.map(([x, y]) => naDnie(...ob(x, y))), k = new CatmullRomCurve3(P), n = 46, g = new TubeGeometry(k, n, 1, 6), p = g.attributes.position, no = g.attributes.normal, q = new Vector3(); for (let i = 0; i <= n; i++) { k.getPointAt(i / n, q); const r = r0 + (r1 - r0) * i / n; for (let j = 0; j <= 6; j++) { const o = i * 7 + j; p.setXYZ(o, q.x + no.getX(o) * r, q.y + no.getY(o) * r, q.z + no.getZ(o) * r); } } kaw(rs, g, { ...po, barwa: kol, wnetrze: .95 }, 2); };
+  const nacz = (id, L, r0, r1, kol) => { const P = L.map(([x, y]) => naDnie(...ob(x, y))), k = new CatmullRomCurve3(P), n = 46, g = new TubeGeometry(k, n, 1, 6), p = g.attributes.position, no = g.attributes.normal, q = new Vector3(); for (let i = 0; i <= n; i++) { k.getPointAt(i / n, q); const r = r0 + (r1 - r0) * i / n; for (let j = 0; j <= 6; j++) { const o = i * 7 + j; p.setXYZ(o, q.x + no.getX(o) * r, q.y + no.getY(o) * r, q.z + no.getZ(o) * r); } } kaw(rs, g, { ...po, barwa: kol, wnetrze: .95 }, 2).userData.id = id; };
   for (const [z, kol, dx] of [[1, '#C8324F', 0], [1, '#5B4FB4', .42]]) for (const s of [1, -1]) {   // górne i dolne, skroniowe łukiem wokół plamki, nosowe prosto
-    nacz([[0, .2 * s], [.35 + dx, 1.6 * s], [1.7 + dx, (3.5 + dx) * s], [4.6, (4.5 + dx) * s], [8, (4.1 + dx) * s], [11, (3.2 + dx) * s]], .17, .06, kol); nacz([[1.7 + dx, (3.5 + dx) * s], [3.4, (5.6 + dx) * s], [6.4, (7.4 + dx) * s], [9.5, (8.4 + dx) * s]], .11, .045, kol); nacz([[4.6, (4.5 + dx) * s], [5.6, (3.3 + dx * .6) * s], [6.0, (2.0 + dx * .6) * s]], .07, .03, kol); nacz([[2.6 + dx, (3.95 + dx) * s], [3.2 + dx, 2.7 * s], [3.35 + dx * .5, 1.7 * s]], .06, .03, kol);
-    nacz([[0, .2 * s], [-.9 - dx, 1.5 * s], [-3 - dx, (3.2 + dx) * s], [-6, (5.2 + dx) * s], [-9, (6.6 + dx) * s]], .14, .05, kol); nacz([[-3 - dx, (3.2 + dx) * s], [-5.4, (2.5 + dx) * s], [-8.4, (2.3 + dx) * s]], .09, .04, kol);
+    const ID = x => (dx ? 'zyla-srodkowa-siatkowki' : x === 'plamki' ? `tetniczka-${s < 0 ? 'gorna' : 'dolna'}-plamki` : `tetniczka-${x}-siatkowki-${s < 0 ? 'gorna' : 'dolna'}`);          // s < 0: łuk górny
+    nacz(ID('skroniowa'), [[0, .2 * s], [.35 + dx, 1.6 * s], [1.7 + dx, (3.5 + dx) * s], [4.6, (4.5 + dx) * s], [8, (4.1 + dx) * s], [11, (3.2 + dx) * s]], .17, .06, kol); nacz(ID('skroniowa'), [[1.7 + dx, (3.5 + dx) * s], [3.4, (5.6 + dx) * s], [6.4, (7.4 + dx) * s], [9.5, (8.4 + dx) * s]], .11, .045, kol); nacz(ID('skroniowa'), [[4.6, (4.5 + dx) * s], [5.6, (3.3 + dx * .6) * s], [6.0, (2.0 + dx * .6) * s]], .07, .03, kol); nacz(ID('plamki'), [[2.6 + dx, (3.95 + dx) * s], [3.2 + dx, 2.7 * s], [3.35 + dx * .5, 1.7 * s]], .06, .03, kol);
+    nacz(ID('nosowa'), [[0, .2 * s], [-.9 - dx, 1.5 * s], [-3 - dx, (3.2 + dx) * s], [-6, (5.2 + dx) * s], [-9, (6.6 + dx) * s]], .14, .05, kol); nacz(ID('nosowa'), [[-3 - dx, (3.2 + dx) * s], [-5.4, (2.5 + dx) * s], [-8.4, (2.3 + dx) * s]], .09, .04, kol);
   }
   // oś optyczna i cienie na podłodze
   const os = new Mesh(obrot([[0, -62], [.055, -62], [.055, 58], [0, 58]], 0, 2 * PI, 8), matOka(S, { ...po, barwa: '#A995D6' })); os.renderOrder = 0; G.add(os);
   const Cn = W.map(w => { const s = new Mesh(new PlaneGeometry(1, 1), new ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { k: { value: 1 } }, vertexShader: 'varying vec2 u; void main(){ u = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: 'uniform float k; varying vec2 u; void main(){ float r = length(u), sz = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - .5; gl_FragColor = vec4(.27, .17, .50, max(0., .24 * k * pow(max(0., 1. - r), 1.7) + sz * .009 * step(r, .98))); }' })); s.rotation.x = -PI / 2; s.renderOrder = -1; S.sc.add(s); return s; });
-  S.sc.add(G); const O = { G, W, os, pion: false, SR: { rogowka: 11, teczowka: 8.5, 'cialo-rzeskowe': 6.2, soczewka: 6.6, 'cialo-szkliste': 0, siatkowka: -4, naczyniowka: -4, twardowka: -3, 'nerw-wzrokowy': -18 },
+  S.sc.add(G); const O = { G, Gw, W, os, gn, TX, TY, ob, pion: false, SR: { rogowka: 11, teczowka: 8.5, 'cialo-rzeskowe': 6.2, soczewka: 6.6, 'cialo-szkliste': 0, siatkowka: -4, naczyniowka: -4, twardowka: -3, 'nerw-wzrokowy': -18 },
     uloz(pion) { O.pion = pion; G.rotation.set(pion ? -PI / 2 : 0, pion ? 0 : PI / 2, 0); Gw.rotation.z = pion ? 2.05 : 0; Cn.forEach(c => c.visible = !pion); },
     /** środek i brzeg warstwy w układzie sceny (do napisów) */
     /** punkt na krawędzi okna: promień r, kąt od przedniego bieguna a */ krawedz(r, a, f = A0) { const v = new Vector3(r * Math.sin(a) * Math.cos(f), r * Math.sin(a) * Math.sin(f), r * Math.cos(a)); G.updateMatrixWorld(true); Gw.localToWorld(v); return [v.x, -v.z, v.y]; },

@@ -1,5 +1,5 @@
 // Scena rozkładanego oka: kamera, pętla i rzut na ekran takie same jak we wzorcu wyglądu (wizja/src/3d/scena.js), bez tego, czego oko nie używa (postać, nerwy, skóra). Rysuje tylko wtedy, gdy coś się zmienia.
-import { WebGLRenderer, Scene, PerspectiveCamera, TextureLoader, NoColorSpace, LinearSRGBColorSpace, LinearFilter, Vector3 } from 'three';
+import { WebGLRenderer, Scene, PerspectiveCamera, TextureLoader, NoColorSpace, LinearSRGBColorSpace, LinearFilter, Vector3, WebGLRenderTarget, ShaderMaterial, DoubleSide } from 'three';
 import porcelanaD from '../grafika/porcelana-d.webp'; import porcelanaN from '../grafika/porcelana-n.webp'; import zlotoD from '../grafika/zloto-d.webp'; import zlotoN from '../grafika/zloto-n.webp'; import ametystD from '../grafika/ametyst-d.webp'; import ametystN from '../grafika/ametyst-n.webp';
 const KULE = { dzien: { porcelana: porcelanaD, zloto: zlotoD, ametyst: ametystD }, noc: { porcelana: porcelanaN, zloto: zlotoN, ametyst: ametystN } }, lad = new TextureLoader();
 const tekstura = u => new Promise((r, e) => lad.load(u, t => { t.colorSpace = NoColorSpace; t.generateMipmaps = false; t.minFilter = t.magFilter = LinearFilter; r(t); }, undefined, e));
@@ -31,5 +31,13 @@ export class Scena {
   }
   /** punkt [x w prawo, y w głąb (ze znakiem minus), z w górę] → ekran [x, y, głębia] */
   rzut(x, y, z) { const v = new Vector3(x, z, -y), d = v.clone().applyMatrix4(this.kam.matrixWorldInverse).z; v.project(this.kam); return [(v.x * .5 + .5) * this.w, (-v.y * .5 + .5) * this.h, -d]; }
-  zwolnij() { this.koniec = true; cancelAnimationFrame(this.rq); this.ob.disconnect(); this.sc.traverse(s => { s.geometry && s.geometry.dispose(); s.material && s.material.dispose(); }); for (const t of Object.values(this.mc)) t.dispose(); this.g.dispose(); this.g.forceContextLoss(); this.g.domElement.remove(); }
+  /** punkt świata sceny (Vector3) → ekran [x, y, głębia] */
+  ekran(v) { const q = v.clone(), d = q.clone().applyMatrix4(this.kam.matrixWorldInverse).z; q.project(this.kam); return [(q.x * .5 + .5) * this.w, (-q.y * .5 + .5) * this.h, -d]; }
+  /** obraz głębi tego, co nieprzezroczyste: zwraca fn([x, y, głębia]) → czy tego punktu nic nie zasłania */
+  glebokosci() {
+    const g = this.g, W = 360, H = Math.max(64, Math.round(W * this.h / this.w)), rt = this.rt && this.rt.height === H ? this.rt : (this.rt && this.rt.dispose(), this.rt = new WebGLRenderTarget(W, H)), B = new Uint8Array(W * H * 4), S = []; this.mG ||= new ShaderMaterial({ side: DoubleSide, vertexShader: 'varying float z; void main(){ vec4 p = modelViewMatrix * vec4(position, 1.); z = -p.z; gl_Position = projectionMatrix * p; }', fragmentShader: 'varying float z; void main(){ float v = clamp(z / 1024., 0., .9999) * 255.; gl_FragColor = vec4(floor(v) / 255., floor(fract(v) * 255.) / 255., floor(fract(fract(v) * 255.) * 255.) / 255., 1.); }' });
+    this.ustawKamere(); this.sc.traverse(s => { if (s.material && s.visible && (s.material.transparent || !s.isMesh)) { S.push(s); s.visible = false; } }); this.sc.overrideMaterial = this.mG; g.setRenderTarget(rt); g.clear(true, true, false); g.render(this.sc, this.kam); g.readRenderTargetPixels(rt, 0, 0, W, H, B); g.setRenderTarget(null); this.sc.overrideMaterial = null; for (const s of S) s.visible = true;
+    return ([x, y, d]) => { const i = Math.floor(x / this.w * W), j = Math.floor((1 - y / this.h) * H); if (i < 1 || j < 1 || i >= W - 1 || j >= H - 1) return false; let naj = 0; for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) { const o = ((j + a) * W + i + b) * 4; naj = Math.max(naj, B[o + 3] ? (B[o] + (B[o + 1] + B[o + 2] / 255) / 255) / 255 * 1024 : 1e9); } return d < naj + .45; };
+  }
+  zwolnij() { this.koniec = true; cancelAnimationFrame(this.rq); this.ob.disconnect(); this.sc.traverse(s => { s.geometry && s.geometry.dispose(); s.material && s.material.dispose(); }); for (const t of Object.values(this.mc)) t.dispose(); if (this.rt) this.rt.dispose(); this.g.dispose(); this.g.forceContextLoss(); this.g.domElement.remove(); }
 }

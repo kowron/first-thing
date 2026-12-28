@@ -1,6 +1,6 @@
 """Karty części oka – wyłącznie z rejestrów (dane/rejestr_*.json) i listy scen. python3 oko/karty.py → oko/dane/oko-karty.json i oko/dane/spis.json
 
-Co widać w oku, mówi oko/dane/struktury.json (identyfikator → gdzie w bryle). Karta: pl, la, skr (krótki napis), r (należy do), cz (części), wym (wymiary), czyn (czynność), zaop (co zaopatruje), s (strona Bochenka).
+Co widać w oku, mówi oko/dane/struktury.json (identyfikator → gdzie w bryle). Karta: pl, la, skr (krótki napis), poz (poziom z rejestru), r (należy do), cz (części), wym (wymiary), czyn (czynność), zaop (co zaopatruje), s (strona Bochenka).
 Pole `uwaga` rejestru jest dla budujących, dlatego na kartę nie idzie."""
 import glob, json
 from pathlib import Path
@@ -13,7 +13,7 @@ if obce: raise SystemExit(f'struktury spoza rejestru albo sceny: {obce}')
 lista = lambda x: [] if not x else x if isinstance(x, list) else [x]; nazwa = lambda i: R[i]['pl'] if i in R else i; K = {}
 for i in W:
     s = R[i]; cz = lista(s.get('czesci')) or sorted((x for x in scena if R[x].get('rodzic') == i), key=lambda x: R[x].get('kolej', 0))
-    k = dict(pl=s['pl'], la=s.get('la'), skr=s.get('skr'), r=s.get('rodzic'), cz=cz, wym=s.get('wymiar'), czyn=s.get('czynnosc'), zaop=[nazwa(x) for x in lista(s.get('zaopatruje'))], s=s['strona'], nr=scena.index(i)); K[i] = {a: b for a, b in k.items() if b not in (None, [], '')}
+    k = dict(pl=s['pl'], la=s.get('la'), skr=s.get('skr'), r=s.get('rodzic'), cz=cz, wym=s.get('wymiar'), czyn=s.get('czynnosc'), zaop=[nazwa(x) for x in lista(s.get('zaopatruje'))], s=s['strona'], nr=scena.index(i), poz=s['poziom']); K[i] = {a: b for a, b in k.items() if b not in (None, [], '')}
 N = {i: R[i]['pl'] for k in K.values() for i in [*k.get('cz', []), *lista(k.get('r'))] if i not in K and i in R}                            # nazwy, do których karta tylko się odwołuje
 (D/'oko-karty.json').write_text(json.dumps(dict(karty=K, nazwy=N), ensure_ascii=False, separators=(',', ':')))
 (D/'spis.json').write_text(json.dumps(dict(id=O['id'], n=O['tytul'], la=R['galka-oczna']['la'], st=[[i, R[i]['pl'], R[i].get('la'), [x for x in [*lista(R[i].get('inne_pl')), *lista(R[i].get('inne_la'))] if isinstance(x, str)], R[i]['poziom']] for i in sorted(K, key=lambda i: (R[i]['poziom'], i))]), ensure_ascii=False, separators=(',', ':')))
