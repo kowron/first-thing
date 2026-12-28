@@ -383,10 +383,10 @@ def wlasne():
     for n, js in gotowe().items():                                          # najpierw same opisy: co do której paczki
         x = js.with_suffix('.npz')
         if not x.exists(): continue
-        z = np.load(x, allow_pickle=False); d = json.loads(js.read_text()); po = {q['id']: q for q in d['struktury'] if q.get('bryly')}
+        z = np.load(x, allow_pickle=False); d = json.loads(js.read_text()); po = {b_: q for q in d['struktury'] for b_ in q.get('bryly') or []}
         for i, b in json.loads(str(z['opis'])).items():
             if i not in po: continue
-            ok = o if (o := RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica']; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok); zr = b.get('zr', 'wlasne'); O.append((g+('' if zr == 'wlasne' else '-'+zr), zr, pz == 1, z, i, b, ok, po[i], KAT is not None and js.is_relative_to(KAT)))
+            sid = po[i]['id']; ok = o if (o := RJ.get(sid, {}).get('okolica') or '').startswith('o-') else d['okolica']; pz = RJ.get(sid, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok); zr = b.get('zr', 'wlasne'); O.append((g+('' if zr == 'wlasne' else '-'+zr), zr, pz == 1, z, i, b, ok, po[i], KAT is not None and js.is_relative_to(KAT)))
     licz = {g for g, *_, moje in O if moje or KAT is None}; zostaw = {}
     if KAT is not None:                                                     # wspólne paczki, których autor nie rusza (rozpoznane po identyfikatorach brył)
         ruszane = {i for g, zr, w, z, i, *_ in O if g in licz}; wsp = json.loads((WSPOLNE/'bryly.json').read_text())['paczki']; zostaw = {n: p for n, p in wsp.items() if n.startswith('bryly-') and not ruszane & set(p['id'])}

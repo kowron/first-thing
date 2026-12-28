@@ -123,6 +123,8 @@ export class Atlas {
   }
   /** węzły nici głębokości: zwykłe (skóra, mięśnie, kości, nerwy) albo własne okolicy, np. kora → jądra → komory */
   wezlyGl() { const q = this.okolicaTeraz(); return q && this.sk && q.glebokosc && q.glebokosc.length ? q.glebokosc : this.W.glebokosc; }
+  /** okolica z glebokosc=[] nie ma nici głębokości (np. gałka oczna z samym suwakiem) */
+  bezGl() { const q = this.okolicaTeraz(); return !!(q && this.sk && q.glebokosc && !q.glebokosc.length); }
   wezelGl() { const W = this.wezlyGl(); return W.find(w => w.id === this.gleb) || W.find(w => w.start) || W[0]; }
   /** ustawia węzeł nici głębokości; bez argumentu – bieżący */
   glebokosc(id) { const w = id != null && this.wezlyGl().find(q => q.id === id); if (w && w.id !== this.gleb) { this.gleb = id; if (!this.wlasneGl) this.glebOg = id; this.tloCele(); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna(); this.na.glebokosc && this.na.glebokosc(w); this.zadanie(); } return this.gleb; }

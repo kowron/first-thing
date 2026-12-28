@@ -13,7 +13,7 @@ Okolica to jeden plik `dane/nerwy/<okolica>.py`. Opisujesz w nim, którędy bieg
 | drobne gałęzie w szklanej głowie | `oczodol.py`, `twarz_gleboka.py` |
 | sploty na naczyniach, inna prawa strona | `jama_brzuszna.py` |
 | serie (palce, żebra, kręgi) | `reka.py`, `rdzeniowe.py` |
-| jądra, drogi i komory w szklanym mózgowiu, narząd rozsuwany suwakiem | rozdział 7 – gotowy przykład, sprawdzony w atlasie |
+| jądra, drogi i komory w szklanym mózgowiu, narząd rozsuwany suwakiem | **`narzedzia/przyklad_bryly.py`** – działający przykład, i rozdział 7 |
 
 ## 1. Zasada pracy: każdy u siebie
 
@@ -181,13 +181,15 @@ Pustych pól karta nie pokazuje. Pisz krótko, małą literą, bez kropki na ko�
 
 ## 7. Bryły: jądra, drogi, komory, narządy zmysłów
 
+Cały działający plik z takimi bryłami to `narzedzia/przyklad_bryly.py` (jest w nim też gotowa bryła obrotowa i błona kulista – na soczewkę i błony oka). Skopiuj go do `dane/nerwy/<okolica>.py` i podstaw swoje dane.
+
 ```python
 O = Okolica('jadra_podstawne', 'Jądra podstawne', widok=dict(
         cel=(0, -80, 1560), szer=170, wys=150, az=40, el=12,
         glebokosc=[dict(id='kora', n='kora', tlo={'mozg': .5, 'jadro-*': .6}),          # własna nić głębokości okolicy: od góry do dołu, start – węzeł na wejściu
                    dict(id='jadra', n='jądra', tlo={'mozg': .13}, start=True),
                    dict(id='komory', n='komory', tlo={'mozg': .06, 'jadro-*': .22})],
-        rozsun={'jadro-ogoniaste': (34, -10, 0), 'skorupa': (52, 0, 10)},                # suwak: o ile mm odjeżdża bryła (lewa strona; prawa jedzie lustrzanie)
+        rozsun={'jadro-ogoniaste': (34, -10, 0), 'torebka-wewnetrzna': (52, 0, 10)},      # suwak: o ile mm odjeżdża bryła (lewa strona; prawa jedzie lustrzanie)
         rozsunNazwy=['złożone', 'rozłożone'], rozsunStart=0),
     tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', skora=.35))
 B = wczytaj_bryly('jadra_podstawne')                                                     # własne siatki z repozytorium
@@ -197,10 +199,11 @@ O.bryla('torebka wewnętrzna', *B['torebka'], mat='wlokna', strona='L+P', poziom
 ```
 
 - **Materiały**: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne barwy z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
-- **Krycie**: `'pelny'`, `'brak'` albo liczba 0–1 (szkło). Działa dla całej warstwy (`mozg`), jednej bryły (`'skorupa'`), struktury i grupy (`'jadro-*'`). Szklana bryła w szklanym mózgowiu jest widoczna, warstwy jedna w drugiej też (do 12 osobnych szkieł naraz; przy większej liczbie wewnętrzne znikają – resztę daj `pelny` albo `brak`).
+- **Krycie**: `'pelny'`, `'brak'` albo liczba 0–1 (szkło). Działa dla całej warstwy (`mozg`), jednej bryły (`'skorupa'`), struktury i grupy (`'jadro-*'`). Twoje własne bryły są w Twojej okolicy zawsze pełne, dopóki nie wymienisz ich wprost – ustawienie warstwy (`mozg='brak'`) ich nie chowa. Szklana bryła w szklanym mózgowiu jest widoczna, warstwy jedna w drugiej też (do 12 osobnych szkieł naraz; przy większej liczbie wewnętrzne znikają – resztę daj `pelny` albo `brak`).
 - Dobre wartości: mózgowie wokół jąder .10–.16; mózgowie jako temat, ale przejrzyste .45–.55; jądra w tle .2; skóra głowy .3–.4.
-- **Siatka** musi być zamknięta, bez śmieci, z trójkątami zwróconymi na zewnątrz (sprawdza kontrola). Rozsądna wielkość: jądro 1–3 tys. trójkątów, komora 4–8 tys., cała okolica do 60 tys. `blad=.2` uprości siatkę przy budowaniu.
-- **Skąd siatka**: części, które są w modelu ciała (`punkt.py szukaj wzgorze`), podpisujesz przez `O.gotowa` i nie budujesz drugi raz. Własne policz raz, osobnym skryptem, i zapisz: `zapisz_bryly('jadra_podstawne', {'ogoniaste': (v, t), …})` → `dane/nerwy/bryly/jadra_podstawne.npz` (do ok. 1,5 MB). Siatka z otwartego modelu: dodaj `zr='za'` (albo `'bp43'`, `'o3d'`) – trafi do osobnej paczki z licencją.
+- **Nić głębokości**: bez pola `glebokosc` jest zwykła (skóra, mięśnie, kości, nerwy); własne węzły – 2 do 4; `glebokosc=[]` – bez nici, gdy wystarcza sam suwak.
+- **Siatka** musi być zamknięta i bez śmieci (sprawdza kontrola); trójkąty zwrócone do środka budowanie odwróci samo. Rozsądna wielkość: jądro 1–3 tys. trójkątów, komora 4–8 tys., cała okolica do 60 tys. `blad=.2` uprości siatkę przy budowaniu.
+- **Skąd siatka**: części, które są w modelu ciała (`punkt.py szukaj wzgorze`), podpisujesz przez `O.gotowa` i nie budujesz drugi raz. Gdy bryła ciała jest zbyt uproszczona i robisz własną o tej samej nazwie, w Twojej okolicy widać tylko Twoją, a gdzie indziej zostaje dawna. Własne policz raz, osobnym skryptem, i zapisz: `zapisz_bryly('jadra_podstawne', {'ogoniaste': (v, t), …})` → `dane/nerwy/bryly/jadra_podstawne.npz` (do ok. 1,5 MB). Siatka z otwartego modelu: dodaj `zr='za'` (albo `'bp43'`, `'o3d'`) – trafi do osobnej paczki z licencją.
 - Własne bryły poziomu 2–4 widać tylko w Twojej okolicy. Po wybraniu jednej pozostałe robią się szklane, a kamera pokazuje ją z otoczeniem.
 - **Drogi** (np. korowo-rdzeniowa) to nerwy: `O.nerw(…, omin=False)` z promieniem 1–2 mm albo bryła `mat='wlokna'`, gdy droga jest szeroką blaszką. Rurek suwak nie przesuwa – w okolicy z rozsuwaniem pasma, które mają odjechać, zrób bryłami.
 - **Uwaga na przypadkowe twarze**: para okrągłych jąder widziana od przodu wygląda jak oczy. Ustaw kamerę skosem i obejrzyj obraz w małym rozmiarze.
@@ -280,7 +283,7 @@ W sprawozdaniu: co zrobione, czego z rejestru brakuje i dlaczego, które przebie
 | Nerw skórny wskoczył na ramię | `na('skora', …)` na tułowiu trafia w wiszącą obok rękę. Podaj punkt bliżej właściwej powierzchni. |
 | „brak rodzica” | Rodzic jest w cudzej, niescalonej okolicy: `--z sasiad`. Nowy plik dopisz w `kolejnosc.txt` po okolicach, z których korzysta. |
 | Jądra nie widać, choć ma krycie | W tym samym miejscu jest ponad 12 osobnych szkieł albo bryła ma `poziom` 3–4 i nie wyszła jeszcze na tym powiększeniu. |
-| Bryła jest czarna albo dziurawa z jednej strony | Trójkąty zwrócone do środka. Odwróć: `t[:, ::-1]`. |
+| Bryła jest częściowo dziurawa albo ma ciemne plamy | Część trójkątów jest odwrócona albo siatka nie jest zamknięta. Kontrola pokaże, ile krawędzi jest wolnych. |
 | Obraz pełen drutów | Nerwy przechodzące trafiły do tematu. Powinny być w `przechodzace` w scenie – napisz o tym; na szybko ukryjesz je zmianą kadru. |
 | Napisy uciekają na drugi bok albo znikają | Temat zajmuje całą szerokość. Przesuń `cel` tak, żeby po stronie napisów było wolne miejsce. |
 | Na telefonie temat jest malutki | Brak pola `tel=`. Podaj węższy kadr, a `cel` przesuń wyżej – dół ekranu zajmie karta. |

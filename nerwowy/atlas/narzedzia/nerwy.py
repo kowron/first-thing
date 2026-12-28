@@ -206,6 +206,10 @@ def wczytaj_bryly(okolica):
     z = np.load(DANE/'bryly'/f'{okolica}.npz'); return {k[:-2]: (z[k]*z[k[:-1]+'o'][3]+z[k[:-1]+'o'][:3], z[k[:-1]+'t'].astype('u4')) for k in z.files if k.endswith('|v')}
 
 
+@functools.lru_cache(None)
+def bryly_ciala(): return {i for i, _ in C.spis(True)}
+
+
 class Struktura(dict): pass
 
 
@@ -327,8 +331,10 @@ class Okolica:
     def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, zr='wlasne', **kw):
         """struktura z własną bryłą (jądro, zwój o nieregularnym kształcie, przewód…): v – wierzchołki n×3 w mm, t – trójkąty (zwrócone na zewnątrz), mat – materiał z wyglad.js (mozg, rdzen, jadro – emalia, wlokna – złoto z prążkami, plyn, opona, oko, narzad, kosc, chrzastka, miesien, naczynie, zyla), barwa – własny odcień '#RRGGBB' (np. jądro: WIZJA, p. 2),
         strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. zr – 'za', 'bp43' albo 'o3d', gdy siatka pochodzi z otwartego modelu (osobna paczka z licencją). Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
-        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); s.B[i] = dict(v=np.asarray(v, 'f4'), t=np.asarray(t, 'u4'), mat=mat, strona=strona, blad=blad, n=pl, zr=zr)
-        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[i], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
+        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); v, t = np.asarray(v, 'f4'), np.asarray(t, 'u4'); b = i+'-wlasna' if i in bryly_ciala() else i                                        # w modelu ciała jest już bryła o tej nazwie (np. dawna, uproszczona rogówka): obie istnieją obok siebie, w tej okolicy widać własną
+        if np.einsum('ij,ij->i', v[t[:, 0]].astype('f8'), np.cross(v[t[:, 1]].astype('f8'), v[t[:, 2]].astype('f8'))).sum() < 0: t = t[:, ::-1]                 # trójkąty zwrócone do środka
+        s.B[b] = dict(v=v, t=t, mat=mat, strona=strona, blad=blad, n=pl, zr=zr)
+        q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[b], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
     def gotowa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
         """nazwa dla brył, które już są w modelu ciała (części mózgowia, kość, mięsień): dzięki temu można je podpisać i wybrać. bryly – identyfikatory z „punkt.py szukaj”; same bryły pokazuje ich warstwa (pole tlo okolicy)"""
         from cialo import spis
