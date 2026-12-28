@@ -43,6 +43,21 @@
 /* przecięcie: nici za cięciem szarzeją */
 .an-schemat .sch-nic.sch-martwa .sch-ns { stroke: #D9D0E8; } .an-schemat .sch-nic.sch-martwa .sch-nb { stroke: #A99BC6; } .an-schemat .sch-nic.sch-martwa .sch-nj { stroke: #fff; } .an-schemat .sch-nic.sch-zgaszona .sch-ns { stroke: #CFC5E0; } .an-schemat .sch-nic.sch-zgaszona .sch-nb { stroke: #A99BC6; } .an-schemat .sch-nic.sch-zgaszona .sch-nj { stroke: #fff; }
 
+/* osłonka pęczka na drzewku nerwu (peczki.js): kremowy pień z ciemniejszym brzegiem i połyskiem, w środku nici; cień całej warstwy nici naraz */
+.an-schemat .sch-oslona .sch-o { fill: none; stroke-linecap: round; stroke-linejoin: round; transition: opacity .45s var(--ruch-osi); }
+.an-schemat .sch-oslona .sch-o-cien path { stroke: #4A2E70; opacity: .07; transform: translate(1.4px, 3.2px); } .an-schemat .sch-oslona .sch-o-ob path { stroke: #BFA16B; } .an-schemat .sch-oslona .sch-o-md path { stroke: #F4E7C4; } .an-schemat .sch-oslona .sch-o-hl path { stroke: #FFFAEC; opacity: .8; transform: translate(-.7px, -1.3px); }
+.an-schemat .sch-oslona path.sch-cicha { opacity: .14; } .an-schemat .sch-oslona .sch-o-cien path.sch-cicha { opacity: .01; }
+.an-schemat .sch-oslona .sch-o-ob path.sch-martwa { stroke: #B9AFCC; } .an-schemat .sch-oslona .sch-o-md path.sch-martwa { stroke: #EDEAF4; } .an-schemat .sch-oslona .sch-o-hl path.sch-martwa { stroke: #fff; }
+.an-schemat .sch-nici-cien.sch-cien-razem { opacity: .1; } .an-schemat .sch-nici-cien.sch-cien-razem path { opacity: 1; } .an-schemat .sch-nici-cien.sch-cien-razem path.sch-cicha { opacity: .06; }
+/* rozwijanie dużych drzewek: plakietka „+ 5 gałęzi” przy zwiniętej gałęzi, „+ 4 dalsze” przy pozycji zbiorczej, „zwiń” przy rozwiniętej */
+.an-schemat .sch-rozwin, .an-schemat .sch-plakietka { cursor: pointer; outline: none; }
+.an-schemat .sch-plakietka rect:not(.sch-traf) { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.2; } .an-schemat .sch-plakietka .sch-t { fill: #4A2E88; font: 600 13.4px/1 var(--tekst); }
+.an-schemat .sch-plakietka.sch-zwin rect:not(.sch-traf) { fill: #F1ECFA; stroke: #A896CE; }
+.an-schemat .sch-rozwin:focus-visible rect { outline: 3px solid var(--ametyst); }
+.an-schemat .sch-plus circle:not(.sch-traf) { fill: #FBF3DF; stroke: #B98A2C; stroke-width: 1.6; } .an-schemat .sch-plus path { stroke: #6A4BA3; stroke-width: 2.2; stroke-linecap: round; fill: none; }
+.an-schemat .sch-jest-wybor .sch-rozwin:not(.sch-wyb) { opacity: .34; }
+.an-schemat .sch-rys.sch-wejscie { animation: sch-wejscie .3s ease-out; } @keyframes sch-wejscie { from { opacity: .15; } to { opacity: 1; } }
+
 /* ——— napisy ——— */
 .an-schemat .sch-t { fill: var(--sliwka); stroke: none; letter-spacing: normal; }
 .an-schemat .sch-nap { font: 600 16px/1.15 var(--tekst); } .an-schemat .sch-nap-m { font: 500 13.6px/1.15 var(--tekst); fill: var(--wrzos); } .an-schemat .sch-nap-m.sch-ciemny { fill: #3A2A5A; font-size: 14.4px; }

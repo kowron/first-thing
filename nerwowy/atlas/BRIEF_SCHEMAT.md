@@ -61,7 +61,10 @@ export default drzewko({                              // s/s-nerw-udowy.js
 ```
 
 - `= napis` – własny, krótszy napis · `> dokąd` – co stoi przy końcu gałęzi · `// …` – komentarz.
-- W nawiasie: `^` w górę, `v` w dół, `pien` prosto dalej; znak na końcu: `miesien skora gruczol staw nerw zwoj`; liczba nici: `r3` ruch, `c2` czucie, `s1` smak, `p1` przywspółczulne, `w1` współczulne; `1` nazwa od razu, `2` dopiero po dotknięciu; `miejsce`, `zwoj`, `galaz` – czym struktura jest, gdy rejestr mówi co innego; `~` – za zwojem (nić kreskowana). W naczyniach nazwa każdej gałęzi stoi od razu (bez `1`, a `2` kontrola odrzuca), a `> dokąd` jest mniejszym pismem pod nazwą.
+- W nawiasie: `^` w górę, `v` w dół, `pien` prosto dalej; znak na końcu: `miesien skora gruczol staw nerw zwoj`; liczba nici: `r3` ruch, `c2` czucie, `s1` smak, `p1` przywspółczulne, `w1` współczulne; `miejsce`, `zwoj`, `galaz` – czym struktura jest, gdy rejestr mówi co innego; `~` – za zwojem (nić kreskowana). `glowna` i `otwarta` – patrz niżej. Na drzewku nerwu nazwa **każdej widocznej gałęzi stoi od razu**; `2` znaczy „gałąź drobna” (mniejsze pismo), a na otworze, kanale i bruździe – nazwa dopiero po dotknięciu; `1` – nazwa od razu także tam, gdzie scena jej nie wymienia. W naczyniach nazwa każdej gałęzi stoi od razu (bez `1`, a `2` kontrola odrzuca), a `> dokąd` jest mniejszym pismem pod nazwą.
+- **Duże drzewko nerwu rozwija się samo** (więcej niż ok. 12–15 zakończeń): na początku stoi pień i gałęzie główne, gałąź ze swoimi gałęziami ma plakietkę „+ 3 gałęzie”, a drobne gałęzie pnia są zebrane w jedną pozycję „+ 4 dalsze”. Dotknięcie gałęzi rozwija ją, drugie dotknięcie (albo „zwiń”) zwija; wyszukana struktura sama się odsłania. Nic nie ginie, więc niczego nie skreślasz dla miejsca – pilnujesz tylko **wcięć** (to, co siedzi głęboko, pokazuje się dopiero po rozwinięciu) i tego, **co jest gałęzią główną**.
+- **Gałąź główna** to sama z siebie każda, która ma własne gałęzie, i każda z listy „podpisy” sceny (albo z `1`). Gdy w przeglądzie nie stoi to, co student ma zobaczyć najpierw, dopisz `glowna` przy właściwych gałęziach – **wtedy przy tym samym pniu główne są tylko oznaczone**, więc oznacz wszystkie, które mają zostać. `otwarta` przy gałęzi rozwija ją od razu, o ile się zmieści. Gałąź najważniejsza dla myśli schematu nie może siedzieć w „+ n dalsze”.
+- Kolejność i wcięcia mają wynikać z książki, a nie z tego, jak się zwija.
 - Wiersz „poza pniem” na końcu szkicu: przenieś te struktury w drzewo tam, gdzie należą, albo skasuj.
 - Naczynia: `naczynia({ … })`, wzór `s/s-tetnica-oczna.js`; dla żył `zyly: true` – krew płynie wtedy do pnia (blade strzałki w środku naczyń). `<` to naczynie, od którego odchodzi pień (w żyłach: do którego uchodzi). Rodzina sama rysuje rurki z objętością: grubość maleje z każdym podziałem, gałąź wyrasta z pnia, a barwę i kształt daje rodzaj naczynia z rejestru (tętnica, żyła, zatoka, naczynia chłonne). Gdy rejestr nie mówi (np. „sieć naczyń”), dopisz w nawiasie `tet`, `zyl`, `zat` albo `chl` (idzie też na gałęzie). Na jednym drzewku mogą stać tętnice i żyły (kilka pni bez wcięcia), a kilka wierszy `<` dotyczy pnia, który stoi pod nimi.
 - Uwaga scen „tętnice blade, bez obrysu” dotyczy naczyń jako tła (okolice 3D, tętnica obok nerwu) i **nie obowiązuje na schematach, których tematem są naczynia** – tam zostają pełne, nasycone rurki; nie przerabiaj ich na blade kreski.
@@ -166,8 +169,9 @@ export default narzad({                               // s/s-galka-przekroj.js; 
 
 | komunikat | co zrobić |
 |---|---|
+| za dużo naraz na ekranie, zakończenie bez nazwy | drzewko: oznacz `glowna` tylko przy gałęziach, które mają stać w przeglądzie; przenieś drobne gałęzie pod gałąź, od której według książki odchodzą; daj nazwę albo usuń wiersz |
 | brakuje struktur, które muszą tu być | dopisz wiersz albo pole; bez własnego miejsca → `grupy`; z ważnego powodu → `bez` |
-| napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`), daj nazwie `2` (nie w naczyniach); w połączeniach przestaw węzły |
+| napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`); w splotach i przekrojach daj nazwie `2`; w połączeniach przestaw węzły |
 | napis nie mieści się w oknie | za dużo wierszy albo węzłów w rzędzie: połącz drobne w jedną nazwę zbiorczą |
 | litery mniejsze niż … px | to samo: schemat jest za duży na telefon |
 | napis inny niż nazwa w rejestrze | sprawdź, czy identyfikator jest właściwy |

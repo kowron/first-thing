@@ -39,7 +39,7 @@ export function sciezka(P) {
 }
 export const styczna = (P, i) => { const a = P[Math.max(0, i - 1)], b = P[Math.min(P.length - 1, i + 1)], d = odl(a, b) || 1; return [(b[0] - a[0]) / d, (b[1] - a[1]) / d]; };
 /** płynne przejście między końcem jednego odcinka a początkiem następnego */
-const hermit = (a, ta, b, tb, krok, sila = .42) => {
+export const hermit = (a, ta, b, tb, krok, sila = .42) => {
   const d = odl(a, b), h = d * sila, c1 = [a[0] + ta[0] * h, a[1] + ta[1] * h], c2 = [b[0] - tb[0] * h, b[1] - tb[1] * h], n = Math.max(3, Math.round(d / krok)), W = [];
   for (let i = 1; i < n; i++) { const t = i / n, u = 1 - t; W.push([0, 1].map(k => u * u * u * a[k] + 3 * u * u * t * c1[k] + 3 * u * t * t * c2[k] + t * t * t * b[k])); }
   return W;
@@ -75,7 +75,7 @@ export class Nici {
       const q = odcinki[id]; q.id = id; q.P = krzywa(q.os, krok); q.N = nici.filter(n => n.droga.includes(id));
       const R = q.kol || [], miejsce = n => { for (const k of [n.id, n.cel, n.skr]) { const i = R.indexOf(k); if (i >= 0) return i; } return 999; };
       q.N.sort((a, b) => miejsce(a) - miejsce(b) || (q.odwr ? -1 : 1) * ((a.nr ?? 0) - (b.nr ?? 0)));
-      q.n = q.N.length; q.szer = q.n * D; q.poz = new Map(q.N.map((n, i) => [n.id, (i - (q.n - 1) / 2) * D * (q.ciasno || 1)]));
+      q.n = q.tory ? q.ileTorow : q.N.length; q.szer = q.n * D; q.poz = new Map(q.N.map((n, i) => [n.id, ((q.tory ? q.tory[n.id] : i) - (q.n - 1) / 2) * D * (q.ciasno || 1)]));      // tory – kilka nici może dzielić jedno miejsce w pęczku
     }
     for (const n of nici) {
       const W = []; n.znacz = {};

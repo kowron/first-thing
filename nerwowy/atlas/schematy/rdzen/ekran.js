@@ -13,7 +13,7 @@ const GORA = 84;                                                      // górny 
 
 export class Ekran {
   constructor(host, o, spec) {
-    this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set();
+    this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set(); this.widok = null;
     this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (spec.naczynie ? ' krew-' + spec.naczynie : '') + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
@@ -26,14 +26,29 @@ export class Ekran {
   }
   /** pas na dole zajęty przez przyciski (nie przez kartę) */
   dolPas(e) { if (e.karta !== 'dol') this.dol0 = Math.max(0, e.h - e.wolne.y - e.wolne.h); return this.dol0 ?? (e.urz === 'telefon' ? 74 : 16); }
-  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); this.R.P = this.P; this.R.waski = !!u.waski; u.rysuj.call(this.spec, this.R); }
+  narysuj(u) { this.uklad = u; this.pl.replaceChildren(); this.R = new Kartka(this.pl, this.spec, u.pole ? { pole: u.pole } : {}); this.R.P = this.P; this.R.waski = !!u.waski; this.R.widok = this.widok; u.rysuj.call(this.spec, this.R); }
+  // ——— rozwijanie dużego drzewka (rodziny/rozwijanie.js): to samo miejsce na ekranie, inny wycinek drzewa ———
+  ustawWidok(s) {
+    this.widok = s; this.ciecie = null; this.wyb = null; this.narysuj(this.uklad); const e = this.ekran; if (e) (this.uklad.waski ? this.ulozWaski : this.wst ? this.ulozWstege : this.ulozCaly).call(this, e); else if (this.R.pole) this.R.svg.setAttribute('viewBox', this.R.pole.join(' '));
+    if (this.ruch) this.R.svg.classList.add('sch-wejscie');
+  }
+  /** rysuje taki wycinek, na którym widać „id” (gdy go teraz nie ma) */
+  odslon(id) { const R = this.R; if (!R.schowane?.size) return; const L = [...this.rozwin(id)], widac = new Set(R.cele()); if (L.some(c => widac.has(c))) return; const c = L.find(x => R.schowane.has(x)); if (c) this.ustawWidok(R.schowane.get(c)); }
+  /** powrót do pierwszego widoku */
+  zwinWszystko() { if (this.widok) this.ustawWidok(null); }
+  /** wszystkie widoki, do których da się dojść dotknięciami (dla kontroli) */
+  async stany() {
+    const W = new Map([['null', null]]), poprz = this.widok; const dodaj = s => { const k = JSON.stringify(s); if (!W.has(k)) W.set(k, s); };
+    for (const s of W.values()) { this.ustawWidok(s); for (const x of this.R.widoki?.values() || []) dodaj(x); if (this.R.duze) for (const [id, d] of this.R.rozwijalne) if (d.length && this.R.cele().includes(id)) dodaj({ otw: id }); if (W.size > 60) break; }
+    this.ustawWidok(poprz); return [...W.values()];
+  }
   /** wszystkie kartki na ekranie (droga ma dwie: stos pięter i duży przekrój) */
   get kartki() { return [this.R]; }
   umie(co) { return (this.spec.umie || []).includes(co); }
   poChwili(f, ms) { const t = setTimeout(() => { this.czasy.delete(t); f(); }, ms); this.czasy.add(t); return t; }
 
   // ——— umowa z powłoką ———
-  wybierz(id) { if (id == null) { this.odznacz(); return true; } if (!this.jest(id)) return false; this.zaznacz(id); this.doWybranego(); return true; }
+  wybierz(id) { if (id == null) { this.odznacz(); return true; } if (!this.jest(id)) return false; this.odslon(id); this.zaznacz(id); this.doWybranego(); return true; }      // „null” nie zwija: zamknięta karta zostawia rozwiniętą gałąź
   cofnij() { if (!this.tnie) return false; this.ustTnie(false); this.P.wybrano?.(null); return true; }
   motyw() {}
   zwolnij() { this.impulsStop(); this.czasy.forEach(clearTimeout); this.czasy.clear(); for (const n in this.nasluch) this.w.removeEventListener(n, this.nasluch[n]); this.w.remove(); this.R = this.S = null; }
@@ -43,7 +58,7 @@ export class Ekran {
   }
 
   // ——— co należy do czego ———
-  cele() { return [...new Set(this.kartki.flatMap(R => R.cele()))]; }
+  cele() { return [...new Set(this.kartki.flatMap(R => [...R.cele(), ...(R.schowane?.keys() || [])]))]; }
   /** czy strukturę da się tu zaznaczyć: jest na rysunku, jest nazwą zbiorczą czegoś z rysunku albo to temat całego schematu */
   jest(id, gl = 0) { return this.cele().includes(id) || (this.spec.temat || []).includes(id) || (gl < 6 && this.R.czesci(id).some(c => this.jest(c, gl + 1))); }
   rozwin(id, W = new Set(), gl = 0) { W.add(id); if (gl < 6) for (const c of this.R.czesci(id)) this.rozwin(c, W, gl + 1); return W; }
@@ -61,6 +76,7 @@ export class Ekran {
       R.svg.classList.toggle('sch-jest-wybor', !!tu); R.svg.classList.remove('sch-jest-ciecie'); for (const S of R.zestawy) S.stan?.(T, swoje);     // rury naczyń same przenoszą się między tłem a wierzchem
       for (const n of R.wszystkieNici()) { const t = !T || T.has(n); for (const e of n.E) { e.classList.toggle('sch-cicha', !t); e.classList.toggle('sch-wyb', !!T && t); } for (const e of n.ec) e.classList.toggle('sch-cicha', !t); }
       this.oznaczCele(R, T, c => !!tu && (swoje.has(c) || (R.przy.has(c) ? [...R.przy.get(c)].some(x => swoje.has(x)) : T.size > 0 && [...R.niciDla(c)].some(n => T.has(n)))));
+      R.svg.querySelectorAll('.sch-rozwin').forEach(g => { const k = g.dataset.rozwin; g.classList.toggle('sch-wyb', !!tu && (k === 'zwin:' + id || [...T].some(n => n.cel === k))); });
     }
   }
   /** f(cel) → czy żyje; grupa, która należy tylko do części nici swojej struktury, żyje razem z nimi */
@@ -76,9 +92,12 @@ export class Ekran {
     for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...wiersz(k[pole]), gdyBrak: true });     // gdyBrak: powłoka może zostawić swój wiersz, jeśli go ma
     if (k.wiersze) W.push(...k.wiersze);
     if (this.spec.rodzina === 'naczynia') { if (k.konce !== false) W.push(...this.wierszeNaczynia(id)); }
-    else { const T = this.R.niciDla(id), konce = [...new Set([...T].filter(n => !n.nitka).map(n => n.cel))]; if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); }
+    else { const T = this.R.niciDla(id), konce = this.rozpisz([...T].filter(n => !n.nitka).map(n => n.cel)), dz = this.R.duze && this.R.rozwijalne.get(id);
+      if (konce.length && !konce.includes(id) && k.konce !== false && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); else if (dz && k.konce !== false) W.push({ znak: 'galaz', tytul: 'Gałęzie', lista: dz.map(c => ({ t: this.nazwa(c), id: c })), otwarte: dz.length < 11, gdyBrak: true }); }
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;
   }
+  /** cele nici bez powtórzeń; pozycja „+ n dalsze” → to, co zbiera */
+  rozpisz(L) { return [...new Set(L.flatMap(c => this.R.zbiorcze?.get(c) || [c]))]; }
   /** wiersze karty naczynia z drzewka: tętnica – „Zaopatruje” i „Gałęzie”, żyła albo zatoka – „Uchodzi do” i „Dopływy”; miejsce (otwór, płat) nie ma żadnego */
   wierszeNaczynia(id) {
     const q = this.R.naczynia?.[id]; if (!q) return []; const W = [], dodaj = (znak, tytul, lista, a = {}) => { if (lista.length) W.push({ znak, tytul, lista, otwarte: lista.length < 11, ...a }); }, L = X => [...new Set(X)].filter(c => c !== id).map(c => ({ t: this.nazwa(c), id: c }));
@@ -86,20 +105,26 @@ export class Ekran {
     return W;
   }
   /** użytkownik dotknął struktury */
-  wybrano(id) { this.zaznacz(id); const d = this.dodatki(id); if (d.tytul) this.P.karta?.({ id, ...d }); else this.P.wybrano?.(id, d); this.doWybranego(); }
+  wybrano(id) { const R = this.R;
+    // zwiniętą gałąź dotknięcie rozwija, rozwiniętą i już wybraną – zwija
+    if (R.duze && R.rozwijalne.get(id)?.length) { const otwarta = R.widoki.has('zwin:' + id); if (!otwarta) this.ustawWidok({ otw: id }); else if (this.wyb === id) this.ustawWidok(R.widoki.get('zwin:' + id)); }
+    this.zaznacz(id); const d = this.dodatki(id); if (d.tytul) this.P.karta?.({ id, ...d }); else this.P.wybrano?.(id, d); this.doWybranego(); }
 
   // ——— dotyk ———
   klik(e) {
     if (e.target.closest('button, a')) return;
+    const rz = this.trafRozwin(e.clientX, e.clientY, e.target); if (rz) { this.odznacz(); this.P.wybrano?.(null); this.ustawWidok(this.R.widoki.get(rz)); return; }
     if (this.tnie) { const m = this.trafCiecia(e.clientX, e.clientY, e.target); if (m) this.przetnij(m); else { this.zagoj(); this.pokazCiche(null); this.P.wybrano?.(null); } return; }
     const id = this.traf(e.clientX, e.clientY, e.target); if (id) this.wybrano(id); else if (this.wyb != null || this.ciecie) { this.odznacz(); this.P.wybrano?.(null); }
   }
-  klawisz(e) { if (e.key !== 'Enter' && e.key !== ' ') return; const g = e.target.closest?.('[data-cel]'); if (!g) return; e.preventDefault(); const m = this.tnie && this.miejsceCelu(g.dataset.cel); if (this.tnie) { if (m) this.przetnij(m); } else this.wybrano(g.dataset.cel); }
+  /** czy palec trafił w przycisk rozwijania („+ 4 dalsze”, „zwiń”) albo w nici pozycji zbiorczej */
+  trafRozwin(x, y, cel) { if (!this.R.widoki?.size) return null; const k = this.traf(x, y, cel); return k && this.R.widoki.has(k) ? k : null; }
+  klawisz(e) { if (e.key !== 'Enter' && e.key !== ' ') return; const r = e.target.closest?.('[data-rozwin]'); if (r) { e.preventDefault(); this.ustawWidok(this.R.widoki.get(r.dataset.rozwin)); return; } const g = e.target.closest?.('[data-cel]'); if (!g) return; e.preventDefault(); const m = this.tnie && this.miejsceCelu(g.dataset.cel); if (this.tnie) { if (m) this.przetnij(m); } else this.wybrano(g.dataset.cel); }
   /** punkt ekranu → jednostki rysunku; k – ile px ma jednostka */
   naRysunek(R, x, y) { const r = R.svg.getBoundingClientRect(), [px, py, pw, ph] = R.svg.getAttribute('viewBox').split(' ').map(Number), k = Math.min(r.width / pw, r.height / ph) || 1; return { x: px + (x - r.left - (r.width - k * pw) / 2) / k, y: py + (y - r.top - (r.height - k * ph) / 2) / k, k }; }
   /** prostokąty napisów i znaków każdego celu, w px okna: [{ id, g, x, y, r, b }] */
   ramki(R, widoczne = true) {
-    const W = []; for (const g of R.svg.querySelectorAll('.sch-cel')) { const wyb = g.classList.contains('sch-wyb') && R.svg.classList.contains('sch-jest-wybor'); for (const e of g.querySelectorAll('text, .sch-wrzeciono, .sch-kropla, .sch-platek, .sch-zwoj, .sch-krazek, .sch-traf, .sch-pierscien, .sch-kropka')) { if (widoczne && !wyb && e.classList.contains('sch-szcz')) continue; const r = e.getBoundingClientRect(); if (!r.width) continue; const px = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.width) / 2, py = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.height) / 2; W.push({ id: g.dataset.cel, g, e, x: r.left - px, y: r.top - py, r: r.right + px, b: r.bottom + py }); } }
+    const W = []; for (const g of R.svg.querySelectorAll('.sch-cel, .sch-rozwin')) { const wyb = g.classList.contains('sch-wyb') && R.svg.classList.contains('sch-jest-wybor'); for (const e of g.querySelectorAll('text, .sch-wrzeciono, .sch-kropla, .sch-platek, .sch-zwoj, .sch-krazek, .sch-traf, .sch-pierscien, .sch-kropka')) { if (widoczne && !wyb && e.classList.contains('sch-szcz')) continue; const r = e.getBoundingClientRect(); if (!r.width) continue; const px = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.width) / 2, py = e.tagName === 'text' ? 0 : Math.max(0, ZNAK - r.height) / 2; W.push({ id: g.dataset.cel || g.dataset.rozwin, g, e, x: r.left - px, y: r.top - py, r: r.right + px, b: r.bottom + py }); } }
     // drobne pola przekroju (kanał środkowy, małe jądra) palec też ma trafić
     for (const g of R.svg.querySelectorAll('.sch-pole')) for (const e of g.children) { const r = e.tagName === 'clipPath' ? { width: 0 } : e.getBoundingClientRect(); if (!r.width || (r.width > ZNAK && r.height > ZNAK)) continue; const px = Math.max(0, ZNAK - r.width) / 2, py = Math.max(0, ZNAK - r.height) / 2; W.push({ id: g.dataset.cel, g, e, x: r.left - px, y: r.top - py, r: r.right + px, b: r.bottom + py }); }
     return W;
@@ -108,12 +133,12 @@ export class Ekran {
   mapa() { return this.kartki.map(R => ({ R, ramki: this.ramki(R), p0: this.naRysunek(R, 0, 0), nici: R.wszystkieNici().filter(n => n.cel).map(n => { this.doNici(n, { x: 0, y: 0 }); if (!n.zasieg) { const X = n.P.map(p => p[0]), Y = n.P.map(p => p[1]); n.zasieg = [Math.min(...X), Math.min(...Y), Math.max(...X), Math.max(...Y)]; } return n; }) })); }
   /** co leży pod palcem: napis albo znak, potem nić, potem pole; w zasięgu PALEC px wygrywa to, co najbliżej */
   traf(x, y, cel = document.elementFromPoint(x, y), mapa = this.mapa()) {
-    const wprost = cel?.closest?.('[data-cel]'), pole = wprost && wprost.classList.contains('sch-pole') ? wprost.dataset.cel : null; let naj = { d: PALEC }, wys = 1e9;
+    const wprost = cel?.closest?.('[data-cel], [data-rozwin]'), pole = wprost && wprost.classList.contains('sch-pole') ? wprost.dataset.cel : null; let naj = { d: PALEC }, wys = 1e9;
     for (const { ramki, nici, p0 } of mapa) {
       for (const q of ramki) { const dx = Math.max(q.x - x, 0, x - q.r), dy = Math.max(q.y - y, 0, y - q.b), d = Math.hypot(dx, dy), s = Math.hypot((q.x + q.r) / 2 - x, (q.y + q.b) / 2 - y); if (d < naj.d - .01 || (d <= naj.d && d < PALEC && s < wys)) { naj = { d, id: q.id, napis: 1 }; wys = s; } }
       const p = { x: p0.x + x / p0.k, y: p0.y + y / p0.k, k: p0.k }, z = PALEC / p.k + 12; for (const n of nici) { const [a, b, c, e] = n.zasieg; if (p.x < a - z || p.x > c + z || p.y < b - z || p.y > e + z) continue; const d = this.doNici(n, p) * p.k; if (d < naj.d - (naj.napis ? 2 : 0) && d < PALEC) naj = { d, id: n.cel }; }
     }
-    this.trafD = naj.d; if (pole && naj.d > 8) return pole; if (naj.id) return naj.id; return wprost ? wprost.dataset.cel : null;
+    this.trafD = naj.d; if (pole && naj.d > 8) return pole; if (naj.id) return naj.id; return wprost ? wprost.dataset.cel || wprost.dataset.rozwin : null;
   }
   doNici(n, p) { if (!n.cel) return 1e9; if (!n.P) { const L = n.sciezka.getTotalLength(), m = Math.max(2, Math.round(L / 6)); n.P = Array.from({ length: m + 1 }, (_, i) => { const q = n.sciezka.getPointAtLength(L * i / m); return [q.x, q.y]; }); } return Math.max(0, doLamanej(n.P, p.x, p.y).d - (n.szer || this.szerNici(n)) / 2); }
   szerNici(n) { for (const R of this.kartki) for (const S of R.zestawy) if (S.o.nici.includes(n)) return S.o.szer; return 4; }
@@ -142,8 +167,8 @@ export class Ekran {
     const K = typeof w === 'function' ? w(o) : w && ((id && w[id]) || w[o.odcinek]); if (K) return K.wiersze ? K : { ...K, wiersze: [] };
     const zb = pole => [...new Set(W.cale.flatMap(c => { const k = (this.spec.karty || {})[c] || {}, x = k[pole] || (pole === 'porusza' && (this.spec.dane?.miesnie || {})[c]) || []; return Array.isArray(x) ? x : [x]; }))], L = [], osobno = W.cale.length === 1 || !W.cale.length;
     for (const [pole, znak, t] of [['porusza', 'ruch', 'Nie działają'], ['czuje', 'czucie', 'Nie czuje'], ['pobudza', 'gruczol', 'Nie pobudza']]) { const x = zb(pole); if (x.length) L.push({ znak, tytul: t, ...wiersz(x), ...(osobno ? {} : { otwarte: false }) }); }
-    const nazwy = X => X.map(c => ({ t: this.nazwa(c), id: c })); if (W.cale.length) L.push({ znak: 'brak', tytul: W.cale.length > 1 ? 'Zostają bez włókien' : 'Zostaje bez włókien', lista: nazwy(W.cale), otwarte: true }); if (W.czesc.length) L.push({ znak: 'galaz', tytul: W.czesc.length > 1 ? 'Tracą część włókien' : 'Traci część włókien', lista: nazwy(W.czesc), otwarte: true });
-    const jeden = [...W.cale, ...W.czesc], naz = (m.odc && q.nazwa) || (id && this.nazwa(id)) || (jeden.length === 1 && this.nazwa(jeden[0])); return { tytul: naz ? 'Przecięcie: ' + naz : 'Przecięcie', la: null, wiersze: L };
+    const nazwy = X => this.rozpisz(X).map(c => ({ t: this.nazwa(c), id: c })); if (W.cale.length) L.push({ znak: 'brak', tytul: W.cale.length > 1 ? 'Zostają bez włókien' : 'Zostaje bez włókien', lista: nazwy(W.cale), otwarte: true }); if (W.czesc.length) L.push({ znak: 'galaz', tytul: W.czesc.length > 1 ? 'Tracą część włókien' : 'Traci część włókien', lista: nazwy(W.czesc), otwarte: true });
+    const jeden = this.rozpisz([...W.cale, ...W.czesc]), naz = (m.odc && q.nazwa) || (id && this.nazwa(id)) || (jeden.length === 1 && this.nazwa(jeden[0])); return { tytul: naz ? 'Przecięcie: ' + naz : 'Przecięcie', la: null, wiersze: L };
   }
 
   // ——— „Puść impuls” ———
@@ -172,7 +197,7 @@ export class Ekran {
   czyWaski(e) { return e.urz === 'telefon' || e.pion || Math.min(e.w / 1280, (e.h - e.wolne.y) / (800 - GORA)) < .62; }
   klasyEkranu(e, wstega) { const L = this.w.classList; for (const [k, t] of [['tel', e.urz === 'telefon'], ['tab', e.urz === 'tablet'], ['komp', e.urz === 'komputer'], ['pion', e.pion], ['wstega', wstega], ['z-karta', !!e.karta]]) L.toggle('sch-' + k, !!t); }
   rozmiar(e) {
-    this.ekran = e; const wst = this.czyWaski(e), zmiana = wst !== this.wst; this.wst = wst; this.klasyEkranu(e, wst); this.dolPas(e); if (zmiana) this.bezPrzejscia(); const u = this.ukladNa(e); if (u.klucz !== this.uklad.klucz) { const w = this.wyb; this.ciecie = null; this.narysuj(u); this.wyb = w; if (w != null) this.zaznacz(w); }
+    this.ekran = e; const wst = this.czyWaski(e), zmiana = wst !== this.wst; this.wst = wst; this.klasyEkranu(e, wst); this.dolPas(e); if (zmiana) this.bezPrzejscia(); const u = this.ukladNa(e); if (u.klucz !== this.uklad.klucz) { const w = this.wyb; this.ciecie = null; this.narysuj(u); if (w != null) { this.odslon(w); this.wyb = w; this.zaznacz(w); } }
     (u.waski ? this.ulozWaski : wst ? this.ulozWstege : this.ulozCaly).call(this, e);
     if ((this.wyb != null || this.ciecie) && e.karta) this.doWybranego();
   }
