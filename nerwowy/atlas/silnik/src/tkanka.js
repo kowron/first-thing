@@ -3,11 +3,12 @@
 // 2. plaster – powierzchnia cięcia ze zdjęciem policzonym przy budowaniu (narzedzia/mozgowie_tkanka.py). Pola struktur to siatki, które tylko wycinają z niego swój kawałek, więc podział jest naturalny, a dotyk i podpisy działają jak dotąd.
 import { Program, STAN_GLSL, SRGB_GLSL } from './gl.js';
 
-/** mała kafelkowa tekstura szumu: R, G – nachylenie, B – grube ziarno, A – drobne ziarno */
+/** mała kafelkowa tekstura szumu (rozmyte ziarno, bez kratki i zmarszczek): R, G – nachylenie, B – grube plamki, A – drobne ziarno */
 export function teksturaSzumu(gl, n = 256) {
-  let z = 7; const los = () => ((z = (z * 1664525 + 1013904223) >>> 0) / 4294967296), warstwa = k => { const S = Float32Array.from({ length: k * k }, () => los() * 2 - 1), W = new Float32Array(n * n); for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const u = x * k / n, v = y * k / n, i = u | 0, j = v | 0, f = u - i, g = v - j, a = f * f * (3 - 2 * f), b = g * g * (3 - 2 * g), i1 = (i + 1) % k, j1 = (j + 1) % k; W[y * n + x] = (S[j * k + i] * (1 - a) + S[j * k + i1] * a) * (1 - b) + (S[j1 * k + i] * (1 - a) + S[j1 * k + i1] * a) * b; } return W; };
-  const G = [[8, .55], [16, .5], [32, .42], [64, .3]].map(([k, w]) => [warstwa(k), w]), D = [[64, .6], [128, .5]].map(([k, w]) => [warstwa(k), w]), suma = (L, i) => L.reduce((s, [W, w]) => s + W[i] * w, 0), h = Float32Array.from({ length: n * n }, (_, i) => suma(G, i)), d = Float32Array.from({ length: n * n }, (_, i) => suma(D, i)), P = new Uint8Array(4 * n * n), q = v => Math.max(0, Math.min(255, Math.round(127.5 + 127.5 * v)));
-  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const i = y * n + x, w = (X, a, b) => X[((b + n) % n) * n + ((a + n) % n)]; P[4 * i] = q((w(h, x + 1, y) - w(h, x - 1, y)) * 1.7 + (w(d, x + 1, y) - w(d, x - 1, y)) * .5); P[4 * i + 1] = q((w(h, x, y + 1) - w(h, x, y - 1)) * 1.7 + (w(d, x, y + 1) - w(d, x, y - 1)) * .5); P[4 * i + 2] = q(h[i] * .8); P[4 * i + 3] = q(d[i] * .9); }
+  let z = 7; const los = () => ((z = (z * 1664525 + 1013904223) >>> 0) / 4294967296), N = n * n, i_ = (x, y) => ((y + n) % n) * n + ((x + n) % n);
+  const plamki = r => { let A = Float32Array.from({ length: N }, () => los() - .5), B = new Float32Array(N); for (let k = 0; k < 6; k++) { for (let y = 0; y < n; y++) { let s = 0; for (let x = -r; x <= r; x++) s += A[i_(x, y)]; for (let x = 0; x < n; x++) { B[x * n + y] = s; s += A[i_(x + r + 1, y)] - A[i_(x - r, y)]; } } [A, B] = [B, A]; } let v = 0; for (const a of A) v += a * a; v = 1 / Math.sqrt(v / N); return A.map(a => a * v); };      // trzy przebiegi w każdą stronę ≈ rozmycie gaussowskie
+  const D = plamki(1), S = plamki(3), G = plamki(9), h = Float32Array.from({ length: N }, (_, i) => G[i] * 1.6 + S[i] * .75 + D[i] * .22), P = new Uint8Array(4 * N), q = v => Math.max(0, Math.min(255, Math.round(127.5 + 127.5 * v)));
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const i = y * n + x; P[4 * i] = q((h[i_(x + 1, y)] - h[i_(x - 1, y)]) * .55); P[4 * i + 1] = q((h[i_(x, y + 1)] - h[i_(x, y - 1)]) * .55); P[4 * i + 2] = q((G[i] * .8 + S[i] * .5) * .36); P[4 * i + 3] = q((D[i] * .8 + S[i] * .5) * .34); }
   const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, n, n, 0, gl.RGBA, gl.UNSIGNED_BYTE, P); gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR); return t;
 }
 
@@ -24,13 +25,14 @@ vec3 tkanka(vec3 b,float a,vec3 N,vec3 V,vec3 P,vec3 c,mat3 M){vec3 Nw=N*M,w=pow
 const VS = `${STAN_GLSL}
 in vec3 aP;in vec4 aN;in vec4 aS;uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uNr0,uKol;uniform vec3 uZP,uZU,uZV;out vec3 vP;out vec2 vQ;flat out vec4 vA;flat out vec3 vB;
 void main(){int nr=int(aS.w*255.+.5)+256*int(aN.w*127.+.5)+int(uNr0+.5);vA=stan(uStan,nr,int(uKol),0);vB=stan(uStan,nr,int(uKol),1).rgb;vec3 p=aP+cross(uZU,uZV)*.05*vA.y;
- vec3 r=p-uZP;vQ=vec2(dot(r,uZU),dot(r,uZV));vP=(uV*vec4(p,1.)).xyz;gl_Position=vA.x<=.002?vec4(2.,2.,2.,1.):uPV*vec4(p,1.);}`;
+ vec3 r=p-uZP;vQ=vec2(dot(r,uZU),dot(r,uZV));vP=(uV*vec4(p,1.)).xyz;
+ vec4 c=uPV*vec4(p,1.),b=uPV*vec4(p-normalize(vP)*mat3(uV)*.9,1.);c.z=b.z/b.w*c.w;gl_Position=vA.x<=.002?vec4(2.,2.,2.,1.):c;}`;
 const FS = `${SRGB_GLSL}${TKANKA_GLSL}in vec3 vP;in vec2 vQ;flat in vec4 vA;flat in vec3 vB;out vec4 wy;uniform sampler2D uZdj;uniform vec2 uZR;uniform vec3 uZN,uTkB;uniform mat4 uV;uniform vec3 uZU,uZV;uniform float uWyb;
 void main(){vec3 b=texture(uZdj,vQ/uZR).rgb;
  vec4 s=texture(uSzum,vQ*.034)*2.-1.,t=texture(uSzum,vQ*.16)*2.-1.,d=texture(uSzum,vQ*.62)*2.-1.;b*=1.+.022*s.b+.022*t.a+.035*d.a;
- float l=dot(b,vec3(.30,.55,.15));if(uWyb>.001){b=mix(b,mix(b,vec3(l),.35)*.84,vA.z*uWyb);b=mix(b,vB*(.32+1.05*l),vA.y*.66);}
- vec3 N=normalize(mat3(uV)*uZN),V=normalize(-vP),g=mat3(uV)*(uZU*(t.x*.8+d.x*.45+s.x*.35)+uZV*(t.y*.8+d.y*.45+s.y*.35));if(dot(N,V)<0.)N=-N;vec3 Np=normalize(N+g*.17);
- vec3 L=normalize(vec3(-.30,.62,.72)),R=reflect(-V,Np);float r=clamp(dot(R,L),0.,1.),m=smoothstep(.05,.35,l);vec3 k=b*uTkB*(1.+.10*dot(g,vec3(-.42,.70,.0)));k+=(pow(r,9.)*.045+pow(r,60.)*.16)*uTk.z*m*vec3(1.,.985,.96);
+ float l=dot(b,vec3(.30,.55,.15));if(uWyb>.001){b=mix(b,mix(b,vec3(l),.22)*.90,vA.z*uWyb);vec3 q=max(mix(vec3(dot(vB,vec3(.3,.55,.15))),vB,1.35),0.);b=mix(b,q*(.26+1.1*l),vA.y*.72);}
+ vec3 N=normalize(mat3(uV)*uZN),V=normalize(-vP),g=mat3(uV)*(uZU*(t.x*.8+d.x*.45+s.x*.35)+uZV*(t.y*.8+d.y*.45+s.y*.35));if(dot(N,V)<0.)N=-N;vec3 Np=normalize(N+g*.13);
+ vec3 L=normalize(vec3(-.42,.36,.83)),R=reflect(-V,Np);float r=clamp(dot(R,L),0.,1.),m=smoothstep(.05,.35,l);vec3 k=b*uTkB*(1.+.10*dot(g,vec3(-.42,.70,.0)));k+=(pow(r,7.)*.030+pow(r,36.)*.085)*uTk.z*m*(1.-.55*l)*vec3(1.,.985,.96);
  wy=vec4(sr(k),vA.x);}`;
 
 /** jedno zdjęcie przekroju na karcie graficznej */

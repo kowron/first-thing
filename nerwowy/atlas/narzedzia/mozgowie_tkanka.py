@@ -21,19 +21,19 @@ PX = .1                                                                      # m
 TKANKI = {
     'istota czarna': ('szara', '#6A5650', ['substantia nigra']), 'jądro czerwienne': ('szara', '#D0957F', ['red nucleus']), 'jądro niskowzgórzowe': ('szara', '#B78F7E', ['subthalamic nucleus']),
     'jądro ogoniaste': ('szara', '#B58E80', ['jądro ogoniaste']), 'skorupa': ('prazkowie', '#B38B7D', ['skorupa']), 'jądro półleżące': ('szara', '#B58F81', ['nucleus accumbens']), 'pasma istoty szarej między jądrem ogoniastym a skorupą': ('szara', '#BD988A', ['pasma istoty szarej między jądrem ogoniastym a skorupą']),
-    'gałka blada boczna': ('prazkowie', '#D2AC96', ['external segment of globus pallidus']), 'gałka blada przyśrodkowa': ('prazkowie', '#DCBAA4', ['internal segment of globus pallidus']), 'gałka blada': ('prazkowie', '#D6B29C', []),
+    'gałka blada boczna': ('prazkowie', '#D2AB99', ['external segment of globus pallidus']), 'gałka blada przyśrodkowa': ('prazkowie', '#DBB9A6', ['internal segment of globus pallidus']), 'gałka blada': ('prazkowie', '#D6B29C', []),
     'przedmurze': ('szara', '#B9948A', ['claustrum']), 'ciało migdałowate': ('szara', '#BF998B', ['ciało migdałowate', 'guzek migdałowaty']), 'istota bezimienna': ('szara', '#C8A797', ['istota bezimienna', 'istota dziurkowana przednia', 'basal forebrain']), 'jądro prążka krańcowego': ('szara', '#C2A091', ['bed nucleus of stria terminalis']), 'przegroda prawdziwa': ('szara', '#CDB09F', ['septal nuclei']),
-    'jądra przednie wzgórza': ('szara', '#BD9A89', ['anterior nuclear complex of thalamus', 'lateral dorsal nucleus of thalamus']), 'jądro przyśrodkowe wzgórza': ('szara', '#C19E8D', ['mediodorsal nucleus of thalamus', 'midline nuclear complex', 'reuniens nucleus (medioventral nucleus) of thalamus']), 'jądro środkowo-pośrodkowe': ('szara', '#B8937F', ['centromedian nucleus of thalamus', 'parafascicular nucleus of thalamus']),
-    'poduszka wzgórza': ('szara', '#C4A290', ['pulvinar of thalamus']), 'uzdeczka': ('szara', '#C9A48F', ['habenular nuclei']), 'wzgórze': ('szara', '#CCA794', ['wzgórze']), 'warstwa niepewna': ('szara', '#D2B29F', ['zona incerta']),
+    'jądra przednie wzgórza': ('szara', '#BC9685', ['anterior nuclear complex of thalamus', 'lateral dorsal nucleus of thalamus']), 'jądro przyśrodkowe wzgórza': ('szara', '#BF9988', ['mediodorsal nucleus of thalamus', 'midline nuclear complex', 'reuniens nucleus (medioventral nucleus) of thalamus']), 'jądro środkowo-pośrodkowe': ('szara', '#B8937F', ['centromedian nucleus of thalamus', 'parafascicular nucleus of thalamus']),
+    'poduszka wzgórza': ('szara', '#C4A290', ['pulvinar of thalamus']), 'uzdeczka': ('szara', '#C9A48F', ['habenular nuclei']), 'wzgórze': ('szara', '#CFAC9A', ['wzgórze']), 'warstwa niepewna': ('szara', '#D2B29F', ['zona incerta']),
     'ciało kolankowate boczne': ('szara', '#B08B7D', ['dorsal lateral geniculate nucleus']), 'ciało kolankowate przyśrodkowe': ('szara', '#BC9887', ['medial geniculate nuclei']), 'podwzgórze': ('szara', '#C7A393', ['podwzgórze']), 'szyszynka': ('szara', '#B5836F', ['pineal body']),
     'hipokamp': ('szara', '#BF998B', ['hipokamp']), 'opuszka węchowa': ('szara', '#C5A08F', ['olfactory bulb', 'anterior olfactory nucleus']),
     'komora': ('jama', '#4A3532', ['komory', 'atrium of lateral ventricle']),
-    'torebka wewnętrzna': ('zbita', '#F7ECDF', [f'{k} torebki wewnętrznej' for k in ('odnoga przednia', 'kolano', 'odnoga tylna', 'część nadsoczewkowa', 'część zasoczewkowa', 'część podsoczewkowa')]), 'ciało modzelowate': ('zbita', '#F7EEE1', ['corpus callosum']), 'sklepienie': ('zbita', '#F7ECDF', ['fornix']),
+    'torebka wewnętrzna': ('zbita', '#F9EFE4', [f'{k} torebki wewnętrznej' for k in ('odnoga przednia', 'kolano', 'odnoga tylna', 'część nadsoczewkowa', 'część zasoczewkowa', 'część podsoczewkowa')]), 'ciało modzelowate': ('zbita', '#F9F0E5', ['corpus callosum']), 'sklepienie': ('zbita', '#F7ECDF', ['fornix']),
     'pęczki istoty białej': ('zbita', '#F5EADC', ['anterior commissure', 'mammillothalamic tract', 'optic tract', 'olfactory tract', 'prążek krańcowy', 'torebka zewnętrzna', 'torebka ostatnia', 'cerebral peduncle (crus cerebri)', 'blaszka rdzenna boczna jądra soczewkowatego', 'blaszka rdzenna przyśrodkowa jądra soczewkowatego', 'superior cerebellar peduncle (brachium conjunctivum)', 'middle cerebellar peduncle', 'inferior cerebellar peduncle']),
-    'istota biała półkul': ('biala', '#F0E1D0', ['white matter of forebrain', 'wieniec promienisty', 'optic radiation', 'blaszka przytwierdzona']), 'istota biała móżdżku': ('biala', '#EEDECC', ['white matter of hindbrain']),
+    'istota biała półkul': ('biala', '#F3E4D6', ['white matter of forebrain', 'wieniec promienisty', 'optic radiation', 'blaszka przytwierdzona']), 'istota biała móżdżku': ('biala', '#EEDECC', ['white matter of hindbrain']),
     'kora móżdżku': ('szara', '#C39B8B', ['móżdżek']), 'jądra móżdżku': ('szara', '#C5A290', ['cerebellar deep nuclei']), 'jądro oliwki': ('szara', '#BD9785', ['inferior olive']),
     'śródmózgowie': ('mieszana', '#D6BDA9', ['śródmózgowie', 'pretectal region']), 'most': ('mieszana', '#DCC6B2', ['most']), 'rdzeń przedłużony': ('mieszana', '#DDC8B4', ['rdzeń przedłużony']),
-    'kora': ('kora', '#C29D8F', ['kora']),
+    'kora': ('kora', '#C6A194', ['kora']),
 }
 BIALE = ('blaszka', 'torebk', 'pole forela', 'pola forela', 'warstwa obwodowa', 'wieniec', 'peczek', 'pęczek', 'droga', 'prążek', 'spoidło', 'promienistość')          # nowe etykiety (podział zrobiony w pliku okolicy): po nazwie wiadomo, że to istota biała
 POWIERZCHNIE = {'kora': '#CFA898', 'mozdzek': '#C89E8D', 'pien': '#E3CDBA', 'komory': '#8A6A62'}                  # grupy wspólnej podstawy oglądane z zewnątrz (opona miękka na korze jest cieplejsza niż samo cięcie)
@@ -103,14 +103,16 @@ def obraz(pl, W, ziarno=7, jakosc=86):
     # wagi etykiet: miękkie przejścia ok. 0,4 mm, bez schodków wolumenu
     N = [int(k) for k in np.unique(L) if k]; S = .52/PX; suma = np.zeros(ks, 'f4'); kol = np.zeros((*ks, 3), 'f4'); rodz = {}; najw = np.zeros(ks, 'f4'); kto = np.zeros(ks, 'i4')
     for k in N:
-        m = L == k; s = nd.find_objects(m.astype("u1"))[0]; r = int(4*S)+2; s = tuple(slice(max(0, x.start-r), min(t, x.stop+r)) for x, t in zip(s, ks)); g = nd.gaussian_filter(m[s].astype('f4'), S); b = g > najw[s]; najw[s][b] = g[b]; kto[s][b] = k; w = np.clip(g, 0, 1)**3; suma[s] += w; kol[s] += w[..., None]*T[k][1]; ro = T[k][0]; rodz.setdefault(ro, np.zeros(ks, 'f4'))[s] += w
-    d, ix = nd.distance_transform_edt(suma < 1e-4, return_indices=True); kol = kol[tuple(ix)]; suma_ = suma[tuple(ix)]; kto = kto[tuple(ix)]; rodz = {k: w[tuple(ix)]/suma_ for k, w in rodz.items()}; kol /= suma_[..., None]; W_ = lambda *r: sum((rodz.get(k, 0) for k in r), np.zeros(ks, 'f4'))
+        m = L == k; s = nd.find_objects(m.astype("u1"))[0]; r = int(4*S)+2; s = tuple(slice(max(0, x.start-r), min(t, x.stop+r)) for x, t in zip(s, ks)); g = nd.gaussian_filter(m[s].astype('f4'), S); b = g > najw[s]; najw[s][b] = g[b]; kto[s][b] = k; w = np.clip(g, 0, 1)**3; ro = T[k][0]; wj = w*(1e-3 if ro == 'jama' else 1); suma[s] += wj; kol[s] += wj[..., None]*T[k][1]; rodz.setdefault(ro, np.zeros(ks, 'f4'))[s] += w
+    d, ix = nd.distance_transform_edt(suma < 1e-4, return_indices=True); kol = kol[tuple(ix)]; suma_ = suma[tuple(ix)]; kto = kto[tuple(ix)]; sr = np.maximum(sum(rodz.values())[tuple(ix)], 1e-9); rodz = {k: w[tuple(ix)]/sr for k, w in rodz.items()}; kol /= suma_[..., None]; W_ = lambda *r: sum((rodz.get(k, 0) for k in r), np.zeros(ks, 'f4'))
     biala, zbita, szara, kora, prazk, miesz, jama = (W_(k) for k in ('biala', 'zbita', 'szara', 'kora', 'prazkowie', 'mieszana', 'jama')); wm = np.clip(biala+zbita, 0, 1); gm = np.clip(szara+kora+prazk, 0, 1)
     # bruzdy, których brzegi się stykają, i szczelina podłużna: cienka ciemna linia opony, a po obu jej stronach warstwa zewnętrzna kory
     from skimage.morphology import skeletonize
-    br = nd.gaussian_filter(_wolumen_na_plaszczyznie(M._bruzdy(), pl, lo, ks), 3.2); br = _dlugie(skeletonize((br > .33) & (kora > .5))) | ((np.abs(boczne) < PX*.6) & (kora > .6) & plaster); styk = plaster & ~br
+    br = nd.gaussian_filter(_wolumen_na_plaszczyznie(M._bruzdy(), pl, lo, ks), 3.2); br = _dlugie(skeletonize((br > .33) & (kora > .5))) | ((np.abs(boczne+.28*np.interp(np.arange(ks[1])*PX, np.arange(0, ks[1]*PX+9, 5), rng.standard_normal(len(np.arange(0, ks[1]*PX+9, 5))))[None]) < PX*.6) & (kora > .6) & plaster); styk = plaster & ~br
     d_out = nd.distance_transform_edt(styk)*PX; brs = np.exp(-(nd.distance_transform_edt(~br)*PX/.16)**2)*plaster; d_wm = nd.distance_transform_edt(wm < .5)*PX
 
+    # istota biała przechodzi w siebie bez granic (torebka wewnętrzna → wieniec promienisty, ciało modzelowate → półkula); w głębi jest najjaśniejsza
+    b_ = wm > .5; sz_ = nd.gaussian_filter(b_.astype('f4'), 15)+1e-4; kw = np.stack([nd.gaussian_filter(kol[..., i]*b_, 15)/sz_ for i in range(3)], -1); kol = kol*(1-wm[..., None])+(.72*kw+.28*kol)*wm[..., None]; zb = np.clip(nd.gaussian_filter(zbita*b_, 9)/(nd.gaussian_filter(b_.astype('f4'), 9)+1e-4), 0, 1)*wm; biala, zbita = wm-zb, zb
     # włókna: kierunek z pola potencjału (od ciała modzelowatego i torebki ku korze)
     c = 5; m = lambda x: x[::c, ::c]; num = lambda *e: np.isin(m(kto), M.numery(*e)); dz = m(wm) > .5; TOR = TKANKI['torebka wewnętrzna'][2]; cc = num('corpus callosum'); tor = num(*TOR, 'cerebral peduncle (crus cerebri)'); linia = np.abs(m(boczne)) < 1.2; zero = cc & (linia if abs(n[0]) < .7 else True)
     if poz: zero |= tor
@@ -134,8 +136,9 @@ def obraz(pl, W, ziarno=7, jakosc=86):
     # przyciemnienie przy oponie i w głębi bruzd; blask tuż pod brzegiem robi krawędź cięcia
     lum *= 1-.20*np.exp(-d_out/.45)-.10*np.exp(-d_out/2.2)*np.clip(kora+gm, 0, 1)
     # miękki cień istoty szarej przy granicy z białą (plaster nie jest idealnie równy: istota biała lekko wystaje)
-    lum -= gm*.05*np.exp(-d_wm/.5); d_gm = nd.distance_transform_edt(gm < .5)*PX; lum += wm*.018*np.exp(-d_gm/.8)
-    kol = kol*lum[..., None]; roz = np.array([.030, -.004, -.018], 'f4'); kol += (gm*(.35*sred+.45*duze)*.35+wm*.22*duze)[..., None]*roz                    # plamy cieplejsze i chłodniejsze
+    lum -= gm*(.05*np.exp(-d_wm/.5)+.11*np.exp(-((d_wm-.12)/.16)**2)*(1-.7*kora)); d_gm = nd.distance_transform_edt(gm < .5)*PX; lum += wm*.018*np.exp(-d_gm/.8)
+    wa, wb = (nd.gaussian_filter(np.isin(kto, M.numery(*e)).astype('f4'), 3) for e in (['anterior nuclear complex of thalamus', 'mediodorsal nucleus of thalamus', 'midline nuclear complex'], ['wzgórze', '-anterior nuclear complex of thalamus', '-mediodorsal nucleus of thalamus', '-midline nuclear complex'])); bl = np.clip(wa*wb*4, 0, 1)**5*(.62+.25*sred); kol = kol*(1-.55*np.clip(bl, 0, 1)[..., None])+rgb('#EBD8C9')*.55*np.clip(bl, 0, 1)[..., None]                  # blaszka rdzenna wewnętrzna wzgórza
+    kol = kol*(1+(lum[..., None]-1)*np.array([.86, 1, 1.14], 'f4')); roz = np.array([.030, -.004, -.018], 'f4'); kol += (gm*(.35*sred+.45*duze)*.35+wm*.22*duze)[..., None]*roz                    # plamy cieplejsze i chłodniejsze
     # drobne przecięte naczynia: punkty i krótkie kreski wzdłuż włókien
     pow_ = plaster & (jama < .2) & (d_out > 1.); K = np.argwhere(pow_); ile = int(len(K)*PX*PX/26); kr_ = np.zeros(ks, 'f4'); X, Y = np.meshgrid(np.arange(-12, 13), np.arange(-12, 13), indexing='ij')
     for x, y in K[rng.integers(0, len(K), ile)]:
@@ -149,10 +152,13 @@ def obraz(pl, W, ziarno=7, jakosc=86):
     J = jama > .5
     if J.any():
         dj = nd.distance_transform_edt(J)*PX; g = np.stack(np.gradient(nd.gaussian_filter(dj, 5))); g /= np.maximum(np.hypot(*g), 1e-6); sw = np.clip(.45+.75*(g[0]*-.35+g[1]*.94), 0, 1); sc = np.exp(-dj/1.5); wn = rgb('#3B2826')+(rgb('#B58E80')-rgb('#3B2826'))*np.clip(sc*(.12+.88*sw)+.05*sred, 0, 1)[..., None]
-        zr = np.isin(kto, M.numery('fornix', 'prążek krańcowy', 'wzgórze', 'hipokamp')) & (jama < .5); ds = nd.distance_transform_edt(~zr)*PX; bok = np.isin(kto, M.numery('komora boczna', 'atrium of lateral ventricle')); trz = np.isin(kto, M.numery('third ventricle')); kep = szum(ks, 1.7, rng); lob = szum(ks, .75, rng); sp_ = 1/(1+np.exp(-((3.1+.9*kep-ds)*2.6))); sp_ *= np.where(bok, 1, 0)*np.clip((dj-.25)/.4, 0, 1); sp_ = nd.gaussian_filter(sp_.astype('f4'), .8)
+        zr = np.isin(kto, M.numery('fornix', 'prążek krańcowy', 'wzgórze', 'hipokamp')) & (jama < .5); ds = nd.distance_transform_edt(~zr)*PX; bok = np.isin(kto, M.numery('komora boczna', 'atrium of lateral ventricle')); trz = np.isin(kto, M.numery('third ventricle')); kep = szum(ks, 1.7, rng); lob = szum(ks, .75, rng); at = np.isin(kto, M.numery('atrium of lateral ventricle')) & J
+        if at.any() and poz:                                                # kłębek splotu w trójkącie komory bocznej
+            for lab in range(1, nd.label(at)[1]+1): c_ = nd.label(at)[0] == lab; q = np.unravel_index(np.argmax(np.where(c_, dj, 0)), ks); Q = np.hypot(*np.meshgrid(np.arange(ks[0])-q[0], np.arange(ks[1])-q[1], indexing='ij'))*PX; ds = np.minimum(ds, Q*1.0-.6)
+        sp_ = 1/(1+np.exp(-((3.1+.9*kep-ds)*2.6))); sp_ *= np.where(bok, 1, 0)*np.clip((dj-.25)/.4, 0, 1); sp_ = nd.gaussian_filter(sp_.astype('f4'), .8)
         gl = szum(ks, .62, rng); g2 = np.stack(np.gradient(nd.gaussian_filter(gl, 1.2))); blk = np.clip(.5+2.1*(g2[0]*-.5+g2[1]*.85), 0, 1); spl = rgb('#6B3230')+(rgb('#CF9184')-rgb('#6B3230'))*np.clip(.28+.30*gl*.5+.55*(blk-.35)+.1*lob, 0, 1)[..., None]
-        cs = np.clip(nd.gaussian_filter(sp_, 6)*1.2, 0, 1); wn *= 1-.35*(cs*(1-sp_))[..., None]; wn = wn*(1-sp_[..., None])+spl*sp_[..., None]; ej = nd.gaussian_filter(jama, 1.2)[..., None]; kol = kol*(1-ej)+wn*ej
-        rab = np.exp(-(nd.distance_transform_edt(~J)*PX/.45)**2)*(1-J); kol = kol*(1+.05*rab[..., None])
+        cs = np.clip(nd.gaussian_filter(sp_, 6)*1.2, 0, 1); wn *= 1-.35*(cs*(1-sp_))[..., None]; wn = wn*(1-sp_[..., None])+spl*sp_[..., None]; ej = np.clip(nd.gaussian_filter(J.astype('f4'), .9), 0, 1)[..., None]; kol = kol*(1-ej)+wn*ej
+        rab = np.exp(-(nd.distance_transform_edt(~J)*PX/.45)**2)*(1-J); kol = kol*(1+.045*rab[..., None])
     kol = np.clip(kol, 0, 1); im = Image.fromarray((kol.transpose(1, 0, 2)[::-1]*255+.5).astype('u1')); b = io.BytesIO(); im.save(b, 'WEBP', quality=jakosc, method=6); o = p+lo[0]*u+lo[1]*v; r = lambda x: [round(float(t), 4) for t in x]
     return dict(webp=b.getvalue(), p0=r(o), u=r(u), v=r(v), szer=round(ks[0]*PX, 2), wys=round(ks[1]*PX, 2), im=im)
 
