@@ -198,7 +198,7 @@ O.bryla('komora boczna', *B['komora'], mat='plyn', strona='L+P', poziom=2)
 O.bryla('torebka wewnętrzna', *B['torebka'], mat='wlokna', strona='L+P', poziom=3)
 ```
 
-- **Materiały**: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne barwy z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
+- **Materiały**: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem; włókna biegną góra–dół i w bok, a z `prazki='przod-tyl'` – z przodu do tyłu), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne barwy z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
 - **Krycie**: `'pelny'`, `'brak'` albo liczba 0–1 (szkło). Działa dla całej warstwy (`mozg`), jednej bryły (`'skorupa'`), struktury i grupy (`'jadro-*'`). Twoje własne bryły są w Twojej okolicy zawsze pełne, dopóki nie wymienisz ich wprost – ustawienie warstwy (`mozg='brak'`) ich nie chowa. Szklana bryła w szklanym mózgowiu jest widoczna, warstwy jedna w drugiej też (do 12 osobnych szkieł naraz; przy większej liczbie wewnętrzne znikają – resztę daj `pelny` albo `brak`).
 - Dobre wartości: mózgowie wokół jąder .10–.16; mózgowie jako temat, ale przejrzyste .45–.55; jądra w tle .2; skóra głowy .3–.4.
 - **Nić głębokości**: bez pola `glebokosc` jest zwykła (skóra, mięśnie, kości, nerwy); własne węzły – 2 do 4; `glebokosc=[]` – bez nici, gdy wystarcza sam suwak.

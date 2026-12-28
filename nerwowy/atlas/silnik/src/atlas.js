@@ -97,7 +97,7 @@ export class Atlas {
   stanBryly(o) {
     const s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, wl = (this.D.spis && this.D.spis.barwy || {})[o.id], mat = T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
     const b = liniowy(wl || (kul ? q.barwy[mat] || '#FFFFFF' : m.barwa)).map(v => v * (kul ? j : 1)), c = [1, 3, 5].map(i => parseInt(m.cien.slice(i, i + 2), 16) / 255), sc = liniowy(m.sciegno || '#ffffff'); for (let i = 0; i < 3; i++) { s.ust(n, 4 + i, b[i]); s.ust(n, 8 + i, c[i]); s.ust(n, 12 + i, sc[i]); }
-    s.ust(n, 15, (m.sciegno && o.pak && (o.g === 'miesien' || o.g === 'sciegno') ? 1 : 0) + 2 * KULA[q.material[mat] || 'porcelana'] + 8 * (MATERIAL[mat] || 0));
+    s.ust(n, 15, (m.sciegno && o.pak && (o.g === 'miesien' || o.g === 'sciegno') ? 1 : 0) + 2 * KULA[q.material[mat] || 'porcelana'] + 8 * (mat === 'wlokna' && this.D.spis && (this.D.spis.prazki || []).includes(o.id) ? 3 : MATERIAL[mat] || 0));
   }
   blad(e) { if (this.na.blad) this.na.blad(e); else console.error(e); }
 

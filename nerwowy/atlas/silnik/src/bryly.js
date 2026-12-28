@@ -24,7 +24,7 @@ uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
 float okno(){if(uOkno<=0.)return 1.;vec4 m=texture(uMaska,gl_FragCoord.xy/uEkran);if(m.a<.01)return 1.;float z=uZakres.x+(uZakres.y-uZakres.x)*m.g/m.a;return 1.-uOkno*smoothstep(.02,.75,m.r)*smoothstep(-.5,2.,z+vP.z);}
 vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.125);vec3 b=vB.rgb;
  if(mod(q,2.)>=1.){float s=smoothstep(.35,.65,vL.w),f=sin(vL.y*37.+sin(vL.x*9.)*.6)*.5+sin(vL.z*31.+vL.y*11.)*.5;b=mix(b*(1.+.06*f),vec3(.93,.90,.90),s*.8);}       // mięsień: włókna i ścięgno
- if(ro==1.){float w=sin(vW.y*3.4+sin(vW.x*.35)*.9+sin(vW.y*.7)*2.)*.5+sin(vW.y*8.1+vW.x*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota
+ if(ro==1.||ro==3.){vec2 u=ro==3.?vec2(vW.z*.8+vW.x*.6,vW.y):vW.yx;float w=sin(u.x*3.4+sin(u.y*.35)*.9+sin(u.x*.7)*2.)*.5+sin(u.x*8.1+u.y*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota; 1 – włókna góra–dół i w bok, 3 – przód–tył
  float a=smoothstep(.04,.86,vC.x);
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}

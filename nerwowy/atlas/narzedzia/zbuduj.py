@@ -319,7 +319,7 @@ def nerwy():
     def czyje(p):                                                              # nerw, którego jest pole skóry: ten, który ma najmniej innych pól, a z równych – ważniejszy (nerw przed swoją gałęzią)
         L = [q for q in S if p in (q.get('skora') or [])]; q = min(L, key=lambda q: (len(q['skora']), q['poziom'], not q['id'].startswith('nerw')), default=None); return q and q['k']
     barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or []}; zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
-    w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, **({'prazki': x} if (x := [b for q in S if q.get('prz') for b in q.get('bryly') or []]) else {}), rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
 
 

@@ -1,53 +1,52 @@
 # Atlas układu nerwowego – opis techniczny
 
-Dla osób, które rozwijają silnik, stroją wygląd albo wstawiają atlas na stronę. Autorzy okolic pracują z `BRIEF_OKOLICA.md`. Wygląd opisuje `WIZJA.md`.
+Dla osób, które rozwijają silnik i powłokę, scalają prace autorów albo wstawiają atlas na stronę. Autorzy okolic pracują z `BRIEF_OKOLICA.md`, autorzy schematów z `UMOWA_SCHEMATY.md` i instrukcją w `schematy/`. Wygląd opisuje `WIZJA.md`; jej wzorzec (`wizja/`) zostaje do porównań i nie jest rozwijany.
 
 ## 1. Jak zbudować i obejrzeć
 
-```bash
-cd nerwowy/atlas
-python3 narzedzia/zbuduj.py wszystko
-```
+Wszystko z katalogu `nerwowy/atlas`. `S` to katalog roboczy sesji (zmienna `ATLAS_SCRATCH`, domyślny w `narzedzia/cialo.py`).
 
-To jedno polecenie buduje wszystko: okolice → paczki danych → silnik → próbna strona (ok. 35 s). Stronę `index.html` w katalogu próbnym (`nerw/atlas/proba/` w katalogu roboczym) otwiera się dwuklikiem, bez serwera. Na serwer przenosi się cały katalog.
+| Kto | Polecenie | Co robi |
+|---|---|---|
+| autor okolicy | `python3 narzedzia/zbuduj.py okolica oczodol` | tylko jego okolica, w `S/nerw/atlas/okolice/oczodol/` + kontrola; nic wspólnego się nie zmienia |
+| scalający partię | `python3 narzedzia/zbuduj.py scal > dziennik 2>&1` (w tle, ok. 3 min) | wszystkie okolice → paczki → strona → kontrola każdej okolicy → tabela: struktury, braki, błędy, trójkąty, polecenia rysowania |
+| scalający partię | `python3 narzedzia/zbuduj.py wydanie` | strona działu z atlasem w środku → `S/nerw/atlas/wydanie/` i lista plików do wysłania; po wysłaniu `wydanie --wyslane`, dzięki czemu następnym razem lista zawiera tylko zmiany |
+| kod, wygląd, powłoka | `python3 narzedzia/zbuduj.py strona` (3 s) | silnik i powłoka + gotowe paczki + schematy → próbna strona `S/nerw/atlas/proba/` |
+| – ze schematami z innego katalogu | `zbuduj.py strona --schematy KATALOG --do KATALOG` | |
+| rejestry, sceny, nazwy | `zbuduj.py nerwy`, potem `strona` | spis i paczki nerwów z gotowych osi |
+| podział brył ciała na paczki | `zbuduj.py bryly`, potem `nerwy` i `strona` | |
 
-Po mniejszych zmianach wystarczy część:
+Stronę `index.html` otwiera się dwuklikiem, bez serwera. Ustawienia z adresu: `?motyw=noc`, `?wejscie=0` (bez animacji otwarcia), `?okolica=o-udo`, `?wybrana=nerw-udowy`, `?schemat=s-splot-ramienny`, `?tryb=zmysly`, `?miernik=1`, `?powloka=0` (sam obraz), `?urz=tablet`.
 
-| Co się zmieniło | Polecenie |
+**Kto co zapisuje w repozytorium.** Autorzy: tylko swoje źródła (`dane/nerwy/<okolica>.py`, ewentualnie `dane/nerwy/bryly/<okolica>.npz`). Wspólne wyniki (`dane/nerwy/gotowe/`, `silnik/paczki/`) – tylko scalający. `silnik/wyjscie/` powstaje samo i nie jest w repozytorium. Zepsuty plik jednej okolicy nie zatrzymuje scalania: zostają jej poprzednie wyniki, a błąd jest w dzienniku.
+
+## 2. Z czego się składa
+
+| Część | Skąd |
 |---|---|
-| jedna okolica | `python3 dane/nerwy/<okolica>.py`, potem `zbuduj.py nerwy` i `zbuduj.py strona` |
-| rejestry, sceny, własne bryły | `zbuduj.py nerwy` i `zbuduj.py strona` |
-| wygląd, kod silnika, panel | `zbuduj.py strona` (3 s) |
-| podział brył ciała na paczki | `zbuduj.py bryly` (4 s), potem `nerwy` i `strona` |
-| podgląd bez ruszania repozytorium | `zbuduj.py proba KATALOG` |
+| kamera, gesty, zapis siatek | z dotychczasowych atlasów (dopracowane na tablecie) |
+| nerwy jako rurki, okolice, szkło, napisy, pola skóry | nowe, własny kod bez bibliotek |
+| powłoka: przyciski, nić głębokości, karta, szukanie, miejsce na schematy | według wzorca `wizja/` |
+| schematy | osobny podsystem w `schematy/`, wczytywany dopiero przy pierwszym schemacie |
 
-Ustawienia próbnej strony z adresu: `?motyw=noc`, `?wejscie=0` (bez animacji otwarcia), `?tryb=zmysly`, `?panel=0` (sam obraz, bez przycisków), `?urz=tablet`.
-
-## 2. Co wzięte ze starego silnika, a co napisane od nowa
-
-| Wzięte z dotychczasowych atlasów | Napisane od nowa |
-|---|---|
-| kamera i gesty palcami (dopracowane na tablecie) | nerwy jako rurki z osi, z płynnymi rozgałęzieniami |
-| zapis i odczyt siatek (mały rozmiar) | szkło warstwami, „okno” wokół wybranego nerwu, domknięty przekrój |
-| stan każdej struktury w małym obrazku na karcie graficznej – przygaszenie jednej bryły nie wymaga przebudowy sceny | odkrywanie przy zbliżaniu, okolice, droga od korzeni, pola skóry |
-| | napisy z osobnymi limitami, dane i narzędzia dla autorów |
-
-Silnik nie używa żadnej biblioteki. Po spakowaniu to ok. 73 KB, razem z kulami materiałowymi (upieczonym światłem) i panelem. Stare atlasy są nietknięte.
+Stare atlasy są nietknięte.
 
 ## 3. Katalogi
 
 ```
-dane/nerwy/<okolica>.py       opis przebiegów – źródło prawdy (jeden plik = jedna okolica)
-dane/nerwy/gotowe/            wynik powyższych: osie, promienie, własne bryły
-dane/nerwy/okolice.json       kamera całej postaci i nazwy okolic, które na niej stoją
+dane/nerwy/<okolica>.py       opis przebiegów i brył – źródło prawdy (jeden plik = jedna okolica)
+dane/nerwy/bryly/             własne siatki okolic (źródła, gdy nie liczy ich sam plik okolicy)
+dane/nerwy/gotowe/            wynik: osie, promienie, bryły – przebudowuje scalający
+dane/nerwy/okolice.json       kamera całej postaci i nazwy, które na niej stoją (nazwa, struktura, dokąd prowadzi, strona, punkt)
 dane/nerwy/punkty.json        punkty orientacyjne na kościach
-dane/nerwy/zrodla.json        podpisy i licencje modeli
+dane/nerwy/zrodla.json        podpisy i licencje modeli („Źródła modeli” w atlasie)
 dane/rejestr_*.json, sceny_*.json   rejestry struktur i scen (czytane automatycznie, także nowe)
-narzedzia/                    narzędzia autora i budowanie
-silnik/src/                   kod silnika;  wyglad.js – wszystko, co da się stroić
-silnik/panel.js, panel.css    prosty panel do prób (przyciski, arkusze, karta) – można go wymienić na docelowy
+narzedzia/                    narzędzia autora, budowanie, pomiar; przyklad_bryly.py – wzór okolicy z bryłami
+silnik/src/                   silnik;  wyglad.js – wszystko, co da się stroić w obrazie
+silnik/powloka/               powłoka: powloka.js (całość), karta.js, szukaj.js, schematy.js, miernik.js, ui.js, powloka.css, zmienne.css
 silnik/paczki/                dane dla przeglądarki i LICENCJE.md
-silnik/wyjscie/               atlas.js i atlas.css
+silnik/proba.html             szablon próbnej strony
+schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
 ```
 
 ## 4. Skąd co się bierze
@@ -70,37 +69,29 @@ silnik/wyjscie/               atlas.js i atlas.css
 | Paczka | Kiedy się wczytuje |
 |---|---|
 | `spis`, `nerwy`, `nerwy-bp43`, `cialo`, `bryly-wlasne` | od razu – to jest całe wejście |
-| `nerwy-<część>` | po wejściu w okolicę (struktury poziomu 3 i 4) |
-| `bryly-<zbiór>` | własne bryły okolic, dopiero w ich okolicy |
+| `nerwy-<część>` | po wejściu w okolicę (struktury poziomu 3 i 4); w wolnej chwili dociągają się same |
+| `bryly-<zbiór>` | własne bryły okolic – zawsze i tylko w ich okolicy |
 | `kosci-*`, `mozg` | dokładniejsze bryły przy zbliżeniu |
 | `miesnie*`, `narzady` | gdy ktoś włączy tę warstwę albo wybierze nerw, który ma mięśnie |
+| `rejestr` | przy pierwszym szukaniu albo schemacie: nazwy i strony wszystkiego, czego nie ma na postaci |
 
-Pliki `.js` są wczytywane znacznikiem `<script>`, dlatego atlas działa także z dysku. Okolice jednego rejestru trafiają do wspólnej paczki (`zbior()` w `zbuduj.py`), więc plików nie przybywa z każdą okolicą.
+Pliki `.js` są wczytywane znacznikiem `<script>`, dlatego atlas działa także z dysku. Okolice jednego rejestru trafiają do wspólnej paczki (`zbior()` w `zbuduj.py`), a duża paczka dzieli się na okolice, więc plików nie przybywa z każdą okolicą. Wszystkie adresy mają dopisek `?v=wersja`; numer jest w `wersja.js`.
 
 ## 6. Osadzenie na stronie
 
-```html
-<link rel="stylesheet" href="atlas/atlas.css">
-<div id="atlas" style="position:relative; height:100%"></div>
-<script src="atlas/atlas.js"></script>
-<script>
-let atlas;
-async function otworzAtlas() {                                   // pierwsze wejście w zakładkę
-  atlas ??= await AtlasNerwowy.otworz(document.getElementById('atlas'), {
-    baza: 'atlas/paczki/', wersja: 'abc123', motyw: 'dzien', panel: true,
-    na: { wybor: (struktura, { str }) => {}, okolica: (id) => {} } });
-}
-</script>
+Zrobione w zakładce Atlas strony działu (`robocza/final/src/atlas.js`): po dotknięciu zakładki atlas zajmuje całe okno i dopiero wtedy pobiera pliki z katalogu `atlas/` obok `index.html`. W skrócie:
+
+```js
+await skrypt('atlas/wersja.js?t=' + Date.now());                              // numer wersji zawsze świeży
+await Promise.all([arkusz('atlas/atlas.css?v=' + WERSJA_ATLASU), skrypt('atlas/atlas.js?v=' + WERSJA_ATLASU)]);
+const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/paczki/', wersja: WERSJA_ATLASU, powloka: true, na: { wyjscie: zamknij } });
 ```
 
-W dziale układu nerwowego (`robocza/final/`):
-
-1. Dodać w `src/` zakładkę z pustym elementem i powyższym skryptem.
-2. Katalog `atlas/` (pliki `atlas.js`, `atlas.css`, `paczki/`) położyć obok `index.html`. Nie wklejać go do środka strony: `zbuduj.py` działu łączy wszystko w jeden plik, a atlas ma się dociągać dopiero po wejściu w zakładkę.
-3. Sprawdzenie „żadnych odwołań na zewnątrz” w `zbuduj.py` działu musi przepuścić ścieżkę `atlas/`.
-4. Element musi mieć wysokość w chwili otwarcia. Ukryta zakładka nic nie rysuje i nie zużywa baterii.
-
-Kroje pisma (Atkinson Hyperlegible Next, Ysabeau) wnosi strona; próbna strona ma je w środku.
+- `na.wyjscie` – użytkownik nacisnął strzałkę na całej postaci. Bez tej funkcji strzałki na całej postaci nie ma.
+- `atlas.powloka.cofnij(true)` – jeden krok wstecz dla systemowego „wstecz”; `false` = nie ma już dokąd, można zamknąć okno.
+- Element ma mieć wysokość w chwili otwarcia i nie może mieć własnego `position` – ustawia je atlas. Ukryty element nic nie rysuje i nie zużywa baterii.
+- Kroje pisma (Ysabeau, Atkinson Hyperlegible Next) wnosi strona; próbna strona ma je w środku.
+- Klasy atlasu zaczynają się od `an-`, zmienne CSS są ustawione na `.an`, więc nie mieszają się ze stroną.
 
 ## 7. Polecenia
 
@@ -108,100 +99,97 @@ Kroje pisma (Atkinson Hyperlegible Next, Ysabeau) wnosi strona; próbna strona m
 
 | Opcja | Znaczenie |
 |---|---|
-| `baza`, `wersja` | katalog paczek; dopisek do adresu po zmianie danych |
-| `tryb` | `'uklad'` albo `'zmysly'` |
-| `motyw` | `'dzien'`, `'noc'` |
-| `panel` | `true` – wbudowany panel; `false` – sam obraz |
+| `baza`, `schematy`, `wersja` | katalog paczek; katalog schematów (domyślnie obok paczek; `false` – bez schematów); dopisek do adresu |
+| `tryb`, `motyw` | `'uklad'` albo `'zmysly'`; `'dzien'` albo `'noc'` |
+| `powloka` | `true` – przyciski, karta, szukanie, schematy; `false` – samo płótno i napisy |
 | `wejscie` | `false` – bez animacji otwarcia |
+| `miernik` | `true` – licznik płynności od początku |
 | `wyglad`, `warstwy` | zmiany względem `wyglad.js` |
 | `stan` | wynik `atlas.stan()` – powrót do zapisanego widoku |
-| `nazwa` | `(struktura, język) => napis` – własne nazwy na scenie |
-| `na` | zdarzenia: `wybor`, `najazd`, `okolica`, `tryb`, `warstwy`, `motyw`, `kamera`, `gest`, `lupa`, `bryla`, `paczka`, `rozmiar`, `blad` |
+| `na` | zdarzenia: `wyjscie`, `wybor`, `najazd`, `okolica`, `schemat`, `tryb`, `motyw`, `glebokosc`, `rozsun`, `kamera`, `gest`, `lupa`, `bryla`, `paczka`, `rozmiar`, `gotowe`, `odbudowa`, `blad` |
 
 | Polecenie | Co robi |
 |---|---|
-| `wybierz(id, {str:'L'})` | wybiera nerw, nazwę zbiorczą albo element serii (`'nerwy-miedzyzebrowe#4'`, `'galaz-brzuszna-nerwu-rdzeniowego.c5'`); `null` – odznacza |
-| `lec('calosc')`, `lec('o-udo')`, `lec('o-udo', {az:158})`, `lec({cel, szer, wys, az, el})` | lot kamery |
-| `widok('przod')` | `przod`, `tyl`, `lewy`, `prawy`, `gora`, `dol` |
-| `tloCiala({miesien:'duch', obojczyk:'brak'})` | warstwy albo pojedyncze bryły: `pelny`, `duch`, `brak` |
-| `przekroj({os:'z', poz:1030, strona:1, nerwy:'cale'})` | przekrój; `null` – wyłącza |
-| `okno(true)` | szkło wokół wybranego nerwu |
-| `motyw('noc')`, `ustTryb('zmysly')` | dzień albo noc; tryb atlasu |
+| `lec('calosc')`, `lec('o-udo')`, `lec('o-udo', {az:158, strona:-1})`, `lec({cel, szer, wys, az, el})` | lot kamery; okolica ustawia swoje tło i nić głębokości |
+| `wybierz(id, {str:'L'})` | wybiera strukturę, nazwę zbiorczą albo element serii (`'nerwy-miedzyzebrowe#4'`); `null` – odznacza. Nigdy nie oddala |
+| `powloka.pokazNaPostaci(id)` | jak z szukania: wchodzi w okolicę struktury i pokazuje ją z najlepszej strony |
+| `glebokosc('miesnie')` | węzeł nici: `skora`, `miesnie`, `kosci`, `nerwy` albo własny okolicy |
+| `rozsun(0…1)` | rozkłada bryły okolicy, która ma pole `rozsun` |
+| `tloCiala({miesien: .4, obojczyk: 'brak', 'jadro-*': .2})` | krycie warstw, brył, struktur i grup: `'pelny'`, `'brak'`, `'duch'` albo 0–1 |
+| `przekroj({os:'z', poz:1030, strona:1, nerwy:'cale'})`, `okno(true)` | przekrój z domkniętymi powierzchniami; szkło tylko wokół wybranego nerwu. Oba działają, ale powłoka nie ma do nich przycisków, tak jak wzorzec |
+| `motyw('noc')`, `ustTryb('zmysly')`, `napisy.ustJezyk('la')` | dzień i noc; tryb; język nazw na scenie |
 | `margines({prawy:336})` | ile miejsca zajmują nakładki – środek obrazu się przesuwa |
 | `stan()`, `ustaw(stan)` | zapis i odtworzenie widoku |
-| `osNerwu(id, 'L')`, `naEkran([x,y,z])` | osie w mm i położenie na ekranie – dla schematu, który wyrasta z postaci |
-| `wyglad({…})` | strojenie na żywo |
-| `napisy.pokaz(false)`, `napisy.jezyk = 'la'` | napisy |
-| `diag()` | liczby do pomiarów |
-| `zwolnij()` | zamknięcie atlasu i zwolnienie pamięci |
+| `rozwijanie.*`, `osNerwu(id, 'L')`, `naEkran([x,y,z])` | dla schematu, który wyrasta z postaci (`UMOWA_SCHEMATY.md`, p. 8) |
+| `uspij(true)` | zatrzymuje rysowanie pod schematem |
+| `diag()`, `napisy.lista()` | liczby do pomiarów; położenie napisów (do testów nakładania) |
+| `zwolnij()` | zamknięcie i zwolnienie pamięci |
 
-**Schemat ↔ postać.** Element schematu ma `data-cel="identyfikator-z-rejestru"`. Dotknięcie: `atlas.wybierz(el.dataset.cel)`. W drugą stronę: zdarzenie `na.wybor` podaje strukturę z polem `id`. Gdy struktury nie ma na modelu, `wybierz` zwraca `false`.
+**Tryby.** Okolica i schemat należą do „Zmysłów”, gdy ich scena w `dane/sceny_*.json` ma `tryb: "zmysly"`; bez tego pola – do „Układu nerwowego”. Spis pokazuje bieżący tryb, szukanie oba, z oznaczeniem. Kamea zmysłu pojawia się na postaci, gdy powstanie pierwsza jego okolica (oko, ucho, węch, smak, skóra; przy kilku zmysłach w jednym rejestrze rozstrzyga pole `zmysl` w `widok`).
 
-**Zmysły.** Tryb jest gotowy, ale pusty. Struktura z polem `tryb='zmysly'` (w pliku okolicy) pokazuje się tylko w nim. Ciało zostaje to samo, więc kamera nie skacze.
+**Karta** bierze dane w tej kolejności: `O.karta(...)` z pliku okolicy → rejestr i sceny (segmenty, włókna, mięśnie, strony) → powiązania w modelu (rodzic, gałęzie). Czego nie ma w danych, tego karta nie pokazuje.
 
 ## 8. Wygląd: jedno miejsce
 
-Wszystko, co widać, ustawia się w `silnik/src/wyglad.js`; każda pozycja ma opis. Najważniejsze:
+Wszystko, co widać na płótnie, ustawia się w `silnik/src/wyglad.js`; każda pozycja ma opis. Najważniejsze:
 
 | Pole | Co zmienia |
 |---|---|
-| `kule` | kule materiałowe z `wizja/dane/matcap/` i barwa każdego materiału |
-| `motywy.*.wybrany`, `przygaszone`, `przezKosc`, `impuls` | nerw wybrany, pozostałe, prześwit przez kość, fala |
-| `motywy.*.obszarSkory` | pole skóry: barwa, obrys w pikselach, krycie |
-| `krycieDucha` | siła szkła każdej warstwy |
-| `grubosc` | najmniejsza grubość nerwu na ekranie, osobno dla poziomów |
+| `kule` | kule materiałowe z `wizja/dane/matcap/` i materiał każdej warstwy |
+| `szklo.calosc`, `szklo.okolica`, `szklo.domyslne` | co widać na całej postaci, po wejściu w okolicę i ile znaczy samo „duch” |
+| `glebokosc` | węzły nici głębokości i to, co każdy zmienia |
+| `motywy.dzien`, `motywy.noc` | tło, barwy materiałów, nerwów, skóry, pól i napisów |
+| `grubosc` | grubość nerwów i najmniejsza grubość na ekranie |
 | `odkrywanie` | przy jakim zbliżeniu wyrastają kolejne poziomy |
-| `napisy` | ile nazw (telefon, tablet, komputer), krój, rozmiar, układ, nazwy okolic albo nerwów na całej postaci |
-| `jednaStrona` | warstwy pokazywane tylko po lewej |
-| `poWyborze`, `okno`, `przekroj`, `ruch`, `kamera` | zachowanie po wyborze, czasy, widok wyjściowy |
-| `jakosc` | rozdzielczość w ruchu i na spoczynku, cień nerwu |
+| `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu |
+| `poWyborze`, `ruch`, `kamera`, `jednaStrona`, `jakosc` | zachowanie po wyborze, czasy, widok wyjściowy, warstwy tylko po lewej, rozdzielczość |
+
+Przyciski, karta i spis: `silnik/powloka/powloka.css`, barwy i kroje: `zmienne.css`.
 
 ## 9. Trzy sposoby na to, co zasłania
 
 | Sposób | Jak działa | O ile dłużej liczy się obraz |
 |---|---|---|
-| **szkło** (`duch`) | z każdej warstwy tylko najbliższa powierzchnia, mocniejszy brzeg | mięśnie uda: 40–80 % (pełne mięśnie: ok. 35 %) |
+| **szkło** (krycie 0–1) | z każdej warstwy tylko najbliższa powierzchnia, mocniejszy brzeg; bryły podane osobno są osobnym szkłem, więc jądro widać w szklanym mózgowiu | mięśnie uda: 40–80 % (pełne mięśnie: ok. 35 %) |
 | **okno** | tylko to, co leży przed wybranym nerwem, zamienia się wokół niego w szkło | ok. 30 % |
 | **przekrój** | płaszczyzna tnie bryły, a przecięcia są domknięte barwą tkanki; nerwy mogą zostać całe | ok. 20 % |
 
-Domyślnie: czaszka, kręgosłup, klatka, obojczyk i skóra są ze szkła, okno działa po wybraniu nerwu, przekrój włącza użytkownik.
+Atlas używa szkła. Okno i przekrój są poleceniami bez przycisków.
 
 ## 10. Płynność
 
-- Rysujemy tylko wtedy, gdy coś się zmienia, i tylko to, co w kadrze.
-- Nerwy mają dwie siatki: lekką (z daleka, gotowa od razu) i dokładną (z bliska, budowaną po kawałku między klatkami).
+- Rysujemy tylko wtedy, gdy coś się zmienia, i tylko to, co w kadrze. Schemat na całym ekranie i ukryta zakładka zatrzymują rysowanie postaci.
+- Nerwy mają dwie siatki: lekką (z daleka, gotowa od razu) i dokładną (z bliska, budowaną po kawałku między klatkami). Prześwit przez kość rysuje się lekką.
 - W ruchu rozdzielczość sama spada, gdy klatka trwa dłużej niż `jakosc.celMs`, a po zatrzymaniu wraca do pełnej.
-- Po utracie karty graficznej (częste na tabletach po uśpieniu) scena odbudowuje się sama, razem z wyborem.
+- Szkło rysuje się dwa razy (głębokość, potem barwa), więc szklane tło kosztuje więcej niż pełne. Najtaniej jest czegoś w okolicy nie pokazywać (`'brak'`).
+- Po utracie karty graficznej (częste na tabletach po uśpieniu) scena odbudowuje się sama, razem z wyborem i kartą.
 
-Pomiary na tej maszynie: obraz liczy zwykły procesor, bez karty graficznej, więc czasy klatki są zawyżone i służą tylko do porównań.
+**Licznik płynności**: `?miernik=1` w adresie albo słowo „miernik” wpisane w szukanie (to samo wyłącza). Pokazuje klatki na sekundę, czas klatki, trójkąty i polecenia rysowania; dotknięcie licznika uruchamia sześciosekundową próbę obrotu i zostawia wynik.
 
-| | Tablet 1280 × 800 | Telefon 390 × 844 |
-|---|---|---|
-| pierwszy obraz | 1,2 s | 1,0 s |
-| – z procesorem zwolnionym 4 razy | 2,8 s | 2,1 s |
-| praca procesora na klatkę: obrót całej postaci | 0,8 ms (zwolniony: 3,2) | 0,6 ms (2,4) |
-| – zbliżanie dwoma palcami | 3,7 ms, najdłużej 16 (21,5; 54) | 1,5 ms, najdłużej 8 (7,5; 27) |
-| – obrót z bliska | 0,6 ms (3,4) | 1,6 ms (3,9) |
+Pomiary na tej maszynie: obraz liczy zwykły procesor, bez karty graficznej, więc czasy służą tylko do porównań.
 
-Na płynny ruch jest 16 ms na klatkę.
+| | Tablet 1280 × 800 | Telefon 390 × 844 | Komputer 1440 × 900 |
+|---|---|---|---|
+| pierwsze otwarcie | 1,5 s | 1,4 s | 1,3 s |
+| cała postać: trójkąty / polecenia | 203 tys. / 43 | 203 tys. / 43 | 203 tys. / 43 |
+| okolice, średnio | 265 tys. / 44 | 248 tys. / 41 | 271 tys. / 45 |
+| najcięższa okolica | 454 tys. / 91 | 442 tys. / 65 | 454 tys. / 91 |
+| wybrany n. promieniowy z mięśniami i polem skóry | 306 tys. / 78 | 178 tys. / 45 | |
 
-| Trójkąty w klatce (tablet) | |
-|---|---|
-| cała postać | 203 tys. |
-| okolice | 190–370 tys. |
-| wybrany nerw z mięśniami i polem skóry | 406 tys. |
-| przekrój brzucha ze wszystkim | 507 tys. |
+Cel z wizji to 500 tys. trójkątów, górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–90 zamiast 10); zmniejszenie ich to osobne zadanie. Pomiar wszystkich okolic: `node narzedzia/pomiar.mjs KATALOG wynik.json` (robi go też `scal`).
 
-Cel z wizji to 500 tys., górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–220 zamiast 10): każde jest małe, a dzięki podziałowi rysuje się tylko to, co w kadrze.
+Wejście waży 410 KB po spakowaniu: silnik z powłoką 128, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików i 3,9 MB na dysku.
 
-Wejście waży 406 KB po spakowaniu. Cała próbna strona to 24 pliki, 3,4 MB.
+## 11. Sprawdzone i niesprawdzone
 
-Pomiar powtórzysz przez `atlas.diag()`: `trojkatyKlatki`, `wywolan`, `ms` (praca procesora na klatkę), `dpr`.
+Sprawdzone w Chromium prawdziwymi zdarzeniami dotyku, na czterech ekranach, w dzień i w nocy: wejście → okolica → nerw → karta → sąsiedni nerw → wstecz → szukanie → spis → tryby; gesty z `USTALENIA_SKROT.md`; nakładanie napisów w 21 okolicach i po wybraniu głównych nerwów; brak odwołań na zewnątrz i nieudanych żądań; zero klatek w spoczynku i w ukrytej zakładce; utrata karty graficznej; zamknięcie i ponowne otwarcie; osadzenie na stronie działu z systemowym „wstecz”.
 
-## 11. Granice
+Niesprawdzone i ograniczenia:
 
-- **Nie sprawdzone na prawdziwym tablecie.** Płynność trzeba potwierdzić na urządzeniu właściciela.
-- Pola skóry są opisane tylko dla kończyn. Mapa wszystkich pól naraz (punkt 5 z `WIZJA.md`, rozdział 16) nie jest zrobiona.
+- **Prawdziwy tablet i Safari.** Płynność trzeba odczytać z licznika na urządzeniu właściciela.
+- Pola skóry są opisane tylko dla kończyn, więc na mapie pól głowa i tułów są puste.
+- Suwak rozsuwania przesuwa bryły, nie rurki nerwów.
+- Szkieł podanych osobno może być naraz najwyżej 12; przy większej liczbie rysują się wspólnie i wewnętrzne znikają.
 - Kość krzyżowa w modelu nie ma kanału, a kanał wzrokowy jest zamknięty. Korzenie krzyżowe i n. wzrokowy przechodzą więc przez kość; widać je dzięki szkłu.
-- Panel jest do prób. Docelowe przyciski, kartę i „nić głębokości” z wizji buduje się na poleceniach z punktu 7.
+- „Mózgowie” na całej postaci prowadzi na razie do zwykłego zbliżenia. Gdy powstaną okolice mózgowia, wystarczy wpisać identyfikator pierwszej z nich w `dane/nerwy/okolice.json`.
 - Silnik wymaga WebGL 2 (Android i iPad z ostatnich lat). Bez niego `otworz` zgłasza błąd `brak-webgl` ze zrozumiałym opisem.
