@@ -121,13 +121,15 @@ O.zwoj('zwój szyjny górny', 'pień współczulny', O.u('pień współczulny', 
 O.miejsce('kanał nadgarstka', pkt('kanal-nadgarstka'), prom=8, poziom=2, od='nerw pośrodkowy')                      # otwór, kanał, trójkąt: sam podpis
 O.pole('udo-boczne', [((156,-92,812), (152,-92,620), 44)], obok=['udo-przednie', 'udo-tylne'], s_='103')              # pole skóry: „pociągnięcia pędzla” (początek, koniec, promień)
 O.bryla('jądro ogoniaste', v, t, mat='mozg', strona='L+P', poziom=2)                                                 # własna siatka: wierzchołki i trójkąty
+O.gotowa('most', ['most'], strona='S', poziom=2)                                                                     # nazwa dla bryły, która już jest w modelu ciała
 O.prawa(q, [(-25, -104, 1350), …], od=('nerw błędny', None))                                                          # inny przebieg po prawej (punkty z x ujemnym)
 O.z_modelu('nerw twarzowy', ['Facial nerve (VII).l'], zr='za', start=(11, -74, 1503), r=(1.45, 1.3))                 # oś wzięta z otwartego modelu
 ```
 
 - **Pole skóry** nerw wskazuje przez `skora=['udo-boczne']`. Sąsiednie pola same wyznaczają sobie granicę, gdy wymienisz je w `obok`.
-- **Bryła** musi być zamknięta, z trójkątami zwróconymi na zewnątrz. Materiały: `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`.
-- **Oś z modelu**: `bp43` (BodyParts3D 4.3), `za` (Z-Anatomy), `o3d` (Open3DModel). Spis nazw siatek: `python3 -c "import sys; sys.path.insert(0,'narzedzia'); import modele_obce as M; print(M.nazwy('za','facial'))"`. Nerw trafia wtedy do osobnego pliku z podpisem i licencją źródła. Zasady: jeden nerw = jedno źródło (zbiory różnią się położeniem o 8–12 mm); z Z-Anatomy nie bierzemy ucha ani nerki; model nie zastępuje opisu – sprawdź przebieg z tekstem i na przekrojach.
+- **Bryła** musi być zamknięta, z trójkątami zwróconymi na zewnątrz (sprawdza to kontrola). Materiały: `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Dużą siatkę uprości `blad=.2` (mm). Własne bryły poziomu 2–4 widać tylko w Twojej okolicy, zawsze pełne, nawet gdy ich warstwa jest ze szkła.
+- **Gotowa bryła** (`O.gotowa`) dostaje podpis i można ją wybrać; to, czy ją widać, zależy od `tlo`. Identyfikator znajdziesz przez `punkt.py szukaj`.
+- **Oś z modelu**: `bp43` (BodyParts3D 4.3), `za` (Z-Anatomy), `o3d` (Open3DModel). Spis nazw siatek: `python3 -c "import sys; sys.path.insert(0,'narzedzia'); import modele_obce as M; print(M.nazwy('za','facial'))"`. Nerw trafia wtedy do osobnego pliku z podpisem i licencją źródła. Zasady: jeden nerw = jedno źródło (zbiory różnią się położeniem o 8–12 mm); z Z-Anatomy nie bierzemy ucha ani nerki; model nie zastępuje opisu – sprawdź przebieg z tekstem i na przekrojach. Dwie pułapki w Z-Anatomy: siatki nazwane „korzenie nerwu trójdzielnego” to w rzeczywistości jego jądra, a jądra przedsionkowe leżą w złym miejscu.
 
 ## 7. Podgląd
 
@@ -150,7 +152,7 @@ node narzedzia/zrzuty.mjs $K.png --strona $K --ekran tablet --kol 2 "a.lec('o-oc
 
 Ekrany: `tablet` (1280 × 800), `pion` (800 × 1280), `telefon`, `komputer`; motyw `--motyw noc`. W cudzysłowach są polecenia silnika, w których `a` to atlas (lista w `OPIS_TECHNICZNY.md`).
 
-**Kadr okolicy** ustawiasz w `widok`: `cel` – środek, `szer` i `wys` – ile milimetrów ma się zmieścić, `az`, `el` – kierunek, `poziom=3` – gdy od razu mają być widoczne także struktury poziomu 3 (ręka, stopa). `tlo` zmienia tło tylko w tej okolicy: warstwy `kosc`, `czaszka`, `kregoslup`, `klatka`, `miesien`, `narzad`, `naczynie`, `mozg`, `oko`, `skora`; wartości `pelny`, `duch` (szkło), `brak`.
+**Kadr okolicy** ustawiasz w `widok`: `cel` – środek, `szer` i `wys` – ile milimetrów ma się zmieścić, `az`, `el` – kierunek, `poziom=3` – gdy od razu mają być widoczne także struktury poziomu 3 (ręka, stopa). `tlo` zmienia tło tylko w tej okolicy: warstwy `kosc`, `czaszka`, `kregoslup`, `klatka`, `miesien`, `narzad`, `naczynie`, `mozg`, `oko`, `skora`; wartości `pelny`, `duch` (szkło), `brak`. Zamiast warstwy można podać jedną bryłę, np. `tlo={'zuchwa': 'duch', 'kosc-gnykowa': 'pelny'}`.
 
 Podpisy i ich kolejność pochodzą z rejestru (`podpisy` w scenie). Jeśli podpis nie pojawia się, jego miejsce jest zasłonięte: zmień ujęcie albo tło.
 
@@ -163,7 +165,7 @@ python3 narzedzia/kontrola.py oczodol --miesnie      # dodatkowo: przez które m
 
 - **BŁĄD** trzeba usunąć: nerw w kości, poza skórą, nieistniejący rodzic, zła nazwa mięśnia. W kanale kostnym wpisz `w_kosci`.
 - **UWAGA**: obejrzyj miejsce na podglądzie. Popraw albo wyjaśnij w `uw=`.
-- Na końcu jest lista struktur z rejestru, których jeszcze brakuje, z poziomami. „Miejsce” robisz przez `O.miejsce`.
+- Na końcu jest lista struktur z rejestru, których jeszcze brakuje, z poziomami. „Miejsce” robisz przez `O.miejsce`. Lista działa także dla okolicy, która nie ma jeszcze pliku: `kontrola.py pien_mozgu`.
 
 Gdy ktoś zmieni nerw, od którego odchodzi Twój, kontrola zgłosi odległość od rodzica. Wystarczy uruchomić swój plik jeszcze raz.
 
@@ -185,4 +187,5 @@ W sprawozdaniu: co zrobione, czego z rejestru brakuje i dlaczego, które przebie
 - **Numer w `od`** przy seriach: `('gałąź brzuszna nerwu rdzeniowego', 1., NR['C5'])`. Bez numeru silnik weźmie pierwszy element serii.
 - **Za dużo punktów** – linia faluje. Usuń co drugi.
 - **Gałąź odchodząca pod kątem prostym** od grubego pnia wygląda jak kołek. Daj pierwszy punkt nieco dalej wzdłuż rodzica.
+- **Kilku rodziców** (zlanie korzeni): ich ostatnie punkty i pierwszy punkt pnia mają leżeć w tym samym miejscu. Resztę – gładki pień i boczne wejścia – robi budowanie.
 - **Kolejność okolic**: rodzic musi być zbudowany wcześniej. Nowy plik dopisz w `kolejnosc.txt` po okolicach, z których korzysta.

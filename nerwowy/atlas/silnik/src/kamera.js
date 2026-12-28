@@ -146,10 +146,10 @@ export class Kamera {
     }
     this.hak.zadanie();
   }
-  /** po puszczeniu palca obrót dojeżdża równo do przodu, tyłu albo boku, jeśli i tak zatrzymałby się tuż obok (tylko na całej postaci) */
+  /** po puszczeniu palca obrót dojeżdża równo do tyłu albo boku, jeśli i tak zatrzymałby się tuż obok (tylko na całej postaci); z przodu nie – mózgowie widziane dokładnie na wprost przypomina maskę. Pochylenie wraca do wyjściowego (el0) */
   magnes() {
     if (this.bezRuchu || this.m > 1.7) return; const v = this.v, T = 290, kon = this.az + v.az * T, cel = Math.round(kon / 90) * 90, d = cel - kon, el = this.elw + v.el * T, M = {};
-    if (Math.abs(d) < (Math.abs(v.az) > .02 ? 12 : 5)) { M.az = cel; M.ta = Math.abs(v.az) > .01 && (cel - this.az) / v.az > 0 ? ogr((cel - this.az) / v.az, 170, 430) : 190; v.az = 0; } if (Math.abs(el) < 6 && Math.abs(this.elw) > .05) { M.el = 0; M.te = 230; v.el = 0; } if (M.az != null || M.el != null) this.mag = M;
+    if (((cel % 360) + 360) % 360 !== 0 && Math.abs(d) < (Math.abs(v.az) > .02 ? 12 : 5)) { M.az = cel; M.ta = Math.abs(v.az) > .01 && (cel - this.az) / v.az > 0 ? ogr((cel - this.az) / v.az, 170, 430) : 190; v.az = 0; } const e0 = this.el0 || 0; if (Math.abs(el - e0) < 6 && Math.abs(this.elw - e0) > .05) { M.el = e0; M.te = 230; v.el = 0; } if (M.az != null || M.el != null) this.mag = M;
   }
   krokMagnesu(dt) { const M = this.mag; let a = 0, b = 0; if (M.az != null) { const d = M.az - this.az; a = Math.abs(d) < .06 ? d : d * (1 - Math.exp(-dt / M.ta)); if (a === d) M.az = null; } if (M.el != null) { const d = M.el - this.elw; b = Math.abs(d) < .06 ? d : d * (1 - Math.exp(-dt / M.te)); if (b === d) M.el = null; } if (a || b) this.obrot(a, b); if (M.az == null && M.el == null) { this.mag = null; this.az = ((this.az + 180) % 360 + 360) % 360 - 180; } }
   kolko(e) {
@@ -179,7 +179,7 @@ export class Kamera {
     const d = Math.hypot(...b.cel.map((x, i) => x - A.cel[i])) * 1e-3, w0 = A.w, w1 = b.w, rho = 1.25, r2 = rho * rho, r4 = r2 * r2; let S, f;
     if (d < 1e-4) { S = Math.log(w1 / w0) / rho; f = t => [t, w0 * Math.exp(rho * t * S)]; }
     else { const b0 = (w1 * w1 - w0 * w0 + r4 * d * d) / (2 * w0 * r2 * d), b1 = (w1 * w1 - w0 * w0 - r4 * d * d) / (2 * w1 * r2 * d), q0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), q1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1); S = (q1 - q0) / rho; f = t => { const s = t * S; return [w0 / (r2 * d) * (Math.cosh(q0) * Math.tanh(rho * s + q0) - Math.sinh(q0)), w0 * Math.cosh(q0) / Math.cosh(rho * s + q0)]; }; }
-    const T0 = czas || ogr(520 + 330 * Math.abs(S) + 3.2 * Math.abs(da), 620, 1900); return new Promise(ok => { this.lot = { A, b, f, t: 0, T: T0, ok }; this.hak.zadanie(); });
+    const T0 = czas || ogr(520 + 330 * Math.abs(S) + 3.2 * Math.abs(da), 620, 1900); return new Promise(ok => { this.lot = { A, b, f, t: 0, T: T0, ok, cal: !!B.cal }; this.hak.zadanie(); });
   }
   /** jeden krok ruchu; true = coś się jeszcze rusza */
   krok(dt) {
@@ -203,11 +203,14 @@ export class Kamera {
   }
   leci() { return !!this.lot; }
   wRuchu() { return !!this.lot || !!this.mag || this.lnC != null || (this.pal.size && this.ruszone) || Math.abs(this.v.az) + Math.abs(this.v.el) + Math.abs(this.v.x) + Math.abs(this.v.y) > .004; }
-  rozmiar(W, H) { const m = this.m, pierw = this.W <= 1; this.W = Math.max(1, W); this.H = Math.max(1, H); if (pierw || !isFinite(m) || m <= 0) { this.lnS = Math.log(this.calosc()); this.cel = SRODEK.slice(); } else this.lnS = Math.log(m * this.calosc()); this.licz(); }
+  rozmiar(W, H) { const m = this.m, pierw = this.W <= 1; this.W = Math.max(1, W); this.H = Math.max(1, H); if (pierw || !isFinite(m) || m <= 0) { this.lnS = Math.log(this.calosc()); this.cel = SRODEK.slice(); } else this.lnS = Math.log(m * this.calosc()); this.licz(); this.celCalosci(); }
   /** m = marginesy zajęte przez panele; stoj: obraz zostaje na miejscu (karta wysuwa się po wyborze); baz = marginesy bez karty – od nich liczy się powiększenie */
+  /** trwa lot do całej postaci, a zmieniło się wolne miejsce (karta, obrót tabletu, odsłonięta zakładka) – cel lotu też się zmienia */
+  celCalosci() { const l = this.lot; if (!l || !l.cal) return; this.lot = null; this.lec({ az: l.b.az, el: l.b.el, cel: l.b.cel, skala: this.calosc(), cal: true }, Math.max(350, (1 - l.t) * l.T)).then(l.ok); }
   margines(m, odRazu, stoj, baz) {
     const p = this.m, c0 = this.calosc(); Object.assign(this.marC, m); Object.assign(this.marB, baz || m);
     if (stoj) { this.przerwij(); const c = this.cel.slice(), x = this.cx, y = this.cy; Object.assign(this.mar, this.marC); this.przypnij(c, x, y, 0); this.kotOb = null; this.dwa = null; this.skok = true; } else if (odRazu || this.bezRuchu) Object.assign(this.mar, this.marC);
+    if (Math.abs(this.calosc() / c0 - 1) > 1e-4) this.celCalosci();
     if (p < 1.12 && !this.lot && Math.abs(this.calosc() / c0 - 1) > 1e-4) this.lnC = Math.log(this.calosc() * Math.max(1, p)); this.hak.zadanie();
   }
   zwolnij() { clearTimeout(this.tPrz); if (this.stuk) clearTimeout(this.stuk.tim); for (const f of this.nasl) f(); }

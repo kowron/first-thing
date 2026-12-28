@@ -43,14 +43,14 @@ export const Odkrywanie = {
     }
   },
   /** paczki potrzebne przy tym, co teraz widać: dokładniejsze kości, mięśnie, narządy, drobne nerwy okolicy */
-  dociagnij() {
-    const sp = this.D.spis; if (!sp || !this.gotoweWejscie()) return; const K = this.K, m = K.m, chce = [];
+  dociagnij(cel, mC) {
+    const sp = this.D.spis; if (!sp || !this.gotoweWejscie()) return; const K = this.K; if (!cel && !K.leci() && (K.pal.size || K.wRuchu())) { this.dociag = true; return; } this.dociag = false; const m = mC || K.m, c = cel || K.cel, chce = [];     // w trakcie gestu nic nie wczytujemy (rozpakowanie zatrzymałoby obraz); przy locie – od razu to, co będzie potrzebne na miejscu
     for (const [n, p] of Object.entries(sp.paczki)) {
-      if (this.gotowe.has(n) || this.wToku.has(n)) continue; if (p.tryb && p.tryb !== this.tryb) continue; const wid = !p.b || K.wKadrze(p.b), blisko = !p.b || Math.hypot(p.b[0] * (p.lustro && K.cel[0] < 0 ? -1 : 1) - K.cel[0], p.b[1] - K.cel[1], p.b[2] - K.cel[2]) < p.b[3] + 160 / Math.max(.4, m / 3);
+      if (this.gotowe.has(n) || this.wToku.has(n)) continue; if (p.tryb && p.tryb !== this.tryb) continue; const wid = cel || !p.b || K.wKadrze(p.b), blisko = !p.b || Math.hypot(p.b[0] * (p.lustro && c[0] < 0 ? -1 : 1) - c[0], p.b[1] - c[1], p.b[2] - c[2]) < p.b[3] + 160 / Math.max(.4, m / 3);
       if (p.typ === 'nerwy') { if (m > (p.od || 1.5) && wid && blisko) chce.push([n, 1]); continue; }
       const war = (p.war || []).some(w => (this.warstwy[w] && this.warstwy[w] !== 'brak') || (w === 'kosc' && ['czaszka', 'kregoslup', 'klatka'].some(x => this.warstwy[x] !== 'brak'))) || (this.wyb && this.wyb.pakMiesni && this.wyb.pakMiesni.has(n)) || (p.id || []).some(id => this.warstwy[id] && this.warstwy[id] !== 'brak'); if (war && (p.od ? (m > p.od && wid && blisko) || (this.sk && (p.id || []).some(id => this.sk.has(id))) : !p.lod || (m > 1.75 && wid && blisko))) chce.push([n, p.lod || p.od ? 2 : 0]);
     }
-    chce.sort((a, b) => a[1] - b[1]); for (const [n] of chce.slice(0, 2)) this.wczytaj(n).then(() => this.dociagnij(), () => {});
+    chce.sort((a, b) => a[1] - b[1]); for (const [n] of chce.slice(0, 2)) this.wczytaj(n).then(() => this.dociagnij(cel, mC), () => {});
   },
   gotoweWejscie() { return this.D.spis.wejscie.every(n => this.gotowe.has(n)); },
 
