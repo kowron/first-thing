@@ -69,9 +69,15 @@ def szukaj(wz, druk=True):
     return W
 
 
+# błędy bazowych brył: obie strony ciała w jednej bryle albo strony zamienione (nazwa „L” leży po prawej)
+OBIE_STRONY = {'zginacz-krotki-kciuka'}; ZAMIENIONE = {'namiot-mozdzku', 'zwieracz-srodkowy-gardla'}
 @functools.lru_cache(None)
 def _jedna(id, str_):
-    p, o = _szukany(id, str_); q = paczka(p); v0, nv = o['w']; t0, nt = o['t']; return np.array(q['poz'][v0:v0+nv], 'f4'), np.array(q['idx'].reshape(-1)[t0:t0+nt].reshape(-1, 3).astype('i8')-v0, 'i4'), np.array(q['nor'][v0:v0+nv], 'f4'), np.array(q['ao'][v0:v0+nv], 'f4')/255
+    if id in ZAMIENIONE and str_ in 'LP': p, o = _szukany(id, 'P' if str_ == 'L' else 'L')
+    else: p, o = _szukany(id, str_)
+    q = paczka(p); v0, nv = o['w']; t0, nt = o['t']; v, t, n, a = np.array(q['poz'][v0:v0+nv], 'f4'), np.array(q['idx'].reshape(-1)[t0:t0+nt].reshape(-1, 3).astype('i8')-v0, 'i4'), np.array(q['nor'][v0:v0+nv], 'f4'), np.array(q['ao'][v0:v0+nv], 'f4')/255
+    if id in OBIE_STRONY and str_ in 'LP': t = t[((v[:, 0]+.65)*(1 if str_ == 'L' else -1))[t].min(1) > 0]; uz = np.unique(t); m = np.zeros(len(v), 'i4'); m[uz] = np.arange(len(uz)); v, t, n, a = v[uz], m[t], n[uz], a[uz]
+    return v, t, n, a
 
 
 def grupa(g, str_='L', paczki=None):

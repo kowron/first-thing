@@ -182,7 +182,8 @@ def zbior(ok):
 
 
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 's', 'miesnie', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb')
-def opis(q): d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
+def skr_rej(q): return None if q.get('nazwa') else (rejestr().get(q['id']) or {}).get('skr')                       # krótki napis na scenę podany w rejestrze
+def opis(q): d = {k: q[k] for k in POLA if q.get(k) not in (None, [], '')}; d.setdefault('skr', skr_rej(q) or skrot(q.get('nazwa') or q['pl'])); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; return d
 
 
 def zapisz(nazwa, meta, dane=b''):
@@ -232,7 +233,7 @@ def nerwy():
     bry = json.loads((PACZKI/'bryly.json').read_text()) if (PACZKI/'bryly.json').exists() else {}; pacz.update(bry.get('paczki', {}))
     st = []
     for i, q in enumerate(S):
-        d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl'])
+        d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skr_rej(q) or skrot(q.get('nazwa') or q['pl'])
         if q.get('p'): d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'), **({'widok': q['widok']} if q.get('widok') else {}))
         d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
     czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
@@ -251,7 +252,7 @@ def nerwy():
         if gl < 8:
             for c in q.get('czesci') or dz.get(i, []): W |= czesci(c, gl+1)
         return W
-    gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c)) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
+    gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=q.get('skr') or skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c)) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
     # okolice: kamera z pliku okolicy albo z okolice.json, lista struktur i kolejność podpisów z dane/sceny_*.json
     ok = czyt('okolice.json'); skora = {}
     for f in sorted(GOTOWE.glob('*.json')):
@@ -261,6 +262,8 @@ def nerwy():
     for k, sc in SC.items():
         if k not in ok: continue
         idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)]}
+    for k, q in ok.items():                                                # okolica, w której prawie nic nie ma poziomu 1–2 (np. jądra wzgórza), pokazuje poziom 3 od razu
+        if 'poziom' not in q and k != 'o-cala-postac' and sum(S[i]['poziom'] <= 2 for i in q.get('st', [])) < 4 and q.get('st'): q['poziom'] = 3
     ok = {**{k: ok[k] for k in SC if k in ok}, **ok}; import cialo as Z; uz = {m for q in S for m in q.get('miesnie') or []}; nb = {i: o['n'] for (i, s_), (p_, o) in Z.spis().items() if i in uz}
     wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok']} for k, v in skora.items()}, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
@@ -277,7 +280,10 @@ def _obiekty(paczki, warunek=lambda o: True):
             o = next((x for x in L if not x.get('lustro')), L[0]); v0, nv = o['w']; t0, nt = o['t']; e = dict(id=i, n=o['n'], la=o.get('la'), g=o['g'], mat=o['mat'], gleb=o.get('gleb', 0), str=o['str'], l=None, paczka=p)
             m = next((x for x in L if x.get('lustro')), None)
             if m: e['l'] = float(np.median(q['poz'][v0:v0+nv, 0]+q['poz'][m['w'][0]:m['w'][0]+nv, 0]))
-            e.update(v=np.array(q['poz'][v0:v0+nv], 'f4'), nn=np.array(q['nor'][v0:v0+nv], 'f4'), t=np.array(q['idx'].reshape(-1)[t0:t0+nt].reshape(-1, 3).astype('i8')-v0, 'u4'), A=np.stack([q['ao'][v0:v0+nv], q['go'][v0:v0+nv], q['kr'][v0:v0+nv]], 1), wl=np.array(q['wl'][v0:v0+nv]) if q['wl'] is not None and o['g'] in ('miesien', 'sciegno') else None); W.append(e)
+            e.update(v=np.array(q['poz'][v0:v0+nv], 'f4'), nn=np.array(q['nor'][v0:v0+nv], 'f4'), t=np.array(q['idx'].reshape(-1)[t0:t0+nt].reshape(-1, 3).astype('i8')-v0, 'u4'), A=np.stack([q['ao'][v0:v0+nv], q['go'][v0:v0+nv], q['kr'][v0:v0+nv]], 1), wl=np.array(q['wl'][v0:v0+nv]) if q['wl'] is not None and o['g'] in ('miesien', 'sciegno') else None)
+            if i in Z.ZAMIENIONE and m: e['v'][:, 0] = e['l']-e['v'][:, 0]; e['nn'][:, 0] *= -1; e['t'] = e['t'][:, ::-1].copy()
+            if i in Z.OBIE_STRONY: tt = e['t'][(e['v'][:, 0][e['t']] > -.65).all(1)]; uz = np.unique(tt); mm = np.zeros(len(e['v']), 'u4'); mm[uz] = np.arange(len(uz)); e.update(v=e['v'][uz], nn=e['nn'][uz], t=mm[tt].astype('u4'), A=e['A'][uz], wl=None if e['wl'] is None else e['wl'][uz], l=-1.3 if abs(float(e['v'][uz][:, 0].mean())) < 90 else 0.)
+            W.append(e)
     return W
 
 
@@ -325,7 +331,12 @@ def wlasne():
             v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
             s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); A = np.stack([ao*255, np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1')
             lp = b['strona'] == 'L+P'; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+zbior(ok_ if (ok_ := RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica']); g += '' if b.get('zr', 'wlasne') == 'wlasne' else '-'+b['zr']
-            e = dict(id=i, n=b['n'], la=po[i].get('la'), g={'rdzen': 'rdzen', 'mozg': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None); gr.setdefault((g, b.get('zr', 'wlasne'), pz == 1), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
+            e = dict(id=i, n=b['n'], la=po[i].get('la'), g={'rdzen': 'rdzen', 'mozg': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None, ok=(RJ.get(i, {}).get('okolica') if (RJ.get(i, {}).get('okolica') or '').startswith('o-') else d['okolica'])); gr.setdefault((g, b.get('zr', 'wlasne'), pz == 1), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
+    # duża paczka (np. całe kresomózgowie) dzieli się na okolice: najcięższe dostają własny plik, reszta zostaje razem
+    for k in [k for k in gr if not k[2] and sum(len(e['t']) for e in gr[k]) > 60000]:
+        g, zr, _ = k; wg = {}
+        for e in gr.pop(k): wg.setdefault(e['ok'], []).append(e)
+        for ok, L in wg.items(): gr.setdefault((g+'-'+ok.removeprefix('o-') if sum(len(e['t']) for e in L) > 15000 else g, zr, False), []).extend(L)
     for n in [n for n in P if n.startswith('bryly-')]: del P[n]; (PACZKI/f'{n}.js').unlink(missing_ok=True)
     for (g, zr, wej), L in gr.items():
         lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, wlasne=1, **({'wejscie': 1} if wej else {'od': 1.5}), **({'lustro': 1} if lus else {})))

@@ -15,7 +15,7 @@ import { Napisy } from './napisy.js';
 import { Glebia } from './glebia.js';
 
 // czaszka i kręgosłup to osobne warstwy: wystarczy je ustawić na „duch”, żeby było widać mózgowie i rdzeń
-const CZASZKA = /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|nosowa|podniebienna|jarzmowa)|malzowina-dolna|lemiesz|szczeka|zuchwa|zeby-)/, KREGOSLUP = /^(kreg-|krazki-|kosc-krzyzowa)/, KLATKA = /^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)/;
+const CZASZKA = /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|nosowa|podniebienna|jarzmowa)|malzowina-dolna|lemiesz|szczeka|zuchwa|zeby-|malzowina-uszna|chrzastki-nosa)/, KREGOSLUP = /^(kreg-|krazki-|kosc-krzyzowa)/, KLATKA = /^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)/;
 export const WARSTWY = { kosc: ['kosc', 'chrzastka'], miesien: ['miesien', 'sciegno'], narzad: ['narzad', 'zenskie'], naczynie: ['zyla', 'naczynie'], mozg: ['mozg', 'rdzen'], oko: ['oko'], skora: ['skora'] };
 const WARSTWA = Object.fromEntries(Object.entries(WARSTWY).flatMap(([w, g]) => g.map(x => [x, w])));
 const MAKS_NERWOW = 6000, MAKS_BRYL = 1400;

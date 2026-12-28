@@ -82,6 +82,9 @@ def sprawdz(plik, wszystko, miesnie=False):
         if not q.get('s'): U.append(f'{k}: brak strony Bochenka (s_=)')
         for m in q.get('miesnie') or []:
             if m not in nazwy_bryl: B.append(f'{k}: nie ma mięśnia „{m}” wśród brył (python3 narzedzia/punkt.py szukaj …)')
+        for m in q.get('miesnie') or []:
+            g_ = next((o['g'] for (i, _), (_p, o) in spis(True).items() if i == m), None)
+            if g_ in ('kosc', 'chrzastka', 'skora', 'zyla', 'naczynie'): B.append(f'{k}: „{m}” to nie mięsień ({g_})')
         for m in q.get('miesnie') or []:                                  # mięsień musi leżeć przy nerwie albo przy którejś z jego gałęzi (łapie np. pomyłkę ręka–stopa)
             if m in nazwy_bryl and (P_ := galezie(q['id'], q.get('cz'), wszystko)) is not None and (o_ := float(wierz(m).query(P_)[0].min())) > 25: (B if o_ > 70 else U).append(f'{k}: mięsień „{m}” leży {o_:.0f} mm od nerwu i jego gałęzi – czy to na pewno ten?')
         for m in q.get('skora') or []:
