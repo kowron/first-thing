@@ -39,9 +39,9 @@ html, body { margin: 0; height: 100%; }
 .przejscie { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; border-radius: 24px; font-weight: 600; color: #fff !important; background: linear-gradient(180deg, #7F60B9 0%, #684AA2 42%, #573D92 100%) !important; box-shadow: inset 0 1.5px .5px -.5px rgba(255,255,255,.42), 0 9px 13px -9px rgba(58,34,108,.72); }
 .przejscie.jasne { color: var(--sliwka) !important; background: linear-gradient(180deg, #fff, #F7F3FC) !important; box-shadow: inset 0 0 0 1.4px rgba(106,75,163,.30), inset 0 -7px 10px -10px rgba(106,75,163,.45), 0 7px 11px -9px rgba(58,34,108,.5); } .przejscie.jasne svg { color: var(--ametyst); }
 
-.karta .opis { margin-top: 10px; font-size: 15.5px; line-height: 1.36; color: #3A2A5A; }
+.karta .uwaga { margin-top: 6px; font-size: 14.5px; line-height: 1.35; color: var(--wrzos); } .karta .opis { margin-top: 10px; font-size: 15.5px; line-height: 1.36; color: #3A2A5A; }
 /* gdy wysuwa się karta, rysunek robi jej miejsce */
-.plansza svg { transform-origin: 0 52%; transition: transform .5s var(--ruch-osi); } .plansza.z-karta svg { transform: scale(.915); }
+.plansza svg { transform-origin: 0 52%; transition: transform .5s var(--ruch-osi); } .plansza.z-karta svg { transform: scale(var(--sk, .915)); }
 
 .opis-pietra { position: absolute; left: 64%; right: 3%; top: 61.5%; } .opis-pietra h2 { font: 330 28px/1.08 var(--tytuly); letter-spacing: -.008em; } .opis-pietra .gdzie { font: 500 16.5px/1.3 var(--tytuly); color: var(--wrzos); min-height: 1.3em; } .opis-pietra p:not([class]) { margin-top: 6px; font-size: 16.5px; line-height: 1.36; color: #3A2A5A; max-width: 420px; text-wrap: pretty; } .opis-pietra b { font-weight: 650; color: var(--sliwka); } .opis-pietra .zrodlo { margin-top: 8px; font-size: 13.5px; color: var(--wrzos); }
 .ster-pietra { position: absolute; right: 20px; bottom: 16px; display: flex; gap: 10px; } .ster-pietra button:disabled { opacity: .4; }

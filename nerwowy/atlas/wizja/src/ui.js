@@ -20,3 +20,6 @@ export const guzik = (ikona, napis, na, a = {}) => h('button', { class: 'guzik s
 
 /** telefon: przewija wstęgę schematu tak, żeby wybrany koniec był nad kartą */
 export function doWybranego(pl, svg) { if (pl.scrollWidth < pl.clientWidth + 8 && innerWidth >= 700) return; const wol = innerWidth >= 700 ? 352 : 18; requestAnimationFrame(() => { const E = [...svg.querySelectorAll('.cel.wyb[data-cel], .cel-n[data-cel]:not(.cichy)')]; if (!E.length || E.length > 7) return; const r = E.map(e => e.getBoundingClientRect()).sort((a, b) => b.right - a.right)[0], p = pl.getBoundingClientRect(); pl.scrollTo({ left: pl.scrollLeft + r.right - p.right + wol, top: pl.scrollTop + r.top - p.top - innerHeight * (innerWidth >= 700 ? .42 : .27), behavior: 'smooth' }); }); }
+
+/** tablet: gdy wysuwa się karta, rysunek zmniejsza się dokładnie tyle, żeby końce nerwów zostały obok niej */
+export function miejsceNaKarte(pl) { pl.style.setProperty('--sk', Math.min(.915, (innerWidth - 346) / (innerWidth * .866)).toFixed(4)); }

@@ -43,9 +43,9 @@ export function matNerwu({ zloto, porcelana, motyw, wspolne, stan, wst, przeswit
     uniforms: { ...wspolne, zloto: { value: zloto }, porc: { value: porcelana }, stan: { value: stan }, wst: { value: new Vector2(...wst) }, duch: { value: new Color(m.duch).convertLinearToSRGB() }, noc: { value: motyw === 'noc' ? 1 : 0 } },
     vertexShader: `attribute vec4 nn, tt, dd; uniform sampler2D stan; uniform vec2 wst; uniform float pxMm, minPx, grub, wzrost; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx;
       void main(){ vS = texture2D(stan, (vec2(mod(dd.z, wst.x), floor(dd.z / wst.x)) + .5) / wst); vec4 p = modelViewMatrix * vec4(position, 1.); float px = -p.z * pxMm; vec3 n = normalize(normalMatrix * nn.xyz);
-        float r = dd.x * grub * mix(1., .72, vS.z) * mix(1., 1.16, vS.y); r = max(r, minPx * px * mix(1., .6, vS.z) * (dd.x > 1.4 ? 1.25 : dd.x > .8 ? 1. : .72)) * vS.x * smoothstep(wzrost, wzrost - 90., dd.y);
-        ${glebia ? 'r = max(r, px * 1.1);' : ''}
-        p.xyz += n * r; vN = n; vV = -p.xyz; vT = normalMatrix * tt.xyz; vS0 = dd.y; vK = dd.w; vR = r / px; vPx = px; gl_Position = projectionMatrix * p; if (vS.x < .01 || dd.y > wzrost) gl_Position = vec4(2., 2., 2., 1.); }`,
+        float r = dd.x * grub * mix(1., .72, vS.z) * mix(1., 1.16, vS.y); r = max(r, minPx * px * mix(1., .6, vS.z) * (dd.x > 1.4 ? 1.25 : dd.x > .8 ? 1. : .72)) * vS.x * smoothstep(wzrost, wzrost - 90., dd.y); float ros = step(dd.y, wzrost);
+        ${glebia ? 'r = max(r, px * 1.1) * ros;' : ''}
+        p.xyz += n * r; vN = n; vV = -p.xyz; vT = normalMatrix * tt.xyz; vS0 = dd.y; vK = dd.w; vR = r / px; vPx = px; gl_Position = projectionMatrix * p; if (vS.x < .01) gl_Position = vec4(2., 2., 2., 1.); }`,
     fragmentShader: glebia ? `void main(){ gl_FragColor = vec4(1.); }` : `uniform sampler2D zloto, porc; uniform vec3 duch; uniform float noc, impuls; varying vec3 vN, vV, vT; varying vec4 vS; varying float vS0, vK, vR, vPx; ${MC}
       void main(){ vec3 n = normalize(vN), v = normalize(vV), t = normalize(vT), b = cross(t, n);
         float blisko = smoothstep(3.2, 9., vR), k = vK * 6.28318;                                   // pęczki włókien: dopiero z bliska

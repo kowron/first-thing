@@ -16,7 +16,7 @@ export class Podpisy {
   uloz() {
     const S = this.S, W = S.w - this.prawy, L = this.L = [[], []], tel = S.w < 700, mar = tel ? 10 : 26, g0 = this.gora || 84; if (!this.lista.length) return; if (tel) { this.ulozTel(); return; }
     for (const l of this.lista) { const e = this.E.get(l.id); if (!e) continue; const p = e.a = S.rzut(...l.p); if (p[0] < 4 || p[0] > W - 4 || p[1] < 4 || p[1] > S.h - 4) continue; const osx = l.s ? 0 : S.rzut(0, l.p[1], l.p[2])[0]; L[(l.s || 0) < 0 || !l.s && p[0] < osx - 4 ? 0 : 1].push(e); }
-    const lim = tel ? 5 : 7; if (L[1].length > lim && !this.lista[0].s) { L[1].sort((a, b) => a.a[0] - b.a[0]); L[0].push(...L[1].splice(0, L[1].length - lim)); }
+    const lim = tel ? 5 : Math.max(7, Math.min(12, Math.floor((S.h - 130) / 62))); if (L[1].length > lim && !this.lista[0].s) { L[1].sort((a, b) => a.a[0] - b.a[0]); L[0].push(...L[1].splice(0, L[1].length - lim)); }
     for (const k of [0, 1]) { const A = L[k].sort((a, b) => a.a[1] - b.a[1]), n = A.length, odst = tel ? 5 : 9; if (!n) continue; const mx = this.kol ? this.kol(k, W, A) : k ? W - mar : mar; let T;
       const rozstaw = () => { T = A.map(e => Math.max(g0, Math.min(S.h - 30, e.a[1]))); for (let it = 0; it < 30; it++) { for (let i = 1; i < n; i++) { const m = (A[i].wys + A[i - 1].wys) / 2 + odst, d = T[i] - T[i - 1]; if (d < m) { const q = (m - d) / 2; T[i - 1] -= q; T[i] += q; } } const nad = g0 - T[0]; if (nad > 0) T[0] += nad; const pod = T[n - 1] - (S.h - 26); if (pod > 0) T[n - 1] -= pod; } };
       const koniec = e => this.kol ? (k ? mx - 24 : mx + 24) : k ? mx - e.szer - 24 : mx + e.szer + 24; rozstaw();

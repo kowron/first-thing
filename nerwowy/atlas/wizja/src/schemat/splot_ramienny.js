@@ -16,7 +16,7 @@ export const NERWY = {
   pach: { pl: 'n. pachowy', la: 'n. axillaris', seg: ['C5', 'C6'], m: ['m. naramienny', 'm. obły mniejszy'], sk: ['nad m. naramiennym'], str: 45 },
   prom: { pl: 'n. promieniowy', la: 'n. radialis', seg: ['C5', 'C6', 'C7', 'C8', 'Th1'], m: ['mięśnie tylne ramienia i przedramienia', 'm. ramienno-promieniowy', 'mm. prostowniki promieniowe nadgarstka', 'm. odwracacz', 'm. odwodziciel długi kciuka'], sk: ['tył ramienia i przedramienia', 'boczna część grzbietu ręki'], str: 76 },
   po: { pl: 'n. pośrodkowy', la: 'n. medianus', seg: ['C5', 'C6', 'C7', 'C8', 'Th1'], m: ['mięśnie przednie przedramienia (bez łokciowych)', 'mięśnie kłębu kciuka (bez przywodziciela)', 'mm. glistowate I i II'], sk: ['boczna część dłoni'], str: 51 },
-  lok: { pl: 'n. łokciowy', la: 'n. ulnaris', seg: ['C7', 'C8', 'Th1'], m: ['m. zginacz łokciowy nadgarstka', 'przyśrodkowa część zginacza głębokiego palców', 'mięśnie kłębu palca V', 'mm. międzykostne', 'm. przywodziciel kciuka', 'mm. glistowate III i IV'], sk: ['przyśrodkowa część ręki'], str: 62 },
+  lok: { pl: 'n. łokciowy', la: 'n. ulnaris', seg: ['C8', 'Th1'], uw: 'Na ryc. 19 dochodzi do niego także włókno C₇ z pęczka bocznego.', m: ['m. zginacz łokciowy nadgarstka', 'przyśrodkowa część zginacza głębokiego palców', 'mięśnie kłębu palca V', 'mm. międzykostne', 'm. przywodziciel kciuka', 'mm. glistowate III i IV'], sk: ['przyśrodkowa część ręki'], str: 62 },
   skp: { pl: 'n. skórny przyśrodkowy przedramienia', la: 'n. cutaneus antebrachii medialis', seg: ['C8', 'Th1'], m: [], sk: ['przyśrodkowa strona przedramienia'], str: 61 },
   skr: { pl: 'n. skórny przyśrodkowy ramienia', la: 'n. cutaneus brachii medialis', seg: ['C8', 'Th1'], m: [], sk: ['przyśrodkowa strona ramienia'], str: 60 },
 };
@@ -80,7 +80,7 @@ export function przekroj(r, x, y, tony, R) {
   U.forEach((u, i) => el('circle', { cx: u[0] * sk * 1.02, cy: u[1] * sk * 1.02, r: pr, class: 'pk-' + tony[i] }, g)); return g;
 }
 export function rysuj(host) {
-  const svg = el('svg', { viewBox: '0 0 1280 800', class: 'schemat splot', preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'Schemat splotu ramiennego lewego od przodu' }, host); definicje(svg);
+  const svg = el('svg', { viewBox: '0 -13 1280 800', class: 'schemat splot', preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'Schemat splotu ramiennego lewego od przodu' }, host); definicje(svg);
   const S = new Nici(svg, { szer: 5.4, przerwa: .3, odcinki: odcinki(), nici: nici() }), O = S.o.odcinki;
   const tlo = el('g', { class: 'tlo-schematu' }, svg), Y = [200, 292, 402, 518, 604];
   // rdzeń kręgowy: ametystowy słup, segmenty podpisane na nim
