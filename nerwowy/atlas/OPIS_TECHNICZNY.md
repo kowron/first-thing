@@ -18,7 +18,7 @@ Po mniejszych zmianach wystarczy część:
 | jedna okolica | `python3 dane/nerwy/<okolica>.py`, potem `zbuduj.py nerwy` i `zbuduj.py strona` |
 | rejestry, sceny, własne bryły | `zbuduj.py nerwy` i `zbuduj.py strona` |
 | wygląd, kod silnika, panel | `zbuduj.py strona` (3 s) |
-| podział brył ciała na paczki | `zbuduj.py bryly` (ok. minuty) |
+| podział brył ciała na paczki | `zbuduj.py bryly` (4 s), potem `nerwy` i `strona` |
 | podgląd bez ruszania repozytorium | `zbuduj.py proba KATALOG` |
 
 Ustawienia próbnej strony z adresu: `?motyw=noc`, `?wejscie=0` (bez animacji otwarcia), `?tryb=zmysly`, `?panel=0` (sam obraz, bez przycisków), `?urz=tablet`.
@@ -32,7 +32,7 @@ Ustawienia próbnej strony z adresu: `?motyw=noc`, `?wejscie=0` (bez animacji ot
 | stan każdej struktury w małym obrazku na karcie graficznej – przygaszenie jednej bryły nie wymaga przebudowy sceny | odkrywanie przy zbliżaniu, okolice, droga od korzeni, pola skóry |
 | | napisy z osobnymi limitami, dane i narzędzia dla autorów |
 
-Silnik nie używa żadnej biblioteki. To ok. 75 KB po spakowaniu razem z krojem światła (kulami materiałowymi) i panelem. Stare atlasy są nietknięte.
+Silnik nie używa żadnej biblioteki. Po spakowaniu to ok. 73 KB, razem z kulami materiałowymi (upieczonym światłem) i panelem. Stare atlasy są nietknięte.
 
 ## 3. Katalogi
 
@@ -126,7 +126,7 @@ Kroje pisma (Atkinson Hyperlegible Next, Ysabeau) wnosi strona; próbna strona m
 | `tloCiala({miesien:'duch', obojczyk:'brak'})` | warstwy albo pojedyncze bryły: `pelny`, `duch`, `brak` |
 | `przekroj({os:'z', poz:1030, strona:1, nerwy:'cale'})` | przekrój; `null` – wyłącza |
 | `okno(true)` | szkło wokół wybranego nerwu |
-| `motyw('noc')`, `ustTryb('zmysly')` | |
+| `motyw('noc')`, `ustTryb('zmysly')` | dzień albo noc; tryb atlasu |
 | `margines({prawy:336})` | ile miejsca zajmują nakładki – środek obrazu się przesuwa |
 | `stan()`, `ustaw(stan)` | zapis i odtworzenie widoku |
 | `osNerwu(id, 'L')`, `naEkran([x,y,z])` | osie w mm i położenie na ekranie – dla schematu, który wyrasta z postaci |
@@ -135,7 +135,7 @@ Kroje pisma (Atkinson Hyperlegible Next, Ysabeau) wnosi strona; próbna strona m
 | `diag()` | liczby do pomiarów |
 | `zwolnij()` | zamknięcie atlasu i zwolnienie pamięci |
 
-**Schemat ↔ postać.** Element schematu ma `data-cel="identyfikator-z-rejestru"`. Dotknięcie: `atlas.wybierz(el.dataset.cel)`. W drugą stronę: zdarzenie `na.wybor` podaje strukturę z polem `id`.
+**Schemat ↔ postać.** Element schematu ma `data-cel="identyfikator-z-rejestru"`. Dotknięcie: `atlas.wybierz(el.dataset.cel)`. W drugą stronę: zdarzenie `na.wybor` podaje strukturę z polem `id`. Gdy struktury nie ma na modelu, `wybierz` zwraca `false`.
 
 **Zmysły.** Tryb jest gotowy, ale pusty. Struktura z polem `tryb='zmysly'` (w pliku okolicy) pokazuje się tylko w nim. Ciało zostaje to samo, więc kamera nie skacze.
 
@@ -194,7 +194,7 @@ Na płynny ruch jest 16 ms na klatkę.
 
 Cel z wizji to 500 tys., górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–220 zamiast 10): każde jest małe, a dzięki podziałowi rysuje się tylko to, co w kadrze.
 
-Wejście waży 405 KB po spakowaniu. Cała próbna strona to 24 pliki, 3,4 MB.
+Wejście waży 406 KB po spakowaniu. Cała próbna strona to 24 pliki, 3,4 MB.
 
 Pomiar powtórzysz przez `atlas.diag()`: `trojkatyKlatki`, `wywolan`, `ms` (praca procesora na klatkę), `dpr`.
 

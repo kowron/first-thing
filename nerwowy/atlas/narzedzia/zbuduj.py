@@ -2,7 +2,7 @@
 """Składa dane atlasu w paczki, które czyta przeglądarka.
 
   python3 narzedzia/zbuduj.py nerwy          # dane/nerwy/gotowe/*.json → paczki nerwów i spis (parę sekund)
-  python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (raz, ok. minuty; tylko po zmianie podziału brył)
+  python3 narzedzia/zbuduj.py bryly [nazwa]  # bryły ciała → paczki (parę sekund; tylko po zmianie podziału brył)
   python3 narzedzia/zbuduj.py strona         # silnik + paczki + próbna strona w katalogu roboczym proba/
   python3 narzedzia/zbuduj.py wszystko       # okolice (*.py) → nerwy → strona
   python3 narzedzia/zbuduj.py proba KATALOG  # to samo co nerwy + strona, ale w całości we własnym katalogu: niczego w repozytorium nie zmienia (dla autorów okolic pracujących równolegle)
@@ -344,7 +344,8 @@ def wlasne():
 
 
 def bryly(ktore=None):
-    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() and ktore else dict(paczki={}); P = J['paczki']
+    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() else dict(paczki={}); P = J['paczki']
+    if not ktore: [P.pop(k) for k in list(P) if not k.startswith('bryly-')]                                        # własne bryły okolic zostają
     def rob(n, L, meta):
         if ktore and n not in ktore: return
         P[n] = koduj(n, L() if callable(L) else L, meta)
