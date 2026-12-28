@@ -1,0 +1,28 @@
+/* Atlas układu nerwowego i zmysłów – zmienne wyglądu. Jedyne miejsce, w którym są wpisane barwy.
+   Zasada nadrzędna:  złoto = włókna (nerwy, drogi)   ametyst = komórki (mózgowie, jądra, zwoje)   porcelana i szkło = reszta ciała (tło)
+   Barwy czynności (jak na rycinach Bochenka: czucie niebieskie, ruch czerwony, współczulne zielone) pojawiają się tylko tam, gdzie mowa o czynności. */
+@font-face { font-family: Ysabeau; src: url(../kroje/Ysabeau-latin.woff2) format('woff2'); font-weight: 200 700; font-display: swap; }
+@font-face { font-family: Ysabeau; src: url(../kroje/Ysabeau-latin-ext.woff2) format('woff2'); font-weight: 200 700; font-display: swap; unicode-range: U+0100-024F, U+2C60-2C7F; }
+@font-face { font-family: Ysabeau; font-style: italic; src: url(../kroje/Ysabeau-pochyly.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../kroje/Atkinson-latin.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../kroje/Atkinson-latin-ext.woff2) format('woff2'); font-weight: 400 700; font-display: swap; unicode-range: U+0100-024F, U+2C60-2C7F; }
+:root {
+  /* z działu „Układ nerwowy” (robocza/final/src/styl.css) */
+  --mgla: #F6F3FA; --lawenda: #E5DEF0; --lawenda-cien: #C6B8E0; --ametyst: #6A4BA3; --ametyst-ciemny: #4B3182; --sliwka: #2A1A47; --wrzos: #57467A; --nitka: #CBBCE6;
+  --tytuly: Ysabeau, 'Gill Sans', 'Trebuchet MS', sans-serif; --tekst: Atkinson, 'Segoe UI', system-ui, sans-serif;
+  --mleko: linear-gradient(177deg, #FEFDFF 0%, #FAF8FE 48%, #F5F1FB 100%);
+  --ruch-osi: cubic-bezier(.3,.9,.3,1);
+  /* złoto: włókna. Pięć odcieni = pięć korzeni splotu (jasny – najwyższy segment, ciemny – najniższy) */
+  --z1: #F9DB8D; --z2: #F1BE4C; --z3: #E09B2F; --z4: #C67A2C; --z5: #A65C2E;
+  --z1b: #C4932F; --z2b: #AB781C; --z3b: #955F14; --z4b: #7C4812; --z5b: #633214;
+  --zloto: #E9A92B; --zloto-b: #9A640F;
+  /* czynność */
+  --ruch: #C42B55; --ruch-j: #D9486F; --ruch-b: #8A1839; --ruch-tlo: #FBE9EE;
+  --czucie: #2C6BC9; --czucie-j: #4384DC; --czucie-b: #194690; --czucie-tlo: #E8F0FB;
+  --wspol: #1F9470; --wspol-j: #2FAA85; --wspol-b: #0E5F47; --wspol-tlo: #E3F5EF;
+  --przyw: #D96A0B; --przyw-j: #F08C2E; --przyw-b: #9A4C08; --przyw-tlo: #FDEFE1;
+  --plyn: #7CC7DC;
+  /* tło sceny i schematu */
+  --scena: radial-gradient(62% 58% at 50% 40%, #F4EFFA 0%, #E8E0F4 52%, #D2C5E8 100%);
+  --kartka: radial-gradient(90% 90% at 46% 34%, #FFFFFF 0%, #FAF7FE 46%, #EFE8F8 100%);
+}

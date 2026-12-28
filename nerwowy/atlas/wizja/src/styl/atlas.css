@@ -1,0 +1,49 @@
+/* Atlas nerwowy – rama ekranu, szkło i mleko, karta struktury, napisy na postaci.
+   Zasada: scena jest pusta. Na spoczynku na ekranie leżą najwyżej 4 rzeczy do dotknięcia (powrót, tryb, szukaj/spis, głębokość); reszta wyrasta z tego, co wybrane. */
+*, *::before, *::after { box-sizing: border-box; } [hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; }
+.atlas { position: fixed; inset: 0; overflow: hidden; color: var(--sliwka); font: 400 16.5px/1.38 var(--tekst); -webkit-tap-highlight-color: transparent; background: var(--scena); user-select: none; -webkit-user-select: none; }
+:where(.atlas) button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; touch-action: manipulation; text-align: inherit; }
+.atlas h1, .atlas h2, .atlas h3, .atlas p, .atlas ul, .atlas ol { margin: 0; padding: 0; } .atlas ul, .atlas ol { list-style: none; }
+.atlas svg.ik { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.atlas :focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; border-radius: 12px; }
+.warstwa { position: absolute; inset: 0; } .kartka { background: var(--kartka); }
+
+/* szkło: przyciski na scenie. Mleko: wszystko, co się czyta. */
+.szklo { position: relative; border-radius: var(--r, 24px); background: linear-gradient(112deg, rgba(255,255,255,.80), rgba(255,255,255,.60) 40%, rgba(255,255,255,.72)); box-shadow: 0 1px 1px rgba(58,34,108,.10), 0 10px 16px -10px rgba(74,46,136,.30), 0 24px 34px -26px rgba(58,34,108,.46); }
+.szklo::before, .mleko::before { content: ''; position: absolute; inset: 0; pointer-events: none; border: solid transparent; border-width: 0; border-image-source: url(../grafika/krawedz.webp); border-image-slice: 96; border-image-width: var(--r, 24px); border-radius: inherit; }
+.mleko { position: relative; border-radius: var(--r, 26px); background: var(--mleko); box-shadow: 0 1px 1px rgba(58,34,108,.09), 0 12px 18px -12px rgba(74,46,136,.30), 0 34px 44px -30px rgba(58,34,108,.50); }
+.mleko::before { border-image-source: url(../grafika/rant.webp); }
+
+/* góra ekranu: tytuł z lewej, najwyżej dwie rzeczy z prawej */
+.gora { position: absolute; z-index: 5; left: max(20px, env(safe-area-inset-left)); right: max(20px, env(safe-area-inset-right)); top: max(16px, env(safe-area-inset-top)); display: flex; align-items: flex-start; gap: 14px; pointer-events: none; }
+.gora > * { pointer-events: auto; }
+.guzik { --r: 24px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-width: 48px; height: 48px; padding: 0 20px 0 16px; font-weight: 600; font-size: 16px; white-space: nowrap; }
+.guzik.sam { padding: 0; width: 48px; } .guzik svg { color: var(--ametyst); } .guzik:active { transform: translateY(1px); }
+.guzik[aria-pressed=true] { color: #fff; background: linear-gradient(180deg, #7F60B9 0%, #684AA2 42%, #573D92 100%); } .guzik[aria-pressed=true] svg { color: #fff; }
+.tytul-ekranu { flex: 1; min-width: 0; padding: 1px 0 0 2px; pointer-events: none; }
+.tytul-ekranu h1 { font: 330 31px/1.06 var(--tytuly); letter-spacing: -.008em; } .tytul-ekranu p { font: italic 500 17px/1.2 var(--tytuly); color: var(--wrzos); }
+
+/* karta struktury: treść warstwami – najpierw 4–5 wierszy, reszta po dotknięciu */
+.karta { --r: 28px; position: absolute; z-index: 6; right: max(18px, env(safe-area-inset-right)); top: 84px; width: 316px; max-height: calc(100% - 104px); padding: 20px 20px 16px; display: flex; flex-direction: column; opacity: 0; transform: translateX(26px); pointer-events: none; transition: opacity .28s, transform .42s var(--ruch-osi); }
+.karta.jest { opacity: 1; transform: none; pointer-events: auto; }
+.karta .zamknij { position: absolute; right: 8px; top: 8px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--wrzos); border-radius: 22px; }
+.karta h2 { font: 330 29px/1.06 var(--tytuly); letter-spacing: -.008em; padding-right: 34px; text-wrap: balance; } .karta .la { font: italic 500 17.5px/1.25 var(--tytuly); color: var(--wrzos); margin-top: 3px; }
+.karta .tresc { overflow: auto; margin: 0 -8px; padding: 0 8px; overscroll-behavior: contain; scrollbar-width: none; }
+.segmenty { display: flex; gap: 5px; margin: 13px 0 3px; } .segmenty b { display: grid; place-items: center; min-width: 34px; height: 25px; padding: 0 7px; border-radius: 13px; font: 650 13px/1 var(--tekst); color: #4A2E0B; box-shadow: inset 0 0 0 1px rgba(120,70,10,.28), inset 0 1.5px 1px -.5px rgba(255,255,255,.8); }
+.segmenty .s-z1 { background: var(--z1); } .segmenty .s-z2 { background: var(--z2); } .segmenty .s-z3 { background: var(--z3); } .segmenty .s-z4 { background: var(--z4); color: #fff; } .segmenty .s-z5 { background: var(--z5); color: #fff; }
+.co { position: relative; padding: 11px 0 10px 37px; border-top: 1.5px solid #E7DEF3; } .co:first-of-type { margin-top: 12px; }
+.co .znak { position: absolute; left: 0; top: 11px; width: 26px; height: 26px; } .co h3 { font: 600 16px/26px var(--tekst); } .co li, .co p { font-size: 15.5px; line-height: 1.34; color: #3A2A5A; } .co li { padding: 2px 0; }
+.karta .zrodlo { margin-top: 2px; font-size: 13.5px; color: var(--wrzos); }
+.karta .przejscia { display: grid; gap: 8px; padding-top: 12px; }
+.przejscie { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; border-radius: 24px; font-weight: 600; color: #fff !important; background: linear-gradient(180deg, #7F60B9 0%, #684AA2 42%, #573D92 100%) !important; box-shadow: inset 0 1.5px .5px -.5px rgba(255,255,255,.42), 0 9px 13px -9px rgba(58,34,108,.72); }
+.przejscie.jasne { color: var(--sliwka) !important; background: linear-gradient(180deg, #fff, #F7F3FC) !important; box-shadow: inset 0 0 0 1.4px rgba(106,75,163,.30), inset 0 -7px 10px -10px rgba(106,75,163,.45), 0 7px 11px -9px rgba(58,34,108,.5); } .przejscie.jasne svg { color: var(--ametyst); }
+
+.karta .opis { margin-top: 10px; font-size: 15.5px; line-height: 1.36; color: #3A2A5A; }
+/* gdy wysuwa się karta, rysunek robi jej miejsce */
+.plansza svg { transform-origin: 0 52%; transition: transform .5s var(--ruch-osi); } .plansza.z-karta svg { transform: scale(.915); }
+
+@media (max-width: 699px) {
+  .gora { left: 12px; right: 12px; top: 10px; gap: 10px; } .tytul-ekranu h1 { font-size: 25px; } .tytul-ekranu p { font-size: 15px; }
+  .karta { left: 8px; right: 8px; top: auto; bottom: 8px; width: auto; max-height: 52%; transform: translateY(40px); padding: 18px 18px 14px; }
+}
