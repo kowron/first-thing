@@ -20,6 +20,7 @@ export function napisy(o) {
     kand.sort((p, q) => p.oc - q.oc); const zaj = o.zajete().slice(), ma = new Set(), lim = LIMIT[o.urz()] + (za.size ? 1 : 0); let pr = 0;
     for (const k of kand) {
       if (ma.size >= lim || pr > 40) break; if (ma.has(k.q.i)) continue; pr++; if (!widac(k.q, k.D, k.mm / SKALA[k.q.p], k.duch)) continue; const e = el(k.q); if (!e.w) { e.n.style.maxWidth = tel ? '128px' : '190px'; e.w = e.t.offsetWidth; e.h = e.t.offsetHeight; }
+      if (k.q.i !== wyb && zaj.some(r => k.x + 7 > r.x && k.x - 7 < r.x + r.w && k.y + 7 > r.y && k.y - 7 < r.y + r.h)) continue;                 // kropka nie staje na cudzym napisie
       let ok = null; for (const s of e.jest ? [e.s, 0, 1, 2, 3] : [0, 1, 2, 3]) { const x0 = s === 0 ? k.x + 10 : s === 1 ? k.x - 10 - e.w : k.x - e.w / 2, y0 = s < 2 ? k.y - e.h / 2 : s === 2 ? k.y - 10 - e.h : k.y + 10; if (x0 < 8 || x0 + e.w > W - 8 || y0 < 60 || y0 + e.h > H - 10) continue; if (zaj.some(r => x0 < r.x + r.w + 6 && x0 + e.w > r.x - 6 && y0 < r.y + r.h + 4 && y0 + e.h > r.y - 4)) continue; ok = { s, x: x0, y: y0 }; break; }
       if (!ok) continue; e.s = ok.s; zaj.push({ x: Math.min(ok.x, k.x - 6), y: Math.min(ok.y, k.y - 6), w: Math.max(ok.x + e.w, k.x + 6) - Math.min(ok.x, k.x - 6), h: Math.max(ok.y + e.h, k.y + 6) - Math.min(ok.y, k.y - 6) }); ma.add(k.q.i);
     }

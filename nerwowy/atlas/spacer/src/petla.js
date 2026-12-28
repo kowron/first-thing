@@ -57,7 +57,7 @@ export function petla(o) {
   /** łagodny obrót orbity tak, żeby patrzeć z kierunku (az, el); palec go przerywa */
   function obroc(az, el) { const z = S.orbita; if (z) z.ku = { az: z.az + atan2(sin(az - z.az), cos(az - z.az)), el }; }
   function okraz(dt) { const z = S.orbita; if (z.ku) { if (we.dx || we.dy) z.ku = null; else { const k = 1 - exp(-dt * 5); z.az = lerp(z.az, z.ku.az, k); z.el = lerp(z.el, z.ku.el, k); if (abs(z.az - z.ku.az) + abs(z.el - z.ku.el) < .004) z.ku = null; } } z.az -= we.dx * KAT; z.el = cl(z.el + we.dy * KAT, -1.35, 1.35); we.dx = we.dy = 0; if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
-    kam.up.copy(U); kam.position.set(sin(z.az) * cos(z.el), sin(z.el), cos(z.az) * cos(z.el)).multiplyScalar(z.r * (kam.aspect < 1 ? 1.25 : 1)).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
+    kam.up.copy(U); kam.position.set(sin(z.az) * cos(z.el), sin(z.el), cos(z.az) * cos(z.el)).multiplyScalar(z.r * (kam.aspect < 1 ? cl(.78 / kam.aspect, 1.2, 1.75) : 1)).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
 
   // — kamera: kierunek zmienia wyłącznie palec albo mysz; miejsce liczy silnik/kamera.js (kulka na sprężynie, która nie wchodzi w ściany)
   const kH = V(), kP = V(), kO = V(), kD = V(), kL = V(), kB = new THREE.Vector2();

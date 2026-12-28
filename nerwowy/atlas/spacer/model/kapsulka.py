@@ -64,9 +64,14 @@ def przytnij(v, t, f):
             T += [[a, x, y]] if d.sum() == 1 else [[x, b, c], [x, c, y]]
     u, inv = np.unique(np.array(T), return_inverse=True); return np.array(V)[u], inv.reshape(-1, 3)
 OKN = [jama.STO, M['Round_Window'][0].mean(0)]
+def pole_slimaka(K, zew):
+    """gładki podział: dodatnie – ślimak, ujemne – przedsionek i kanały"""
+    i = np.argwhere(zew < .4); w = np.zeros(K.n, np.float32); w[tuple(i.T)] = slimakowe(i * K.h + K.lo); _, naj = nd.distance_transform_edt(zew >= .4, return_indices=True); return (nd.gaussian_filter(w[tuple(naj)], .225 / K.h) - .5) * .55
+def nazwij_zew(v): return np.where(np.linalg.norm(v - OKN[1], axis=1) < 1.05, OKS, nazwij(v))
 # — całość zamknięta: przedsionek z kanałami i osobno ślimak
 K = Kratka((-14.6, -1.6, -13.0), (2.2, 14.2, 5.0), .11); fv, ft = pola(K, .1); L = np.minimum(fv, ft); zew = sciana(K, L); f = smax(smax(zew, -L, .05), -okienka(K), .12); l, n = nd.label(f < 0); g = np.bincount(l.ravel()); g[0] = 0; f = np.where((l == g.argmax()) | (f >= 0), f, .1)
-v, t = K.siatka(f); v, t = upr(v, t, 34000); t = bez_wnetrza(v, t, L, K, OKN); lab = nazwij(v); lab = np.where(np.linalg.norm(v - OKN[1], axis=1) < 1.05, OKS, lab); sl = slimakowe(v[t].mean(1)); log('całość', len(t), 'ślimak', sl.sum()); dodaj('kapsulka', v, t[~sl], lab, 'kosc-blednika'); dodaj('slimak-zamkniety', v, t[sl], lab, 'kosc-blednika')
+v, t = K.siatka(f); v, t = upr(v, t, 34000); t = bez_wnetrza(v, t, L, K, OKN); q = K.probka(pole_slimaka(K, zew), v)
+for n, zn in (('kapsulka', -1), ('slimak-zamkniety', 1)): a, b = przytnij(v, t, q * zn); dodaj(n, a, b, nazwij_zew(a), 'kosc-blednika')
 # — ślimak otwarty
 K = Kratka((-6.2, -1.6, -13.0), (2.2, 9.6, -1.6), .075); fv, ft = pola(K, .07); prz = smax(np.abs(fv - ft) * .5 - .07, np.maximum(fv, ft) - .24, .05); L = np.maximum(np.minimum(fv, ft), -prz); zew = sciana(K, np.minimum(fv, ft))
 qx, qy, qz = K.X - BAS[0], K.Y - BAS[1], K.Z - BAS[2]; H = qx * OSL[0] + qy * OSL[1] + qz * OSL[2]; RR = np.sqrt(np.maximum(qx ** 2 + qy ** 2 + qz ** 2 - H ** 2, 0)); PRZOD = qx * CIE[0] + qy * CIE[1] + qz * CIE[2]
@@ -81,14 +86,14 @@ for a in np.linspace(-np.pi, np.pi, 73)[:-1]:
 W = np.array(W); dW, iW = cKDTree(W[:, :3]).query(p, 14); w = np.exp(-(dW / .9) ** 2) + 1e-9; r0, r1 = ((W[iW, k] * w).sum(1) / w.sum(1) for k in (3, 4)); ul = np.full(K.n, 2., np.float32); ul[tuple(i.T)] = np.clip((r - r0) / np.maximum(r1 - r0, .2), -.5, 1.5); log('przegroda najgrubsza', prz.min().round(3), 'zwoje', len(W), 'szerokość', (W[:, 4] - W[:, 3]).round(1)[::9])
 d_, naj = nd.distance_transform_edt(ul > 1.9, return_indices=True); bl = nd.gaussian_filter(ul[tuple(naj)], 2.2); KOST = .56 - .012 * np.clip(H, 0, 4)                 # część kostna zwęża się ku szczytowi
 R0 = np.interp(H, [-1.4, 0, .9, 1.8, 2.6, 3.2], [2.6, 1.95, 1.45, .95, .55, .3])                          # wrzecionko: to, co leży w osi
-i = np.argwhere(zew < .4); w = np.zeros(K.n, np.float32); w[tuple(i.T)] = slimakowe(i * K.h + K.lo); poza = zew >= .4; _, naj = nd.distance_transform_edt(poza, return_indices=True); SL = nd.gaussian_filter(w[tuple(naj)], 3.); SL = (SL - .5) * .55                    # dodatnie: ślimak, ujemne: przedsionek i kanały
+SL = pole_slimaka(K, zew)
 zdj = smin(smin(PRZOD - .12, H + 2.7, .1), SL - .12, .08); zdj = nd.gaussian_filter(zdj, 1.)                 # co zdejmujemy: połowa ślimaka od strony patrzącego
 wr = RR - R0; sk = smax(zew, -L, .04); lam = smax(prz, (bl - KOST) * .9, .05)
-kosc = np.minimum(smax(sk, zdj, .05), np.minimum(smax(smax(sk, wr, .06), -(H + 1.4), .1), lam)); kosc = np.maximum(kosc, -np.where(zdj < 0, np.maximum(prz - .02, -(bl - KOST) * .9), 1.)); kosc = np.minimum(kosc, smax(smax(np.abs(H + 1.75) - .3, RR - 2.7, .2), -np.minimum(fv, ft), .04)); kosc = smax(kosc, -okienka(K), .1); l, n = nd.label(kosc < 0); g = np.bincount(l.ravel()); g[0] = 0; kosc = np.where((l == g.argmax()) | (kosc >= 0), kosc, .1)
-v, t = upr(*K.siatka(kosc), 26000, 12); t = t[K.probka(SL, v[t].mean(1)) > -.2]; h, r = os_(v); pr = lambda f: K.probka(f, v); lb = nazwij(v); lab = np.where(pr(wr) < .03, WRZ, lb); bv, bt = pr(fv), pr(ft); wn = np.minimum(bv, bt) < .13; lab = np.where(wn & (pr(wr) > .03), np.where(bv < bt, SP, SB), lab); lab = np.where((pr(prz) < .07) & (pr(bl) < 1.0) & (pr(wr) > -.1), BLA, lab); lab = np.where(wn & (np.linalg.norm(v - SZC, axis=1) < .8), SZP, lab)
+kosc = np.minimum(smax(sk, zdj, .05), np.minimum(smax(smax(sk, wr, .06), -(H + 1.4), .1), lam)); kosc = np.maximum(kosc, -np.where(zdj < 0, np.maximum(prz - .02, -(bl - KOST) * .9), 1.)); kosc = np.minimum(kosc, smax(smax(np.abs(H + 1.8) - .34, RR - 3.3, .2), -np.minimum(fv, ft), .04)); kosc = smax(kosc, -okienka(K), .1); l, n = nd.label(kosc < 0); g = np.bincount(l.ravel()); g[0] = 0; kosc = np.where((l == g.argmax()) | (kosc >= 0), kosc, .1)
+v, t = upr(*K.siatka(kosc), 26000, 12); v, t = przytnij(v, t, K.probka(SL, v) + .1); h, r = os_(v); pr = lambda f: K.probka(f, v); lb = nazwij(v); lab = np.where(pr(wr) < .03, WRZ, lb); bv, bt = pr(fv), pr(ft); wn = np.minimum(bv, bt) < .13; lab = np.where(wn & (pr(wr) > .03), np.where(bv < bt, SP, SB), lab); lab = np.where((pr(prz) < .07) & (pr(bl) < 1.0) & (pr(wr) > -.1), BLA, lab); lab = np.where(wn & (np.linalg.norm(v - SZC, axis=1) < .8), SZP, lab)
 dodaj('slimak-otwarty', v, t, lab, 'kosc-blednika')
 blon = np.maximum(np.maximum(prz, -(bl - KOST + .05) * .9), np.maximum(zdj, np.maximum(zew + .1, np.minimum(fv, ft) - .12))); v, t = upr(*K.siatka(blon), 6000, 12); dodaj('blaszka-blonna', v, t, np.full(len(v), BLO), 'blona-slimaka')
-n8 = next(c for c in CZ if c['n'] == 'n-VIII'); h, r = os_(n8['v']); n8['v'], n8['t'] = przytnij(n8['v'], n8['t'], np.minimum(np.maximum(-(h + 1.0), r - 4.8), np.maximum(-(h + 1.75), r - 4.2))); n8['lab'] = np.full(len(n8['v']), n8['lab'][0])          # nerw kończy się w podstawie ślimaka; dalej biegnie w kości
+n8 = next(c for c in CZ if c['n'] == 'n-VIII'); h, r = os_(n8['v']); n8['v'], n8['t'] = przytnij(n8['v'], n8['t'], -(h + 1.6)); n8['lab'] = np.full(len(n8['v']), n8['lab'][0])          # nerw kończy się w podstawie ślimaka; dalej biegnie w kości
 D['punkty']['CIE'] = CIE.round(3).tolist(); D['czesci'] = [{k: x for k, x in c.items() if k not in ('v', 't', 'lab')} | dict(nv=len(c['v']), nt=len(c['t'])) for c in CZ]
 json.dump(D, open(ROB + '/model.json', 'w'), ensure_ascii=False); np.savez_compressed(ROB + '/model.npz', **{f'{k}{i}': c[n] for i, c in enumerate(CZ) for k, n in (('v', 'v'), ('t', 't'), ('l', 'lab'))}); log('razem', sum(len(c['t']) for c in CZ), 'etykiet', len(E))
 if '--podglad' in sys.argv:
