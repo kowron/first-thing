@@ -3,6 +3,7 @@
 import { Raycaster, Vector2, Vector3 } from 'three';
 import { Scena, kule } from './scena.js'; import { gesty } from './gesty.js'; import { oko, naDnie, A0, DA } from './oko.js'; import { czesci, nk } from './czesci.js'; import { naczynia } from './naczynia.js'; import { oczodol, rozpakuj } from './oczodol.js'; import { WIDOKI, DZIALY, RUCH, WARSTWY } from './widoki.js'; import { dno } from './dno.js'; import { NapisyCzesci } from './napisy.js'; import KARTY from '../dane/oko-karty.json'; import BUDOWA from '../dane/struktury.json';
 const K = KARTY.karty, NS = 'http://www.w3.org/2000/svg', Wielka = t => t[0].toUpperCase() + t.slice(1), NIC = [];
+let MODEL = null;          // rozpakowany model oczodołu zostaje na następne otwarcie
 // złożona gałka: trzy błony ściany, widoczne na krawędzi okna [struktura, klasa, napis, łacina, promień, kąt]
 const BLONY = [['blona-wloknista-galki-ocznej', 'w', 'błona włóknista', 'tunica fibrosa', 11.62, 1.33], ['blona-naczyniowa-galki-ocznej', 'n', 'błona naczyniowa', 'tunica vasculosa', 11.0, 1.40], ['siatkowka', 's', 'błona wewnętrzna', 'tunica interna', 10.56, 1.47]];
 /** opis karty (jak w całym atlasie); null – tej struktury nie ma w oku */
@@ -47,7 +48,7 @@ export async function otworz(el, o) {
     }); if (D) { D.M.visible = wDnie(); if (wDnie()) D.zaznacz(id); } O.Gw.visible = !wDnie(); for (const c of O.Cn) c.visible = !wDnie() && !O.pion; S.odrysuj();
   }
   // ——— oczodół: model wczytuje się przy pierwszym wejściu; zaznaczony mięsień pociąga gałkę, a jego nerw świeci ———
-  let OC = null, ocP = null; const wOcz = () => WD().dzial === 'oczodol', wczytajOczodol = () => (ocP ||= o.dane('oczodol').then(rozpakuj).then(d => { OC = oczodol(S, O, d, { noc: st.noc }); }).catch(e => { ocP = null; throw e; }));
+  let OC = null, ocP = null; const wOcz = () => WD().dzial === 'oczodol', wczytajOczodol = () => (ocP ||= (MODEL ||= o.dane('oczodol').then(rozpakuj).catch(e => { MODEL = null; throw e; })).then(d => { OC = oczodol(S, O, d, { noc: st.noc }); }).catch(e => { ocP = null; throw e; }));
   const para = id => new Set([...((K[id] || {}).unerw || []), ...Object.keys(RUCH).filter(m => (K[m].unerw || []).includes(id))]), grupaO = id => { const W = new Set(), w = i => { if (W.has(i)) return; W.add(i); for (const x of (BUD(i).mo || BUD(i).m || [])) w(x); }; w(id); return W; };
   function stanOczodolu() {
     const id = st.wyb, V = WD(), M = id ? grupaO(id) : new Set(), cale = !id || (!BUD(id).w.length && !BUD(id).mo), P = id ? para(id) : new Set(), zNerwem = ['miesnie', 'zgory', 'nerwy'].includes(st.wid); OC.G.visible = O.Gw.visible = true; for (const c of O.Cn) c.visible = false; if (D) D.M.visible = false;
@@ -134,7 +135,7 @@ export async function otworz(el, o) {
   const ustaw0 = () => { S.anim.delete(st.aL); st.lot = false; ramkaDna(); Object.assign(S.k, katy()); st.obr = false; if (st.bliz) { const b = st.bliz; O.uloz(pion()); Object.assign(S.k, zblizenie(b)); } rozloz(st.k); if (st.wyb) kadr(st.wyb); }, ob = new ResizeObserver(() => { if (pl.offsetWidth) ustaw0(); }); ob.observe(pl);
   el.dataset.wid = 'warstwy'; pasek(); for (const e of [suwak, karta, pas, dz]) for (const z of ['pointerdown', 'wheel', 'touchstart']) e.addEventListener(z, x => x.stopPropagation(), { passive: true }); el.append(suwak, pas, dz, karta); ustaw0(); if (o.widok && o.widok !== 'warstwy') widok(o.widok, { wyb: !!o.struktura }); if (o.struktura) wybierz(o.struktura, { skad: o.widok ? 'widok' : 'szukanie' }); S.rysuj();
   return {
-    S, O, st, cz, BUDOWA, WIDOKI, widok, wybierz, get dzial() { return WD().dzial || 'galka'; }, get OC() { return OC; }, rozloz, podPalcem, el, odswiez: () => S.odrysuj(), get wybrana() { return st.wyb; },
+    S, O, st, cz, BUDOWA, WIDOKI, widok, wybierz, get dzial() { return WD().dzial || 'galka'; }, get OC() { return OC; }, rozloz, podPalcem, punkty, el, odswiez: () => S.odrysuj(), get wybrana() { return st.wyb; },
     /** jeden krok wstecz: poprzednia część, potem zamknięcie karty; false – nie ma już czego cofać */
     cofnij() { if (!st.wyb) return false; wybierz(st.hist.pop() || null, { cofa: true }); return true; },
     async motyw(m) { st.noc = m === 'noc'; if (D) D.noc(st.noc); const n = await kule(m), T = new Map(Object.keys(n).map(x => [S.mc[x], n[x]])); O.G.traverse(s => { const u = s.material && s.material.uniforms; if (!u) return; if (u.mcap && T.has(u.mcap.value)) u.mcap.value = T.get(u.mcap.value); if (u.noc) u.noc.value = m === 'noc' ? 1 : 0; }); for (const t of Object.values(S.mc)) t.dispose(); S.mc = n; S.odrysuj(); },

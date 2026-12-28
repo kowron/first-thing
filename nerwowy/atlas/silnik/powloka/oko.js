@@ -25,7 +25,7 @@ export class Oko {
   przyciski(id) { const P = this.P, s = P.schematy.dla(id), g = (i, t, f) => h('button', { type: 'button', class: 'an-przejscie', onclick: f }, ik(i), t); return [s && g('schemat', 'Rozłóż na schemat', () => P.schematy.otworz(s.id, id)), P.jestNaPostaci(id) && g('postac', 'Pokaż na postaci', () => this.naPostaci(id))].filter(Boolean); }
   /** z oka do nerwów na postaci i strzałką z powrotem */
   naPostaci(id) { const P = this.P, w = { id, widok: this.ekran.st.wid }; this.zamknij(); P.ustTryb('uklad'); P.pokazNaPostaci(id).then(() => { this.wroc = w; }); }
-  powrot() { const w = this.wroc, A = this.P.A; this.wroc = null; if (!w || !A.wyb || A.wyb.klucz !== w.id) return false; this.otworz(w.id, w.widok); return true; }
+  powrot() { const w = this.wroc, A = this.P.A; this.wroc = null; if (!w || !A.wyb || A.wyb.klucz !== w.id) return false; A.wybierz(null, { cicho: true }); this.P.hist.length = 0; this.P.poWyborze(); this.otworz(w.id, w.widok); return true; }
   /** góra ekranu jak na postaci w trybie Zmysły: powrót, tryb, kamee, schematy oka, szukanie */
   rysGore() {
     if (!this.el) return; const P = this.P, tel = P.tel, ok = this.ekran && this.ekran.dzial === 'oczodol' ? SPIS.ok[1][0] : SPIS.id, sch = P.schematy.okolicy(ok), gs = sch.length ? guzik('schemat', sch.length > 1 ? 'Schematy' : 'Schemat', () => (sch.length > 1 ? P.schematy.spisEkran(ok) : P.schematy.otworz(sch[0].id, null)), { class: 'an-gl' }) : null, karta = this.ekran && this.ekran.wybrana;
