@@ -27,6 +27,7 @@ node zeszyt.mjs p-dwa-neurony              # następne 5
 ## 2. Zasady wspólne
 
 - Jedyne źródło anatomii: Bochenek. Zeszyt podaje polecenie, które wypisuje tekst stron, i obraz strony z ryciną. Rycinę **porównujesz okiem** (układ, kolejność, sąsiedztwo), nie odrysowujesz.
+- **Nie czytaj całych rozdziałów** – szkic już z nich powstał. Oglądasz rycinę, a wątpliwe miejsce sprawdzasz samymi zdaniami: `$CZYT obw 105 113 | tr '.' '\n' | grep -i 'udowo-gol'`.
 - Szkic pochodzi z rejestru. Sprawdzasz: kolejność odchodzenia, strony, dokąd co dochodzi. Różnicę między rejestrem a książką zapisujesz w podsumowaniu; rejestrów nie zmieniasz.
 - Nazwy biorą się same z rejestru. Własny napis dajesz tylko wtedy, gdy nazwa jest za długa.
 - **Muszą być:** struktury podpisane od razu (lista „podpisy” sceny – w szkicu są zawsze) i te z wiersza „muszą być” w zeszycie. Resztę dodajesz, jeśli ma na schemacie naturalne miejsce.
@@ -167,7 +168,7 @@ export default narzad({                               // s/s-galka-przekroj.js; 
 | brakuje struktur, które muszą tu być | dopisz wiersz albo pole; bez własnego miejsca → `grupy`; z ważnego powodu → `bez` |
 | napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`), daj nazwie `2`; w połączeniach przestaw węzły |
 | napis nie mieści się w oknie | za dużo wierszy albo węzłów w rzędzie: połącz drobne w jedną nazwę zbiorczą |
-| litery mniejsze niż 10 px | to samo: schemat jest za duży na telefon |
+| litery mniejsze niż … px | to samo: schemat jest za duży na telefon |
 | napis inny niż nazwa w rejestrze | sprawdź, czy identyfikator jest właściwy |
 
 Kontrola nie wie, czy rysunek jest **prawdziwy** – to sprawdzasz Ty, z tekstem Bochenka. Obejrzyj każdy arkusz.

@@ -16,7 +16,9 @@ export function czytajSplot(o) {
   const jeden = []; for (const q of N) { const p = jeden.find(x => x.id === q.id); q.drogi = [[q.korzenie, q.przez]]; if (p) { p.drogi.push(q.drogi[0]); p.korzenie = [...p.korzenie, ...q.korzenie]; } else jeden.push(q); } N.splice(0, N.length, ...jeden);
   return { K, pnie, N, idy: [...new Set([...K.map(idKorzenia), ...Object.keys(pnie), ...N.flatMap(q => [q.id, ...q.drogi.flatMap(d => d[1]).filter(x => x !== 'pien')])])] };
 }
-export const splot = o => schemat({ rodzina: 'splot', umie: ['przetnij'], ...o, idy: czytajSplot(o).idy, rysuj(R) { rysujSplot(R, o); }, waski(R, pole) { rysujSplot(R, o, pole); } });
+/** korzeń nie ma osobnego wpisu w rejestrze, więc jego kartę układa schemat */
+const kartyKorzeni = o => Object.fromEntries(czytajSplot(o).K.map(k => [idKorzenia(k), { tytul: 'Korzeń ' + k, segmenty: [k] }]).filter(([id]) => id.includes('.')));
+export const splot = o => schemat({ rodzina: 'splot', umie: ['przetnij'], ...o, karty: { ...kartyKorzeni(o), ...o.karty }, idy: czytajSplot(o).idy, rysuj(R) { rysujSplot(R, o); }, waski(R, pole) { rysujSplot(R, o, pole); } });
 export const waskiSplot = o => ({ idy: czytajSplot(o).idy, waski(R, pole) { rysujSplot(R, o, pole); } });
 
 function rysujSplot(R, o, pole = null) {

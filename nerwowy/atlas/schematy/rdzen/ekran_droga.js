@@ -52,7 +52,7 @@ function rysujStos(R, spec, T) {
   };
   // neuron poza stosem: komórka w rogu przednim i nić do mięśnia albo (doRdzenia: true) nić od skóry przez zwój do rdzenia
   const neuron = q => {
-    const p = T.pietro(q.pietro), [x, y] = T.punkt(q.pietro, q.z || p.plytka.miejsca['rog-przedni'], q.strona ?? 1), { x: x1 = 566, y: y1, ton = 'ruch3' } = q, d = `M${x} ${y}C${x + 26} ${y + 16} ${x + 52} ${y1} ${x1 - 74} ${y1}L${x1 - 14} ${y1}`;
+    const p = T.pietro(q.pietro), [x, y] = T.punkt(q.pietro, q.z || p.plytka.miejsca?.['rog-przedni'] || [60, 32], q.strona ?? 1), { x: x1 = 566, y: y1, ton = 'ruch3' } = q, d = `M${x} ${y}C${x + 26} ${y + 16} ${x + 52} ${y1} ${x1 - 74} ${y1}L${x1 - 14} ${y1}`;
     const moje = q.grupa ? S.o.nici.filter(n => n.grupa === q.grupa).map(n => n.id) : [], g = cel(q.cel, moje), e = el('g', { class: `nic ton-${ton}` }, g); el('path', { class: 'nb', d, 'stroke-width': 5.6 }, e); const s = el('path', { class: 'ns', d, 'stroke-width': 4 }, e); el('path', { class: 'nj', d, 'stroke-width': 1.3 }, e);
     const k = q.komorka && !q.doRdzenia ? cel(q.komorka, moje) : g; if (!q.doRdzenia) Z.zwoj(k, x, y, 6.5, q.barwa || 'ruch', { sp: .8 }); if (q.zwoj) Z.zwoj(q.komorka && q.doRdzenia ? cel(q.komorka, moje) : g, ...q.zwoj, 9, q.barwa || 'czucie'); const zn = R.znak(q.znak || 'miesien', x1, y1, { r: g, skala: .82 }); N[q.pietro] = { sciezka: s, znak: zn, czuciowy: !!q.doRdzenia };
   };

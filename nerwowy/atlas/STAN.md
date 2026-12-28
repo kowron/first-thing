@@ -110,3 +110,9 @@
   - Każda struktura ma jeden pełny wpis (2966), odsyłaczy jest 1158, sceny wspólne mają jeden opis u gospodarza. Po każdej zmianie w `dane/rejestr_*` albo `dane/sceny_*`: `python3 narzedzia/kontrola_rejestrow.py` (0 błędów), a `--popraw` przelicza listy scen, odsyłacze i pliki .md.
   - **Powierzchnie pokazuje 3D, schematy są proste.** W plikach scen są teraz cztery listy: `okolice3d` (60), `widoki` (114 – ujęcia okolic z własnym zestawem podpisów, pole `okolica`), `schematy` (340) i `wycofane` (23 tabele, z powodem). Okolica wymienia swoje widoki w polu `widoki`; robi je autor okolicy.
   - Kolejka: 337 schematów do narysowania w 20 paczkach (jedna rodzina, do 20 schematów), fale 170 / 128 / 42 razem z trzema gotowymi.
+- 28.12, 17:35 – SCHEMATY: gotowe. Schemat to teraz krótki plik danych (`schematy/s/<id>.js`, zwykle 20–25 wierszy), a rysunek, napisy, dotyk i układ na tablet, pion i telefon robi wspólny kod. Instrukcja dla wykonawców: `BRIEF_SCHEMAT.md`, rodziny i wzory: `schematy/RODZINY.md`.
+  - Gotowych jest 13 schematów: trzy wzorcowe i po jednym lub dwóch w każdej rodzinie. Wszystkie przechodzą kontrolę i próbę w prawdziwym atlasie.
+  - `node zeszyt.mjs p-…` (w `schematy/`) pokazuje stan paczki, zakłada szkice z rejestru i podaje źródła; `node kontrola.mjs p-… --zrzuty` sprawdza to, co gotowe. Z rejestru da się złożyć szkic każdego z pozostałych 318 schematów kolejki.
+  - Po otwarciu cały schemat mieści się w oknie na każdym ekranie, a karta nie zasłania nazw. Pilnuje tego kontrola.
+  - **Prośba do autora powłoki:** schematy wspólne z trybem Zmysły mają w spisie pole `tryby`; żeby pokazały się w obu trybach, trzeba je uwzględnić w filtrze (`schematy/UWAGI_DO_UMOWY.md`, na początku).
+  - Po dopisaniu gotowych schematów wspólny wynik buduje `node zbuduj.mjs wszystko` (kilka sekund); robi to osoba scalająca.
