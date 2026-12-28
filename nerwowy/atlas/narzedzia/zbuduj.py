@@ -297,7 +297,9 @@ def nerwy():
         return W
     gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=q.get('skr') or skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c), **({'inne': x} if (x := inne(q['id'])) else {}), **({'mies': m} if (m := miesnie_z_bochenka().get(q['id'])) else {})) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
     # okolice: kamera z pliku okolicy albo z okolice.json, lista struktur i kolejność podpisów z dane/sceny_*.json
-    ok = czyt('okolice.json'); skora = {}
+    ok = czyt('okolice.json'); skora = {}; laciny = {q['pl']: q['la'] for q in RJ.values() if q.get('la')}
+    for z in ok.get('o-cala-postac', {}).get('nazwy', []):                  # nazwy na całej postaci: łacina z rejestru, dla przełącznika „Nazwy łacińskie”
+        if z[0] in laciny: z += [None]*(5-len(z)) + [laciny[z[0]]]
     for f in gotowe().values():
         d = json.loads(f.read_text())
         if d.get('widok') and d['okolica'] not in ok: ok[d['okolica']] = d['widok']

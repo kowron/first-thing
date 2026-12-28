@@ -111,7 +111,7 @@ export class Kamera {
   /** stopnie na piksel [w bok, w pionie]: z daleka spokojnie, z bliska wolniej, ale zawsze tyle, żeby jednym pociągnięciem zajrzeć od góry */
   czulosc(dot) { const kr = Math.min(this.W, this.H), gr = ogr(205 / kr, .2, .5), k = ogr(57.3 / (this.skala * (dot && this.m > 1.6 ? czesc(this.cel).R : 92)), dot ? Math.min(gr, 95 / kr) : .09, gr); return [k, dot ? Math.max(k, Math.min(gr, ogr(125 / kr, .2, .32))) : k]; }
   zoomJednym(p, q, t) {
-    this.kotP = null; const z = this.z1, dy = p[1] - z.y; q.x = p[0]; q.y = p[1]; if (!z.rusz) { if (Math.abs(dy) < 7) return; z.rusz = true; z.y = p[1]; this.ruszone = true; this.hak.poczatek(); this.hak.wlasny(); this.tOst = t; return; }
+    this.kotP = null; const z = this.z1; let dy = p[1] - z.y; q.x = p[0]; q.y = p[1]; if (!z.rusz) { if (Math.abs(dy) < 7) return; z.rusz = true; z.y += Math.sign(dy) * 7; dy = p[1] - z.y; this.ruszone = true; this.hak.poczatek(); this.hak.wlasny(); }          // przy wolnych klatkach pierwszy zgłoszony ruch bywa długi – też się liczy
     const [lo, hi] = this.granice(); let c = z.ln + dy * .0078; if (c > hi) c = hi + (c - hi) * .2; if (c < lo) c = lo + (c - lo) * .2; const d = c - this.lnS; this.lnS = c; z.dl *= Math.min(1, Math.exp(-Math.abs(d) * 1.2)); this.przypnij(z.p, z.sx, z.sy, z.dl); this.gestem = true; this.tOst = t; this.hak.zadanie();
   }
   /** prędkość palca z ostatnich ok. 40 ms */

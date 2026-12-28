@@ -10,7 +10,7 @@
 Wszystko w milimetrach, lewa strona ciała (x+ = lewa, y− = przód, z = góra); prawa powstaje z odbicia.
 Punkty p to miejsca, przez które nerw przechodzi (4–12 wystarcza); między nimi idzie gładka krzywa. Funkcje niżej zwracają punkty zaczepione o model.
 """
-import json, os, re, sys, unicodedata, functools
+import io, json, os, re, sys, unicodedata, functools
 from pathlib import Path
 import numpy as np
 from scipy.spatial import cKDTree
@@ -196,6 +196,16 @@ def pod_skore(P, r, zapas=.8, rundy=5):
     return P
 
 
+def zapisz_bryly(okolica, B, krok=.01):
+    """własne siatki okolicy jako źródło w repozytorium: dane/nerwy/bryly/<okolica>.npz. B: {nazwa: (wierzchołki, trójkąty)}, krok – dokładność w mm. Zapisuje się raz, po policzeniu; plik okolicy tylko je wczytuje"""
+    f = DANE/'bryly'/f'{okolica}.npz'; f.parent.mkdir(exist_ok=True); D = {}
+    for n, (v, t) in B.items(): v = np.asarray(v, 'f8'); o = v.mean(0); q = np.rint((v-o)/krok); D[f'{n}|v'] = q.astype('i2' if np.abs(q).max() < 32000 else 'i4'); D[f'{n}|t'] = np.asarray(t, 'u2' if len(v) < 65536 else 'u4'); D[f'{n}|o'] = np.array([*o, krok])
+    b = io.BytesIO(); np.savez_compressed(b, **D); zapisz_plik(f, b.getvalue()); print(f'{f}: {len(B)} brył, {f.stat().st_size/1024:.0f} KB'); return f
+def wczytaj_bryly(okolica):
+    """{nazwa: (v, t)} z dane/nerwy/bryly/<okolica>.npz"""
+    z = np.load(DANE/'bryly'/f'{okolica}.npz'); return {k[:-2]: (z[k]*z[k[:-1]+'o'][3]+z[k[:-1]+'o'][:3], z[k[:-1]+'t'].astype('u4')) for k in z.files if k.endswith('|v')}
+
+
 class Struktura(dict): pass
 
 
@@ -314,10 +324,10 @@ class Okolica:
         """obszar unerwienia skóry, malowany po wyborze nerwu (nerw wskazuje go przez skora=[nazwa]). kreski: [(początek, koniec, promień mm), …] – „pociągnięcia pędzla” blisko skóry, lewa strona;
         obok: nazwy sąsiednich pól – granica biegnie w połowie między nimi, więc pola nie zachodzą na siebie"""
         s.pola[nazwa] = dict(k=[[round(float(v), 1) for v in (*a, *b, r)] for a, b, r in kreski], obok=list(obok), **({'s': s_} if s_ else {}), **({'opis': opis} if opis else {}))
-    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, **kw):
+    def bryla(s, pl, v, t, mat='mozg', strona='S', poziom=2, blad=0., id=None, la=None, s_=None, barwa=None, zr='wlasne', **kw):
         """struktura z własną bryłą (jądro, zwój o nieregularnym kształcie, przewód…): v – wierzchołki n×3 w mm, t – trójkąty (zwrócone na zewnątrz), mat – materiał z wyglad.js (mozg, rdzen, jadro – emalia, wlokna – złoto z prążkami, plyn, opona, oko, narzad, kosc, chrzastka, miesien, naczynie, zyla), barwa – własny odcień '#RRGGBB' (np. jądro: WIZJA, p. 2),
-        strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
-        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); s.B[i] = dict(v=np.asarray(v, 'f4'), t=np.asarray(t, 'u4'), mat=mat, strona=strona, blad=blad, n=pl)
+        strona 'L+P' – podana lewa, prawa powstaje z odbicia; blad – o ile mm wolno uprościć siatkę. zr – 'za', 'bp43' albo 'o3d', gdy siatka pochodzi z otwartego modelu (osobna paczka z licencją). Trzeba, żeby siatka była zamknięta i bez śmieci (sprawdza kontrola.py)."""
+        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); i = id or slug(pl); s.B[i] = dict(v=np.asarray(v, 'f4'), t=np.asarray(t, 'u4'), mat=mat, strona=strona, blad=blad, n=pl, zr=zr)
         q = Struktura(id=i, pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj=kw.pop('rodzaj', 'bryla'), poziom=poziom, strona=strona, bryly=[i], od=[dict(id=slug(x)) for x in kw.pop('od_', [])], krzywe=[], **({'barwa': barwa} if barwa else {}), **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: w for k, w in kw.items() if w is not None}); s.S.append(q); return q
     def gotowa(s, pl, bryly, strona='L+P', poziom=2, id=None, la=None, s_=None, **kw):
         """nazwa dla brył, które już są w modelu ciała (części mózgowia, kość, mięsień): dzięki temu można je podpisać i wybrać. bryly – identyfikatory z „punkt.py szukaj”; same bryły pokazuje ich warstwa (pole tlo okolicy)"""
@@ -329,7 +339,7 @@ class Okolica:
         """miejsce bez własnej bryły (otwór, kanał, trójkąt, przestrzeń): podpis z kropką w punkcie p, prom – wielkość kółka w mm"""
         wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='miejsce', poziom=poziom, strona=strona, p=[round(float(v), 1) for v in p], prom=prom, od=[dict(id=slug(od))] if od else [], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
     def zapisz(s, druk=True):
-        import io; do = s.kat/'gotowe' if s.kat else GOTOWE; do.mkdir(parents=True, exist_ok=True); f, g = do/f'{s.plik}.json', do/f'{s.plik}.npz'
+        do = s.kat/'gotowe' if s.kat else GOTOWE; do.mkdir(parents=True, exist_ok=True); f, g = do/f'{s.plik}.json', do/f'{s.plik}.npz'
         if s.B: b = io.BytesIO(); np.savez_compressed(b, opis=json.dumps({i: {k: w for k, w in b_.items() if k not in 'vt'} for i, b_ in s.B.items()}, ensure_ascii=False), **{f'{i}|{k}': b_[k] for i, b_ in s.B.items() for k in 'vt'}); zapisz_plik(g, b.getvalue())
         else: g.unlink(missing_ok=True)
         zapisz_plik(f, '{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok, ensure_ascii=False), json.dumps(s.pola, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))

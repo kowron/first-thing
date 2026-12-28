@@ -1,33 +1,59 @@
 # Jak zbudować okolicę atlasu
 
-Instrukcja dla autora jednej okolicy (np. „Oczodół”, „Miednica i krocze”). Prowadzi od zera do oddania. Wygląd opisuje `WIZJA.md`, silnik – `OPIS_TECHNICZNY.md`; do pracy nad okolicą ten plik wystarczy.
+Instrukcja dla autora jednej okolicy (np. „Oczodół”, „Wzgórze”). Prowadzi od zera do oddania. Masz przed sobą gotowe wzory; Twoje zadanie to zrobić swoją okolicę **tak samo**, a nie wymyślać nowy sposób. Do pracy wystarczy ten plik; wygląd opisuje `WIZJA.md`, silnik – `OPIS_TECHNICZNY.md`.
 
-Okolica to jeden plik `dane/nerwy/<okolica>.py`. Opisujesz w nim, którędy biegną nerwy: przez jakie punkty, od czego odchodzą, jak są grube. Całą resztę – gładkie rurki, rozgałęzienia, prawą stronę ciała, podpisy, wybór palcem, przygaszanie – robi silnik.
+Okolica to jeden plik `dane/nerwy/<okolica>.py`. Opisujesz w nim, którędy biegną nerwy (punkty, od czego odchodzą, grubość), jakie są bryły, jak ustawić kamerę i co ma być szkłem. Resztę – gładkie rurki, rozgałęzienia, prawą stronę ciała, podpisy, wybór palcem, przygaszanie, kartę – robi silnik.
 
-## 1. Co wolno zmieniać
+**Wzory do naśladowania** (otwórz najbliższy swojej okolicy, zanim napiszesz pierwszą linię):
 
-| Twoje | Wspólne – tylko czytaj |
+| Twoja okolica | Wzór |
 |---|---|
-| `dane/nerwy/<okolica>.py` | cudze pliki okolic, `_wspolne.py` |
-| `dane/nerwy/gotowe/<okolica>.json` i `.npz` (powstają same) | `narzedzia/`, `silnik/` (także `silnik/paczki/` – składa je koordynator) |
-| jeden wiersz w `dane/nerwy/kolejnosc.txt`, jeśli plik jest nowy | `dane/rejestr_*.json`, `dane/sceny_*.json`, `WIZJA.md` |
-| własny katalog podglądu poza repozytorium | |
+| nerwy, sploty | **`splot_ramienny.py`** – wzorcowa: kadr, tło, karty, napisy |
+| nerwy kończyny | `udo.py`, `ramie_i_przedramie.py` |
+| drobne gałęzie w szklanej głowie | `oczodol.py`, `twarz_gleboka.py` |
+| sploty na naczyniach, inna prawa strona | `jama_brzuszna.py` |
+| serie (palce, żebra, kręgi) | `reka.py`, `rdzeniowe.py` |
+| jądra, drogi i komory w szklanym mózgowiu, narząd rozsuwany suwakiem | rozdział 7 – gotowy przykład, sprawdzony w atlasie |
 
-Brakuje Ci czegoś w cudzej okolicy albo w narzędziach? Zapisz to w sprawozdaniu, nie poprawiaj sam.
+## 1. Zasada pracy: każdy u siebie
 
-Nazwa pliku = identyfikator okolicy z `dane/sceny_*.json` bez „o-”, z podkreśleniami: `o-miednica-i-krocze` → `miednica_i_krocze.py`. Większość okolic ma już plik z pierwszą wersją głównych nerwów. Uzupełniasz go i poprawiasz, nie zaczynasz od nowa.
+Równolegle pracuje wiele osób. Dlatego:
 
-## 2. Zanim zaczniesz
+- budujesz **tylko swoją okolicę**, w osobnym katalogu poza repozytorium. Resztę ciała bierze się z ostatnich wspólnych wyników. Cudzy, właśnie pisany i chwilowo błędny plik niczego Ci nie zepsuje;
+- wypychasz **wyłącznie swoje źródła**;
+- wspólne wyniki (`silnik/paczki/`, `dane/nerwy/gotowe/`) przebudowuje jedna osoba: ta, która scala partię.
+
+| Twoje – to wypychasz | Tylko czytaj |
+|---|---|
+| `dane/nerwy/<okolica>.py` | cudze pliki okolic, `_wspolne.py`, `dane/nerwy/gotowe/` |
+| `dane/nerwy/bryly/<okolica>.npz` – tylko gdy masz własne bryły z zewnątrz (rozdz. 7) | `silnik/`, `narzedzia/`, `schematy/` |
+| jeden wiersz w `dane/nerwy/kolejnosc.txt`, gdy plik jest nowy | `dane/rejestr_*.json`, `dane/sceny_*.json`, `WIZJA.md` |
+
+Brakuje Ci czegoś w cudzej okolicy albo w narzędziach? Napisz to w sprawozdaniu, nie poprawiaj sam.
+
+Nazwa pliku = identyfikator okolicy z `dane/sceny_*.json` bez „o-”, z podkreśleniami: `o-miednica-i-krocze` → `miednica_i_krocze.py`. Jeśli plik już jest, uzupełniasz go i poprawiasz, nie zaczynasz od nowa.
+
+## 2. Polecenia
+
+Wszystko z katalogu `nerwowy/atlas`. Tych czterech używasz cały czas:
 
 ```bash
-cd nerwowy/atlas
-python3 narzedzia/kontrola.py oczodol              # co jest, co jest źle i czego z rejestru jeszcze brakuje
-python3 narzedzia/arkusz.py oczodol -o /tmp/o.png  # cała okolica z czterech stron ze spisem
+python3 narzedzia/kontrola.py oczodol                       # co jest, co jest źle i czego z rejestru jeszcze brakuje
+python3 narzedzia/podglad.py oczodol -o /tmp/a.png          # szybki obraz bez przeglądarki (3 s)
+python3 narzedzia/zbuduj.py okolica oczodol                 # Twój plik + kontrola + prawdziwy atlas z Twoją okolicą (ok. 10 s)
+node narzedzia/zrzuty.mjs --okolica oczodol                 # komplet zrzutów do obejrzenia i oddania (ok. minuty – puść w tle)
 ```
 
-1. Lista struktur: `dane/rejestr_*.json` (pola `okolica`, `rodzic`, `strona`, `poziom`, `model`). Scena w `dane/sceny_*.json`: `struktury`, `podpisy`, `ryciny`, `tlo`.
-2. Przebieg każdego nerwu przeczytaj w tekście Bochenka na podanych stronach. Bochenek jest źródłem, model tylko pokazuje, gdzie co leży w tym ciele.
-3. Obejrzyj plik, który już działa i jest podobny do Twojego: `udo.py` (nerwy kończyny), `splot_ramienny.py` (splot), `jama_brzuszna.py` (sploty na naczyniach, osobna prawa strona), `reka.py` (serie palców).
+- Wyniki leżą w `S/nerw/atlas/okolice/oczodol/`; `S` to katalog roboczy sesji (zmienna `ATLAS_SCRATCH`; domyślny jest w `narzedzia/cialo.py`). Stronę `index.html?okolica=o-oczodol` można otworzyć z dysku.
+- Potrzebujesz niescalonej jeszcze okolicy sąsiada, bo Twój nerw od niej odchodzi: `zbuduj.py okolica oczodol --z twarz_gleboka`.
+- Własne nerwy na zrzutach: `zrzuty.mjs --okolica oczodol --wybierz nerw-czolowy,nerw-lzowy`.
+- Dowolny kadr: `node narzedzia/zrzuty.mjs /tmp/x.png --strona S/nerw/atlas/okolice/oczodol "a.lec('o-oczodol')" "await a.wybierz('nerw-czolowy',{str:'L'})"`; `a` to atlas, lista poleceń jest w `OPIS_TECHNICZNY.md`.
+
+**Zanim zaczniesz:**
+
+1. Weź listę struktur: `dane/rejestr_*.json` (pola `okolica`, `rodzic`, `strona`, `poziom`, `model`) i scenę okolicy w `dane/sceny_*.json` (`struktury`, `podpisy`, `ryciny`, `tlo`).
+2. Przeczytaj w tekście Bochenka przebieg każdej struktury na podanych stronach. **Bochenek jest jedynym źródłem**; model tylko pokazuje, gdzie co leży w tym ciele. Czego w Bochenku nie ma, tego nie dopisujesz.
+3. Obejrzyj wzór z tabeli wyżej: plik i jego okolicę w atlasie.
 
 ## 3. Układ współrzędnych
 
@@ -41,7 +67,8 @@ Kierunki w funkcjach mają nazwy: `przod`, `tyl`, `bok` (od środka ciała), `pr
 """Splot ramienny, jama pachowa i bark (t. V, s. 36–47)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('splot_ramienny', 'Splot ramienny, jama pachowa i bark', widok=dict(cel=(92, -88, 1326), szer=230, wys=190, az=8, el=6))
+O = Okolica('splot_ramienny', 'Splot ramienny, jama pachowa i bark', widok=dict(cel=(104, -88, 1338), szer=330, wys=330, az=10, el=4, strona=1),
+            tlo=dict(obojczyk=.42, mozg=.16, twarz=.13))
 
 q = O.nerw('nerw nadłopatkowy',                                            # polska nazwa dokładnie jak w rejestrze
            [(59, -91, 1360), (72, -84, 1351), pkt('wciecie-lopatki', gora=1), na('nadgrzebieniowy', (121, -50, 1320), 1.5), (124, -34, 1289)],
@@ -54,7 +81,7 @@ O.odnoga(q, [(116, -47, 1323), (98, -34, 1326)], od=.6, r=(.7, .4))        # dod
 if __name__ == '__main__': O.zapisz()
 ```
 
-Uruchomienie: `python3 dane/nerwy/splot_ramienny.py` (1–3 s). Skrypt wypisze liczbę struktur i uwagi, np. „brak rodzica”.
+Uruchamiasz całość poleceniem z rozdziału 2. Sam plik (`python3 dane/nerwy/splot_ramienny.py`, 1–3 s) wypisze liczbę struktur i uwagi, np. „brak rodzica”; jego wynik też trafia do Twojego katalogu, nie do repozytorium.
 
 **Punkty.** Podaj 4–12 miejsc, przez które nerw przechodzi; między nimi idzie gładka krzywa. Nie zagęszczaj – im mniej punktów, tym spokojniejsza linia. Nerw sam omija kości i chowa się pod skórę.
 
@@ -70,7 +97,8 @@ Uruchomienie: `python3 dane/nerwy/splot_ramienny.py` (1–3 s). Skrypt wypisze l
 | `s_` | strona w tomie o obwodowym układzie nerwowym, np. `'43–44'`; z innego tomu: `'t. IV, s. 59'` |
 | `cz`, `ozn` | numer i oznaczenie w serii (np. nerwy międzyżebrowe: `cz=4, ozn='IV'`) |
 | `nazwa`, `skr` | pełna nazwa elementu serii i krótki podpis na scenę |
-| `miesnie`, `skora` | co unerwia: bryły mięśni i nazwy pól skóry |
+| `miesnie`, `skora` | co unerwia: bryły mięśni i nazwy pól skóry. Mięsień zapala się po wybraniu nerwu, pole maluje się na skórze. |
+| `widok` | `[obrót, pochylenie]` – z której strony najlepiej go widać; używane przy szukaniu i odsyłaczach z karty |
 | `w_kosci` | odcinki w kanałach kostnych jako ułamki długości, np. `[(.2, .6)]` |
 | `strona` | `'L+P'` (domyślnie), `'S'` nieparzysta, `'L'` albo `'P'` tylko jedna |
 | `pewnosc`, `uw` | `'dobra'`, `'średnia'`, `'słaba'` i jedno zdanie, czego nie udało się potwierdzić. Pisz szczerze – z tego korzysta kontrola. |
@@ -120,72 +148,139 @@ python3 narzedzia/podglad.py --nerw nerw-kulszowy --wzdluz 6 -o /tmp/w.png      
 O.zwoj('zwój szyjny górny', 'pień współczulny', O.u('pień współczulny', z=1472), dl=27, r=2.6, poziom=2, s_='267')   # zgrubienie na gotowym nerwie
 O.miejsce('kanał nadgarstka', pkt('kanal-nadgarstka'), prom=8, poziom=2, od='nerw pośrodkowy')                      # otwór, kanał, trójkąt: sam podpis
 O.pole('udo-boczne', [((156,-92,812), (152,-92,620), 44)], obok=['udo-przednie', 'udo-tylne'], s_='103')              # pole skóry: „pociągnięcia pędzla” (początek, koniec, promień)
-O.bryla('jądro ogoniaste', v, t, mat='mozg', strona='L+P', poziom=2)                                                 # własna siatka: wierzchołki i trójkąty
 O.gotowa('most', ['most'], strona='S', poziom=2)                                                                     # nazwa dla bryły, która już jest w modelu ciała
 O.prawa(q, [(-25, -104, 1350), …], od=('nerw błędny', None))                                                          # inny przebieg po prawej (punkty z x ujemnym)
 O.z_modelu('nerw twarzowy', ['Facial nerve (VII).l'], zr='za', start=(11, -74, 1503), r=(1.45, 1.3))                 # oś wzięta z otwartego modelu
 ```
 
-- **Pole skóry** nerw wskazuje przez `skora=['udo-boczne']`. Sąsiednie pola same wyznaczają sobie granicę, gdy wymienisz je w `obok`.
-- **Bryła** musi być zamknięta, z trójkątami zwróconymi na zewnątrz (sprawdza to kontrola). Materiały: `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Dużą siatkę uprości `blad=.2` (mm). Własne bryły poziomu 2–4 widać tylko w Twojej okolicy, zawsze pełne, nawet gdy ich warstwa jest ze szkła.
+- **Pole skóry** nerw wskazuje przez `skora=['udo-boczne']`. Sąsiednie pola same wyznaczają sobie granicę, gdy wymienisz je w `obok`. Na razie pola są tylko na kończynach.
 - **Gotowa bryła** (`O.gotowa`) dostaje podpis i można ją wybrać; to, czy ją widać, zależy od `tlo`. Identyfikator znajdziesz przez `punkt.py szukaj`.
 - **Oś z modelu**: `bp43` (BodyParts3D 4.3), `za` (Z-Anatomy), `o3d` (Open3DModel). Spis nazw siatek: `python3 -c "import sys; sys.path.insert(0,'narzedzia'); import modele_obce as M; print(M.nazwy('za','facial'))"`. Nerw trafia wtedy do osobnego pliku z podpisem i licencją źródła. Zasady: jeden nerw = jedno źródło (zbiory różnią się położeniem o 8–12 mm); z Z-Anatomy nie bierzemy ucha ani nerki; model nie zastępuje opisu – sprawdź przebieg z tekstem i na przekrojach. Dwie pułapki w Z-Anatomy: siatki nazwane „korzenie nerwu trójdzielnego” to w rzeczywistości jego jądra, a jądra przedsionkowe leżą w złym miejscu.
 
-## 7. Podgląd
+### Karta struktury
 
-Szybki, bez przeglądarki (3 s):
+Łacina, segmenty, rodzaj włókien, pełna lista mięśni, gałęzie, rodzic i strona w Bochenku wchodzą na kartę same – z rejestru i scen. Dopisujesz tylko to, czego tam nie ma, dla głównych struktur okolicy:
+
+```python
+O.karta('nerw pachowy', skad='pęczek tylny splotu ramiennego', porusza='m. naramienny, m. obły mniejszy', czuje='skóra nad m. naramiennym',
+        droga=['przed m. podłopatkowym', 'przez otwór czworoboczny, z t. tylną okalającą ramię', 'wokół szyjki chirurgicznej kości ramiennej'],
+        uszkodzenie='prawie nie da się odwieść ramienia', strony='45–46')
+```
+
+| Pole | Co wpisać | Najwięcej znaków |
+|---|---|---|
+| `skad` | skąd się zaczyna, gdy sam rodzic nie wystarcza | 70 |
+| `porusza`, `czuje` | jedno krótkie zdanie zbiorcze; lista mięśni rozwija się pod nim | 60 |
+| `pobudza` | przy nerwach autonomicznych | 90 |
+| `droga` | 3–6 punktów orientacyjnych po kolei | 90 każdy |
+| `uszkodzenie` | co widać po uszkodzeniu – tylko jeśli Bochenek to opisuje | 90 |
+| `opis`, `uwaga` | jedno zdanie dla jąder, dróg i miejsc; rzecz, o którą łatwo się pomylić | 140 |
+| `strony` | strony opisu, gdy rejestr podaje tylko początek | 30 |
+
+Pustych pól karta nie pokazuje. Pisz krótko, małą literą, bez kropki na końcu; skróty `n.`, `m.`, `t.` są w porządku.
+
+## 7. Bryły: jądra, drogi, komory, narządy zmysłów
+
+```python
+O = Okolica('jadra_podstawne', 'Jądra podstawne', widok=dict(
+        cel=(0, -80, 1560), szer=170, wys=150, az=40, el=12,
+        glebokosc=[dict(id='kora', n='kora', tlo={'mozg': .5, 'jadro-*': .6}),          # własna nić głębokości okolicy: od góry do dołu, start – węzeł na wejściu
+                   dict(id='jadra', n='jądra', tlo={'mozg': .13}, start=True),
+                   dict(id='komory', n='komory', tlo={'mozg': .06, 'jadro-*': .22})],
+        rozsun={'jadro-ogoniaste': (34, -10, 0), 'skorupa': (52, 0, 10)},                # suwak: o ile mm odjeżdża bryła (lewa strona; prawa jedzie lustrzanie)
+        rozsunNazwy=['złożone', 'rozłożone'], rozsunStart=0),
+    tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', skora=.35))
+B = wczytaj_bryly('jadra_podstawne')                                                     # własne siatki z repozytorium
+O.bryla('jądro ogoniaste', *B['ogoniaste'], mat='jadro', barwa='#B79BE8', strona='L+P', poziom=2, s_='t. IV, s. …')
+O.bryla('komora boczna', *B['komora'], mat='plyn', strona='L+P', poziom=2)
+O.bryla('torebka wewnętrzna', *B['torebka'], mat='wlokna', strona='L+P', poziom=3)
+```
+
+- **Materiały**: `jadro` (emalia, w kolorze `barwa`), `wlokna` (złoto z delikatnym prążkiem), `plyn` (woda), `opona` (porcelana), dalej `mozg`, `rdzen`, `oko`, `narzad`, `kosc`, `chrzastka`, `miesien`, `naczynie`, `zyla`. Sąsiednie jądra mają mieć różne barwy z palety `WIZJA.md`, p. 2 (nie czerwień, nie błękit czucia i nie złoto).
+- **Krycie**: `'pelny'`, `'brak'` albo liczba 0–1 (szkło). Działa dla całej warstwy (`mozg`), jednej bryły (`'skorupa'`), struktury i grupy (`'jadro-*'`). Szklana bryła w szklanym mózgowiu jest widoczna, warstwy jedna w drugiej też (do 12 osobnych szkieł naraz; przy większej liczbie wewnętrzne znikają – resztę daj `pelny` albo `brak`).
+- Dobre wartości: mózgowie wokół jąder .10–.16; mózgowie jako temat, ale przejrzyste .45–.55; jądra w tle .2; skóra głowy .3–.4.
+- **Siatka** musi być zamknięta, bez śmieci, z trójkątami zwróconymi na zewnątrz (sprawdza kontrola). Rozsądna wielkość: jądro 1–3 tys. trójkątów, komora 4–8 tys., cała okolica do 60 tys. `blad=.2` uprości siatkę przy budowaniu.
+- **Skąd siatka**: części, które są w modelu ciała (`punkt.py szukaj wzgorze`), podpisujesz przez `O.gotowa` i nie budujesz drugi raz. Własne policz raz, osobnym skryptem, i zapisz: `zapisz_bryly('jadra_podstawne', {'ogoniaste': (v, t), …})` → `dane/nerwy/bryly/jadra_podstawne.npz` (do ok. 1,5 MB). Siatka z otwartego modelu: dodaj `zr='za'` (albo `'bp43'`, `'o3d'`) – trafi do osobnej paczki z licencją.
+- Własne bryły poziomu 2–4 widać tylko w Twojej okolicy. Po wybraniu jednej pozostałe robią się szklane, a kamera pokazuje ją z otoczeniem.
+- **Drogi** (np. korowo-rdzeniowa) to nerwy: `O.nerw(…, omin=False)` z promieniem 1–2 mm albo bryła `mat='wlokna'`, gdy droga jest szeroką blaszką. Rurek suwak nie przesuwa – w okolicy z rozsuwaniem pasma, które mają odjechać, zrób bryłami.
+- **Uwaga na przypadkowe twarze**: para okrągłych jąder widziana od przodu wygląda jak oczy. Ustaw kamerę skosem i obejrzyj obraz w małym rozmiarze.
+
+## 8. Kadr, tło i napisy
+
+Wejście w okolicę ma wyglądać jak rycina: temat duży, spokojne tło, obok niego miejsce na nazwy.
+
+| Pole `widok` | Znaczenie |
+|---|---|
+| `cel`, `szer`, `wys` | środek kadru i ile milimetrów ma się zmieścić |
+| `az`, `el` | kierunek: 0 przód, 90 lewa strona ciała, 180 tył; `el` dodatnie – z góry |
+| `strona` | gdzie stoją napisy: `1` po prawej, `-1` po lewej, bez pola – po obu |
+| `tel`, `pion` | inny kadr na telefon i na ekran pionowy, np. `tel=dict(cel=(108,-88,1338), szer=250, wys=330)` |
+| `kr` | krótki tytuł, gdy pełny ma ponad 24 znaki |
+| `poziom=3` | od razu widać też struktury poziomu 3 (ręka, stopa, małe okolice) |
+| `bok='L'` | pokazuje tylko lewą połowę głowy – gdy prawa wchodzi w obraz |
+| `glebokosc`, `rozsun`, `rozsunNazwy`, `rozsunStart` | rozdział 7 |
+
+`tlo` zmienia otoczenie tylko w tej okolicy. Warstwy: `czaszka`, `twarz`, `kregoslup`, `klatka`, `lopatka`, `obojczyk`, `kosci_reki`, `kosci_nogi`, `kosc` (reszta kości), `miesien`, `narzad`, `naczynie`, `mozg`, `oko`, `skora`; można też podać jedną bryłę. Zasady, które się sprawdziły:
+
+- kość, na której leży temat, jest pełna; kość, która go zasłania – szkłem .12–.35 albo jej nie ma;
+- w okolicach głowy: `mozg=.08–.16`, `czaszka=.12–.2`, `twarz=.12–.3`;
+- nerwy, które tylko tędy przechodzą, są w scenie w polu `przechodzace` – silnik sam robi z nich porcelanowe nici;
+- temat zajmuje 55–75% wysokości ekranu. Po stronie napisów zostaje co najmniej jedna trzecia szerokości.
+
+**Napisy** ustawia silnik: 4–5 na telefonie, 7–8 na tablecie, 10–14 na komputerze, brane z początku listy `podpisy` w scenie. Gdy ważnego podpisu nie ma, jego miejsce jest zasłonięte: zmień ujęcie albo tło. Gdy kolejność w scenie jest zła, napisz o tym w sprawozdaniu.
+
+## 9. Podgląd i przekroje
 
 ```bash
 python3 narzedzia/podglad.py oczodol --az 0,60,90,180 --bryly 'kosc,~miesien' -o /tmp/a.png
 python3 narzedzia/podglad.py oczodol --kadr 30,-135,1530,90 --az 50 --el 25 --id 'nerw-(czolowy|lzowy)' -o /tmp/b.png
+python3 narzedzia/arkusz.py oczodol -o /tmp/o.png           # cała okolica z czterech stron ze spisem
 ```
 
-`--bryly`: grupy (`kosc`, `miesien`, `narzad`, `mozg`, `oko`, `skora`) albo fragmenty nazw; `~` = półprzezroczyste. `--strony LP` pokazuje obie strony ciała.
+`--bryly`: grupy (`kosc`, `miesien`, `narzad`, `mozg`, `oko`, `skora`) albo fragmenty nazw; `~` = półprzezroczyste. `--strony LP` pokazuje obie strony ciała. `podglad.py`, `arkusz.py` i `punkt.py` czytają Twoje niescalone wyniki, jeśli podasz nazwę okolicy.
 
-Prawdziwy atlas, we własnym katalogu (5 s; nie rusza niczego wspólnego):
+## 10. Kontrola
 
-```bash
-K=/tmp/moja-okolica
-python3 narzedzia/zbuduj.py proba $K                                        # $K/index.html można otworzyć z dysku
-node narzedzia/zrzuty.mjs $K.png --strona $K --ekran tablet --kol 2 "a.lec('o-oczodol')" "await a.wybierz('nerw-czolowy',{str:'L'})"
-```
+`zbuduj.py okolica` uruchamia ją sama; osobno: `python3 narzedzia/kontrola.py oczodol` (z `--miesnie` dodatkowo wypisze, przez które mięśnie i narządy biegnie każdy nerw).
 
-Ekrany: `tablet` (1280 × 800), `pion` (800 × 1280), `telefon`, `komputer`; motyw `--motyw noc`. W cudzysłowach są polecenia silnika, w których `a` to atlas (lista w `OPIS_TECHNICZNY.md`).
-
-**Kadr okolicy** ustawiasz w `widok`: `cel` – środek, `szer` i `wys` – ile milimetrów ma się zmieścić, `az`, `el` – kierunek, `poziom=3` – gdy od razu mają być widoczne także struktury poziomu 3 (ręka, stopa). `tlo` zmienia tło tylko w tej okolicy: warstwy `kosc`, `czaszka`, `kregoslup`, `klatka`, `miesien`, `narzad`, `naczynie`, `mozg`, `oko`, `skora`; wartości `pelny`, `duch` (szkło), `brak`. Zamiast warstwy można podać jedną bryłę, np. `tlo={'zuchwa': 'duch', 'kosc-gnykowa': 'pelny'}`.
-
-Podpisy i ich kolejność pochodzą z rejestru (`podpisy` w scenie). Jeśli podpis nie pojawia się, jego miejsce jest zasłonięte: zmień ujęcie albo tło.
-
-## 8. Kontrola
-
-```bash
-python3 narzedzia/kontrola.py oczodol
-python3 narzedzia/kontrola.py oczodol --miesnie      # dodatkowo: przez które mięśnie i narządy biegnie każdy nerw
-```
-
-- **BŁĄD** trzeba usunąć: nerw w kości, poza skórą, nieistniejący rodzic, zła nazwa mięśnia. W kanale kostnym wpisz `w_kosci`.
+- **BŁĄD** trzeba usunąć: nerw w kości, poza skórą, nieistniejący rodzic, zła nazwa mięśnia, nieznane pole w `widok` albo `karta`. W kanale kostnym wpisz `w_kosci`.
 - **UWAGA**: obejrzyj miejsce na podglądzie. Popraw albo wyjaśnij w `uw=`.
-- Na końcu jest lista struktur z rejestru, których jeszcze brakuje, z poziomami. „Miejsce” robisz przez `O.miejsce`. Lista działa także dla okolicy, która nie ma jeszcze pliku: `kontrola.py pien_mozgu`.
+- Na końcu jest lista struktur z rejestru, których jeszcze brakuje, z poziomami. Działa także dla okolicy, która nie ma jeszcze pliku.
 
-Gdy ktoś zmieni nerw, od którego odchodzi Twój, kontrola zgłosi odległość od rodzica. Wystarczy uruchomić swój plik jeszcze raz.
+Gdy ktoś zmieni nerw, od którego odchodzi Twój, kontrola zgłosi odległość od rodzica. Wystarczy zbudować swoją okolicę jeszcze raz.
 
-## 9. Zanim oddasz
+## 11. Zanim oddasz
 
 - [ ] `kontrola.py` bez błędów; uwagi obejrzane.
-- [ ] Każdy nerw obejrzany z co najmniej dwóch stron i porównany z tekstem na podanej stronie.
-- [ ] Przebieg, którego nie dało się potwierdzić, ma `pewnosc` i `uw`.
-- [ ] Prawdziwy atlas obejrzany na ekranach tablet, pion, telefon, komputer oraz w motywie ciemnym. Zrzuty otwarte i przejrzane, nie tylko wygenerowane.
-- [ ] Wybranie każdego głównego nerwu: widać całą drogę od korzeni do końca, właściwe mięśnie i pole skóry.
+- [ ] Każda struktura obejrzana z co najmniej dwóch stron i porównana z tekstem na podanej stronie. Przebieg, którego nie dało się potwierdzić, ma `pewnosc` i `uw`.
+- [ ] **Zrzuty** z `zrzuty.mjs --okolica …` – pięć arkuszy: `tablet`, `pion`, `telefon`, `komputer`, `tablet-noc`. Otwórz je i obejrzyj, nie tylko wygeneruj. Sprawdź na każdym:
+  - czy od razu wiadomo, co jest tematem, i czy nic go nie zasłania;
+  - czy napisy leżą obok tematu, nie na nim, i czy żaden nie wskazuje pustego miejsca;
+  - czy po wybraniu nerwu widać całą jego drogę, właściwe mięśnie i pole skóry;
+  - czy karta nie jest pusta i nie powtarza tytułu;
+  - czy nic nie wisi w powietrzu, nie jest ucięte i nie przypomina twarzy.
+- [ ] Ostatnia linia `zrzuty.mjs`: „przeglądarka: bez błędów i ostrzeżeń”.
+- [ ] Trójkąty i polecenia rysowania (wypisane przy zrzutach): na tablecie do ok. 450 tys. i 90. Więcej – uprość bryły (`blad=`) albo zamień coś w tle na `brak`.
 - [ ] Punkty z `WIZJA.md`, rozdział 19.
-- [ ] Zapis w repozytorium: tylko własne pliki, np. `git commit -m "…" -- nerwowy/atlas/dane/nerwy/oczodol.py nerwowy/atlas/dane/nerwy/gotowe/oczodol.json`.
+- [ ] Zapis: tylko własne pliki, z nazwy, np. `git commit -m "Atlas nerwowy: oczodół – gałęzie nerwu ocznego" -- nerwowy/atlas/dane/nerwy/oczodol.py`. Nie dodawaj `gotowe/` ani `paczki/`. Gdy push jest odrzucony: `git pull --rebase --autostash` i jeszcze raz.
 
-W sprawozdaniu: co zrobione, czego z rejestru brakuje i dlaczego, które przebiegi są niepewne, czego potrzebujesz od innych okolic.
+W sprawozdaniu: co zrobione, czego z rejestru brakuje i dlaczego, które przebiegi są niepewne, ścieżka do zrzutów, liczba trójkątów i poleceń, czego potrzebujesz od innych okolic.
 
-## 10. Czego się wystrzegać
+**Scalający** (jedna osoba na partię) uruchamia w tle `python3 narzedzia/zbuduj.py scal > dziennik 2>&1` – buduje wszystko do wspólnych katalogów, sprawdza każdą okolicę i wypisuje tabelę z wagą, trójkątami i poleceniami. Potem zapisuje `dane/nerwy/gotowe/` i `silnik/paczki/`.
 
-- **Nazwa nie taka jak w rejestrze** – powstaje druga, osobna struktura. Kontrola to pokaże.
-- **Numer w `od`** przy seriach: `('gałąź brzuszna nerwu rdzeniowego', 1., NR['C5'])`. Bez numeru silnik weźmie pierwszy element serii.
-- **Za dużo punktów** – linia faluje. Usuń co drugi.
-- **Gałąź odchodząca pod kątem prostym** od grubego pnia wygląda jak kołek. Daj pierwszy punkt nieco dalej wzdłuż rodzica.
-- **Kilku rodziców** (zlanie korzeni): ich ostatnie punkty i pierwszy punkt pnia mają leżeć w tym samym miejscu. Resztę – gładki pień i boczne wejścia – robi budowanie.
-- **Kolejność okolic**: rodzic musi być zbudowany wcześniej. Nowy plik dopisz w `kolejnosc.txt` po okolicach, z których korzysta.
+## 12. Typowe błędy
+
+| Co widać | Przyczyna i poprawka |
+|---|---|
+| Struktura jest dwa razy albo nie ma podpisu i karty | Nazwa inna niż w rejestrze. Kontrola to pokaże. |
+| Gałąź wychodzi z niewłaściwego żebra albo palca | Brak numeru w `od` przy serii: `('gałąź brzuszna nerwu rdzeniowego', 1., NR['C5'])`. Bez numeru silnik bierze pierwszy element. |
+| Linia faluje | Za dużo punktów. Usuń co drugi. |
+| Gałąź sterczy z grubego pnia jak kołek | Pierwszy punkt jest zbyt blisko i w bok. Przesuń go dalej wzdłuż rodzica. |
+| Dziura albo guz przy zlaniu korzeni | Ostatnie punkty korzeni i pierwszy punkt pnia muszą leżeć w tym samym miejscu. |
+| Nerw skórny wskoczył na ramię | `na('skora', …)` na tułowiu trafia w wiszącą obok rękę. Podaj punkt bliżej właściwej powierzchni. |
+| „brak rodzica” | Rodzic jest w cudzej, niescalonej okolicy: `--z sasiad`. Nowy plik dopisz w `kolejnosc.txt` po okolicach, z których korzysta. |
+| Jądra nie widać, choć ma krycie | W tym samym miejscu jest ponad 12 osobnych szkieł albo bryła ma `poziom` 3–4 i nie wyszła jeszcze na tym powiększeniu. |
+| Bryła jest czarna albo dziurawa z jednej strony | Trójkąty zwrócone do środka. Odwróć: `t[:, ::-1]`. |
+| Obraz pełen drutów | Nerwy przechodzące trafiły do tematu. Powinny być w `przechodzace` w scenie – napisz o tym; na szybko ukryjesz je zmianą kadru. |
+| Napisy uciekają na drugi bok albo znikają | Temat zajmuje całą szerokość. Przesuń `cel` tak, żeby po stronie napisów było wolne miejsce. |
+| Na telefonie temat jest malutki | Brak pola `tel=`. Podaj węższy kadr, a `cel` przesuń wyżej – dół ekranu zajmie karta. |
