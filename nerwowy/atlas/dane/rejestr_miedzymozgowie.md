@@ -1,15 +1,14 @@
 # Rejestr struktur: międzymózgowie
 
-178 struktur – to samo co w `rejestr_miedzymozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_miedzymozgowie.json`. Na końcu 133 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach międzymózgowia.
+178 struktur z pełnym wpisem – to samo co w `rejestr_miedzymozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_miedzymozgowie.json`. Na końcu odsyłacze (133): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, chyba że podano inaczej) · p1–p4: poziom · gdzie (3D, S – schemat) · rodzaj włókien lub jądra · czy jest gotowa bryła 3D („miejsce” – bruzda, pole lub linia do zaznaczenia na bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
 | Część | struktur |
 |---|---|
 | międzymózgowie | 178 |
-| – wzgórzomózgowie | 1 |
 | – wzgórze | 55 |
 | – nadwzgórze | 15 |
 | – zawzgórze | 11 |
@@ -20,8 +19,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 ## międzymózgowie
 
 - międzymózgowie – *diencephalon* · s. 263 · p2 · 3D+S · nazwa zbiorcza · `miedzymozgowie`
-
-- wzgórzomózgowie – *thalamencephalon* · s. 263 · p4 · S · nazwa zbiorcza · `wzgorzomozgowie`
+  - wzgórzomózgowie – *thalamencephalon* · s. 263 · p4 · S · nazwa zbiorcza · `wzgorzomozgowie`
 
 ### wzgórze
 
@@ -217,11 +215,11 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - narząd podsklepieniowy – *organon subfornicale* · s. 272 · p4 · S · `narzad-podsklepieniowy`
   - narząd przedwzrokowy – *organon preopticum* · s. 272 · p4 · S · `narzad-przedwzrokowy`
 
-## Odsyłacze do innych części
+## Odsyłacze
 
-Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze podanej części.
+Pełny wpis jest w rejestrze podanym w nagłówku.
 
-### Część obwodowa
+### obwodowy układ nerwowy: `rejestr_obwodowy.json` (8)
 
 - nerw bloczkowy – *nervus trochlearis* · t. V, s. 161 · `nerw-bloczkowy`
 - nerw odwodzący – *nervus abducens* · t. V, s. 161 · `nerw-odwodzacy`
@@ -229,16 +227,10 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - nerw wzrokowy – *nervus opticus* · t. V, s. 161 · `nerw-wzrokowy`
 - pasmo wzrokowe – *tractus opticus* · t. V, s. 169 · `pasmo-wzrokowe`
 - skrzyżowanie wzrokowe – *chiasma opticum* · t. V, s. 169 · `skrzyzowanie-wzrokowe`
-- zatoka jamista – *sinus cavernosus* · t. V, s. 175 · `zatoka-jamista`
 - nerw oczny – *nervus ophthalmicus* · t. V, s. 185 · `nerw-oczny`
 - nerw szczękowy – *nervus maxillaris* · t. V, s. 190 · `nerw-szczekowy`
 
-### Rdzeń kręgowy
-
-- rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
-- drogi siatkowo-rdzeniowe – *tractus reticulospinales* · t. IV, s. 111 · `drogi-siatkowo-rdzeniowe`
-
-### Pień mózgu
+### pień mózgu: `rejestr_pien.json` (32)
 
 - most – *pons* · t. IV, s. 137 · `most`
 - pole najdalsze – *area postrema* · t. IV, s. 145 · `pole-najdalsze`
@@ -273,13 +265,7 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - istota szara wzgórka górnego – *substantia grisea colliculi superioris* · t. IV, s. 251 · `istota-szara-wzgorka-gornego`
 - okolica przedpokrywowa – *regio pretectalis* · t. IV, s. 254 · `okolica-przedpokrywowa`
 
-### Móżdżek
-
-- jądro zębate – *nucleus dentatus* · t. IV, s. 215 · `jadro-zebate`
-- droga móżdżkowo-wzgórzowa – *tractus cerebellothalamicus* · t. IV, s. 223 · `droga-mozdzkowo-wzgorzowa`
-- komora czwarta – *ventriculus quartus* · t. IV, s. 225 · `komora-czwarta`
-
-### Kresomózgowie
+### kresomózgowie: `rejestr_kresomozgowie.json` (63)
 
 - blaszka krańcowa – *lamina terminalis* · t. IV, s. 312 · `blaszka-krancowa`
 - ciało modzelowate – *corpus callosum* · t. IV, s. 312 · `cialo-modzelowate`
@@ -345,8 +331,10 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - część podsoczewkowa torebki wewnętrznej – *pars sublentiformis capsulae internae* · t. IV, s. 389 · `czesc-podsoczewkowa-torebki-wewnetrznej`
 - część zasoczewkowa torebki wewnętrznej – *pars retrolentiformis capsulae internae* · t. IV, s. 389 · `czesc-zasoczewkowa-torebki-wewnetrznej`
 
-### Drogi nerwowe, naczynia i opony
+### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (26)
 
+- zatoka jamista – *sinus cavernosus* · t. V (dawne wydanie), s. 471 · `zatoka-jamista`
+- drogi siatkowo-rdzeniowe – *tractus reticulospinales* · t. IV, s. 111 · `drogi-siatkowo-rdzeniowe`
 - promienistość wzrokowa – *radiatio optica* · t. IV, s. 406 · `promienistosc-wzrokowa`
 - spoidło nadwzrokowe brzuszne – *commissura supraoptica ventralis* · t. IV, s. 406 · `spoidlo-nadwzrokowe-brzuszne`
 - spoidło nadwzrokowe grzbietowe – *commissura supraoptica dorsalis* · t. IV, s. 406 · `spoidlo-nadwzrokowe-grzbietowe`
@@ -370,4 +358,14 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - żyła wielka mózgu – *vena cerebri magna* · t. IV, s. 440 · `zyla-wielka-mozgu`
 - płyn mózgowo-rdzeniowy – *liquor cerebrospinalis* · t. IV, s. 445 · `plyn-mozgowo-rdzeniowy`
 - przepona siodła – *diaphragma sellae* · t. IV, s. 455 · `przepona-siodla`
-- zatoki międzyjamiste – *sinus intercavernosi* · t. III, s. 468–473 · `zatoki-miedzyjamiste`
+- zatoki międzyjamiste – *sinus intercavernosi* · t. V (dawne wydanie), s. 472 · `zatoki-miedzyjamiste`
+
+### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (1)
+
+- rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
+
+### móżdżek i komora czwarta: `rejestr_mozdzek.json` (3)
+
+- jądro zębate – *nucleus dentatus* · t. IV, s. 215 · `jadro-zebate`
+- droga móżdżkowo-wzgórzowa – *tractus cerebellothalamicus* · t. IV, s. 223 · `droga-mozdzkowo-wzgorzowa`
+- komora czwarta – *ventriculus quartus* · t. IV, s. 225 · `komora-czwarta`

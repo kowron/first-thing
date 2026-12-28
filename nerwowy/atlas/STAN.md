@@ -105,3 +105,4 @@
   - Słupek skóry z `s-skora-warstwy` jest podkładem dla sześciu plansz – rysować go najpierw, razem z `s-receptory-skory`.
   - `s-jezyk` i `s-nos` mają dopisane struktury zmysłów (pole `dopisane`); zostają schematami części obwodowej, buduje się je raz.
   - Nowe pola przy strukturach: `odbiera`, `lezy_w`, `uchodzi_do`.
+- 28.12, 15:55 – REWIZJA REJESTRÓW (jeden pełny wpis na identyfikator, odsyłacze, sceny wspólne, słowniki pól, zgłoszone poprawki): start. Pliki: `dane/rejestr_*`, `dane/sceny_*`, `dane/kolejka*`, tabela par w `narzedzia/kolejka.py`, nowe `narzedzia/kontrola_rejestrow.py` i `REWIZJA_REJESTROW.md`.

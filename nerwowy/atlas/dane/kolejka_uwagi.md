@@ -6,51 +6,29 @@ Plik generowany przez `narzedzia/kolejka.py`. Rejestry i pliki scen nie są prze
 
 Brak.
 
-## Ten sam identyfikator, różna fala (5)
+## Ten sam identyfikator, różna fala (0)
 
-- `s-zatoka-jamista`: obwodowy: 2 · drogi-opony: 1
-- `s-nerw-wzrokowy`: obwodowy: 2 · oko: 1
-- `s-oko-i-powieki`: obwodowy: 2 · oko: 1
-- `o-nos-i-podniebienie`: obwodowy: 3 · smak-wech: 2
-- `s-ucho`: obwodowy: 3 · ucho: 2
+Brak.
 
-## Ten sam identyfikator, różna forma (16)
+## Ten sam identyfikator, różna forma (0)
 
-- `s-zatoka-jamista`: obwodowy: przekrój · drogi-opony: Przekrój
-- `s-nerw-wzrokowy`: obwodowy: schemat nerwu · oko: Drzewko nerwu
-- `s-nerwy-galki-ocznej`: obwodowy: schemat nerwu · oko: Drzewko nerwu
-- `s-gruczol-lzowy`: obwodowy: droga · oko: Droga
-- `s-oko-autonomiczne`: obwodowy: droga · oko: Droga
-- `s-oko-i-powieki`: obwodowy: narząd · oko: Tablica porównawcza
-- `s-tetnice-pnia`: pien: widok · drogi-opony: Tablica powierzchni
-- `s-uklad-pozapiramidowy`: kresomozgowie: układ · drogi-opony: Schemat połączeń
-- `s-ogon-konski`: obwodowy: układ · rdzen: Tablica powierzchni
-- `s-szczelina-oczodolowa`: obwodowy: miejsca · oko: Przekrój
-- `s-nerw-przedsionkowo-slimakowy`: obwodowy: drzewko · ucho: Drzewko nerwu
-- `s-jezyk`: obwodowy: narząd · smak-wech: Mapa skóry
-- `s-nos`: obwodowy: narząd · smak-wech: Mapa skóry
-- `s-ucho`: obwodowy: narząd · ucho: Przekrój narządu
-- `s-droga-wechowa`: kresomozgowie: droga · drogi-opony: Droga
-- `s-strefy-tetnic-pnia`: pien: przekrój · drogi-opony: Przekrój
+Brak.
 
 ## Ten sam identyfikator, różna wielkość pracy (0)
 
 Brak.
 
-## Ten sam identyfikator, różna lista struktur (20)
+## Ten sam identyfikator, różna lista struktur (19)
 
 W kolejce stoi suma list. „dopisane” = różnica zapowiedziana w pliku polem `dopisane`.
 
+- `s-wyjscia-z-mozgowia` – obwodowy 28, pien 39, razem 39; różnica w całości zapowiedziana (dopisane)
 - `s-zatoka-jamista` – obwodowy 11, drogi-opony 23, razem 23; różnica w całości zapowiedziana (dopisane)
 - `s-nerw-wzrokowy` – obwodowy 5, oko 16, razem 16; różnica w całości zapowiedziana (dopisane)
 - `s-nerwy-galki-ocznej` – obwodowy 22, oko 32, razem 32; różnica w całości zapowiedziana (dopisane)
 - `s-gruczol-lzowy` – obwodowy 22, oko 26, razem 26; różnica w całości zapowiedziana (dopisane)
 - `s-oko-autonomiczne` – obwodowy 22, oko 30, razem 30; różnica w całości zapowiedziana (dopisane)
 - `s-oko-i-powieki` – obwodowy 25, oko 43, razem 43; różnica w całości zapowiedziana (dopisane)
-- `s-wyjscia-z-mozgowia` – pien 39, obwodowy 28, razem 39
-  - tylko w pien (11): `piramida-rdzenia-przedluzonego`, `oliwka`, `konar-dolny-mozdzku`, `most`, `brzeg-dolny-mostu`, `granica-mostu-i-konaru-srodkowego-mozdzku`, `konar-srodkowy-mozdzku`, `odnogi-mozgu`, `bruzda-przysrodkowa-odnogi-mozgu`, `trojkat-wstegi`, `wzgorki-dolne`
-- `s-jadra-nerwow-czaszkowych` – pien 52, obwodowy 31, razem 52
-  - tylko w pien (21): `rdzen-przedluzony`, `most`, `srodmozgowie`, `jadra-nerwow-czaszkowych`, `jadra-poczatkowe`, `jadra-ruchowe-nerwow-czaszkowych`, `jadra-autonomiczne`, `jadra-krancowe`, `jadro-glowne-nerwu-okoruchowego`, `jadra-czuciowe-nerwu-trojdzielnego`, `pasmo-rdzeniowe-nerwu-trojdzielnego`, `pasmo-srodmozgowiowe-nerwu-trojdzielnego`, `jadro-slimakowe-brzuszne`, `jadro-slimakowe-grzbietowe`, `jadro-przedsionkowe-przysrodkowe`, `jadro-przedsionkowe-dolne`, `jadro-przedsionkowe-boczne`, `jadro-przedsionkowe-gorne`, `jadro-grzbietowe-nerwu-jezykowo-gardlowego`, `pasmo-samotne`, `jadro-nadrdzeniowe`
 - `s-tetnice-pnia` – pien 32, drogi-opony 35, razem 35; różnica w całości zapowiedziana (dopisane)
 - `s-uklad-pozapiramidowy` – kresomozgowie 30, drogi-opony 39, razem 39; różnica w całości zapowiedziana (dopisane)
 - `s-drogi-rdzenia-na-przekroju` – drogi-opony 34, rdzen 46, razem 46; różnica w całości zapowiedziana (dopisane)
@@ -61,7 +39,7 @@ W kolejce stoi suma list. „dopisane” = różnica zapowiedziana w pliku polem
 - `s-jezyk` – obwodowy 19, smak-wech 25, razem 25; różnica w całości zapowiedziana (dopisane)
 - `s-nos` – obwodowy 27, smak-wech 30, razem 30; różnica w całości zapowiedziana (dopisane)
 - `s-ucho` – obwodowy 23, ucho 35, razem 35; różnica w całości zapowiedziana (dopisane)
-- `s-droga-wechowa` – kresomozgowie 23, drogi-opony 24, razem 24; różnica w całości zapowiedziana (dopisane)
+- `s-droga-wechowa` – kresomozgowie 24, drogi-opony 25, razem 25; różnica w całości zapowiedziana (dopisane)
 - `s-strefy-tetnic-pnia` – pien 39, drogi-opony 43, razem 43; różnica w całości zapowiedziana (dopisane)
 
 ## `opis.schematy_w_innych_plikach` niezgodny ze wskazanym plikiem (0)
@@ -72,7 +50,7 @@ Brak.
 
 Brak.
 
-## Sceny wyglądające na to samo pod różnymi identyfikatorami – kandydaci (36)
+## Sceny wyglądające na to samo pod różnymi identyfikatorami – kandydaci (38)
 
 Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych światach ≥ 65% krótszej listy; albo podobny tytuł lub identyfikator i ≥ 15% wspólnych. To tylko podejrzenia: do rozstrzygnięcia, w kolejce stoją osobno.
 
@@ -94,7 +72,9 @@ Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych świ
 | `s-trabka-sluchowa` (20) | `s-trabka-sluchowa-miesnie` (16) | ucho / ucho | 11 | 44% | Trąbka słuchowa – od jamy bębenkowej do gardła ‖ Kto otwiera trąbkę słuchową |
 | `s-droga-wzrokowa` (28) | `s-droga-wzrokowa-uszkodzenia` (15) | drogi-opony / drogi-opony | 13 | 43% | Droga wzrokowa – cztery neurony od siatkówki do kory ‖ Uszkodzona droga wzrokowa – co znika z pola widzenia |
 | `s-dno-przewodu-sluchowego-wewnetrznego` (24) | `s-nerw-przedsionkowo-slimakowy` (29) | ucho / obwodowy | 16 | 43% | Dno przewodu słuchowego wewnętrznego – cztery pola i otwór pojedynczy ‖ Nerw przedsionkowo-ślimakowy (VIII) |
+| `s-wyjscia-z-mozgowia` (39) | `s-pien-z-boku` (28) | obwodowy / pien | 20 | 43% | Dwanaście par na podstawie mózgowia ‖ Pień z boku – od odnogi mózgu do bruzdy za oliwką |
 | `s-przekroj-wzgorki-gorne` (31) | `s-przekroj-wzgorki-dolne` (28) | pien / pien | 17 | 40% | Przekrój 8 – śródmózgowie na wysokości wzgórków górnych ‖ Przekrój 7 – śródmózgowie na wysokości wzgórków dolnych |
+| `s-wrzeciono-miesniowe` (11) | `s-petla-gamma` (17) | smak-wech / rdzen | 8 | 40% | Wrzeciono mięśniowe i wrzeciono ścięgna ‖ Mięsień i dwie komórki ruchowe – alfa kurczy, gamma napina czujnik |
 | `s-uklad-pozapiramidowy` (39) | `s-piramidowe-a-pozapiramidowe` (19) | kresomozgowie / drogi-opony | 16 | 38% | Układ pozapiramidowy – ośrodki od kory po rdzeń kręgowy ‖ Układ piramidowy i pozapiramidowy obok siebie |
 | `s-ruchy-galki` (16) | `s-szczelina-oczodolowa` (24) | oko / obwodowy | 11 | 38% | Który mięsień w którą stronę kieruje oko ‖ Szczyt oczodołu – kto przez pierścień, kto obok |
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-drogi-wlasne` (17) | drogi-opony / rdzen | 17 | 37% | Przekrój rdzenia – która droga w którym sznurze ‖ Drogi własne rdzenia – pas tuż przy istocie szarej |
@@ -115,7 +95,7 @@ Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych świ
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-przekroj-rdzenia` (35) | drogi-opony / rdzen | 15 | 23% | Przekrój rdzenia – która droga w którym sznurze ‖ Przekrój rdzenia – rogi w środku, sznury dookoła |
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-drogi-na-poziomach` (15) | drogi-opony / rdzen | 11 | 22% | Przekrój rdzenia – która droga w którym sznurze ‖ Te same drogi na czterech poziomach – co ubywa ku dołowi |
 
-## Osobne identyfikatory, o których pliki same mówią, że to wspólny rysunek lub bryła (34)
+## Osobne identyfikatory, o których pliki same mówią, że to wspólny rysunek lub bryła (38)
 
 - `o-blednik` ↔ `o-jama-bebenkowa`: wspólna bryła z o-jama-bebenkowa
 - `o-blednik` ↔ `o-kosc-skroniowa`: wspólna bryła z o-kosc-skroniowa
@@ -124,10 +104,14 @@ Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych świ
 - `o-jama-bebenkowa` ↔ `o-kosc-skroniowa`: Ta sama bryła co w `o-kosc-skroniowa` z części obwodowej: zbudować raz i pokazać w dwóch trybach – tam na pierwszym planie są nerwy, tutaj ściany i kosteczki.
 - `o-jama-bebenkowa` ↔ `o-kosc-skroniowa`: wspólna bryła z o-kosc-skroniowa
 - `o-jama-bebenkowa` ↔ `o-ucho`: wspólna bryła z o-ucho
+- `o-kosc-skroniowa` ↔ `o-blednik`: wspólna bryła z o-blednik
+- `o-kosc-skroniowa` ↔ `o-jama-bebenkowa`: wspólna bryła z o-jama-bebenkowa
+- `o-kosc-skroniowa` ↔ `o-ucho`: wspólna bryła z o-ucho
 - `o-miedzymozgowie` ↔ `o-pien-mozgu`, `o-jadra-podstawne`: Wspólna granica z okolicami „o-pien-mozgu” i „o-jadra-podstawne”.
 - `o-miesnie-oka` ↔ `o-oczodol`: To samo miejsce co `o-oczodol` z części obwodowej: ta sama bryła oczodołu, te same mięśnie i nerwy.
 - `o-miesnie-oka` ↔ `o-oczodol`: Zbudować raz (najlepiej razem albo zaraz po `o-oczodol`) i pokazać w dwóch trybach: w Układzie nerwowym na pierwszym planie są nerwy, w Zmysłach mięśnie.
 - `o-miesnie-oka` ↔ `o-oczodol`: wspólna bryła z o-oczodol
+- `o-oczodol` ↔ `o-miesnie-oka`: wspólna bryła z o-miesnie-oka
 - `o-pien-mozgu` ↔ `o-podstawa-czaszki`: Wspólna z okolicą „o-podstawa-czaszki” (wyjścia nerwów).
 - `o-podstawa-mozgowia` ↔ `o-podstawa-czaszki`: Ta sama bryła mózgowia co w okolicy o-podstawa-czaszki, gdzie głównym tematem są wyjścia nerwów; tu – zakręty i węchomózgowie.
 - `o-trabka-sluchowa` ↔ `o-ucho`: wspólna bryła z o-ucho
@@ -166,34 +150,45 @@ Brak.
 
 Brak.
 
-## Sceny do zrobienia razem – pole `razem_z` (15 grup)
+## Sceny do zrobienia razem – pole `razem_z` (20 grup)
 
 - `o-podstawa-czaszki` + `o-pien-mozgu` + `o-podstawa-mozgowia`
   - `o-pien-mozgu` + `o-podstawa-czaszki`: plik: „Wspólna z okolicą „o-podstawa-czaszki” (wyjścia nerwów).”
   - `o-podstawa-czaszki` + `o-podstawa-mozgowia`: plik: „Ta sama bryła mózgowia co w okolicy o-podstawa-czaszki, gdzie głównym tematem są wyjścia nerwów; tu – zakręty i węchomózgowie.”
 - `o-oczodol` + `o-miesnie-oka`
   - `o-miesnie-oka` + `o-oczodol`: wskazane przez koordynatora
+  - `o-miesnie-oka` + `o-oczodol`: plik: „wspólna bryła z o-miesnie-oka”
   - `o-miesnie-oka` + `o-oczodol`: plik: „To samo miejsce co `o-oczodol` z części obwodowej: ta sama bryła oczodołu, te same mięśnie i nerwy.”
   - `o-miesnie-oka` + `o-oczodol`: plik: „wspólna bryła z o-oczodol”
 - `o-ucho` + `o-jama-bebenkowa` + `o-blednik` + `o-kosc-skroniowa` + `o-trabka-sluchowa`
   - `o-kosc-skroniowa` + `o-ucho`: plik: „wspólna bryła z o-kosc-skroniowa”
+  - `o-kosc-skroniowa` + `o-ucho`: plik: „wspólna bryła z o-ucho”
   - `o-jama-bebenkowa` + `o-ucho`: plik: „wspólna bryła z o-jama-bebenkowa”
   - `o-jama-bebenkowa` + `o-ucho`: plik: „wspólna bryła z o-ucho”
   - `o-blednik` + `o-ucho`: plik: „wspólna bryła z o-blednik”
   - `o-blednik` + `o-ucho`: plik: „wspólna bryła z o-ucho”
   - `o-jama-bebenkowa` + `o-kosc-skroniowa`: plik: „Ta sama bryła co w `o-kosc-skroniowa` z części obwodowej: zbudować raz i pokazać w dwóch trybach – tam na pierwszym planie są nerwy, tutaj ściany i kosteczki.”
   - `o-jama-bebenkowa` + `o-kosc-skroniowa`: plik: „wspólna bryła z o-kosc-skroniowa”
+  - `o-jama-bebenkowa` + `o-kosc-skroniowa`: plik: „wspólna bryła z o-jama-bebenkowa”
   - `o-blednik` + `o-jama-bebenkowa`: plik: „wspólna bryła z o-blednik”
   - `o-blednik` + `o-jama-bebenkowa`: plik: „wspólna bryła z o-jama-bebenkowa”
   - `o-blednik` + `o-kosc-skroniowa`: plik: „wspólna bryła z o-kosc-skroniowa”
+  - `o-blednik` + `o-kosc-skroniowa`: plik: „wspólna bryła z o-blednik”
   - `o-trabka-sluchowa` + `o-ucho`: plik: „wspólna bryła z o-ucho”
 - `s-wyjscia-z-mozgowia` + `s-podstawa-mozgowia`
   - `s-podstawa-mozgowia` + `s-wyjscia-z-mozgowia`: plik: „Tu nazwy części mózgowia; miejsca wyjścia nerwów są na schemacie s-wyjscia-z-mozgowia (ten sam obrys, żeby dało się przełączać).”
+- `s-czesc-srodkowa-komory` + `s-komora-trzecia-strop`
+  - `s-czesc-srodkowa-komory` + `s-komora-trzecia-strop`: wskazane przez koordynatora
 - `s-przekroj-czolowy-ciala-suteczkowate` + `s-przekroj-czolowy-miedzymozgowia`
   - `s-przekroj-czolowy-ciala-suteczkowate` + `s-przekroj-czolowy-miedzymozgowia`: wskazane przez koordynatora
   - `s-przekroj-czolowy-ciala-suteczkowate` + `s-przekroj-czolowy-miedzymozgowia`: plik: „To samo cięcie co „s-przekroj-czolowy-ciala-suteczkowate” z kresomózgowia, tylko sam środek i większy – jedna płytka przekroju, dwa kadry.”
+- `s-torebka-wewnetrzna-czesci` + `s-torebka-wewnetrzna-drogi` + `s-torebka-somatotopia`
+  - `s-torebka-wewnetrzna-czesci` + `s-torebka-wewnetrzna-drogi`: wskazane przez koordynatora
+  - `s-torebka-somatotopia` + `s-torebka-wewnetrzna-drogi`: wskazane przez koordynatora
 - `s-drogi-rdzenia-na-przekroju` + `s-trzy-sznury`
   - `s-drogi-rdzenia-na-przekroju` + `s-trzy-sznury`: wskazane przez koordynatora
+- `s-droga-wzrokowa` + `s-droga-wzrokowa-uszkodzenia`
+  - `s-droga-wzrokowa` + `s-droga-wzrokowa-uszkodzenia`: wskazane przez koordynatora
 - `s-neuromery-a-kregi` + `s-ogon-konski`
   - `s-neuromery-a-kregi` + `s-ogon-konski`: plik: „Ten sam rysunek podstawowy co „Trzydzieści jeden par i ogon koński” (rdzeń w kanale z boku) – narysować raz, zmienić tylko warstwę: tutaj numery i przesunięcie, tam korzenie.”
   - `s-neuromery-a-kregi` + `s-ogon-konski`: plik: „Rysunek podstawowy wspólny z `s-neuromery-a-kregi`.”
@@ -212,10 +207,15 @@ Brak.
   - `s-akomodacja` + `s-kat-teczowkowo-rogowkowy`: plik: „Skurcz mięśnia rzęskowego otwiera szczeliny (s. 520, 545) – przełącznik wspólny z `s-akomodacja`.”
 - `s-siatkowka-warstwy` + `s-plamka-w-przekroju`
   - `s-plamka-w-przekroju` + `s-siatkowka-warstwy`: plik: „Ten sam słupek warstw co w `s-siatkowka-warstwy`, z tymi samymi numerami; tutaj warstwy uginają się ku brzegom.”
-- `s-receptory-skory` + `s-skora-warstwy`
+- `s-trabka-sluchowa` + `s-trabka-sluchowa-miesnie`
+  - `s-trabka-sluchowa` + `s-trabka-sluchowa-miesnie`: wskazane przez koordynatora
+- `s-receptory-skory` + `s-receptory-co-odbieraja` + `s-skora-warstwy`
+  - `s-receptory-co-odbieraja` + `s-receptory-skory`: wskazane przez koordynatora
   - `s-receptory-skory` + `s-skora-warstwy`: plik: „Ten sam rysunek podstawowy co `s-skora-warstwy` – słupek narysować raz, tutaj warstwy cichną, a na pierwszy plan wychodzą ciałka na złotych niciach.”
 - `s-przekroj-posrodkowy` + `s-miedzymozgowie-przekroj-posrodkowy`
   - `s-miedzymozgowie-przekroj-posrodkowy` + `s-przekroj-posrodkowy`: plik: „Środek planszy „s-przekroj-posrodkowy” z kresomózgowia w większym kadrze – to samo tło rysunku, budować po niej.”
+- `s-kora-mozdzku-warstwy` + `s-kora-mozdzku-obwod`
+  - `s-kora-mozdzku-obwod` + `s-kora-mozdzku-warstwy`: wskazane przez koordynatora
 - `s-chrzastka-malzowiny` + `s-miesnie-malzowiny`
   - `s-chrzastka-malzowiny` + `s-miesnie-malzowiny`: plik: „Ten sam rysunek podstawowy co „Chrząstka ucha z obu stron”.”
 
@@ -223,7 +223,7 @@ Brak.
 
 Brak – przy tej mierze żadna para z tej samej rodziny nie przekracza progu.
 
-### Do oceny, NIE dodane: ta sama rodzina i ≥ 60% krótszej listy (co najmniej 8 wspólnych) (64)
+### Do oceny, NIE dodane: ta sama rodzina i ≥ 60% krótszej listy (co najmniej 8 wspólnych) (66)
 
 Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem, dopisać ją do tabeli `RAZEM` w skrypcie.
 
@@ -244,7 +244,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | nie |
 | `s-nerw-zuchwowy` | `s-zwoj-uszny` | 15 | 25% | 75% | tak |
 | `s-osrodki-korowe` | `s-kora-smakowa` | 9 | 19% | 75% | nie |
-| `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | nie |
+| `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | tak |
 | `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | nie |
 | `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | nie |
 | `s-powierzchnia-gorno-boczna` | `s-plat-ciemieniowy` | 16 | 29% | 73% | nie |
@@ -254,7 +254,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
 | `s-wyjscia-z-mozgowia` | `s-pien-z-boku` | 20 | 43% | 71% | nie |
 | `s-osrodki-korowe` | `s-kora-ruchowa-i-czuciowa` | 17 | 33% | 71% | tak |
-| `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | tak |
+| `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | nie |
 | `s-powierzchnia-gorno-boczna` | `s-plat-potyliczny` | 12 | 22% | 71% | nie |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | nie |
 | `s-komora-trzecia-sciany` | `s-miedzymozgowie-przekroj-posrodkowy` | 19 | 42% | 70% | nie |
@@ -264,26 +264,28 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | nie |
 | `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | nie |
 | `s-miesnie-galki` | `s-przyczepy-miesni` | 12 | 44% | 67% | nie |
+| `s-jama-bebenkowa-szesc-scian` | `s-jama-bebenkowa-przod-i-tyl` | 20 | 39% | 67% | nie |
 | `s-komora-czwarta-strop` | `s-splot-komory-czwartej` | 12 | 36% | 67% | nie |
 | `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | nie |
 | `s-wyspa` | `s-kora-smakowa` | 8 | 29% | 67% | nie |
-| `s-jama-bebenkowa-szesc-scian` | `s-jama-bebenkowa-przod-i-tyl` | 19 | 38% | 66% | nie |
 | `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | nie |
-| `s-jama-bebenkowa-szesc-scian` | `s-jama-bebenkowa-sciana-przysrodkowa` | 17 | 35% | 65% | tak |
+| `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | nie |
+| `s-jama-bebenkowa-szesc-scian` | `s-jama-bebenkowa-sciana-przysrodkowa` | 17 | 34% | 65% | tak |
 | `s-miedzymozgowie-podzial` | `s-miedzymozgowie-przekroj-posrodkowy` | 15 | 33% | 65% | nie |
 | `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | nie |
 | `s-tetnice-pnia` | `s-tetnice-mozdzku` | 11 | 27% | 65% | nie |
+| `s-wzgorze-blaszki` | `s-przekroj-czolowy-miedzymozgowia` | 11 | 22% | 65% | nie |
 | `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | nie |
 | `s-dwa-skrzyzowania` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 9 | 32% | 64% | nie |
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | nie |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
 | `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | nie |
-| `s-uklad-limbiczny` | `s-polaczenia-hipokampa` | 12 | 29% | 63% | nie |
 | `s-rdzen-w-calosci` | `s-neuromery-a-kregi` | 10 | 43% | 62% | nie |
 | `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | nie |
 | `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | nie |
 | `s-neuromery-a-kregi` | `s-ogon-konski` | 10 | 38% | 62% | tak |
 | `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | nie |
+| `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | nie |
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
 | `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | tak |
 | `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | nie |
@@ -302,41 +304,47 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
 
-## Paczki poza zasadami (59)
+## Paczki poza zasadami (63)
 
 - `p-splot-bebenkowy` (Drzewko nerwu; ucho; fala 1; suma trud 2): `s-splot-bebenkowy` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-sklepienie` (Droga; kresomozgowie; fala 1; suma trud 2): `s-sklepienie` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-luk-odruchowy` (Droga; rdzen; fala 1; suma trud 2): `s-luk-odruchowy` – jeden schemat: brak partnera, który mieści się w zasadach
+- `p-czesc-srodkowa-komory` (Przekrój; kresomozgowie + miedzymozgowie; fala 1; suma trud 6): `s-czesc-srodkowa-komory`, `s-komora-trzecia-strop` – mieszana (z powodu „razem_z”)
 - `p-przekroj-czolowy-ciala-suteczkowate` (Przekrój; kresomozgowie + miedzymozgowie; fala 1; suma trud 8): `s-przekroj-czolowy-ciala-suteczkowate`, `s-przekroj-czolowy-miedzymozgowia` – mieszana (z powodu „razem_z”)
 - `p-drogi-rdzenia-na-przekroju` (Przekrój + Tablica porównawcza; drogi-opony + rdzen; fala 1; suma trud 6): `s-drogi-rdzenia-na-przekroju`, `s-trzy-sznury` – mieszana (z powodu „razem_z”)
 - `p-rdzen-na-czterech-poziomach` (Przekrój; rdzen; fala 1; suma trud 5): `s-rdzen-na-czterech-poziomach`, `s-drogi-na-poziomach` – mieszana (z powodu „razem_z”)
-- `p-wyjscia-z-mozgowia` (Tablica powierzchni; pien + kresomozgowie; fala 1; suma trud 8): `s-wyjscia-z-mozgowia`, `s-podstawa-mozgowia` – mieszana (z powodu „razem_z”)
+- `p-wyjscia-z-mozgowia` (Tablica powierzchni; obwodowy + kresomozgowie; fala 1; suma trud 8): `s-wyjscia-z-mozgowia`, `s-podstawa-mozgowia` – mieszana (z powodu „razem_z”)
+- `p-torebka-wewnetrzna-czesci` (Tablica powierzchni + Przekrój; kresomozgowie; fala 1; suma trud 9): `s-torebka-wewnetrzna-czesci`, `s-torebka-wewnetrzna-drogi`, `s-torebka-somatotopia` – mieszana (z powodu „razem_z”); suma trud ponad 8 (z powodu „razem_z”)
 - `p-neuromery-a-kregi` (Tablica powierzchni; rdzen + obwodowy; fala 1; suma trud 4): `s-neuromery-a-kregi`, `s-ogon-konski` – mieszana (z powodu „razem_z”)
 - `p-wejscie-korzenia-grzbietowego` (Schemat połączeń; rdzen; fala 1; suma trud 2): `s-wejscie-korzenia-grzbietowego` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-nerwy-w-galce` (Schemat połączeń; oko; fala 1; suma trud 3): `s-nerwy-w-galce` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-naczynia-galki` (Drzewko naczyń; oko; fala 1; suma trud 3): `s-naczynia-galki` – jeden schemat: brak partnera, który mieści się w zasadach
+- `p-cztery-zwoje` (Tablica porównawcza; obwodowy; fala 1; suma trud 3): `s-cztery-zwoje` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-dwa-skrzyzowania` (Tablica porównawcza; pien; fala 1; suma trud 2): `s-dwa-skrzyzowania` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-trzy-rodzaje-wlokien` (Tablica porównawcza; kresomozgowie; fala 1; suma trud 3): `s-trzy-rodzaje-wlokien` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-wzgorze-specyficzne` (Tablica porównawcza; miedzymozgowie; fala 1; suma trud 2): `s-wzgorze-specyficzne` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-placiki-pary` (Tablica porównawcza + Tablica powierzchni; mozdzek; fala 1; suma trud 7): `s-placiki-pary`, `s-platy-mozdzku` – mieszana (z powodu „razem_z”)
 - `p-mozdzek-uszkodzenie` (Tablica porównawcza; mozdzek; fala 1; suma trud 2): `s-mozdzek-uszkodzenie` – jeden schemat: brak partnera, który mieści się w zasadach
-- `p-receptory-co-odbieraja` (Tablica porównawcza; smak-wech; fala 1; suma trud 2): `s-receptory-co-odbieraja` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-droga-lez` (Obieg; oko; fala 1; suma trud 3): `s-droga-lez` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-srodchlonka-i-przychlonka` (Obieg; ucho; fala 1; suma trud 3): `s-srodchlonka-i-przychlonka` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-przedni-odcinek` (Przekrój narządu + Obieg; oko; fala 1; suma trud 11): `s-przedni-odcinek`, `s-ciecz-wodnista`, `s-akomodacja`, `s-kat-teczowkowo-rogowkowy` – mieszana (z powodu „razem_z”); suma trud ponad 8 (z powodu „razem_z”)
 - `p-siatkowka-warstwy` (Przekrój narządu; oko; fala 1; suma trud 6): `s-siatkowka-warstwy`, `s-plamka-w-przekroju` – mieszana (z powodu „razem_z”)
-- `p-receptory-skory` (Przekrój narządu; smak-wech + skora; fala 1; suma trud 7): `s-receptory-skory`, `s-skora-warstwy` – mieszana (z powodu „razem_z”)
+- `p-receptory-skory` (Przekrój narządu + Tablica porównawcza; smak-wech + skora; fala 1; suma trud 9): `s-receptory-skory`, `s-receptory-co-odbieraja`, `s-skora-warstwy` – mieszana (z powodu „razem_z”); suma trud ponad 8 (z powodu „razem_z”)
 - `p-przekroj-posrodkowy` (Przekrój; kresomozgowie + miedzymozgowie; fala 2; suma trud 8): `s-przekroj-posrodkowy`, `s-miedzymozgowie-przekroj-posrodkowy` – mieszana (z powodu „razem_z”)
+- `p-mozdzek-polozenie` (Przekrój; mozdzek; fala 2; suma trud 2): `s-mozdzek-polozenie` – jeden schemat: brak partnera, który mieści się w zasadach
+- `p-kora-mozdzku-warstwy` (Przekrój + Schemat połączeń; mozdzek; fala 2; suma trud 5): `s-kora-mozdzku-warstwy`, `s-kora-mozdzku-obwod` – mieszana (z powodu „razem_z”)
 - `p-osrodki-autonomiczne-rdzenia` (Tablica powierzchni; rdzen; fala 2; suma trud 3): `s-osrodki-autonomiczne-rdzenia` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-chrzastka-malzowiny` (Tablica powierzchni; ucho; fala 2; suma trud 4): `s-chrzastka-malzowiny`, `s-miesnie-malzowiny` – mieszana (z powodu „razem_z”)
 - `p-zatoka-i-klebek-szyjny` (Tablica powierzchni; smak-wech; fala 2; suma trud 2): `s-zatoka-i-klebek-szyjny` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-slupy-jader` (Schemat połączeń; pien; fala 2; suma trud 3): `s-slupy-jader` – jeden schemat: brak partnera, który mieści się w zasadach
+- `p-niskowzgorzowe-polaczenia` (Schemat połączeń; miedzymozgowie; fala 2; suma trud 2): `s-niskowzgorzowe-polaczenia` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-wspolna-droga-koncowa` (Schemat połączeń; drogi-opony; fala 2; suma trud 2): `s-wspolna-droga-koncowa` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-sutek-naczynia` (Drzewko naczyń; skora; fala 2; suma trud 2): `s-sutek-naczynia` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-podzialy-kory` (Tablica porównawcza; kresomozgowie; fala 2; suma trud 2): `s-podzialy-kory` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-przysadka-hormony` (Tablica porównawcza; miedzymozgowie; fala 2; suma trud 2): `s-przysadka-hormony` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-drogi-zmyslow-porownanie` (Tablica porównawcza; drogi-opony; fala 2; suma trud 2): `s-drogi-zmyslow-porownanie` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-skad-impuls` (Tablica porównawcza; smak-wech; fala 2; suma trud 2): `s-skad-impuls` – jeden schemat: brak partnera, który mieści się w zasadach
+- `p-komora-trzecia-polaczenia` (Obieg; miedzymozgowie; fala 2; suma trud 2): `s-komora-trzecia-polaczenia` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-odplyw-zylny` (Obieg; drogi-opony; fala 2; suma trud 2): `s-odplyw-zylny` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-droga-dzwieku` (Obieg; ucho; fala 2; suma trud 3): `s-droga-dzwieku` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-warstwy-kory` (Przekrój narządu; kresomozgowie; fala 2; suma trud 3): `s-warstwy-kory` – jeden schemat: brak partnera, który mieści się w zasadach
@@ -347,8 +355,6 @@ Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy
 - `p-petla-gamma` (Droga; rdzen; fala 3; suma trud 1): `s-petla-gamma` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-plamka-slepa` (Droga; oko; fala 3; suma trud 1): `s-plamka-slepa` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-przekroj-nerwu` (Przekrój; obwodowy; fala 3; suma trud 2): `s-przekroj-nerwu` – jeden schemat: brak partnera, który mieści się w zasadach
-- `p-wzgorze-srodek` (Przekrój; miedzymozgowie; fala 3; suma trud 2): `s-wzgorze-srodek` – jeden schemat: brak partnera, który mieści się w zasadach
-- `p-narzady-podwysciolkowe` (Tablica powierzchni; miedzymozgowie; fala 3; suma trud 2): `s-narzady-podwysciolkowe` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-zyly-mozdzku` (Tablica powierzchni; drogi-opony; fala 3; suma trud 2): `s-zyly-mozdzku` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-mozdzek-pola-czucia` (Tablica powierzchni; mozdzek; fala 3; suma trud 2): `s-mozdzek-pola-czucia` – jeden schemat: brak partnera, który mieści się w zasadach
 - `p-blednik-na-powierzchni-piramidy` (Tablica powierzchni; ucho; fala 3; suma trud 2): `s-blednik-na-powierzchni-piramidy` – jeden schemat: brak partnera, który mieści się w zasadach
@@ -368,25 +374,18 @@ Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy
 
 Brak.
 
-## Dwa pliki wskazują różne rodziny (4)
+## Dwa pliki wskazują różne rodziny (0)
 
-- `s-oko-i-powieki`: pliki przypisują różne rodziny: Mapa skóry (forma „narząd”), Tablica porównawcza (forma „Tablica porównawcza”) – przyjęta nazwana wprost: Tablica porównawcza
-- `s-ogon-konski`: pliki przypisują różne rodziny: Schemat połączeń (forma „układ”), Tablica powierzchni (forma „Tablica powierzchni”) – przyjęta nazwana wprost: Tablica powierzchni
-- `s-szczelina-oczodolowa`: pliki przypisują różne rodziny: Tablica powierzchni (forma „miejsca”), Przekrój (forma „Przekrój”) – przyjęta nazwana wprost: Przekrój
-- `s-ucho`: pliki przypisują różne rodziny: Mapa skóry (forma „narząd”), Przekrój narządu (forma „Przekrój narządu”) – przyjęta nazwana wprost: Przekrój narządu
+Brak.
 
-## Ostrzeżenia skryptu (13)
+## Ostrzeżenia skryptu (9)
 
 - sceny_obwodowy.json: `s-przekroje-konczyny-gornej` bez pola `ryciny`
 - sceny_obwodowy.json: `s-przekroje-konczyny-dolnej` bez pola `ryciny`
 - sceny_obwodowy.json: `s-miesnie-glowy-i-szyi` bez pola `ryciny`
-- sceny_obwodowy.json: `s-czesc-srodscienna` bez pola `ryciny`
-- sceny_obwodowy.json: `s-narzady-dwa-uklady` bez pola `ryciny`
 - sceny_drogi-opony.json: `s-zyly-mozdzku` bez pola `ryciny`
 - sceny_rdzen.json: `s-podzial-ukladu-nerwowego` bez pola `ryciny`
 - sceny_rdzen.json: `s-od-jadra-do-drogi` bez pola `ryciny`
-- sceny_ucho.json: `s-trabka-dziecko-i-dorosly` bez pola `ryciny`
-- sceny_ucho.json: `s-tetnice-ucha` bez pola `ryciny`
 - sceny_skora.json: `s-skora-bruzdy-szwy-kaletki` bez pola `ryciny`
 - sceny_skora.json: `s-sutek-naczynia` bez pola `ryciny`
 - sceny_skora.json: `s-wlosy-rodzaje` bez pola `ryciny`

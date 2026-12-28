@@ -52,7 +52,14 @@ for _rodzina, _odmiana, _formy in (
 # pary wskazane przez koordynatora – do zrobienia razem (zdania z plików skrypt czyta sam); można dopisywać
 RAZEM = [('s-przekroj-czolowy-miedzymozgowia', 's-przekroj-czolowy-ciala-suteczkowate'),
          ('o-oczodol', 'o-miesnie-oka'),
-         ('s-drogi-rdzenia-na-przekroju', 's-trzy-sznury')]
+         ('s-drogi-rdzenia-na-przekroju', 's-trzy-sznury'),
+         # z rewizji rejestrów: różne sceny, ale ten sam rysunek albo te same drobne kształty
+         ('s-czesc-srodkowa-komory', 's-komora-trzecia-strop'),
+         ('s-torebka-wewnetrzna-czesci', 's-torebka-wewnetrzna-drogi'), ('s-torebka-wewnetrzna-drogi', 's-torebka-somatotopia'),
+         ('s-droga-wzrokowa', 's-droga-wzrokowa-uszkodzenia'),
+         ('s-kora-mozdzku-warstwy', 's-kora-mozdzku-obwod'),
+         ('s-receptory-skory', 's-receptory-co-odbieraja'),
+         ('s-trabka-sluchowa', 's-trabka-sluchowa-miesnie')]
 PROG_RAZEM = 0.6  # udział wspólnych struktur (wspólne / wszystkie) przy tej samej rodzinie
 
 # zdanie mówiące o wspólnym cięciu, rysunku podstawowym albo bryle (nie o samej granicy czy kolejności)

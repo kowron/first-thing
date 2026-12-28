@@ -1,8 +1,8 @@
 # Rejestr struktur: pień mózgu
 
-242 struktur – to samo co w `rejestr_pien.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_pien.json`. Na końcu 137 odsyłaczy: struktury z innych części atlasu, które pojawiają się w scenach pnia.
+242 struktur z pełnym wpisem – to samo co w `rejestr_pien.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_pien.json`. Na końcu odsyłacze (137): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka) · p1–p4: poziom · gdzie (3D, S – schemat) · rodzaj włókien lub jądra · czy jest gotowa bryła 3D („miejsce” – bruzda, pole lub dołek do zaznaczenia na bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -12,18 +12,20 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 | – rdzeń przedłużony | 39 |
 | – most | 26 |
 | – śródmózgowie | 55 |
-| – nakrywka tyłomózgowia | 1 |
 | – dół równoległoboczny | 21 |
 | – wstęgi | 7 |
-| – pęczek podłużny przyśrodkowy | 3 |
-| – pęczek podłużny grzbietowy | 1 |
-| – droga środkowa nakrywki | 1 |
 | – jądra nerwów czaszkowych | 62 |
 | – twór siatkowaty | 25 |
 
 ## pień mózgu
 
 - pień mózgu – *truncus cerebri* · s. 122 · p1 · 3D+S · nazwa zbiorcza · `pien-mozgu`
+  - nakrywka tyłomózgowia – *tegmentum rhombencephali* · s. 154 · p4 · S · nazwa zbiorcza · `nakrywka-tylomozgowia`
+  - pęczek podłużny przyśrodkowy – *fasciculus longitudinalis medialis* · s. 248 · p2 · 3D+S · bryły brak · `peczek-podluzny-przysrodkowy`
+    - droga przedsionkowo-podłużna – *tractus vestibulolongitudinalis* · s. 249 · p4 · S · `droga-przedsionkowo-podluzna`
+    - droga śródmiąższowo-podłużna – *tractus interstitiolongitudinalis* · s. 250 · p4 · S · `droga-srodmiazszowo-podluzna`
+  - pęczek podłużny grzbietowy – *fasciculus longitudinalis dorsalis* · s. 243 · p4 · 3D+S · bryły brak · `peczek-podluzny-grzbietowy`
+  - droga środkowa nakrywki – *tractus tegmentalis centralis* · s. 250 · p3 · 3D+S · bryły brak · `droga-srodkowa-nakrywki`
 
 ### rdzeń przedłużony
 
@@ -104,7 +106,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - odnogi mózgu – *crura cerebri* · s. 233 · p2 · 3D+S · bryła jest · `odnogi-mozgu`
       - bruzda przyśrodkowa odnogi mózgu – *sulcus medialis cruris cerebri* · s. 234 · p3 · 3D+S · miejsce · `bruzda-przysrodkowa-odnogi-mozgu`
       - bruzda boczna odnogi mózgu – *sulcus lateralis cruris cerebri* · s. 234 · p3 · 3D+S · miejsce · `bruzda-boczna-odnogi-mozgu`
-      - droga korowo-jądrowa – *tractus corticonuclearis* · s. 240 · p4 · S · ruchowe · `droga-korowo-jadrowa`
+      - droga korowo-jądrowa – *tractus corticonuclearis* · s. 240 · p4 · 3D+S · ruchowe · bryły brak · `droga-korowo-jadrowa`
         - droga korowo-jądrowa przyśrodkowa – *tractus corticonuclearis medialis* · s. 240 · p4 · S · ruchowe · `droga-korowo-jadrowa-przysrodkowa`
         - droga korowo-jądrowa boczna – *tractus corticonuclearis lateralis* · s. 240 · p4 · S · ruchowe · `droga-korowo-jadrowa-boczna`
       - droga korowo-siatkowa – *tractus corticoreticularis* · s. 240 · p4 · S · `droga-korowo-siatkowa`
@@ -124,7 +126,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
       - skrzyżowanie grzbietowe nakrywki – *decussatio tegmenti dorsalis* · s. 253 · p4 · 3D+S · bryły brak · `skrzyzowanie-grzbietowe-nakrywki`
       - jądro międzykonarowe – *nucleus interpeduncularis* · s. 247 · p4 · 3D+S · bryły brak · `jadro-miedzykonarowe`
         - droga suteczkowo-międzykonarowa – *tractus mamillointerpeduncularis* · s. 247 · p4 · S · `droga-suteczkowo-miedzykonarowa`
-        - pęczek tyłozgięty – *fasciculus retroflexus* · s. 247 · p4 · S · `peczek-tylozgiety`
+        - pęczek tyłozgięty – *fasciculus retroflexus* · s. 247 · p4 · 3D+S · bryły brak · `peczek-tylozgiety`
       - jądro śródmiąższowe – *nucleus interstitialis* · s. 244 · p4 · 3D+S · bryły brak · `jadro-srodmiazszowe`
   - dół międzykonarowy – *fossa interpeduncularis* · s. 234 · p2 · 3D+S · miejsce · `dol-miedzykonarowy`
     - zachyłek przedni dołu międzykonarowego – *recessus anterior fossae interpeduncularis* · s. 234 · p4 · 3D+S · miejsce · `zachylek-przedni-dolu-miedzykonarowego`
@@ -153,8 +155,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - konar górny móżdżku – *pedunculus cerebellaris superior* · s. 248 · p2 · 3D+S · bryła jest · `konar-gorny-mozdzku`
     - skrzyżowanie konarów górnych móżdżku – *decussatio pedunculorum cerebellarium superiorum* · s. 248 · p3 · 3D+S · bryły brak · `skrzyzowanie-konarow-gornych-mozdzku`
   - wodociąg mózgu – *aqueductus cerebri* · s. 237 · p2 · 3D+S · bryła jest · `wodociag-mozgu`
-
-- nakrywka tyłomózgowia – *tegmentum rhombencephali* · s. 154 · p4 · S · nazwa zbiorcza · `nakrywka-tylomozgowia`
 
 ### dół równoległoboczny
 
@@ -189,14 +189,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - wstęga boczna – *lemniscus lateralis* · s. 163 · p2 · 3D+S · czuciowe · bryły brak · `wstega-boczna`
     - jądra wstęgi bocznej – *nuclei lemnisci lateralis* · s. 163 · p4 · 3D+S · czuciowe · bryły brak · `jadra-wstegi-bocznej`
       - jądro tylne wstęgi bocznej – *nucleus lemnisci lateralis posterior* · s. 237 · p4 · S · czuciowe · `jadro-tylne-wstegi-bocznej`
-
-- pęczek podłużny przyśrodkowy – *fasciculus longitudinalis medialis* · s. 248 · p2 · 3D+S · bryły brak · `peczek-podluzny-przysrodkowy`
-  - droga przedsionkowo-podłużna – *tractus vestibulolongitudinalis* · s. 249 · p4 · S · `droga-przedsionkowo-podluzna`
-  - droga śródmiąższowo-podłużna – *tractus interstitiolongitudinalis* · s. 250 · p4 · S · `droga-srodmiazszowo-podluzna`
-
-- pęczek podłużny grzbietowy – *fasciculus longitudinalis dorsalis* · s. 243 · p4 · 3D+S · bryły brak · `peczek-podluzny-grzbietowy`
-
-- droga środkowa nakrywki – *tractus tegmentalis centralis* · s. 250 · p3 · 3D+S · bryły brak · `droga-srodkowa-nakrywki`
 
 ### jądra nerwów czaszkowych
 
@@ -291,11 +283,11 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
   - ośrodki snu i czuwania · s. 171 · p4 · S · ×2 · `osrodki-snu-i-czuwania`
   - droga noradrenergiczna brzuszna · s. 168 · p4 · S · `droga-noradrenergiczna-brzuszna`
 
-## Odsyłacze do innych części
+## Odsyłacze
 
-Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze podanej części.
+Pełny wpis jest w rejestrze podanym w nagłówku.
 
-### Część obwodowa
+### obwodowy układ nerwowy: `rejestr_obwodowy.json` (33)
 
 - nerw błędny – *nervus vagus* · t. V, s. 161 · `nerw-bledny`
 - nerw bloczkowy – *nervus trochlearis* · t. V, s. 161 · `nerw-bloczkowy`
@@ -311,8 +303,6 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - nerw wzrokowy – *nervus opticus* · t. V, s. 161 · `nerw-wzrokowy`
 - nerwy czaszkowe – *nervi craniales* · t. V, s. 161 · `nerwy-czaszkowe`
 - nerwy węchowe – *nervi olfactorii* · t. V, s. 161 · `nerwy-wechowe`
-- opuszka węchowa – *bulbus olfactorius* · t. V, s. 166 · `opuszka-wechowa`
-- pasmo węchowe – *tractus olfactorius* · t. V, s. 167 · `pasmo-wechowe`
 - pasmo wzrokowe – *tractus opticus* · t. V, s. 169 · `pasmo-wzrokowe`
 - skrzyżowanie wzrokowe – *chiasma opticum* · t. V, s. 169 · `skrzyzowanie-wzrokowe`
 - część przedsionkowa nerwu przedsionkowo-ślimakowego – *pars vestibularis nervi vestibulocochlearis* · t. V, s. 170 · `czesc-przedsionkowa-nerwu-przedsionkowo-slimakowego`
@@ -321,7 +311,6 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - zwój spiralny – *ganglion spirale* · t. V, s. 170 · `zwoj-spiralny`
 - kąt móżdżkowo-mostowy · t. V, s. 172 · `kat-mozdzkowo-mostowy`
 - korzeń okoruchowy zwoju rzęskowego – *radix oculomotoria ganglii ciliaris* · t. V, s. 176 · `korzen-okoruchowy-zwoju-rzeskowego`
-- wędzidełko zasłony rdzeniowej górnej – *frenulum veli medullaris superioris* · t. V, s. 178 · `wedzidelko-zaslony-rdzeniowej-gornej`
 - część mniejsza nerwu trójdzielnego – *portio minor nervi trigemini* · t. V, s. 181 · `czesc-mniejsza-nerwu-trojdzielnego`
 - część większa nerwu trójdzielnego – *portio major nervi trigemini* · t. V, s. 181 · `czesc-wieksza-nerwu-trojdzielnego`
 - zwój troisty – *ganglion trigeminale* · t. V, s. 181 · `zwoj-troisty`
@@ -334,53 +323,29 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - korzenie czaszkowe nerwu dodatkowego – *radices craniales nervi accessorii* · t. V, s. 238 · `korzenie-czaszkowe-nerwu-dodatkowego`
 - korzenie rdzeniowe nerwu dodatkowego – *radices spinales nervi accessorii* · t. V, s. 238 · `korzenie-rdzeniowe-nerwu-dodatkowego`
 
-### Rdzeń kręgowy
+### kresomózgowie: `rejestr_kresomozgowie.json` (19)
 
-- rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
-- sznur przedni – *funiculus anterior* · t. IV, s. 63 · `sznur-przedni`
-- róg przedni rdzenia kręgowego – *cornu anterius medullae spinalis* · t. IV, s. 69 · `rog-przedni-rdzenia-kregowego`
-- róg tylny rdzenia kręgowego – *cornu posterius medullae spinalis* · t. IV, s. 69 · `rog-tylny-rdzenia-kregowego`
-- istota galaretowata – *substantia gelatinosa* · t. IV, s. 70 · `istota-galaretowata`
-- droga rdzeniowo-wzgórzowa boczna – *tractus spinothalamicus lateralis* · t. IV, s. 94 · `droga-rdzeniowo-wzgorzowa-boczna`
-- droga rdzeniowo-pokrywowa – *tractus spinotectalis* · t. IV, s. 96 · `droga-rdzeniowo-pokrywowa`
-- droga rdzeniowo-wzgórzowa przednia – *tractus spinothalamicus anterior* · t. IV, s. 97 · `droga-rdzeniowo-wzgorzowa-przednia`
-- drogi rdzeniowo-opuszkowe – *tractus spinobulbares* · t. IV, s. 98 · `drogi-rdzeniowo-opuszkowe`
-- droga rdzeniowo-móżdżkowa tylna – *tractus spinocerebellaris posterior* · t. IV, s. 101 · `droga-rdzeniowo-mozdzkowa-tylna`
-- droga rdzeniowo-móżdżkowa przednia – *tractus spinocerebellaris anterior* · t. IV, s. 103 · `droga-rdzeniowo-mozdzkowa-przednia`
-- droga rdzeniowo-oliwkowa – *tractus spinoolivaris* · t. IV, s. 104 · `droga-rdzeniowo-oliwkowa`
-- drogi korowo-rdzeniowe – *tractus corticospinales* · t. IV, s. 104 · `drogi-korowo-rdzeniowe`
-- droga korowo-rdzeniowa boczna – *tractus corticospinalis lateralis* · t. IV, s. 106 · `droga-korowo-rdzeniowa-boczna`
-- droga korowo-rdzeniowa przednia – *tractus corticospinalis anterior* · t. IV, s. 107 · `droga-korowo-rdzeniowa-przednia`
-- droga czerwienno-rdzeniowa – *tractus rubrospinalis* · t. IV, s. 110 · `droga-czerwienno-rdzeniowa`
-- droga pokrywowo-rdzeniowa – *tractus tectospinalis* · t. IV, s. 111 · `droga-pokrywowo-rdzeniowa`
-- droga przedsionkowo-rdzeniowa – *tractus vestibulospinalis* · t. IV, s. 111 · `droga-przedsionkowo-rdzeniowa`
-- droga siatkowo-rdzeniowa boczna – *tractus reticulospinalis lateralis* · t. IV, s. 111 · `droga-siatkowo-rdzeniowa-boczna`
-- droga siatkowo-rdzeniowa przyśrodkowa – *tractus reticulospinalis medialis* · t. IV, s. 111 · `droga-siatkowo-rdzeniowa-przysrodkowa`
-- drogi siatkowo-rdzeniowe – *tractus reticulospinales* · t. IV, s. 111 · `drogi-siatkowo-rdzeniowe`
-- droga oliwkowo-rdzeniowa – *tractus olivospinalis* · t. IV, s. 112 · `droga-oliwkowo-rdzeniowa`
-- droga rdzeniowo-siatkowa – *tractus spinoreticularis* · t. IV, s. 113 · `droga-rdzeniowo-siatkowa`
+- opuszka węchowa – *bulbus olfactorius* · t. IV, s. 361 · `opuszka-wechowa`
+- pasmo węchowe – *tractus olfactorius* · t. IV, s. 365 · `pasmo-wechowe`
+- płat ciemieniowy – *lobus parietalis* · t. IV, s. 316 · `plat-ciemieniowy`
+- płat czołowy – *lobus frontalis* · t. IV, s. 316 · `plat-czolowy`
+- płat potyliczny – *lobus occipitalis* · t. IV, s. 316 · `plat-potyliczny`
+- płat skroniowy – *lobus temporalis* · t. IV, s. 316 · `plat-skroniowy`
+- zakręt przedśrodkowy – *gyrus precentralis* · t. IV, s. 319 · `zakret-przedsrodkowy`
+- kora mózgu – *cortex cerebri* · t. IV, s. 342 · `kora-mozgu`
+- układ limbiczny · t. IV, s. 361 · `uklad-limbiczny`
+- gałka blada – *globus pallidus* · t. IV, s. 382 · `galka-blada`
+- prążkowie – *striatum* · t. IV, s. 382 · `prazkowie`
+- włókna z istoty czarnej do prążkowia – *tractus nigrostriatalis* · t. IV, s. 383 · `wlokna-z-istoty-czarnej-do-prazkowia`
+- połączenia prążkowia z istotą czarną – *tractus striatonigralis* · t. IV, s. 384 · `polaczenia-prazkowia-z-istota-czarna`
+- włókna z gałki bladej do istoty czarnej – *tractus pallidonigralis* · t. IV, s. 384 · `wlokna-z-galki-bladej-do-istoty-czarnej`
+- ciało migdałowate – *corpus amygdaloideum* · t. IV, s. 386 · `cialo-migdalowate`
+- kolano torebki wewnętrznej – *genu capsulae internae* · t. IV, s. 388 · `kolano-torebki-wewnetrznej`
+- odnoga tylna torebki wewnętrznej – *crus posterius capsulae internae* · t. IV, s. 388 · `odnoga-tylna-torebki-wewnetrznej`
+- połączenia kory z istotą czarną – *tractus corticonigralis* · t. IV, s. 392 · `polaczenia-kory-z-istota-czarna`
+- połączenia kory z jądrem czerwiennym – *tractus corticorubralis* · t. IV, s. 392 · `polaczenia-kory-z-jadrem-czerwiennym`
 
-### Móżdżek
-
-- móżdżek – *cerebellum* · t. IV, s. 195 · `mozdzek`
-- jądra móżdżku – *nuclei cerebelli* · t. IV, s. 204 · `jadra-mozdzku`
-- jądro zębate – *nucleus dentatus* · t. IV, s. 215 · `jadro-zebate`
-- jądro wierzchu – *nucleus fastigii* · t. IV, s. 217 · `jadro-wierzchu`
-- droga przedsionkowo-móżdżkowa – *tractus vestibulocerebellaris* · t. IV, s. 220 · `droga-przedsionkowo-mozdzkowa`
-- droga mostowo-móżdżkowa – *tractus pontocerebellaris* · t. IV, s. 221 · `droga-mostowo-mozdzkowa`
-- droga siatkowo-móżdżkowa – *tractus reticulocerebellaris* · t. IV, s. 221 · `droga-siatkowo-mozdzkowa`
-- droga móżdżkowo-przedsionkowa – *tractus cerebellovestibularis* · t. IV, s. 222 · `droga-mozdzkowo-przedsionkowa`
-- droga móżdżkowo-siatkowa dolna – *tractus cerebelloreticularis inferior* · t. IV, s. 222 · `droga-mozdzkowo-siatkowa-dolna`
-- droga móżdżkowo-czerwienna – *tractus cerebellorubralis* · t. IV, s. 223 · `droga-mozdzkowo-czerwienna`
-- droga móżdżkowo-siatkowa górna – *tractus cerebelloreticularis superior* · t. IV, s. 223 · `droga-mozdzkowo-siatkowa-gorna`
-- droga móżdżkowo-siatkowa środkowa – *tractus cerebelloreticularis medius* · t. IV, s. 223 · `droga-mozdzkowo-siatkowa-srodkowa`
-- droga móżdżkowo-wzgórzowa – *tractus cerebellothalamicus* · t. IV, s. 223 · `droga-mozdzkowo-wzgorzowa`
-- komora czwarta – *ventriculus quartus* · t. IV, s. 225 · `komora-czwarta`
-- zasłona rdzeniowa górna – *velum medullare superius* · t. IV, s. 227 · `zaslona-rdzeniowa-gorna`
-- taśma komory czwartej – *tenia ventriculi quarti* · t. IV, s. 228 · `tasma-komory-czwartej`
-- zachyłek boczny komory czwartej – *recessus lateralis ventriculi quarti* · t. IV, s. 228 · `zachylek-boczny-komory-czwartej`
-
-### Międzymózgowie
+### międzymózgowie: `rejestr_miedzymozgowie.json` (21)
 
 - podwzgórze – *hypothalamus* · t. IV, s. 260 · `podwzgorze`
 - wzgórze – *thalamus* · t. IV, s. 260 · `wzgorze`
@@ -404,28 +369,26 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - jądro niskowzgórzowe – *nucleus subthalamicus* · t. IV, s. 296 · `jadro-niskowzgorzowe`
 - jądra ciała suteczkowatego – *nuclei corporis mamillaris* · t. IV, s. 298 · `jadra-ciala-suteczkowatego`
 
-### Kresomózgowie
+### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (41)
 
-- płat ciemieniowy – *lobus parietalis* · t. IV, s. 316 · `plat-ciemieniowy`
-- płat czołowy – *lobus frontalis* · t. IV, s. 316 · `plat-czolowy`
-- płat potyliczny – *lobus occipitalis* · t. IV, s. 316 · `plat-potyliczny`
-- płat skroniowy – *lobus temporalis* · t. IV, s. 316 · `plat-skroniowy`
-- zakręt przedśrodkowy – *gyrus precentralis* · t. IV, s. 319 · `zakret-przedsrodkowy`
-- kora mózgu – *cortex cerebri* · t. IV, s. 342 · `kora-mozgu`
-- układ limbiczny · t. IV, s. 361 · `uklad-limbiczny`
-- gałka blada – *globus pallidus* · t. IV, s. 382 · `galka-blada`
-- prążkowie – *striatum* · t. IV, s. 382 · `prazkowie`
-- włókna z istoty czarnej do prążkowia – *tractus nigrostriatalis* · t. IV, s. 383 · `wlokna-z-istoty-czarnej-do-prazkowia`
-- połączenia prążkowia z istotą czarną – *tractus striatonigralis* · t. IV, s. 384 · `polaczenia-prazkowia-z-istota-czarna`
-- włókna z gałki bladej do istoty czarnej – *tractus pallidonigralis* · t. IV, s. 384 · `wlokna-z-galki-bladej-do-istoty-czarnej`
-- ciało migdałowate – *corpus amygdaloideum* · t. IV, s. 386 · `cialo-migdalowate`
-- kolano torebki wewnętrznej – *genu capsulae internae* · t. IV, s. 388 · `kolano-torebki-wewnetrznej`
-- odnoga tylna torebki wewnętrznej – *crus posterius capsulae internae* · t. IV, s. 388 · `odnoga-tylna-torebki-wewnetrznej`
-- połączenia kory z istotą czarną – *tractus corticonigralis* · t. IV, s. 392 · `polaczenia-kory-z-istota-czarna`
-- połączenia kory z jądrem czerwiennym – *tractus corticorubralis* · t. IV, s. 392 · `polaczenia-kory-z-jadrem-czerwiennym`
-
-### Drogi nerwowe, naczynia i opony
-
+- droga rdzeniowo-wzgórzowa boczna – *tractus spinothalamicus lateralis* · t. IV, s. 94 · `droga-rdzeniowo-wzgorzowa-boczna`
+- droga rdzeniowo-pokrywowa – *tractus spinotectalis* · t. IV, s. 96 · `droga-rdzeniowo-pokrywowa`
+- droga rdzeniowo-wzgórzowa przednia – *tractus spinothalamicus anterior* · t. IV, s. 97 · `droga-rdzeniowo-wzgorzowa-przednia`
+- drogi rdzeniowo-opuszkowe – *tractus spinobulbares* · t. IV, s. 98 · `drogi-rdzeniowo-opuszkowe`
+- droga rdzeniowo-móżdżkowa tylna – *tractus spinocerebellaris posterior* · t. IV, s. 101 · `droga-rdzeniowo-mozdzkowa-tylna`
+- droga rdzeniowo-móżdżkowa przednia – *tractus spinocerebellaris anterior* · t. IV, s. 103 · `droga-rdzeniowo-mozdzkowa-przednia`
+- droga rdzeniowo-oliwkowa – *tractus spinoolivaris* · t. IV, s. 104 · `droga-rdzeniowo-oliwkowa`
+- drogi korowo-rdzeniowe – *tractus corticospinales* · t. IV, s. 104 · `drogi-korowo-rdzeniowe`
+- droga korowo-rdzeniowa boczna – *tractus corticospinalis lateralis* · t. IV, s. 106 · `droga-korowo-rdzeniowa-boczna`
+- droga korowo-rdzeniowa przednia – *tractus corticospinalis anterior* · t. IV, s. 107 · `droga-korowo-rdzeniowa-przednia`
+- droga czerwienno-rdzeniowa – *tractus rubrospinalis* · t. IV, s. 110 · `droga-czerwienno-rdzeniowa`
+- droga pokrywowo-rdzeniowa – *tractus tectospinalis* · t. IV, s. 111 · `droga-pokrywowo-rdzeniowa`
+- droga przedsionkowo-rdzeniowa – *tractus vestibulospinalis* · t. IV, s. 111 · `droga-przedsionkowo-rdzeniowa`
+- droga siatkowo-rdzeniowa boczna – *tractus reticulospinalis lateralis* · t. IV, s. 111 · `droga-siatkowo-rdzeniowa-boczna`
+- droga siatkowo-rdzeniowa przyśrodkowa – *tractus reticulospinalis medialis* · t. IV, s. 111 · `droga-siatkowo-rdzeniowa-przysrodkowa`
+- drogi siatkowo-rdzeniowe – *tractus reticulospinales* · t. IV, s. 111 · `drogi-siatkowo-rdzeniowe`
+- droga oliwkowo-rdzeniowa – *tractus olivospinalis* · t. IV, s. 112 · `droga-oliwkowo-rdzeniowa`
+- droga rdzeniowo-siatkowa – *tractus spinoreticularis* · t. IV, s. 113 · `droga-rdzeniowo-siatkowa`
 - droga korowo-pokrywowa – *tractus corticotectalis* · t. IV, s. 408 · `droga-korowo-pokrywowa`
 - droga siatkówkowo-pokrywowa – *tractus retinotectalis* · t. IV, s. 408 · `droga-siatkowkowo-pokrywowa`
 - promienistość słuchowa – *radiatio acustica* · t. IV, s. 410 · `promienistosc-sluchowa`
@@ -449,3 +412,32 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - tętnica pokrywy dolna dodatkowa – *arteria tecti inferior accessoria* · t. IV, s. 434 · `tetnica-pokrywy-dolna-dodatkowa`
 - tętnica pokrywy górna – *arteria tecti superior* · t. IV, s. 434 · `tetnica-pokrywy-gorna`
 - tętnica pokrywy środkowa – *arteria tecti media* · t. IV, s. 434 · `tetnica-pokrywy-srodkowa`
+
+### rdzeń kręgowy i pojęcia ogólne: `rejestr_rdzen.json` (5)
+
+- rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
+- sznur przedni – *funiculus anterior* · t. IV, s. 63 · `sznur-przedni`
+- róg przedni rdzenia kręgowego – *cornu anterius medullae spinalis* · t. IV, s. 69 · `rog-przedni-rdzenia-kregowego`
+- róg tylny rdzenia kręgowego – *cornu posterius medullae spinalis* · t. IV, s. 69 · `rog-tylny-rdzenia-kregowego`
+- istota galaretowata – *substantia gelatinosa* · t. IV, s. 70 · `istota-galaretowata`
+
+### móżdżek i komora czwarta: `rejestr_mozdzek.json` (18)
+
+- wędzidełko zasłony rdzeniowej górnej – *frenulum veli medullaris superioris* · t. IV, s. 227 · `wedzidelko-zaslony-rdzeniowej-gornej`
+- móżdżek – *cerebellum* · t. IV, s. 195 · `mozdzek`
+- jądra móżdżku – *nuclei cerebelli* · t. IV, s. 204 · `jadra-mozdzku`
+- jądro zębate – *nucleus dentatus* · t. IV, s. 215 · `jadro-zebate`
+- jądro wierzchu – *nucleus fastigii* · t. IV, s. 217 · `jadro-wierzchu`
+- droga przedsionkowo-móżdżkowa – *tractus vestibulocerebellaris* · t. IV, s. 220 · `droga-przedsionkowo-mozdzkowa`
+- droga mostowo-móżdżkowa – *tractus pontocerebellaris* · t. IV, s. 221 · `droga-mostowo-mozdzkowa`
+- droga siatkowo-móżdżkowa – *tractus reticulocerebellaris* · t. IV, s. 221 · `droga-siatkowo-mozdzkowa`
+- droga móżdżkowo-przedsionkowa – *tractus cerebellovestibularis* · t. IV, s. 222 · `droga-mozdzkowo-przedsionkowa`
+- droga móżdżkowo-siatkowa dolna – *tractus cerebelloreticularis inferior* · t. IV, s. 222 · `droga-mozdzkowo-siatkowa-dolna`
+- droga móżdżkowo-czerwienna – *tractus cerebellorubralis* · t. IV, s. 223 · `droga-mozdzkowo-czerwienna`
+- droga móżdżkowo-siatkowa górna – *tractus cerebelloreticularis superior* · t. IV, s. 223 · `droga-mozdzkowo-siatkowa-gorna`
+- droga móżdżkowo-siatkowa środkowa – *tractus cerebelloreticularis medius* · t. IV, s. 223 · `droga-mozdzkowo-siatkowa-srodkowa`
+- droga móżdżkowo-wzgórzowa – *tractus cerebellothalamicus* · t. IV, s. 223 · `droga-mozdzkowo-wzgorzowa`
+- komora czwarta – *ventriculus quartus* · t. IV, s. 225 · `komora-czwarta`
+- zasłona rdzeniowa górna – *velum medullare superius* · t. IV, s. 227 · `zaslona-rdzeniowa-gorna`
+- taśma komory czwartej – *tenia ventriculi quarti* · t. IV, s. 228 · `tasma-komory-czwartej`
+- zachyłek boczny komory czwartej – *recessus lateralis ventriculi quarti* · t. IV, s. 228 · `zachylek-boczny-komory-czwartej`
