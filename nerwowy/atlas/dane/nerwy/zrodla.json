@@ -33,5 +33,12 @@
   "licUrl": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/",
   "zmiany": "wpasowanie w głowę postaci, wygładzone i uproszczone siatki policzone z etykiet, dodany podział istoty białej (torebki, blaszki rdzenne, wieniec promienisty), rysunki przekrojów, kolory, nazwy; pliki *-allen*"
+ },
+ "aan": {
+  "n": "Drobne jądra pnia: Harvard Ascending Arousal Network Atlas 2.0 (Edlow, Kinney i in.), doi:10.5061/dryad.zw3r228d2",
+  "lic": "CC0 1.0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "url": "https://doi.org/10.5061/dryad.zw3r228d2",
+  "zmiany": "siatki z wokseli, wpasowanie w głowę postaci, wygładzenie, uproszczenie; pliki *-aan*"
  }
 }

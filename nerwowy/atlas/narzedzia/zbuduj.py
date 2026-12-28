@@ -339,7 +339,7 @@ def nerwy():
     WI = widoki_scen(); jest_ = lambda L: [s_ for s_ in L if s_ in mam or any(g_['id'] == s_ for g_ in gr)]
     for k, q in ok.items():
         if 'widoki' not in q: continue
-        W_ = []
+        W_ = []; pt_ = {b for b, w in opB.items() if w.get('wid') and w['ok'] == k}; q['st'] = sorted({*q.get('st', []), *(i for i, p in enumerate(S) if pt_ & set(p.get('bryly') or []))}); q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(g_['id'] for g_ in gr if pt_ & set(g_.get('bryly') or []))]))          # struktura, która ma pole na przekroju, należy do okolicy
         for w in q.pop('widoki'):
             sc = WI.get(w['id'], {}); w = {k_: v for k_, v in w.items() if k_ != 'podpisy'} | {'n': w.get('n') or sc.get('tytul', w['id']).split(' – ')[0].lower(), 'pod': jest_([slug(x) for x in w.get('podpisy') or w.get('pod') or sc.get('podpisy') or q.get('pod', [])])}
             q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(s_ for s_ in [*sc.get('struktury', []), *w['pod']] if any(g_['id'] == s_ for g_ in gr))])); q['st'] = sorted({*q.get('st', []), *(i for s_ in [*sc.get('struktury', []), *w['pod']] for i in mam.get(s_, []))}); W_.append(w)

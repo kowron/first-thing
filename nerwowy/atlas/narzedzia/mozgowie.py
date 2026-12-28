@@ -156,6 +156,22 @@ def plaszczyzna(czolowy=None, poziomy=None, strzalkowy=None, pochyl=0., od_tylu=
     p = do_ciala([q])[0]; u, v = J(u), J(v); v = v-u*(u@v); v /= np.linalg.norm(v); n = np.cross(u, v); az = float(np.degrees(np.arctan2(n[0], -n[1]))) if np.hypot(*n[:2]) > .35 or poziomy is None else 180.; return dict(p=[round(float(x), 2) for x in p], n=[round(float(x), 4) for x in n], u=u, v=v, az=round(az, 1), el=round(float(np.degrees(np.arcsin(n[2]))), 1))
 
 
+# pola na przekrojach, wspólne dla wszystkich okolic: nazwa z rejestru → (etykiety wolumenu, barwa). Ta sama struktura ma w całym atlasie ten sam kolor; z niej też bierze barwę O.z_mozgowia. Kolejność ma znaczenie: etykieta trafia do pierwszego pola, które ją wymienia
+_t = lambda n, b: (f'{n} torebki wewnętrznej', ([f'{n} torebki wewnętrznej'], b))
+POLA = dict([('jądro ogoniaste', (['jądro ogoniaste'], '#9A78EA')), ('skorupa', (['skorupa'], '#C584DF')), ('gałka blada boczna', (['external segment of globus pallidus'], '#F2AFD6')), ('gałka blada przyśrodkowa', (['internal segment of globus pallidus'], '#E584BC')), ('przedmurze', (['claustrum'], '#6F57CC')),
+    ('jądro półleżące', (['nucleus accumbens'], '#7A70E2')), ('ciało migdałowate', (['ciało migdałowate', 'guzek migdałowaty'], '#A85BB0')), ('istota bezimienna', (['istota bezimienna'], '#CBB4EC')), ('pasma istoty szarej między jądrem ogoniastym a skorupą', (['pasma istoty szarej między jądrem ogoniastym a skorupą'], '#B07DE2')), ('jądro prążka krańcowego', (['bed nucleus of stria terminalis'], '#8A66CF')),
+    _t('odnoga przednia', '#FFD56B'), _t('kolano', '#CC661C'), _t('odnoga tylna', '#F6B831'), _t('część nadsoczewkowa', '#FFEBAE'), _t('część zasoczewkowa', '#E28F1C'), _t('część podsoczewkowa', '#A3501F'), ('torebka zewnętrzna', (['torebka zewnętrzna'], '#F1BE4C')), ('torebka ostatnia', (['torebka ostatnia'], '#F7D98C')), ('wieniec promienisty', (['wieniec promienisty'], '#FBEBC4')), ('promienistość wzrokowa', (['optic radiation'], '#F8E3B0')),
+    ('ciało modzelowate', (['corpus callosum'], '#F1BE4C')), ('sklepienie', (['fornix'], '#E9B048')), ('spoidło przednie', (['anterior commissure'], '#E9A92B')), ('pasmo wzrokowe', (['optic tract'], '#E9A92B')), ('prążek krańcowy', (['prążek krańcowy'], '#E09B2F')), ('pęczek suteczkowo-wzgórzowy', (['mammillothalamic tract'], '#F4CF7E')), ('odnogi mózgu', (['cerebral peduncle (crus cerebri)'], '#F0C469')),
+    ('wzgórze', (['wzgórze'], '#8C8CEC')), ('ciało kolankowate boczne', (['dorsal lateral geniculate nucleus'], '#6E7BDD')), ('ciało kolankowate przyśrodkowe', (['medial geniculate nuclei'], '#9AA4F2')), ('jądro niskowzgórzowe', (['subthalamic nucleus'], '#B79BF0')), ('podwzgórze', (['podwzgórze'], '#D6B9EF')), ('pole przedwzrokowe', (['preoptic region of HTH'], '#D6B9EF')), ('szyszynka', (['pineal body'], '#D58FB4')),
+    ('hipokamp', (['hipokamp'], '#B4A9F1')), ('wyspa', (['short insular gyri', 'long insular gyri', 'limen insula'], '#A58AD8')), ('przegroda prawdziwa', (['septal nuclei'], '#CDB8F0')),
+    ('komora boczna', (['komora boczna'], '#7CC7DC')), ('komora trzecia', (['third ventricle'], '#5FB4D6')), ('wodociąg mózgu', (['cerebral aqueduct'], '#5FB4D6')), ('komora czwarta', (['fourth ventricle'], '#5FB4D6')),
+    ('istota czarna', (['substantia nigra'], '#6B559F')), ('jądro czerwienne', (['red nucleus'], '#D891B6')), ('jądro oliwki', (['inferior olive'], '#B97BC6')), ('jądra móżdżku', (['cerebellar deep nuclei'], '#9A78EA')), ('konar górny móżdżku', (['superior cerebellar peduncle (brachium conjunctivum)'], '#F1BE4C')), ('konar środkowy móżdżku', (['middle cerebellar peduncle'], '#F7D98C')), ('konar dolny móżdżku', (['inferior cerebellar peduncle'], '#E09B2F')),
+    ('śródmózgowie', (['śródmózgowie'], '#C9B6EE')), ('most', (['most'], '#C9B6EE')), ('rdzeń przedłużony', (['rdzeń przedłużony'], '#C9B6EE')), ('móżdżek', (['móżdżek'], '#C0ABE8'))])
+def barwa(nazwa):
+    """wspólna barwa struktury (None, gdy jej nie ma w POLA)"""
+    return POLA.get(nazwa, (None, None))[1]
+
+
 def przekroj(pl, spis, tlo=(('kora', ['kora']), ('istota-biala', None)), oczko=.25, gladko=.62, najmniej=1.2):
     """rysunek przekroju: dla każdej struktury jej pole na płaszczyźnie pl. spis: {nazwa: [etykiety]} od najważniejszej (ta sama etykieta trafia do pierwszej); tlo: reszta (None = wszystko, czego nikt nie wziął).
     Zwraca [dict(nazwa, str, v, t, pkt, obrys)] – płaskie siatki w układzie postaci, osobno lewa i prawa strona; struktury pośrodkowe w całości"""
@@ -249,13 +265,13 @@ def rury(osie, r=None, boki=8, krok=1.2):
 
 
 def siatka_lekka(klucz, poziom='m', strona='L'):
-    """gotowa siatka ze zbioru `lekkie` (S/nerw/atlas/zrodla_modeli/lekkie: Allen, Harvard AAN), dosunięta tak samo jak wolumen. Zwykle wystarcza siatka(); to jest dla brył spoza wolumenu, np. drobnych jąder pnia"""
+    """gotowa siatka ze zbioru `lekkie` (S/nerw/atlas/zrodla_modeli/lekkie: Allen, Harvard AAN), dosunięta tak samo jak wolumen. Zwykle wystarcza siatka(); to jest dla brył spoza wolumenu, np. drobnych jąder pnia. klucz – pole „klucz” w spis.json; strona='S' – bryła pośrodkowa w całości"""
     kat = SCRATCH/'nerw/atlas/zrodla_modeli/lekkie'; f = next(kat.glob(f'*/{klucz}_{poziom}.obj')); v, t = [], []
     for w in f.read_text().splitlines():
         if w[:2] == 'v ': v.append([float(x) for x in w.split()[1:4]])
         elif w[:2] == 'f ': t.append([int(x.split('/')[0])-1 for x in w.split()[1:4]])
     v, t = np.array(v), np.array(t); s = v[t][:, :, 0].mean(1); t = t[s > -.7] if strona == 'L' else t[s < -.7] if strona == 'P' else t; uz = np.unique(t); m = np.zeros(len(v), int); m[uz] = np.arange(len(uz)); v, t = v[uz], m[t]
-    C = v.copy(); z = np.where(v[:, 0] < -.7, -1, 1); C[:, 0] = -.65+np.abs(v[:, 0]+.7); g = C+_splajn(C); g[:, 0] = -.65+z*(g[:, 0]+.65); return dict(v=g, t=t, n=normalne(g, t), strona={'L': 'L+P', 'P': 'P'}.get(strona, 'S'))
+    C = v.copy(); z = np.where(v[:, 0] < -.7, -1, 1); C[:, 0] = -.65+np.abs(v[:, 0]+.7); g = C+_splajn(C); g[:, 0] = -.65+z*(g[:, 0]+.65); return dict(v=g, t=t, n=normalne(g, t), strona={'L': 'L+P', 'P': 'P'}.get(strona, 'S'), zr='aan' if 'aan' in f.parent.name else 'allen')
 
 
 if __name__ == '__main__':

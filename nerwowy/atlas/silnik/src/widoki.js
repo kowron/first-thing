@@ -10,7 +10,7 @@ export const Widoki = {
   widokTeraz() { const W = this.widokiOkolicy(); return W.find(w => w.id === this.wid) || W[0] || null; },
   /** pole okolicy z nałożonym widokiem: kadr, strona napisów, poziom… (kadr na telefon i na ekran pionowy z okolicy nie obowiązuje, gdy widok ma własny) */
   zWidokiem(q, w = q && this.okol && q === this.okolicaTeraz() ? this.widokTeraz() : null) { if (!w) return q; const wl = w.cel || w.szer || w.az != null; return { ...q, ...w, tlo: q.tlo, n: q.n, pod: w.pod || q.pod, st: q.st, tel: w.tel || (wl ? null : q.tel), pion: w.pion || (wl ? null : q.pion) }; },
-  /** przejście do widoku: kamera leci, warstwy przenikają się, płaszczyzna cięcia wsuwa się w bryły. o: {lot: false – od razu} */
+  /** przejście do widoku: kamera leci, warstwy przenikają się, płaszczyzna cięcia wsuwa się w bryły. o: {czas: ms, 0 – od razu; lot: false – bez ruchu kamery} */
   ustWidok(id, o = {}) {
     const q = this.sk && this.okolicaTeraz(), W = this.widokiOkolicy(), w = W.find(x => x.id === id) || W[0]; if (!q || !w) return Promise.resolve(false); const zmiana = this.wid !== w.id; this.wid = w.id; const k = this.kadrOkolicy(q); this.okM = Math.max(1, k.skala / this.K.calosc());
     if (w.gleb && this.wezlyGl().some(g => g.id === w.gleb)) this.gleb = w.gleb; else if (zmiana && w.gleb === undefined && this.wlasneGl) this.gleb = this.wezelStart(this.wezlyGl()); if (q.rozsun) { this.rozsuniecie = w.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); }

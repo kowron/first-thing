@@ -36,12 +36,14 @@ Stare atlasy są nietknięte.
 ```
 dane/nerwy/<okolica>.py       opis przebiegów i brył – źródło prawdy (jeden plik = jedna okolica)
 dane/nerwy/bryly/             własne siatki okolic (źródła, gdy nie liczy ich sam plik okolicy)
+  mozgowie_objetosc.npz       wolumen mózgowia: 158 etykiet co 0,5 mm i dopasowanie do naszej głowy; mozgowie_podstawa.npz – wspólne bryły
 dane/nerwy/gotowe/            wynik: osie, promienie, bryły – przebudowuje scalający
 dane/nerwy/okolice.json       kamera całej postaci i nazwy, które na niej stoją (nazwa, struktura, dokąd prowadzi, strona, punkt)
 dane/nerwy/punkty.json        punkty orientacyjne na kościach
 dane/nerwy/zrodla.json        podpisy i licencje modeli („Źródła modeli” w atlasie)
 dane/rejestr_*.json, sceny_*.json   rejestry struktur i scen (czytane automatycznie, także nowe)
-narzedzia/                    narzędzia autora, budowanie, pomiar; przyklad_bryly.py – wzór okolicy z bryłami
+narzedzia/                    narzędzia autora, budowanie, pomiar; przyklad_bryly.py – bryła obrotowa i błona kulista
+  mozgowie.py                 bryły i przekroje z wolumenu mózgowia; mozgowie_podstawa.py i mozgowie_objetosc.py – jednorazowe przygotowanie danych
 silnik/src/                   silnik;  wyglad.js – wszystko, co da się stroić w obrazie
 silnik/powloka/               powłoka: powloka.js (całość), karta.js, szukaj.js, schematy.js, miernik.js, ui.js, powloka.css, zmienne.css
 silnik/paczki/                dane dla przeglądarki i LICENCJE.md
@@ -60,6 +62,14 @@ schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
 3. Z rejestrów pochodzą: poziom, okolica główna, lista struktur sceny, kolejność podpisów i nazwy zbiorcze.
 4. Wynik trafia do paczek. Paczka = jedno źródło modeli i jedna część ciała, żeby licencje się nie mieszały i żeby dociągać tylko to, co potrzebne.
 
+**Mózgowie.** Trzy kroki, każdy ma swój skrypt:
+
+- **Wolumen** (`mozgowie_objetosc.py`): atlas mózgowia z etykietami co 0,5 mm, wpasowany w głowę naszej postaci przekształceniem liniowym i gładką siatką przesunięć. Średnia odległość od brył postaci po dopasowaniu: kora, jądra podstawne i komory 1–2,8 mm, wzgórze 3,6 mm, móżdżek 4,2 mm. Istotę białą wokół jądra soczewkowatego (sześć części torebki wewnętrznej, torebki, blaszki rdzenne, wieniec promienisty) podzieliliśmy sami według opisu.
+- **Podstawa** (`mozgowie_podstawa.py` → `dane/nerwy/mozgowie_podstawa.py`): półkule podzielone na zakręty, istota biała, komory, wzgórze, spoidła, hipokamp; pień, móżdżek i pasmo wzrokowe wzięte z modelu postaci, bo do nich dochodzą nerwy. Okolica z `podstawa=True` dostaje ją gotową, a stare, uproszczone mózgowie na ten czas znika.
+- **Bryły i przekroje okolicy** (`mozgowie.py`): powierzchnie z etykiet, wygładzone i uproszczone; pole przekroju to płaska siatka z tego samego wolumenu, więc zawsze zgadza się z bryłami.
+
+Jedna bryła może mieć kilka nazw (część i całość). Z daleka podpisana jest całość, po zbliżeniu części; dotknięcie wybiera to, co jest podpisane, a drugie dotknięcie – część.
+
 **Kilka rejestrów naraz.** Gdy struktura jest w dwóch rejestrach, pierwszeństwo ma kolejno: pełny wpis przed odsyłaczem; wpis bez `wspolne`; wpis z bryłą 3D; niższy poziom; więcej scen. Listy scen się sumują. Kod: `rejestry()` w `narzedzia/nerwy.py` – jedyne miejsce, które o tym decyduje.
 
 **Współrzędne**: mm, x+ lewa strona ciała, y− przód, z góra. Prawa strona powstaje z odbicia, chyba że autor podał osobny przebieg.
@@ -71,11 +81,15 @@ schematy/                     podsystem schematów (UMOWA_SCHEMATY.md)
 | `spis`, `nerwy`, `nerwy-bp43`, `cialo`, `bryly-wlasne` | od razu – to jest całe wejście |
 | `nerwy-<część>` | po wejściu w okolicę (struktury poziomu 3 i 4); w wolnej chwili dociągają się same |
 | `bryly-<zbiór>` | własne bryły okolic – zawsze i tylko w ich okolicy |
+| `bryly-mozgowie`, `-istota-biala`, `-srodek`, `-pien` | wspólna podstawa: po wejściu w pierwszą okolicę mózgowia, potem jest gotowa dla wszystkich |
+| `bryly-ciecia-<okolica>` | pola przekrojów jednej okolicy |
 | `kosci-*`, `mozg` | dokładniejsze bryły przy zbliżeniu |
 | `miesnie*`, `narzady` | gdy ktoś włączy tę warstwę albo wybierze nerw, który ma mięśnie |
 | `rejestr` | przy pierwszym szukaniu albo schemacie: nazwy i strony wszystkiego, czego nie ma na postaci |
 
 Pliki `.js` są wczytywane znacznikiem `<script>`, dlatego atlas działa także z dysku. Okolice jednego rejestru trafiają do wspólnej paczki (`zbior()` w `zbuduj.py`), a duża paczka dzieli się na okolice, więc plików nie przybywa z każdą okolicą. Wszystkie adresy mają dopisek `?v=wersja`; numer jest w `wersja.js`.
+
+**Widoki okolicy** (`silnik/src/widoki.js`). Widok to kadr, krycie, węzeł nici, kolejność podpisów i – jeśli trzeba – płaszczyzna cięcia; pierwszy na liście jest zwykły widok okolicy. Krycie bierze się z pierwszego miejsca, które coś mówi o bryle: polecenie z zewnątrz → widok → węzeł nici → okolica. Pola przekroju to zwykłe bryły przypisane do jednego widoku: leżą na płaszczyźnie cięcia, nie są cięte i pojawiają się, gdy płaszczyzna dojedzie na miejsce. Wybranie struktury, której w bieżącym widoku nie ma, samo przełącza na taki, w którym ją widać.
 
 ## 6. Osadzenie na stronie
 
@@ -106,11 +120,12 @@ const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/
 | `miernik` | `true` – licznik płynności od początku |
 | `wyglad`, `warstwy` | zmiany względem `wyglad.js` |
 | `stan` | wynik `atlas.stan()` – powrót do zapisanego widoku |
-| `na` | zdarzenia: `wyjscie`, `wybor`, `najazd`, `okolica`, `schemat`, `tryb`, `motyw`, `glebokosc`, `rozsun`, `kamera`, `gest`, `lupa`, `bryla`, `paczka`, `rozmiar`, `gotowe`, `odbudowa`, `blad` |
+| `na` | zdarzenia: `wyjscie`, `wybor`, `najazd`, `okolica`, `schemat`, `tryb`, `motyw`, `glebokosc`, `widok`, `rozsun`, `kamera`, `gest`, `lupa`, `bryla`, `paczka`, `rozmiar`, `gotowe`, `odbudowa`, `blad` |
 
 | Polecenie | Co robi |
 |---|---|
 | `lec('calosc')`, `lec('o-udo')`, `lec('o-udo', {az:158, strona:-1})`, `lec({cel, szer, wys, az, el})` | lot kamery; okolica ustawia swoje tło i nić głębokości |
+| `lec('o-jadra-podstawne', {widok:'przekroj-czolowy'})`, `ustWidok('warstwy', {czas:0})` | widok okolicy: od razu przy wejściu albo później; lista: `widokiOkolicy()`, bieżący: `widokTeraz()`. Zapisuje się w `stan().widok` |
 | `wybierz(id, {str:'L'})` | wybiera strukturę, nazwę zbiorczą albo element serii (`'nerwy-miedzyzebrowe#4'`); `null` – odznacza. Nigdy nie oddala |
 | `powloka.pokazNaPostaci(id)` | jak z szukania: wchodzi w okolicę struktury i pokazuje ją z najlepszej strony |
 | `glebokosc('miesnie')` | węzeł nici: `skora`, `miesnie`, `kosci`, `nerwy` albo własny okolicy |
@@ -155,7 +170,7 @@ Przyciski, karta i spis: `silnik/powloka/powloka.css`, barwy i kroje: `zmienne.c
 | **okno** | tylko to, co leży przed wybranym nerwem, zamienia się wokół niego w szkło | ok. 30 % |
 | **przekrój** | płaszczyzna tnie bryły, a przecięcia są domknięte barwą tkanki; nerwy mogą zostać całe | ok. 20 % |
 
-Atlas używa szkła. Okno i przekrój są poleceniami bez przycisków.
+Atlas używa szkła, a w okolicach mózgowia także przekrojów – jako widoków na przełączniku. Okno jest poleceniem bez przycisku.
 
 ## 10. Płynność
 
@@ -185,14 +200,16 @@ Wejście waży 412 KB po spakowaniu: silnik z powłoką 129, spis i nerwy 80, ci
 
 Sprawdzone w Chromium prawdziwymi zdarzeniami dotyku, na czterech ekranach, w dzień i w nocy: wejście → okolica → nerw → karta → sąsiedni nerw → wstecz → szukanie → spis → tryby; gesty z `USTALENIA_SKROT.md`; nakładanie napisów w 21 okolicach i po wybraniu głównych nerwów; brak odwołań na zewnątrz i nieudanych żądań; zero klatek w spoczynku i w ukrytej zakładce; utrata karty graficznej; zamknięcie i ponowne otwarcie; osadzenie na stronie działu z systemowym „wstecz”.
 
-Te sprawdziany można powtórzyć po każdej partii (`narzedzia/testy/`, sposób użycia jest w pierwszych wierszach plików): `droga.mjs` – cała droga studenta, `napisy.mjs` – nakładanie napisów w każdej okolicy, `gesty.mjs`, `schematy.mjs`, `osadzenie.mjs` – zakładka na stronie działu, `kod.mjs` – żądania, spoczynek, utrata karty graficznej.
+Te sprawdziany można powtórzyć po każdej partii (`narzedzia/testy/`, sposób użycia jest w pierwszych wierszach plików): `droga.mjs` – cała droga studenta, `widoki.mjs` – to samo dla okolicy z widokami: każdy węzeł nici i każdy widok, `napisy.mjs` – nakładanie napisów w każdej okolicy, `gesty.mjs`, `schematy.mjs`, `osadzenie.mjs` – zakładka na stronie działu, `kod.mjs` – żądania, spoczynek, utrata karty graficznej.
 
 Niesprawdzone i ograniczenia:
 
 - **Prawdziwy tablet i Safari.** Płynność trzeba odczytać z licznika na urządzeniu właściciela.
 - Pola skóry są opisane tylko dla kończyn, więc na mapie pól głowa i tułów są puste.
 - Suwak rozsuwania przesuwa bryły, nie rurki nerwów.
-- Szkieł podanych osobno może być naraz najwyżej 12; przy większej liczbie rysują się wspólnie i wewnętrzne znikają.
+- Szkieł podanych osobno może być naraz najwyżej 14 (kora, móżdżek, pień, prawa strona i części jednej powierzchni liczą się po jednym); przy większej liczbie rysują się wspólnie i wewnętrzne znikają.
+- Przekroje rysują się z wolumenu mózgowia. Dla oka, ucha i rdzenia cięcie przez własne bryły daje polecenie `przekroj`, ale gotowych pól z podpisami jeszcze nie ma.
+- Móżdżek w podstawie jest gładki, bez zakrętów; dokładny powstanie z okolicą móżdżku.
 - Kość krzyżowa w modelu nie ma kanału, a kanał wzrokowy jest zamknięty. Korzenie krzyżowe i n. wzrokowy przechodzą więc przez kość; widać je dzięki szkłu.
-- „Mózgowie” na całej postaci prowadzi na razie do zwykłego zbliżenia. Gdy powstaną okolice mózgowia, wystarczy wpisać identyfikator pierwszej z nich w `dane/nerwy/okolice.json`.
+- „Mózgowie” na całej postaci – nazwa i samo dotknięcie mózgu – prowadzi do `o-jadra-podstawne`. Pierwszą okolicę zmienia się w dwóch miejscach `dane/nerwy/okolice.json`: przy nazwie i w polu `warstwy`. Kolejne okolice mózgowia wchodzą do spisu same.
 - Silnik wymaga WebGL 2 (Android i iPad z ostatnich lat). Bez niego `otworz` zgłasza błąd `brak-webgl` ze zrozumiałym opisem.
