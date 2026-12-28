@@ -76,7 +76,9 @@ export class Powloka {
   /** zapamiętany krok: co było wybrane i skąd patrzyliśmy */
   krok_() { const A = this.A, K = A.K; return { wyb: A.wyb && [A.wyb.klucz, A.wyb.str], okol: A.okol, wid: A.sk && A.widokiOkolicy().length ? A.wid : null, cam: { az: K.az, el: K.elw, cel: K.cel.slice(), m: K.m } }; }
   /** zdarzenie z silnika: coś wybrano (albo S = null – odznaczono) */
-  wybrano(S, { skad } = {}) { if (skad === 'cofnij') { setTimeout(() => this.poWyborze()); return; } if (S) { if (!this.A.wyb || this.A.wyb.klucz !== (S.klucz || S.id)) { this.hist.push(this.krok_()); if (this.hist.length > KROKOW) this.hist.shift(); } } else this.hist.length = 0; setTimeout(() => this.poWyborze()); }
+  wybrano(S, { skad } = {}) { if (skad === 'cofnij') { setTimeout(() => this.poWyborze()); return; } if (S) { if (!this.A.wyb || this.A.wyb.klucz !== (S.klucz || S.id)) { this.hist.push(this.krok_()); if (this.hist.length > KROKOW) this.hist.shift(); } } else this.hist.length = 0; this.oczek = S; setTimeout(() => this.gdyWybrane(S, 0)); }
+  /** pierwszy wybór struktury może poczekać na swoją paczkę brył: karta zmienia się dopiero z nią, inaczej zostałaby na poprzedniej */
+  gdyWybrane(S, n) { const y = this.A.wyb; if (this.oczek !== S || !this.el.isConnected) return; if (S && n < 240 && (!y || y.klucz !== (S.klucz || S.id))) { setTimeout(() => this.gdyWybrane(S, n + 1), 50); return; } this.poWyborze(); }
   poWyborze() { const y = this.A.wyb; this.kl = y ? y.klucz : null; if (y) this.rysKarte(); else { this.karta.classList.remove('an-jest'); this.el.classList.remove('an-z-karta'); } this.rys(); }
   rysKarte() {
     const A = this.A, y = A.wyb; if (!y) return; this.czeka = !!A.wToku.size; const s = this.schematy.dla(y.grupa ? y.grupa.id : y.L[0].id), d = opisStruktury(A, { L: y.L, G: y.grupa, klucz: y.klucz }); if (this.kartaK === y.klucz && this.karta.classList.contains('an-jest') && this.kartaD === JSON.stringify(d) + (s ? s.id : '')) return; this.kartaK = y.klucz; this.kartaD = JSON.stringify(d) + (s ? s.id : '');
