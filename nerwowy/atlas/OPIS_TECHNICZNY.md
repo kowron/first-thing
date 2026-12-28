@@ -185,6 +185,8 @@ Wejście waży 412 KB po spakowaniu: silnik z powłoką 129, spis i nerwy 80, ci
 
 Sprawdzone w Chromium prawdziwymi zdarzeniami dotyku, na czterech ekranach, w dzień i w nocy: wejście → okolica → nerw → karta → sąsiedni nerw → wstecz → szukanie → spis → tryby; gesty z `USTALENIA_SKROT.md`; nakładanie napisów w 21 okolicach i po wybraniu głównych nerwów; brak odwołań na zewnątrz i nieudanych żądań; zero klatek w spoczynku i w ukrytej zakładce; utrata karty graficznej; zamknięcie i ponowne otwarcie; osadzenie na stronie działu z systemowym „wstecz”.
 
+Te sprawdziany można powtórzyć po każdej partii (`narzedzia/testy/`, sposób użycia jest w pierwszych wierszach plików): `droga.mjs` – cała droga studenta, `napisy.mjs` – nakładanie napisów w każdej okolicy, `gesty.mjs`, `schematy.mjs`, `osadzenie.mjs` – zakładka na stronie działu, `kod.mjs` – żądania, spoczynek, utrata karty graficznej.
+
 Niesprawdzone i ograniczenia:
 
 - **Prawdziwy tablet i Safari.** Płynność trzeba odczytać z licznika na urządzeniu właściciela.
