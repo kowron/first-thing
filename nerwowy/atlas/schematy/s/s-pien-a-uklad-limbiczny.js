@@ -30,5 +30,6 @@ export default polaczenia({
     'jadro-grzbietowe-nakrywki': { opis: 'W istocie szarej środkowej; liczne powiązania z układem limbicznym.', zrodlo: 't. IV, s. 167' },
     'jadro-pasma-samotnego': { opis: 'Wysyła aksony do śródmózgowia, podwzgórza i ciała migdałowatego.', zrodlo: 't. IV, s. 178' },
     'peczek-tylozgiety': { opis: 'Droga uzdeczkowo-międzykonarowa.', zrodlo: 't. IV, s. 247' },
+    'peczek-przysrodkowy-przodomozgowia': { opis: 'Biegnie podłużnie w bocznej części podwzgórza, z włóknami w obu kierunkach: wstępujące przychodzą z nakrywki konarów mózgu, zstępujące głównie z układu limbicznego, kory węchowej i przegrody. Książka nie wymienia jądra nakrywki – pole nakrywkowe brzuszne oznacza tu tylko nakrywkę śródmózgowia.', zrodlo: 't. IV, s. 292–293' },
   },
 });

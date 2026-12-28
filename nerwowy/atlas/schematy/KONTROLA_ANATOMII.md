@@ -13,6 +13,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 3. `s-jadra-przedsionkowe-polaczenia` · zgodne · t. IV, s. 111–112, 181–182, 249–250, 278 · Wszystkie siedem połączeń ma pokrycie w tekście; droga do wzgórza słusznie przerywana (książka: „nie stwierdzona dokładnie”), wspólny węzeł jąder III, IV i VI odpowiada zdaniu o pęczku podłużnym przyśrodkowym.
 4. `s-twor-siatkowaty-polaczenia` · zgodne · t. IV, s. 168–170, 245 · Dopływy z rdzenia, kory i móżdżku oraz odpływy do rdzenia, móżdżku i w górę są w tekście; układ pobudzający przez niskowzgórze i jądra wzgórza do kory – tak jak na s. 245 (książka dodaje jeszcze układ limbiczny, czego schemat nie rysuje).
 5. `s-dwa-skrzyzowania` · zgodne · t. IV, s. 105–106, 147, 151–152, 279 · Oba skrzyżowania, odsetek 80–90% i koniec wstęgi przyśrodkowej w jądrze brzusznym tylno-bocznym są w tekście; pokazanie jednej strony to wybór rysunku, nie anatomii.
+6. `s-pien-a-uklad-limbiczny` · poprawione · t. IV, s. 244, 247, 292–293 · Dopisana karta pęczka przyśrodkowego przodomózgowia: włókna w obu kierunkach, wstępujące z nakrywki konarów (książka nie nazywa jądra), zstępujące z układu limbicznego, kory węchowej i przegrody; rysunek bez zmian (kreska bez grotu do pola nakrywkowego brzusznego oznacza nakrywkę). Pozostałe połączenia zgodne.
 
 ## Drzewka (`STAN_DRZEWKA.md`, 21 pozycji)
 
