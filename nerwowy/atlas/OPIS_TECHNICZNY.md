@@ -172,13 +172,13 @@ Pomiary na tej maszynie: obraz liczy zwykły procesor, bez karty graficznej, wi�
 |---|---|---|---|
 | pierwsze otwarcie | 1,5 s | 1,4 s | 1,3 s |
 | cała postać: trójkąty / polecenia | 203 tys. / 43 | 203 tys. / 43 | 203 tys. / 43 |
-| okolice, średnio | 265 tys. / 44 | 248 tys. / 41 | 271 tys. / 45 |
+| okolice, średnio | 278 tys. / 47 | 260 tys. / 43 | 284 tys. / 47 |
 | najcięższa okolica | 454 tys. / 91 | 442 tys. / 65 | 454 tys. / 91 |
 | wybrany n. promieniowy z mięśniami i polem skóry | 306 tys. / 78 | 178 tys. / 45 | |
 
 Cel z wizji to 500 tys. trójkątów, górna granica 670–860 tys. Poleceń rysowania jest więcej niż w celu (40–90 zamiast 10); zmniejszenie ich to osobne zadanie. Pomiar wszystkich okolic: `node narzedzia/pomiar.mjs KATALOG wynik.json` (robi go też `scal`).
 
-Wejście waży 410 KB po spakowaniu: silnik z powłoką 128, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików i 3,9 MB na dysku.
+Wejście waży 411 KB po spakowaniu: silnik z powłoką 128, spis i nerwy 80, ciało 203. Cały katalog `atlas/` to 31 plików, 3,9 MB na dysku i 2,3 MB po spakowaniu.
 
 ## 11. Sprawdzone i niesprawdzone
 
