@@ -13,7 +13,7 @@ export function napisy(o) {
     const L = o.L, kam = L.kam, W = o.el.clientWidth, H = o.el.clientHeight, za = new Set(o.za()), wyb = o.wyb(), kand = [], tel = o.urz() === 'telefon'; kam.getWorldDirection(b);
     for (const q of N) {
       const duch = za.has(q.i) && (q.p === 'z' || q.p === 'l' || q.p === 'v'); if (!duch && q.p !== pok) continue; if (duch && kand.some(x => x.q.i === q.i)) continue; const mm = d.copy(q.v).sub(kam.position).length() * SKALA[q.p], jest = M.get(q.i)?.jest, w = q.i === wyb ? -3 : duch ? -2 : q.w; if (w > 0 && pok !== 'l' && mm > ZASIEG[w] * (jest ? 1.15 : 1) || q.t && q.i !== wyb && !duch && mm > 4) continue; if (d.dot(b) <= .1) continue;
-      a.copy(q.v).project(kam); const x = (a.x + 1) / 2 * W, y = (1 - a.y) / 2 * H; if (x < 16 || x > W - 16 || y < 64 || y > H - 34) continue; d.normalize(); if (!duch && q.p !== 'l' && d.dot(q.nn) > -.04) continue; kand.push({ q, x, y, mm, duch, oc: (w < 0 ? w * 40 : w * 9) + mm * .55 + 9 * Math.hypot(a.x, a.y * .8) - (jest ? 5 : 0) + (q.t ? 14 : 0), D: d.clone() });
+      a.copy(q.v).project(kam); const x = (a.x + 1) / 2 * W, y = (1 - a.y) / 2 * H; if (x < 16 || x > W - 16 || y < 64 || y > H - 34) continue; d.normalize(); const nz = duch || q.i === wyb && o.duch(q.i); if (!nz && q.p !== 'l' && d.dot(q.nn) > -.04) continue; kand.push({ q, x, y, mm, duch: nz, oc: (w < 0 ? w * 40 : w * 9) + mm * .55 + 9 * Math.hypot(a.x, a.y * .8) - (jest ? 5 : 0) + (q.t ? 14 : 0), D: d.clone() });
     }
     kand.sort((p, q) => p.oc - q.oc); const zaj = o.zajete().slice(), ma = new Set(), lim = LIMIT[o.urz()] + (za.size ? 1 : 0); let pr = 0;
     for (const k of kand) {

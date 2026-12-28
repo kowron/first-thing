@@ -16,17 +16,18 @@ SLI = np.array([-1.35, 3.55, -2.75])                                            
 TRAB = [(2.6, .4, -4.2), (5., -.6, -5.2), (7.6, -1.9, -6.1), (10.2, -3.3, -7.0)]                     # oś kostnej części trąbki
 NAP = [(-1.0, 3.35, -3.05), (1.6, 2.7, -4.35), (4.4, 1.75, -5.6), (7.4, .45, -6.7), (10.4, -1.1, -7.8)]  # oś półkanału mięśnia napinacza
 STRUNA = [(-6.9, -1.2, 3.3), (-5.2, -.4, 3.5), (-3.9, .35, 3.35)]                                    # kanalik struny od nerwu twarzowego do jamy
+KSB = [(2.7, -4.2, -6.6), (4.0, -3.0, -6.65)]                                                               # kanaliki szyjno-bębenkowe: ściana przednia, u dołu, tuż przed kanałem tętnicy
 JSUT = np.array([-9.6, 7.0, 6.9])                                                                   # środek jamy sutkowej
 def zbuduj(K, F, kontrola=False):
     a = K.X * N[0] + K.Y * N[1] + K.Z * N[2]; u = K.X * U[0] + K.Y * U[1] + K.Z * U[2]; w = K.X * W[0] + K.Y * W[1] + K.Z * W[2]
     # 1. powietrze: część środkowa z zachyłkiem podbębenkowym, zachyłek nadbębenkowy, wejście, jama sutkowa, trąbka
     sr = K.elipsoida((-1.5, -.6, -2.2), (5.2, 5.9, 6.6)); dol = K.elipsoida((-.8, -3.9, -4.7), (4.6, 2.6, 3.1)); pow_ = smin(sr, dol, 1.2)
     nad = smin(K.elipsoida((-.6, 6.2, 1.6), (3.3, 2.75, 3.4)), K.elipsoida((-1.6, 5.8, 2.6), (3.2, 2.5, 3.0)), .8); pow_ = smin(pow_, nad, 1.0)
-    pow_ = smin(pow_, K.rura([(-2.6, 6.3, 3.6), (-5.4, 6.5, 5.1), (-8.2, 6.9, 6.4)], [2.3, 1.95, 2.4]), .8); ant = K.elipsoida(JSUT, (4.1, 3.3, 3.3)); pow_ = smin(pow_, ant, .8)
-    tr = K.rura(TRAB, [2.2, 1.85, 1.45, 1.0]); pow_ = smin(pow_, tr, 1.6)
+    pow_ = smin(pow_, K.rura([(-2.6, 6.2, 3.6), (-5.4, 6.15, 5.2), (-8.2, 6.5, 6.4)], [2.3, 2.25, 2.7]), .8); ant = K.elipsoida(JSUT, (4.1, 3.3, 3.3)); pow_ = smin(pow_, ant, .8)
+    tr = K.rura(TRAB, [2.2, 1.85, 1.45, 1.0]); pow_ = smin(pow_, tr, 1.6); pow_ = smin(pow_, K.rura([(1.4, -4.7, -5.8), (3.9, -3.1, -5.35), (6.0, -1.5, -5.5)], [1.5, 1.5, 1.5]), .8)          # łagodne podejście z dna do ujścia trąbki
     # 2. granica boczna: płaszczyzna błony; nad nią łuska (ściana boczna zachyłka nadbębenkowego), pod nią kość bębenkowa
     nad_bl = np.clip((w - 4.6) / 1.2, 0, 1); pod_bl = np.clip((-w - 4.6) / 1.0, 0, 1); przod = np.clip((u - 3.6) / 1.4, 0, 1); tyl = np.clip((-u - 4.0) / 1., 0, 1)
-    pow_ = smax(pow_, -a - 1.5 * nad_bl - 1.7 * pod_bl - 1.2 * tyl * nad_bl - 12 * przod, .35); pow_ = smax(pow_, -6.25 - K.Y, .5)        # dno prawie płaskie: po nim się chodzi
+    pow_ = smax(pow_, -a - 1.5 * nad_bl - 1.7 * pod_bl - 1.2 * tyl * nad_bl - 12 * przod - 6 * np.clip((K.X - 1.6) / 1.2, 0, 1) * np.clip((-1.2 - K.Y) / 1.0, 0, 1), .35); pow_ = smax(pow_, -6.25 - K.Y, .5)        # dno prawie płaskie: po nim się chodzi
     # 3. kość z przyśrodkowej: otoczki prawdziwych narządów
     wsl = np.minimum(F['Scala_Tympani'], F['Scala_Vestibuli']); koscs = K.gladko(wsl, .30) - .62; VII = K.gladko(F['Facial_Nerve'], .25) - .38
     kosc = smin(koscs, VII, .35); szyjna = K.gladko(F['Carotis'], .3) - .75; kosc = smin(kosc, szyjna, .5)
@@ -48,7 +49,7 @@ def zbuduj(K, F, kontrola=False):
     kan = K.rura(NAP, [.42, .72, .8, .8, .8]); J = smin(J, smax(kan, K.X - 9.5, .1), .08)                                          # wnętrze półkanału
     J = smin(J, K.rura(STRUNA, [.22, .22, .3]), .1)                                                                              # otwór struny
     J = smin(J, K.rura([(2.2, 3.2, -.9), (3.4, 3.5, -1.3), (4.6, 3.6, -1.9)], [.45, .3, .25]), .15)                                 # szczelina skalisto-bębenkowa
-    for q in ((3.9, -3.4, -5.6), (4.5, -2.5, -5.2)): J = smin(J, K.rura([q, np.array(q) + (1.6, .0, -1.3)], [.24, .2]), .1)             # kanaliki szyjno-bębenkowe
+    for q in KSB: J = smin(J, K.rura([q, np.array(q) + (1.1, .1, -1.5)], [.24, .2]), .1)             # kanaliki szyjno-bębenkowe
     J = smin(J, K.rura([(-1.9, -6.0, -5.2), (-2.3, -7.4, -5.4)], [.26, .22]), .1)                                                  # kanalik bębenkowy w dnie
     # wnętrze kości: nic nie wchodzi w błędnik, kanał nerwu ani tętnicę (choć ścianka bywa cienka jak papier)
     J = smax(J, -(K.gladko(wsl, .15) - .16), .08); J = smax(J, -(K.gladko(F['Facial_Nerve'], .2) - .16), .08)

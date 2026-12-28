@@ -94,8 +94,8 @@ export function petla(o) {
   }
 
   // — rozdzielczość pilnuje płynności: gdy klatki się wydłużają, schodzi po stopniach (najpierw piksele, potem futro), a przy zapasie wraca
-  const ST = [[1, 1], [.86, 1], [.74, .85], [.62, .65], [.52, .5]], FUTRO = o.urz === 'komputer' ? 30 : o.urz === 'tablet' ? 20 : 14, J = { poziom: 0, suma: 0, n: 0, dobrze: 0, dpr: 1, sr: 16 };
-  function wymiar() { const w = plotno.clientWidth, h = plotno.clientHeight; if (!w || !h) return; J.dpr = min(devicePixelRatio || 1, tel ? 1.6 : 1.75) * ST[J.poziom][0]; ren.setDrawingBufferSize(w, h, J.dpr); kam.aspect = w / h; kam.updateProjectionMatrix(); }
+  const ST = [[1, 1], [.86, 1], [.74, .85], [.62, .65], [.52, .5]], FUTRO = o.urz === 'komputer' ? 30 : o.urz === 'tablet' ? 20 : 14, J = { poziom: 0, suma: 0, n: 0, dobrze: 0, dpr: 1, sr: 16, probnie: 1 };
+  function wymiar() { const w = plotno.clientWidth, h = plotno.clientHeight; if (!w || !h) return; J.dpr = min(devicePixelRatio || 1, tel ? 1.6 : 1.75) * ST[J.poziom][0] * J.probnie; ren.setDrawingBufferSize(w, h, J.dpr); kam.aspect = w / h; kam.updateProjectionMatrix(); }
   function jakosc(ms) { if (ms > 400) return; J.sr += (ms - J.sr) * .1; J.suma += ms; if (++J.n < 45) return; const sr = J.suma / J.n; J.suma = J.n = 0; let p = J.poziom; if (sr > 24 && p < ST.length - 1) { p++; J.dobrze = 0; } else if (sr < 17.8 && p && ++J.dobrze > 12) { p--; J.dobrze = 0; } if (p !== J.poziom) { J.poziom = p; wymiar(); mask.warstwy(Math.round(FUTRO * ST[p][1])); } }
   let ost = 0, rama = 0;
   function krok(dt) { S.t += dt; if (S.orbita); else if (S.lot) S.lot.ruch(dt); else { const n = dt > .02 ? 2 : 1; for (let i = 0; i < n; i++) ruch(dt / n); } rysunek(dt); }

@@ -24,13 +24,12 @@ const PRZEJSCIA = [
   { z: 'przewod', do: 'jama', w: [.3, -2.6, 1.8], r: 4.6, cel: [-.2, -.9, .4], n: 'Przejdź przez błonę bębenkową', x: [-.7, -5.4, -4.4], k: -.2 },
   { z: 'jama', do: 'przewod', w: [.6, -4.6, -3.2], r: 2.6, patrz: PI, cel: [.1, -1.6, -1.6], n: 'Wróć do przewodu', x: [.4, -3.2, 4.6], k: PI, pit: .1 },
   { z: 'jama', do: 'sutkowa', w: [-4.2, -5.4, -1.8], r: 3.2, patrz: -PI / 2, cel: [-3.2, 1.6, 2.2], n: 'Wskocz do jamy sutkowej' },
+  { z: 'sutkowa', do: 'jama', w: [-5.4, 4.2, 5.0], r: 2.8, patrz: PI / 2, cel: [-3.4, 5.2, 2.4], n: 'Zeskocz na dno jamy bębenkowej' },
   { z: 'jama', do: 'przedsionek', w: [-2.6, -5.4, -6.4], r: 3.4, patrz: 0, cel: [-3.2, 2.8, -2.2], n: 'Wejdź przez okienko przedsionka' },
   { z: 'przedsionek', do: 'jama', w: [-4.4, 3.2, -2.9], r: 2.3, patrz: 2.3, cel: [-4.3, 3.6, -2.9], n: 'Wróć do jamy bębenkowej', x: [-2.2, -5.4, -5.0], k: .5 },
   { z: 'przedsionek', do: 'kanaly', w: [-7.8, 3.4, -2.6], r: 2.6, patrz: -PI / 2, cel: [-7.6, 4.2, -2.8], n: 'Obejrzyj kanały półkoliste' },
   { z: 'przedsionek', do: 'slimak', w: [-4.3, 2.4, -4.0], r: 2.0, patrz: .5, cel: [-4.3, 2.5, -4.1], n: 'Obejrzyj ślimak' },
 ];
-/** skąd dobrze widać: miejsca do stawania przy szukaniu struktury */
-const WIDOKI = { p: [[-1.4, -6.5, 25.5], [.8, -5.4, 20], [1.4, -5.2, 15.5], [.6, -4.2, 11], [.3, -4.0, 7], [.4, -3.4, 4]], j: [[-.4, -5.6, -4.9], [-2.6, -5.6, -5.4], [1.6, -5.6, -5.8], [-3.6, -5.5, -3.0], [.4, -5.6, -7], [-1.4, -4.6, -3.0], [4.4, -1.6, -5.2], [6.8, -2.4, -5.8], [-3.0, .4, .9], [-1.2, -1.4, -.6], [-9.3, 4.6, 6.8], [-6.2, 5.0, 6.2], [-7.4, 4.8, 7.4], [-4.9, 4.7, 5.2]], v: [[-5.7, 2, -2.7], [-6.6, 2.4, -3.1], [-4.9, 2.4, -3.3], [-5.9, 2.6, -2.2]] };
 const TAU = 2 * PI, kat = d => d - TAU * Math.round(d / TAU);
 
 export async function otworz(el, o = {}) {
@@ -44,9 +43,9 @@ export async function otworz(el, o = {}) {
   const sw = await swiat(dane); if (!S.zywy) return null;
   const St = sterowanie(plotno, galka, skok, { zywy: () => S.zywy && !S.prz, orbita: () => !!S.m.orb, stuk: (x, y) => stuk(x, y), dotyk: () => { if (!S.ruszyl) { S.ruszyl = true; setTimeout(() => { rada.hidden = true; }, 2500); } } }), sr = { s: new THREE.Vector3() };
   sw.swiatlo = (kam, poz, dt, g) => { SW.uLampa.value.copy(kam.position); if (!S.m.orb) SW.uLampa.value.y += .55; else SW.uLampa.value.add(sr.s.set(4, 7, 0).applyQuaternion(kam.quaternion)); if (S.m.orb) SW.uMask.value.set(0, -99, 0); else SW.uMask.value.copy(poz).y -= g.pod || 0; SW.uCien.value = .55 * Math.exp(-(g.pod || 0) * .8); };
-  const L = petla({ plotno, swiat: sw, we: St.we, urz: urz(), reczny: o.reczny, zrzuty: o.zrzuty, po: dt => { N.klatka(dt); pilnuj(dt); } });
+  const L = petla({ plotno, swiat: sw, we: St.we, urz: urz(), reczny: o.reczny, zrzuty: o.zrzuty, po: dt => { zsun(dt); N.klatka(dt); pilnuj(dt); } });
   const pr = e => { const b = root.getBoundingClientRect(), r = e.getBoundingClientRect(); return { x: r.left - b.left, y: r.top - b.top, w: r.width, h: r.height }; };
-  const N = napisy({ el: root, L, dane, urz, jezyk: () => S.jezyk, stuk: id => wybierz(id), wyb: () => S.wyb, za: () => S.za || [], zajete: () => [...(karta.classList.contains('an-jest') ? [pr(karta)] : []), ...(akcja.hidden ? [] : [pr(akcja)]), pr(miejsca), ...(skok.offsetWidth ? [pr(skok)] : []), ...[...gora.children].filter(e => !e.classList.contains('an-rozporka')).map(pr)],
+  const N = napisy({ el: root, L, dane, urz, jezyk: () => S.jezyk, stuk: id => wybierz(id), wyb: () => S.wyb, duch: id => S.m.p !== 'v' && sw.maDucha(id), za: () => S.za || [], zajete: () => [...(karta.classList.contains('an-jest') ? [pr(karta)] : []), ...(akcja.hidden ? [] : [pr(akcja)]), pr(miejsca), ...(skok.offsetWidth ? [pr(skok)] : []), ...(rada.hidden ? [] : [pr(rada)]), ...[...gora.children].filter(e => !e.classList.contains('an-rozporka')).map(pr)],
     przeslona: (() => { const R = new THREE.Raycaster(); return (q, D, dl) => { const T = [sw.siatki['blednik-zewn'], ...(S.m.szklo ? [] : [sw.siatki['schody-bebenka']])]; if (S.m.szklo && q.v.x > -3.4 / SKALA.l) return true; R.set(L.kam.position, D); const t = R.intersectObjects(T, false)[0]; return !t || t.distance >= dl - .3; }; })() }); root.insertBefore(root.querySelector('.su-napisy'), gora);
 
   // ——— miejsca ———
@@ -62,7 +61,7 @@ export async function otworz(el, o = {}) {
   function przejdz(q) { if (S.prz || L.S.lot) return; S.prz = true; St.zer(); akcja.hidden = true; const m = MIEJSCA.find(x => x.id === q.do); L.skocz(ww(q.cel, S.m.p), bez ? .05 : .75, () => { S.prz = false; if (S.wyb && !widoczneTu(S.wyb, m)) wybierz(null); zgas(m.t, () => postaw(m, q.x || m.x, q.k ?? m.k, q.pit ?? m.pit)); }); }
   // co chwilę: w którym miejscu jesteśmy, dokąd patrzymy, czy jest obok przejście
   let cz = 0; const mm = [0, 0, 0]; function pilnuj(dt) {
-    if ((cz += dt) < .15 || S.prz) return; cz = 0; if (S.m.orb) { ustAkcje({ n: 'Wróć do przedsionka', f: () => idz('przedsionek') }); if (kier) { kier = ''; gora.querySelector('.su-kier').textContent = ''; } return; } L.poz.toArray(mm); for (let i = 0; i < 3; i++) mm[i] *= SKALA[S.m.p];
+    if (S.blisko && Math.hypot(St.we.x, St.we.y) > .3) { S.blisko = false; L.c.zoom = 3.4; } if ((cz += dt) < .15 || S.prz) return; cz = 0; if (S.m.orb) { ustAkcje({ n: 'Wróć do przedsionka', f: () => idz('przedsionek') }); if (kier) { kier = ''; gora.querySelector('.su-kier').textContent = ''; } return; } L.poz.toArray(mm); for (let i = 0; i < 3; i++) mm[i] *= SKALA[S.m.p];
     if (S.m.p === 'j') { const s = mm[0] < -4.4 && mm[1] > 3.2; ustMiejsce(MIEJSCA[s ? 2 : S.m.id === 'sutkowa' && mm[1] > 3.2 ? 2 : 1]); }
     const y = kat(L.c.yaw), p = L.c.pit, k = ', patrzysz ' + (p > .95 ? 'w dół' : p < -.8 ? 'w górę' : Math.abs(y) < PI / 4 ? 'przyśrodkowo' : Math.abs(y) > .75 * PI ? 'w bok' : y > 0 ? 'do przodu' : 'do tyłu'); if (k !== kier) { kier = k; const e = gora.querySelector('.su-kier'); if (e) e.textContent = k; }
     let naj = null, bd = 1e9; for (const q of PRZEJSCIA) { if (q.z !== S.m.id) continue; const d = Math.hypot(...q.w.map((x, i) => (x - mm[i]) * (i === 1 ? .6 : 1))); if (d > q.r) continue; const oc = d + (q.patrz == null ? 0 : 1.3 * Math.abs(kat(y - q.patrz))); if (oc < bd) { bd = oc; naj = q; } } ustAkcje(naj && { n: naj.n, f: () => przejdz(naj) });
@@ -70,6 +69,8 @@ export async function otworz(el, o = {}) {
   function ustAkcje(q) { if (akcja.dataset.n === (q?.n || '') && akcja.hidden === !q) return; akcja.dataset.n = q?.n || ''; akcja.hidden = !q; if (q) { akcja.replaceChildren(h('span', {}, q.n), ik('dalej')); akcja.onclick = q.f; } }
 
   // ——— wybór i karta ———
+  /** na telefonie górę zajmują przyciski i karta, więc środek obrazu zsuwa się na wolne miejsce */
+  let zs = 0; function zsun(dt) { const W = plotno.clientWidth, H = plotno.clientHeight, cel = urz() === 'telefon' ? Math.round(H * (S.wyb ? .17 : .045)) : 0; if (Math.abs(zs - cel) < .5 && zs === cel) { if (zs && (L.kam.view?.fullHeight !== H || L.kam.view?.fullWidth !== W)) L.kam.setViewOffset(W, H, 0, -zs, W, H); return; } zs += (cel - zs) * Math.min(1, dt * 9); if (Math.abs(zs - cel) < .5) zs = cel; if (zs) L.kam.setViewOffset(W, H, 0, -zs, W, H); else L.kam.clearViewOffset(); }
   function stuk(x, y) { if (S.prz) return; const e = sw.wskaz(L.ren, L.sc, L.kam, x, y, plotno.clientWidth, plotno.clientHeight, dotyk ? 13 : 7); L.ren.render(L.sc, L.kam); if (!e.length) return wybierz(null); const ten = S.etyk === e && S.wyb === e[S.nr]; wybierz(e[S.nr = ten ? (S.nr + 1) % e.length : 0], e); }
   /** pokazuje kartę i podświetla strukturę; e – etykieta dotkniętego miejsca (co jeszcze tu jest) */
   function wybierz(id, e) {
@@ -80,24 +81,26 @@ export async function otworz(el, o = {}) {
     const k = K[id], jest = x => K[x] && !K[x].tylko, od = x => jest(x) ? { t: Wielka(K[x].pl), id: x } : Wielka(naz(x)), W = [], wsz = L_ => L_.map(od);
     if (k.za) W.push({ znak: 'trasa', tytul: 'Za ścianą', lista: wsz(k.za), otwarte: true }); if (k.czyn) W.push({ znak: 'ruch', tytul: 'Czynność', zdanie: k.czyn }); if (k.zam) W.push({ znak: 'czesci', tytul: 'Co je zamyka', lista: wsz(k.zam), otwarte: true }); if (k.lacz) W.push({ znak: 'galaz', tytul: 'Łączy się z', lista: wsz(k.lacz), otwarte: true });
     if (k.r) W.push({ znak: 'nalezy', tytul: 'Należy do', lista: [od(k.r)], otwarte: true }); if (k.cz) W.push({ znak: 'czesci', tytul: id.startsWith('sciana-') ? 'Na tej ścianie' : 'Części', zdanie: null, lista: wsz(k.cz), otwarte: !k.za || k.cz.length < 5 }); const tu = (e || []).filter(x => x !== id && x !== k.r && !(k.cz || []).includes(x)); if (tu.length) W.push({ znak: 'nalezy', tytul: 'W tym miejscu także', lista: wsz(tu), otwarte: true });
-    if (k.wym) W.push({ znak: 'nalezy', tytul: 'Wymiary', zdanie: k.wym }); const g = gdzie(id), tuJest = g && g.p === S.m.p && widacStad(id), pz = g && !tuJest ? [h('button', { type: 'button', class: 'an-przejscie', onclick: () => pokaz(id) }, ik('dalej'), g.m === S.m ? 'Pokaż mi to' : `Przenieś mnie: ${g.m.n.toLowerCase()}`)] : [];
+    if (k.wym) W.push({ znak: 'nalezy', tytul: 'Wymiary', zdanie: k.wym }); const g = gdzie(id), tuJest = g && g.p === S.m.p && ((e || []).includes(id) || widacStad(id, true)), pz = g && !tuJest ? [h('button', { type: 'button', class: 'an-przejscie', onclick: () => pokaz(id) }, ik('dalej'), g.m === S.m ? 'Pokaż mi to' : `Przenieś mnie: ${g.m.n.toLowerCase()}`)] : [];
     rysujKarte(karta, { tytul: Wielka(k.pl), la: k.la || '', wiersze: W, zrodlo: 'Bochenek, ' + k.s }, { zamknij: () => wybierz(null), dalej: x => wybierz(x), przyciski: pz }); karta.querySelector('.an-tresc').scrollTop = 0;
   }
   /** najlepsze miejsce napisu struktury: tu, gdzie jesteśmy, a jak nie – w innym pomieszczeniu */
   function gdzie(id) { const kol = [S.m.p, 'j', 'v', 'p', 'l'], L_ = dane.napisy.filter(q => q.i === id && q.p !== 'z'); if (!L_.length) return null; const q = kol.map(p => L_.find(x => x.p === p)).find(Boolean); return { ...q, m: q.p === 'l' ? (S.m.p === 'l' ? S.m : MIEJSCA[q.x[0] > -3.4 ? 5 : 4]) : MIEJSCA.find(m => m.p === q.p && (q.p !== 'j' || (m.id === 'sutkowa') === (q.x[0] < -4 && q.x[1] > 3.2))) }; }
-  const wA = new THREE.Vector3(), wB = new THREE.Vector3(); function widacStad(id) { const q = N.N.find(q => q.i === id && q.p === S.m.p); if (!q) return false; if (S.m.orb) return true; wA.copy(q.v).project(L.kam); if (wA.z > 1 || Math.abs(wA.x) > .9 || Math.abs(wA.y) > .85) return false; wB.copy(q.v).sub(L.kam.position); const d = wB.length(); return L.FZ.droga(L.g, L.kam.position, wB.divideScalar(d), d + .3, 0) >= d - .4; }
+  const wA = new THREE.Vector3(), wB = new THREE.Vector3(); /** czy strukturę widać stąd; duch: liczy się też prześwitywanie przez ścianę */
+  function widacStad(id, duch) { const q = N.N.find(q => q.i === id && q.p === S.m.p); if (!q) return false; if (S.m.orb) return true; wA.copy(q.v).project(L.kam); if (wA.z > 1 || Math.abs(wA.x) > .9 || Math.abs(wA.y) > .85) return false; wB.copy(q.v).sub(L.kam.position); const d = wB.length(); return (duch && d < 9 && S.m.p !== 'v' && sw.maDucha(id)) || L.FZ.droga(L.g, L.kam.position, wB.divideScalar(d), d + .3, 0) >= d - .4; }
   /** staje tam, skąd strukturę widać, i patrzy na nią */
   function pokaz(id) {
     const g = gdzie(id); if (!g) return false; const q = N.N.find(x => x.i === id && x.p === g.p); wybierz(id); if (g.m.orb) { if (S.m !== g.m) return idz(g.m.id).then(() => wybierz(id)); return true; }
-    let naj = null, bo = 1e9; const gs = L.sale[g.p], g0 = { sw: gs, ru: L.ru, k: 1, s: 0 }; for (const x of WIDOKI[g.p]) { const o_ = wA.set(...ww(x, g.p)); o_.y += 1.25; wB.copy(q.v).sub(o_); const d = wB.length(), D = wB.divideScalar(d); g0.s = 70 - o_.z; const w = L.FZ.droga(g0, o_, D, d + .3, 0) >= d - .45, oc = (w ? 0 : 60) + d + 7 * Math.max(0, .25 + D.dot(q.nn)) + (d < 1.6 ? 6 : 0) + 6 * Math.max(0, Math.abs(D.y) - .75); if (oc < bo) { bo = oc; naj = { x, D: D.clone(), w }; } }
-    const k = Math.atan2(naj.D.x, -naj.D.z), pit = Math.max(-1.1, Math.min(.9, -Math.asin(naj.D.y) * .92)); return idz(g.m.id, naj.x, k, pit).then(() => { wybierz(id); return naj.w; });
+    const o_ = q.o || g.m.x, k = q.x.map((v, i) => v - o_[i] - (i === 1 ? 1.1 * SKALA[g.p] : 0)), kat_ = Math.atan2(k[0], -k[2]), pit = Math.max(-1.1, Math.min(.95, -Math.atan2(k[1], Math.hypot(k[0], k[2]))));
+    return idz(g.m.id, o_, kat_, pit).then(async () => { wybierz(id); for (let i = 0; i < 24; i++) await klatkaNa(.02); if (!widacStad(id)) { L.c.zoom = .5; S.blisko = true; for (let i = 0; i < 16; i++) await klatkaNa(.02); } if (S.wyb === id) rysKarte(id, S.etyk); return widacStad(id, true); });                  // gdy ściana zasłania zza pleców maskotki, patrzymy jej oczami, aż ruszy
   }
+  const klatkaNa = dt => (o.reczny ? L.krok(dt) : new Promise(r => requestAnimationFrame(r)));
   function cofnij() { if (S.wyb) { const p = S.hist.pop(); if (p) { S.wyb = null; wybierz(p); } else wybierz(null); return true; } return false; }
   const klaw = e => { if (!S.zywy || e.defaultPrevented) return; if (e.key === 'Escape') { if (cofnij()) e.preventDefault(); else if (na.wyjscie) { na.wyjscie(); e.preventDefault(); } } else if ((e.key === 'e' || e.key === 'E' || e.key === 'Enter') && !akcja.hidden && (e.key !== 'Enter' || e.target === plotno)) { akcja.click(); e.preventDefault(); } }; document.addEventListener('keydown', klaw);
   const RO = new ResizeObserver(() => { uklad(); rysGore(); N.odswiez(); }); RO.observe(root);
 
   ustMiejsce(MIEJSCA[0]); postaw(MIEJSCA[0]); await L.ren.compileAsync(L.sc, L.kam).catch(() => { }); L.krok(.001); L.budz();
   rada.textContent = dotyk ? 'Lewy kciuk chodzi, prawy rozgląda się. Dotknij struktury, żeby zobaczyć jej nazwę.' : 'Chodzenie: WASD albo strzałki, skok: spacja, rozglądanie: przeciąganie myszą. Kliknij strukturę, żeby zobaczyć jej nazwę.'; rada.hidden = false; setTimeout(() => { rada.hidden = true; }, 14000); zaslona.classList.remove('su-pelna'); plotno.focus({ preventScroll: true });
-  const api = { we: St.we, L, S, N, sw, idz, pokaz, wybierz, cofnij, stuk, MIEJSCA, PRZEJSCIA, WIDOKI, K, dane, root, pauza: v => L.pauza(v), zwolnij() { if (!S.zywy) return; S.zywy = false; document.removeEventListener('keydown', klaw); RO.disconnect(); St.zwolnij(); L.zwolnij(); N.zwolnij(); root.remove(); } };
+  const api = { we: St.we, SKALA, L, S, N, sw, idz, pokaz, wybierz, cofnij, stuk, MIEJSCA, PRZEJSCIA, K, dane, root, pauza: v => L.pauza(v), zwolnij() { if (!S.zywy) return; S.zywy = false; document.removeEventListener('keydown', klaw); RO.disconnect(); St.zwolnij(); L.zwolnij(); N.zwolnij(); root.remove(); } };
   if (o.struktura && K[o.struktura]) await pokaz(o.struktura); return api;
 }

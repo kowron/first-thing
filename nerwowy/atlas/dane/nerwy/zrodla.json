@@ -40,5 +40,20 @@
   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "url": "https://doi.org/10.5061/dryad.zw3r228d2",
   "zmiany": "siatki z wokseli, wpasowanie w głowę postaci, wygładzenie, uproszczenie; pliki *-aan*"
+ },
+ "openear": {
+  "n": "Ucho (spacer i okolice ucha): D. Sieber i in., „The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing”, doi:10.1038/sdata.2018.297; dane doi:10.5281/zenodo.1473724",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://zenodo.org/records/1473724",
+  "zmiany": "obrót do ustawienia anatomicznego, uproszczenie i wygładzenie siatek, podział na nazwane części; dobudowane: jama bębenkowa z sześcioma ścianami, jama sutkowa, ujście trąbki, część chrzęstna przewodu, stawy, więzadła i mięśnie kosteczek, splot bębenkowy, rzeźba przedsionka, blaszka spiralna i wrzecionko, sąsiedzi za ścianami, kolory",
+  "spacer": 1
+ },
+ "three": {
+  "n": "Rysowanie spaceru po uchu: biblioteka three.js, © three.js authors",
+  "lic": "MIT",
+  "licUrl": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+  "url": "https://threejs.org",
+  "spacer": 1
  }
 }

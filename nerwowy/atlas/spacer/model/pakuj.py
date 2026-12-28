@@ -42,8 +42,10 @@ for c in C:
         if c['n'] in ('blona', 'pierscien'): s = okno(s1, v, -n if c['n'] == 'blona' and (n @ jama.N).mean() > 0 else n, *NB); a = cien(s2b, v, np.sign((n @ jama.N).mean()) * n if c['n'] == 'blona' else n, 1.8)
         else: a = cien(s2, v, n, 2.0); s = okno(s2b, v, n, *OB)
     elif c['n'] == 'blednik': a = cien(s3, v, n, 1.7); s = cien(s4, v, -n, 2.5)                                              # drugie pole: ten sam błędnik oglądany z zewnątrz
-    elif p == 'l': a = cien(s4, v, n, 2.0)
-    s = {'p': s * 1.5, 'j': s * 1.1, 'pj': s * 1.5}.get(p, s); At = np.c_[np.clip(a, 0, 1) * 255, np.clip(np.sqrt(np.clip(s, 0, 1)), 0, 1) * 255, c['l']].round().astype(np.uint8); print(f"{time.time() - T0:5.1f} {c['n']:18s} {len(c['t']):6d} zacienienie {a.mean():.2f} światło {np.percentile(s, [10, 50, 90]).round(3)}", flush=True)
+    elif p == 'l': a = cien(s4 if c['n'] == 'schody-bebenka' else scena([W['blaszka'], W['wrzecionko']]), v, n, 1.6)
+    if p == 'z':                                                                                # płyty opony i mózgu miękko znikają na brzegach
+        s = np.ones(len(v)); k = np.hypot((v[:, 0] + 4) / 9.5, (v[:, 2] - 2.5) / 8.5); s = np.clip((1 - k) / .45, 0, 1) ** 2 if c['n'] in ('opona', 'plat') else s
+    s = {'z': s ** 2, 'p': s * 1.5, 'j': s * 1.1, 'pj': s * 1.5}.get(p, s); At = np.c_[np.clip(a, 0, 1) * 255, np.clip(np.sqrt(np.clip(s, 0, 1)), 0, 1) * 255, c['l']].round().astype(np.uint8); print(f"{time.time() - T0:5.1f} {c['n']:18s} {len(c['t']):6d} zacienienie {a.mean():.2f} światło {np.percentile(s, [10, 50, 90]).round(3)}", flush=True)
     c['sr'] = v.mean(0).round(2).tolist(); ob.append(dict(id=c['n'], nv=len(v), nt=len(c['t']), krok=.008 if c['n'] in ('opona', 'plat', 'tetnica', 'zatoka', 'opuszka', 'przewod') else .005, p=wpisz(v.astype('<f4')), nn=wpisz(n.astype('<f4')), t=wpisz(c['t'].astype('<u4')), a=wpisz(At), d={k: c[k] for k in ('pok', 'mat', 'sciana', 'bryla', 'dwustronna', 'sciegno') if k in c}))
     r = len(buf[-1]) % 4
     if r: buf.append(b'\0' * (4 - r)); poz += 4 - r
