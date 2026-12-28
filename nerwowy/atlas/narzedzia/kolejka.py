@@ -226,9 +226,11 @@ def glowny(wp):
     return sorted(wp, key=lambda v: (-len(lista(v['s'].get('struktury'))), klucz_swiata(v['swiat'])))[0]
 
 
-def stan_sceny(ident, rodzaj, okolice_silnika):
+def stan_sceny(ident, rodzaj, okolice_silnika, spacer=False):
     if ident in WZORY:
         return 'gotowa jako wzór'
+    if spacer:                                     # okolica zrobiona jako świat do chodzenia (katalog spacer/)
+        return 'zrobiona jako spacer'
     if rodzaj == 'okolica 3D':
         plik = ATLAS / 'dane' / 'nerwy' / (ident[2:].replace('-', '_') + '.py')
         return 'jest w postaci podstawowej' if ident in okolice_silnika or plik.exists() else 'do zrobienia'
@@ -405,7 +407,7 @@ def zbuduj(wpisy, opisy, pelne):
                 p['bryly_zrodlo'] = zr
         p['strony'] = strony or None
         p['ryciny'] = list(ryciny.values())
-        p['stan'] = stan_sceny(ident, rodzaj, okolice_silnika)
+        p['stan'] = stan_sceny(ident, rodzaj, okolice_silnika, any(w['s'].get('spacer') for w in wp))
         p['zaleznosci'] = []
         p['adnotacje'] = adnotacje
         p['_wp'] = kol_wp

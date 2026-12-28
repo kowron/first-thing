@@ -214,7 +214,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 |---|---|---|---|---|---|
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | tak |
 | `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | tak |
-| `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | nie |
+| `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | tak |
 | `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | tak |
@@ -284,7 +284,7 @@ Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 - `p-slupy-jader` (Schemat połączeń): `s-kora-mozdzku-obwod` uzgodnić z `s-kora-mozdzku-warstwy` (ten sam rysunek, inna paczka)
 - `p-komora-trzecia-polaczenia` (Obieg): `s-ciecz-wodnista` uzgodnić z `s-przedni-odcinek` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-akomodacja` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-kat-teczowkowo-rogowkowy` (ten sam rysunek, inna paczka)
 - `p-ucho` (Przekrój narządu): `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka)
-- `p-przewod-slimakowy` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
+- `p-trabka-sluchowa` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
 
 ## Formy bez rodziny (0 scen)
 
@@ -294,15 +294,27 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (10)
+## Ostrzeżenia skryptu (22)
 
 - `s-splot-ledzwiowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-nerw-udowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-cialo-suteczkowate`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-drogi-rdzeniowo-opuszkowe`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-droga-czerwienno-rdzeniowa`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-tetnice-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-zyly-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-tetnice-mozgowia-drzewko`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-zyly-glebokie`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-zatoki-uklad`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-splyw-zatok`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-przekroj-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-galka-przekroj`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-naczynia-powiek`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-droga-lez`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-naczynia-galki`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-tetnica-oczna`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-zyly-oczne`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-tetnice-ucha`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-naczynia-blednika`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
 - `s-skora-warstwy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+- `s-sutek-naczynia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
