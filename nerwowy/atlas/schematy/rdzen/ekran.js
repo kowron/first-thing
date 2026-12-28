@@ -216,7 +216,7 @@ export class Ekran {
   ulozWstege(e) { this.ulozCaly(e); }
   /** wąski ekran: cały rysunek w oknie; dopiero gdy litery wyszłyby za małe, przesuwa się w dół. Karta zabiera dół ekranu, więc płótno kończy się nad nią */
   ulozWaski(e) {
-    const [px, py, pw, ph] = this.R.pole, S = this.R.svg, hw = e.h - e.wolne.y - this.dolPas(e), k = Math.min(e.w / pw, Math.max(hw / ph, .62), 1.45), wys = k * ph, sz = e.karta === 'bok' ? e.wolne.w : e.w;
+    const [px, py, pw, ph] = this.R.pole, S = this.R.svg, hw = e.h - e.wolne.y - this.dolPas(e), k = Math.min(e.w / pw, Math.max(hw / ph, this.R.skalaMin || .62), 1.45), wys = k * ph, sz = e.karta === 'bok' ? e.wolne.w : e.w;
     Object.assign(this.pl.style, { left: 0, right: 'auto', width: sz + 'px', top: e.wolne.y + 'px', bottom: (e.karta === 'dol' ? e.h - e.wolne.y - e.wolne.h : this.dolPas(e)) + 'px' }); S.setAttribute('viewBox', [px, py, pw, ph].join(' ')); Object.assign(S.style, { left: 0, top: 0, width: k * pw + 'px', height: wys + 'px', transform: '', margin: `${Math.max(0, (hw - wys) / 2)}px ${Math.max(0, (sz - k * pw) / 2)}px 0` });
   }
   /** płótno samo przesuwa się do wybranej struktury, gdy karta zabrała część ekranu */
