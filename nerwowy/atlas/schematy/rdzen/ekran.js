@@ -132,7 +132,7 @@ export class Ekran {
     const zb = pole => [...new Set(W.cale.flatMap(c => { const k = (this.spec.karty || {})[c] || {}, x = k[pole] || (pole === 'porusza' && (this.spec.dane?.miesnie || {})[c]) || []; return Array.isArray(x) ? x : [x]; }))], L = [], osobno = W.cale.length === 1 || !W.cale.length;
     for (const [pole, znak, t] of [['porusza', 'ruch', 'Nie działają'], ['czuje', 'czucie', 'Nie czuje'], ['pobudza', 'gruczol', 'Nie pobudza']]) { const x = zb(pole); if (x.length) L.push({ znak, tytul: t, ...wiersz(x), ...(osobno ? {} : { otwarte: false }) }); }
     const nazwy = X => X.map(c => ({ t: this.nazwa(c), id: c })); if (W.cale.length) L.push({ znak: 'brak', tytul: W.cale.length > 1 ? 'Zostają bez włókien' : 'Zostaje bez włókien', lista: nazwy(W.cale), otwarte: true }); if (W.czesc.length) L.push({ znak: 'galaz', tytul: W.czesc.length > 1 ? 'Tracą część włókien' : 'Traci część włókien', lista: nazwy(W.czesc), otwarte: true });
-    const naz = q.n || (id && this.nazwa(id)); return { tytul: naz ? 'Przecięcie: ' + naz : 'Przecięcie', la: null, wiersze: L };
+    const jeden = [...W.cale, ...W.czesc], naz = (m.odc && q.nazwa) || (id && this.nazwa(id)) || (jeden.length === 1 && this.nazwa(jeden[0])); return { tytul: naz ? 'Przecięcie: ' + naz : 'Przecięcie', la: null, wiersze: L };
   }
 
   // ——— „Puść impuls” ———
