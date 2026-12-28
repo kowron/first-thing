@@ -14,6 +14,8 @@
 
 /* ——— wstęga: telefon i tablet w pionie. Rysunek na pełną wysokość, przesuwany palcem; napisów nie zmniejszamy ——— */
 .an-schemat .sch-wstega .sch-plansza { overflow: auto; overscroll-behavior: contain; scrollbar-width: none; touch-action: pan-x pan-y; } .an-schemat .sch-plansza::-webkit-scrollbar { display: none; }
+/* rysunek przesuwany pod tytułem gaśnie pod nim, zamiast się z nim mieszać (we wzorcu: .kartka > .gora::before) */
+.an-schemat .sch-wstega:not(.sch-z-wieza)::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 102px; z-index: 2; pointer-events: none; background: linear-gradient(#FDFBFF 58%, rgba(253,251,255,0)); }
 .an-schemat .sch-wstega .sch-rys { position: relative; }
 
 /* ——— nici ——— */

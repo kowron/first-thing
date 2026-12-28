@@ -25,8 +25,8 @@ Brakuje czegoś w rdzeniu, rejestrze albo gotowej płytce? Napisz to w podsumowa
 ## 2. Kroki
 
 1. **Karta zadania** (`nowy.mjs`): co schemat ma pokazać, kolejność rysowania, struktury z napisami, łaciną, stronami i połączeniami, mięśnie, uwagi, ścieżki do stron z rycinami.
-2. **Bochenek**: przeczytaj podane strony (polecenie jest na karcie) i obejrzyj ryciny (obrazy stron). Rycina służy do porównania układu i kolejności, nie do odrysowania. Skanów i zdań z książki nie wklejasz nigdzie.
-3. **Szkic**: na kartce 1280 × 800 rozstaw osie odcinków. Najpierw drogi z jak najmniejszą liczbą skrzyżowań, potem nazwy.
+2. **Bochenek**: przeczytaj podane strony (polecenie jest na karcie) i obejrzyj ryciny (obrazy stron). Rycina służy do porównania układu i kolejności, nie do odrysowania. Repozytorium jest publiczne: żadnych skanów ani zdań z książki, żadnych nazwisk (poza nazwami anatomicznymi z Bochenka), lat ani danych osobowych – także w komentarzach.
+3. **Szkic**: zacznij od wzoru, nie od pełnego przykładu (przykłady są dwa razy bardziej zawiłe; zaglądaj do nich po rozwiązania). Jak ma wyglądać gotowy schemat: zrzuty w `/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/schematy/zrzuty/`. Na kartce 1280 × 800 rozstaw osie odcinków. Najpierw drogi z jak najmniejszą liczbą skrzyżowań, potem nazwy.
 4. Wpisz odcinki i nici, zbuduj, obejrzyj. Potem znaki i nazwy, na końcu szczegóły (`poziom: 2`).
 5. `kontrola.mjs … --zrzuty`: popraw każdy BŁĄD, przeczytaj każdą uwagę. Obejrzyj `<id>-arkusz.png` (wszystkie ekrany naraz) i `<id>-tablet-dzien.png` w pełnej wielkości.
 6. Usuń z pliku komentarze „tu wpisz”, wypchnij, napisz podsumowanie (rozdz. 11).
@@ -161,13 +161,13 @@ Kontrola nie widzi wszystkiego. **Własnym okiem** sprawdź na zrzutach: czy pie
 
 ## 11. Oddanie
 
-Schemat jest gotowy, gdy kontrola nie zgłasza błędów, a Ty obejrzałeś arkusz zrzutów i widok tabletu w pełnej wielkości.
+Schemat jest gotowy, gdy kontrola nie zgłasza błędów, a arkusz zrzutów i widok tabletu w pełnej wielkości są obejrzane. Z katalogu głównego repozytorium:
 
 ```bash
 git add nerwowy/atlas/schematy/s/<id>.js && git commit -m "Atlas nerwowy: schemat – <tytuł>" -- nerwowy/atlas/schematy/s/<id>.js
-git pull --rebase origin <gałąź> && git push origin HEAD:<gałąź>       # gałąź i stopka commitu: ze zlecenia
+git push origin HEAD:<gałąź>                                           # gałąź i stopka commitu: ze zlecenia
 ```
 
-Zapisujesz tylko własne pliki (dokładnie tak, z `--` i ścieżką), bo w tym samym katalogu pracują inni. Zrzutów nie wypychasz.
+Zapisujesz tylko własne pliki (dokładnie tak, z `--` i ścieżką), bo w tym samym katalogu pracują inni. Gdy push zostanie odrzucony: `git pull --rebase origin <gałąź>` i jeszcze raz; jeśli przeszkadzają cudze niezapisane pliki, nie chowaj ich i nie cofaj – napisz o tym w podsumowaniu. Zrzutów nie wypychasz.
 
 **Podsumowanie** (krótko, zwykłym polskim): które schematy gotowe · wiersz kontroli dla każdego (struktury x z y, napisów na spoczynku, uwagi, które zostały, i dlaczego) · co pominięto w `bez` · różnice między rejestrem a Bochenkiem (identyfikator, strona) · czego brakowało w rdzeniu, płytkach albo w tej instrukcji · gdzie leżą zrzuty · identyfikator commitu.
