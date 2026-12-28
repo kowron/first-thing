@@ -1,8 +1,8 @@
 # Rejestr struktur: drogi nerwowe, naczynia i opony
 
-289 struktur – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu 289 odsyłaczy: struktury z innych części atlasu, które pojawiają się w tych scenach albo są odcinkami dróg.
+289 struktur – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu 290 odsyłaczy: struktury z innych części atlasu, które pojawiają się w tych scenach albo są odcinkami dróg.
 
-Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, chyba że podano inaczej) · p1–p4: poziom · gdzie (3D, S – schemat) · rodzaj włókien · liczba neuronów, jeśli to droga · czy jest gotowa bryła 3D albo oś („miejsce” – pole lub linia do zaznaczenia; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. Neurony, skrzyżowanie i przebieg przez piętra – w pliku JSON.
+Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, chyba że podano inaczej) · p1–p4: poziom · gdzie (3D, S – schemat) · rodzaj włókien · liczba neuronów, jeśli to cała droga (albo „neuron 2 z 3”, gdy ta nazwa obejmuje tylko jeden z nich) · czy jest gotowa bryła 3D albo oś („miejsce” – pole lub linia do zaznaczenia; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. Neurony, skrzyżowanie i przebieg przez piętra – w pliku JSON.
 
 Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliżeniu, 4 – w największym zbliżeniu albo tylko na schemacie.
 
@@ -40,19 +40,19 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - drogi czucia powierzchniowego i głębokiego · s. 401 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-czucia-powierzchniowego-i-glebokiego`
   - droga czucia protopatycznego · s. 402 · p3 · 3D+S · czuciowe · 3 neurony · nazwa zbiorcza · `droga-czucia-protopatycznego`
     - drogi rdzeniowo-wzgórzowe · s. 93 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-rdzeniowo-wzgorzowe`
-      - droga rdzeniowo-wzgórzowa boczna – *tractus spinothalamicus lateralis* · s. 94 · p3 · 3D+S · czuciowe · 3 neurony · bryła częściowa · `droga-rdzeniowo-wzgorzowa-boczna`
-      - droga rdzeniowo-wzgórzowa przednia – *tractus spinothalamicus anterior* · s. 97 · p3 · 3D+S · czuciowe · 3 neurony · bryła częściowa · `droga-rdzeniowo-wzgorzowa-przednia`
+      - droga rdzeniowo-wzgórzowa boczna – *tractus spinothalamicus lateralis* · s. 94 · p3 · 3D+S · czuciowe · neuron 2 z 3 · bryła częściowa · `droga-rdzeniowo-wzgorzowa-boczna`
+      - droga rdzeniowo-wzgórzowa przednia – *tractus spinothalamicus anterior* · s. 97 · p3 · 3D+S · czuciowe · neuron 2 z 3 · bryła częściowa · `droga-rdzeniowo-wzgorzowa-przednia`
       - droga rdzeniowo-pokrywowa – *tractus spinotectalis* · s. 96 · p4 · S · czuciowe · `droga-rdzeniowo-pokrywowa`
       - droga rdzeniowo-siatkowa – *tractus spinoreticularis* · s. 113 · p4 · S · czuciowe · `droga-rdzeniowo-siatkowa`
       - droga rdzeniowo-szyjna – *tractus spinocervicalis* · s. 95 · p4 · S · czuciowe · `droga-rdzeniowo-szyjna`
   - włókna wzgórzowo-korowe · s. 402 · p4 · 3D+S · czuciowe · bryły brak · `wlokna-wzgorzowo-korowe`
   - droga czucia epikrytycznego · s. 402 · p3 · 3D+S · czuciowe · 3 neurony · nazwa zbiorcza · `droga-czucia-epikrytycznego`
-    - drogi rdzeniowo-opuszkowe – *tractus spinobulbares* · s. 98 · p3 · 3D+S · czuciowe · 1 neuron · nazwa zbiorcza · `drogi-rdzeniowo-opuszkowe`
+    - drogi rdzeniowo-opuszkowe – *tractus spinobulbares* · s. 98 · p3 · 3D+S · czuciowe · neuron 1 · nazwa zbiorcza · `drogi-rdzeniowo-opuszkowe`
   - droga czucia nerwu trójdzielnego · s. 402 · p3 · 3D+S · czuciowe · 3 neurony · nazwa zbiorcza · `droga-czucia-nerwu-trojdzielnego`
 
 - drogi rdzeniowo-móżdżkowe – *tractus spinocerebellares* · s. 220 · p3 · 3D+S · czuciowe · nazwa zbiorcza · `drogi-rdzeniowo-mozdzkowe`
-  - droga rdzeniowo-móżdżkowa tylna – *tractus spinocerebellaris posterior* · s. 101 · p3 · 3D+S · czuciowe · 2 neurony · bryła częściowa · `droga-rdzeniowo-mozdzkowa-tylna`
-  - droga rdzeniowo-móżdżkowa przednia – *tractus spinocerebellaris anterior* · s. 103 · p3 · 3D+S · czuciowe · 2 neurony · bryła częściowa · `droga-rdzeniowo-mozdzkowa-przednia`
+  - droga rdzeniowo-móżdżkowa tylna – *tractus spinocerebellaris posterior* · s. 101 · p3 · 3D+S · czuciowe · neuron 2 z 2 · bryła częściowa · `droga-rdzeniowo-mozdzkowa-tylna`
+  - droga rdzeniowo-móżdżkowa przednia – *tractus spinocerebellaris anterior* · s. 103 · p3 · 3D+S · czuciowe · neuron 2 z 2 · bryła częściowa · `droga-rdzeniowo-mozdzkowa-przednia`
   - droga rdzeniowo-oliwkowa – *tractus spinoolivaris* · s. 104 · p4 · S · czuciowe · `droga-rdzeniowo-oliwkowa`
 
 ### Droga wzrokowa
@@ -100,7 +100,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 - drogi mózgowo-rdzeniowe · s. 104 · p4 · S · ruchowe · nazwa zbiorcza · `drogi-mozgowo-rdzeniowe`
 
 - układ piramidowy · s. 384 · p3 · 3D+S · ruchowe · nazwa zbiorcza · `uklad-piramidowy`
-  - drogi korowo-rdzeniowe – *tractus corticospinales* · s. 104 · p3 · 3D+S · ruchowe · 2 neurony · nazwa zbiorcza · `drogi-korowo-rdzeniowe`
+  - drogi korowo-rdzeniowe – *tractus corticospinales* · s. 104 · p3 · 3D+S · ruchowe · neuron 1 z 2 · nazwa zbiorcza · `drogi-korowo-rdzeniowe`
     - droga korowo-rdzeniowa boczna – *tractus corticospinalis lateralis* · s. 106 · p3 · 3D+S · ruchowe · bryła częściowa · `droga-korowo-rdzeniowa-boczna`
     - droga korowo-rdzeniowa przednia – *tractus corticospinalis anterior* · s. 107 · p3 · 3D+S · ruchowe · bryła częściowa · `droga-korowo-rdzeniowa-przednia`
     - droga korowo-rdzeniowa boczna nieskrzyżowana · s. 105 · p4 · S · ruchowe · `droga-korowo-rdzeniowa-boczna-nieskrzyzowana`
@@ -332,7 +332,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - gałąź tylna tętnicy oponowej środkowej · s. 458 · p4 · 3D+S · bryła jest · `galaz-tylna-tetnicy-oponowej-srodkowej`
         - tętnica oponowa tylna – *arteria meningea posterior* · s. 472 · p4 · 3D+S · bryła jest · `tetnica-oponowa-tylna`
         - gałęzie oponowe tętnic – *rami meningei* · s. 472 · p4 · S · ×3 · `galezie-oponowe-tetnic`
-      - żyły oponowe · s. 460 · p4 · 3D+S · ×2 · bryła jest · `zyly-oponowe`
+      - żyły oponowe – *venae meningeae* · s. 460 · p4 · 3D+S · ×2 · bryła jest · `zyly-oponowe`
 
 ### Pajęczynówka
 
@@ -452,6 +452,7 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 ### Rdzeń kręgowy
 
 - istota biała – *substantia alba* · t. IV, s. 20 · `istota-biala`
+- droga nerwowa – *tractus nervosus* · t. IV, s. 21 · `droga-nerwowa`
 - nić końcowa – *filum terminale* · t. IV, s. 58 · `nic-koncowa`
 - rdzeń kręgowy – *medulla spinalis* · t. IV, s. 58 · `rdzen-kregowy`
 - stożek rdzeniowy – *conus medullaris* · t. IV, s. 58 · `stozek-rdzeniowy`
@@ -459,9 +460,9 @@ Nazwa – *łacina* · strona · `identyfikator`. Pełny wpis jest w rejestrze p
 - sznur przedni – *funiculus anterior* · t. IV, s. 63 · `sznur-przedni`
 - sznur tylny – *funiculus posterior* · t. IV, s. 64 · `sznur-tylny`
 - kanał środkowy rdzenia kręgowego – *canalis centralis medullae spinalis* · t. IV, s. 68 · `kanal-srodkowy-rdzenia-kregowego`
-- istota pośrednia boczna – *substantia intermedia lateralis* · t. IV, s. 69 · `istota-posrednia-boczna`
 - istota pośrednia środkowa – *substantia intermedia centralis* · t. IV, s. 69 · `istota-posrednia-srodkowa`
 - istota szara – *substantia grisea* · t. IV, s. 69 · `istota-szara`
+- istota szara pośrednia – *substantia grisea intermedia* · t. IV, s. 69 · `istota-szara-posrednia`
 - róg przedni rdzenia kręgowego – *cornu anterius medullae spinalis* · t. IV, s. 69 · `rog-przedni-rdzenia-kregowego`
 - róg tylny rdzenia kręgowego – *cornu posterius medullae spinalis* · t. IV, s. 69 · `rog-tylny-rdzenia-kregowego`
 - istota galaretowata – *substantia gelatinosa* · t. IV, s. 70 · `istota-galaretowata`
