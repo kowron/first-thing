@@ -225,7 +225,7 @@ class Okolica:
         """nerw z osi otwartego modelu (modele_obce.py): nazwy – lista siatek; start – punkt, przy którym nerw się zaczyna; r – jak w nerw() (domyślnie z modelu); galezie – odgałęzienia siatki jako odnogi;
         obetnij=(mm od początku, mm od końca); dodaj – punkty dokładane przed początkiem; koniec – punkt, przy którym kończy się główna oś (domyślnie najdłuższa droga)"""
         import modele_obce as M
-        v, t = M.bp43(*nazwy) if zr == 'bp43' else getattr(M, zr)(nazwy[0] if len(nazwy) == 1 else '|'.join(nazwy)); G = M.osie(v, t, start, krok, min_gal, koniec); G = [h for h in G if h['kaw'] == 0]; g = G[0]; P = gladz(krzywa(g['os'], 1.5), gladko); rr = np.interp(np.linspace(0, 1, 12), np.linspace(0, 1, len(g['r'])), g['r'])
+        v, t = getattr(M, zr)(*nazwy); G = M.osie(v, t, start, krok, min_gal, koniec); G = [h for h in G if h['kaw'] == 0]; g = G[0]; P = gladz(krzywa(g['os'], 1.5), gladko); rr = np.interp(np.linspace(0, 1, 12), np.linspace(0, 1, len(g['r'])), g['r'])
         if obetnij: d = dlugosci(P); m = (d >= obetnij[0]) & (d <= d[-1]-obetnij[1]); P = P[m]
         P = P[::2] if len(P) > 8 else P; P = np.vstack([*[np.asarray(x, float)[None] for x in dodaj], P]) if len(dodaj) else P
         q = s.nerw(pl, P, od=od, do=do, r=r if r is not None else rr, zr=zr, strona=kw.pop('strona', 'L+P' if str_ == 'L' else str_), omin=omin, **kw); O0 = np.array(q['krzywe'][0]['os'])

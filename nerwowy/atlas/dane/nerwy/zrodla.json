@@ -12,5 +12,19 @@
   "licUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
   "url": "https://lifesciencedb.jp/bp3d/",
   "zmiany": "z siatek wyznaczone osie i grubości nerwów, wygładzenie, połączenie z resztą układu; pliki nerwy-*bp43* na tej samej licencji"
+ },
+ "za": {
+  "n": "Z-Anatomy – The libre 3D atlas of anatomy (Gauthier Kervyn i in.), na podstawie BodyParts3D; migawka z 16.12.2026",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "zmiany": "przeniesienie do układu ciała atlasu, osie i grubości wyznaczone z siatek, wygładzenie; pliki *-za* na tej samej licencji"
+ },
+ "o3d": {
+  "n": "Open3DModel (AnatomyTOOL.org), na podstawie Z-Anatomy i BodyParts3D",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://anatomytool.org/open3dmodel-about",
+  "zmiany": "przeniesienie do układu ciała atlasu, odbicie na lewą stronę, osie i grubości wyznaczone z siatek; pliki *-o3d* na tej samej licencji"
  }
 }

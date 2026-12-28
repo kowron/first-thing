@@ -1,7 +1,7 @@
 """Otwarte modele nerwów (tylko jako wzór i do porównania; leżą poza repozytorium): BodyParts3D 4.3 [CC BY-SA 2.1 JP], Z-Anatomy i Open3DModel [CC BY-SA 4.0].
 
     from modele_obce import *
-    bp43('Left median nerve')  →  (v, t);   szukaj43('vagus');   za('Sciatic nerve.l');   o3d('Sciatic')
+    bp43('Left median nerve')  →  (v, t);   szukaj43('vagus');   nazwy('za', 'facial')  →  lista nazw;   za('Facial nerve.l');   o3d(…)
 Nerwy zbudowane z ich osi zapisuj z zr='bp43' / 'za' / 'o3d' – trafią do osobnych paczek z podpisem i licencją."""
 import functools, json, re
 import numpy as np
@@ -36,9 +36,18 @@ def _z(k, wz, dokl):
     for e in J:
         if (e['name'] == wz if dokl else re.search(wz, e['name'], re.I)): i = e['i']; v, t = z[f'v{i}'], z[f't{i}']; V.append(v); T.append(t+o); o += len(v)
     return np.concatenate(V), np.concatenate(T)
-def za(wz, dokl=True): return _z('za', wz, dokl)
-def o3d(wz, dokl=False): return _z('o3d', wz, dokl)
-def nazwy(k): return sorted({e['name'] for e in _npz(k)[1]})
+def _wiele(k, nazwy):
+    """kilka siatek po dokładnej nazwie; gdy nazwy nie ma, podpowiada podobne"""
+    V, T, o = [], [], 0
+    for n in nazwy:
+        if n not in nazwy_(k): raise KeyError(f'{k}: nie ma siatki {n!r}; podobne: '+', '.join(x for x in nazwy_(k) if any(w.lower() in x.lower() for w in re.findall(r'[A-Za-z]{5,}', n)))[:600])
+        v, t = _z(k, n, True); V.append(v); T.append(t+o); o += len(v)
+    return np.concatenate(V), np.concatenate(T)
+def za(*nazwy): return _wiele('za', nazwy)
+def o3d(*nazwy): return _wiele('o3d', nazwy)
+@functools.lru_cache(None)
+def nazwy_(k): return sorted({e['name'] for e in _npz(k)[1]})
+def nazwy(k, wz='.'): return [n for n in nazwy_(k) if re.search(wz, n, re.I)]
 
 
 def osie(v, t, start=None, krok=2.5, min_gal=6., koniec=None):

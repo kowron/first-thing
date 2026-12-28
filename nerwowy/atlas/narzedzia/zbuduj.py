@@ -142,7 +142,10 @@ def sceny():
         for k, v in d.items():
             if isinstance(v, list):
                 for q in v:
-                    if isinstance(q, dict) and q.get('forma') == '3d' and q.get('id'): W[q['id']] = q
+                    if isinstance(q, dict) and q.get('forma') == '3d' and q.get('id'):
+                        if q['id'] in W:                                       # ta sama okolica w kilku rejestrach (np. cała postać): listy się łączą, podpisy na przemian
+                            a = W[q['id']]; a['struktury'] = [*a.get('struktury', []), *(s for s in q.get('struktury', []) if s not in a.get('struktury', []))]; A, B = a.get('podpisy', []), q.get('podpisy', []); a['podpisy'] = list(dict.fromkeys(x for i in range(max(len(A), len(B))) for L in (A, B) for x in L[i:i+1]))
+                        else: W[q['id']] = q
     return W
 
 

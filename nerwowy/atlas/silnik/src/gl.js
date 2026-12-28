@@ -49,6 +49,7 @@ export class Program {
 
 /** Siatka z jednym buforem na atrybut: atr = {nazwa: [dane, składowe, typ, znormalizowane]} w kolejności lokalizacji */
 export class Siatka {
+  static trojkaty = 0;                                                        // ile narysowano w bieżącej klatce (do pomiarów)
   constructor(gl, atr, idx) {
     this.gl = gl; this.vao = gl.createVertexArray(); this.b = []; gl.bindVertexArray(this.vao);
     atr.forEach((a, i) => { if (!a) return; const [dane, n, typ, norm] = a, b = gl.createBuffer(); this.b.push(b); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, dane, gl.STATIC_DRAW); gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, typ || gl.FLOAT, !!norm, 0, 0); });
@@ -57,8 +58,8 @@ export class Siatka {
   /** zakresy: [[początek, liczba], …] w indeksach; sąsiednie są łączone */
   rysuj(zakresy) {
     const { gl } = this; gl.bindVertexArray(this.vao); let a = -1, n = 0, w = 0;
-    for (const [p, k] of zakresy) { if (!k) continue; if (p === a + n) n += k; else { if (n) { gl.drawElements(gl.TRIANGLES, n, this.typ, a * this.bajt); w++; } a = p; n = k; } }
-    if (n) { gl.drawElements(gl.TRIANGLES, n, this.typ, a * this.bajt); w++; } return w;
+    for (const [p, k] of zakresy) { if (!k) continue; if (p === a + n) n += k; else { if (n) { gl.drawElements(gl.TRIANGLES, n, this.typ, a * this.bajt); w++; Siatka.trojkaty += n / 3; } a = p; n = k; } }
+    if (n) { gl.drawElements(gl.TRIANGLES, n, this.typ, a * this.bajt); w++; Siatka.trojkaty += n / 3; } return w;
   }
   zwolnij() { for (const b of this.b) this.gl.deleteBuffer(b); this.gl.deleteVertexArray(this.vao); }
 }

@@ -1,5 +1,5 @@
 // ATLAS UKŁADU NERWOWEGO – silnik. Składa klatkę obrazu, pilnuje stanu i udostępnia proste polecenia (opis: OPIS_TECHNICZNY.md).
-import { Program, Stan, Bufor, BuforGlebi, kontekst, liniowy, teksturaObrazu } from './gl.js';
+import { Program, Siatka, Stan, Bufor, BuforGlebi, kontekst, liniowy, teksturaObrazu } from './gl.js';
 import { KULE, KULA, teksturaKul } from './kule.js';
 import { Kamera, SRODEK, ogr, sm } from './kamera.js';
 import { Rury, PROGRAMY, KOL_STANU } from './rury.js';
@@ -144,7 +144,7 @@ export class Atlas {
   lodDla(B) { return (this.lodWys && B.lod[1]) || B.lod[0] || B.lod[1]; }
 
   rysuj() {
-    const { gl, K, P, uNe, uBr } = this; this.sN.wyslij(); this.sB.wyslij(); const w = this.plotno.width, h = this.plotno.height, px = K.f, prz = this.prze.uni, sel = this.wyb && this.oknoS > .01 && this.wyb.b; this.wywolan = 0;
+    const { gl, K, P, uNe, uBr } = this; this.sN.wyslij(); this.sB.wyslij(); const w = this.plotno.width, h = this.plotno.height, px = K.f, prz = this.prze.uni, sel = this.wyb && this.oknoS > .01 && this.wyb.b; this.wywolan = 0; Siatka.trojkaty = 0;
     // głębokości wokół wybranego nerwu (okno i mapa głębi)
     let zakr = [K.D - 400, K.D + 400]; if (sel) { const g = K.glebokosc(sel), r = sel[3] + 30; zakr = [g - r, g + r]; if (!this.maska || Math.abs(this.maska.w - Math.ceil(K.W / 5)) > 1 || Math.abs(this.maska.h - Math.ceil(K.H / 5)) > 1) { if (this.maska) this.maska.zwolnij(); this.maska = new Bufor(gl, Math.ceil(K.W / 5), Math.ceil(K.H / 5)); gl.bindTexture(gl.TEXTURE_2D, this.maska.tex); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR); }
       gl.bindFramebuffer(gl.FRAMEBUFFER, this.maska.f); gl.viewport(0, 0, this.maska.w, this.maska.h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); P.maska.uzyj().daj({ ...uNe, ...prz, uTnijM: 0, uPV: K.PV, uV: K.V, uStan: this.sN.tex, uPx: px / 5, uMinPx: 1, uGrub: 1, uObwodka: this.W.okno.promienPx[this.urz] / 5, uZakres: zakr }); this.nerwy(P.maska, n => this.wyr[n] > .3); }
@@ -160,7 +160,7 @@ export class Atlas {
     // 2. nerwy: najpierw odcinki schowane za bryłami (blado), potem widoczne
     const mn = this.W.grubosc, uN = { ...uNe, ...wsp, uTnijM: this.tnie && this.tnie.nerwy === 'cale' ? 0 : prz.uTnijM, uStan: this.sN.tex, uPx: px * this.dpr, uMinPx: mn.minPx[this.urz] * this.dpr, uGrub: mn.mnoznik, uObwodka: 0, uObrysG: this.W.motywy[this.mot].nerwy.obrysPx * this.dpr, uKule: this.kule, uImp: this.imp ? this.imp.s : 0, uImpM: this.imp ? this.imp.m * this.W.motywy[this.mot].impuls.moc : 0 };
     const bl = (a = gl.SRC_ALPHA, b = gl.ONE_MINUS_SRC_ALPHA) => { gl.enable(gl.BLEND); gl.blendFuncSeparate(a, b, gl.ZERO, gl.ONE); gl.depthMask(false); }, kb = () => { gl.disable(gl.BLEND); gl.depthMask(true); gl.depthFunc(gl.LEQUAL); };
-    if (uNe.uPrzezA > .01 && (pel.length || prze.length)) { bl(); gl.depthFunc(gl.GREATER); P.nerwyPrzez.uzyj().daj(uN); this.nerwy(P.nerwyPrzez); kb(); }
+    if (uNe.uPrzezA > .01 && (pel.length || prze.length)) { bl(); gl.depthFunc(gl.GREATER); P.nerwyPrzez.uzyj().daj(uN); const l = this.lekko; this.lekko = l || K.skala * this.dpr < 3.6; this.nerwy(P.nerwyPrzez); this.lekko = l; kb(); }
     if ((this.wyb || this.sk) && uNe.uBladeA < .98) { P.nerwy.uzyj().daj(uN); this.nerwy(P.nerwy, n => this.przC[n] < .5 || this.prz[n] < .5); bl(); P.nerwyBlade.uzyj().daj(uN); this.nerwy(P.nerwyBlade, n => !(this.przC[n] < .5 || this.prz[n] < .5)); kb(); } else { P.nerwy.uzyj().daj(uN); this.nerwy(P.nerwy); }
     if (this.wyb && uNe.uPoswM > .01) { bl(); gl.disable(gl.DEPTH_TEST); P.poswiata.uzyj().daj({ ...uN, uObwodka: this.W.motywy[this.mot].wybrany.poswiataPx * this.dpr, uObrysG: 0 }); this.nerwy(P.poswiata, n => this.wyr[n] > .01); gl.enable(gl.DEPTH_TEST); kb(); P.nerwy.uzyj().daj(uN); gl.depthFunc(gl.LEQUAL); this.nerwy(P.nerwy, n => this.wyr[n] > .01); }
     // 3. szkło w „oknie” wokół wybranego nerwu, potem duchy, od wewnątrz na zewnątrz; z każdej warstwy tylko najbliższa powierzchnia
@@ -170,7 +170,7 @@ export class Atlas {
       bl(); gl.depthFunc(gl.LEQUAL); P.duch.uzyj().daj({ ...uB, ...(war === 'skora' ? this.uDs : this.uDu), uObszarM: ob ? this.obszarS * this.W.motywy[this.mot].obszarSkory.moc : 0 }); this.bryly(P.duch, L); kb(); if (this.tnie) gl.enable(gl.CULL_FACE);
     }
     // 4. odnośniki napisów
-    this.linie.czysc(); this.napisy.linie(this.linie, this.dpr); this.linie.rysuj(w, h);
+    this.linie.czysc(); this.napisy.linie(this.linie, this.dpr); this.linie.rysuj(w, h); this.trKl = Siatka.trojkaty;
   }
   /** bryły do narysowania: [paczka, zakresy, uObszar] */
   listaBryl(war) { const W = []; for (const P of this.pakiB) { const Z = []; for (const o of P.ob) { const B = o.B; if (this.lodDla(B) !== o || !war(B) || !this.K.wKadrze(o.b)) continue; Z.push(o.t); } if (Z.length) W.push([P, Z]); } return W; }
@@ -194,7 +194,7 @@ nerwy(prog, tylko) { const L = this.lekko; for (const R of this.rury) this.wywol
   stan() { const K = this.K; return { az: +K.az.toFixed(1), el: +K.elw.toFixed(1), cel: K.cel.map(v => +v.toFixed(1)), m: +K.m.toFixed(3), wyb: this.wyb && [this.wyb.klucz, this.wyb.str], warstwy: { ...this.warstwy }, motyw: this.mot, tryb: this.tryb, okolica: this.okol, przekroj: this.tnie && this.tnie.wej }; }
   ustaw(s) { const K = this.K; K.przerwij(); if (s.motyw) this.motyw(s.motyw); if (s.warstwy) this.tloCiala(s.warstwy); if (s.az != null) K.az = s.az; if (s.el != null) K.elw = s.el; if (s.cel) K.cel = s.cel.slice(); if (s.m) K.lnS = Math.log(s.m * K.calosc()); K.skok = true; K.licz(); if ('przekroj' in s) this.przekroj(s.przekroj); if ('okolica' in s) this.ustOkolice(s.okolica); this.przelicz(true); if ('wyb' in s) this.wybierz(s.wyb && s.wyb[0], { str: s.wyb && s.wyb[1], lot: false }); this.zadanie(); }
   /** liczby do testów i pomiarów */
-  diag() { return { klatek: this.klatek, wywolan: this.wywolan, ms: +(this.msJS || 0).toFixed(2), dpr: this.dpr, urz: this.urz, trojkatyNerwow: this.rury.reduce((a, r) => a + r.nt, 0), trojkatyBryl: this.pakiB.reduce((a, p) => a + p.nt, 0), odcinkow: this.D.E.filter(Boolean).length, praca: !!this.raf || !!this.wejscie, paczki: [...this.gotowe] }; }
+  diag() { return { klatek: this.klatek, wywolan: this.wywolan, trojkatyKlatki: Math.round(this.trKl || 0), ms: +(this.msJS || 0).toFixed(2), dpr: this.dpr, urz: this.urz, trojkatyNerwow: this.rury.reduce((a, r) => a + r.nt, 0), trojkatyBryl: this.pakiB.reduce((a, p) => a + p.nt, 0), odcinkow: this.D.E.filter(Boolean).length, praca: !!this.raf || !!this.wejscie, paczki: [...this.gotowe] }; }
   zwolnij() { this.koniec = true; cancelAnimationFrame(this.raf); clearTimeout(this.tO2); if (this.ob) this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.K.zwolnij(); this.napisy.zwolnij(); this.glebia.zwolnij(); for (const r of this.rury) r.zwolnij(); for (const p of this.pakiB) p.zwolnij(); const x = this.gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); this.plotno.remove(); this.el.classList.remove('an', 'an-dzien', 'an-noc'); }
 }
 Object.assign(Atlas.prototype, Wybor, Odkrywanie);
