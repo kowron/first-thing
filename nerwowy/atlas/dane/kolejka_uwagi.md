@@ -212,8 +212,8 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 | scena A | scena B | wspólne | udział (wszystkich) | udział krótszej | ta sama paczka |
 |---|---|---|---|---|---|
-| `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | nie |
-| `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | nie |
+| `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | tak |
+| `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | tak |
 | `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | nie |
 | `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | tak |
@@ -230,13 +230,13 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | tak |
 | `s-przekroj-skrzyzowanie-wsteg` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 17 | 52% | 74% | tak |
 | `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | tak |
-| `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | nie |
+| `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | tak |
 | `s-droga-przedsionkowa` | `s-droga-przedsionkowo-rdzeniowa` | 8 | 28% | 73% | tak |
-| `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | nie |
-| `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | nie |
+| `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | tak |
+| `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | tak |
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
 | `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | tak |
-| `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | nie |
+| `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | tak |
 | `s-komora-trzecia-sciany` | `s-miedzymozgowie-przekroj-posrodkowy` | 19 | 42% | 70% | nie |
 | `s-trabka-sluchowa` | `s-trabka-sluchowa-miesnie` | 11 | 44% | 69% | tak |
 | `s-siatkowka-warstwy` | `s-plamka-w-przekroju` | 11 | 39% | 69% | tak |
@@ -260,12 +260,12 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | tak |
 | `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | tak |
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
-| `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | nie |
-| `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | nie |
+| `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | tak |
+| `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | tak |
 | `s-przekroj-wzgorki-gorne` | `s-przekroj-wzgorki-dolne` | 17 | 40% | 61% | tak |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-budowa-polkuli` | 11 | 20% | 61% | tak |
 | `s-hipokamp-przekroj` | `s-rog-dolny` | 15 | 41% | 60% | tak |
-| `s-powieka-przekroj` | `s-otwieranie-oka` | 12 | 31% | 60% | nie |
+| `s-powieka-przekroj` | `s-otwieranie-oka` | 12 | 31% | 60% | tak |
 
 ### Zdania o wspólnym rysunku, z których nie da się odczytać drugiej sceny (3)
 
@@ -279,12 +279,12 @@ Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy
 
 Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 
-- `p-droga-oliwkowo-rdzeniowa` (Droga): `s-petla-gamma` uzgodnić z `s-wrzeciono-miesniowe` (ten sam rysunek, inna paczka)
-- `p-rdzen-na-czterech-poziomach` (Przekrój): `s-kora-mozdzku-warstwy` uzgodnić z `s-kora-mozdzku-obwod` (ten sam rysunek, inna paczka)
-- `p-przysadka-hormony` (Schemat połączeń): `s-kora-mozdzku-obwod` uzgodnić z `s-kora-mozdzku-warstwy` (ten sam rysunek, inna paczka)
+- `p-oko-autonomiczne` (Droga): `s-petla-gamma` uzgodnić z `s-wrzeciono-miesniowe` (ten sam rysunek, inna paczka)
+- `p-miedzymozgowie-podzial` (Przekrój): `s-kora-mozdzku-warstwy` uzgodnić z `s-kora-mozdzku-obwod` (ten sam rysunek, inna paczka)
+- `p-slupy-jader` (Schemat połączeń): `s-kora-mozdzku-obwod` uzgodnić z `s-kora-mozdzku-warstwy` (ten sam rysunek, inna paczka)
 - `p-komora-trzecia-polaczenia` (Obieg): `s-ciecz-wodnista` uzgodnić z `s-przedni-odcinek` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-akomodacja` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-kat-teczowkowo-rogowkowy` (ten sam rysunek, inna paczka)
 - `p-ucho` (Przekrój narządu): `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka)
-- `p-wrzeciono-miesniowe` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
+- `p-przewod-slimakowy` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
 
 ## Formy bez rodziny (0 scen)
 

@@ -60,7 +60,7 @@ WSPOLNE_CIECIE = (r'([Tt]en sam|[Tt]a sama|[Tt]e same|[Tt]o samo|[Tt]ę samą) (
                   r'|[Rr]ysunek (wspólny|podstawowy)|przełącznik wspólny|[Jj]edna płytka|jeden rysunek|jednej płytki|wspólna bryła|^Wspólna z okolicą')
 
 # paczki schematów dla wykonawców: jedna rodzina, do tylu schematów; świat i fala mogą się mieszać
-PACZKA_NAJWIECEJ = 20
+PACZKA_NAJWIECEJ = 50
 # schematy już komuś oddane (np. budowane właśnie wzorce): znikają z paczek, a podział reszty się nie zmienia
 ZAJETE = set()
 
@@ -582,7 +582,7 @@ def pierwsza_strona(p):
 
 
 def podziel(jednostki):
-    """jednostki (listy schematów, których nie wolno rozdzielić) w stałej kolejności → jak najmniej paczek do 20,
+    """jednostki (listy schematów, których nie wolno rozdzielić) w stałej kolejności → jak najmniej paczek do PACZKA_NAJWIECEJ,
     możliwie równych; przy równych wielkościach granica wypada między światami"""
     n = len(jednostki)
     wag = [len(j) for j in jednostki]
