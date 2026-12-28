@@ -22,7 +22,7 @@ html, body { margin: 0; height: 100%; background: #EDE6F6; overscroll-behavior: 
 // ustawienia z adresu, np. index.html?motyw=noc&wejscie=0&okolica=o-udo · ?wybrana=nerw-udowy · ?schemat=s-splot-ramienny&wybrana=nerw-promieniowy · ?miernik=1 · ?powloka=0 (samo płótno i napisy)
 const Q = new URLSearchParams(location.search), opcje = { baza: 'paczki/', wersja: '{{WERSJA}}', motyw: Q.get('motyw') || undefined, tryb: Q.get('tryb') || undefined, urzadzenie: Q.get('urz') || undefined, wejscie: Q.get('wejscie') === '0' || Q.get('okolica') || Q.get('wybrana') ? false : undefined, zachowaj: Q.get('zachowaj') === '1', powloka: Q.get('powloka') !== '0' };
 AtlasNerwowy.otworz(document.getElementById('scena'), opcje).then(async a => {
-  window.atlas = a; const o = Q.get('okolica'), w = Q.get('wybrana'), s = Q.get('schemat'); if (o && o === a.powloka?.oko.id) await a.powloka.oko.otworz(w); else if (o) await a.lec(o, 1); if (s) { await a.powloka.schematy.wczytajSpis(); await a.powloka.schematy.otworz(s, w); } else if (w && !a.powloka.oko.otwarty) await a.powloka.pokazNaPostaci(w); document.documentElement.dataset.gotowe = '1';
+  window.atlas = a; const o = Q.get('okolica'), w = Q.get('wybrana'), s = Q.get('schemat'); if (o && a.powloka?.oko.okolica(o)) await a.powloka.oko.otworz(w, w ? undefined : a.powloka.oko.okolica(o)[3]); else if (o) await a.lec(o, 1); if (s) { await a.powloka.schematy.wczytajSpis(); await a.powloka.schematy.otworz(s, w); } else if (w && !a.powloka.oko.otwarty) await a.powloka.pokazNaPostaci(w); document.documentElement.dataset.gotowe = '1';
 }, e => { window.__blad = e; console.error(e); });
 </script>
 </body>

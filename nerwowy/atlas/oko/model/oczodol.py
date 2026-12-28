@@ -20,7 +20,7 @@ def siec(id, m, **k):
 def rurka(id, P, r, **k): W['rurki'].append(dict(id=id, P=np.round(np.asarray(P), 2).tolist(), r=[round(float(x), 3) for x in np.atleast_1d(r)], **k))
 # ——— kości: skorupa dokoła jamy; część nad mięśniami i od strony skroni osobno (do zdjęcia)
 def kosci():
-    U = binary_closing(np.pad(objetosc(), 3), iterations=2)[3:-3, 3:-3, 3:-3]; P = SI.punkty(); r, t = biegun(P); R = ro(P[..., 2], t); g = st(t); zew = 4.4+1.2*np.sin(3*t)*np.sin(P[..., 2]*.3); pole = np.minimum(odleglosc(U, SI.h), np.minimum(R+zew-r, np.minimum(P[..., 2]+33.5, 17.6-P[..., 2])))
+    U = binary_closing(np.pad(objetosc(), 3), iterations=2)[3:-3, 3:-3, 3:-3]; P = SI.punkty(); r, t = biegun(P); R = ro(P[..., 2], t); g = st(t); U = U | ((r > R) & (r < R+1.3) & ((g < 56) | (g > 292)) & (P[..., 2] > -25) & (P[..., 2] < 9)); zew = 4.4+1.2*np.sin(3*t)*np.sin(P[..., 2]*.3); pole = np.minimum(odleglosc(U, SI.h), np.minimum(R+zew-r, np.minimum(P[..., 2]+33.5, 17.6-P[..., 2])))
     d = lambda a, b: np.minimum((g-a), (b-g))*np.pi/180*np.maximum(r, 4); okno = d(50, 224)                    # dodatnie: w wycinku do zdjęcia
     pole = gaussian_filter(np.clip(pole, -2, 2), .7)
     for id, w, ile in (('oczodol', -okno, 17000), ('oczodol-sklepienie', okno-.02, 6000)): m = SI.powierzchnia(np.minimum(pole, np.clip(w, -2, 2))); cz = sorted(m.split(only_watertight=False), key=lambda c: -c.area); m = trimesh.util.concatenate([c for c in cz if c.area > .12*cz[0].area]); m = trimesh.smoothing.filter_taubin(m, iterations=8); siec(id, upros(m, ile), mat='kosc' if id == 'oczodol' else 'okno')
@@ -68,7 +68,7 @@ def miesnie():
     S = np.array(S)
     for i in range(len(S)): t = S[min(i+1, len(S)-1), :3]-S[max(i-1, 0), :3]; q = np.cross(t, S[i, :3]); q /= np.linalg.norm(q); S[i, 3:6] = q
     Bm['miesien-skosny-dolny'] = bryla('', S, [(0, .2), (.08, 1), (.72, 1), (.88, .3), (.95, 0), (1, 0)])
-    for id, (g, uv) in Bm.items(): siec(id, g, uv=uv, mat='miesien')
+    for id, (g, uv) in Bm.items(): siec(id, g, uv=uv, mat='miesien', obw=len(g.vertices)//len(g.sek), od={'miesien-skosny-gorny': .60, 'miesien-skosny-dolny': .30}.get(id, .62))
     return Bm
 # ——— pozostałe bryły z modelu
 def reszta():
@@ -77,15 +77,15 @@ def reszta():
 def osie():
     from cialo import _naczynia, os_naczynia; N = _naczynia(); G = {}
     for q in json.loads((ATLAS/'dane/nerwy/gotowe/oczodol.json').read_text())['struktury']:
-        if q['id'] in ('nerw-okoruchowy', 'galaz-gorna-nerwu-okoruchowego', 'galaz-dolna-nerwu-okoruchowego', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-czolowy', 'nerw-lzowy', 'nerw-nosowo-rzeskowy', 'nerw-nadoczodolowy', 'nerw-nadbloczkowy'):
-            for k in q['krzywe']: P = uklad(k['os']); w = P[:, 2] > -37; rurka(q['id'], P[w], np.array(k['r'])*K*1.05, mat='nerw')
+        if q['id'] in ('nerw-okoruchowy', 'galaz-gorna-nerwu-okoruchowego', 'galaz-dolna-nerwu-okoruchowego', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-czolowy', 'nerw-lzowy', 'nerw-nosowo-rzeskowy'):
+            for k in q['krzywe']: P = uklad(k['os']); w = (P[:, 2] > -36) & (P[:, 2] < 14); rurka(q['id'], P[w], np.array(k['r'])*K*1.05, mat='nerw')
     TE = {'tetnica-oczna': ('t-oczna', None), 'galezie-miesniowe-tetnicy-ocznej': ('gg-miesniowe', range(1, 8)), 'tetnica-lzowa': ('t-lzowa', (0, 1, 2)), 'tetnica-nadoczodolowa': ('t-nadoczodolowa', None), 'tetnica-sitowa-tylna': ('t-sitowa-tylna', None), 'tetnica-sitowa-przednia': ('t-sitowa-przednia', None), 'tetnica-nadbloczkowa': ('t-nadbloczkowa', None), 'tetnica-grzbietowa-nosa': ('t-grzbietowa-nosa', None), 'tetnica-srodkowa-siatkowki': ('t-srodkowa-siatkowki', (0,)), 'tetnice-rzeskowe-tylne-krotkie': ('tt-rzeskowe-tylne-dlugie-i-krotkie', range(1, 15)), 'zyla-oczna-gorna': ('z-oczna-gorna', None), 'zyla-oczna-dolna': ('z-oczna-dolna', range(0, 8)), 'zyla-srodkowa-siatkowki': ('z-srodkowa-siatkowki', (0,))}
     for id, (n, cz) in TE.items():
         for q in N[n]:
             if q['s'] == 'P' or (cz is not None and q['cz'] not in cz) or (cz is None and q['cz'] != 0): continue
             P = uklad(q['P']); w = (P[:, 2] > -36) & (P[:, 2] < 21) & (P[:, 1] < 27) & (P[:, 0] < 23); w[:] = w & (np.cumsum(~w) == np.cumsum(~w)[w.argmax()]) if w.any() else w
             if w.sum() < 3: continue
-            r = np.interp(np.linspace(0, 1, w.sum()), np.linspace(0, 1, len(q['r'])), q['r'])*K; rurka(id, P[w], r[::max(1, len(r)//6)], mat='zyla' if id[0] == 'z' else 'tetnica')
+            r = np.interp(np.linspace(0, 1, w.sum()), np.linspace(0, 1, len(q['r'])), q['r'])*K*(.80 if id[0] == 'z' else 1); rurka(id, P[w], r[::max(1, len(r)//6)], mat='zyla' if id[0] == 'z' else 'tetnica')
 # ——— osłony: okostna, tłuszcz, przegroda, powięzie, mięsień oczodołowy, obrysy szczelin
 def scianka(z, t, od=.35): r = ro(z, t)-od; A = os_(z); return np.stack([A[..., 0]+r*np.cos(t), A[..., 1]+r*np.sin(t), z], -1)
 def arkusz(P, maska=None):
@@ -107,13 +107,14 @@ def oslony(Bm):
     T = np.radians(np.linspace(238, 398, 90)); s = np.linspace(0, 1, 30)[:, None]; B0 = np.stack([14.2*np.cos(T)+.5, np.where(np.sin(T) > 0, 5.0, 3.6)*np.sin(T)+1.2, 13.9-2.4*np.cos(T)**2], -1)[None]; B1 = np.stack([26*np.cos(T)+1, 22*np.sin(T)+1.5, 13.5-6.5*np.maximum(0, -np.cos(T))], -1)[None]; P = B0*(1-s[..., None])+B1*s[..., None]; P[..., 2] += 3.4*np.sin(np.pi*np.minimum(1, s*1.15))*(1-.4*s); m, u = arkusz(P); siec('miesien-okrezny-oka', m, mat='miesien', uv=np.stack([np.repeat(s[:, 0], len(T))[u], np.ones(len(u))], 1))
     # powięzie: cewki na mięśniach prostych bocznym i przyśrodkowym razem z ich pasmami do kości
     L = [siatka('FJ1284'), siatka('FJ1292')]
-    for id in ('miesien-prosty-boczny', 'miesien-prosty-przysrodkowy', 'miesien-prosty-dolny'): G = Bm[id][0].sek.copy(); i0, i1 = int(len(G)*.40), int(len(G)*.80); G = G[i0:i1]; G[:, 6] = G[:, 6]*1.06+.35; G[:, 7] += .42; L.append(bryla('', G, [(0, 0), (1, 0)], n=26, m=24)[0])
+    for id in ('miesien-prosty-boczny', 'miesien-prosty-przysrodkowy', 'miesien-prosty-dolny'): G = Bm[id][0].sek.copy(); i0, i1 = int(len(G)*(.60 if id.endswith('boczny') else .42)), int(len(G)*.82); G = G[i0:i1]; G[:, 6] = G[:, 6]*1.06+.35; G[:, 7] += .42; L.append(bryla('', G, [(0, 0), (1, 0)], n=26, m=24)[0])
     siec('powiezie-miesniowe-oczodolu', trimesh.util.concatenate([upros(q, 1500) for q in L]), mat='blona')
     # tłuszcz: wszystko między ścianami a mięśniami, nerwem i gałką; górna połowa zdjęta, żeby było widać obie warstwy
     H = Siec([-24, -19, -27], [21, 15, 11], .42); P = H.punkty(); r, t = biegun(P); f = np.minimum(ro(P[..., 2], t)-.55-r, 13.0-0*r); f = np.minimum(f, np.minimum(P[..., 2]+25.5, zb(t)-2.4-P[..., 2])); f = np.minimum(f, np.linalg.norm(P, axis=-1)-13.05)
     for g, _ in Bm.values(): f = np.minimum(f, -odleglosc(H.wypelnij(g), H.h)-.30)
     f = np.minimum(f, -odleglosc(H.wypelnij(siatka('FJ1299')), H.h)-.3); N = np.array(NERW); from scipy.spatial import cKDTree; Ng = gladko(N, 200); f = np.minimum(f, cKDTree(Ng).query(P)[0]-2.45)
-    rng = np.random.default_rng(3); pk = rng.uniform(H.a-2, [23, 17, 13], (900, 3)); D2 = cKDTree(pk).query(P, k=2)[0]; rowek = np.exp(-(D2[..., 1]-D2[..., 0])/.32); ciecie = (1.6+.10*(P[..., 2]+10)+1.2*np.exp(-((D2[..., 0])/1.6)**2)-P[..., 1]); f = np.minimum(f, ciecie)-.42*rowek; m = H.powierzchnia(gaussian_filter(np.clip(f, -2, 2), .55), .06); cz = sorted(m.split(only_watertight=False), key=lambda c: -c.area); m = trimesh.util.concatenate([c for c in cz if c.area > 14]); siec('cialo-tluszczowe-oczodolu', upros(m, 21000), mat='tluszcz')
+    rng = np.random.default_rng(3); pk = rng.uniform(H.a-2, [23, 17, 13], (900, 3)); D2 = cKDTree(pk).query(P, k=2)[0]; rowek = np.exp(-(D2[..., 1]-D2[..., 0])/.32); ax = np.stack([np.interp(P[..., 2], Ng[::-1, 2], Ng[::-1, i]) for i in (0, 1)], -1); ciecie = -((P[..., 0]-ax[..., 0])*-.62+(P[..., 1]-ax[..., 1])*.785)+.1+1.0*np.exp(-((D2[..., 0])/1.6)**2);          # przekrój wzdłuż nerwu, zwrócony ku górze i skroni
+    f = np.minimum(f, ciecie)-.42*rowek; m = H.powierzchnia(gaussian_filter(np.clip(f, -2, 2), .55), .06); cz = sorted(m.split(only_watertight=False), key=lambda c: -c.area); m = trimesh.util.concatenate([c for c in cz if c.area > 14]); siec('cialo-tluszczowe-oczodolu', upros(m, 21000), mat='tluszcz')
 # nerw wzrokowy: od tarczy (3 mm ku nosowi, 0,7 mm w górę) łagodnym łukiem do kanału wzrokowego
 NERW = [(3.18, .74, -10.7), (4.4, .7, -14.0), (6.2, 1.4, -18.0), (8.6, 3.6, -22.4), (11.2, 6.6, -26.6), (14.4, 9.6, -31.0), (18.2, 12.6, -35.6)]
 if __name__ == '__main__':
