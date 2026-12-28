@@ -10,7 +10,7 @@
 - Pozostałe rodziny (naczynia, sploty, drogi, przekroje, połączenia) rysują się piksel w piksel jak przed zmianą.
 
 ## Część 2: paczka `p-dwa-neurony` (39 schematów)
-Gotowe (15): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`.
+Gotowe (19): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`. Dalej: `s-nerw-sromowy`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, `s-petla-szyjna` (jako schemat połączeń – dwa ramiona łączą się w pętlę, czego drzewko nie umie; w kolejce scen forma „drzewko”).
 Dopisane we wspólnym kodzie przy okazji: wiersz wcięty pod linią `<` (otwór na drodze jednego początku), nazwa rozwidlenia przy rozwidleniu także na szerokim ekranie (tylko drzewka nerwów), kilka pni na jednym schemacie: każdy początek zasila pień, pod którym stoi w tekście.
 Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, VI) i zbaczania języka (XII); porażenia opisane w kartach.
 
@@ -19,6 +19,7 @@ Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, V
 2. Błędny: granica unerwienia na okrężnicy narysowana na końcu gałęzi trzewnych (w książce: błędny zaopatruje okrężnicę do granicy ostatniej 1/3 poprzecznicy).
 3. Podjęzykowy: zespolenia ze zwojem szyjnym i nerwem językowym narysowane jak gałęzie boczne, choć doprowadzają włókna; przydział włókien C1–C2 do gałęzi pętli i tarczowo-gnykowej jest przybliżony.
 4. Dodatkowy: korzenie czaszkowe -> gałąź wewnętrzna, rdzeniowe -> zewnętrzna (w książce gałąź wewnętrzna „głównie” z części czaszkowej); część rdzeniowa podświetla się z korzeniami rdzeniowymi.
+5. Sromowy i przeponowy: przełącznik męskie/żeńskie i osobny przebieg prawego i lewego nerwu przeponowego nie są narysowane (pokazane obie pary liści i karta).
 
 ### Następny krok
-Dalej: `s-nerw-sromowy`, `s-petla-szyjna`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, potem nerwy czaszkowe i autonomiczne (`node zeszyt.mjs p-dwa-neurony`).
+Nerwy czaszkowe i autonomiczne: `s-nerw-oczny`, `s-nerw-szczekowy`, `s-nerw-zuchwowy`, `s-nerw-trojdzielny`, zwoje i przegląd autonomiczny (`node zeszyt.mjs p-dwa-neurony`).
