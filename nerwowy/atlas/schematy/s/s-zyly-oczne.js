@@ -1,0 +1,20 @@
+// Dokąd odpływa krew z oka (t. V, s. 536, 556–557, 560; spisy dokąd z rejestru – t. V, dawne wydanie, s. 473–474)
+import { naczynia } from '../rdzen/klocki.js';
+
+export default naczynia({
+  id: 's-zyly-oczne', tytul: 'Dokąd odpływa krew z oka', la: null, zyly: true,
+  drzewo: `
+    zatoka-jamista
+      zyla-srodkowa-siatkowki [1]
+      zyla-oczna-gorna [pien]
+        zyla-nosowo-czolowa [1]
+        zyla-lzowa [1]
+        zyly-wirowate
+        zyly-rzeskowe-przednie
+      zyla-oczna-dolna
+  `,
+  karty: {
+    'zyly-wirowate': { opis: 'Górne uchodzą do żyły ocznej górnej, dolne do żyły ocznej dolnej.', zrodlo: 't. V, s. 556' },
+    'zyly-rzeskowe-przednie': { opis: 'Uchodzą do obu żył ocznych.', zrodlo: 't. V, s. 557' },
+  },
+});
