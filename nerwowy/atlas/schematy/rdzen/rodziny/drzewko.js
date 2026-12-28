@@ -112,6 +112,20 @@ function uklad(M, o, mi, pole) {
 }
 
 /** rozmijanie napisów: z kilku miejsc wygrywa to, w którym napis nie leży na niciach, na innym napisie ani poza kartką */
+/** włókna za zwojem (znak „~” przy odcinku) są kreskowane od początku tego odcinka aż do końca – linia ciągła przed zwojem, przerywana za zwojem */
+function kreskuj(S, M) {
+  const za = new Set(), kule = []; (function idz(q) { if (q.id && q.fl.has('~')) za.add(q.id); if (q.ro === 'z' && q.x != null) kule.push([q.x + 4, q.y, q.fl.has('~'), q.id]); for (const x of q.miejsca) { if (x.kula || x.fl.has('~')) kule.push([x.x, q.y, x.fl.has('~'), q.id]); idz(x); } q.gal.forEach(idz); })(M.pien);
+  if (!za.size && !kule.some(k => k[2])) return S;
+  for (const n of S.o.nici) {
+    const k = n.droga.find(id => za.has(id.split(':')[0])), start = k && n.znacz[k] ? n.S[n.znacz[k][0]] || 0 : null; let kulka = null;
+    // ostatnia kulka zwoju przed odcinkiem ze znakiem (albo kulka ze znakiem) – od niej zaczynają się kreski
+    for (const [x, y, wlasna, kto] of kule) { if (!n.droga.some(d => d.split(':')[0] === kto)) continue; let j = -1, d = 24; n.P.forEach((p, i) => { const e = Math.hypot(p[0] - x, p[1] - y); if (e < d) { d = e; j = i; } }); if (j < 0) continue; if (start != null ? n.S[j] < start + 1 : wlasna) kulka = Math.max(kulka ?? 0, n.S[j]); }
+    const od = kulka ?? start;
+    if (od == null) continue; const D = [od.toFixed(1), 4]; for (let x = od + 4; x < n.dl + 30; x += 13) D.push(9, 4); for (const e of n.E) for (const p of e.children) { p.style.strokeDasharray = D.join(' '); p.style.strokeLinecap = 'butt'; }
+  }
+  return S;
+}
+
 function ustawNapisy(M, U, mi) {
   const { W, P, nacz } = M, kopia = O => Object.fromEntries(Object.entries(O).map(([k, q]) => [k, { ...q }])), S = nacz ? new Rury({ odcinki: kopia(U.rury.odcinki) }) : new Nici({ ...U.nici, nici: U.nici.nici.map(n => ({ ...n })), odcinki: kopia(U.nici.odcinki) }), PKT = nacz ? S.punkty : S.o.nici.flatMap(n => n.P.filter((_, i) => i % 2 === 0)), ZAJ = [], brak = []; U.gr = id => (S.o.odcinki[id]?.szer || 0) / 2 + (nacz ? 0 : OSLONKA);
   const zw = w => (M.widok?.duze && w !== M.pien ? mi.m('zwiń', 'nap-m') + 22 : 0);     // obok nazwy rozwiniętej gałęzi stoi plakietka „zwiń”
@@ -146,7 +160,7 @@ export function rysujDrzewo(R, o, pole = null) {
     if (i < 5 && !pole && U.pw > 1370) { const K = M.W.filter(w => w.gal.length && w !== M.pien && !w.glowka), g = Math.max(...K.map(w => w.gleb)); if (K.length) { K.filter(w => w.gleb === g).forEach(w => { w.glowka = 1; }); continue; } } if (i < 5 && pole && pole.w / U.pw < (pole.tel ? .85 : .95) && (M.wezej || 0) < 8) { M.wezej = (M.wezej || 0) + 4; continue; }
     const brak = ustawNapisy(M, U, mi); if (!brak.length) break; brak.forEach(w => { w.glowka = 1; });
   }
-  const { nacz, W, P, liscie } = M, { KON } = U; if (U.pw !== 1280 || U.ph !== 800) { R.pole = [0, 0, Math.ceil(U.pw), Math.ceil(U.ph)]; R.svg.setAttribute('viewBox', R.pole.join(' ')); } if (nacz) { R.rury(U.rury); R.naczynia = pokrewienstwo(M); } else R.zestawNa(new Peczki(U.nici)); R.pien = M.pien.id;
+  const { nacz, W, P, liscie } = M, { KON } = U; if (U.pw !== 1280 || U.ph !== 800) { R.pole = [0, 0, Math.ceil(U.pw), Math.ceil(U.ph)]; R.svg.setAttribute('viewBox', R.pole.join(' ')); } if (nacz) { R.rury(U.rury); R.naczynia = pokrewienstwo(M); } else kreskuj(R.zestawNa(new Peczki(U.nici)), M); R.pien = M.pien.id;
   for (const q of P) for (const m of q.miejsca) if (m.et) { R.otwor(m.et.id, m.et.t, { cel: m.id }); R.napis(m.et.x, m.et.y, 'nap-m ciemny', m.et.L, { cel: m.id, kot: 'middle', wys: 15, obrys: true, poziom: m.et.zle ? 3 : 1 }); }
   for (const q of P) { const { L, kula, r, x0, id, x, y, zle, kot = 'middle' } = q.et, a1 = { cel: q.id, odcinek: id }; if (kula) R.zwoj(x0, q.y, r, !nacz && q.w.length === 1 ? KULA[q.w[0]] : 'zwoj', { ...a1, w: 'spod' }); else if (!nacz && !U.wielu) { const d = U.waski ? .5 : 1, xs = x0 - (U.waski ? 8 : 24) - 12 * d, wyg = `M${xs - 14 * d} ${q.y - 112 * d}C${xs + 8 * d} ${q.y - 50 * d} ${xs + 8 * d} ${q.y + 50 * d} ${xs - 14 * d} ${q.y + 112 * d}`; R.rurka(wyg, { ...a1, w: 'spod', szer: 17 * (U.waski ? .7 : 1) }); } R.napis(x, y, 'nap-m ciemny', L, { ...a1, kot: kot === 'start' ? undefined : kot, wys: 15, obrys: true, poziom: zle ? 3 : 1 }); }
   for (const w of W) {

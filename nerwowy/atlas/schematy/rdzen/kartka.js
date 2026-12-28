@@ -149,7 +149,7 @@ export class Kartka {
   // ——— kto do kogo należy (używa tego ekran i kontrola) ———
   wszystkieNici() { return [...this.zestawy.flatMap(S => S.o.nici), ...this.nitki]; }
   /** z czego składa się nazwa zbiorcza; na wąskim ekranie także zamiennik struktury, której tam nie narysowano (naWaskim w pliku schematu) */
-  czesci(id) { const G = (this.spec.dane?.grupy || {})[id] || (this.spec.grupy || {})[id] || [], z = this.waski && this.spec.naWaskim?.[id]; return z ? [...G, ...z.split(' ')] : G; }
+  czesci(id) { const G = [...new Set([...((this.spec.dane?.grupy || {})[id] || []), ...((this.spec.grupy || {})[id] || [])])], z = this.waski && this.spec.naWaskim?.[id]; return z ? [...G, ...z.split(' ')] : G; }
   /** nici należące do struktury */
   niciDla(id, gl = 0) {
     const T = new Set(), z = this.zwiazki.get(id), gr = gl < 6 ? this.czesci(id) : [];

@@ -10,7 +10,7 @@
 - Pozostałe rodziny (naczynia, sploty, drogi, przekroje, połączenia) rysują się piksel w piksel jak przed zmianą.
 
 ## Część 2: paczka `p-dwa-neurony` (39 schematów)
-Gotowe (33): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`. Dalej: `s-nerw-sromowy`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, `s-petla-szyjna` (jako schemat połączeń – dwa ramiona łączą się w pętlę, czego drzewko nie umie; w kolejce scen forma „drzewko”).
+Gotowe (34 z 39): `s-nerw-bledny`, `s-nerw-podjezykowy`, `s-nerw-dodatkowy`, `s-nerw-jezykowo-gardlowy`, `s-nerw-przedsionkowo-slimakowy`, `s-nerwy-galki-ocznej`, `s-nerw-pachowy`, `s-nerw-miesniowo-skorny`, `s-nerw-posrodkowy`, `s-nerw-lokciowy`, `s-nerw-promieniowy`, `s-nerw-zaslonowy`, `s-nerw-kulszowy`, `s-nerw-piszczelowy`, `s-nerw-strzalkowy`. Dalej: `s-nerw-sromowy`, `s-nerw-przeponowy`, `s-nerwy-krotkie-ramienne`, `s-petla-szyjna` (jako schemat połączeń – dwa ramiona łączą się w pętlę, czego drzewko nie umie; w kolejce scen forma „drzewko”).
 Dopisane we wspólnym kodzie przy okazji: wiersz wcięty pod linią `<` (otwór na drodze jednego początku), nazwa rozwidlenia przy rozwidleniu także na szerokim ekranie (tylko drzewka nerwów), kilka pni na jednym schemacie: każdy początek zasila pień, pod którym stoi w tekście.
 Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, VI) i zbaczania języka (XII); porażenia opisane w kartach.
 
@@ -24,8 +24,8 @@ Brak we wspólnym kodzie: przełącznik ustawienia gałki (porażenia III, IV, V
 Dalej gotowe: `s-nerw-oczny`, `s-nerw-szczekowy`, `s-nerw-zuchwowy` (dalsze gałęzie V3 rozwijane), cztery zwoje osobno: `s-zwoj-rzeskowy`, `s-zwoj-skrzydlowo-podniebienny`, `s-zwoj-podzuchwowy`, `s-zwoj-uszny` – jeden wzór: trzy początki (korzenie) wchodzą w pień ze zwojem, barwa wynika z flag początku ([p1], [w1], [c1], [r1]).
 
 ### Następny krok
-Gotowe też `s-nerw-trojdzielny` (przegląd bez otworów – są w kartach i na schematach V1–V3) i `s-cztery-zwoje` (schemat połączeń: tylko włókna przywspółczulne, pozostałe korzenie w kartach).
-Gotowe też `s-gardlo-i-podniebienie` (schemat połączeń) i `s-nerwy-krtani`.
-Gotowe też `s-nerw-wzrokowy` i `s-nerwy-wechowe` (bez wstawki z przekrojem i pochewkami – wspólny kod nie ma wstawek).
-Gotowy też `s-splot-bebenkowy`.
-`s-dwa-neurony`, przegląd autonomiczny i pień współczulny (`node zeszyt.mjs p-dwa-neurony`).
+Zostały: `s-autonomiczny-przeglad`, `s-czesc-przywspolczulna`, `s-pien-wspolczulny`, `s-wspolczulny-szyja-i-glowa`, `s-sploty-na-aorcie` (`node zeszyt.mjs p-dwa-neurony`; w `s/` leżą ich szkice z rejestru).
+
+Gotowe w ostatnich turach: `s-nerw-trojdzielny` (przegląd bez otworów – są w kartach i na schematach V1–V3), `s-cztery-zwoje` (połączenia: tylko włókna przywspółczulne, pozostałe korzenie w kartach), `s-gardlo-i-podniebienie` (połączenia), `s-nerwy-krtani`, `s-nerw-wzrokowy`, `s-nerwy-wechowe` (bez wstawki z przekrojem i pochewkami), `s-splot-bebenkowy`, `s-dwa-neurony` (zwój przedkręgowy i pośredni w jednej gałęzi).
+
+Wspólny kod dopisany w części 2: kreskowanie włókien za zwojem w drzewku (znak `~`), róg rdzenia rysowany jako początek-kulka, `grupy` schematu dodają się do grup z rejestru (nie są przez nie przesłaniane).
