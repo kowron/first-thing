@@ -64,9 +64,9 @@ export class Scena {
     const kx = W / this.w, ky = H / this.h, k = (v, m) => Math.max(0, Math.min(m, Math.round(v))); return (x0, y0, x1, y1) => { const a = k(x0 * kx, W), b = k(x1 * kx, W), c = k(y0 * ky, H), d = k(y1 * ky, H), q = (b - a) * (d - c); return q ? (I[d * (W + 1) + b] - I[c * (W + 1) + b] - I[d * (W + 1) + a] + I[c * (W + 1) + a]) / q : 1; }; }
   /** krycie obiektów paczki: fn(obiekt) → 0–1 (mniej niż 1 = szkło) */
   krycie(nazwa, fn) { const q = this.paczki[nazwa]; if (!q) return; let a = 0, b = 0; const I = q.p.idx, A = q.pel && q.pel.geometry.index, B = q.szkl && q.szkl.geometry.index; q.p.o.forEach((o, i) => { const k = fn(o), x = o.t[0] * 3, y = x + o.t[1] * 3; q.st[i * 4] = k; if (k <= .003) return; if (k >= .996 && A) { A.array.set(I.subarray(x, y), a); a += y - x; } else if (B) { B.array.set(I.subarray(x, y), b); b += y - x; } }); q.tex.needsUpdate = true; if (A) { A.needsUpdate = true; q.pel.geometry.setDrawRange(0, a); q.pel.visible = a > 0; } if (B) { B.needsUpdate = true; q.szkl.geometry.setDrawRange(0, b); q.szkl.visible = b > 0; if (q.przed) q.przed.visible = b > 0; } this.odrysuj(); }
-  /** stan nerwów: fn(oś) → [widoczność, wybranie, przygaszenie] */
+  /** stan nerwów: fn(oś) → [widoczność, wybranie, przygaszenie, dokąd (mm od rdzenia; dalej nić cichnie)] */
   stanNerwow(fn, czas = 0) {
-    const N = this.N, cel = new Float32Array(N.st.length); N.D.e.forEach((e, i) => { const s = fn(e); cel.set([s[0], s[1], s[2], 1], i * 4); });
+    const N = this.N, cel = new Float32Array(N.st.length); N.D.e.forEach((e, i) => { const s = fn(e); cel.set([s[0], s[1], s[2], s[3] || 1], i * 4); });
     // rysujemy tylko te nerwy, które widać (indeks siatki składany z kawałków)
     const zwez = f => { const A = N.g.index.array, Z = N.idx0 || (N.idx0 = A.slice()); let a = 0; N.D.e.forEach((e, i) => { if (!f(i * 4)) return; A.set(Z.subarray(e.t0, e.t1), a); a += e.t1 - e.t0; }); N.g.index.needsUpdate = true; N.g.setDrawRange(0, a); };
     this.anim.delete(this.aN); if (!czas) { N.st.set(cel); zwez(i => cel[i] > .01); N.tex.needsUpdate = true; this.odrysuj(); return; } zwez(i => cel[i] > .01 || N.st[i] > .01);

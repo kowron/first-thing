@@ -23,6 +23,9 @@ export function sciezka(P) { if (P.length < 3) return 'M' + P.map(p => f1(p[0]) 
 const styczna = (P, i) => { const a = P[Math.max(0, i - 1)], b = P[Math.min(P.length - 1, i + 1)], d = od(a, b) || 1; return [(b[0] - a[0]) / d, (b[1] - a[1]) / d]; };
 const hermit = (a, ta, b, tb, krok, sila = .42) => { const d = od(a, b), h = d * sila, c1 = [a[0] + ta[0] * h, a[1] + ta[1] * h], c2 = [b[0] - tb[0] * h, b[1] - tb[1] * h], n = Math.max(3, Math.round(d / krok)), W = []; for (let i = 1; i < n; i++) { const t = i / n, u = 1 - t; W.push([u * u * u * a[0] + 3 * u * u * t * c1[0] + 3 * u * t * t * c2[0] + t * t * t * b[0], u * u * u * a[1] + 3 * u * u * t * c1[1] + 3 * u * t * t * c2[1] + t * t * t * b[1]]); } return W; };
 
+/** wewnętrzna strona ciasnego łuku: punkty, które by zawróciły, wypadają, a reszta lekko się wygładza */
+const bezCofania = (L, P, krok) => { const W = [L[0]]; for (let j = 1; j < L.length - 1; j++) { const a = W[W.length - 1], t = styczna(P, j); if ((L[j][0] - a[0]) * t[0] + (L[j][1] - a[1]) * t[1] > krok * .3) W.push(L[j]); } W.push(L[L.length - 1]); if (W.length < L.length) for (let r = 0; r < 4; r++) for (let j = 1; j < W.length - 1; j++) W[j] = [0, 1].map(k => (W[j - 1][k] + 2 * W[j][k] + W[j + 1][k]) / 4); return W; };
+
 export class Nici {
   constructor(svg, o) { this.svg = svg; this.o = { szer: 5.2, przerwa: .5, krok: 5, ...o }; this.grupy = {}; this.policz(); }
   get skok() { return this.o.szer + this.o.przerwa; }
@@ -32,7 +35,7 @@ export class Nici {
     for (const n of nici) {
       const W = []; n.znacz = {};
       n.droga.forEach((id, i) => {
-        const q = odcinki[id], d = q.poz.get(n.id), L = q.P.map((p, j) => { const t = styczna(q.P, j); return [p[0] - t[1] * d, p[1] + t[0] * d]; });
+        const q = odcinki[id], d = q.poz.get(n.id), L = bezCofania(q.P.map((p, j) => { const t = styczna(q.P, j); return [p[0] - t[1] * d, p[1] + t[0] * d]; }), q.P, krok);
         if (W.length) { const a = W[W.length - 1], ta = styczna(W, W.length - 1); W.push(...hermit(a, ta, L[0], styczna(L, 0), krok, q.sila || .42)); }
         n.znacz[id] = [W.length, W.length + L.length - 1]; W.push(...L);
       });

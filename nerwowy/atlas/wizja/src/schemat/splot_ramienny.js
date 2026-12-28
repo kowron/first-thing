@@ -70,7 +70,7 @@ export function odcinki() {
   };
 }
 /** nazwy biegnące wzdłuż nici: odcinek, strona (−1 nad, 1 pod), tekst */
-const RZEKI = [['pg', -1, 'pień górny'], ['ps', -1, 'pień środkowy'], ['pd', 1, 'pień dolny'], ['pb_', -1, 'pęczek boczny'], ['pt', -1, 'pęczek tylny'], ['pp_', 1, 'pęczek przyśrodkowy']];
+const RZEKI = [['pg', -1, 'pień górny'], ['ps', -1, 'pień środkowy'], ['pd', 1, 'pień dolny'], ['pb_', -1, 'pęczek boczny'], ['pt', -1, 'pęczek tylny'], ['pp_', 1, 'pęczek przyśrodkowy', -42]];
 const NAPISY = { ms: [1032, 170], pach: [1032, 268], prom: [1032, 372], po: [1032, 478], lok: [1032, 575], skp: [1032, 638], skr: [1032, 694], grzb: [350, 116, 'middle'], podob: [506, 116, 'middle'], nadl: [636, 116, 'middle'], pb: [846, 116, 'middle'], dlugi: [322, 762, 'middle'], pp: [676, 762, 'middle'], podl: [828, 762, 'middle'], pgrz: [980, 762, 'middle'] };
 const DLUGIE = ['ms', 'pach', 'prom', 'po', 'lok', 'skp', 'skr'];
 /** przekrój nerwu na końcu nici: tyle punktów, ile nici, w odcieniach korzeni – widać skład nerwu */
@@ -96,7 +96,7 @@ export function rysuj(host) {
   // korzenie – podpisy na rdzeniu
   const kg = el('g', { class: 'korzenie' }, svg); Y.forEach((y, i) => { const g = el('g', { class: 'cel korzen', 'data-korzen': KORZENIE[i], tabindex: 0, role: 'button' }, kg); el('rect', { x: 34, y: y - 26, width: 80, height: 52, class: 'traf' }, g); const q = el('text', { x: 70, y: y + 6, 'text-anchor': 'middle', class: 'nap-kor' }, g); q.innerHTML = KORZENIE[i][0] === 'T' ? 'Th<tspan dy="4" font-size="12">1</tspan>' : `C<tspan dy="4" font-size="12">${KORZENIE[i][1]}</tspan>`; });
   // nazwy jak rzeki
-  const rz = el('g', { class: 'rzeki' }, svg); for (const [id, b, txt] of RZEKI) { const g = el('g', { class: 'cel odcinek', 'data-odcinek': id, tabindex: 0, role: 'button' }, rz), d = S.wzdluz(id, b, b < 0 ? 8 : 19); const q = O[id], a = q.P[0], z = q.P[q.P.length - 1], dl = Math.hypot(z[0] - a[0], z[1] - a[1]), k = Math.atan2(z[1] - a[1], z[0] - a[0]) * 180 / Math.PI, m = S.punkt(id, .5, b, b < 0 ? 8 : 19); el('text', { x: m.x, y: m.y, 'text-anchor': 'middle', transform: `rotate(${Math.round(k * 10) / 10} ${m.x} ${m.y})`, class: 'nap-os obrys' }, g).textContent = txt; }
+  const rz = el('g', { class: 'rzeki' }, svg); for (const [id, b, txt, dx = 0] of RZEKI) { const g = el('g', { class: 'cel odcinek', 'data-odcinek': id, tabindex: 0, role: 'button' }, rz), d = S.wzdluz(id, b, b < 0 ? 8 : 19); const q = O[id], a = q.P[0], z = q.P[q.P.length - 1], dl = Math.hypot(z[0] - a[0], z[1] - a[1]), k = Math.atan2(z[1] - a[1], z[0] - a[0]) * 180 / Math.PI, m = S.punkt(id, .5, b, b < 0 ? 8 : 19); m.x += dx; el('text', { x: m.x, y: m.y, 'text-anchor': 'middle', transform: `rotate(${Math.round(k * 10) / 10} ${m.x} ${m.y})`, class: 'nap-os obrys' }, g).textContent = txt; }
   const lin = el('g', { class: 'linijka' }, svg); for (const [a, b, t] of [[112, 330, 'korzenie'], [330, 486, 'pnie'], [486, 616, 'części'], [616, 846, 'pęczki'], [846, 1016, 'nerwy']]) { el('text', { x: (a + b) / 2, y: 84, 'text-anchor': 'middle', class: 'nap-cz' }, lin).textContent = t; if (a > 112) el('path', { d: `M${a} 70V92` }, lin); }
   // nerwy: przekrój na końcu i nazwa
   const ng = el('g', { class: 'nerwy' }, svg);

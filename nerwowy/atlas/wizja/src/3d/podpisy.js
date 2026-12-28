@@ -5,8 +5,8 @@ const NS = 'http://www.w3.org/2000/svg';
 const przecina = (a, b, c, d) => { const o = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0; };
 /** czy odcinek a–b przechodzi przez prostokąt (x, y – środek pionowy, w, h) */
 const przezPole = (a, b, q) => { const x0 = q.x - 5, x1 = q.x + q.w + 5, y0 = q.y - q.h / 2 - 1, y1 = q.y + q.h / 2 + 1; let t0 = 0, t1 = 1; for (const [p, d, m, n] of [[a[0], b[0] - a[0], x0, x1], [a[1], b[1] - a[1], y0, y1]]) { if (Math.abs(d) < 1e-6) { if (p < m || p > n) return false; continue; } let u = (m - p) / d, v = (n - p) / d; if (u > v) [u, v] = [v, u]; t0 = Math.max(t0, u); t1 = Math.min(t1, v); if (t0 > t1) return false; } return true; };
-/** telefon: długa nazwa łamie się na dwie równe linie */
-const zlam = t => { if (innerWidth >= 700 || t.length < 20) return t; const m = t.length / 2, sp = [...t.matchAll(/ /g)].map(x => x.index).filter(i => i > 3).sort((a, b) => Math.abs(a - m) - Math.abs(b - m))[0]; return sp ? t.slice(0, sp) + '<br>' + t.slice(sp + 1) : t; };
+/** długa nazwa łamie się na dwie równe linie: na telefonie od 20 znaków, gdzie indziej od 29 */
+const zlam = t => { if (t.length < (innerWidth >= 700 ? 29 : 20)) return t; const m = t.length / 2, sp = [...t.matchAll(/ /g)].map(x => x.index).filter(i => i > 3).sort((a, b) => Math.abs(a - m) - Math.abs(b - m))[0]; return sp ? t.slice(0, sp) + '<br>' + t.slice(sp + 1) : t; };
 export class Podpisy {
   constructor(S, host, { klik } = {}) { this.S = S; this.klik = klik; this.w = document.createElement('div'); this.w.className = 'podpisy'; this.svg = document.createElementNS(NS, 'svg'); this.w.append(this.svg); host.append(this.w); this.E = new Map(); this.lista = []; this.prawy = 0; this.L = [[], []];
     S.sluch.push(() => { const k = Object.values(S.k).join() + S.prz.x + S.prz.y; if (k !== this.kam) { if (this.kam) { this.w.classList.add('ruch'); clearTimeout(this.cz); this.cz = setTimeout(() => this.w.classList.remove('ruch'), 170); } this.kam = k; } this.ustaw(); }); }

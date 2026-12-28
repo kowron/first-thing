@@ -16,3 +16,9 @@
   - Dwa schematy są wspólne z częścią obwodową (`s-wyjscia-z-mozgowia`, `s-jadra-nerwow-czaszkowych`): buduje się je raz, listy tutaj są pełniejsze. Pole `wspolny` pokazuje, z kim jeszcze dzielić schemat.
   - Bryły bez nazw zbiorczych: 23 gotowe, 38 częściowych, 59 do zbudowania, 36 to miejsca do zaznaczenia na powierzchni. Do zbudowania głównie wnętrze: wstęgi, pęczki, skrzyżowania, włókna nerwów, drobne jądra. Rzeźba pnia w naszym ciele jest dobra – piramidy, oliwki, wzgórki i dno komory są na bryłach.
   - `ciecia` w okolicy `o-wnetrze-pnia`: przybliżone wysokości ośmiu przekrojów na naszym ciele.
+- 28.12, 13:10 – WIZJA: gotowe. Zasady dla autorów w `WIZJA.md`; działający wzorzec `wizja/index.html` (postać, okolice, wybór nerwu, trzy schematy, mózgowie, oko, szukanie; wersja nocna `?m=noc`), wzornik klocków `wizja/wzornik.html`, najmniejszy schemat do skopiowania `wizja/src/schemat/wzor.js`.
+  - Otwierać przez lokalny serwer (wzorzec wczytuje pliki z `wizja/dane/`, ok. 10 MB; źródła i licencje w `wizja/dane/LICENCJE.md`). Bryły są tylko do pokazania wyglądu.
+  - Autorzy schematów: rysować klasą `Nici` z `schemat/nici.js`, przekroje brać z `przekroje.js`, `data-cel` = identyfikator z rejestru.
+  - Silnik: wymagania w punkcie 16. Limity napisów są niższe niż w rejestrach (telefon 4–5, tablet 7–8, komputer 10–14): z list `podpisy` brać początek.
+  - Uwaga dla nerwów: osie w modelach stykają się także tam, gdzie nie ma gałęzi (np. n. sromowy z n. kulszowym). Lista takich par: `NIE_GALAZ` w `wizja/src/dane_karty.js`.
+  - Próbne i do zastąpienia: granice pól skóry, dobór mięśni przy nerwach.
