@@ -11,6 +11,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 1. `s-slupy-jader` · zgodne · t. IV, s. 135, 171–174 · Kolejność pasów od linii pośrodkowej (tylno-przyśrodkowy, autonomiczny, przednio-boczny, bruzda graniczna, krańcowe) i dopisek „głębiej” odpowiadają tekstowi; ryciny 117–118 nie oglądałem.
 2. `s-jadro-czerwienne` · zgodne · t. IV, s. 245–248 · Części, skrzyżowania i cele dróg jak w tekście; drogi czerwienno-siatkowa i czerwienno-oliwkowa słusznie od całego jądra, bo książka nie wskazuje części.
 3. `s-jadra-przedsionkowe-polaczenia` · zgodne · t. IV, s. 111–112, 181–182, 249–250, 278 · Wszystkie siedem połączeń ma pokrycie w tekście; droga do wzgórza słusznie przerywana (książka: „nie stwierdzona dokładnie”), wspólny węzeł jąder III, IV i VI odpowiada zdaniu o pęczku podłużnym przyśrodkowym.
+4. `s-twor-siatkowaty-polaczenia` · zgodne · t. IV, s. 168–170, 245 · Dopływy z rdzenia, kory i móżdżku oraz odpływy do rdzenia, móżdżku i w górę są w tekście; układ pobudzający przez niskowzgórze i jądra wzgórza do kory – tak jak na s. 245 (książka dodaje jeszcze układ limbiczny, czego schemat nie rysuje).
 
 ## Drzewka (`STAN_DRZEWKA.md`, 21 pozycji)
 
