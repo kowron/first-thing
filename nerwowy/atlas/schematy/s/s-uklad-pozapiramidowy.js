@@ -1,0 +1,53 @@
+// Układ pozapiramidowy – ośrodki od kory po rdzeń na swoich piętrach; obok cienko układ piramidowy dla porównania (t. IV, s. 109–112, 382–385, 392–393)
+import { polaczenia } from '../rdzen/klocki.js';
+
+export default polaczenia({
+  id: 's-uklad-pozapiramidowy', tytul: 'Układ pozapiramidowy', la: null, temat: ['uklad-pozapiramidowy'],
+  uklad: `
+    pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-przedruchowa = kora przedruchowa |
+    | |
+    | | prazkowie = prążkowie
+    | |
+    | | galka-blada = gałka blada
+    | |
+    | | jadro-niskowzgorzowe = jądro niskowzgórzowe
+    | |
+    | | istota-czarna = istota czarna
+    | | jadro-czerwienne = jądro czerwienne
+    | |
+    | |
+    | twor-siatkowaty = twór siatkowaty | jadra-przedsionkowe = jądra przedsionkowe
+    | |
+    | |
+    rdzen-kregowy = rdzeń kręgowy | |
+  `,
+  polaczenia: `
+    kora-przedruchowa -> prazkowie : wlokna-korowo-prazkowiowe
+    kora-przedruchowa -> galka-blada : polaczenia-kory-z-galka-blada [1]
+    kora-przedruchowa -> istota-czarna : polaczenia-kory-z-istota-czarna [1]
+    kora-przedruchowa -> jadro-czerwienne : polaczenia-kory-z-jadrem-czerwiennym [1]
+    kora-przedruchowa -> twor-siatkowaty : droga-korowo-siatkowa [1]
+    prazkowie -> galka-blada
+    galka-blada <-> jadro-niskowzgorzowe
+    jadro-czerwienne -> rdzen-kregowy : droga-czerwienno-rdzeniowa [ruch]
+    twor-siatkowaty -> rdzen-kregowy : drogi-siatkowo-rdzeniowe [ruch 1]
+    jadra-przedsionkowe -> rdzen-kregowy : droga-przedsionkowo-rdzeniowa [ruch]
+    pierwotna-kora-ruchowa -> rdzen-kregowy : drogi-korowo-rdzeniowe [porc x1]
+  `,
+  grupy: {
+    'plat-czolowy': ['kora-przedruchowa'], 'uklad-piramidowy': ['pierwotna-kora-ruchowa'], 'wzgorze': ['jadro-niskowzgorzowe'], 'jadro-brzuszne-przednie': ['galka-blada'], 'petla-soczewkowa': ['galka-blada'],
+    'peczek-niskowzgorzowy': ['jadro-niskowzgorzowe'], 'droga-korowo-niskowzgorzowa': ['jadro-niskowzgorzowe'], 'droga-korowo-jadrowa': ['pierwotna-kora-ruchowa'], 'mozdzek': ['jadro-czerwienne'],
+    'jadro-oliwki': ['jadro-czerwienne'], 'droga-oliwkowo-rdzeniowa': ['twor-siatkowaty'], 'droga-pokrywowo-rdzeniowa': ['rdzen-kregowy'], 'wspolna-droga-koncowa': ['rdzen-kregowy'],
+    'neurony-posredniczace': ['rdzen-kregowy'], 'drogi-pozapiramidowe': ['rdzen-kregowy'], 'jadra-ruchowe': ['rdzen-kregowy'],
+    'droga-siatkowo-rdzeniowa-przysrodkowa': ['drogi-siatkowo-rdzeniowe'], 'droga-siatkowo-rdzeniowa-boczna': ['drogi-siatkowo-rdzeniowe'],
+    'droga-przedsionkowo-rdzeniowa-boczna': ['droga-przedsionkowo-rdzeniowa'], 'droga-przedsionkowo-rdzeniowa-przysrodkowa': ['droga-przedsionkowo-rdzeniowa'],
+  },
+  karty: {
+    'kora-przedruchowa': { opis: 'Pole 6. Jej zniszczenie prowadzi raczej do wzmożenia napięcia mięśni i upośledza ruchy złożone.', zrodlo: 't. IV, s. 356' },
+    'prazkowie': { opis: 'Z uszkodzeniem jego komórek wiąże się ruchy pląsawicze i atetotyczne. Drogę do niego z istoty czarnej pokazuje schemat połączeń prążkowia.', zrodlo: 't. IV, s. 384' },
+    'jadro-niskowzgorzowe': { opis: 'Zniszczenie wywołuje hemibalizm: jednostronne, mimowolne ruchy obrotowe.', zrodlo: 't. IV, s. 385' },
+    'galka-blada': { opis: 'Zmiany w gałce bladej i istocie czarnej wiąże się z drżeniem spoczynkowym i zespołem Parkinsona.', zrodlo: 't. IV, s. 385' },
+    'istota-czarna': { opis: 'Zmiany w istocie czarnej i gałce bladej wiąże się z drżeniem spoczynkowym i zespołem Parkinsona.', zrodlo: 't. IV, s. 385' },
+    'pierwotna-kora-ruchowa': { opis: 'Dla porównania: początek układu piramidowego, który kieruje ruchami dowolnymi. Układ pozapiramidowy z nim współpracuje.', zrodlo: 't. IV, s. 384' },
+  },
+});
