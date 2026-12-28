@@ -11,7 +11,7 @@ export default polaczenia({
     czesc-szyjna-rdzenia-kregowego = część szyjna | jadro-srodkowe-rogu-przedniego = jądro środkowe: przepona (C3–C5) [ruch]
     | zgrubienie-szyjne = zgrubienie szyjne: ręce [ruch]
     | |
-    czesc-piersiowa-rdzenia-kregowego = część piersiowa | nerwy-miedzyzebrowe = mięśnie międzyżebrowe (Th1–Th11) [ruch]
+    czesc-piersiowa-rdzenia-kregowego = część piersiowa | nerwy-miedzyzebrowe = mięśnie międzyżebrowe (Th1–Th12) [ruch]
     | |
     czesc-ledzwiowa-rdzenia-kregowego = część lędźwiowa | zgrubienie-ledzwiowe = zgrubienie lędźwiowe: nogi [ruch]
     | |
