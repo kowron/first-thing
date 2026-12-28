@@ -54,7 +54,7 @@ def podziel():
     w['mm'] = 1; M._numery.cache_clear(); stary = M.ZBIORY['wzgórze']; WN = set(ETYKIETY)-{'warstwa obwodowa wzgórza', 'pęczek wzgórzowy', 'pęczek soczewkowy', 'pole H Forela'}; M.ZBIORY['wzgórze'] = lambda t: stary(t) or t in WN
     import mozgowie_tkanka as MT; EN = {'jądro brzuszne przednie': 'ventral anterior nucleus of thalamus', 'jądro brzuszne pośrednie': 'ventral lateral nucleus of thalamus', 'jądro brzuszne tylno-boczne': 'ventral posterior lateral nucleus', 'jądro brzuszne tylno-przyśrodkowe': 'ventral posterior medial nucleus', 'jądro boczne tylne': 'lateral posterior nucleus of thalamus', 'jądro boczne grzbietowe': 'lateral dorsal nucleus of thalamus', 'jądra pośrodkowe wzgórza': 'midline nuclear complex'}
     st_ = dict(MT.TKANKI); MT.TKANKI.clear(); MT.TKANKI.update({k: (a, b, [EN.get(k, k)]) for k, (a, b, e) in st_.items() if not e and (k in EN or k in n)}); MT.TKANKI.update({k: v for k, v in st_.items() if k not in MT.TKANKI})                 # na przekroju każde jądro wzgórza ma swoją jasność
-    M.PAMIEC = M.PAMIEC/f'mm-{hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:10]}'          # osobna pamięć policzonych siatek: te same nazwy znaczą tu coś innego niż w cudzych okolicach
+    M.PAMIEC = M.PAMIEC/f'mm-{hashlib.sha1(Path(__file__).read_bytes().split(b'def przyt'+b'nij(')[0]).hexdigest()[:10]}'          # osobna pamięć policzonych siatek: te same nazwy znaczą tu coś innego niż w cudzych okolicach
 
 
 def wlokna(*a, **k): return M._zamek(('wlokna', a, tuple(sorted(k.items()))), lambda: _wlokna(*a, **k))
@@ -101,3 +101,10 @@ def bruzda(a, b, kier, na_wierzchu, ile=12):
     """oś bruzdy między dwoma zakrętami podstawy: punkty na powierzchni półkuli po kolei w kierunku kier; na_wierzchu(punkty) – liczba największa na powierzchni"""
     from nerwy import wczytaj_bryly; from scipy.spatial import cKDTree; B = wczytaj_bryly('mozgowie_podstawa', pelne=True); p, q = B[a]['v'], B[b]['v']; d, i = cKDTree(q).query(p); P = ((p+q[i])/2)[d < 1.2]; u, s = P@np.array(kier, float), na_wierzchu(P); g = np.linspace(u.min(), u.max(), ile+1)
     return np.array([P[j][np.argmax(s[j])] for x, y in zip(g[:-1], g[1:]) if len(j := np.nonzero((u >= x) & (u <= y))[0])])
+def lupina(v, t, n, grub):
+    """zamknięta łupina o danej grubości z kawałka powierzchni – np. jedna powierzchnia wzgórza, którą można odsunąć"""
+    v, n, t = np.asarray(v, float), np.asarray(n, float), np.asarray(t); k = len(v); e = np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]); s = {(a, b) for a, b in e.tolist()}; br = np.array([q for q in e.tolist() if (q[1], q[0]) not in s]); V = np.concatenate([v, v-n*grub]); a, b = br[:, 0], br[:, 1]
+    T = np.concatenate([t, t[:, ::-1]+k, np.stack([a, a+k, b], 1), np.stack([b, a+k, b+k], 1)]); return V, T, M.normalne(V, T)*.25+np.concatenate([n, -n])*.75
+def linia(etykieta, wybor, ile=14, z_od=-99.):
+    """linia przez etykietę wolumenu od przodu do tyłu: na kolejnych poziomach y jeden punkt wskazany przez wybor(punkty) – brzeg blaszki, oś prążka"""
+    q = np.argwhere(M.maska(etykieta))*M.OCZKO+M.POCZ-M.AC; q = q[q[:, 2] > z_od]; g = np.linspace(q[:, 1].max()-.6, q[:, 1].min()+.6, ile); return M.do_ciala(np.array([wybor(q[np.abs(q[:, 1]-y) < .8]) for y in g if (np.abs(q[:, 1]-y) < .8).any()]))

@@ -14,7 +14,7 @@ O = Okolica('wzgorze', 'Jądra wzgórza i niskowzgórze', widok=dict(
                dict(id='wzgorze', n='wzgórze', tlo={'*': 'brak', 'kora': .08, 'mozdzek': .10, 'pien': .45, 'wzgorze': 'pelny', 'poduszka-wzgorza': 'pelny', 'komora-trzecia': .5}, podpisy=['wzgórze', 'poduszka wzgórza', 'komora trzecia', 'śródmózgowie', 'most']),
                dict(id='jadra', n='jądra', start=True)]),
     tlo={'jadro-niskowzgorzowe': 'pelny', 'jadro-czerwienne': 'pelny', 'istota-czarna': 'pelny', 'jadra-posrodkowe-wzgorza': 'brak', 'jadro-laczace': 'brak', 'kora': .09, 'mozdzek': .08, 'pien': .15, **dict.fromkeys(('komory', 'cialo-modzelowate', 'sklepienie', 'hipokamp', 'wyspa', 'istota-biala', 'wzgorze', 'poduszka-wzgorza', 'pasmo-wzrokowe', 'spoidlo-przednie', 'galka-*', '*-torebki-wewnetrznej', 'wieniec-promienisty', 'istota-bezimienna',
-         'blaszka-rdzenna-*-wzgorza', 'jadro-siatkowate-wzgorza', 'warstwa-obwodowa-wzgorza', 'konar-*', 'peczek-*', 'pole-h-forela', 'petla-*', 'warstwa-niepewna', 'wstega-przysrodkowa', 'kora-wzrokowa', 'kora-przedruchowa', 'bruzda-*', 'k-przekroj-rama'), 'brak')})          # blaszki, pęczki i konary pokazują się w swoich widokach albo po wybraniu
+         'blaszka-rdzenna-*-wzgorza', 'jadro-siatkowate-wzgorza', 'warstwa-obwodowa-wzgorza', 'konar-*', 'peczek-*', 'pole-h-forela', 'petla-*', 'warstwa-niepewna', 'wstega-przysrodkowa', 'guzek-przedni-wzgorza', 'prazek-rdzenny-wzgorza', 'zrost-miedzywzgorzowy', 'kora-wzrokowa', 'kora-przedruchowa', 'bruzda-*', 'k-przekroj-rama'), 'brak')})          # blaszki, pęczki i konary pokazują się w swoich widokach albo po wybraniu
 
 # ——— 2. jądra wzgórza ———
 J = {'jądro przednio-brzuszne': (['jądro przednio-brzuszne'], '#F4C6E2'), 'jądro przednio-grzbietowe': (['jądro przednio-grzbietowe'], '#DB9CCB'), 'jądro przyśrodkowe wzgórza': (['mediodorsal nucleus of thalamus'], '#BFA8F2'),
@@ -51,9 +51,6 @@ O.droga('wstęga przyśrodkowa', [[(4, -39+d, -40), (5.5+.3*d, -35+d, -30), (8.5
 # ——— 5. miejsca i nazwy ———
 O.miejsce('jądro przednio-przyśrodkowe wzgórza', M.srodek('mammillothalamic tract', z=11), prom=2, poziom=4)
 O.miejsce('jądro nadkolankowe', M.srodek('medial geniculate nuclei')+[-.5, 0, 3.4], prom=2, poziom=4)
-O.miejsce('zrost międzywzgórzowy', M.srodek('reuniens nucleus (medioventral nucleus) of thalamus')*[0, 1, 1]+[-.65, 0, 1.5], prom=3, poziom=3, strona='S')
-O.miejsce('guzek przedni wzgórza', M.srodek('jądro przednio-brzuszne')+[1, -2, 4.5], prom=3, poziom=3)
-O.miejsce('prążek rdzenny wzgórza', M.do_ciala([(2.2, -21, 13.5)])[0], prom=3, poziom=3)
 O.miejsce('pętla konarowa', M.do_ciala([(13, -5, -7.5)])[0], prom=3, poziom=4)
 O.z_podstawy('kora ruchowa', 'k-zakret-przedsrodkowy'); O.z_podstawy('kora czuciowa', 'k-zakret-zasrodkowy', 'k-wieczko-ciemieniowe'); O.z_podstawy('kora słuchowa', 'k-zakrety-skroniowe-poprzeczne')
 # pola kory, które nie pokrywają się z zakrętami, i dwie bruzdy graniczne – tylko w widoku „wzgórze i kora”
