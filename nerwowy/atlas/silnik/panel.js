@@ -41,7 +41,7 @@ export function panel(A, el) {
       war(S.p ? 'Biegnie tędy' : 'Odchodzi od', lk(rod.map(k => D.st.get(k)).filter(Boolean), 6)), war('Oddaje', lk(dz.filter(x => !x.p), 14)), war('Biegnie przez', lk(dz.filter(x => x.p), 8)), war('Porusza', mi.length ? [h('p', {}, mi.join(', '))] : null), y.pola && y.pola.length ? war('Czuje', [h('p', {}, 'pole zaznaczone na skórze')]) : null, ukl].filter(x => x instanceof Node));
     A.margines(tel() ? { ...GORA, dol: Math.min(karta.offsetHeight, A.K.H * .42) } : { ...GORA, prawy: karta.offsetWidth + 16 });
   }
-  function rys() { const o = A.okol && sp.okolice[A.okol], cal = !o && !A.wyb; for (const b of tryb.children) b.setAttribute('aria-selected', b.dataset.t === A.tryb); wroc.hidden = cal; tryb.hidden = !cal; tyt.textContent = o ? o.n.split(' – ')[0] : A.wyb ? '' : ''; pusto.hidden = A.tryb !== 'zmysly' || Object.values(sp.st).some(s => s.tryb === 'zmysly'); }
+  function rys() { const o = A.okol && sp.okolice[A.okol], cal = !o && !A.wyb; for (const b of tryb.children) b.setAttribute('aria-selected', b.dataset.t === A.tryb); wroc.hidden = cal; tryb.hidden = !cal; gora.classList.toggle('ap-mg', !cal); tyt.textContent = o ? o.n.split(' – ')[0] : A.wyb ? '' : ''; pusto.hidden = A.tryb !== 'zmysly' || Object.values(sp.st).some(s => s.tryb === 'zmysly'); }
   const lacz = (n, f) => { na[n] = (...a) => { const w = stare[n] && stare[n](...a); if (w !== false) f(...a); return w; }; };
   lacz('wybor', S => { if (!S) { karta.hidden = true; A.margines(GORA); } setTimeout(() => { rysKarte(); rys(); }); }); lacz('okolica', () => rys()); lacz('gest', () => { if (otw && otw !== 'tlo') zamknij(); }); lacz('rozmiar', () => A.wyb && rysKarte()); rys(); A.margines(GORA, { odRazu: true }); return { arkusz, rys, rysKarte };
 }

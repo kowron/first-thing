@@ -195,7 +195,8 @@ nerwy(prog, tylko) { const L = this.lekko; for (const R of this.rury) this.wywol
   /** punkt w mm → [x px, y px, odległość od oka w mm]; z powrotem: K.zEkranu(x, y, odległość) */
   naEkran(p) { return this.K.rzut(p[0], p[1], p[2], [0, 0, 0]); }
   oddal() { const K = this.K, s = K.skala / 2.3; K.lec(s < K.calosc() * 1.12 ? { cel: SRODEK, skala: K.calosc() } : { skala: s }, 460); }
-  margines(m, o = {}) { this.K.margines(m, o.odRazu, o.stoj, o.baz); this.napisy.trzeba = true; this.zadanie(); }
+  /** ile miejsca zajmują nakładki: {gora, dol, lewy, prawy} w px; zaraz po wyborze (karta wysuwa się chwilę później) kadr liczy się jeszcze raz */
+  margines(m, o = {}) { this.K.margines(m, o.odRazu, o.stoj, o.baz); if (this.wyb && this.ostKadr && performance.now() - this.ostKadr.t < 900) this.kadruj(this.ostKadr.o); this.napisy.trzeba = true; this.zadanie(); }
   stan() { const K = this.K; return { az: +K.az.toFixed(1), el: +K.elw.toFixed(1), cel: K.cel.map(v => +v.toFixed(1)), m: +K.m.toFixed(3), wyb: this.wyb && [this.wyb.klucz, this.wyb.str], warstwy: { ...this.warstwy }, motyw: this.mot, tryb: this.tryb, okolica: this.okol, przekroj: this.tnie && this.tnie.wej }; }
   ustaw(s) { const K = this.K; K.przerwij(); if (s.motyw) this.motyw(s.motyw); if (s.warstwy) this.tloCiala(s.warstwy); if (s.az != null) K.az = s.az; if (s.el != null) K.elw = s.el; if (s.cel) K.cel = s.cel.slice(); if (s.m) K.lnS = Math.log(s.m * K.calosc()); K.skok = true; K.licz(); if ('przekroj' in s) this.przekroj(s.przekroj); if ('okolica' in s) this.ustOkolice(s.okolica); this.przelicz(true); if ('wyb' in s) this.wybierz(s.wyb && s.wyb[0], { str: s.wyb && s.wyb[1], lot: false }); this.zadanie(); }
   /** liczby do testów i pomiarów */

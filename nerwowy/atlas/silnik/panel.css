@@ -1,7 +1,8 @@
 /* Panel: szkło i mleczne karty na lawendowym tle. Barwy w dwóch motywach; reszta wyglądu sceny jest w src/wyglad.js. */
-.an { --ap-t: #2A1A47; --ap-t2: #57467A; --ap-a: #6A4BA3; --ap-tlo: #FEFDFFE8; --ap-tlo2: #F1EAFA; --ap-kr: #CBBCE6; --ap-cien: 0 1px 2px #2a1a471f, 0 8px 26px #2a1a4726; }
-.an.an-noc { --ap-t: #F1EAFF; --ap-t2: #C3B5E0; --ap-a: #C9B0FF; --ap-tlo: #241A3CEB; --ap-tlo2: #34285400; --ap-kr: #54437E; --ap-cien: 0 8px 26px #0008; }
-.ap-gora { position: absolute; inset: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) auto max(16px, env(safe-area-inset-left)); display: flex; gap: 10px; align-items: center; pointer-events: none; }
+.an { --ap-t: #2A1A47; --ap-t2: #57467A; --ap-a: #6A4BA3; --ap-tlo: #FEFDFFE8; --ap-tlo2: #F1EAFA; --ap-kr: #CBBCE6; --ap-cien: 0 1px 2px #2a1a471f, 0 8px 26px #2a1a4726; --ap-mgla: #E2DAEFE0; }
+.an.an-noc { --ap-t: #F1EAFF; --ap-t2: #C3B5E0; --ap-a: #C9B0FF; --ap-tlo: #241A3CEB; --ap-tlo2: #34285400; --ap-kr: #54437E; --ap-cien: 0 8px 26px #0008; --ap-mgla: #130D22E0; }
+.ap-gora { isolation: isolate; position: absolute; inset: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) auto max(16px, env(safe-area-inset-left)); display: flex; gap: 10px; align-items: center; pointer-events: none; }
+.ap-gora.ap-mg::before { content: ""; position: absolute; inset: -24px -24px auto; height: 100px; z-index: -1; pointer-events: none; background: linear-gradient(var(--ap-mgla) 20%, transparent); }          /* tytuł okolicy zostaje czytelny, także gdy pod nim leży mózgowie */
 .ap-gora > * { pointer-events: auto; } .ap-luz { flex: 1; pointer-events: none; }
 .an :is(.ap-gora, .ap-ark, .ap-karta) button { font: 500 15px/1.25 "Atkinson Hyperlegible Next", system-ui, sans-serif; color: inherit; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
 .ap-gora, .ap-ark, .ap-karta, .ap-pusto { color: var(--ap-t); font: 400 15px/1.45 "Atkinson Hyperlegible Next", system-ui, sans-serif; }

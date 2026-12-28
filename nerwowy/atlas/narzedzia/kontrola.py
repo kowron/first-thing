@@ -7,7 +7,7 @@
 Sprawdza: nerw nie wchodzi w kość (poza odcinkami w_kosci) · nie wychodzi poza skórę · gałąź zaczyna się na rodzicu, a cel jest tam, gdzie się kończy · bez załamań · grubość maleje ku obwodowi i nie przekracza rodzica ·
 identyfikator i nazwa zgodne z rejestrem i lacina.json · strona Bochenka jest · nazwy mięśni i pól skóry istnieją · lista z rejestru: czego w tej okolicy jeszcze brakuje.
 BŁĄD trzeba poprawić, UWAGĘ – obejrzeć i poprawić albo wyjaśnić w polu uw=. Kończy się kodem 1, gdy są błędy."""
-import argparse, json, re, sys
+import argparse, functools, json, re, sys
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -29,6 +29,24 @@ def zakresy(m, u):
     return W
 
 
+@functools.lru_cache(None)
+def wierz(m):
+    from scipy.spatial import cKDTree
+    return cKDTree(np.concatenate([C._jedna(i, s)[0] for (i, s) in spis() if i == m and s != 'P'] or [C._jedna(m, 'P')[0]]))
+def galezie(id, cz, wszystko):
+    """punkty lewej strony nerwu i wszystkich jego gałęzi"""
+    if not hasattr(galezie, 'dz'):
+        galezie.dz, galezie.po = {}, {}
+        for d in wszystko.values():
+            for q in d['struktury']:
+                galezie.po.setdefault((q['id'], q.get('cz')), []).append(q)
+                for z in q.get('od') or []: galezie.dz.setdefault((z['id'], z.get('cz')), []).append((q['id'], q.get('cz')))
+    W, kol, byl = [], [(id, cz)], set()
+    while kol:
+        k = kol.pop()
+        if k in byl: continue
+        byl.add(k); W += [np.array(c['os'], float) for q in galezie.po.get(k, []) for c in q['krzywe'] if c.get('strona', q['strona']) != 'P'] or [np.array(c['os'], float)*[-1, 1, 1] for q in galezie.po.get(k, []) for c in q['krzywe']]; kol += galezie.dz.get(k, [])
+    return np.concatenate(W) if W else None
 MATERIALY = {'mozg', 'rdzen', 'oko', 'narzad', 'kosc', 'chrzastka', 'miesien', 'naczynie', 'zyla'}
 def sprawdz_bryly(plik):
     """własne bryły okolicy (O.bryla): zamknięte, zwrócone na zewnątrz, wewnątrz ciała, rozsądnej wielkości"""
@@ -64,6 +82,8 @@ def sprawdz(plik, wszystko, miesnie=False):
         if not q.get('s'): U.append(f'{k}: brak strony Bochenka (s_=)')
         for m in q.get('miesnie') or []:
             if m not in nazwy_bryl: B.append(f'{k}: nie ma mięśnia „{m}” wśród brył (python3 narzedzia/punkt.py szukaj …)')
+        for m in q.get('miesnie') or []:                                  # mięsień musi leżeć przy nerwie albo przy którejś z jego gałęzi (łapie np. pomyłkę ręka–stopa)
+            if m in nazwy_bryl and (P_ := galezie(q['id'], q.get('cz'), wszystko)) is not None and (o_ := float(wierz(m).query(P_)[0].min())) > 25: (B if o_ > 70 else U).append(f'{k}: mięsień „{m}” leży {o_:.0f} mm od nerwu i jego gałęzi – czy to na pewno ten?')
         for m in q.get('skora') or []:
             if m not in pola: U.append(f'{k}: pole skóry „{m}” nie jest opisane (O.pole)')
         if q.get('p') is not None and not q['krzywe']: continue

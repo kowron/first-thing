@@ -6,7 +6,7 @@ M = O.z_modelu
 FAC = dict(wlokna='r', seg='VII', poziom=2)
 M('nerw podoczodołowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw szczękowy', 1.), r=(1.25, .85), poziom=2, wlokna='c', s_='191–193', seg='V', obetnij=(45, 0), w_kosci=[(0, 1)])
 M('nerw bródkowy', ['Left mental nerve'], start=(23, -160, 1444), od=('nerw zębodołowy dolny', .93), r=(.75, .4), poziom=3, wlokna='c', s_='204', seg='V')
-M('nerw uszno-skroniowy', ['Trunk of left auriculotemporal nerve'], start=(33, -107, 1499), od=('nerw żuchwowy', .55), r=(.9, .45), poziom=3, wlokna='cp', s_='204–205', seg='V', omin=True)
+M('nerw uszno-skroniowy', ['Trunk of left auriculotemporal nerve'], start=(33, -107, 1499), od=('nerw żuchwowy', .55), r=(.9, .45), poziom=3, wlokna='cp', s_='204–205', seg='V', omin=True, w_kosci=[(.46, .54)])
 # ——— VII, VIII (s. 170–172, 210–220) ———
 M('nerw twarzowy', ['Trunk of left facial nerve'], start=(11, -74, 1503), r=(1.45, 1.35), poziom=1, wlokna='rps', s_='210–220', seg='VII', skr='n. twarzowy (VII)', obetnij=(0, 34), widok=[80, 4])
 M('gałęzie skroniowe nerwu twarzowego', ['Trunk of temporal branch of left facial nerve'], start=(58, -114, 1487), od=('nerw twarzowy', 1.), r=(.95, .4), s_='218', galezie=True, dodaj=[(49, -92, 1482)], **FAC)
