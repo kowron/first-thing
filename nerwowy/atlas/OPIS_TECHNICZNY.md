@@ -89,7 +89,7 @@ Jedna bryła może mieć kilka nazw (część i całość). Z daleka podpisana j
 
 Pliki `.js` są wczytywane znacznikiem `<script>`, dlatego atlas działa także z dysku. Okolice jednego rejestru trafiają do wspólnej paczki (`zbior()` w `zbuduj.py`), a duża paczka dzieli się na okolice, więc plików nie przybywa z każdą okolicą. Wszystkie adresy mają dopisek `?v=wersja`; numer jest w `wersja.js`.
 
-**Widoki okolicy** (`silnik/src/widoki.js`). Widok to kadr, krycie, węzeł nici, kolejność podpisów i – jeśli trzeba – własne barwy brył albo płaszczyzna cięcia; pierwszy na liście jest zwykły widok okolicy. Krycie bierze się z pierwszego miejsca, które coś mówi o bryle: polecenie z zewnątrz → widok → węzeł nici → okolica. Pola przekroju to zwykłe bryły przypisane do jednego widoku: leżą na płaszczyźnie cięcia, nie są cięte i pojawiają się, gdy płaszczyzna dojedzie na miejsce. Wybranie struktury, której w bieżącym widoku nie ma, samo przełącza na taki, w którym ją widać.
+**Widoki okolicy** (`silnik/src/widoki.js`). Widok to kadr, krycie, węzeł nici, kolejność podpisów i – jeśli trzeba – własne barwy brył albo płaszczyzna cięcia; pierwszy na liście jest zwykły widok okolicy. Krycie bierze się z pierwszego miejsca, które coś mówi o bryle: polecenie z zewnątrz → węzeł nici → widok → okolica. Pola przekroju to zwykłe bryły przypisane do jednego widoku: leżą na płaszczyźnie cięcia, nie są cięte i pojawiają się, gdy płaszczyzna dojedzie na miejsce. Wybranie struktury, której w bieżącym widoku nie ma, samo przełącza na taki, w którym ją widać.
 
 ## 6. Osadzenie na stronie
 
