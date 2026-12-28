@@ -1,5 +1,0 @@
-import { ekranSplot } from './ekran_splot.js'; import { ekranTwarzowy } from './ekran_twarzowy.js'; import { ekranDroga } from './ekran_droga.js'; import { PRZEKROJE, przekroj, defPrzekrojow } from './przekroje.js'; import { el, definicje } from './nici.js';
-const h = document.getElementById('s'), q = location.hash.slice(1) || 'splot';
-if (q === 'przekroje') { h.classList.add('kartka'); const s = el('svg', { viewBox: '0 0 1280 800', class: 'schemat' }, h), d = definicje(s); defPrzekrojow(d); Object.keys(PRZEKROJE).forEach((k, i) => { const g = el('g', { transform: `translate(${190 + i % 4 * 310} ${190 + Math.floor(i / 4) * 340}) scale(.85)`, filter: 'url(#f-cien2)' }, s); przekroj(g, k, { strona: i > 3 ? 1 : i === 3 ? 1 : -1, duzy: true }); const t = el('text', { x: 190 + i % 4 * 310, y: 330 + Math.floor(i / 4) * 340, 'text-anchor': 'middle', class: 'nap' }, s); t.textContent = PRZEKROJE[k].n; }); window.R = s; }
-else window.R = ({ splot: ekranSplot, vii: ekranTwarzowy, droga: ekranDroga })[q](h);
-document.fonts.ready.then(() => window.gotowe = 1);

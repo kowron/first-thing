@@ -26,6 +26,15 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nie powtarzać pracy, którą ktoś już zrobił: co gotowe, to się najwyżej poprawia, nie robi od nowa. Przed każdym nowym zadaniem sprawdzić, co agent faktycznie oddał.
 - Wznowiony agent zostaje na wysiłku, z którym wystartował – wysiłku nie da się zmienić po starcie. Drobne poprawki: temu samemu agentowi; większe poprawki i rewizje: nowy Opus xhigh, który czyta opis i dziennik autora.
 
+## Tempo (ocena z 28.12 po zużyciu 8% limitu tygodniowego; budżet całości 118% lub mniej)
+
+- Zrobione ok. 4% całej roboty (fundamenty prawie gotowe, 1 z 11 zakresów, 2 w toku) przy ok. 7% budżetu → za drogo. Reguła właściciela: poniżej 7% roboty = więcej agentów na xhigh zamiast max.
+- **Max tylko tam, gdzie powstaje wzór albo jest najtrudniej:** wizja, silnik, scalenie, okolice 3D głowy i mózgowia, schematy wzorcowe każdej rodziny i najważniejsze (drogi, przekroje pnia, torebka wewnętrzna, sploty), przejścia artystyczne.
+- **xhigh:** pozostałe zakresy (światy nazw), schematy według gotowego wzorca (drzewka nerwów, mapy skóry, mięśnie według nerwów, druga i trzecia fala), okolice 3D kończyn i tułowia po wzorcowej, wszystkie kontrole i poprawki.
+- **Sonnet:** prace mechaniczne i pomiary.
+- Kolejność: najważniejsze najpierw, trzecia fala schematów na końcu (zapas, gdyby budżet się kończył).
+- Po pierwszych kilku schematach zmierzyć, ile naprawdę kosztuje jeden na max i na xhigh, i przeliczyć plan; tempo sprawdzać co ok. 10% limitu.
+
 ## Etapy
 
 1. **Podstawy** (28.12): WIZJA (wygląd i obsługa, wzorce, warianty do wyboru) · SILNIK + cała postać z głównymi nerwami · rejestry struktur: obwodowy, ośrodkowy, zmysły · skrót dawnych decyzji · rozpoznanie otwartych modeli 3D.
