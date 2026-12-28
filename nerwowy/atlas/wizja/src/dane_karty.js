@@ -1,7 +1,7 @@
 // Karty nerwów do wzorca (Bochenek, obwodowy; strony przy każdej). Pozostałe nerwy mają na razie samą nazwę.
 export const OKOLICE = {
-  calosc: { n: 'Cała postać', k: { cx: 0, cy: 10, cz: 836, d: 5420, az: 0, el: 2 } },
-  'splot-ramienny': { n: 'Splot ramienny', la: 'plexus brachialis', k: { cx: 118, cy: 8, cz: 1372, d: 1010, az: 14, el: 3 }, sch: 'splot', gr: ['kg'], nerwy: ['n-mskorny', 'n-posrodkowy', 'n-promieniowy', 'n-lokciowy', 'n-pachowy', 'n-nadlop', 'n-piers-dl', 'sr-pien-g', 'sr-pien-s', 'sr-pien-d', 'n-piers-b', 'n-piers-grzb', 'n-sk-prz-przed', 'n-grzb-lop'] },
+  calosc: { n: 'Cała postać', k: { cx: 0, cy: 10, cz: 836, d: 5420, az: 26, el: 4 } },
+  'splot-ramienny': { n: 'Splot ramienny', la: 'plexus brachialis', k: { cx: 146, cy: 8, cz: 1372, d: 1010, az: 14, el: 3 }, tel: { cx: 118 }, sch: 'splot', gr: ['kg'], nerwy: ['n-mskorny', 'n-posrodkowy', 'n-promieniowy', 'n-lokciowy', 'n-pachowy', 'n-nadlop', 'n-piers-dl', 'sr-pien-g', 'sr-pien-s', 'sr-pien-d', 'n-piers-b', 'n-piers-grzb', 'n-sk-prz-przed', 'n-grzb-lop'] },
   'nerwy-reki': { n: 'Nerwy kończyny górnej', k: { cx: 232, cy: 5, cz: 1060, d: 2350, az: 10, el: 2 }, sch: 'splot', gr: ['kg'], nerwy: ['n-posrodkowy', 'n-lokciowy', 'n-promieniowy', 'n-mskorny', 'n-mskorny-s', 'n-sk-prz-przed', 'n-promieniowy-p', 'n-posrodkowy-mk'] },
   glowa: { n: 'Nerwy czaszkowe', la: 'nervi craniales', k: { cx: 6, cy: -4, cz: 1592, d: 930, az: 66, el: 4 }, sch: 'vii', gr: ['glowa'], kol: [.24, .74], nerwy: ['n7', 'n5-3-zeb', 'n5-2', 'n5-1', 'n5-3-jez', 'n10', 'n11', 'n12', 'n9', 'n2', 'n5'] },
   mozgowie: { n: 'Mózgowie', la: 'encephalon', k: { cx: 0, cy: 8, cz: 1628, d: 760, az: 66, el: 8 }, gr: [] },
@@ -10,10 +10,10 @@ export const OKOLICE = {
   ledzwie: { n: 'Splot lędźwiowo-krzyżowy', la: 'plexus lumbosacralis', k: { cx: 24, cy: 0, cz: 950, d: 1180, az: 8, el: 6 }, gr: ['kd'], kol: [.3, .662], nerwy: ['n-udowy', 'n-zaslonowy', 'n-sk-b-uda', 'n-bp', 'n-bpach', 'n-pu', 'n-kulszowy', 'n-sromowy', 'n-posl-g'] },
   noga: { n: 'Nerw kulszowy', k: { cx: 90, cy: 20, cz: 500, d: 2800, az: 158, el: 3 }, gr: ['kd'], nerwy: ['n-kulszowy', 'n-piszcz', 'n-strz-wsp', 'n-sk-t-uda', 'n-lydkowy', 'n-sk-pr-lydki', 'n-posl-g'] },
 };
-/** napisy na całej postaci: nazwa, dokąd prowadzi, punkt na ciele, strona */
+/** napisy na całej postaci: nazwa, dokąd prowadzi, okolice punktu (kropka sama siada na osi nerwu), strona, nerw */
 export const NAPISY_CALOSCI = [
-  ['mózgowie', 'mozgowie', [26, -42, 1672], 1], ['splot ramienny', 'splot-ramienny', [92, 4, 1432], 1], ['nerwy międzyżebrowe', 'tulow', [104, -34, 1262], 1], ['nerwy kończyny górnej', 'nerwy-reki', [246, 0, 1010], 1], ['nerw kulszowy', 'noga', [76, 34, 640], 1],
-  ['nerwy czaszkowe', 'glowa', [-44, -46, 1556], -1], ['rdzeń kręgowy', 'wspolczulny', [0, 24, 1330], -1], ['pień współczulny', 'wspolczulny', [-22, 8, 1196], -1], ['splot lędźwiowo-krzyżowy', 'ledzwie', [-40, 16, 985], -1],
+  ['mózgowie', 'mozgowie', [34, -36, 1684], 1], ['splot ramienny', 'splot-ramienny', [84, 4, 1426], 1, 'n-posrodkowy'], ['nerwy międzyżebrowe', 'tulow', [104, -34, 1262], 1, 'nn-miedzyzebr'], ['nerwy kończyny górnej', 'nerwy-reki', [246, 0, 1010], 1, 'n-posrodkowy'], ['nerw kulszowy', 'noga', [76, 34, 752], 1, 'n-kulszowy'],
+  ['nerwy czaszkowe', 'glowa', [44, -64, 1548], -1, 'n7'], ['rdzeń kręgowy', 'wspolczulny', [0, 71, 1330], -1], ['pień współczulny', 'wspolczulny', [-19, 52, 1190], -1, 'pien-wsp'], ['splot lędźwiowo-krzyżowy', 'ledzwie', [-66, 0, 1000], -1, 'n-udowy'],
 ];
 export const KARTY = {
   'n-promieniowy': { seg: ['C5', 'C6', 'C7', 'C8', 'Th1'], z: 'pęczek tylny splotu ramiennego', cel: 'prom', ruch: ['mięśnie tylne ramienia i przedramienia', ['m. trójgłowy ramienia, m. łokciowy', 'm. ramienno-promieniowy', 'mm. prostowniki promieniowe nadgarstka', 'm. odwracacz i wszystkie prostowniki']], czucie: ['tył ramienia i przedramienia, bok grzbietu ręki', null], galezie: ['n-promieniowy-m', 'n-promieniowy-st', 'n-promieniowy-g', 'n-promieniowy-p'], droga: ['w jamie pachowej – za tętnicą pachową', 'na tyle ramienia – w bruździe n. promieniowego kości ramiennej', 'przebija przegrodę międzymięśniową boczną', 'w dole łokciowym dzieli się na gałąź głęboką i powierzchowną'], uszk: 'ręka opadająca – nie da się wyprostować ręki i palców', str: '72–82' },
