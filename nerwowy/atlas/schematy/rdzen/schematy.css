@@ -1,0 +1,90 @@
+/* Schematy: jeden język rysunku (nici, zwoje, pierścienie, wrzecionka). Przeniesione z wizja/src/styl/schemat.css i atlas.css.
+   Każda reguła zaczyna się od .an-schemat, każda klasa ma przedrostek sch- (dopisuje go rdzeń). Barwy i kroje: zmienne atlasu, własnych nie dodajemy.
+   Układ zależy od klas sch-tel, sch-tab, sch-komp, sch-pion, sch-wstega, sch-z-karta (ustawia je ekran.js), nigdy od @media. */
+.an-schemat .sch { position: absolute; inset: 0; overflow: hidden; color: var(--sliwka); font: 400 16.5px/1.38 var(--tekst); text-align: left; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.an-schemat .sch *, .an-schemat .sch *::before { box-sizing: border-box; }
+.an-schemat .sch-plansza, .an-schemat .sch-plansza-duza { position: absolute; inset: 0; }
+.an-schemat .sch-plansza-duza { pointer-events: none; }
+/* strona, na której leży atlas, maluje gołe znaczniki svg po swojemu (kreska 2 px bez wypełnienia) – tutaj wracamy do zwykłych ustawień */
+.an-schemat .sch-rys { position: absolute; display: block; max-width: none; max-height: none; overflow: visible; fill: #000; stroke: none; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: miter; color: var(--sliwka); font-family: var(--tekst); transform-origin: 0 52%; transition: transform .5s var(--ruch-osi); }
+.an-schemat .sch-rys defs, .an-schemat .sch-rys defs *, .an-schemat .sch-rys clipPath * { visibility: visible; }
+/* miniatura w spisie: pojemnik nie ma klasy an-schemat, więc przy budowaniu każda reguła dostaje też wersję dla .sch-mini */
+.an-schemat.sch-mini { position: absolute; inset: 0; overflow: hidden; pointer-events: none; } .an-schemat.sch-mini .sch-rys { inset: 0; width: 100%; height: 100%; transition: none; }
+.an-schemat .sch-skok .sch-rys { transition: none; }
+
+/* ——— wstęga: telefon i tablet w pionie. Rysunek na pełną wysokość, przesuwany palcem; napisów nie zmniejszamy ——— */
+.an-schemat .sch-wstega .sch-plansza { overflow: auto; overscroll-behavior: contain; scrollbar-width: none; touch-action: pan-x pan-y; } .an-schemat .sch-plansza::-webkit-scrollbar { display: none; }
+.an-schemat .sch-wstega .sch-rys { position: relative; }
+
+/* ——— nici ——— */
+.an-schemat .sch-nic path { fill: none; stroke-linecap: round; stroke-linejoin: round; transition: stroke .5s; } .an-schemat .sch-nic, .an-schemat .sch-nici-cien path { transition: opacity .45s var(--ruch-osi); }
+.an-schemat .sch-nici-cien path { fill: none; stroke: #4A2E70; opacity: .045; transform: translate(1.2px, 3px); stroke-linecap: round; } .an-schemat .sch-nic .sch-nj { transform: translate(-.6px, -.9px); opacity: .8; }
+.an-schemat .sch-ton-z1 .sch-ns { stroke: var(--z1); } .an-schemat .sch-ton-z1 .sch-nb { stroke: var(--z1b); } .an-schemat .sch-ton-z1 .sch-nj { stroke: #FFF6D8; }
+.an-schemat .sch-ton-z2 .sch-ns { stroke: var(--z2); } .an-schemat .sch-ton-z2 .sch-nb { stroke: var(--z2b); } .an-schemat .sch-ton-z2 .sch-nj { stroke: #FFE9AE; }
+.an-schemat .sch-ton-z3 .sch-ns { stroke: var(--z3); } .an-schemat .sch-ton-z3 .sch-nb { stroke: var(--z3b); } .an-schemat .sch-ton-z3 .sch-nj { stroke: #FBD58C; }
+.an-schemat .sch-ton-z4 .sch-ns { stroke: var(--z4); } .an-schemat .sch-ton-z4 .sch-nb { stroke: var(--z4b); } .an-schemat .sch-ton-z4 .sch-nj { stroke: #ECB56C; }
+.an-schemat .sch-ton-z5 .sch-ns { stroke: var(--z5); } .an-schemat .sch-ton-z5 .sch-nb { stroke: var(--z5b); } .an-schemat .sch-ton-z5 .sch-nj { stroke: #DDA270; }
+.an-schemat .sch-ton-ruch .sch-ns { stroke: var(--ruch-j); } .an-schemat .sch-ton-ruch .sch-nb { stroke: var(--ruch-b); } .an-schemat .sch-ton-ruch .sch-nj { stroke: #FBC4D1; }
+.an-schemat .sch-ton-ruch2 .sch-ns { stroke: #EA7D98; } .an-schemat .sch-ton-ruch2 .sch-nb { stroke: #A93458; } .an-schemat .sch-ton-ruch2 .sch-nj { stroke: #FDE0E7; }
+.an-schemat .sch-ton-ruch3 .sch-ns { stroke: #B32A50; } .an-schemat .sch-ton-ruch3 .sch-nb { stroke: #6F1230; } .an-schemat .sch-ton-ruch3 .sch-nj { stroke: #F09AB0; }
+.an-schemat .sch-ton-czucie .sch-ns { stroke: var(--czucie-j); } .an-schemat .sch-ton-czucie .sch-nb { stroke: var(--czucie-b); } .an-schemat .sch-ton-czucie .sch-nj { stroke: #C2DAFA; }
+.an-schemat .sch-ton-czucie2 .sch-ns { stroke: #7FB0EE; } .an-schemat .sch-ton-czucie2 .sch-nb { stroke: #2F66B4; } .an-schemat .sch-ton-czucie2 .sch-nj { stroke: #E4EFFD; }
+.an-schemat .sch-ton-czucie3 .sch-ns { stroke: #2A5DAE; } .an-schemat .sch-ton-czucie3 .sch-nb { stroke: #10316B; } .an-schemat .sch-ton-czucie3 .sch-nj { stroke: #96BBEE; }
+.an-schemat .sch-ton-wspol .sch-ns { stroke: var(--wspol-j); } .an-schemat .sch-ton-wspol .sch-nb { stroke: var(--wspol-b); } .an-schemat .sch-ton-wspol .sch-nj { stroke: #BDEBDB; }
+.an-schemat .sch-ton-przyw .sch-ns { stroke: var(--przyw-j); } .an-schemat .sch-ton-przyw .sch-nb { stroke: var(--przyw-b); } .an-schemat .sch-ton-przyw .sch-nj { stroke: #FFDDB8; }
+.an-schemat .sch-ton-porc .sch-ns { stroke: #E9E2F4; } .an-schemat .sch-ton-porc .sch-nb { stroke: #B4A3D3; } .an-schemat .sch-ton-porc .sch-nj { stroke: #fff; }
+.an-schemat .sch-zazwojowe .sch-ns, .an-schemat .sch-zazwojowe .sch-nj { stroke-dasharray: 9 5; } .an-schemat .sch-zazwojowe .sch-nb { opacity: .28; }     /* linia przerywana = za zwojem (jak u Bochenka) */
+.an-schemat .sch-nic.sch-cicha { opacity: .13; } .an-schemat .sch-nici-cien path.sch-cicha { opacity: .008; }
+/* przecięcie: nici za cięciem szarzeją */
+.an-schemat .sch-nic.sch-martwa .sch-ns { stroke: #D9D0E8; } .an-schemat .sch-nic.sch-martwa .sch-nb { stroke: #A99BC6; } .an-schemat .sch-nic.sch-martwa .sch-nj { stroke: #fff; } .an-schemat .sch-nic.sch-zgaszona .sch-ns { stroke: #CFC5E0; } .an-schemat .sch-nic.sch-zgaszona .sch-nb { stroke: #A99BC6; } .an-schemat .sch-nic.sch-zgaszona .sch-nj { stroke: #fff; }
+
+/* ——— napisy ——— */
+.an-schemat .sch-t { fill: var(--sliwka); stroke: none; letter-spacing: normal; }
+.an-schemat .sch-nap { font: 600 16px/1.15 var(--tekst); } .an-schemat .sch-nap-m { font: 500 13.6px/1.15 var(--tekst); fill: var(--wrzos); } .an-schemat .sch-nap-m.sch-ciemny { fill: #3A2A5A; font-size: 14.4px; }
+.an-schemat .sch-nap-la { font: italic 500 15.5px/1 var(--tytuly); fill: var(--wrzos); }
+.an-schemat .sch-nap-os { font: 600 13.5px/1 var(--tekst); fill: #6B4410; letter-spacing: .005em; } .an-schemat .sch-nap-os.sch-naczynie { fill: #9A4453; font-weight: 500; }     /* nazwa biegnąca wzdłuż nerwu */
+.an-schemat .sch-nap-cz { font: 500 14.5px/1 var(--tytuly); fill: var(--wrzos); letter-spacing: .01em; }      /* nazwa części rysunku (kolumna, piętro, okolica) */
+.an-schemat .sch-nap-kor { font: 650 17px/1 var(--tekst); fill: #fff; } .an-schemat .sch-jest-wybor .sch-korzen.sch-wyb .sch-nap-kor { fill: #FFE7A8; }
+.an-schemat .sch-nap-pietro { font: 500 18px/1 var(--tytuly); fill: var(--wrzos); transition: fill .3s; } .an-schemat .sch-nap-ile { font: 560 22px/1 var(--tytuly); font-feature-settings: 'lnum'; fill: var(--ruch-b); }
+.an-schemat .sch-obrys { paint-order: stroke; stroke: #FBF9FE; stroke-width: 4px; stroke-linejoin: round; } .an-schemat .sch-droga-n { fill: var(--ruch-b); }
+.an-schemat .sch-linijka path { stroke: var(--nitka); stroke-width: 1.4; stroke-dasharray: 1 4; stroke-linecap: round; }
+.an-schemat .sch-odnosnik { fill: none; stroke: #A797C6; stroke-width: 1.1; } .an-schemat .sch-odnosnik.sch-wazny { stroke: var(--ruch); stroke-width: 1.4; } .an-schemat .sch-kropka { fill: #fff; stroke: #7C69A6; stroke-width: 1.4; } .an-schemat .sch-kropka.sch-wazna { stroke: var(--ruch); stroke-width: 2; }
+/* szczegół (poziom 2 i 3): nazwa pojawia się dopiero, gdy wybrano coś, do czego należy */
+.an-schemat .sch-szcz { opacity: 0; pointer-events: none; transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-wyb .sch-szcz { opacity: 1; pointer-events: auto; } .an-schemat .sch-szcz-nic { opacity: 0; pointer-events: none; } .an-schemat .sch-jest-wybor .sch-szcz-nic.sch-wyb { opacity: 1; pointer-events: auto; }
+
+/* ——— co się da wybrać ——— */
+.an-schemat .sch-cel, .an-schemat .sch-pole { cursor: pointer; transition: opacity .35s; outline: none; } .an-schemat .sch-nic[data-cel] { cursor: pointer; } .an-schemat .sch-traf { fill: transparent; stroke: transparent; stroke-width: 18px; pointer-events: all; }
+.an-schemat .sch-jest-wybor .sch-cel:not(.sch-wyb), .an-schemat .sch-jest-ciecie .sch-cel:not(.sch-wyb) { opacity: .34; } .an-schemat .sch-tlem { transition: opacity .35s; } .an-schemat .sch-jest-wybor .sch-tlem { opacity: .36; }
+.an-schemat .sch-pole.sch-ukryte { opacity: 0; } .an-schemat .sch-jest-wybor .sch-pole:not(.sch-wyb):not(.sch-ukryte) { opacity: .42; } .an-schemat .sch-jest-wybor .sch-pole.sch-ukryte.sch-wyb { opacity: 1; }
+.an-schemat .sch-cel:focus-visible, .an-schemat .sch-pietro:focus-visible, .an-schemat .sch-przystanek:focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; border-radius: 12px; }
+.an-schemat .sch-tnie .sch-cel, .an-schemat .sch-tnie .sch-nic { cursor: crosshair; }
+.an-schemat .sch-krazek circle[class] { stroke-width: .8; } .an-schemat .sch-pk-z1 { fill: var(--z1); stroke: var(--z1b); } .an-schemat .sch-pk-z2 { fill: var(--z2); stroke: var(--z2b); } .an-schemat .sch-pk-z3 { fill: var(--z3); stroke: var(--z3b); } .an-schemat .sch-pk-z4 { fill: var(--z4); stroke: var(--z4b); } .an-schemat .sch-pk-z5 { fill: var(--z5); stroke: var(--z5b); } .an-schemat .sch-pk-ruch { fill: var(--ruch-j); stroke: var(--ruch-b); } .an-schemat .sch-pk-czucie { fill: var(--czucie-j); stroke: var(--czucie-b); } .an-schemat .sch-pk-wspol { fill: var(--wspol-j); stroke: var(--wspol-b); } .an-schemat .sch-pk-przyw { fill: var(--przyw-j); stroke: var(--przyw-b); }
+@keyframes sch-drgnij { 30% { transform: scale(1.35, .8); } 60% { transform: scale(.94, 1.08); } } .an-schemat .sch-wrzeciono path, .an-schemat .sch-kropla path, .an-schemat .sch-platek path, .an-schemat .sch-krazek circle { transform-box: fill-box; transform-origin: center; } .an-schemat .sch-drgnal path, .an-schemat .sch-drgnal circle { animation: sch-drgnij .6s ease-out; }
+.an-schemat .sch-iskry { pointer-events: none; }
+
+/* ——— droga przez piętra ——— */
+.an-schemat .sch-pietro { cursor: pointer; outline: none; } .an-schemat .sch-pietro .sch-plyta { transition: stroke .3s; } .an-schemat .sch-pietro.sch-akt .sch-plyta { stroke: #FFE08A; stroke-width: 9; } .an-schemat .sch-tkanki { transition: opacity .3s; }
+.an-schemat .sch-przystanek { cursor: pointer; outline: none; } .an-schemat .sch-przystanek circle { fill: #F4EFFA; stroke: #A893CF; stroke-width: 1.5; transition: all .3s; } .an-schemat .sch-przystanek.sch-akt circle { fill: var(--ametyst); stroke: #fff; stroke-width: 2.5; r: 10px; } .an-schemat .sch-przystanek.sch-akt .sch-nap-pietro { fill: var(--sliwka); font-weight: 680; }
+.an-schemat .sch-winda-nic { stroke: var(--nitka); stroke-width: 2; fill: none; } .an-schemat .sch-winda-oslonka { stroke: var(--ametyst); stroke-width: 6; stroke-linecap: round; fill: none; transition: d .4s var(--ruch-osi); }
+.an-schemat .sch-plansza-duza .sch-cel, .an-schemat .sch-plansza-duza .sch-pole { pointer-events: auto; } .an-schemat .sch-konce { transition: opacity .3s; }
+.an-schemat .sch-opis-pietra { position: absolute; overflow: auto; overscroll-behavior: contain; scrollbar-width: none; transition: opacity .3s; } .an-schemat .sch-opis-pietra::-webkit-scrollbar { display: none; }
+.an-schemat .sch-opis-pietra h2 { margin: 0; padding: 0; font: 330 28px/1.08 var(--tytuly); letter-spacing: -.008em; color: var(--sliwka); } .an-schemat .sch-opis-pietra p { margin: 0; padding: 0; } .an-schemat .sch-opis-pietra .sch-gdzie { font: 500 16.5px/1.3 var(--tytuly); color: var(--wrzos); min-height: 1.3em; }
+.an-schemat .sch-opis-pietra .sch-zdanie { margin-top: 6px; font: 400 16.5px/1.36 var(--tekst); color: #3A2A5A; max-width: 420px; text-wrap: pretty; } .an-schemat .sch-opis-pietra b { font-weight: 650; color: var(--sliwka); } .an-schemat .sch-opis-pietra .sch-zrodlo { margin-top: 8px; font: 400 13.5px/1.38 var(--tekst); color: var(--wrzos); }
+.an-schemat .sch-ster { position: absolute; right: 20px; bottom: 16px; display: flex; gap: 10px; transition: opacity .3s; }
+.an-schemat .sch-guzik { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-width: 48px; height: 48px; margin: 0; padding: 0 20px 0 16px; border: 0; border-radius: 24px; cursor: pointer; touch-action: manipulation; font: 600 16px/1.38 var(--tekst); color: var(--sliwka); white-space: nowrap; background: linear-gradient(112deg, rgba(255,255,255,.86), rgba(255,255,255,.62) 40%, rgba(255,255,255,.76)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.95), inset 0 0 0 4.5px rgba(255,255,255,.62), inset 0 0 0 5.5px rgba(106,75,163,.07), inset 0 -5px 7px -4px rgba(106,75,163,.20), 0 1px 1px rgba(58,34,108,.16), 0 2.5px 2px -1px rgba(106,75,163,.30), 0 10px 16px -10px rgba(74,46,136,.30), 0 24px 34px -26px rgba(58,34,108,.46); } .an-schemat .sch-guzik:active { transform: translateY(1px); } .an-schemat .sch-guzik:disabled { opacity: .4; cursor: default; }
+.an-schemat .sch-ik { width: 22px; height: 22px; flex: none; fill: none; stroke: var(--ametyst); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.an-schemat .sch-guzik:focus-visible, .an-schemat .sch-pietra button:focus-visible { outline: 3px solid var(--ametyst); outline-offset: 3px; }
+.an-schemat .sch-pietra, .an-schemat .sch-pietro-nazwa { display: none; }
+/* karta stoi na miejscu opisu */
+.an-schemat .sch-z-karta .sch-opis-pietra, .an-schemat .sch-z-karta .sch-ster, .an-schemat .sch-z-karta .sch-konce { opacity: 0; pointer-events: none; }
+/* droga w pionie: wieża i lista pięter u góry, duży przekrój pod nimi, opis na dole */
+.an-schemat .sch-wstega.sch-z-wieza .sch-rys { position: absolute; } .an-schemat .sch-wstega .sch-plansza-duza { overflow: visible; }
+.an-schemat .sch-wstega .sch-wieza .sch-winda, .an-schemat .sch-wstega .sch-wieza .sch-konce, .an-schemat .sch-wstega .sch-ster { display: none; } .an-schemat .sch-wstega.sch-z-wieza .sch-plansza { overflow: visible; }
+.an-schemat .sch-wstega .sch-pietra { position: absolute; display: flex; flex-direction: column; justify-content: space-between; transition: opacity .3s; } .an-schemat .sch-pietra button { flex: 1; min-height: 0; display: flex; align-items: center; gap: 8px; margin: 0; padding: 0 9px 0 25px; position: relative; border: 0; background: none; text-align: left; cursor: pointer; touch-action: manipulation; font: 500 16.5px/1.1 var(--tytuly); color: var(--wrzos); border-radius: 20px; }
+.an-schemat .sch-pietra button::before { content: ''; position: absolute; left: 9px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: #F4EFFA; box-shadow: inset 0 0 0 1.5px #A893CF; } .an-schemat .sch-pietra [aria-current=step] { color: var(--sliwka); font-weight: 680; background: linear-gradient(180deg, #fff, #F7F3FC); box-shadow: inset 0 0 0 1.2px rgba(106,75,163,.22), 0 7px 11px -9px rgba(58,34,108,.5); } .an-schemat .sch-pietra [aria-current=step]::before { background: var(--ametyst); box-shadow: 0 0 0 2px #fff; } .an-schemat .sch-pietra i { margin-left: auto; font: 560 17px/1 var(--tytuly); color: var(--ruch-b); }
+.an-schemat .sch-wstega.sch-ciasno .sch-plansza, .an-schemat .sch-wstega.sch-ciasno .sch-pietra { opacity: 0; pointer-events: none; } .an-schemat .sch-wstega.sch-ciasno .sch-pietro-nazwa { display: block; position: absolute; margin: 0; padding: 0; font: 330 23px/1.2 var(--tytuly); color: var(--sliwka); text-align: center; }
+.an-schemat .sch-tel .sch-plansza-duza .sch-nap { font-size: 21px; } .an-schemat .sch-tel .sch-plansza-duza .sch-nap-m.sch-ciemny { font-size: 20.6px; } .an-schemat .sch-tel .sch-plansza-duza .sch-odnosnik { stroke-width: 1.6; }
+.an-schemat .sch-tel .sch-opis-pietra h2 { font-size: 23px; } .an-schemat .sch-tel .sch-opis-pietra .sch-zdanie { font-size: 15.5px; margin-top: 4px; } .an-schemat .sch-tel .sch-opis-pietra .sch-gdzie { font-size: 15.5px; min-height: 0; }
+
+/* „mniej ruchu” w systemie */
+.an-schemat .sch-bez-ruchu *, .an-schemat .sch-bez-ruchu { transition: none !important; animation: none !important; }

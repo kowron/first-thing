@@ -1,0 +1,32 @@
+// WEJŚCIE – to, co widzi powłoka atlasu: self.AtlasSchematy (UMOWA_SCHEMATY.md, p. 3). Paczki z rysunkami dociągają się same przy pierwszym otwarciu schematu.
+import * as klocki from './klocki.js';
+import { Ekran } from './ekran.js';
+import { EkranDrogi } from './ekran_droga.js';
+import { EkranPrzekroju } from './ekran_przekroj.js';
+import { h } from './ekran.js';
+
+const ja = document.currentScript?.src || '', BAZA = ja.replace(/[^/]*$/, ''), WERSJA = (ja.match(/\?.*$/) || [''])[0];   // paczki leżą obok tego pliku
+const S = new Map(), W = new Map();
+const klasa = s => (s.pietra ? EkranDrogi : s.przekroj ? EkranPrzekroju : Ekran);
+const blad = (t, kod) => Object.assign(new Error(t), { kod });
+
+/** paczka rysunków to zwykły skrypt, który woła AtlasSchematy.dodaj([…]) – działa także z dysku */
+function paczka(n, baza = BAZA, wersja = WERSJA) {
+  if (!W.has(n)) W.set(n, new Promise((ok, nie) => { const s = document.createElement('script'); s.src = baza.replace(/([^/])$/, '$1/') + n + '.js' + wersja; s.async = true; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); W.delete(n); nie(blad(`Nie udało się pobrać rysunku (${n}).`, 'siec')); }; document.head.append(s); }));
+  return W.get(n);
+}
+async function wez(id, o = {}) {
+  if (S.has(id)) return S.get(id); const w = (self.ATLAS_SCHEMATY || []).find(q => q.id === id); if (!w || !w.p) throw blad(`Nie ma schematu „${id}”.`, 'brak');
+  await paczka(w.p, o.baza, o.wersja); if (!S.has(id)) throw blad(`W paczce „${w.p}” nie ma schematu „${id}”.`, 'brak'); return S.get(id);
+}
+self.AtlasSchematy = {
+  wersja: 1, klocki,
+  /** wołają to paczki */
+  dodaj(L) { for (const s of L) S.set(s.id, s); },
+  async otworz(el, o) { try { const s = await wez(o.id, o); return new (klasa(s))(el, o, s); } catch (e) { o.P?.blad?.(e); throw e; } },
+  /** mały, nieklikalny rysunek (pole 1280 : 800) */
+  async miniatura(id, el) {
+    let s; try { s = await wez(id); } catch { return false; } const w = h('div', { class: 'mini', 'aria-hidden': 'true' }); el.append(w);
+    const r = new (klasa(s))(w, { ruch: false, P: {} }, s); r.w.querySelectorAll('.sch-opis-pietra, .sch-ster, .sch-pietra, .sch-pietro-nazwa').forEach(e => e.remove()); for (const n in r.nasluch) r.w.removeEventListener(n, r.nasluch[n]); r.w.querySelectorAll('[tabindex]').forEach(e => e.removeAttribute('tabindex')); if (s.miniatura) r.R.svg.setAttribute('viewBox', s.miniatura.join(' ')); return true;
+  },
+};
