@@ -32,7 +32,7 @@ vec3 cieniuj(vec3 N,vec3 V,float nv){
  c+=pow(max(dot(N,H),0.),mix(70.,9.,vD.w))*vB.w*ao;c+=k*pow(1.-nv,3.)*uBrzegB*ao;
  if(uMatM>0.){vec3 r=normalize(vec3(N.x,N.y,max(N.z,.0)));vec3 m=texture(uMat,r.xy*.495+.5).rgb;c=mix(c,m*k*1.35*mix(.55,1.,ao),uMatM);}
  return c;}
-vec3 stany(vec3 c,float nv){c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);c=mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ),b=1.-smoothstep(0.,uObszarK,abs(vZ));c=mix(c,uObszarB*(.55+.6*nv),w*uObszarM*(.62+.38*b));}return c;}`;
+vec3 stany(vec3 c,float nv){c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);c=mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ),b=1.-smoothstep(0.,uObszarK,abs(vZ));c=mix(c,uObszarB*(.62+.46*nv)+b*b*.16,w*uObszarM*(.86+.14*b));}return c;}`;
 const FPEL = `${WSP}
 void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA
@@ -44,7 +44,7 @@ const FDUCH = `${WSP}
 uniform vec4 uDuch;uniform vec3 uDuchB,uDuchBrz;uniform float uDuchBarwa,uDuchSw;                 // [krycie środka, krycie brzegu, ostrość brzegu, −]
 void main(){tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),f=pow(1.-nv,uDuch.z);
  vec3 c=mix(mix(uDuchB,vB.rgb,uDuchBarwa),uDuchBrz,f);c=mix(c,cieniuj(N,V,nv),uDuchSw);
- float a=mix(uDuch.x,uDuch.y,f)*mix(1.,1.25,1.-vC.x);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ);a=mix(a,max(a,.5),w*uObszarM);}
+ float a=mix(uDuch.x,uDuch.y,f)*mix(1.,1.25,1.-vC.x);if(uObszarM>0.){float g=fwidth(vZ)*1.2+1e-4,w=smoothstep(-g,g,vZ),b=1.-smoothstep(0.,uObszarK,abs(vZ));a=mix(a,max(a,.30+.38*b*b+.18*f),w*uObszarM);}
  a=mix(a,max(a,.62),vA.y*uWyroznM)*mix(1.,.45,vA.z*uPrzygasM);
 #ifdef SZKLO
  a*=vB.w<0.?0.:(1.-smoothstep(.42,.58,okno()))*vA.x;if(a<.004)discard;

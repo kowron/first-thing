@@ -7,7 +7,7 @@ SPL = dict(splot='splot-szyjny'); K = 'gałąź brzuszna nerwu rdzeniowego'; PN 
 szL = [(31.5, -87.5, 1412), (32.5, -92, 1398), (33.8, -94.8, 1383), (34, -97.8, 1369), (34, -100.5, 1356), (33.2, -106, 1344), (33, -114, 1329)]
 q = O.nerw('nerw przeponowy', [*szL, *wzdluz('t-osierdziowo-przeponowa', .05, .94, 9, bok=2.4, przod=(0, .8)), na('przepona', (80, -138, 1166), 1.)], od=(K, .8, 4), r=(1.15, .85), poziom=1, seg='C3–C5', s_='32–36', wlokna='rcw', miesnie=['przepona'], widok=[25, 3], omin=False, **SPL)
 O.prawa(q, [*[odbicie(np.array(p, float)) for p in szL[:4]], (-33, -101.5, 1356), (-32.5, -109, 1344), (-34, -116, 1329), *wzdluz('t-osierdziowo-przeponowa', .06, .93, 7, str_='P', bok=-2.4), na('przepona', (-41, -132, 1186), 1.)], od=(K, .8, 4), omin=False)
-O.odnoga(q, [(31, -89, 1408), (33, -92, 1399)], od=(K, .55, 5), do='nerw przeponowy', r=.6, omin=False)
+O.odnoga(q, [(31.5, -90.5, 1392), (33.2, -94, 1386)], od=(K, .55, 5), do='nerw przeponowy', r=.6, omin=False)
 q2 = O.nerw('gałęzie przeponowo-brzuszne', [na('przepona', (74, -152, 1172), 1.), na('przepona', (62, -166, 1174), 1.)], od=('nerw przeponowy', .985), r=(.65, .35), poziom=4, seg='C3–C5', s_='34', wlokna='rc', strona='L', omin=False)
 O.odnoga(q2, [na('przepona', (92, -134, 1158), 1.), na('przepona', (104, -124, 1140), 1.)], od=('nerw przeponowy', .985), r=(.6, .35), omin=False); O.odnoga(q2, [na('przepona', (76, -124, 1168), 1.), na('przepona', (64, -108, 1160), 1.)], od=('nerw przeponowy', .985), r=(.6, .35), omin=False)
 K, PN, NM, PW = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe', 'pień współczulny'

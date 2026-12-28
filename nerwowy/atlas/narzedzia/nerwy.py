@@ -151,13 +151,31 @@ def omin_kosci(P, r, zapas=.6, w_kosci=(), rundy=14, sztywne=None):
     return P
 
 
+@functools.lru_cache(None)
+def skora_(): return Sasiedztwo(('skora',), 2.)
+_KIER = np.array([[np.cos(a)*np.cos(b), np.sin(a)*np.cos(b), np.sin(b)] for b in (-.7, 0, .7) for a in np.arange(0, 6.28, 1.047)]+[[0, 0, 1], [0, 0, -1]], float)
+def poza_skora(P, d=None):
+    """które punkty są naprawdę na zewnątrz ciała: większość promieni z nich nie trafia w skórę (jamy nosa, ust i oczodół mają w siatce skóry własne ściany, więc sama odległość nie wystarcza)"""
+    d = skora_()(P)[0] if d is None else d; W = np.zeros(len(P), bool); j = np.nonzero(d > .3)[0]
+    if len(j): i = bryla('skora').m.ray.intersects_any(np.repeat(P[j], len(_KIER), 0), np.tile(_KIER, (len(j), 1))).reshape(len(j), -1); W[j] = i.mean(1) < .72
+    return W
+def pod_skore(P, r, zapas=.8, rundy=5):
+    """wsuwa pod skórę to, co z niej wystaje"""
+    r = np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(r))), np.atleast_1d(r))
+    for _ in range(rundy):
+        d, n, _n = skora_()(P); m = poza_skora(P, d) | ((d > -(r+.2)) & (d <= .3)); br = np.where(m, np.clip(d+r+zapas, 0, 12), 0)
+        if br.max() < .15: break
+        P = P-n*(br*.9)[:, None]; Q = gladz(P, 1.4); P = np.where((br > 0)[:, None], P*.65+Q*.35, Q)
+    return P
+
+
 class Struktura(dict): pass
 
 
 class Okolica:
     def __init__(s, plik, nazwa, widok=None, scena=None, tlo=None):
         """plik – nazwa pliku bez .py (= identyfikator okolicy z dane/sceny_*.json bez „o-”, z podkreśleniami) · widok – kamera okolicy: dict(cel=(x, y, z), szer=mm, wys=mm, az=stopnie (0 przód, 90 lewa strona ciała), el=stopnie (+ z góry)) · tlo – tło po wejściu, tylko to, co inne niż zwykle, np. dict(kosc='duch', miesien='brak'); wartości: 'pelny', 'duch', 'brak'"""
-        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
+        s.plik, s.nazwa, s.S, s.uw = plik, nazwa, [], []; s._obce = None; s.pola = {}; s.widok = {**widok, **({'tlo': tlo} if tlo else {})} if widok else None; s.scena = scena or 'o-'+plik.replace('_', '-')
     # rodzice: najpierw w tej okolicy, potem w gotowych plikach pozostałych
     def _znajdz(s, id, cz=None):
         L = [q for q in s.S if q['id'] == id and (cz is None or q.get('cz') == cz)]
@@ -249,13 +267,21 @@ class Okolica:
         if omin:
             sz = np.zeros(len(K), bool); d = dlugosci(K); sz[0] = sz[-1] = True
             K = omin_kosci(K, r, w_kosci=w_kosci, sztywne=sz)
+        if q['rodzaj'] != 'zwoj': K = pod_skore(K, r)
         c = dict(os=[[round(float(v), 2) for v in w] for w in K], r=[round(float(v), 3) for v in (r if len(r) > 1 else np.repeat(r, 2))]); 
         for z, pole in [(z, 'od') for z in Z0]+[(z, 'do') for z in Z1]: c.setdefault(pole, []).append({k: z[k] for k in ('id', 'cz', 'k', 'u') if z[k] is not None})
         if w_kosci: c['kosc'] = [list(w) for w in w_kosci]
         q['krzywe'].append(c)
+    def pole(s, nazwa, kreski, obok=(), s_=None, opis=None):
+        """obszar unerwienia skóry, malowany po wyborze nerwu (nerw wskazuje go przez skora=[nazwa]). kreski: [(początek, koniec, promień mm), …] – „pociągnięcia pędzla” blisko skóry, lewa strona;
+        obok: nazwy sąsiednich pól – granica biegnie w połowie między nimi, więc pola nie zachodzą na siebie"""
+        s.pola[nazwa] = dict(k=[[round(float(v), 1) for v in (*a, *b, r)] for a, b, r in kreski], obok=list(obok), **({'s': s_} if s_ else {}), **({'opis': opis} if opis else {}))
+    def miejsce(s, pl, p, prom=6., poziom=3, strona='L+P', od=None, la=None, id=None, s_=None, **kw):
+        """miejsce bez własnej bryły (otwór, kanał, trójkąt, przestrzeń): podpis z kropką w punkcie p, prom – wielkość kółka w mm"""
+        wr = rejestry().get(id or slug(pl)); la0, tom, st0 = lacina().get(pl, (None, 'obw', None)); q = Struktura(id=id or slug(pl), pl=pl, la=la or la0 or (wr or {}).get('la'), rodzaj='miejsce', poziom=poziom, strona=strona, p=[round(float(v), 1) for v in p], prom=prom, od=[dict(id=slug(od))] if od else [], krzywe=[], **({'s': s_ or str(st0)} if s_ or st0 else {}), **{k: v for k, v in kw.items() if v is not None}); s.S.append(q); return q
     def zapisz(s, druk=True):
         GOTOWE.mkdir(parents=True, exist_ok=True); f = GOTOWE/f'{s.plik}.json'
-        f.write_text('{"okolica":%s,"nazwa":%s,"widok":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
+        f.write_text('{"okolica":%s,"nazwa":%s,"widok":%s,"pola":%s,"struktury":[\n%s\n]}\n' % (json.dumps(s.scena), json.dumps(s.nazwa, ensure_ascii=False), json.dumps(s.widok), json.dumps(s.pola, ensure_ascii=False), ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in s.S)))
         if druk:
             print(f"{s.plik}: {len(s.S)} struktur, {sum(len(q['krzywe']) for q in s.S)} krzywych → {f.relative_to(ATLAS)}")
             for u in s.uw: print('  UWAGA', u)

@@ -12,7 +12,7 @@ export const Odkrywanie = {
     const dr = Math.log(O.dorasta), ok = this.okolicaTeraz(); this.odjazd(ok); const zb = this.sk, lo = zb ? lm - Math.log(this.okM) : 0, po = O.wOkolicy;
     for (const e of E) if (e) { const n = e.nr; let g = this.tryb !== 'uklad' && e.S.tryb !== this.tryb ? 0 : prog[n] < -5 ? 1 : sm(prog[n], prog[n] + dr, lm);
       // okolica: jej własne struktury od razu, drobniejsze przy dalszym zbliżaniu; z reszty ciała zostają tylko główne pnie, przygaszone
-      if (zb) { const p0 = po[e.poziom] || 0; g = zb.has(e.S.klucz) ? (p0 <= 0 ? 1 : sm(Math.log(p0), Math.log(p0) + dr, lo)) : e.poziom === 1 ? 1 : 0; } if (this.wyb) { const r = this.rola[n]; if (r) g = 1; else if (e.poziom > 2 && !this.wyb.szeroko) g = Math.min(g, prog[n] < lm - .7 ? 1 : 0); } if (this.tylkoPnie && e.poziom > this.tylkoPnie) g = 0; this.wzC[n] = g; if (odRazu && this.wejF == null) { this.wz[n] = g; this.sN.ust(n, 0, g); } }
+      if (zb) { const p0 = po[e.poziom] || 0; g = zb.has(e.S.klucz) ? (p0 <= 0 ? 1 : sm(Math.log(p0), Math.log(p0) + dr, lo)) : e.poziom === 1 ? 1 : 0; } if (this.wyb) { const r = this.rola[n]; if (r) g = 1; else { const rs = this.W.poWyborze.reszta; g = rs === 'brak' ? 0 : rs === 'glowne' ? (e.poziom === 1 ? g : 0) : g; } } if (this.tylkoPnie && e.poziom > this.tylkoPnie) g = 0; this.wzC[n] = g; if (odRazu && this.wejF == null) { this.wz[n] = g; this.sN.ust(n, 0, g); } }
     this.lodWys = this.lodWys ? K.m > 1.9 : K.m > 2.2; this.tloCele(odRazu); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna();
   },
   okolicaTeraz() { return this.okol && this.D.spis && this.D.spis.okolice[this.okol]; },
@@ -31,7 +31,7 @@ export const Odkrywanie = {
   tloCele(odRazu) {
     const w = this.warstwy, y = this.wyb, mi = y && y.miesnie, zmLod = this.lodOst !== this.lodWys; this.lodOst = this.lodWys;
     for (const B of this.bl.values()) {
-      let s = w[B.war] || 'brak', wy = 0, pr = 0; if (y) { const swoj = mi && mi.has(B.k), sam = y.bryly && y.bryly.has(B.k); if (swoj || sam) { s = 'pelny'; wy = swoj ? 1 : .8; } else if (B.war === 'miesien' && s === 'pelny' && mi && mi.size) s = 'duch'; if (!swoj && !sam && B.war === 'mozg' && y.bryly && y.bryly.size) { s = s === 'brak' ? s : 'duch'; pr = 1; } }
+      let s = w[B.war] || 'brak', wy = 0, pr = 0; if (y) { const swoj = mi && mi.has(B.k), sam = y.bryly && y.bryly.has(B.k); if (swoj || sam) { s = swoj && B.war === 'miesien' && this.W.poWyborze.miesnie === 'duch' ? 'duch' : 'pelny'; wy = swoj ? 1 : .8; } else if (B.war === 'miesien' && s === 'pelny' && mi && mi.size) s = 'duch'; if (!swoj && !sam && B.war === 'mozg' && y.bryly && y.bryly.size) { s = s === 'brak' ? s : 'duch'; pr = 1; } }
       if (this.tryb !== 'uklad' && !(this.trybTlo && this.trybTlo(B))) s = B.war === 'skora' ? 'duch' : 'brak';
       B.kpC = s === 'pelny' ? 1 : 0; B.kdC = s === 'duch' ? 1 : 0; B.wC = wy; B.pC = pr; if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = wy; B.p = pr; B.zmLod = true; }
     }

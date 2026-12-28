@@ -24,7 +24,7 @@ for i in range(1, 12):
         if i == 2: O.nerw('nerw międzyżebrowo-ramienny', [przesun(A[m], bok=9, dol=2, tyl=2), (117, -88, 1282), (133, -80, 1262), (146, -72, 1232), (156, -66, 1196), (162, -62, 1160)], od=(NM, u, 2), r=(.8, .4), seg='Th2', poziom=3, wlokna='c', s_='95', widok=[10, 0])
         else:
             q1 = O.nerw(g, [przesun(A[m], bok=8, dol=3), sr(przesun(A[m], bok=8, dol=3), s0), s0, na('skora', przesun(s0, przod=26, dol=9), -2.8), na('skora', przesun(s0, przod=52, dol=16), -2.8)], od=(NM, u, i), r=(.65, .35), cz=i, ozn=RZ[i-1], seg=f'Th{i}', poziom=3, wlokna='c', s_='92–93', nazwa=f"gałąź skórna boczna n. międzyżebrowego {RZ[i-1]}")
-            O.odnoga(q1, [na('skora', przesun(s0, tyl=24, dol=7), -2.8), na('skora', przesun(s0, tyl=48, dol=12), -2.8)], od=.42, r=(.5, .3))
+            O.odnoga(q1, [na('skora', przesun(s0, tyl=24, dol=7, przysr=9), -2.8), na('skora', przesun(s0, tyl=48, dol=12, przysr=26), -2.8)], od=.42, r=(.5, .3))
     k = np.array(O.krzywa_(NM, i)[0][-1]); s1 = na('skora', przesun(k, przod=22), -2.5) if i < 7 else na('skora', przesun(k, przod=14), -2.5)
     O.nerw('gałęzie skórne przednie nerwów międzyżebrowych', [sr(k, s1), s1, na('skora', przesun(s1, bok=20, dol=3), -2.5), na('skora', przesun(s1, bok=40, dol=4), -2.5)], od=(NM, 1., i), r=(.5, .3), cz=i, ozn=RZ[i-1], seg=f'Th{i}', poziom=3, wlokna='c', s_='94', nazwa=f"gałąź skórna przednia n. międzyżebrowego {RZ[i-1]}")
 # ——— n. podżebrowy (s. 90, 94): pod XII żebrem, za nerką, przed m. czworobocznym lędźwi ———

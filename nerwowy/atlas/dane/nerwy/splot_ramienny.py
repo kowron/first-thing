@@ -9,7 +9,7 @@ KORZ = {'C5': ([(23, -81, 1406.5), (30, -85, 1393.5), (36.5, -87, 1381), W_G], 1
 K = 'gałąź brzuszna nerwu rdzeniowego'
 SPL = dict(splot='splot-ramienny')
 # ——— części i pęczki (s. 36, 38): za obojczykiem, potem wokół t. pachowej – boczny z boku, przyśrodkowy przyśrodkowo, tylny z tyłu ———
-PB, PT, PP = (85, -98.5, 1342.5), (85, -91.5, 1338.5), (80, -93.5, 1334.5)
+PB, PT, PP = tuple(na('obojczyk', (85, -95, 1333), 3.4)), (85, -91.2, 1336.4), (80, -93.5, 1332.8)
 CP, CT = 'część przednia pni splotu ramiennego', 'część tylna pni splotu ramiennego'
 for p, (P, r) in KORZ.items():
     O.nerw('gałąź brzuszna nerwu rdzeniowego', P, od=('pień nerwu rdzeniowego', 1., NR[p]), r=(r, r*1.02), cz=NR[p], ozn=p, skr=p, seg=p, wlokna='rcw', poziom=2 if p != 'Th1' else 2, nazwa=f'gałąź brzuszna {p} – korzeń splotu ramiennego', s_='36, 38', splot='splot-ramienny')
@@ -36,10 +36,12 @@ q = O.nerw('nerw piersiowy przyśrodkowy', [(108, -98.5, 1310), (111, -108, 1299
 O.nerw('nerw podłopatkowy górny', [(111, -82, 1318), na('podlopatkowy', (113, -74, 1303), .8), na('podlopatkowy', (109, -66, 1288), .3)], od=('pęczek tylny splotu ramiennego', .42), r=(.8, .45), poziom=4, seg='C5–C6', s_='44', wlokna='r', miesnie=['podlopatkowy'], **SPL)
 O.nerw('nerw podłopatkowy dolny', [(131, -80, 1300), na('podlopatkowy', (130, -73, 1284), .9), (134, -66, 1268), na('obly-wiekszy', (138, -56, 1252), .3)], od=('pęczek tylny splotu ramiennego', .82), r=(.85, .45), poziom=4, seg='C5–C6', s_='44', wlokna='r', miesnie=['podlopatkowy', 'obly-wiekszy'], **SPL)
 O.nerw('nerw piersiowo-grzbietowy', [(127, -81.5, 1303), (131, -75.5, 1284), *wzdluz('t-piersiowo-grzbietowa', .08, .98, 5, przysr=2.6, przod=.5)], od=('pęczek tylny splotu ramiennego', .72), r=(1.15, .5), poziom=3, seg='C6–C8', s_='44–45', wlokna='r', miesnie=['najszerszy-grzbietu'], **SPL)
-q = O.nerw('nerw pachowy', [(137, -82, 1296), (147, -74, 1292.5), (157, -66.5, 1292.5), (168, -60.5, 1292), (179, -59, 1293.5), (190, -64, 1297.5), (197.5, -75, 1301.5), (196.5, -88, 1303), (188, -98, 1303)], od=('pęczek tylny splotu ramiennego', 1.), r=(1.85, .8), poziom=2, seg='C5–C6', s_='45–46', wlokna='rc', miesnie=['naramienny-obojczykowa', 'naramienny-barkowa', 'naramienny-grzebieniowa', 'obly-mniejszy'], widok=[150, 5], **SPL)
+q = O.nerw('nerw pachowy', [(137, -82, 1296), (147, -74, 1292.5), (157, -66.5, 1292.5), (168, -60.5, 1292), (179, -59, 1293.5), (190, -64, 1297.5), (197.5, -75, 1301.5), (196.5, -88, 1303), (188, -98, 1303)], od=('pęczek tylny splotu ramiennego', 1.), r=(1.85, .8), poziom=2, seg='C5–C6', s_='45–46', wlokna='rc', miesnie=['naramienny-obojczykowa', 'naramienny-barkowa', 'naramienny-grzebieniowa', 'obly-mniejszy'], widok=[150, 5], skora=['ramie-boczne'], **SPL)
 O.odnoga(q, [(166, -56, 1296), (160, -52, 1300), na('obly-mniejszy', (152, -48, 1301), 0)], od=.38, r=(.7, .4)); O.odnoga(q, [(192, -56, 1289), (199, -54, 1275), (204, -57, 1260)], od=.58, r=(.8, .4))
-O.nerw('nerw skórny boczny ramienia', [(183, -49, 1284), (189, -36, 1270), na('skora', (201, -30, 1252), -2.5), na('skora', (214, -38, 1222), -2.5), na('skora', (218, -50, 1190), -2.5)], od=('nerw pachowy', .45), r=(.95, .45), poziom=3, seg='C5–C6', s_='46', wlokna='c', **SPL)
+O.nerw('nerw skórny boczny ramienia', [(183, -49, 1284), (189, -36, 1270), na('skora', (201, -30, 1252), -2.5), na('skora', (214, -38, 1222), -2.5), na('skora', (218, -50, 1190), -2.5)], od=('nerw pachowy', .45), r=(.95, .45), poziom=3, seg='C5–C6', s_='46', wlokna='c', skora=['ramie-boczne'], **SPL)
 # ——— n. pośrodkowy (s. 51–61) ———
 O.nerw('korzeń boczny nerwu pośrodkowego', [(138.5, -94.3, 1301), (143, -92.6, 1284)], od=('pęczek boczny splotu ramiennego', 1.), r=1.6, poziom=3, seg='C6–C7', s_='51', wlokna='rc', **SPL)
 O.nerw('korzeń przyśrodkowy nerwu pośrodkowego', [(133.5, -94, 1297), (143, -92.6, 1284)], od=('pęczek przyśrodkowy splotu ramiennego', .9), r=1.6, poziom=3, seg='C8–Th1', s_='51', wlokna='rc', **SPL)
+# ——— pole skóry (s. 46, 85–88) ———
+O.pole('ramie-boczne', [((222, -70, 1290), (226, -72, 1185), 36)], obok=['ramie-tylne', 'ramie-przysrodkowe', 'przedramie-boczne'], s_='46')
 if __name__ == '__main__': O.zapisz()

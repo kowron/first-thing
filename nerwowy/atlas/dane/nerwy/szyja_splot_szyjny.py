@@ -15,7 +15,7 @@ PS = 'pętle splotu szyjnego'
 for nr, (a, b, p, r) in enumerate((('C1', 'C2', (35.5, -78.5, 1457.5), 1.05), ('C2', 'C3', (37.5, -78.5, 1444.5), 1.15), ('C3', 'C4', (38, -81, 1430), 1.2)), 1):
     O.nerw(PS, [p], od=(K, 1., NR[a]), do=(K, 1., NR[b]), r=r, cz=nr, ozn=f'{a}–{b}', skr=f'pętla {a}–{b}', nazwa=f'pętla splotu szyjnego {a}–{b}', poziom=2, seg=f'{a}–{b}', s_='23–26', wlokna='rcw', styk='proste', styk_do='proste', omin=False, **SPL)
 O.nerw('gałąź łącząca splotu szyjnego ze splotem ramiennym', [(34.5, -83.5, 1411), (36, -86, 1396)], od=(K, 1., 4), do=(K, .75, 5), r=.8, poziom=3, seg='C4–C5', s_='26, 36', wlokna='rcw', styk='proste', skr='C4–C5', la='~ramus communicans ad plexum brachialem', omin=False, **SPL)
-M('nerw potyliczny mniejszy', ['Left lesser occipital nerve'], start=(31, -67, 1451), od=(PS, None, 2), r=(.95, .4), poziom=3, wlokna='c', seg='C2–C3', s_='28', widok=[120, 5], **SPL)
+M('nerw potyliczny mniejszy', ['Left lesser occipital nerve'], start=(31, -67, 1451), od=(PS, None, 2), r=(.95, .4), poziom=3, wlokna='c', seg='C2–C3', s_='28', widok=[120, 5], **SPL, omin=True)
 M('nerw uszny wielki', ['Trunk of left great auricular nerve'], start=(33, -75, 1428), koniec=(47, -103, 1459), od=(PS, None, 3), r=(1.2, .55), poziom=2, wlokna='c', seg='C3', s_='28', widok=[85, 5], **SPL)
 M('nerw poprzeczny szyi', ['Left transverse cervical nerve'], start=(34, -75, 1427), od=(PS, None, 3), r=(.95, .4), poziom=3, wlokna='c', seg='C3', s_='28–29', widok=[60, 5], **SPL)
 M('nerwy nadobojczykowe', ['Left supraclavicular nerve'], start=(32, -80, 1422), od=(K, 1., 4), r=(1.15, .45), poziom=2, wlokna='c', seg='C3–C4', s_='29', widok=[50, 10], **SPL)

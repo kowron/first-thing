@@ -173,6 +173,9 @@ export class Atlas {
     for (const [g, m] of Object.entries(gr)) { const b = liniowy(T[g].barwa), c = liniowy(T[g].cien), k = b.map((v, i) => v * .8 + c[i] * .2); this.P.pelnyPusty.uzyj().daj({ ...wsp, uStan: this.sB.tex }); this.prze.zamknij(this.K, () => { this.P.pelnyPusty.uzyj(); this.bryly(this.P.pelnyPusty, [...m]); }, { uBarwa: k, uBarwa2: c, uKresk: this.W.przekroj.kreski, uMm: this.W.przekroj.kreskiMm }); }
   }
 
+  /** tryb: 'uklad' (układ nerwowy) albo 'zmysly'; ciało zostaje to samo, zmienia się to, co jest pokazane i nazwane */
+  ustTryb(t) { if (t === this.tryb) return; this.tryb = t; this.wybierz(null, { cicho: true }); this.ustOkolice(null); this.przelicz(); this.na.tryb && this.na.tryb(t); this.zadanie(); }
+
   // ——— kamera z zewnątrz ———
   /** gotowe spojrzenia: przod, tyl, lewy, prawy, gora, dol */
   widok(n) { const [az, el] = { przod: [0, 0], tyl: [180, 0], lewy: [90, 0], prawy: [-90, 0], gora: [0, 82], dol: [0, -82] }[n]; return this.K.lec({ az, el }, this.bez ? 0 : 700); }

@@ -192,7 +192,10 @@ def nerwy():
         for o in O: gdzie.setdefault(o.si, set()).add(g)
     bry = json.loads((PACZKI/'bryly.json').read_text()) if (PACZKI/'bryly.json').exists() else {}; pacz.update(bry.get('paczki', {}))
     st = []
-    for i, q in enumerate(S): d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl']); d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
+    for i, q in enumerate(S):
+        d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skrot(q.get('nazwa') or q['pl'])
+        if q.get('p'): d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'))
+        d['od'] = [z['id']+(f"#{z['cz']}" if z.get('cz') is not None else '') for z in q.get('od', [])]; g = sorted(gdzie.get(i, ())); d['pak'] = g[-1] if g else None; st.append(d)
     czyt = lambda n: json.loads((DANE/n).read_text()) if (DANE/n).exists() else {}
     RJ, SC = rejestr(), sceny(); mam = {}
     for i, q in enumerate(S): mam.setdefault(q['id'], []).append(i)
@@ -211,14 +214,16 @@ def nerwy():
         return W
     gr = [dict(id=q['id'], pl=q['pl'], la=q.get('la'), skr=skrot(q['pl']), poziom=q['poziom'], okolica=q.get('okolica'), s=q.get('strona'), cz=sorted(c)) for q in RJ.values() if q['id'] not in {s_['id'] for s_ in S} and q.get('gdzie') != 'schemat' and (q.get('grupa') or '+'+q['id'] in mam or q['id'] in mam or q['rodzaj'].startswith(('część', 'odcinek'))) and (c := czesci(q['id']))]
     # okolice: kamera z pliku okolicy albo z okolice.json, lista struktur i kolejność podpisów z dane/sceny_*.json
-    ok = czyt('okolice.json')
+    ok = czyt('okolice.json'); skora = {}
     for f in sorted(GOTOWE.glob('*.json')):
         d = json.loads(f.read_text())
         if d.get('widok') and d['okolica'] not in ok: ok[d['okolica']] = d['widok']
+        skora.update(d.get('pola') or {})
     for k, sc in SC.items():
         if k not in ok: continue
         idx = sorted({i for s_ in sc.get('struktury', []) for i in mam.get(s_, [])} | {i for i, q in enumerate(S) if q['okolica'] == k}); ok[k] = {'n': sc['tytul'], **ok[k], 'st': idx, 'pod': [s_ for s_ in sc.get('podpisy', []) if s_ in mam or any(g_['id'] == s_ for g_ in gr)]}
-    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, gr=gr, paczki=pacz, okolice=ok, skora=czyt('skora.json').get('pola', {}), zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
+    ok = {**{k: ok[k] for k in SC if k in ok}, **ok}; import cialo as Z; uz = {m for q in S for m in q.get('miesnie') or []}; nb = {i: o['n'] for (i, s_), (p_, o) in Z.spis().items() if i in uz}
+    wej = [n for n, p in pacz.items() if p.get('wejscie')]; w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, skora={k: {'k': v['k'], 'obok': v['obok']} for k, v in skora.items()}, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
 
 

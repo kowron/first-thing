@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Kontrola okolicy: co trzeba poprawić, zanim się ją odda (kilka sekund).
+
+  python3 narzedzia/kontrola.py splot_ramienny          # jedna okolica
+  python3 narzedzia/kontrola.py                         # wszystkie
+  python3 narzedzia/kontrola.py udo --miesnie           # dodatkowo: przez które mięśnie i narządy biegnie każdy nerw (dłużej)
+Sprawdza: nerw nie wchodzi w kość (poza odcinkami w_kosci) · nie wychodzi poza skórę · gałąź zaczyna się na rodzicu, a cel jest tam, gdzie się kończy · bez załamań · grubość maleje ku obwodowi i nie przekracza rodzica ·
+identyfikator i nazwa zgodne z rejestrem i lacina.json · strona Bochenka jest · nazwy mięśni i pól skóry istnieją · lista z rejestru: czego w tej okolicy jeszcze brakuje.
+BŁĄD trzeba poprawić, UWAGĘ – obejrzeć i poprawić albo wyjaśnić w polu uw=. Kończy się kodem 1, gdy są błędy."""
+import argparse, json, re, sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cialo as C
+from cialo import ATLAS, bryla, dlugosci, na_osi, spis
+from nerwy import DANE, GOTOWE, Sasiedztwo, kosci, lacina, najblizszy, odbicie, poza_skora, rejestry
+
+
+def okolice(): return {f.stem: json.loads(f.read_text()) for f in sorted(GOTOWE.glob('*.json'))}
+def klucz(q): return q['id']+(f"#{q['cz']}" if q.get('cz') is not None else '')
+
+
+def zakresy(m, u):
+    """ciągłe odcinki True jako przedziały ułamków długości"""
+    W, s = [], None
+    for i, x in enumerate(m):
+        if x and s is None: s = i
+        if s is not None and (not x or i == len(m)-1): W.append((u[s], u[i if x else i-1])); s = None
+    return W
+
+
+def sprawdz(plik, wszystko, miesnie=False):
+    D = wszystko[plik]; B, U, I = [], [], []; R = rejestry(); po = {}; nazwy_bryl = {i for (i, s) in spis(True)}; pola = {n for d in wszystko.values() for n in d.get('pola') or {}}
+    for o, d in wszystko.items():
+        for q in d['struktury']: po.setdefault(klucz(q), []).append((o, q))
+    skora = Sasiedztwo(('skora',), 2.); wid = set()
+    for q in D['struktury']:
+        k = klucz(q); L = po[k]
+        if len(L) > 1 and k not in wid: B.append(f'{k}: ta sama struktura jest też w: '+', '.join(o for o, _ in L if o != plik or sum(x == plik for x, _ in L) > 1))
+        wid.add(k); w = R.get(q['id'])
+        if R and w is None and not q.get('uw'): U.append(f"{k}: nie ma takiego identyfikatora w rejestrze (dane/rejestr_*.json) – literówka w nazwie albo struktura spoza rejestru (wtedy dopisz uw=)")
+        if not q.get('la'): U.append(f'{k}: brak nazwy łacińskiej')
+        if not q.get('s'): U.append(f'{k}: brak strony Bochenka (s_=)')
+        for m in q.get('miesnie') or []:
+            if m not in nazwy_bryl: B.append(f'{k}: nie ma mięśnia „{m}” wśród brył (python3 narzedzia/punkt.py szukaj …)')
+        for m in q.get('skora') or []:
+            if m not in pola: U.append(f'{k}: pole skóry „{m}” nie jest opisane (O.pole)')
+        if q.get('p') is not None and not q['krzywe']: continue
+        for n, c in enumerate(q['krzywe']):
+            kk = k+(f' (odnoga {n})' if n else ''); P = np.array(c['os'], float); d = dlugosci(P); u = d/max(d[-1], 1e-6); r = np.interp(u, np.linspace(0, 1, len(c['r'])), c['r']); strona = c.get('strona', q['strona'])
+            wolno = np.ones(len(P), bool)
+            for a, b in c.get('kosc', []): wolno &= ~((u >= a-.01) & (u <= b+.01))
+            dk, _, nk = kosci()(P); zle = wolno & (dk < -.8)
+            for a, b in zakresy(zle, u):
+                m = (u >= a) & (u <= b); g = float(-dk[m].min()); wpis = f"{kk}: oś wchodzi w kość {nk[m][int(np.argmin(dk[m]))].split('|')[0]} na {(b-a)*d[-1]:.0f} mm, do {g:.1f} mm głęboko, u={a:.2f}–{b:.2f}, przy {tuple(P[m][int(np.argmin(dk[m]))].round(0).astype(int).tolist())}"; (B if g > 1.8 or (b-a)*d[-1] > 8 else U).append(wpis)
+            ds = skora(P)[0]; zle = poza_skora(P, ds)
+            for a, b in zakresy(zle, u): m = (u >= a) & (u <= b); B.append(f"{kk}: wychodzi poza skórę do {ds[m].max():.1f} mm, u={a:.2f}–{b:.2f}, przy {tuple(P[m][int(np.argmax(ds[m]))].round(0).astype(int).tolist())}")
+            for co, konc in (('od', 0), ('do', -1)):
+                for z in c.get(co, []):
+                    kz = z['id']+(f"#{z['cz']}" if z.get('cz') is not None else ''); X = po.get(kz)
+                    if not X: B.append(f'{kk}: {"rodzica" if co == "od" else "celu"} {kz} nie ma w żadnej okolicy'); continue
+                    if z.get('k', 0) >= len(X[0][1]['krzywe']): B.append(f'{kk}: {kz} nie ma już krzywej {z["k"]} – zbuduj okolicę jeszcze raz'); continue
+                    cz_ = X[0][1]['krzywe'][z.get('k', 0)]; Q = np.array(cz_['os'], float); sQ = cz_.get('strona', X[0][1]['strona']); Q = odbicie(Q) if strona == 'P' and sQ == 'L+P' else Q; uu, _, od = najblizszy(Q, P[konc]); rQ = float(np.interp(uu, np.linspace(0, 1, len(cz_['r'])), cz_['r']))
+                    if od > max(1.2, rQ*1.3): B.append(f"{kk}: {'początek' if co == 'od' else 'koniec'} jest {od:.1f} mm od osi {kz} – rodzic się zmienił? zbuduj okolicę jeszcze raz")
+                    if co == 'od' and len(c['od']) == 1 and r[min(4, len(r)-1)] > rQ*1.12+.05 and q['rodzaj'] != 'zwoj': U.append(f'{kk}: na początku grubszy (r={r[0]:.2f}) niż rodzic {kz} w tym miejscu (r={rQ:.2f})')
+            if not c.get('od') and q['rodzaj'] not in ('korzen', 'zwoj') and n == 0 and not re.match(r'nerw-(wechow|wzrok|okoruch|bloczk|trojdz|odwodz|twarz|przedsion|jezykowo|bledn|dodatk|podjez)|nerwy-wechowe|pien-wspol|splot|nerwy-podbrzuszne', q['id']): U.append(f'{kk}: nie ma rodzica (od=)')
+            kr = max(1, int(3/max(d[-1]/(len(P)-1), .1))); T = P[kr:]-P[:-kr]; T /= np.maximum(np.linalg.norm(T, axis=1), 1e-9)[:, None]; kat = np.degrees(np.arccos(np.clip(np.einsum('ij,ij->i', T[kr:], T[:-kr]), -1, 1))) if len(T) > kr else np.zeros(1)
+            if len(T) > kr: s_ = d[kr:kr+len(kat)]; kat = np.where((s_ < 6) & bool(c.get('od')) | (s_ > d[-1]-6) & bool(c.get('do')), np.maximum(0, kat-48), kat)          # tuż przy odejściu od rodzica skręt jest naturalny
+            if kat.max() > 62 and q['rodzaj'] != 'zwoj': j = int(kat.argmax()); U.append(f'{kk}: ostre załamanie {kat.max():.0f}° przy u={u[min(j+kr, len(u)-1)]:.2f}, {tuple(P[min(j+kr, len(P)-1)].round(0).astype(int).tolist())}')
+            if q['rodzaj'] != 'zwoj' and r[-1] > r[0]*1.15: U.append(f'{kk}: grubieje ku końcowi ({r[0]:.2f} → {r[-1]:.2f})')
+            if r.max() > 5.5 or r.min() < .22: U.append(f'{kk}: nietypowa grubość r={r.min():.2f}–{r.max():.2f} mm')
+            if miesnie: I += w_miesniach(kk, P, u, d[-1])
+    mam = {q['id'] for d in wszystko.values() for q in d['struktury']}; br = [w for w in R.values() if w.get('okolica') == D['okolica'] and w['id'] not in mam and w.get('gdzie') != 'schemat' and not w.get('grupa')]
+    return B, U, I, br
+
+
+def w_miesniach(kk, P, u, dl):
+    W = []
+    for (i, s), (p, o) in spis().items():
+        if s == 'P' or o['g'] not in ('miesien', 'narzad', 'mozg'): continue
+        v = C._jedna(i, s)[0]; m = np.all((P > v.min(0)-1) & (P < v.max(0)+1), axis=1)
+        if m.sum() < 3: continue
+        w = np.zeros(len(P), bool); w[m] = bryla(i).wewnatrz(P[m])
+        if w.sum()*dl/len(P) > 4: W.append((w.mean()*dl, o['n'], [f'{a:.2f}–{b:.2f}' for a, b in zakresy(w, u)]))
+    return [f"{kk}: w bryle „{n}” {x:.0f} mm (u={', '.join(z)})" for x, n, z in sorted(W, reverse=True)]
+
+
+if __name__ == '__main__':
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('okolice', nargs='*'); A.add_argument('--miesnie', action='store_true'); A.add_argument('--krotko', action='store_true', help='tylko liczby'); a = A.parse_args(); W = okolice(); lb = 0
+    for o in a.okolice or W:
+        if o not in W: print(f'nie ma okolicy {o}; są: '+', '.join(W)); sys.exit(2)
+        B, U, I, br = sprawdz(o, W, a.miesnie); lb += len(B); print(f"—— {o}: {len(W[o]['struktury'])} struktur · błędy {len(B)} · uwagi {len(U)} · z rejestru brakuje {len(br)}")
+        if a.krotko: continue
+        for x in B: print('  BŁĄD  ', x)
+        for x in U: print('  UWAGA ', x)
+        for x in I: print('  przez ', x)
+        if br: print('  brakuje z rejestru: '+', '.join(f"{w['pl']} (p{w['poziom']}{', miejsce' if w.get('model') == 'nie dotyczy' else ''})" for w in sorted(br, key=lambda w: w['poziom'])))
+    sys.exit(1 if lb else 0)

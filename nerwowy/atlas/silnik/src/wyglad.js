@@ -14,7 +14,7 @@ export const WYGLAD = {
         wedlug: 'jednolita',                                                                                     // 'jednolita' | 'wlokna' (rodzaj włókien) | 'okolica'
         wlokna: { ruchowe: '#D9634A', czuciowe: '#4D8FC4', mieszane: '#E6A122', wspolczulne: '#3E9C87', przywspolczulne: '#8A63C9', smakowe: '#C77DB0' },
         autonomiczne: '#C98B5E',                                                                                 // pień współczulny i sploty, gdy wedlug: 'jednolita'
-        zwoje: '#D88E1C',
+        zwoje: '#A183DC',                                                                                       // zwoje (skupiska komórek) – ametyst, jak mózgowie i rdzeń
         polysk: .42, chropowatosc: .35, brzeg: .16,                                                             // połysk 0–1, 0 = ostry blik … 1 = matowo, jasny brzeg
         obrys: .55, obrysPx: 1.1,                                                                                // ciemniejszy kontur rury
         wlokienka: .22, wlokienkaGestosc: 9,                                                                     // drobne pęczki widoczne z bliska
@@ -27,27 +27,27 @@ export const WYGLAD = {
         kosc: { barwa: '#F3EDE6', cien: '#B7A5CB', polysk: .10, chropowatosc: .7 }, chrzastka: { barwa: '#E3E6F2', cien: '#A9A4CC', polysk: .14, chropowatosc: .6 },
         miesien: { barwa: '#D79A94', cien: '#8E5672', polysk: .08, chropowatosc: .7, sciegno: '#EFE6DC' }, sciegno: { barwa: '#EFE6DC', cien: '#B3A2C0', polysk: .12, chropowatosc: .6, sciegno: '#F2EAE0' },
         narzad: { barwa: '#E2B7A9', cien: '#9C6C84', polysk: .14, chropowatosc: .55 }, naczynie: { barwa: '#C9596A', cien: '#7C2F52', polysk: .2, chropowatosc: .5 }, zyla: { barwa: '#7F93CC', cien: '#48508F', polysk: .2, chropowatosc: .5 },
-        mozg: { barwa: '#F0CFC4', cien: '#B37F9C', polysk: .16, chropowatosc: .5 }, rdzen: { barwa: '#F4DDB2', cien: '#C08B66', polysk: .16, chropowatosc: .5 }, oko: { barwa: '#F5F2F6', cien: '#A79CC4', polysk: .5, chropowatosc: .2 }, skora: { barwa: '#EBD3C6', cien: '#B08AA0', polysk: .05, chropowatosc: .9 },
+        mozg: { barwa: '#C9B6EE', cien: '#7450B4', polysk: .18, chropowatosc: .45 }, rdzen: { barwa: '#C9B6EE', cien: '#7450B4', polysk: .18, chropowatosc: .45 }, oko: { barwa: '#F5F2F6', cien: '#A79CC4', polysk: .5, chropowatosc: .2 }, skora: { barwa: '#EBD3C6', cien: '#B08AA0', polysk: .05, chropowatosc: .9 },
       },
       cienWZaglebieniach: .9, krzywizna: .22, brzeg: .10,
       duch: { barwa: '#C9BCDF', brzeg: '#8D78B8', krycieSrodka: .07, krycieBrzegu: .55, ostrosc: 2.1, barwaBryly: .35, swiatlo: .25 },
       duchSkory: { barwa: '#D9CDEA', brzeg: '#A794CC', krycieSrodka: .03, krycieBrzegu: .42, ostrosc: 2.6, barwaBryly: .1, swiatlo: 0 },
       wyroznionaBryla: { barwa: '#D9694F', moc: .75 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .65 },
-      obszarSkory: { barwa: '#F2B440', moc: .62, brzeg: .16 },
+      obszarSkory: { barwa: '#4F9ED6', moc: 1, brzeg: .14 },                                                      // skóra unerwiana przez wybrany nerw: szklana plama z jaśniejszym brzegiem
       napisy: { barwa: '#2A1A47', podpis: '#57467A', linia: '#7B68A3', liniaMoc: .75, kropka: '#6A4BA3', wybrany: '#4B3182', wybranyTlo: '#FFFFFF', halo: '#F6F3FA' },
     },
     noc: {
       tlo: { srodek: '#2C2045', brzeg: '#0E0A1A', promien: 1.0, cien: '#000000', cienMoc: .45 },
       swiatlo: { kier: [-.42, .62, .66], kier2: [.85, .1, .25], niebo: '#D9CFF2', ziemia: '#4A3C6E', jasnosc: .66 },
-      nerwy: { barwa: '#F4B63C', cien: '#C85E1E', wedlug: 'jednolita', wlokna: { ruchowe: '#F07B62', czuciowe: '#6CB2EA', mieszane: '#F4B63C', wspolczulne: '#5CC4AB', przywspolczulne: '#B08CF0', smakowe: '#E29BC8' }, autonomiczne: '#D9A06E', zwoje: '#EFA52C', polysk: .55, chropowatosc: .3, brzeg: .3, obrys: .5, obrysPx: 1, wlokienka: .22, wlokienkaGestosc: 9 },
+      nerwy: { barwa: '#F4B63C', cien: '#C85E1E', wedlug: 'jednolita', wlokna: { ruchowe: '#F07B62', czuciowe: '#6CB2EA', mieszane: '#F4B63C', wspolczulne: '#5CC4AB', przywspolczulne: '#B08CF0', smakowe: '#E29BC8' }, autonomiczne: '#D9A06E', zwoje: '#B79CF2', polysk: .55, chropowatosc: .3, brzeg: .3, obrys: .5, obrysPx: 1, wlokienka: .22, wlokienkaGestosc: 9 },
       wybrany: { barwa: '#FFC24A', poswiata: '#FFB52E', poswiataMoc: .6, poswiataPx: 11 }, przygaszone: { barwa: '#5D5080', moc: .82, krycie: .5 }, przezKosc: { krycie: .34, kreski: 0 }, impuls: { barwa: '#FFFFFF', moc: .9, dlugosc: 26 },
       bryly: {
         kosc: { barwa: '#D9D0D6', cien: '#4B3D6B', polysk: .12, chropowatosc: .65 }, chrzastka: { barwa: '#B9BCD8', cien: '#443F70', polysk: .16, chropowatosc: .55 }, miesien: { barwa: '#A8635F', cien: '#4A2440', polysk: .1, chropowatosc: .65, sciegno: '#CFC3BC' }, sciegno: { barwa: '#CFC3BC', cien: '#5B4A6E', polysk: .14, chropowatosc: .55, sciegno: '#D6CBC4' },
-        narzad: { barwa: '#B98577', cien: '#4F2E4C', polysk: .16, chropowatosc: .5 }, naczynie: { barwa: '#C9485A', cien: '#4F1636', polysk: .25, chropowatosc: .45 }, zyla: { barwa: '#6A80C8', cien: '#272C66', polysk: .25, chropowatosc: .45 }, mozg: { barwa: '#D9AFA8', cien: '#6E3F66', polysk: .2, chropowatosc: .45 }, rdzen: { barwa: '#E6C78F', cien: '#7C4E4A', polysk: .2, chropowatosc: .45 }, oko: { barwa: '#E6E3EE', cien: '#544A7A', polysk: .5, chropowatosc: .2 }, skora: { barwa: '#C9A898', cien: '#5E3F5E', polysk: .06, chropowatosc: .85 },
+        narzad: { barwa: '#B98577', cien: '#4F2E4C', polysk: .16, chropowatosc: .5 }, naczynie: { barwa: '#C9485A', cien: '#4F1636', polysk: .25, chropowatosc: .45 }, zyla: { barwa: '#6A80C8', cien: '#272C66', polysk: .25, chropowatosc: .45 }, mozg: { barwa: '#B69BEC', cien: '#4B2D86', polysk: .22, chropowatosc: .42 }, rdzen: { barwa: '#B69BEC', cien: '#4B2D86', polysk: .22, chropowatosc: .42 }, oko: { barwa: '#E6E3EE', cien: '#544A7A', polysk: .5, chropowatosc: .2 }, skora: { barwa: '#C9A898', cien: '#5E3F5E', polysk: .06, chropowatosc: .85 },
       },
       cienWZaglebieniach: .95, krzywizna: .25, brzeg: .22,
       duch: { barwa: '#6B5A96', brzeg: '#B7A3EA', krycieSrodka: .06, krycieBrzegu: .55, ostrosc: 2.2, barwaBryly: .25, swiatlo: .2 }, duchSkory: { barwa: '#5B4B86', brzeg: '#9C86D6', krycieSrodka: .03, krycieBrzegu: .45, ostrosc: 2.7, barwaBryly: .1, swiatlo: 0 },
-      wyroznionaBryla: { barwa: '#E77A5E', moc: .75 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .6 }, obszarSkory: { barwa: '#F6B94A', moc: .6, brzeg: .16 },
+      wyroznionaBryla: { barwa: '#E77A5E', moc: .75 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .6 }, obszarSkory: { barwa: '#6CC0F2', moc: 1, brzeg: .14 },
       napisy: { barwa: '#F3EDFB', podpis: '#C3B5E0', linia: '#A692D0', liniaMoc: .7, kropka: '#FFC861', wybrany: '#2A1A47', wybranyTlo: '#FFD27A', halo: '#171027' },
     },
   },
@@ -72,7 +72,9 @@ export const WYGLAD = {
 
   // tło na start: co widać i jak (pełny / duch / brak)
   warstwy: { kosc: 'pelny', czaszka: 'duch', kregoslup: 'duch', klatka: 'duch', miesien: 'brak', narzad: 'brak', naczynie: 'brak', mozg: 'pelny', oko: 'brak', skora: 'duch' },
-  poWyborze: { kosc: 'pelny', skora: 'duch', miesienie: 'wyroznione' },                                            // co się dzieje z tłem po wybraniu nerwu
+// co się dzieje po wybraniu nerwu: unerwiane mięśnie ('duch' – szklane, 'pelny' – pełne; powyżej podanej liczby nie pokazują się wcale, np. dla całego splotu), pozostałe nerwy ('glowne' – tylko główne pnie, blado; 'wszystkie'; 'brak'),
+  // kadr ('przebieg' – od splotu do końca, 'nerw' – sam wybrany odcinek)
+  poWyborze: { miesnie: 'duch', miesniNajwyzej: 26, reszta: 'glowne', kadr: 'przebieg' },
 
   // „okno”: to, co zasłania wybrany nerw, zamienia się wokół niego w szkło (wygląd szkła: duch)
   okno: { wlaczone: true, moc: 1, promienPx: { telefon: 22, tablet: 30, komputer: 30 } },

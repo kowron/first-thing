@@ -16,7 +16,7 @@ for p in POZIOMY:
         kon = f+[-1.5, .4*dy, .8]; P.append(kon-[4., 0, 0]+[0, dy*.7, 1.5]); P.append(kon)
         O.nerw(co, P, r=(g*.55, g*.62), poziom=4, cz=n, ozn=p, wlokna=wl, seg=p, s_='10, 13–14', nazwa=f'{co} nerwu {p}', omin=not kosc, w_kosci=[(0, 1)] if kosc else [], pewnosc='dobra' if not kosc else 'średnia', **({} if not kosc else dict(uw='kość krzyżowa modelu nie ma kanału krzyżowego; odcinek w kości prowadzony orientacyjnie')))
     w = na_osi(O.krzywa_('korzeń grzbietowy', n)[0], np.linspace(.0, 1, 40)); d = dlugosci(w); s0 = max(0, d[-1]-(6.5 if g > 1.4 else 5)); i = np.searchsorted(d, s0); G = np.vstack([na_osi(w, s0/d[-1]), w[i+1:]]); G = krzywa(G, 1) if len(G) > 2 else krzywa(np.linspace(w[-4], w[-1], 4), 1)
-    gz = max(1.5, g*1.3); O.nerw('zwój rdzeniowy', G, r=[g*.62, gz*.85, gz, gz*.95, g*.75], poziom=3, cz=n, ozn=p, wlokna='c', seg=p, s_='10', nazwa=f'zwój rdzeniowy {p}', rodzaj='zwoj', omin=False, od=('korzeń grzbietowy', None, n))
+    gz = max(1.5, g*1.3); O.nerw('zwój rdzeniowy', G, r=[g*.62, gz*.85, gz, gz*.95, g*.75], poziom=3, cz=n, ozn=p, wlokna='c', seg=p, s_='10', nazwa=f'zwój rdzeniowy {p}', rodzaj='zwoj', omin=False, od=('korzeń grzbietowy', None, n), w_kosci=[(0, 1)] if kosc else [])
     k = np.array(WYJSCIE[p]); b = f+k*(6. if not kosc else 4.5)
     if p == 'C1': b = f+np.array([4, 0, -.3])
     O.nerw('pień nerwu rdzeniowego', [f+[-1.5, 0, .8], f+k*1.2, b], od=[('korzeń brzuszny', 1., n), ('korzeń grzbietowy', 1., n)], r=(g*.9, g), poziom=3, cz=n, ozn=p, wlokna='rcw', seg=p, s_='10, 14', nazwa=f'pień nerwu rdzeniowego {p}', omin=False)
