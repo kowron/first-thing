@@ -92,6 +92,8 @@ export class Ekran {
     for (const [pole, znak, tytul] of [['porusza', 'ruch', 'Porusza'], ['czuje', 'czucie', 'Czuje'], ['pobudza', 'gruczol', 'Pobudza'], ['trasa', 'trasa', 'Którędy biegnie'], ['uszkodzenie', 'brak', 'Po uszkodzeniu']]) if (k[pole]?.length) W.push({ znak, tytul, ...wiersz(k[pole]), gdyBrak: true });     // gdyBrak: powłoka może zostawić swój wiersz, jeśli go ma
     if (k.wiersze) W.push(...k.wiersze);
     if (this.spec.rodzina === 'naczynia') { if (k.konce !== false) W.push(...this.wierszeNaczynia(id)); }
+    else if (this.R.kierunki) { const x = this.R.kierunki.get(id), plyn = this.spec.rodzina === 'obieg';
+      if (x && k.konce !== false && !this.spec.bezKoncow) for (const [kl, tytul] of [['z', plyn ? 'Dopływa z' : 'Włókna biegną z'], ['do', plyn ? 'Płynie do' : 'Włókna biegną do'], ['r', 'Łączy się z']]) { const L = [...x[kl]].filter(c => c !== id); if (L.length) W.push({ znak: 'galaz', tytul, lista: L.map(c => ({ t: this.nazwa(c), id: c })), otwarte: L.length < 11 }); } }
     else { const T = this.R.niciDla(id), konce = this.rozpisz([...T].filter(n => !n.nitka).map(n => n.cel)), dz = this.R.duze && this.R.rozwijalne.get(id);
       if (konce.length && !konce.includes(id) && k.konce !== false && !this.spec.bezKoncow && !this.R.czesci(id).length) W.push({ znak: 'galaz', tytul: 'Włókna biegną do', lista: konce.map(c => ({ t: this.nazwa(c), id: c })), otwarte: konce.length < 11 }); else if (dz && k.konce !== false) W.push({ znak: 'galaz', tytul: 'Gałęzie', lista: dz.map(c => ({ t: this.nazwa(c), id: c })), otwarte: dz.length < 11, gdyBrak: true }); }
     const o = {}; for (const p of ['tytul', 'la', 'segmenty', 'opis', 'zrodlo']) if (k[p] != null) o[p] = k[p]; if (W.length) o.wiersze = W; return o;

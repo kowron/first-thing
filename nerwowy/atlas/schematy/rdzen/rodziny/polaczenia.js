@@ -57,6 +57,9 @@ function komorka(R, q, x, y, a) {
 
 function rysuj(R, o, pole = null) {
   const { W, uklad, L, ramki } = czytaj(!pole && o.ukladSzeroki ? { ...o, uklad: o.ukladSzeroki } : o), I = R.spec.dane?.struktury || {}, mi = miarka(R), waski = !!pole, plyn = o.rodzina === 'obieg', nap = waski ? 'nap-m ciemny' : 'nap', rz = uklad.length, kolumn = Math.max(...uklad.map(w => w.length));
+  // dokąd i skąd biegną kreski – dla karty (czytane z zapisu połączeń, nie z nici: cel nici to jej początek albo droga)
+  R.kierunki = new Map(); const K = id => R.kierunki.get(id) || R.kierunki.set(id, { z: new Set(), do: new Set(), r: new Set() }).get(id);
+  for (const q of L) { if (o.rodzina === 'obieg' && [...q.fl].some(f => /^(ruch|czucie|przyw|wspol)/.test(f))) continue; const a = W.get(q.a).id, b = W.get(q.b).id, dw = q.jak === '-' || q.jak === '<->'; if (a === b) continue; K(a)[dw ? 'r' : 'do'].add(b); K(b)[dw ? 'r' : 'z'].add(a); if (q.droga) { K(q.droga)[dw ? 'r' : 'z'].add(a); K(q.droga)[dw ? 'r' : 'do'].add(b); } }
   let pw = 1280, ph = 800, gora = 112, k = 1; if (waski) { k = og(pole.w / (kolumn * 118), .78, pole.tel ? .96 : 1.15); pw = pole.w / k; ph = pole.h / k; gora = 10; } const kr = plyn ? 0 : waski ? 6 : 9, tab = !!o.tabela && waski, zn = Math.max(9, Math.floor((pw / kolumn - (tab ? 46 : 40)) / (waski ? 6.6 : 7.6)));
   uklad.forEach(w => w.forEach(q => { if (!q) return; q.t = (tab ? lam : naWiersze)(q.n || (I[q.id] || [q.id])[0], tab ? 14 : Math.min(zn, 20)); q.sz = Math.max(...q.t.map(t => mi.m(t, nap))); q.ukryte = 0; q.w2 = q.sz / 2 + (plyn ? 14 : 12 + kr); q.h2 = Math.max(q.t.length * 8 + 9, plyn ? 0 : kr + 6); q.ik = [...q.fl].find(x => KOMORKI[x]); if (q.ik) { q.h2 += 28; q.w2 = Math.max(q.w2 - kr, 68); } }));
   const wys = (ph - gora - (waski ? 12 : 40)) / rz; R.skalaMin = 0;
