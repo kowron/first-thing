@@ -15,6 +15,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 5. `s-dwa-skrzyzowania` · zgodne · t. IV, s. 105–106, 147, 151–152, 279 · Oba skrzyżowania, odsetek 80–90% i koniec wstęgi przyśrodkowej w jądrze brzusznym tylno-bocznym są w tekście; pokazanie jednej strony to wybór rysunku, nie anatomii.
 6. `s-pien-a-uklad-limbiczny` · poprawione · t. IV, s. 244, 247, 292–293 · Dopisana karta pęczka przyśrodkowego przodomózgowia: włókna w obu kierunkach, wstępujące z nakrywki konarów (książka nie nazywa jądra), zstępujące z układu limbicznego, kory węchowej i przegrody; rysunek bez zmian (kreska bez grotu do pola nakrywkowego brzusznego oznacza nakrywkę). Pozostałe połączenia zgodne.
 7. `s-wzgorki` · zgodne · t. IV, s. 250–254, 408 · Dopływy i odpływy obu wzgórków, ramiona i skrzyżowanie grzbietowe nakrywki jak w tekście; pasmo wzrokowe do okolicy przedpokrywowej potwierdza opis odruchu źrenicy (s. 408); jednakowa barwa wzroku i słuchu to sprawa wyglądu.
+8. `s-istota-czarna` · zgodne · t. IV, s. 241–243, 383–384 · Książka wyprowadza włókna do prążkowia z „istoty czarnej” jako całości, więc kreska od całej ramki jest właściwa; dopływy (prążkowie, gałka blada, kora, jądro niskowzgórzowe) są w tekście.
 
 ## Drzewka (`STAN_DRZEWKA.md`, 21 pozycji)
 
