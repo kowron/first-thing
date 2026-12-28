@@ -275,8 +275,24 @@ def okol_kosci(i):
     if any(x in i for x in ('ramienna', 'promieniowa', 'lokciowa', 'reki', 'srodrecza', 'lodeczkowata', 'ksiezyc', 'trojgran', 'groch', 'czworoboczna', 'glowkow', 'haczyk')): return 'kg'
     if any(x in i for x in ('udowa', 'rzepka', 'piszczel', 'strzalka', 'skokowa', 'pietowa', 'lodkowata', 'klinowata', 'szescienna', 'stopy', 'srodstopia', 'trzeszczki')): return 'kd'
     return 'tulow'
-MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa', 'rdzen-kregowy'}
+MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa'}
 KO = ('kosc', 'chrzastka')
+def wlasne():
+    """bryły z plików okolic (O.bryla → gotowe/<okolica>.npz): po jednej paczce na zbiór okolic; te z poziomem 1 trafiają do wejścia"""
+    f = PACZKI/'bryly.json'; J = json.loads(f.read_text()); P = J['paczki']; gr = {}
+    for x in GOTOWE.glob('*.npz'):
+        z = np.load(x, allow_pickle=False); op = json.loads(str(z['opis'])); d = json.loads((GOTOWE/f'{x.stem}.json').read_text()); po = {q['id']: q for q in d['struktury'] if q.get('bryly')}; RJ = rejestr()
+        for i, b in op.items():
+            v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
+            s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); A = np.stack([ao*255, np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1')
+            lp = b['strona'] == 'L+P'; pz = RJ.get(i, {}).get('poziom', po[i]['poziom']); g = 'bryly-wlasne' if pz == 1 else 'bryly-'+ZBIOR.get(RJ.get(i, {}).get('okolica') or d['okolica'], d['okolica'].removeprefix('o-')); g += '' if b.get('zr', 'wlasne') == 'wlasne' else '-'+b['zr']
+            e = dict(id=i, n=b['n'], la=po[i].get('la'), g={'rdzen': 'rdzen', 'mozg': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else 'S', l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None); gr.setdefault((g, b.get('zr', 'wlasne'), pz == 1), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
+    for n in [n for n in P if n.startswith('bryly-')]: del P[n]; (PACZKI/f'{n}.js').unlink(missing_ok=True)
+    for (g, zr, wej), L in gr.items():
+        lus = all(e['l'] is not None for e in L); P[g] = koduj(g, L, dict(war=sorted({{'rdzen': 'mozg', 'chrzastka': 'kosc', 'zyla': 'naczynie'}.get(e['g'], e['g']) for e in L}), zr=zr, **({'wejscie': 1} if wej else {}), **({'lustro': 1} if lus else {})))
+    f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
+
+
 def bryly(ktore=None):
     f = PACZKI/'bryly.json'; J = json.loads(f.read_text()) if f.exists() and ktore else dict(paczki={}); P = J['paczki']
     def rob(n, L, meta):
@@ -288,7 +304,7 @@ def bryly(ktore=None):
     rob('miesnie', lambda: uprosc(_obiekty(['miesnie-kg', 'miesnie-kd', 'miesnie-tulow', 'miesnie-glowa'], lambda o: o['g'] in ('miesien', 'sciegno')), 1.1), dict(war=['miesien']))
     for nz in ('kg', 'kd', 'tulow', 'glowa'): rob('miesnie-'+nz, lambda nz=nz: _obiekty(['miesnie-'+nz], lambda o: o['g'] in ('miesien', 'sciegno')), dict(war=['miesien'], lod=1))
     rob('narzady', lambda: uprosc(_obiekty(['podstawa'], lambda o: o['g'] == 'narzad')+_obiekty(['narzady'], lambda o: o['g'] == 'narzad')+_obiekty(['miesnie-glowa'], lambda o: o['g'] in ('narzad', 'chrzastka')), .7), dict(war=['narzad']))
-    rob('mozg', lambda: _obiekty(['mozg'], lambda o: o['g'] in ('mozg', 'oko')), dict(war=['mozg', 'oko'], lod=1))
+    rob('mozg', lambda: _obiekty(['mozg'], lambda o: o['g'] in ('mozg', 'oko') and o['id'] != 'rdzen-kregowy'), dict(war=['mozg', 'oko'], lod=1))
     f.write_text(json.dumps(J, ensure_ascii=False, separators=(',', ':')))
 
 
@@ -309,5 +325,5 @@ if __name__ == '__main__':
     if co == 'wszystko':
         okolice()
     if co == 'okolice': okolice(sys.argv[2] if len(sys.argv) > 2 else None)
-    if co in ('nerwy', 'wszystko'): nerwy()
+    if co in ('nerwy', 'wszystko'): wlasne(); nerwy()
     if co in ('strona', 'wszystko'): strona()

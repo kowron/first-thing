@@ -1,7 +1,7 @@
 """Ręka (t. V, s. 56–67, 80–82)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('reka', 'Ręka', widok=dict(cel=(262, -150, 738), szer=165, wys=190, az=0, el=4))
+O = Okolica('reka', 'Ręka', widok=dict(cel=(262, -150, 738), szer=165, wys=190, az=0, el=4, poziom=3))
 SPL = dict(splot='splot-ramienny')
 # nerwy właściwe palców biegną do przodu od tętniczek palcowych (s. 57): (tętnica, nr, skąd, nazwa)
 WL = 'nerwy dłoniowe właściwe palców'; DW = 'tt-dloniowe-wlasciwe-palcow'

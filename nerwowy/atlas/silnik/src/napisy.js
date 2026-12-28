@@ -12,7 +12,7 @@ export class Napisy {
   rozmiar() { this.styl(); }
   wyczysc() { this.kolK = null; for (const q of this.M.values()) q.el.remove(); this.M.clear(); this.trzeba = true; }
   pokaz(tak) { this.ukryte = !tak; this.trzeba = true; this.A.zadanie(); }
-  tekst(S) { if (this.A.o.nazwa) { const t = this.A.o.nazwa(S, this.jezyk); if (t) return t; } return this.jezyk === 'la' ? S.la || S.pl : S.skr || S.nazwa || S.pl; }
+  tekst(S) { let t = this.A.o.nazwa && this.A.o.nazwa(S, this.jezyk); if (!t) t = this.jezyk === 'la' ? (S.la || S.pl).replace(/^~/, '') : S.skr || S.nazwa || S.pl; return t.replace(/(^|\s)(nn?|gg?|zww?|mm?|tt?|k)\. /g, '$1$2.\u00a0'); }                  // skrót nie zostaje sam na końcu wiersza
   limit() { const [a, b] = this.A.W.napisy.ile[this.A.urz], m = this.A.K.m; return Math.round(a + (b - a) * ogr((m - 1.25) / 1.6, 0, 1)); }
   /** kolejność podpisów okolicy (z rejestru): id → miejsce na liście; dla całej postaci tylko te nazwy */
   kolej() { const A = this.A, sp = A.D.spis, k = A.okol || (A.K.m < 1.5 ? 'o-cala-postac' : null); if (this.kolK !== k && sp) { this.kolK = k; const q = k && sp.okolice[k]; this.kolM = q && q.pod ? new Map(q.pod.map((x, i) => [x, i])) : null; } return this.kolM; }
@@ -21,7 +21,7 @@ export class Napisy {
   wybierz() {
     const A = this.A, { K, D } = A, W = new Map(), o = [0, 0, 0], mar = K.marC, x0 = mar.lewy + 6, x1 = K.W - mar.prawy - 6, y0 = mar.gora + 6, y1 = K.H - mar.dol - 6, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, rw = (x1 - x0) / 2, rh = (y1 - y0) / 2, sel = A.wyb, kol = this.kolej(), cala = !A.okol && kol, czG = new Map(); if (this.ukryte || A.wejscie) return []; if (kol && !sel) for (const [id] of kol) { let G = D.grupy.get(id); if (!G && !D.st.has(id) && !(A.sk && K.m > A.okM * 1.35)) { G = A.seria(id); if (G.czl && G.czl.length > 1) G.klucz = id; else G = null; } if (G) for (const k of G.czl) if (!czG.has(k)) czG.set(k, G); }
     for (const e of D.E) {
-      if (!e || A.wz[e.nr] < .55 || e.S.bezNapisu) continue; const rola = A.rola[e.nr]; if (sel && !rola) continue; if (!K.wKadrze(e.b)) continue; const r = os(e), P = r.P, kl = e.S.klucz + '|' + e.str, stary = this.M.get(kl); let dl = 0, naj = null, nw = -1e9, px = 0, py = 0;
+      if (!e || A.wz[e.nr] < .55 || e.S.bezNapisu) continue; const rola = A.rola[e.nr]; if (sel ? !rola : A.sk && !A.sk.has(e.S.klucz)) continue; if (!K.wKadrze(e.b)) continue; const r = os(e), P = r.P, kl = e.S.klucz + '|' + e.str, stary = this.M.get(kl); let dl = 0, naj = null, nw = -1e9, px = 0, py = 0;
       const kon = r.dl * A.wz[e.nr], krok = Math.max(1, Math.floor(r.n / 14)); for (let i = 0; i < r.n && r.s[i] <= kon; i += krok) {
         K.rzut(P[3 * i], P[3 * i + 1], P[3 * i + 2], o); const w = o[0] > x0 && o[0] < x1 && o[1] > y0 && o[1] < y1; if (i && w) dl += Math.min(90, Math.hypot(o[0] - px, o[1] - py)); px = o[0]; py = o[1]; if (!w) continue; const g = A.glebia.w(o[0], o[1]); if (g < o[2] - r.r[i] - 5) { continue; }
         if (A.tnie && A.tnie.nerwy !== 'cale') { const T = A.prze.uni.uTnij; if (T[0] * P[3 * i] + T[1] * P[3 * i + 1] + T[2] * P[3 * i + 2] + T[3] > 0) continue; }

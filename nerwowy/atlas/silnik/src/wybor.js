@@ -7,6 +7,7 @@ import { odbijPunkt } from './dane.js';
 const KOLEJ = ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'Th1', 'Th2', 'Th3', 'Th4', 'Th5', 'Th6', 'Th7', 'Th8', 'Th9', 'Th10', 'Th11', 'Th12', 'L1', 'L2', 'L3', 'L4', 'L5', 'S1', 'S2', 'S3', 'S4', 'S5', 'Co'];
 /** 'C5–C7, Th1' → zbiór numerów odcinków rdzenia */
 export function odcinki(t) { if (!t) return null; const W = new Set(); for (const cz of t.split(/[,;]\s*/)) { const [a, b] = cz.trim().split(/[–-]/), i = KOLEJ.indexOf(a), j = KOLEJ.indexOf(b || a); if (i >= 0) for (let k = i; k <= Math.max(i, j); k++) W.add(k); } return W.size ? W : null; }
+const zawarte = (a, b) => { if (!a || !b) return true; for (const x of a) if (!b.has(x)) return false; return true; };                    // pętla splotu należy do drogi nerwu tylko wtedy, gdy łączy jego własne korzenie
 const wspolne = (a, b) => { if (!a || !b) return true; for (const x of a) if (b.has(x)) return true; return false; };
 
 export const Wybor = {
@@ -60,9 +61,9 @@ export const Wybor = {
   pokazWybor() {
     const y = this.wyb, E = this.D.E, R = this.rola; R.fill(0); const s = this.sN, wpad = this.D.wpad || [], gal = this.D.gal || []; let b = null; const wlasne = []; for (const S of y.L) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) wlasne.push(n); const seg = odcinki(y.L[0].seg);
     const ust = (n, r, a, c) => { if (R[n] === 1) return; if (R[n] === 2 && r === 2) { a = Math.min(a, this.odM[n]); c = Math.max(c, this.doM[n]); } R[n] = r; this.odM[n] = a; this.doM[n] = c; };
-    const wGore = (n, do_, gl) => { if (gl > 40) return; const e = E[n]; ust(n, R[n] === 1 ? 1 : 2, 0, do_); if (e.odN >= 0 && E[e.odN]) wGore(e.odN, E[e.odN].dl * e.odU, gl + 1); for (const q of wpad[n] || []) if (E[q].kon === 2 || E[q].kon === 1) if (wspolne(seg, odcinki(E[q].S.seg)) && E[q].doU < .6) wGore(q, E[q].dl, gl + 1); };
+    const wGore = (n, do_, gl) => { if (gl > 40) return; const e = E[n]; ust(n, R[n] === 1 ? 1 : 2, 0, do_); if (e.odN >= 0 && E[e.odN]) wGore(e.odN, E[e.odN].dl * e.odU, gl + 1); for (const q of wpad[n] || []) if (E[q].kon === 2 || E[q].kon === 1) if ((E[q].S.rodzaj === 'petla' ? zawarte(odcinki(E[q].S.seg), seg) : wspolne(seg, odcinki(E[q].S.seg))) && E[q].doU < .6) wGore(q, E[q].dl, gl + 1); };
     const wDol = (n, gl) => { if (gl > 40) return; for (const q of gal[n] || []) if (!R[q]) { ust(q, 3, 0, E[q].dl); wDol(q, gl + 1); } };
-    for (const n of wlasne) { R[n] = 1; this.odM[n] = 0; this.doM[n] = E[n].dl; b = b ? suma(b, E[n].b) : E[n].b.slice(); } for (const n of wlasne) { const e = E[n]; if (e.odN >= 0 && E[e.odN]) wGore(e.odN, E[e.odN].dl * e.odU, 0); for (const q of wpad[n] || []) if (wspolne(seg, odcinki(E[q].S.seg)) && E[q].doU < .6) wGore(q, E[q].dl, 0); } for (const n of wlasne) wDol(n, 0);
+    for (const n of wlasne) { R[n] = 1; this.odM[n] = 0; this.doM[n] = E[n].dl; b = b ? suma(b, E[n].b) : E[n].b.slice(); } for (const n of wlasne) { const e = E[n]; if (e.odN >= 0 && E[e.odN]) wGore(e.odN, E[e.odN].dl * e.odU, 0); for (const q of wpad[n] || []) if ((E[q].S.rodzaj === 'petla' ? zawarte(odcinki(E[q].S.seg), seg) : wspolne(seg, odcinki(E[q].S.seg))) && E[q].doU < .6) wGore(q, E[q].dl, 0); } for (const n of wlasne) wDol(n, 0);
     const dol = y.L.some(S => /splot|pien|peczek|czesc|korzen/.test(S.rodzaj)); y.b = b; this.oknoC = this.W.okno.wlaczone && b ? 1 : 0;
     for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r === 1 ? 1 : r === 2 ? .72 : r === 3 ? (dol ? .3 : .6) : 0; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, r === 1 ? this.W.grubosc.wybrany : 1); s.ust(n, 7, r ? e.D0 : -1); } this.przygas();
     // unerwiane mięśnie: własne i wszystkich gałęzi

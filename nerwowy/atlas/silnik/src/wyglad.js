@@ -57,7 +57,7 @@ export const WYGLAD = {
 
   // kiedy pojawia się struktura o danym poziomie: krotność przybliżenia (1 = cała postać), od której zaczyna wyrastać, i ile razy dalej jest w pełni
   // (poziomy pochodzą z rejestru struktur); wOkolicy – to samo po wejściu w okolicę, licząc od jej kadru: 0 = od razu
-  odkrywanie: { progi: { 1: 0, 2: 1.5, 3: 2.5, 4: 4.2 }, wOkolicy: { 1: 0, 2: 0, 3: 1.28, 4: 2.1 }, dorasta: 1.38, odSrodka: .9, telefon: 1.12, tablet: 1.08 },
+  odkrywanie: { progi: { 1: 0, 2: 1.5, 3: 2.5, 4: 4.2 }, wOkolicy: { 1: 0, 2: 0, 3: 1.28, 4: 2.1 }, dorasta: 1.38, odSrodka: .9, samaOkolica: true /* przybliżanie palcami samo wchodzi w najbliższą okolicę */, telefon: 1.12, tablet: 1.08 },
 
   // ile nazw naraz (cała postać → po przybliżeniu) i jak się zachowują
   napisy: {

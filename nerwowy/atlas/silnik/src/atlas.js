@@ -126,7 +126,7 @@ export class Atlas {
     if (this.napisy.krok(dt, t)) zywe = true;
     const wRuchu = this.K.wRuchu() || this.K.pal.size > 0 && this.K.ruszone; if (wRuchu && czysta < 200) this.pomiar(czysta); else if (!wRuchu && !zywe) { this.czasy.length = 0; if (this.dpr < this.dprM - .01 && !this.K.pal.size) { clearTimeout(this.tO2); this.tO2 = setTimeout(() => { if (!this.K.wRuchu() && !this.K.pal.size) { this.ustGestosc(this.dprM); this.zadanie(); } }, 140); } }
     if (this.brud) { this.rysuj(); this.brud = false; this.klatek++; this.na.kamera && this.na.kamera(this.K); } this.msJS = performance.now() - p0;
-    if (zywe || this.K.wRuchu()) this.zadanie(); else { this.tO = 0; this.glebia.zaplanuj(); }
+    if (zywe || this.K.wRuchu()) this.zadanie(); else { this.tO = 0; if (!this.K.pal.size) this.spoczynek(); this.glebia.zaplanuj(); }
   }
   krokStanow(dt) {
     const f = 1 - Math.exp(-dt / (this.bez ? 1 : 130)), fw = 1 - Math.exp(-dt / (this.bez ? 1 : 210)), s = this.sN; let r = false; const E = this.D.E;
