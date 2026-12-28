@@ -29,9 +29,13 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 ## Tempo (ocena z 28.12 po zużyciu 8% limitu tygodniowego; budżet całości 118% lub mniej)
 
 - Zrobione ok. 4% całej roboty (fundamenty prawie gotowe, 1 z 11 zakresów, 2 w toku) przy ok. 7% budżetu → za drogo. Reguła właściciela: poniżej 7% roboty = więcej agentów na xhigh zamiast max.
-- **Max tylko tam, gdzie powstaje wzór albo jest najtrudniej:** wizja, silnik, scalenie, okolice 3D głowy i mózgowia, schematy wzorcowe każdej rodziny i najważniejsze (drogi, przekroje pnia, torebka wewnętrzna, sploty), przejścia artystyczne.
-- **xhigh:** pozostałe zakresy (światy nazw), schematy według gotowego wzorca (drzewka nerwów, mapy skóry, mięśnie według nerwów, druga i trzecia fala), okolice 3D kończyn i tułowia po wzorcowej, wszystkie kontrole i poprawki.
-- **Sonnet:** prace mechaniczne i pomiary.
+- **Podział wysiłku ustalony przez właściciela (28.12, obowiązuje):** wzór robi max, reszta wykonuje według wzoru na niższym wysiłku („już mają szkielet, nie muszą myśleć, tylko wykonywać”).
+  - Okolice 3D obwodowego (21): 3 wzorcowe na **max**, pozostałe na **xhigh**.
+  - Okolice ośrodkowego i zmysłów (ok. 20): 2 wzorcowe na **max**, pozostałe na **high**.
+  - Schematy (wszystkie, ok. 250): ok. 10 wzorcowych na **max** (po jednym na rodzinę), pozostałe na **high**.
+  - Wizja, silnik, scalenie, przejścia artystyczne: **max**. Pozostałe zakresy (światy nazw), kontrole, poprawki i rewizje: **xhigh**.
+  - **Sonnet:** tylko tam, gdzie na pewno zrobi tak samo dobrze jak Opus albo lepiej (proste, szerokie, mechaniczne; Opus bywa tam gorszy, bo za dużo kombinuje) – najwyżej ok. 12% roboty, do 15% przy bardzo szerokiej prostej pracy.
+  - Każde zadanie „według wzoru” dostaje w zleceniu wskazanie konkretnej wzorcowej okolicy lub schematu jako szkieletu.
 - Kolejność: najważniejsze najpierw, trzecia fala schematów na końcu (zapas, gdyby budżet się kończył).
 - Po pierwszych kilku schematach zmierzyć, ile naprawdę kosztuje jeden na max i na xhigh, i przeliczyć plan; tempo sprawdzać co ok. 10% limitu.
 
