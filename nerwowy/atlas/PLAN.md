@@ -16,6 +16,16 @@ Strony:
 - W połowie pracy osobne przejście czysto artystyczne (nie merytoryczne).
 - Na razie tylko atlas; Bazy i notatek działu nie ruszać.
 
+## Zasada dzielenia pracy (właściciel, 28.12)
+
+Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jednemu agentowi pracy złożonej z kilku części: siedem części u siedmiu agentów (po ok. 50 min) to więcej włożonej pracy niż siedem części u jednego (ok. 3 godz.). Budżet całości: ok. 33% bieżącego limitu tygodniowego i ok. 90% następnego. Jedna okolica = kilka zadań (np. splot osobno, każdy duży nerw osobno); jeden schemat = jedno zadanie; kontrola i poprawki = osobne zadania.
+
+## Wysiłek i powtórki (właściciel, 28.12)
+
+- Budowanie: Opus na najwyższym wysiłku (max). Poprawki i rewizje: Opus na xhigh.
+- Nie powtarzać pracy, którą ktoś już zrobił: co gotowe, to się najwyżej poprawia, nie robi od nowa. Przed każdym nowym zadaniem sprawdzić, co agent faktycznie oddał.
+- Wznowiony agent zostaje na wysiłku, z którym wystartował – wysiłku nie da się zmienić po starcie. Drobne poprawki: temu samemu agentowi; większe poprawki i rewizje: nowy Opus xhigh, który czyta opis i dziennik autora.
+
 ## Etapy
 
 1. **Podstawy** (28.12): WIZJA (wygląd i obsługa, wzorce, warianty do wyboru) · SILNIK + cała postać z głównymi nerwami · rejestry struktur: obwodowy, ośrodkowy, zmysły · skrót dawnych decyzji · rozpoznanie otwartych modeli 3D.
@@ -29,3 +39,8 @@ Strony:
 
 - 28.12: uruchomione WIZJA, SILNIK, REJESTR-OBWODOWY (Opus) oraz SKRÓT-USTALEŃ i ŹRÓDŁA-MODELI (Sonnet).
 - Następne wolne miejsca Opusa: REJESTR-OŚRODKOWY, REJESTR-ZMYSŁY; po WIZJI i SILNIKU – scalenie i pokaz.
+- 28.12: gotowe pomocnicze (Sonnet): `USTALENIA_SKROT.md`; spis rycin Bochenka (`S/nerw/atlas_prv/ryciny/`, prywatny); mapa naszych brył (`S/nerw/atlas/mapa_bryl/`): własną bryłę ma tylko 145 pozycji spisu, brak rdzenia, nerwów poza oczodołem, ucha, zatok, jąder pnia.
+- 28.12: **otwarte modele pobrane** (`S/nerw/atlas/zrodla_modeli/WYNIK.md`): BodyParts3D 4.3 (nerwy czaszkowe, splot ramienny, zatoki; CC BY-SA 2.1 JP), Z-Anatomy migawka 16.12.2026 (nerwy całego ciała, pień współczulny, rdzeń; CC BY-SA 4.0; nie brać ucha ani nerki; nie aktualizować po 1.01.2027), Open3DModel (nerwy kończyn; CC BY-SA 4.0), OpenEar (ucho; CC BY 4.0), Allen 3D 2020 (wnętrze mózgowia; CC BY 4.0), Harvard AAN (jądra pnia; CC0). Nie używać bez decyzji właściciela: HCP1065 (drogi), atlasy SPL/Open Anatomy. Każde źródło w osobnych plikach, z podpisem w „Źródłach modeli”.
+- Gotowe (Sonnet): dopasowanie nazw z modeli do spisu (`zrodla_modeli/mapa_nazw/`; 4 błędnie nazwane pliki w 4.3 poprawione w mapie); kontrola przenikania nerwów przez kości (`zrodla_modeli/kontrola_przenikania/`, `uruchom.sh` powtarza pomiar; ciało bez przesunięć i skali; kość krzyżowa bez kanału – do wycięcia; nie brać nerwów palców z Open3DModel); lekkie siatki wnętrza mózgowia, jąder pnia i ucha w 3 poziomach (`zrodla_modeli/lekkie/`, 169 struktur; ucho leży ok. 5–10 mm za głęboko i kość skroniowa jest lita – ucho pokazywać w osobnym, powiększonym widoku).
+- 28.12: **REJESTR-OBWODOWY gotowy** (`dane/rejestr_obwodowy.json`: 761 struktur; `dane/sceny_obwodowy.json`: 21 okolic 3D, 96 schematów, fale 1–3). Decyzje: budujemy wszystkie schematy, zaczynając od fali 1; rzadkich odmian nie przywracamy; poziomy widoczności bierze się z rejestru.
+- Rejestry ośrodkowego i zmysłów idą po jednym świecie nazw na agenta (zlecenie: `S/nerw/atlas_prv/BRIEF_REJESTR.md`): `pien` w toku; potem `drogi-opony`, `kresomozgowie`, `miedzymozgowie`, `mozdzek`, `rdzen`, `oko`, `ucho`, `smak-wech`, `skora`.
