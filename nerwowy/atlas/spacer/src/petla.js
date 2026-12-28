@@ -22,21 +22,21 @@ void kolo(){ if(!((uCialo>.5&&gl_FragCoord.z<uBl.x)||gl_FragCoord.z<uKoloZ)) ret
  if(gl_FragCoord.z<uKoloZ){ vec2 q=(gl_FragCoord.xy-uKolo.xy)*uKolo.zw; if(q.y<0.) q.y*=1.22; float d=dot(q,q); if(d<1.5&&si>=max(smoothstep(.62,1.5,d),(1.-smoothstep(.12,.36,nad))*(1.-smoothstep(uKoloP.w,uKoloP.w*1.6,distance(pk,uKoloP.xyz))))) discard; } }
 `;
 
-/** @param o {plotno, swiat: {g: grupa z bryłami, swiatlo?(kam, poz, dt)}, we: stan sterowania, dotyk, urz: 'telefon'|'tablet'|'komputer', po: funkcja po każdej klatce, reczny} */
+/** @param o {plotno, swiat: {g: grupa z bryłami, pokoje: {id: {g: siatki zderzeń}}, swiatlo?(kam, poz, dt, g)}, we: stan sterowania, dotyk, urz: 'telefon'|'tablet'|'komputer', po: funkcja po każdej klatce, reczny} */
 export function petla(o) {
   const { plotno, swiat, we } = o, tel = o.urz !== 'komputer', ren = new THREE.WebGLRenderer({ canvas: plotno, antialias: !tel || devicePixelRatio < 2, powerPreference: 'high-performance', preserveDrawingBuffer: !!o.zrzuty });
   ren.debug.checkShaderErrors = !!o.zrzuty; const sc = new THREE.Scene(), kam = new THREE.PerspectiveCamera(60, 1, .06, 170); sc.background = new THREE.Color(o.tlo || '#1b1513'); sc.add(swiat.g);
   const swH = new THREE.HemisphereLight('#fff3e6', '#7a5a50', 1.9), swK = new THREE.DirectionalLight('#fff4e4', 2.1); sc.add(swH, swK, swK.target);
   const ru = new Rura({ os: [[0, 0, ZAS], [0, 0, -ZAS]], gora: [0, 1, 0], r: () => 10, miara: () => 10, krok: 1 }); let podl = 0; ru.y = () => podl;                                                                   // „podłogę” zna fizyka z siatki; oś mówi tylko, gdzie jest dół
-  const sw = { ru, g: swiat.g, id: 'ucho' }, S = { t: 0, pauza: false, zywy: true, lot: null }, g = { sw, ru, s: 0, x: 0, y: 0, vs: 0, vx: 0, vy: 0, ziemia: false, kier: 0, k: 1, up: U.clone(), skret: 0 }, c = { yaw: 0, pit: .2, dc: 3.4, zoom: 3.4, q: null, h: null, of: V(), bx: V() };
+  const sale = Object.fromEntries(Object.entries(swiat.pokoje || { ucho: swiat }).map(([id, q]) => [id, { ru, g: q.g, id }])), sw = Object.values(sale)[0], S = { t: 0, pauza: false, zywy: true, lot: null, orbita: null }, g = { sw, ru, s: 0, x: 0, y: 0, vs: 0, vx: 0, vy: 0, ziemia: false, kier: 0, k: 1, up: U.clone(), skret: 0 }, c = { yaw: 0, pit: .2, dc: 3.4, zoom: 3.4, q: null, h: null, of: V(), bx: V() };
   const FZ = fizyka(), KK = szukacz(FZ), poz = V(), ostP = V(); let pierwszy = true;
 
   // — maskotka
   const mask = maskotka(TRZY, { jakosc: o.urz, cien: false }), ob = new THREE.Group(); ob.add(mask.obj); sc.add(ob); const mZnik = { value: 1 };
   ob.traverse(x => { const m = x.material; if (!m?.fragmentShader || m.uniforms.uZnik) return; m.uniforms.uZnik = mZnik; m.fragmentShader = m.fragmentShader.replace('void main(){', 'uniform float uZnik;\nvoid main(){ if(uZnik<.99){ float si=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715)))); if(si>uZnik) discard; }'); });
 
-  /** stawia maskotkę w punkcie świata p (stopy); kier: 0 = patrzy ku środkowi głowy, π/2 = do przodu */
-  function postaw(p, kier = 0, pit = .2) { Object.assign(g, { s: ZAS - p[2], x: p[0], y: p[1], vs: 0, vx: 0, vy: 0, kier, ziemia: false, _p: null, dno: 0, wyb: 0, bufor: 0 }); podl = p[1]; c.yaw = kier; c.pit = pit; S.lot = null; pierwszy = true; mask.przenies(); poz.set(...p); }
+  /** stawia maskotkę w punkcie świata p (stopy); kier: 0 = patrzy ku środkowi głowy, π/2 = do przodu; sala = pomieszczenie, z którego siatkami się zderza */
+  function postaw(p, kier = 0, pit = .2, sala) { if (sala) g.sw = sale[sala]; S.orbita = null; Object.assign(g, { s: ZAS - p[2], x: p[0], y: p[1], vs: 0, vx: 0, vy: 0, kier, ziemia: false, _p: null, dno: 0, wyb: 0, bufor: 0 }); podl = p[1]; c.yaw = kier; c.pit = pit; S.lot = null; pierwszy = true; mask.przenies(); poz.set(...p); }
 
   // — ruch: tu tylko zamiar gracza, skok i ciążenie; zderzenia liczy silnik/fizyka.js na siatkach świata
   function ruch(dt) {
@@ -49,6 +49,13 @@ export function petla(o) {
     if (g.wyb > 0) { g.wyb -= dt; if (g.wybOk || g.wyb <= 0) { g.vy = SKOK * (g.wybOk > .3 && g.wybOk < 1 ? g.wybOk : g.seria ? .74 : 1); g.wyb = 0; g.kojot = 0; g.ziemia = false; g.lot = 0; } }
     const st0 = g.ziemia; FZ.krok(g, dt, g.vs, g.vx, { woda: -1e5, t: S.t, cs, cx }); g.lot = g.ziemia ? 0 : (st0 ? 0 : g.lot || 0) + dt;
   }
+
+  /** podskok po łuku do punktu cel (przejście do innego pomieszczenia): bez zderzeń, kamera jedzie za maskotką jak zwykle; potem koniec() */
+  function skocz(cel, T, koniec) { const a = poz.clone(), b = V(...cel), h = max(.5, .28 * a.distanceTo(b)), kier = atan2(b.x - a.x, a.z - b.z), k0 = g.kier; S.lot = { t: 0, wPow: true, ruch(dt) { const z = S.lot; z.t = min(1, z.t + dt / T); const e = z.t < .5 ? 2 * z.t * z.t : 1 - 2 * (1 - z.t) ** 2; g.s = ZAS - lerp(a.z, b.z, e); g.x = lerp(a.x, b.x, e); g.y = lerp(a.y, b.y, e) + h * 4 * e * (1 - e); g.kier = k0 + kat(kier - k0) * min(1, z.t * 3); g.vs = g.vx = g.vy = 0; g.ziemia = false; if (z.t >= 1) { S.lot = null; g._p = null; koniec(); } } }; }
+  // — orbita: oglądanie bez maskotki; palec obraca, dwa palce albo kółko przybliżają
+  function orbita(o) { S.orbita = o && { az: 0, el: .2, r: 20, min: 6, max: 40, ...o, cel: V(...o.cel) }; c.fv = null; }
+  function okraz(dt) { const z = S.orbita; z.az -= we.dx * KAT; z.el = cl(z.el + we.dy * KAT, -1.35, 1.35); we.dx = we.dy = 0; if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
+    kam.up.copy(U); kam.position.set(sin(z.az) * cos(z.el), sin(z.el), cos(z.az) * cos(z.el)).multiplyScalar(z.r * (kam.aspect < 1 ? 1.25 : 1)).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
 
   // — kamera: kierunek zmienia wyłącznie palec albo mysz; miejsce liczy silnik/kamera.js (kulka na sprężynie, która nie wchodzi w ściany)
   const kH = V(), kP = V(), kO = V(), kD = V(), kL = V(), kB = new THREE.Vector2();
@@ -69,19 +76,20 @@ export function petla(o) {
     const B = ren.getDrawingBufferSize(kB), n = kam.near, F_ = kam.far, pe = kam.projectionMatrix.elements, r1 = lerp(1.02, 1.4, gl(1, 3, c.q)), d = -kP.copy(U).multiplyScalar(.56).add(poz).applyMatrix4(kam.matrixWorldInverse).z, f = B.y / 2 / Math.tan(kam.fov * PI / 360);
     KOLO.uKoloR.value.set(1 / pe[0], pe[8], 1 / pe[5], pe[9]); KOLO.uKoloB.value.set(F_ * n, F_, F_ - n); KOLO.uKoloE.value.set(2 / B.x, 2 / B.y); kO.copy(poz).applyMatrix4(kam.matrixWorldInverse); KOLO.uBl.value.set((F_ - F_ * n / r1) / (F_ - n), r1 * .52, r1, 1);
     kD.copy(U).lerp(g.up, g.ziemia ? .7 : 0).normalize().transformDirection(kam.matrixWorldInverse); KOLO.uKoloN.value.set(kD.x, kD.y, kD.z, -kD.dot(kO)); KOLO.uKoloP.value.set(kO.x, kO.y, kO.z, 1.4);
-    if (S.lot || c.dc < .7 || d < .5) { KOLO.uKoloZ.value = -1; return; } kP.applyMatrix4(kam.projectionMatrix); KOLO.uKolo.value.set((kP.x + 1) / 2 * B.x, (kP.y + 1) / 2 * B.y, d / (f * .50), d / (f * (.34 + .30 * abs(cos(c.pit))))); const zp = d - .42; KOLO.uKoloZ.value = zp <= n ? -1 : ((F_ + n) / (F_ - n) - 2 * F_ * n / (F_ - n) / zp) * .5 + .5;
+    if (c.dc < .7 || d < .5) { KOLO.uKoloZ.value = -1; return; } kP.applyMatrix4(kam.projectionMatrix); KOLO.uKolo.value.set((kP.x + 1) / 2 * B.x, (kP.y + 1) / 2 * B.y, d / (f * .50), d / (f * (.34 + .30 * abs(cos(c.pit))))); const zp = d - .42; KOLO.uKoloZ.value = zp <= n ? -1 : ((F_ + n) / (F_ - n) - 2 * F_ * n / (F_ - n) / zp) * .5 + .5;
   }
 
   const Mb = new THREE.Matrix4(), vA = V(), vB = V(), vC = V();
   function rysunek(dt) {
+    if (S.orbita) { okraz(dt); ob.visible = false; swiat.swiatlo?.(kam, S.orbita.cel, dt, g); o.po?.(dt, kam, poz); ren.render(sc, kam); return; }
     ru.xy(g.s, g.x, g.y, poz);
     /* drobne podskoki maskotki nie trzęsą obrazem: punkt nad głową dogania ją – w pionie miękko, w poziomie prawie od razu */
     vA.copy(poz).sub(ostP); const l = vA.length(); if (l < 1.5 && !pierwszy) { c.of.sub(vA); const d = c.of.y; c.of.y = 0; c.of.multiplyScalar(exp(-dt * 26)); c.of.y = d * exp(-dt * 9); const m = lerp(.12, .6, gl(1.4, 3.4, c.q ?? 3.4)); if (c.of.length() > m) c.of.setLength(m); } else c.of.set(0, 0, 0); ostP.copy(poz);
-    if (S.lot?.krok) S.lot.krok(dt); else kamera(dt); kolo(); swiat.swiatlo?.(kam, poz, dt, g); swK.position.copy(poz).addScaledVector(U, 8).addScaledVector(X, 3).addScaledVector(kL, -4); swK.target.position.copy(poz);
+    kamera(dt); kolo(); swiat.swiatlo?.(kam, poz, dt, g); swK.position.copy(poz).addScaledVector(U, 8).addScaledVector(X, 3).addScaledVector(kL, -4); swK.target.position.copy(poz);
     // maskotka: stoi na zboczu, patrzy w kierunku ruchu
     vC.copy(U); if (g.ziemia) vC.addScaledVector(T, -cl(g.ns || 0, -1.6, 1.6) * .55).addScaledVector(X, -cl(g.nx || 0, -1.6, 1.6) * .55).normalize(); g.up.lerp(vC, pierwszy ? 1 : min(1, dt * 11)).normalize(); vA.copy(T).multiplyScalar(cos(g.kier)).addScaledVector(X, sin(g.kier)); vA.addScaledVector(g.up, -vA.dot(g.up)).normalize(); vB.crossVectors(vA, g.up).normalize(); Mb.makeBasis(vB, g.up, vC.copy(vA).negate()); ob.quaternion.setFromRotationMatrix(Mb); ob.position.copy(poz);
-    const sp = hypot(g.vs, g.vx), zn = S.lot ? 1 : gl(.7, 1, c.dc), wp = !g.ziemia; mZnik.value += (zn - mZnik.value) * min(1, dt * 14); ob.visible = mZnik.value > .02 && !S.bezMaskotki;
-    const ev = mask.krok(dt, S.lot ? { ruch: 0, v: 0, wPowietrzu: !!S.lot.wPow, skok: !!S.lot.wPow, vy: 1 } : { ruch: cl(sp / CHOD), bieg: cl((sp - CHOD) / (BIEG - CHOD)), v: sp, skok: g.wyb > 0 || wp && g.vy > 0, spada: wp && g.vy <= 0 && (g.lot || 0) > .08, wPowietrzu: wp && (g.lot || 0) > .04, vy: g.vy, skret: g.skret, slizg: g.ziemia && hypot(g.ns || 0, g.nx || 0) > 1.5, laduje: g.lad || 0, patrzNa: S.patrzNa || null }); if (ev && ev.wybij) g.wybOk = ev.wybij; g.lad = 0;
+    const sp = hypot(g.vs, g.vx), zn = gl(.7, 1, c.dc), wp = !g.ziemia; mZnik.value += (zn - mZnik.value) * min(1, dt * 14); ob.visible = mZnik.value > .02 && !S.bezMaskotki;
+    const ev = mask.krok(dt, S.lot ? { ruch: 0, v: 0, wPowietrzu: !!S.lot.wPow, skok: !!S.lot.wPow, vy: 1 } : { ruch: cl(sp / CHOD), bieg: cl((sp - CHOD) / (BIEG - CHOD)), v: sp, skok: g.wyb > 0 || wp && g.vy > 0, spada: wp && g.vy <= 0 && (g.lot || 0) > .08, wPowietrzu: wp && (g.lot || 0) > .04, vy: g.vy, skret: g.skret, slizg: g.ziemia && hypot(g.ns || 0, g.nx || 0) > 1.5, laduje: g.lad || 0, patrzNa: null }); if (ev && ev.wybij) g.wybOk = ev.wybij; g.lad = 0;
     pierwszy = false; o.po?.(dt, kam, poz); ren.render(sc, kam);
   }
 
@@ -90,10 +98,10 @@ export function petla(o) {
   function wymiar() { const w = plotno.clientWidth, h = plotno.clientHeight; if (!w || !h) return; J.dpr = min(devicePixelRatio || 1, tel ? 1.6 : 1.75) * ST[J.poziom][0]; ren.setDrawingBufferSize(w, h, J.dpr); kam.aspect = w / h; kam.updateProjectionMatrix(); }
   function jakosc(ms) { if (ms > 400) return; J.sr += (ms - J.sr) * .1; J.suma += ms; if (++J.n < 45) return; const sr = J.suma / J.n; J.suma = J.n = 0; let p = J.poziom; if (sr > 24 && p < ST.length - 1) { p++; J.dobrze = 0; } else if (sr < 17.8 && p && ++J.dobrze > 12) { p--; J.dobrze = 0; } if (p !== J.poziom) { J.poziom = p; wymiar(); mask.warstwy(Math.round(FUTRO * ST[p][1])); } }
   let ost = 0, rama = 0;
-  function krok(dt) { S.t += dt; if (S.lot) S.lot.ruch?.(dt); else { const n = dt > .02 ? 2 : 1; for (let i = 0; i < n; i++) ruch(dt / n); } rysunek(dt); }
+  function krok(dt) { S.t += dt; if (S.orbita); else if (S.lot) S.lot.ruch(dt); else { const n = dt > .02 ? 2 : 1; for (let i = 0; i < n; i++) ruch(dt / n); } rysunek(dt); }
   function klatka(t) { rama = 0; if (!S.zywy || S.pauza || document.hidden) return; const d = t - ost; ost = t; if (d > 0) krok(min(d / 1000, .05)); jakosc(d); rama = requestAnimationFrame(klatka); }
   function budz() { if (!rama && S.zywy && !S.pauza && !o.reczny) { ost = performance.now(); rama = requestAnimationFrame(klatka); } }
   document.addEventListener('visibilitychange', budz); const RO = new ResizeObserver(() => { wymiar(); if (S.zywy && !pierwszy) ren.render(sc, kam); }); RO.observe(plotno); wymiar();
-  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, postaw, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
+  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, sale, postaw, skocz, orbita, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
     zwolnij() { S.zywy = false; cancelAnimationFrame(rama); document.removeEventListener('visibilitychange', budz); RO.disconnect(); mask.zwolnij(); sc.traverse(x => { x.geometry?.dispose?.(); x.material?.dispose?.(); }); ren.dispose(); ren.forceContextLoss?.(); } };
 }
