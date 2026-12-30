@@ -148,3 +148,4 @@
   - Próby: `node oko/proby/droga.mjs`, `oczodol.mjs`, `przejscia.mjs`, `struktury.mjs` (130 struktur) – tablet poziomo i pionowo, telefon.
   - Zrzuty: `wizja/oko-oczodol.jpg`.
   - Następne (nie zaczęte): `o-powieki-i-lzy` jako trzeci dział tego samego ekranu – dopisać dział w `DZIALY` i widoki w `oko/src/widoki.js`, bryły w `oko/model/` (gotowe siatki: FJ1299 gruczoł, FJ1324 i FJ1328 tarczki, FJ1298 kanaliki, FJ1301 jeziorko, FJ1309 woreczek, FJ1302 przewód), miejsce na trzeci przycisk na telefonie jest wyliczone na styk.
+- 30.12 – PORZĄDKI W SPISACH I REJESTRACH (kolejka ze stanem z plików, własne widoki w scenach, przewód słuchowy wewnętrzny, `tryby` w spisie, karta a przełącznik oka na telefonie): start.

@@ -213,27 +213,27 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | scena A | scena B | wspólne | udział (wszystkich) | udział krótszej | ta sama paczka |
 |---|---|---|---|---|---|
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | tak |
-| `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | tak |
+| `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | nie |
 | `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | tak |
 | `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | tak |
-| `s-nerw-szczekowy` | `s-zwoj-skrzydlowo-podniebienny` | 27 | 50% | 84% | tak |
+| `s-nerw-szczekowy` | `s-zwoj-skrzydlowo-podniebienny` | 27 | 50% | 84% | nie |
 | `s-przekroj-czolowy-skrzyzowanie` | `s-przekroj-czolowy-rogi-przednie` | 19 | 50% | 83% | tak |
 | `s-drogi-rdzenia-na-przekroju` | `s-somatotopia-rdzenia` | 9 | 19% | 82% | tak |
 | `s-niskowzgorze` | `s-przekroj-czolowy-miedzymozgowia` | 16 | 34% | 80% | nie |
 | `s-opony-mozgowia-przekroj` | `s-ziarnistosci` | 8 | 32% | 80% | tak |
 | `s-jadra-rdzenia` | `s-jadra-rogu-przedniego` | 10 | 32% | 77% | tak |
-| `s-nerw-zuchwowy` | `s-zwoj-podzuchwowy` | 10 | 17% | 77% | tak |
-| `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | tak |
-| `s-nerw-zuchwowy` | `s-zwoj-uszny` | 15 | 25% | 75% | tak |
+| `s-nerw-zuchwowy` | `s-zwoj-podzuchwowy` | 10 | 17% | 77% | nie |
+| `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | nie |
+| `s-nerw-zuchwowy` | `s-zwoj-uszny` | 15 | 25% | 75% | nie |
 | `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | tak |
 | `s-przekroj-skrzyzowanie-wsteg` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 17 | 52% | 74% | tak |
-| `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | tak |
+| `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | nie |
 | `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | tak |
 | `s-droga-przedsionkowa` | `s-droga-przedsionkowo-rdzeniowa` | 8 | 28% | 73% | tak |
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | tak |
-| `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | tak |
+| `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | nie |
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
 | `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | tak |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | tak |
@@ -249,7 +249,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-miedzymozgowie-podzial` | `s-miedzymozgowie-przekroj-posrodkowy` | 15 | 33% | 65% | nie |
 | `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | tak |
 | `s-wzgorze-blaszki` | `s-przekroj-czolowy-miedzymozgowia` | 11 | 22% | 65% | nie |
-| `s-wzgorze-wejscia-wyjscia` | `s-wzgorze-specyficzne` | 11 | 21% | 65% | tak |
+| `s-wzgorze-wejscia-wyjscia` | `s-wzgorze-specyficzne` | 11 | 21% | 65% | nie |
 | `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | tak |
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
@@ -260,8 +260,8 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | tak |
 | `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | nie |
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
-| `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | tak |
-| `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | tak |
+| `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | nie |
+| `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | nie |
 | `s-przekroj-wzgorki-gorne` | `s-przekroj-wzgorki-dolne` | 17 | 40% | 61% | tak |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-budowa-polkuli` | 11 | 20% | 61% | tak |
 | `s-hipokamp-przekroj` | `s-rog-dolny` | 15 | 41% | 60% | tak |
@@ -294,27 +294,6 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (22)
+## Ostrzeżenia skryptu (0)
 
-- `s-splot-ledzwiowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-nerw-udowy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-cialo-suteczkowate`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-drogi-rdzeniowo-opuszkowe`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-droga-czerwienno-rdzeniowa`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-tetnice-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-zyly-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-tetnice-mozgowia-drzewko`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-zyly-glebokie`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-zatoki-uklad`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-splyw-zatok`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-przekroj-rdzenia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-galka-przekroj`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-naczynia-powiek`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-droga-lez`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-naczynia-galki`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-tetnica-oczna`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-zyly-oczne`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-tetnice-ucha`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-naczynia-blednika`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-skora-warstwy`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
-- `s-sutek-naczynia`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”
+Brak.

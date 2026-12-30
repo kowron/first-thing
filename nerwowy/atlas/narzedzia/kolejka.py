@@ -3,8 +3,15 @@
 
 Uruchomienie z katalogu atlasu:   python3 narzedzia/kolejka.py
 
-Czyta:  dane/sceny_*.json, dane/rejestr_*.json (tylko czyta)
+Czyta:  dane/sceny_*.json, dane/rejestr_*.json (tylko czyta) oraz – po to, żeby wiedzieć, co już zrobione – to, co jest na dysku:
+        dane/nerwy/ (kolejnosc.txt, pliki okolic, gotowe/*.json, okolice.json), schematy/s/, spacer/dane/, oko/
 Pisze:  dane/kolejka.json, dane/kolejka.md, dane/kolejka_uwagi.md
+
+Stan pozycji nie jest nigdzie wpisany ręcznie (funkcja `zbudowane`):
+  okolica 3D – ma plik dane/nerwy/<nazwa>.py i wiersz w kolejnosc.txt (nazwy od „_” to robocze, nie liczą się) albo jest osobnym ekranem (spacer po uchu, oko);
+  widok      – stoi w zbudowanej okolicy (dane/nerwy/gotowe/) albo na ekranie oka;
+  schemat    – jest plik schematy/s/<id>.js, który nie zaczyna się od „// SZKIC”.
+"Zrobione" nie znaczy „sprawdzone”: skrypt patrzy tylko, czy rzecz istnieje.
 
 Widok (lista `widoki` w pliku scen) to ujęcie okolicy 3D z własnym zestawem podpisów: ma pozycję w kolejce, ale nie ma
 paczki – robi go autor okolicy. Sceny z listy `wycofane` są poza kolejką.
@@ -226,18 +233,76 @@ def glowny(wp):
     return sorted(wp, key=lambda v: (-len(lista(v['s'].get('struktury'))), klucz_swiata(v['swiat'])))[0]
 
 
-def stan_sceny(ident, rodzaj, okolice_silnika, spacer=False):
-    if ident in WZORY:
-        return 'gotowa jako wzór'
-    if spacer:                                     # okolica zrobiona jako świat do chodzenia (katalog spacer/)
-        return 'zrobiona jako spacer'
+# ---------------------------------------------------------------------------- stan: co naprawdę jest zbudowane
+
+# widoki z plików scen, które pokazuje osobny ekran oka: identyfikator sceny → klawisz widoku w oko/src/widoki.js
+EKRAN_OKA = {'s-dno-oka': 'dno', 's-twardowka': 'twardowka', 's-miesnie-galki': 'miesnie', 's-przyczepy-miesni': 'przyczepy'}
+DO_ZROBIENIA = 'do zrobienia'
+
+
+def zbudowane():
+    """wszystko, co już istnieje: okolice z plików, widoki w nich, ekrany oka i ucha, pliki schematów"""
+    z = {'okolice': set(), 'widoki': set(), 'oko': set(), 'widoki_oka': set(), 'spacer': (ATLAS / 'spacer' / 'dane' / 'ucho-model.json').exists(), 'schematy': set()}
+    nerwy = DANE / 'nerwy'
+    for wiersz in (nerwy / 'kolejnosc.txt').read_text(encoding='utf-8').splitlines():
+        n = wiersz.strip()
+        if not n or n.startswith(('#', '_')) or not (nerwy / f'{n}.py').exists():
+            continue
+        g = nerwy / 'gotowe' / f'{n}.json'
+        d = czytaj(g) if g.exists() else None
+        if d is None:
+            ostrzez(f'okolica `{n}` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/{n}.json – jej widoki liczone jako niezrobione')
+        ok = (d or {}).get('okolica') or 'o-' + n.replace('_', '-')
+        z['okolice'].add(ok)
+        z['widoki'] |= {(ok, v['id']) for v in ((d or {}).get('widok') or {}).get('widoki') or []}
+    cala = (czytaj(nerwy / 'okolice.json') or {}).get('o-cala-postac')     # cała postać nie ma pliku .py: jej kamera i nazwy są w okolice.json
+    if cala:
+        z['okolice'].add('o-cala-postac')
+        z['widoki'] |= {('o-cala-postac', v['id']) for v in cala.get('widoki') or []}
+    oko = ATLAS / 'oko'
+    if (oko / 'dane' / 'spis.json').exists():
+        z['oko'] = {w[0] for w in (czytaj(oko / 'dane' / 'spis.json') or {}).get('ok') or []}
+        klawisze = set(re.findall(r'^  (\w+): \{', (oko / 'src' / 'widoki.js').read_text(encoding='utf-8'), re.M))
+        z['widoki_oka'] = {i for i, k in EKRAN_OKA.items() if k in klawisze}
+        for i in sorted(set(EKRAN_OKA) - z['widoki_oka']):
+            ostrzez(f'tabela EKRAN_OKA: w oko/src/widoki.js nie ma widoku `{EKRAN_OKA[i]}` (`{i}`)')
+    for f in (ATLAS / 'schematy' / 's').glob('*.js'):
+        with f.open(encoding='utf-8') as h:
+            if not h.readline().startswith('// SZKIC'):
+                z['schematy'].add(f.stem)
+    return z
+
+
+def stan_sceny(ident, rodzaj, okolica, z, spacer=False):
     if rodzaj == 'okolica 3D':
-        plik = ATLAS / 'dane' / 'nerwy' / (ident[2:].replace('-', '_') + '.py')
-        return 'jest w postaci podstawowej' if ident in okolice_silnika or plik.exists() else 'do zrobienia'
-    if rodzaj == 'schemat' and (ATLAS / 'schematy' / 's' / f'{ident}.js').exists():
-        ostrzez(f'`{ident}`: plik schematu już istnieje w schematy/s/, choć to nie wzór – stan „jest plik schematu”')
-        return 'jest plik schematu'
-    return 'do zrobienia'
+        if spacer:                                 # okolica zrobiona jako świat do chodzenia (katalog spacer/)
+            return 'zrobiona jako spacer' if z['spacer'] else DO_ZROBIENIA
+        if ident in z['oko']:
+            return 'zrobiona na ekranie oka'
+        return 'zrobiona' if ident in z['okolice'] else DO_ZROBIENIA
+    if rodzaj == 'widok':
+        if ident in z['widoki_oka']:
+            return 'zrobiony na ekranie oka'
+        return 'zrobiony' if (okolica, ident) in z['widoki'] else DO_ZROBIENIA
+    if ident in z['schematy']:
+        return 'gotowa jako wzór' if ident in WZORY else 'zrobiony'
+    return DO_ZROBIENIA
+
+
+def zmyslowa(p):
+    """do którego z dwóch trybów liczyć pozycję (scena z obu trybów – raz, według części atlasu, do której należy)"""
+    return p['tryb'] == 'zmysły' or p['tryb'] == 'oba' and p['swiat'] in SWIATY_ZMYSLOW
+
+
+def postep(pozycje):
+    """{dział: {co: [zrobione, wszystkie]}}"""
+    wyn = OrderedDict()
+    for dzial, pasuje in (('układ nerwowy', lambda p: not zmyslowa(p)), ('zmysły', zmyslowa), ('razem', lambda p: True)):
+        wyn[dzial] = OrderedDict()
+        for co, rodzaj in (('okolice3d', 'okolica 3D'), ('widoki', 'widok'), ('schematy', 'schemat')):
+            g = [p for p in pozycje if p['rodzaj'] == rodzaj and pasuje(p)]
+            wyn[dzial][co] = [sum(p['stan'] != DO_ZROBIENIA for p in g), len(g)]
+    return wyn
 
 
 def bryly_sceny(g, wp, pelne):
@@ -269,7 +334,7 @@ def trud(p):
     if p['rodzaj'] == 'okolica 3D':
         b = p['bryly']
         braki = b['do zbudowania'] + b['częściowe'] / 2
-        skl = OrderedDict([('stan', 0 if p['stan'] != 'do zrobienia' else 1), ('struktury', prog(n, (41, 56))),
+        skl = OrderedDict([('stan', 0 if p['stan'] != DO_ZROBIENIA else 1), ('struktury', prog(n, (41, 56))),
                            ('praca', praca), ('bryły', prog(braki, (5, 15, 30))), ('widoki', prog(len(p['widoki']), (3, 7)))])
     else:
         r = p['rodzina']
@@ -299,11 +364,7 @@ def zbuduj(wpisy, opisy, pelne):
                 if x['id'] not in po_id:
                     ostrzez(f'sceny_{sw}.json: `opis.schematy_w_innych_plikach` wymienia `{x["id"]}`, której nie ma w żadnym pliku')
 
-    okolice_silnika = set()
-    if (DANE / 'nerwy' / 'okolice.json').exists():
-        okolice_silnika = set(czytaj(DANE / 'nerwy' / 'okolice.json') or {})
-    else:
-        ostrzez('brak dane/nerwy/okolice.json – stan okolic ustalany tylko po plikach .py')
+    gotowe = zbudowane()
 
     poz = OrderedDict()
     for ident, wp in po_id.items():
@@ -407,7 +468,7 @@ def zbuduj(wpisy, opisy, pelne):
                 p['bryly_zrodlo'] = zr
         p['strony'] = strony or None
         p['ryciny'] = list(ryciny.values())
-        p['stan'] = stan_sceny(ident, rodzaj, okolice_silnika, any(w['s'].get('spacer') for w in wp))
+        p['stan'] = stan_sceny(ident, rodzaj, p.get('okolica'), gotowe, any(w['s'].get('spacer') for w in wp))
         p['zaleznosci'] = []
         p['adnotacje'] = adnotacje
         p['_wp'] = kol_wp
@@ -678,9 +739,9 @@ def krzyz(poz, klucz, porzadek, nazwa, fale):
     wier = []
     for k in obecne:
         g = [p for p in poz if klucz(p) == k]
-        wier.append([k] + [sum(p['fala'] == f for p in g) for f in fale] + [len(g), sum(p['stan'] == 'gotowa jako wzór' for p in g)])
-    wier.append(['**razem**'] + [sum(p['fala'] == f for p in poz) for f in fale] + [len(poz), sum(p['stan'] == 'gotowa jako wzór' for p in poz)])
-    return tabela([nazwa] + [f'fala {f}' if f is not None else 'bez fali' for f in fale] + ['razem', 'w tym gotowe'], wier)
+        wier.append([k] + [sum(p['fala'] == f for p in g) for f in fale] + [len(g), sum(p['stan'] != DO_ZROBIENIA for p in g)])
+    wier.append(['**razem**'] + [sum(p['fala'] == f for p in poz) for f in fale] + [len(poz), sum(p['stan'] != DO_ZROBIENIA for p in poz)])
+    return tabela([nazwa] + [f'fala {f}' if f is not None else 'bez fali' for f in fale] + ['razem', 'w tym zrobione'], wier)
 
 
 def rachunek(wpisy, poz):
@@ -702,7 +763,7 @@ WZOR_TRUDU = """**`trud` 1–4** to suma punktów z cech, które da się policzy
 
 | cecha | schemat | okolica 3D |
 |---|---|---|
-| wzór / stan | rodzina z gotowym wzorem (__WZORY__) 0 · „Przekrój” z płytką, która już jest w `przekroje.js` 1 · każda inna rodzina i „do ustalenia” 2 | jest w postaci podstawowej 0 · do zrobienia 1 |
+| wzór / stan | rodzina z gotowym wzorem (__WZORY__) 0 · „Przekrój” z płytką, która już jest w `przekroje.js` 1 · każda inna rodzina i „do ustalenia” 2 | zrobiona 0 · do zrobienia 1 |
 | liczba struktur | do 18: 0 · 19–28: 1 · od 29: 2 | do 40: 0 · 41–55: 1 · od 56: 2 |
 | praca według autora | mała 0 · średnia 1 · duża 2 | mała 0 · średnia 1 · duża 2 |
 | budowanie od zera | brak potrzebnej płytki przekroju (zapisany w pliku) +1 | bryły do zbudowania + połowa częściowych: poniżej 5: 0 · od 5: 1 · od 15: 2 · od 30: 3 |
@@ -720,8 +781,9 @@ def markdown(poz, wpisy, lp):
     sch = [p for p in P if p['rodzaj'] == 'schemat']
     m = ['# Kolejka budowy scen atlasu', '',
          'Plik generowany: `python3 narzedzia/kolejka.py` (z katalogu atlasu). Nie poprawiać ręcznie. Pełne dane: `kolejka.json`; niezgodności do rewizji: `kolejka_uwagi.md`.', '',
-         f'**{len(P)} pozycji: {len(ok)} okolic 3D, {len(wid)} widoków tych okolic i {len(sch)} schematów.** Gotowe jako wzór: {sum(p["stan"] == "gotowa jako wzór" for p in P)}; '
-         f'okolice w postaci podstawowej: {sum(p["stan"] == "jest w postaci podstawowej" for p in P)}; do zrobienia od początku: {sum(p["stan"] == "do zrobienia" for p in ok)} okolic i {sum(p["stan"] == "do zrobienia" for p in sch)} schematów.', '',
+         f'**{len(P)} pozycji: {len(ok)} okolic 3D, {len(wid)} widoków tych okolic i {len(sch)} schematów.**', '',
+         '## Stan prac (zrobione / wszystkie)', '', 'Z tego, co jest na dysku (zasady w nagłówku skryptu). „Zrobione” nie znaczy „sprawdzone”. Scena należąca do obu trybów liczy się raz, według swojej części atlasu; sceny wycofane nie liczą się wcale.', '',
+         tabela(['dział', 'okolice 3D', 'widoki', 'schematy'], [[d, *(f'{a} / {b}' for a, b in x.values())] for d, x in postep(P).items()]), '',
          'Powierzchnie i miejsca pokazuje 3D (widoki okolic), schematy są proste i dotyczą jednej struktury albo jednej myśli.',
          '', '## Rachunek', '', rachunek(wpisy, poz), '']
     m += ['## Świat × fala', '', 'Scena wspólna liczy się raz, w świecie głównym (`swiat`).', '']
@@ -1003,7 +1065,8 @@ def main():
                               ('odmiana', 'odmiana rodziny, gdy wynika z formy'), ('razem_z', 'sceny do zrobienia razem'), ('widoki', 'okolica: jej widoki'), ('okolica', 'widok: okolica 3D, w której się pokazuje'), ('styl', 'widok: powierzchnia / szkło / miejsca / pola'),
                               ('paczka', 'grupa schematów dla jednego wykonawcy (lista w `paczki`); okolice i widoki jej nie mają')])),
         ('liczby', OrderedDict([('pozycje', len(czyste)), ('okolice3d', sum(p['rodzaj'] == 'okolica 3D' for p in czyste)),
-                                ('widoki', sum(p['rodzaj'] == 'widok' for p in czyste)), ('schematy', sum(p['rodzaj'] == 'schemat' for p in czyste)), ('wycofane', len(WYCOFANE)), ('paczki', len(lp))])),
+                                ('widoki', sum(p['rodzaj'] == 'widok' for p in czyste)), ('schematy', sum(p['rodzaj'] == 'schemat' for p in czyste)), ('wycofane', len(WYCOFANE)), ('paczki', len(lp)),
+                                ('zrobione_wszystkie', postep(czyste))])),
         ('zrodla', bez_powtorek(w['plik'] for w in wpisy)),
     ])
     js = ('{\n"opis": ' + json.dumps(naglowek, ensure_ascii=False) + ',\n"kolejka": [\n' + ',\n'.join(json.dumps(p, ensure_ascii=False) for p in czyste)
@@ -1021,6 +1084,9 @@ def main():
     print('rodziny:', dict(Counter(p['rodzina'] for p in czyste).most_common()))
     print('paczki:', len(lp), 'z', sum(len(q['schematy']) for q in lp), 'schematami; razem_z:', len(rz['grupy']), 'grup; dodatkowe pary z progu:', len(rz['po_strukturach']))
     print('niezgodności:', dict(ile))
+    print('\nStan prac – zrobione / wszystkie (sceny wycofane nie liczą się):')
+    for dzial, x in postep(czyste).items():
+        print(f'  {dzial + ":":16}' + '   '.join(f'{nazwa} {x[k][0]:3} / {x[k][1]:<3}' for k, nazwa in (('okolice3d', 'okolice 3D'), ('widoki', 'widoki'), ('schematy', 'schematy'))))
 
 
 if __name__ == '__main__':
