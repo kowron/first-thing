@@ -205,3 +205,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Do decyzji właściciela: stare brzmienia zdań zostają w historii publicznego repozytorium (usunięcie = przepisanie historii; nie robimy bez zgody).
 - Uruchomione: półkule z zewnątrz (4 okolice, 23 widoki; ten sam autor co pień), porządki 3 (11 własnych widoków pnia do scen, 47 krótkich podpisów, próba dotykowa, trzy niesprawdzone rzeczy). Wygląd przekrojów i dróg – w toku, obraz przed/po wysłany właścicielowi.
 - Następne: wysyłka strony roboczej po zakończeniu wyglądu przekrojów i porządków 3; masowa produkcja 198 schematów w nowym wyglądzie; partia 5 (półkule w głąb).
+
+### 30.12, ok. 21:30 – wygląd przekrojów gotowy, masowa produkcja ruszyła
+- Autor wyglądu (Opus xhigh, ok. 280 tys. tokenów): malarz tkanki, 67 podkładów w `schematy/plytki/`, 16 wzorców, instrukcja w `BRIEF_SCHEMAT.md` p. 5 i 7, stan w `schematy/STAN_PRZEKROJE.md`; commit `b87da80`. Zostało 198 schematów: 37 „dróg” to schematy połączeń, 48 prawie gotowych, 36 trochę dorysować, 41 dużo dorysować, 36 bez podkładu.
+- Uwagi: kontrola dotyku złagodzona w tych rodzinach (pole 6–12 px = uwaga) – sprawdzić palcem na tablecie; nowe wzorce nieoglądane w trybie nocnym; limit paczek obrazów do podniesienia (zlecone autorowi schematów).
+- Pracują (5 punktów): półkule z zewnątrz (Opus high), masowa produkcja schematów paczkami po 50 z arkuszami `schematy/_robocze/arkusz-paczka-N.png` (Sonnet xhigh), porządki 3 (Sonnet xhigh), wysyłka strony roboczej (Sonnet xhigh).
+- Gdy zwolnią się 2 punkty: okolice zmysłów (autor oka: `o-powieki-i-lzy`, potem ucho/błędnik/trąbka, język, skóra).
