@@ -148,7 +148,7 @@ const atlas = await AtlasNerwowy.otworz(pustyElementZWysokoscia, { baza: 'atlas/
 | `diag()`, `napisy.lista()` | liczby do pomiarów; położenie napisów (do testów nakładania) |
 | `zwolnij()` | zamknięcie i zwolnienie pamięci |
 
-**Tryby.** Okolica i schemat należą do „Zmysłów”, gdy ich scena w `dane/sceny_*.json` ma `tryb: "zmysly"`; bez tego pola – do „Układu nerwowego”. Spis pokazuje bieżący tryb, szukanie oba, z oznaczeniem. Kamea zmysłu pojawia się na postaci, gdy powstanie pierwsza jego okolica (oko, ucho, węch, smak, skóra; przy kilku zmysłach w jednym rejestrze rozstrzyga pole `zmysl` w `widok`).
+**Tryby.** Okolica i schemat należą do „Zmysłów”, gdy ich scena w `dane/sceny_*.json` ma `tryb: "zmysly"`; bez tego pola – do „Układu nerwowego”. Schemat wspólny obu trybów ma w spisie schematów dodatkowo `tryby: ['uklad', 'zmysly']`: jest na liście w obu, a wybranie go z szukania nie zmienia trybu. Spis pokazuje bieżący tryb, szukanie oba, z oznaczeniem. Kamea zmysłu pojawia się na postaci, gdy powstanie pierwsza jego okolica (oko, ucho, węch, smak, skóra; przy kilku zmysłach w jednym rejestrze rozstrzyga pole `zmysl` w `widok`).
 
 **Karta** bierze dane w tej kolejności: `O.karta(...)` z pliku okolicy → rejestr i sceny (segmenty, włókna, mięśnie, strony) → powiązania w modelu (rodzic, gałęzie). Czego nie ma w danych, tego karta nie pokazuje.
 

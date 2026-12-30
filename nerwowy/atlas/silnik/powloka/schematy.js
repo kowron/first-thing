@@ -11,7 +11,7 @@ export class Schematy {
   async wczytajSpis() { if (this.P.o.schematy === false) return; try { if (!self.ATLAS_SCHEMATY) await skrypt(this.baza + 'spis.js' + this.w); this.spis = (self.ATLAS_SCHEMATY || []).filter(s => s && s.id && s.tytul).sort((a, b) => (a.kolej || 0) - (b.kolej || 0)); if (this.spis.length) this.P.rys(); } catch (e) { this.P.blad(e, true); } }
   /** kod i style schematów – dopiero przy pierwszym otwarciu; razem z nazwami struktur, których nie ma na postaci */
   podsystem() { return (this.pod ||= (async () => { await Promise.all([self.AtlasSchematy ? null : skrypt(this.baza + 'schematy.js' + this.w), arkusz(this.baza + 'schematy.css' + this.w), this.P.wczytajRejestr()]); if (!self.AtlasSchematy) throw new Error('Plik schematów jest pusty'); return self.AtlasSchematy; })().catch(e => { this.pod = null; throw e; })); }
-  wTrybie() { return this.spis.filter(s => (s.tryb || 'uklad') === this.P.A.tryb); }
+  wTrybie() { return this.spis.filter(s => (s.tryby || [s.tryb || 'uklad']).includes(this.P.A.tryb)); }
   /** schematy okolicy: najpierw te, dla których jest okolicą główną */
   okolicy(id) { const q = this.P.A.D.spis.okolice[id], L = (q && q.sch) || [], m = s => { const a = L.indexOf(s.id), b = (s.okolice || []).indexOf(id); return a >= 0 ? a : b >= 0 ? 100 + b : -1; }; return this.spis.filter(s => m(s) >= 0).sort((a, b) => m(a) - m(b)); }
   /** schemat dla struktury: ten, który jest o niej; potem z bieżącej okolicy; potem najmniejszy */
