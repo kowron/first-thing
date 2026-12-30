@@ -163,7 +163,7 @@ O.z_modelu('nerw twarzowy', ['Facial nerve (VII).l'], zr='za', start=(11, -74, 1
 
 ```python
 O.karta('nerw pachowy', skad='pęczek tylny splotu ramiennego', porusza='m. naramienny, m. obły mniejszy', czuje='skóra nad m. naramiennym',
-        droga=['przed m. podłopatkowym', 'przez otwór czworoboczny, z t. tylną okalającą ramię', 'wokół szyjki chirurgicznej kości ramiennej'],
+        droga=['przed m. podłopatkowym', 'razem z tętnicą okalającą ramię tylną mija otwór czworoboczny', 'okrąża kość ramienną na szyjce chirurgicznej'],
         uszkodzenie='prawie nie da się odwieść ramienia', strony='45–46')
 ```
 

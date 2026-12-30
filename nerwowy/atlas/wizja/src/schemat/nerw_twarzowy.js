@@ -50,7 +50,7 @@ export function odcinki() {
   };
 }
 export function rysuj(host) {
-  const svg = el('svg', { viewBox: '0 0 1280 800', class: 'schemat drzewko', preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'Drzewko nerwu twarzowego prawego, widok z boku' }, host), D = definicje(svg); defZnakow(D);
+  const svg = el('svg', { viewBox: '0 0 1280 800', class: 'schemat drzewko', preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'Rozgałęzienia prawego nerwu twarzowego widziane z boku' }, host), D = definicje(svg); defZnakow(D);
   const S = new Nici(svg, { szer: 4.1, przerwa: .25, krok: 4, odcinki: odcinki(), nici: nici() }), O = S.o.odcinki;
   D.insertAdjacentHTML('beforeend', '<linearGradient id="g-kosc" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#FDFBFF"/><stop offset=".55" stop-color="#EFE8F8"/><stop offset="1" stop-color="#D9CCEC"/></linearGradient><filter id="f-wglab" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="800"><feOffset dx="0" dy="3" in="SourceAlpha" result="o"/><feGaussianBlur stdDeviation="3" in="o" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="c"/><feFlood flood-color="#4A2E88" flood-opacity=".5"/><feComposite in2="c" operator="in" result="d"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="d"/></feMerge></filter>');
   const t = el('g', { class: 'tlo-schematu' }, svg), plyta = (d, f) => { const g = el('g', { filter: 'url(#f-cien2)' }, t); el('path', { d, fill: f, stroke: '#fff', 'stroke-width': 3.2, 'stroke-linejoin': 'round' }, g); el('path', { d, fill: 'none', stroke: '#C2B0DE', 'stroke-width': 1 }, t); };

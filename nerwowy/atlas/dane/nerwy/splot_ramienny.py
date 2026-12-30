@@ -45,5 +45,5 @@ O.nerw('korzeń przyśrodkowy nerwu pośrodkowego', [(133.5, -94, 1297), (143, -
 # ——— pole skóry (s. 46, 85–88) ———
 O.pole('ramie-boczne', [((222, -70, 1290), (226, -72, 1185), 36)], obok=['ramie-tylne', 'ramie-przysrodkowe', 'przedramie-boczne'], s_='46')
 O.karta('nerw pachowy', skad='pęczek tylny splotu ramiennego', porusza='m. naramienny, m. obły mniejszy', czuje='skóra nad m. naramiennym', uszkodzenie='prawie nie da się odwieść ramienia', strony='45–46',
-        droga=['przed m. podłopatkowym', 'przez otwór czworoboczny, z t. tylną okalającą ramię', 'wokół szyjki chirurgicznej kości ramiennej'])
+        droga=['przed m. podłopatkowym', 'razem z tętnicą okalającą ramię tylną mija otwór czworoboczny', 'okrąża kość ramienną na szyjce chirurgicznej'])
 if __name__ == '__main__': O.zapisz()

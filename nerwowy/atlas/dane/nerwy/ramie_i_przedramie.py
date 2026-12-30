@@ -49,5 +49,5 @@ O.karta('nerw pośrodkowy', skad='pęczek boczny i przyśrodkowy', porusza='zgin
 O.karta('nerw łokciowy', skad='pęczek przyśrodkowy splotu ramiennego', porusza='drobne mięśnie ręki', czuje='przyśrodkowa część ręki', uszkodzenie='ręka szponiasta', strony='62–68',
         droga=['po przyśrodkowej stronie tętnicy pachowej', 'przebija przegrodę międzymięśniową przyśrodkową', 'w bruździe za nadkłykciem przyśrodkowym', 'między głowami zginacza łokciowego, dalej przy t. łokciowej na rękę'])
 O.karta('nerw mięśniowo-skórny', skad='pęczek boczny splotu ramiennego', porusza='przednie mięśnie ramienia', czuje='boczna strona przedramienia', uszkodzenie='słabsze zginanie w łokciu', strony='47–51',
-        droga=['przebija m. kruczo-ramienny', 'biegnie między m. dwugłowym a m. ramiennym', 'nad łokciem wychodzi pod skórę jako n. skórny boczny przedramienia'])
+        droga=['przebija m. kruczo-ramienny', 'przebiega pod m. dwugłowym, leżąc na m. ramiennym', 'nad łokciem wychodzi pod skórę jako n. skórny boczny przedramienia'])
 if __name__ == '__main__': O.zapisz()

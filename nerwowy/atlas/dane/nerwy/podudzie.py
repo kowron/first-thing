@@ -29,8 +29,8 @@ O.pole('golen-boczna', [((126, -74, 385), (120, -72, 200), 38), ((120, -72, 200)
 O.pole('lydka', [((66, 2, 330), (76, -6, 200), 38), ((76, -6, 200), (78, -28, 60), 28)], obok=['golen-przysrodkowa', 'golen-boczna', 'udo-tylne', 'stopa-boczna', 'podeszwa'], s_='126')
 # ——— miejsca ———
 O.miejsce('szyjka strzałki', pkt('szyjka-strzalki'), prom=7, poziom=3, od='nerw strzałkowy wspólny', widok=[100, 5])
-O.karta('nerw piszczelowy', skad='silniejsza gałąź końcowa n. kulszowego', porusza='zginacze podudzia i mięśnie podeszwy', czuje='tył podudzia, pięta i podeszwa', strony='126–134',
-        droga=['pionowo przez dół podkolanowy', 'pod łukiem ścięgnistym m. płaszczkowatego', 'między powierzchowną a głęboką grupą zginaczy', 'w kanale kostki przyśrodkowej dzieli się na nerwy podeszwowe'])
-O.karta('nerw strzałkowy wspólny', skad='słabsza gałąź końcowa n. kulszowego', porusza='mięśnie boczne i przednie goleni, grzbiet stopy', czuje='przednio-boczna strona goleni, grzbiet stopy', uszkodzenie='stopa bezwładnie opada – chód ptasi (koguci)', strony='134–141',
-        droga=['bocznie w dole podkolanowym', 'owija się wokół szyjki strzałki', 'w m. strzałkowym długim dzieli się na nerw powierzchowny i głęboki'])
+O.karta('nerw piszczelowy', skad='grubsza z dwóch gałęzi, na które dzieli się n. kulszowy', porusza='zginacze podudzia i mięśnie podeszwy', czuje='tył podudzia, pięta i podeszwa', strony='126–134',
+        droga=['pionowo przez dół podkolanowy', 'przez ścięgnisty łuk, który tworzy m. płaszczkowaty', 'w szczelinie dzielącej zginacze powierzchowne od głębokich', 'w kanale kostki przyśrodkowej dzieli się na nerwy podeszwowe'])
+O.karta('nerw strzałkowy wspólny', skad='cieńsza z dwóch gałęzi, na które dzieli się n. kulszowy', porusza='mięśnie boczne i przednie goleni, grzbiet stopy', czuje='przednio-boczna strona goleni, grzbiet stopy', uszkodzenie='stopa bezwładnie opada – chód ptasi (koguci)', strony='134–141',
+        droga=['bocznie w dole podkolanowym', 'okrąża szyjkę strzałki', 'w m. strzałkowym długim dzieli się na nerw powierzchowny i głęboki'])
 if __name__ == '__main__': O.zapisz()

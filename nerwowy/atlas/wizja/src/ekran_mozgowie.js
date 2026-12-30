@@ -3,12 +3,12 @@
 import { Scena, tekstura } from './3d/scena.js'; import { siatki } from './3d/paczki.js'; import { gesty } from './3d/gesty.js'; import { Podpisy } from './3d/podpisy.js'; import { h, ik, ZNAK, guzik } from './ui.js';
 const B = { 'j-ogon': '#9A78EA', 'j-skorupa': '#C584DF', 'j-gb': '#EFB3DC', 'j-wzgorze': '#8088EA', 'j-hip': '#B4A9F1', 'j-migd': '#A85BB0', 'j-podw': '#D6B9EF', 'j-sutk': '#B384D6', 'j-czerw': '#D891B6', 'w-cm': '#ffffff', 'w-sklep': '#FFE9C2', 'w-spo': '#FFE2B0', 'k-boczna': '#6CC3DC', 'k-trzecia': '#4FB1D0', 'k-czwarta': '#7FD0E2', 'k-wod': '#4FB1D0', splot: '#D98AA0', przegroda: '#EDE4F7', 'n-pasmo': '#ffffff', 'n-skrz': '#ffffff' };
 export const STRUKTURY_MOZGU = {   // Bochenek, ośrodkowy, s. 400–401 i strony przy opisach
-  'j-ogon': ['Jądro ogoniaste', 'nucleus caudatus', 'Zatacza łuk w ścianie komory bocznej.', [['Części', ['głowa – w ścianie rogu przedniego', 'trzon – w ścianie części środkowej', 'ogon – w rogu dolnym']], ['Razem ze skorupą', ['tworzy prążkowie']]], '400', 'jądro podkorowe'],
+  'j-ogon': ['Jądro ogoniaste', 'nucleus caudatus', 'Wygina się łukiem i współtworzy ścianę komory bocznej.', [['Części', ['głowa: ściana rogu przedniego', 'trzon: ściana części środkowej', 'ogon – w rogu dolnym']], ['Razem ze skorupą', ['tworzy prążkowie']]], '400', 'jądro podkorowe'],
   'j-skorupa': ['Skorupa', 'putamen', 'Boczna część jądra soczewkowatego.', [['Razem z jądrem ogoniastym', ['tworzy prążkowie – mają taką samą budowę']]], '400', 'jądro podkorowe'],
   'j-gb': ['Gałka blada', 'globus pallidus', 'Przyśrodkowa część jądra soczewkowatego.', null, '400', 'jądro podkorowe'],
   'j-wzgorze': ['Wzgórze', 'thalamus', 'Największe skupisko istoty szarej międzymózgowia.', [['Powierzchnie', ['górna i przyśrodkowa', 'dolna', 'boczna – pokryta blaszką rdzenną zewnętrzną']]], '272', 'międzymózgowie'],
-  'j-hip': ['Hipokamp', 'hippocampus', 'Kora wpuklona do rogu dolnego komory bocznej przez bruzdę hipokampa.', [['Należy do', ['układu limbicznego']]], '400', 'układ limbiczny'],
-  'j-migd': ['Ciało migdałowate', 'corpus amygdaloideum', 'W płacie skroniowym, ku górze i do przodu od rogu dolnego komory bocznej.', [['Należy do', ['układu limbicznego']]], '400–401', 'jądro podkorowe'],
+  'j-hip': ['Hipokamp', 'hippocampus', 'Fałd kory, który bruzda hipokampa wciska w róg dolny komory bocznej.', [['Należy do', ['układu limbicznego']]], '400', 'układ limbiczny'],
+  'j-migd': ['Ciało migdałowate', 'corpus amygdaloideum', 'Leży w płacie skroniowym, przed końcem rogu dolnego komory bocznej i nad nim.', [['Należy do', ['układu limbicznego']]], '400–401', 'jądro podkorowe'],
   'k-boczna': ['Komora boczna', 'ventriculus lateralis', 'Wewnątrz półkuli.', [['Części', ['część środkowa', 'róg przedni, dolny i tylny']], ['Łączy się', ['z komorą trzecią przez otwór międzykomorowy']]], '400', 'układ komorowy'],
   'k-trzecia': ['Komora trzecia', 'ventriculus tertius', 'Wąska, czworoboczna szczelina w płaszczyźnie pośrodkowej.', null, '268', 'układ komorowy'],
   'w-cm': ['Ciało modzelowate', 'corpus callosum', 'Największe spoidło – łączy korę nową obu półkul.', null, '401', 'włókna spoidłowe'],

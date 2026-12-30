@@ -43,7 +43,7 @@ O.miejsce('biegun przedni wzgórza', (7.5, -98.3, 1562), prom=2.5, poziom=4); O.
 O.miejsce('otwór międzykomorowy', (2.6, -97.6, 1560.2), prom=2, poziom=3)
 O.miejsce('bruzda guzowo-lejkowa', (1.8, -100.4, 1538.4), prom=1.6, poziom=4); O.miejsce('wyniosłość woreczkowa', srd(-97.4, 1539.6), prom=1.6, poziom=4, strona='S')
 O.miejsce('jama przegrody przezroczystej', srd(-110, 1566), prom=2, poziom=4, strona='S')
-O.karta('zrost międzywzgórzowy', uwaga='zmienny co do wielkości i kształtu; niekiedy w ogóle nie występuje', strony='270')
+O.karta('zrost międzywzgórzowy', uwaga='bywa różnej wielkości i postaci, a czasem go brak', strony='270')
 
 # ——— 5. widoki ———
 O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=21, el=-42, cel=(1, -92, 1541), szer=74, wys=46, tel=dict(cel=(1, -92, 1538), szer=56, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})

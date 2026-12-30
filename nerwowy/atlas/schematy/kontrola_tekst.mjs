@@ -1,6 +1,7 @@
 // Czy opisy w atlasie nie powtarzają zdań z książki (repozytorium jest publiczne). Trafienie: wspólny ciąg ≥ 8 słów
-// albo ≥ 70% zdania w ciągach (po ≥ 4 słowa) wziętych z książki. Teksty: napisy i komentarze w s/*.js, wartości w ../dane/rejestr_*.json.
-//   node kontrola_tekst.mjs [plik.js …] [--wyliczenia]      kod wyjścia 1 = są zdania do przepisania
+// albo ≥ 70% zdania w ciągach (po ≥ 4 słowa) wziętych z książki. Teksty: wszystko z listy MIEJSCA – w źródłach JS i Pythona
+// napisy i komentarze, w JSON wartości pól opisowych.
+//   node kontrola_tekst.mjs [plik …] [--wyliczenia]      kod wyjścia 1 = są zdania do przepisania
 // Książka leży w katalogu roboczym (ATLAS_SCRATCH albo ATLAS_KSIAZKA), bez niej sprawdzian się pomija. Niczego nie zapisuje do plików.
 import fs from 'fs';
 import path from 'path';
@@ -29,16 +30,17 @@ function porownaj(S) {
 
 // wyliczenie nazw: same nazwy jedna po drugiej – bez orzeczenia i bez przyimków (te robią z nazw opis położenia)
 const rejestry = fs.readdirSync(DANE).filter(f => /^rejestr_.*\.json$/.test(f)).sort().map(f => [f, JSON.parse(fs.readFileSync(path.join(DANE, f), 'utf8'))]);
-const nazwy = new Set(), ident = new Set(), rdzen = w => w.slice(0, Math.max(3, Math.min(5, w.length - 1)));
+const nazwy = new Set(), ident = new Set(), calaNazwa = new Set(), rdzen = w => w.slice(0, Math.max(3, Math.min(5, w.length - 1)));
 for (const [, d] of rejestry) for (const s of [...d.struktury, ...(d.odsylacze || [])]) {
   if (s.id.includes('-')) ident.add(s.id);
+  for (const n of [s.pl, s.la, s.skr, ...[s.inne, s.inne_pl, s.inne_la].flat()]) if (n) calaNazwa.add(slowa(n).join(' '));
   for (const n of [s.pl, s.skr, ...(Array.isArray(s.inne) ? s.inne : [s.inne])]) if (n) slowa(n).forEach(w => { for (let k = 3; k <= 5; k++) nazwy.add(w.slice(0, k)); });
 }
 const SPOJKI = new Set('i oraz a albo lub'.split(' '));
 const PRZYIMKI = new Set('z w do od na po ze we przez pod nad przy ku dla za o u bez miedzy obok'.split(' '));
 const ORZECZENIE = /^(jest|sa|ma|maja|sie|dzieli|daje|daja|idzie|ida)$|(uje|uja|odzi|odza|iegnie|iegna|worzy|worza|aczy|acza|ezy|eza|era|eraja|ega|egaja|ika|ikaja|acza|dziela|ylega|pada|yka|ykaja)$/;
 const BEZ_ZNACZENIA = /^([ivx]+|\d+|[a-z]|mm|nn|tt)$/;          // numery, skróty „m.”, „nn.”
-const wyliczenie = S => { const T = S.filter(w => !SPOJKI.has(w) && !BEZ_ZNACZENIA.test(w)); return !S.some(w => ORZECZENIE.test(w) || PRZYIMKI.has(w)) &&
+const wyliczenie = S => { if (calaNazwa.has(S.join(' '))) return true; const T = S.filter(w => !SPOJKI.has(w) && !BEZ_ZNACZENIA.test(w)); return !S.some(w => ORZECZENIE.test(w) || PRZYIMKI.has(w)) &&
   (S.includes('m') || S.includes('mm') || T.filter(w => nazwy.has(rdzen(w))).length >= .8 * T.length); };       // „m. …, m. …” to lista mięśni
 
 // napisy i komentarze ze źródła JS, z numerem wiersza
@@ -59,19 +61,47 @@ function zeZrodla(src) {
   }
   return W;
 }
+// to samo dla Pythona (źródła okolic i kart): napisy, także potrójne, i komentarze
+function zPythona(src) {
+  const W = []; let i = 0, nr = 1;
+  while (i < src.length) {
+    const c = src[i];
+    if (c === '#') { let j = src.indexOf('\n', i); if (j < 0) j = src.length; W.push([src.slice(i + 1, j), nr]); i = j; continue; }
+    if (c === '"' || c === "'") {
+      const kon = src.startsWith(c + c + c, i) ? c + c + c : c; let j = i + kon.length, t = '';
+      while (j < src.length && !src.startsWith(kon, j)) { if (src[j] === '\\') { t += src[j + 1] === 'n' ? '\n' : src[j + 1]; j += 2; } else t += src[j++]; }
+      W.push([t.replace(/\s*\n\s*/g, ' '), nr]); nr += src.slice(i, j).split('\n').length - 1; i = j + kon.length; continue;
+    }
+    if (c === '\n') nr++;
+    i++;
+  }
+  return W;
+}
 // kropka po skrócie (m., n., t., ok. …) nie kończy zdania; „|” rozdziela pola rysunku; [znaczniki] i identyfikatory nie są tekstem
-const zdania = t => t.replace(/\[[^\]\n]*\]/g, ' ').replace(/(?<![\p{L}-])[a-z0-9]+(-[a-z0-9]+)+(?![\p{L}-])/gu, m => (ident.has(m) ? ' ' : m))
+const zdania = t => t.replace(/\[[^\]\n]*\]/g, ' ').replace(/(?<![\p{L}-])[so]-[a-z0-9]+(-[a-z0-9]+)*/gu, ' ').replace(/(?<![\p{L}-])[a-z0-9]+(-[a-z0-9]+)+(?![\p{L}-])/gu, m => (ident.has(m) ? ' ' : m))
   .replace(/\s+/g, ' ').split(/\||(?<=[.!?])(?<!\b(?:m|n|mm|nn|t|tt|s|ok|np|tzw|wg|itd|itp)\.)\s+(?=[„(]?[\p{Lu}])/u);
 
 const arg = process.argv.slice(2), pokazWyliczenia = arg.includes('--wyliczenia'), pliki = arg.filter(a => !a.startsWith('--'));
-const teksty = [];
-for (const f of pliki.length ? pliki : fs.readdirSync(path.join(TU, 's')).filter(f => f.endsWith('.js')).sort().map(f => path.join(TU, 's', f)))
-  for (const [t, nr] of zeZrodla(fs.readFileSync(f, 'utf8'))) teksty.push([`${path.relative(TU, path.resolve(f))}:${nr}`, t]);
-// z rejestrów: pola opisowe; nazwy (także oboczne i łacińskie), spisy części i odsyłacze to nie zdania
+// gdzie w atlasie leży tekst (katalog, rozszerzenia, czy z podkatalogami); nowe miejsce z tekstem dopisz tutaj
+const MIEJSCA = [['schematy/s', 'js'], ['dane', 'json', false, /^(rejestr|sceny)_/], ['dane/nerwy', 'py json'], ['spacer/dane', 'json'], ['spacer/src', 'js', true], ['spacer/model', 'py', true],
+  ['oko', 'py'], ['oko/dane', 'json'], ['oko/src', 'js', true], ['wizja/src', 'js json', true], ['wizja/dane', 'js json', true], ['silnik/powloka', 'js']];
+function* znajdz([kat, roz, w_glab, wzor]) {
+  const d = path.join(TU, '..', kat); if (!fs.existsSync(d)) return;
+  for (const e of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name)))
+    if (e.isDirectory()) { if (w_glab) yield* znajdz([path.join(kat, e.name), roz, w_glab, wzor]); }
+    else if (roz.split(' ').includes(e.name.split('.').pop()) && (!wzor || wzor.test(e.name))) yield path.join(d, e.name);
+}
+// z JSON: pola opisowe; nazwy (także oboczne i łacińskie), spisy części i odsyłacze to nie zdania
 const NAZWY = new Set('id rodzic pl la skr inne inne_pl inne_la seria seria_la czesci sceny strona strona_dod okolica wspolne przy rejestr'.split(' '));
-if (!pliki.length) for (const [f, d] of rejestry) {
-  const idz = (x, k) => { if (typeof x === 'string') teksty.push([`dane/${f} · ${k}`, x]); else if (x && typeof x === 'object') for (const [n, v] of Object.entries(x)) if (!NAZWY.has(n)) idz(v, x.id ? `${x.id}.${n}` : k ? `${k}.${n}` : n); };
-  idz(d, '');
+const teksty = [];
+for (const f of pliki.length ? pliki : MIEJSCA.flatMap(m => [...znajdz(m)])) {
+  const src = fs.readFileSync(f, 'utf8'), skad = path.relative(path.join(TU, '..'), path.resolve(f));
+  if (f.endsWith('.json')) {
+    // w spisach spaceru i wizji listy stacji i nazw to same nazwy anatomiczne (polska i łacińska)
+    const bez = skad.startsWith('spacer') ? 'st' : skad.startsWith('wizja') ? 'nazwy' : '';
+    const idz = (x, k) => { if (typeof x === 'string') teksty.push([`${skad} · ${k}`, x]); else if (x && typeof x === 'object') for (const [n, v] of Object.entries(x)) if (!NAZWY.has(n) && n !== bez) idz(v, x.id ? `${x.id}.${n}` : k ? `${k}.${n}` : n); };
+    idz(JSON.parse(src), '');
+  } else for (const [t, nr] of (f.endsWith('.py') ? zPythona : zeZrodla)(src)) teksty.push([`${skad}:${nr}`, t]);
 }
 
 let ile = 0, sprawdzone = 0; const W = [];

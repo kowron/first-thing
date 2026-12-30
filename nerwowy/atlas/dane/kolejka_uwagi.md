@@ -237,13 +237,13 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | tak |
 | `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | nie |
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
-| `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | tak |
+| `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | nie |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | tak |
 | `s-komora-trzecia-sciany` | `s-miedzymozgowie-przekroj-posrodkowy` | 19 | 42% | 70% | nie |
 | `s-trabka-sluchowa` | `s-trabka-sluchowa-miesnie` | 11 | 44% | 69% | tak |
-| `s-siatkowka-warstwy` | `s-plamka-w-przekroju` | 11 | 39% | 69% | tak |
-| `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | tak |
-| `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | tak |
+| `s-siatkowka-warstwy` | `s-plamka-w-przekroju` | 11 | 39% | 69% | nie |
+| `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | nie |
+| `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | nie |
 | `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | tak |
 | `s-przekroj-skrzyzowanie-piramid` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 15 | 48% | 65% | tak |
 | `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | tak |
@@ -255,7 +255,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | tak |
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
-| `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | tak |
+| `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | nie |
 | `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | tak |
 | `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | tak |
 | `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | tak |
