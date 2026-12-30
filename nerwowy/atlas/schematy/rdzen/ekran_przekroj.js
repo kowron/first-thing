@@ -8,7 +8,7 @@ import { naWiersze } from './kartka.js';
 /** nazwy z rejestru dla pól zapisanych bez własnego napisu; poziomy ustawione pod sobą */
 function gotowa(p, I) {
   const naz = q => (q.cel && !q.n && !q.bezNazwy ? { ...q, n: ((I[q.cel] || [q.cel])[0].length > 34 && q.nk) || (I[q.cel] || [q.cel])[0], cicho: q.od == null ? !!(I[q.cel] || [])[4] : !q.od } : q);
-  if (p.obok) { let x = 0; const H = 260; return { ...p, czesci: p.czesci.map(c => { const q = gotowa(c.p, I), g = granice(q), s = c.s || H / (g.y1 - g.y0), w = { ...c, p: q, s, x: x - g.x0 * s, y: -(g.y0 + g.y1) / 2 * s, gora: -H / 2, sr: x + (g.x1 - g.x0) * s / 2 }; x += (g.x1 - g.x0) * s + 26; return w; }) }; }
+  if (p.obok) { let x = 0, y0 = 0; const H = 260; return { ...p, czesci: p.czesci.map((c, i) => { if (p.siatka && i && i % p.siatka === 0) { x = 0; y0 += H + 56; } const q = gotowa(c.p, I), g = granice(q), s = c.s || H / (g.y1 - g.y0), w = { ...c, p: q, s, x: x - g.x0 * s, y: -(g.y0 + g.y1) / 2 * s + y0, gora: y0 - H / 2, sr: x + (g.x1 - g.x0) * s / 2 }; x += (g.x1 - g.x0) * s + 26; return w; }) }; }
   if (p.czesci) { let y = 0; return { ...p, czesci: p.czesci.map(c => { const g = granice(c.p), h = g.y1 - g.y0, w = { ...c, p: gotowa(c.p, I), x: 0, y: y - g.y0, gora: y }; y += h * 1.02 + 34; return w; }) }; } return { ...p, pola: p.pola.filter(q => !(q.zp && (I[q.cel] || [])[4] === 2)).map(naz) };
 }
 const OPCJE = q => ({ strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, bez: q.bez || [] });
