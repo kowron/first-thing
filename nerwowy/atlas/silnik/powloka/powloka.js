@@ -108,7 +108,7 @@ export class Powloka {
   /** dokąd prowadzi karta: do własnej okolicy struktury (o-…), a część mózgowia – do tej, w której ma swoje miejsce */
   okolicaKarty(y) { const A = this.A, S = y.grupa || y.L[0], wl = 'o-' + S.id, d = S.okolica; if (this.maOkolice(wl)) return wl === A.okol ? null : wl; return d && d !== A.okol && this.maOkolice(d) && A.D.spis.okolice[d].podstawa ? d : null; }
   /** odnośnik z karty: struktura spoza bieżącej okolicy otwiera tę, w której leży (inaczej stałaby sama na tle kości) */
-  zKarty(k, str) { const A = this.A, S = A.D.st.get(k) || A.D.grupy.get(k) || [...A.D.st.values()].find(s => s.id === k), o = S && S.okolica; if (o && this.maOkolice(o) && A.D.spis.okolice[o].podstawa && !(A.sk && (S.czl || [S.klucz]).some(x => A.sk.has(x)))) return this.pokazNaPostaci(k); return A.wybierz(k, { str, skad: 'karta' }); }
+  zKarty(k, str) { const A = this.A, S = A.D.st.get(k) || A.D.grupy.get(k) || [...A.D.st.values()].find(s => s.id === k), o = S && S.okolica; if (o && this.maOkolice(o) && A.D.spis.okolice[o].podstawa && !(A.sk && (S.czl || [S.klucz]).some(x => A.sk.has(x)))) return this.pokazNaPostaci(k); return A.wybierz(k, { str, skad: 'karta' }).then(w => { if (w) odslon(A).catch(e => this.blad(e, true)); return w; }); }
   /** przejście do innej okolicy, z wybraną strukturą albo bez; wstecz wraca tam, skąd się przyszło */
   async skok(o, wyb) {
     const A = this.A; if (o === A.okol) return; const z = A.sk ? { ...this.krok_(), hist: [...this.hist] } : null; this.hist.length = 0; if (A.wyb) await A.wybierz(null, { skad: 'spis' }); if (z) this.skad.push(z); const byl = this.skad.findIndex(p => p.okol === o); if (byl >= 0) this.skad.length = byl;          // powrót do odwiedzonej skraca ślad

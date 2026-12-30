@@ -27,9 +27,9 @@ function zaslania(A, B, o, P, d, do_) {
   return false;
 }
 
-/** jaka część punktów jest w wolnym polu ekranu i nic jej nie zasłania, gdy patrzeć pod kątem (az, el) */
-function widac(A, pkt, bryly, az, el) {
-  const K = A.K, a = az * R, e = el * R, D = K.odleglosc(K.skala), f = K.skala * D, F = [-Math.sin(a) * Math.cos(e), Math.cos(a) * Math.cos(e), -Math.sin(e)], X = [Math.cos(a), Math.sin(a), 0], Y = [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)], P = K.cel.map((c, i) => c - F[i] * D);
+/** jaka część punktów jest w wolnym polu ekranu i nic jej nie zasłania, gdy patrzeć z ujęcia u pod kątem (az, el) */
+function widac(A, pkt, bryly, u, az, el) {
+  const K = A.K, a = az * R, e = el * R, D = K.odleglosc(u.skala), f = u.skala * D, F = [-Math.sin(a) * Math.cos(e), Math.cos(a) * Math.cos(e), -Math.sin(e)], X = [Math.cos(a), Math.sin(a), 0], Y = [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)], P = u.cel.map((c, i) => c - F[i] * D);
   let ile = 0;
   for (const [x, y, z, r] of pkt) {
     const h = [x - P[0], y - P[1], z - P[2]], l = Math.hypot(...h), d = h.map(v => v / l), gl = h[0] * F[0] + h[1] * F[1] + h[2] * F[2], sx = K.cx + (h[0] * X[0] + h[1] * X[1]) * f / gl, sy = K.cy - (h[0] * Y[0] + h[1] * Y[1] + h[2] * Y[2]) * f / gl;
@@ -39,17 +39,32 @@ function widac(A, pkt, bryly, az, el) {
   return ile / pkt.length;
 }
 
-export async function odslon(A) {
-  const wyb = A.wyb, K = A.K; if (!wyb) return;
-  for (let i = 0; i < 60 && (K.leci() || A.wToku.size); i++) await stoi(100);
-  await stoi(350);                                                             // bryły dochodzą do swojego krycia, karta zajmuje miejsce
-  if (A.koniec || A.wyb !== wyb || K.leci() || K.pal.size) return;              // ktoś już sam coś zrobił
+/** dokąd patrzy kamera: cel trwającego lotu albo bieżące ujęcie */
+const ujecie = K => K.lot ? { az: K.lot.b.az, el: K.lot.b.el, cel: K.lot.b.cel, skala: 1 / K.lot.b.w } : { az: K.az, el: K.elw, cel: K.cel, skala: K.skala };
+
+/** gdy w tym ujęciu nerwu prawie nie widać, przestawia kamerę (także w trakcie lotu) na najbliższy kąt, pod którym go widać */
+function popraw(A) {
   const pkt = punkty(A); if (pkt.length < 3) return;
-  const bryly = [...A.bl.values()].filter(B => B.kp > .5).map(B => [B, A.lodDla(B)]).filter(x => x[1]);
-  const az = K.az, el = K.elw, teraz = widac(A, pkt, bryly, az, el); if (teraz >= .5) return;
-  const W = []; for (const de of [0, 30]) for (const da of [0, ...OBROTY]) if (da || de) W.push({ az: az + da, el: Math.min(70, el + de), obrot: Math.abs(da) + de * 1.5 });
-  for (const w of W) w.ile = widac(A, pkt, bryly, w.az, w.el);
+  const bryly = [...A.bl.values()].filter(B => B.kpC > .5).map(B => [B, A.lodDla(B)]).filter(x => x[1]);   // kpC: krycie docelowe, bryła mogła się jeszcze nie rozjaśnić
+  const u = ujecie(A.K), teraz = widac(A, pkt, bryly, u, u.az, u.el); if (teraz >= .5) return;
+  const W = []; for (const de of [0, 30]) for (const da of [0, ...OBROTY]) if (da || de) W.push({ az: u.az + da, el: Math.min(70, u.el + de), obrot: Math.abs(da) + de * 1.5 });
+  for (const w of W) w.ile = widac(A, pkt, bryly, u, w.az, w.el);
   const naj = Math.max(...W.map(w => w.ile)); if (naj < teraz + .2) return;
   const w = W.filter(w => w.ile >= naj * .85).sort((a, b) => a.obrot - b.obrot)[0];
-  await K.lec({ az: w.az, el: w.el, cel: K.cel.slice(), skala: K.skala }, A.bez ? 0 : 800);
+  A.K.lec({ az: w.az, el: w.el, cel: u.cel.slice(), skala: u.skala }, A.bez ? 0 : 900);
+}
+
+let ostatni = 0;
+export async function odslon(A) {
+  const wyb = A.wyb, K = A.K; if (!wyb) return;
+  const moj = ++ostatni; let reka = false; const kolko = () => { reka = true; };            // ktoś sam rusza widok (palec albo kółko): nie przeszkadzamy
+  const dalej = () => moj === ostatni && !reka && !K.pal.size && !A.koniec && !!A.wyb && A.wyb.klucz === wyb.klucz;
+  // czekamy, aż coś się stanie, a nie ustalony czas: paczki mogą iść długo, a na słabym urządzeniu sam lot do okolicy trwa kilkanaście sekund
+  const az = async (spelnione) => { for (let i = 0, ile = 0; i < 1200; i++) { await stoi(100); if (!dalej()) return false; ile = spelnione() ? ile + 1 : 0; if (ile >= 3) return true; } return false; };
+  A.el.addEventListener('wheel', kolko, { passive: true });
+  try {
+    // w okolicy widoczność brył nie zależy od przybliżenia, więc liczymy od razu dla celu lotu, gdy tylko przyjdą paczki
+    if (A.sk) { if (!await az(() => !A.wToku.size)) return; popraw(A); }
+    if (!await az(() => !A.wToku.size && !K.leci())) return; popraw(A);                       // drugi raz po dolocie: poza okolicą warstwy zmieniają się z przybliżeniem
+  } finally { A.el.removeEventListener('wheel', kolko); }
 }
