@@ -218,3 +218,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Usterki po wysyłce: nerw odwodzący w oczodole nadal schowany po „Pokaż na postaci” i brak napisu „mózgowie” na telefonie (zlecone agentowi porządków); poszarpany pień pod przekrojem przednim wzgórza (dla autora okolic mózgowia); 8 okolic ponad 450 tys. trójkątów (najcięższa `o-szyja-gleboka` 844 tys.) i przekrój wzgórza 17–40 s do pełnego obrazu (etap płynności, po wynikach pomiaru z tabletu).
 - Uruchomione: ekran „Pomiar płynności” (Sonnet xhigh) – wejdzie do następnej wysyłki.
 - Koszty: wysyłka ok. 360 tys. tokenów Sonnet, porządki 3 ok. 290 tys., wygląd przekrojów ok. 280 tys. Opus.
+
+### 30.12, ok. 23:00 – półkule z zewnątrz gotowe
+- Półkule (commit `6f0dc6b`, ok. 770 tys. tokenów Opus): `o-polkule-z-zewnatrz`, `o-polkula-przysrodkowa`, `o-podstawa-mozgowia`, `o-osrodki-korowe`; nowa kora z wolumenu we wspólnej podstawie. Wygląd przyjęty. Słabsze: pień w cięciu pośrodkowym jak klocki, móżdżek w cięciu bez drzewa życia, widok smaku (postrzępiony brzeg) – zlecone jako poprawki w partii 5.
+- Niezrobione w półkulach (do przejścia artystycznego albo schematów): numery pól, kolejność części ciała na zakrętach przed- i zaśrodkowym, rozsuwanie półkul, hak z ciałem migdałowatym.
+- Spis: okolice 38/60, widoki 74/134, schematy 224/324 w repozytorium (+9 w toku). Szacunek całości: ok. 58%. Zostały najtrudniejsze schematy (41 z dużym dorysowaniem, 36 bez podkładu).
+- Paczka 1 schematów (37 połączeń): arkusz `schematy/_robocze/arkusz-paczka-1.png` – czytelne, ale surowe kreski i pudełka; do przejścia artystycznego w kodzie rodziny.
+- Dysk: usunięte stare pliki podręczne `t3d/cache` (5,7 GB) z katalogu tymczasowego; wolne ok. 11 GB.
+- Pracują (5 punktów): partia 5 – półkule w głąb + 3 poprawki (Opus high), schematy (Sonnet xhigh), pomiar płynności (Sonnet xhigh), poprawki wejść + widok `od-gory` + rejestr opuszki (Sonnet xhigh).
