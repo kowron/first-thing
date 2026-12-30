@@ -229,7 +229,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-nerw-zuchwowy` | `s-zwoj-podzuchwowy` | 10 | 17% | 77% | nie |
 | `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | nie |
 | `s-nerw-zuchwowy` | `s-zwoj-uszny` | 15 | 25% | 75% | nie |
-| `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | tak |
+| `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | nie |
 | `s-przekroj-skrzyzowanie-wsteg` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 17 | 52% | 74% | nie |
 | `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | nie |
 | `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | nie |
@@ -249,11 +249,11 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | nie |
 | `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | nie |
 | `s-miedzymozgowie-podzial` | `s-miedzymozgowie-przekroj-posrodkowy` | 15 | 33% | 65% | nie |
-| `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | tak |
+| `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | nie |
 | `s-wzgorze-blaszki` | `s-przekroj-czolowy-miedzymozgowia` | 11 | 22% | 65% | nie |
 | `s-wzgorze-wejscia-wyjscia` | `s-wzgorze-specyficzne` | 11 | 21% | 65% | nie |
 | `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | nie |
-| `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
+| `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | nie |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
 | `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | nie |
 | `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | nie |
