@@ -80,6 +80,8 @@ Jedna bryła może mieć kilka nazw (część i całość). Z daleka podpisana j
 
 **Współrzędne**: mm, x+ lewa strona ciała, y− przód, z góra. Prawa strona powstaje z odbicia, chyba że autor podał osobny przebieg.
 
+**Wejście do okolic mózgowia** (powłoka): dotknięcie mózgowia na postaci otwiera okolicę z pola `warstwy` (`okolice.json`). Każda okolica z `podstawa` trafia sama na listę pod nazwą u góry ekranu; karta struktury prowadzi do okolicy `o-<id struktury>`, a części mózgowia – do okolicy, w której mają swoje miejsce. Nowej okolicy nie trzeba nigdzie dopisywać.
+
 ## 5. Paczki i ładowanie
 
 | Paczka | Kiedy się wczytuje |
