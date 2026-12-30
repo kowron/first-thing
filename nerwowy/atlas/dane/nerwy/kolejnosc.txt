@@ -27,3 +27,8 @@ wzgorze
 miedzymozgowie
 podwzgorze
 komora_trzecia
+pien_mozgu
+dol_rownolegloboczny
+srodmozgowie
+jadra_nerwow_czaszkowych
+wnetrze_pnia

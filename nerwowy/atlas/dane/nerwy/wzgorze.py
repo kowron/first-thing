@@ -45,8 +45,6 @@ for nz, b, ile, jadra, przez, kora in (
         ('konar wzgórza tylny', '#E28F1C', 46, ('jądro poduszki przyśrodkowe', 'jądro poduszki boczne', 'lateral posterior nucleus of thalamus', 'dorsal lateral geniculate nucleus'), T('część zasoczewkowa', 'część podsoczewkowa'), ('cuneus', 'lingual gyrus', 'occipital pole', 'inferior occipital gyrus', 'superior occipital gyrus', 'angular gyrus', 'middle temporal gyrus', 'superior temporal gyrus', 'supramarginal gyrus')),
         ('konar wzgórza dolny', '#A3501F', 18, ('ventral anterior nucleus of thalamus',), ('istota bezimienna',), ('temporal pole', 'planum polare', 'long insular gyri', 'perirhinal gyrus ( rostral part of FuGt)'))):
     os_ = W.wlokna(jadra, przez, kora, ile, **({'unikaj': ('komora boczna', 'third ventricle', 'skorupa', 'gałka blada', 'hipokamp')} if nz.endswith('dolny') else {})); v, t, n = M.rury(os_, boki=5, krok=4.); O.bryla(nz, v, t, n=n, mat='wlokna', barwa=b, strona='L+P', czesc=True, zr='allen')
-O.z_mozgowia('konar górny móżdżku', 'superior cerebellar peduncle (brachium conjunctivum)', trojkaty=1200, gladko=1.2, mat='wlokna')
-O.droga('wstęga przyśrodkowa', [[(4, -39+d, -40), (5.5+.3*d, -35+d, -30), (8.5+.3*d, -29+d, -18), (11, -26.5+.7*d, -9), (14.5, -25+.5*d, -1), (17, -23.5+.5*d, 5)] for d in (-1, 0, 1, 2)], r=(.6, .45), s_='t. IV, s. 162', widok=[222, 10])
 
 # ——— 5. miejsca i nazwy ———
 O.miejsce('jądro przednio-przyśrodkowe wzgórza', M.srodek('mammillothalamic tract', z=11), prom=2, poziom=4)
