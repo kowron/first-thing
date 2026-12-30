@@ -1,8 +1,8 @@
-// Szczyt głowy w przekroju czołowym: skóra, czaszka, trzy opony, zatoka strzałkowa górna, ziarnistości, kora. Własny rysunek; porównane z ryciną i opisem opon (t. IV, s. 445–470).
+// Szczyt głowy w przekroju czołowym: skóra, czaszka, trzy opony, zatoka strzałkowa górna, ziarnistości, kora. Własny rysunek; układ opon, zatoki strzałkowej i ziarnistości porównany z opisem (t. IV, s. 453, 461, 465, 470, 472), powłoki i czaszka z wiedzy ogólnej.
 import { elipsa, pas, podklad, symetria } from '../rdzen/klocki.js';
 const B = (P, w, a) => pas(P, w, a), PI = [[-160, 66], [-128, 62], [-112, 70], [-104, 104], [-98, 120], [-92, 104], [-84, 68], [-66, 58], [-44, 58], [-26, 62], [-15, 78], [-11, 110], [-10, 160]], KORA = [[-172, 70], ...PI.slice(1), [-12, 190], [-172, 190]], BI = [[-174, 100], [-150, 96], [-132, 96], [-127, 116], [-118, 140], [-98, 149], [-79, 136], [-70, 110], [-64, 92], [-52, 88], [-43, 98], [-40, 130], [-40, 196], [-174, 196]];
 export default podklad({
-  id: 'opony-glowa', nazwa: 'Opony mózgowia', poziom: 'przekrój czołowy przez szczyt głowy', la: 'meninges', str: '445–470', bezOdbicia: 1, pole: [-160, -92, 160, 176], malarz: { okno: 6 },
+  id: 'opony-glowa', nazwa: 'Opony mózgowia', poziom: 'przekrój czołowy przez szczyt głowy', la: 'meninges', str: '453–472', bezOdbicia: 1, pole: [-160, -92, 160, 176], malarz: { okno: 6 },
   pola: [
     [0, 'skora', [[-170, -92], [170, -92], [170, -74], [90, -78], [0, -80], [-90, -78], [-170, -74]], { gladkosc: 0 }], [0, 'tluszcz', [[-170, -76], [0, -82], [170, -76], [170, -58], [0, -64], [-170, -58]], { gladkosc: 0, peczki: .7 }], [0, 'powiez', [[-170, -60], [0, -66], [170, -60], [170, -50], [0, -56], [-170, -50]], { gladkosc: 0, wl: 0 }],
     [0, 'kosc', [[-170, -51], [0, -57], [170, -51], [170, 26], [60, 14], [24, 9], [0, 8], [-24, 9], [-60, 14], [-170, 26]], { gladkosc: 0, wl: 2 }], [0, 'gabczasta', [[-170, -36], [0, -42], [170, -36], [170, 10], [60, 0], [0, -8], [-60, 0], [-170, 10]], { gladkosc: .4, peczki: 1.1 }], ['zyly-srodkoscia', 'krewz', [B([[-120, -14], [-92, -22], [-70, -12]], 7), B([[80, -20], [104, -10], [130, -18]], 7)], { w: [104, -11] }],

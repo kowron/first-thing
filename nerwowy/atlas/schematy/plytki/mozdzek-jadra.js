@@ -1,11 +1,11 @@
-// Móżdżek przecięty poziomo na wysokości jąder: w istocie białej półkul jądro zębate, przyśrodkowo od niego czopowate, kulkowate i jądro wierzchu. Własny rysunek; porównane z ryciną i opisem jąder (t. IV, s. 211–215).
+// Móżdżek przecięty poziomo na wysokości jąder: w istocie białej półkul jądro zębate, przyśrodkowo od niego czopowate, kulkowate i jądro wierzchu. Własny rysunek; porównane z ryc. 137 i 143 (t. IV, s. 205, 215).
 import { symetria, elipsa, pas, podklad, drzewkoZycia } from '../rdzen/klocki.js';
 const PRAWA = [[0, -26], [10, -30], [26, -38], [42, -58], [62, -62], [86, -54], [108, -34], [120, -6], [120, 24], [108, 52], [86, 76], [58, 90], [32, 92], [14, 82], [6, 70], [0, 72]], OBR = symetria(PRAWA);
 const PNIE = [[[40, -18], [54, -40], [60, -58]], [[52, -14], [74, -32], [88, -46]], [[60, -6], [88, -14], [108, -24]], [[64, 6], [92, 8], [114, 6]], [[62, 16], [88, 28], [108, 36]], [[56, 28], [76, 46], [92, 62]], [[46, 36], [58, 58], [68, 80]], [[34, 40], [38, 62], [42, 86]], [[24, 40], [22, 60], [22, 80]]], R = PNIE.map(P => P.map(([x, y]) => [-x, y])), SR = [[[0, 8], [0, 34], [0, 62]]];
 // pofałdowany woreczek jądra zębatego z wnęką otwartą ku przodowi i do środka
 const ZEB = Array.from({ length: 101 }, (_, i) => { const u = i / 100, a = -1.75 + u * 5.0, f = 2.3 * Math.sin(u * Math.PI * 25) * Math.min(1, 8 * u, 8 * (1 - u)); return [Math.round((50 + (16 + f) * Math.cos(a) - 6 * Math.sin(a)) * 10) / 10, Math.round((14 + (22 + f) * Math.sin(a) + 3 * Math.cos(a)) * 10) / 10]; });
 export default podklad({
-  id: 'mozdzek-jadra', nazwa: 'Móżdżek', poziom: 'przekrój poziomy przez jądra', la: 'cerebellum', str: '211–215',
+  id: 'mozdzek-jadra', nazwa: 'Móżdżek', poziom: 'przekrój poziomy przez jądra', la: 'cerebellum', str: '205, 215–217',
   obrys: OBR,
   tlo: [['mi', [[0, -96], [22, -98], [42, -88], [48, -68], [44, -50], [30, -42], [18, -40], [0, -44]], { srodek: 1, wl: 0 }], ['wl', [[34, -84], [48, -72], [58, -52], [52, -34], [40, -30], [32, -46], [38, -66]], { miekko: 2 }]],
   pola: [

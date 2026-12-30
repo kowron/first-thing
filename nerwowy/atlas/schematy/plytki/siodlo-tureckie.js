@@ -1,8 +1,8 @@
-// Siodło tureckie i zatoki jamiste w przekroju czołowym: przysadka, tętnica szyjna wewnętrzna, nerwy w ścianie bocznej i w świetle zatoki, skrzyżowanie wzrokowe. Pokazana prawa połowa (cały, symetryczny przekrój przypominał twarz). Własny rysunek; porównane z opisem (t. IV, s. 326–330, 420; t. V, s. 172–181).
+// Siodło tureckie i zatoki jamiste w przekroju czołowym: przysadka, tętnica szyjna wewnętrzna, nerwy w ścianie bocznej i w świetle zatoki, skrzyżowanie wzrokowe. Pokazana prawa połowa (cały, symetryczny przekrój przypominał twarz). Własny rysunek; położenie nerwów i zatok porównane z ryc. 88 i opisem (t. V, s. 175–178, 185, 190), reszta z wiedzy ogólnej.
 import { elipsa, pas, podklad, symetria } from '../rdzen/klocki.js';
 const N = (id, x, y, r, a = {}) => [id, 'nerwp', elipsa(x, y, r * 1.15, r), { w: [x, y], peczki: .36, wys: 1, ...a }];
 export default podklad({
-  id: 'siodlo-tureckie', nazwa: 'Siodło tureckie', poziom: 'przekrój czołowy przez zatoki jamiste', la: 'sella turcica', str: '326–330, 420; t. V, s. 172–181', pole: [-40, -96, 128, 104], malarz: { okno: 6 },
+  id: 'siodlo-tureckie', nazwa: 'Siodło tureckie', poziom: 'przekrój czołowy przez zatoki jamiste', la: 'sella turcica', str: '264–265, 455; t. V, s. 175–190, 271', pole: [-40, -96, 128, 104], malarz: { okno: 6 },
   tlo: [
     ['pl', [[0, -110], [140, -110], [140, 110], [0, 110]], { srodek: 1, gladkosc: 0 }], ['kora', [[112, -110], [100, -70], [101, -36], [108, 0], [108, 36], [100, 62], [112, 84], [150, 90], [150, -110]], {}], ['bi', [[126, -110], [118, -60], [122, 0], [122, 50], [150, 70], [150, -110]], { miekko: 2 }],
     ['kosc', [[0, 34], [24, 32], [36, 36], [44, 50], [70, 54], [100, 66], [116, 90], [140, 100], [140, 120], [0, 120]], { srodek: 1, wl: 0 }], ['gabczasta', [[70, 66], [96, 76], [110, 96], [110, 120], [66, 120], [62, 84]], { peczki: .9 }],

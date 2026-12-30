@@ -1,8 +1,8 @@
-// Jeden zakręt ślimaka w powiększeniu: przewód ślimakowy z narządem spiralnym między schodami przedsionka i schodami bębenka. Oś ślimaka po lewej. Własny rysunek; porównane z opisem (t. V, s. 622–632).
+// Jeden zakręt ślimaka w powiększeniu: przewód ślimakowy z narządem spiralnym między schodami przedsionka i schodami bębenka. Oś ślimaka po lewej. Własny rysunek; porównane z ryc. 205 i opisem ścian przewodu (t. V, s. 455, 465–467).
 import { elipsa, pas, podklad } from '../rdzen/klocki.js';
 const K = (x, y, a, b, r = 0) => elipsa(x, y, a, b, r), kom = (x, y, w, h, n) => Array.from({ length: n }, (_, i) => K(x + i * w * 2.1, y, w, h));
 export default podklad({
-  id: 'przewod-slimakowy', nazwa: 'Przewód ślimakowy', poziom: 'przekrój jednego zakrętu ślimaka', la: 'ductus cochlearis', str: 't. V, s. 622–632', bezOdbicia: 1,
+  id: 'przewod-slimakowy', nazwa: 'Przewód ślimakowy', poziom: 'przekrój jednego zakrętu ślimaka', la: 'ductus cochlearis', str: 't. V, s. 445–446, 454–479', bezOdbicia: 1,
   tlo: [['kosc', [[-150, -60], [-118, -96], [-60, -112], [20, -110], [96, -96], [140, -62], [156, -10], [150, 44], [120, 88], [60, 110], [-20, 112], [-90, 100], [-134, 76], [-150, 40]], { wl: 'wzdluz', sila: .8 }]],
   pola: [
     ['schody-przedsionka', 'ciecz', [[-112, -14], [-108, -56], [-70, -88], [0, -96], [66, -88], [98, -70], [60, -52], [-10, -18], [-50, -8]], { w: [-30, -62], kol: '#AFC3CB', wys: -1.5, brzeg: ['#7A5245', .7, .5] }], ['schody-bebenka', 'ciecz', [[-112, 26], [-70, 26], [-30, 25], [60, 27], [104, 32], [112, 46], [84, 78], [20, 94], [-60, 86], [-104, 60]], { w: [0, 62], kol: '#AFC3CB', wys: -1.5, brzeg: ['#7A5245', .7, .5] }],

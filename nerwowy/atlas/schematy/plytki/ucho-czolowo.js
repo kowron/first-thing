@@ -1,8 +1,8 @@
-// Prawe ucho w przekroju czołowym: od małżowiny do przewodu słuchowego wewnętrznego, z trąbką słuchową. Własny rysunek; porównane z opisem (t. V, s. 572–640).
+// Prawe ucho w przekroju czołowym: od małżowiny do przewodu słuchowego wewnętrznego, z trąbką słuchową. Własny rysunek; układ części porównany z ryc. 167 (t. V, s. 382).
 import { elipsa, pas, podklad } from '../rdzen/klocki.js';
 const slim = Array.from({ length: 46 }, (_, i) => { const u = i / 45, a = .6 + u * 5 * Math.PI, r = 17 * (1 - u) + 2.4; return [Math.round((74 + r * Math.cos(a)) * 10) / 10, Math.round((14 + r * .92 * Math.sin(a)) * 10) / 10]; });
 export default podklad({
-  id: 'ucho-czolowo', nazwa: 'Ucho', poziom: 'przekrój czołowy', la: 'auris', str: 't. V, s. 572–640', bezOdbicia: 1,
+  id: 'ucho-czolowo', nazwa: 'Ucho', poziom: 'przekrój czołowy', la: 'auris', str: 't. V, s. 381–451', bezOdbicia: 1,
   tlo: [
     ['skora', [[-92, -96], [-70, -100], [-50, -96], [-46, -50], [-60, -22], [-62, 22], [-52, 48], [-48, 104], [-70, 110], [-92, 108], [-88, 60], [-94, 0], [-90, -50]]], ['tluszcz', [[-78, -92], [-50, -94], [-46, -50], [-56, -24], [-58, 24], [-50, 48], [-48, 104], [-74, 104], [-76, 56], [-80, 0], [-78, -50]], { peczki: .5 }], ['miesien', [[-58, -96], [-40, -98], [-34, -54], [-46, -30], [-56, -36]], { wl: 88 }],
     ['kosc', [[-50, -94], [-20, -98], [30, -88], [70, -66], [108, -58], [146, -46], [156, -16], [150, 18], [126, 40], [104, 50], [70, 62], [40, 60], [8, 66], [-16, 90], [-34, 92], [-46, 70], [-52, 44], [-54, 20], [-52, -22], [-44, -46]], { wl: 'wzdluz', sila: .7 }],

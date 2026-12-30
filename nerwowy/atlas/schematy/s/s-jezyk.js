@@ -1,4 +1,4 @@
-// Język – które pole komu podlega: czucie, smak, ruch (t. V, s. 186–196, 238)
+// Język – które pole komu podlega: czucie, smak, ruch (t. V, s. 202, 210, 217, 226, 241)
 import { narzad, elipsa } from '../rdzen/klocki.js';
 import podklad from '../plytki/jezyk.js';
 

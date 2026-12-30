@@ -1,4 +1,4 @@
-// Słupek skóry owłosionej: naskórek, skóra właściwa, tkanka podskórna, przydatki, naczynia i ciałka czuciowe. Własny rysunek; grubość naskórka powiększona. Porównane z opisem (t. V, s. 302–349).
+// Słupek skóry owłosionej: naskórek, skóra właściwa, tkanka podskórna, przydatki, naczynia i ciałka czuciowe. Własny rysunek; grubość naskórka powiększona. Porównane z ryc. 138 (t. V, s. 320).
 import { elipsa, pas, podklad, przesun } from '../rdzen/klocki.js';
 const N = 48, X = Array.from({ length: N + 1 }, (_, i) => -100 + 200 * i / N), r = x => Math.round(x * 10) / 10;
 // falista granica naskórka: sople schodzą między brodawki skóry
@@ -9,7 +9,7 @@ const kl = (x, y, R) => [[x, y - R], [x + R, y - R * .4], [x + R * .5, y + R * .
 const GORA = [[-100, 0], [-78, -24], [122, -24], [100, 0]], BOK = (a, b) => [[100, a], [122, a - 24], [122, b - 24], [100, b]];
 const bok = [['rogowa', 0, 12], ['szkliste', 12, 16], ['naskorek', 16, 50], ['wlasciwa', 50, 172], ['tluszcz', 172, 238], ['powiez', 238, 250], ['miesien', 250, 260]].map(([b, a, d]) => [b, BOK(a, d), { gladkosc: 0, jasn: .78, fala: 0, ...(b === 'szkliste' ? { kol: '#E4CDB2' } : {}), wl: 0 }]);
 export default podklad({
-  id: 'skora', nazwa: 'Skóra', poziom: 'słupek skóry owłosionej', la: 'cutis', str: 't. V, s. 302–349', bezOdbicia: 1,
+  id: 'skora', nazwa: 'Skóra', poziom: 'słupek skóry owłosionej', la: 'cutis', str: 't. V, s. 302, 319–367', bezOdbicia: 1,
   tlo: [['skora', [[-100, 4], ...GORA.slice(1, 3), [100, 4]], { gladkosc: 0, jasn: 1.04 }], ...bok],
   pola: [
     ['warstwa-zrogowaciala', 'rogowa', warstwa(Y.p, Y.zr), { w: [90, 6], wl: 0 }], ['warstwa-jasna', 'szkliste', warstwa(Y.zr, Y.ja), { w: [90, 14], kol: '#EBD8BE' }], ['warstwa-ziarnista', 'naskorek', warstwa(Y.ja, Y.zi), { w: [90, 19.5], kol: '#B98874', wl: 0, sila: 3 }], ['warstwa-kolczysta', 'm-nablonek', warstwa(Y.zi, Y.ko), { w: [90, 31], kol: '#D9A48E', peczki: .8, jadro: '#A56A62', jadra: .55 }], ['warstwa-podstawna', 'm-walcowaty', warstwa(Y.ko, Y.po), { w: [90, 43], kol: '#BF8370', peczki: .5, jadro: '#85504E', jadra: .6 }],

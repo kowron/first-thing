@@ -1,9 +1,9 @@
-// Rdzeń w kanale kręgowym na wysokości otworu międzykręgowego: kręg, opony, korzenie, zwój, nerw rdzeniowy i jego gałęzie, pień współczulny. Tył u góry. Własny rysunek (kształt kręgu wzięty z naszej bryły Th7); porównane z opisem opon i nerwu rdzeniowego (t. IV, s. 455–462; t. V, s. 10–24). Worek oponowy powiększony wobec kręgu.
+// Rdzeń w kanale kręgowym na wysokości otworu międzykręgowego: kręg, opony, korzenie, zwój, nerw rdzeniowy i jego gałęzie, pień współczulny. Tył u góry. Własny rysunek (kształt kręgu wzięty z naszej bryły Th7); porównane z ryc. 270 i opisem opon (t. IV, s. 446, 449, 470).
 import { symetria, elipsa, pas, podklad, przesun } from '../rdzen/klocki.js';
 import { OBRYS_C, SZARA_C } from './_rdzen.js';
 const Z = P => przesun(P, 0, 0, .26), R = (P, w) => pas(P, w, { prosty: 0 });
 export default podklad({
-  id: 'kregoslup-przekroj', nazwa: 'Rdzeń w kanale kręgowym', poziom: 'na wysokości otworu międzykręgowego', la: 'canalis vertebralis', str: '455–462; t. V, s. 10–24',
+  id: 'kregoslup-przekroj', nazwa: 'Rdzeń w kanale kręgowym', poziom: 'na wysokości otworu międzykręgowego', la: 'canalis vertebralis', str: '445–461, 470; t. V, s. 10–18',
   tlo: [
     ['miesienp', [[14, -144], [58, -136], [118, -116], [136, -98], [128, -84], [90, -70], [54, -68], [24, -88], [13, -112]], { peczki: 1.4 }], ['laczna', [[60, 40], [92, 26], [130, 34], [122, 70], [104, 104], [74, 118], [66, 80]], { kol: '#E5CDBD', sila: .5 }],
     ['kosc', [[0, 50], [30, 46], [56, 43], [70, 57], [75, 90], [66, 124], [40, 146], [0, 153]], { srodek: 1 }], ['gabczasta', [[0, 57], [30, 53], [54, 50], [64, 61], [68, 90], [60, 119], [37, 139], [0, 146]], { srodek: 1, peczki: .8 }],

@@ -1,8 +1,8 @@
-// Hipokamp w przekroju czołowym: zakręt zębaty, stopa hipokampa, podkładka i zakręt sąsiedni zwinięte dookoła bruzdy; nad nimi róg dolny komory bocznej. Strona przyśrodkowa w prawo. Własny rysunek; porównane z ryciną hipokampa (t. IV, s. 340–345).
+// Hipokamp w przekroju czołowym: zakręt zębaty, stopa hipokampa, podkładka i zakręt sąsiedni zwinięte dookoła bruzdy; nad nimi róg dolny komory bocznej. Strona przyśrodkowa w prawo. Własny rysunek; porównane z ryc. 229 (t. IV, s. 372).
 import { elipsa, pas, podklad } from '../rdzen/klocki.js';
 const AM = [[-6, 26], [18, 24], [22, 4], [2, -14], [-30, -24], [-62, -14], [-78, 10], [-74, 36], [-46, 50], [-10, 52], [24, 50]], ZE = [[-2, 18], [8, 14], [4, 2], [-16, -6], [-40, -2], [-52, 12], [-46, 26], [-28, 30]];
 export default podklad({
-  id: 'hipokamp', nazwa: 'Hipokamp', poziom: 'przekrój czołowy', la: 'hippocampus', str: '339–345, 371', bezOdbicia: 1, pole: [-150, -92, 118, 132], malarz: { okno: 6 },
+  id: 'hipokamp', nazwa: 'Hipokamp', poziom: 'przekrój czołowy', la: 'hippocampus', str: '370–374, 379, 388', bezOdbicia: 1, pole: [-150, -92, 118, 132], malarz: { okno: 6 },
   tlo: [['wl', [[-170, -110], [140, -110], [140, -70], [70, -62], [30, -52], [10, -44], [10, 60], [60, 70], [90, 150], [-170, 150]], { wl: { linie: [[[-150, -80], [-120, 20], [-90, 100]], [[-60, -80], [20, -72], [100, -88]], [[-60, 80], [0, 78], [60, 100]]] }, gladkosc: .5 }]],
   pola: [
     ['istota-biala-polkul', 0, [[-148, -90], [-100, -90], [-118, 0], [-96, 100], [-148, 130]], { w: [-132, 30] }], ['rog-dolny-komory-bocznej', 'jama', [[-104, 6], [-100, -24], [-74, -46], [-36, -56], [2, -50], [26, -38], [22, -30], [4, -28], [-30, -38], [-64, -30], [-86, -8], [-90, 22], [-98, 26]], { w: [-80, -30] }], ['ogon-jadra-ogoniastego', 'sz', elipsa(-28, -68, 17, 8.5, -6), { w: [-28, -68] }], ['obicie', 0, pas([[-108, 10], [-104, -28], [-76, -52]], 5), { w: [-106, -10] }], ['prazek-krancowy', 'pk', elipsa(0, -62, 6, 4), { w: [0, -62] }],

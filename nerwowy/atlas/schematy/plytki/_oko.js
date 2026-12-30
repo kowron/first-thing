@@ -1,5 +1,5 @@
 // Gałka oczna opisana raz; z tego samego opisu powstaje cała gałka i powiększony odcinek przedni. Prawa gałka przecięta poziomo, widziana z góry: przód w lewo, u góry strona skroni, u dołu nosa. 100 jednostek ≈ 12 mm.
-// Porównane z ryc. gałki i jej części (t. V, s. 507–544).
+// Układ gałki porównany z ryc. 228 (t. V, s. 507); szczegóły kąta, ciała rzęskowego i mięśni z wiedzy ogólnej.
 import { elipsa, pas, przesun, podklad } from '../rdzen/klocki.js';
 const R = Math.PI / 180, na = (r, a, cx = 6) => [cx + r * Math.cos(a * R), r * Math.sin(a * R)], luk = (r, a, b, n = 9, cx) => Array.from({ length: n }, (_, i) => na(r, a + (b - a) * i / (n - 1), cx)), dol = P => P.map(([x, y]) => [x, -y]);
 /** s – powiększenie; pole – wycinek w jednostkach nieprzeskalowanych; duze: 1 – drobne szczegóły odcinka przedniego jako osobne pola */

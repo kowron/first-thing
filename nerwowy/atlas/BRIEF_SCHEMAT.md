@@ -13,8 +13,8 @@ node zeszyt.mjs p-dwa-neurony              # stan paczki i 5 następnych: źród
 #   popraw szkice, usuń z gotowego pliku pierwszy wiersz „// SZKIC …”
 node kontrola.mjs p-dwa-neurony --zrzuty   # sprawdza gotowe, a jeszcze niesprawdzone schematy tej paczki
 #   obejrzyj _robocze/zrzuty/<id>-arkusz.png: tablet, pion, telefon, wybrana struktura, przecięcie, noc
-git add s/s-nerw-pachowy.js s/s-nerw-lokciowy.js
-git commit -m "Atlas nerwowy: schematy – nerw pachowy, łokciowy" -- s/s-nerw-pachowy.js s/s-nerw-lokciowy.js
+git add s/s-nerw-pachowy.js s/s-nerw-lokciowy.js podklady/
+git commit -m "Atlas nerwowy: schematy – nerw pachowy, łokciowy" -- s/s-nerw-pachowy.js s/s-nerw-lokciowy.js podklady/
 git push origin HEAD:claude/zen-hawking-d99r94      # odrzucone? git pull --rebase origin claude/zen-hawking-d99r94 i jeszcze raz
 node zeszyt.mjs p-dwa-neurony              # następne 5
 ```
@@ -22,7 +22,7 @@ node zeszyt.mjs p-dwa-neurony              # następne 5
 - **Teksty własnymi słowami** (repozytorium jest publiczne): po zmianach `node kontrola_tekst.mjs` ma dać 0 zdań do przepisania (bez katalogu roboczego z książką pomija się).
 - **Zapisuj i wypychaj co 5–8 schematów.** Po przerwaniu to samo polecenie `zeszyt.mjs` pokaże, co zrobione, co jest szkicem, a co ma błąd kontroli. `--po 0` pokazuje sam stan, `--po 10` daje więcej naraz.
 - Kontrola trwa ok. pół minuty na schemat. Dłuższą puszczaj w tle z dziennikiem, a wiele schematów w częściach: `--czesc 1/3`, `--czesc 2/3`, `--czesc 3/3` naraz.
-- Commitujesz tylko swoje pliki `s/*.js` i ewentualne nowe `plytki/*.js`. Szkiców i `_robocze/` nie commitujesz. Po skończonej paczce (i po każdej zmianie wspólnego kodu) `node zbuduj.mjs wszystko` i commit `wyjscie/` razem ze źródłami – z repozytorium buduje się strona robocza. Inni pracują w tym samym katalogu: nie cofaj, nie odkładaj i nie poprawiaj ich plików. Kodu w `rdzen/` nie zmieniasz.
+- Commitujesz tylko swoje pliki `s/*.js`, ewentualne nowe `plytki/*.js` i obrazy tkanek z `podklady/`. Szkiców i `_robocze/` nie commitujesz. Po skończonej paczce (i po każdej zmianie wspólnego kodu) `node zbuduj.mjs wszystko` i commit `wyjscie/` razem ze źródłami – z repozytorium buduje się strona robocza. Inni pracują w tym samym katalogu: nie cofaj, nie odkładaj i nie poprawiaj ich plików. Kodu w `rdzen/` nie zmieniasz.
 - Zwykły schemat to 10–25 wierszy i kilka minut. Gdy coś nie daje się zapisać w krótkiej postaci, zostaw szkic, idź dalej i zgłoś to w podsumowaniu.
 
 ## 2. Zasady wspólne
@@ -177,7 +177,7 @@ export default przekroj({ id: 's-przekroj-wzgorki-gorne', tytul: 'Śródmózgowi
 | rdzeń | `rdzen-szyjny` `rdzen-piersiowy` `rdzen-ledzwiowy` `rdzen-krzyzowy` – rogi, sznury, jądra, blaszki I–X, wszystkie drogi; `kregoslup-przekroj` – opony, korzenie, zwój, gałęzie nerwu, pień współczulny |
 | pień | `pien-1-piramidy` `pien-2-wstegi` `pien-3-oliwki` `pien-4-most-dolny` `pien-5-most-srodkowy` `pien-6-most-gorny` `pien-7-wzgorki-dolne` `pien-8-wzgorki-gorne` |
 | półkule, czołowe od przodu do tyłu | `polkule-rogi-przednie` `polkule-skrzyzowanie` `polkule-suteczkowate` `polkule-wzgorze` `polkule-rog-tylny`; poziome `polkule-poziomy-jadra` `polkule-srodek-polowalny`; `mozgowie-posrodkowe` |
-| zbliżenia półkul | `miedzymozgowie-przod` `-guz` `-suteczkowate` `-wzgorze` `-tyl` `-posrodkowe`, `jadra-poziomo`, `rog-przedni-przekroj` `rog-tylny-przekroj`, `hipokamp` (rysowany, z zakrętem zębatym) `hipokamp-przekroj` (całe otoczenie), `cialo-migdalowate-przekroj` |
+| zbliżenia półkul | `miedzymozgowie-przod` `miedzymozgowie-guz` `miedzymozgowie-suteczkowate` `miedzymozgowie-wzgorze` `miedzymozgowie-tyl` `miedzymozgowie-posrodkowe`, `jadra-poziomo`, `rog-przedni-przekroj` `rog-tylny-przekroj`, `hipokamp` (rysowany, z zakrętem zębatym) `hipokamp-przekroj` (całe otoczenie), `cialo-migdalowate-przekroj` |
 | móżdżek, opony | `robak` `mozdzek-jadra` `opony-glowa` `siodlo-tureckie` (przysadka, zatoki jamiste) |
 | pod mikroskopem | `kora-mozgu-warstwy` `kora-mozdzku-warstwy` `siatkowka` `przewod-slimakowy` `nerw-przekroj` |
 | oko, ucho | `galka-oczna` `oko-przod` `oko-kat` `powieka` `oczodol-czolowy` `oczodol-gleboki`; `ucho-czolowo` `slimak-os` `malzowina` (sam zarys) |

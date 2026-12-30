@@ -1,10 +1,10 @@
-// Kora móżdżku: warstwa drobinowa, zwojowa z komórkami gruszkowatymi, ziarnista i istota biała listka. Własny rysunek; porównane z opisem (t. IV, s. 201–206).
+// Kora móżdżku: warstwa drobinowa, zwojowa z komórkami gruszkowatymi, ziarnista i istota biała listka. Własny rysunek; porównane z ryc. 139 i opisem warstw (t. IV, s. 205–211).
 import { elipsa, pas, podklad } from '../rdzen/klocki.js';
 const P = (y0, y1) => [[-110, y0], [110, y0], [110, y1], [-110, y1]], W = (id, b, y0, y1, a = {}) => [id, b, P(y0, y1), { w: [98, (y0 + y1) / 2], gladkosc: 0, brzeg: null, miekko: 1.6, ...a }], G = [-84, -42, 0, 42, 84];
 let z = 5; const los = () => (z = (z * 16807) % 2147483647) / 2147483647, S = L => ({ kol: '#A06A84', cien: '#A06A84', ...L });
 const drz = x => [[-22, 14, -26], [-9, 8, -12], [8, 8, 10], [24, 14, 24], [0, 4, 2]].map(([a, , c]) => ['pasma', [[x, 92], [x + a * .35, 74], [x + a * .8, 48], [x + c, 12]], S({ szer: [1.4, 3, 9, 15], ile: 6, sila: .85, grub: .55 })]);
 export default podklad({
-  id: 'kora-mozdzku-warstwy', nazwa: 'Kora móżdżku', poziom: 'przekrój pod mikroskopem', la: 'cortex cerebelli', str: '201–206', bezOdbicia: 1, pole: [-110, -10, 110, 224], malarz: { okno: 5, naczynka: 0 },
+  id: 'kora-mozdzku-warstwy', nazwa: 'Kora móżdżku', poziom: 'przekrój pod mikroskopem', la: 'cortex cerebelli', str: '205–211', bezOdbicia: 1, pole: [-110, -10, 110, 224], malarz: { okno: 5, naczynka: 0 },
   pola: [
     [0, 'plyn', P(-24, -2), { gladkosc: 0 }], [0, 'miekka', P(-4, 1), { gladkosc: 0 }], W('warstwa-drobinowa-kory-mozdzku', 'm-splotowate', 0, 88, { kol: '#EAD2D0' }), W('warstwa-zwojowa-kory-mozdzku', 'm-splotowate', 88, 110, { kol: '#E6CACC' }), W('warstwa-ziarnista-kory-mozdzku', 'm-geste', 110, 182, { peczki: 1.35, kol: '#CDA9BE' }), W('blaszki-biale', 'm-wlokniste', 182, 240, { wl: 0, kol: '#EFDFD6', drugi: '#F7EEE6' }),
     ['komorki-gruszkowate', 'm-komorka', G.map(x => [[x, 86], [x + 4, 92], [x + 8, 101], [x + 4, 109], [x - 4, 109], [x - 8, 101], [x - 4, 92]]), { w: [G[3], 101], kol: '#B27F95', peczki: 1.25, wys: 1, brzeg: ['#74465A', .6, .4] }],
