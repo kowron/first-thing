@@ -80,7 +80,7 @@ mow('pola')
 XG = zp(Z, *[(b, a) for a, b in GRAN[::-1]]); D_ = lambda f, nz_, o=.08: lata(nz_, mi(f, dol-.05), o); ZP = 1505.6
 D_(mi(XG-.2-X, X-.3, 9), 'dno-wyn-przysr', .06); D_(1-np.hypot((X-2.25)/1.75, (Z-1512.3)/2.5), 'dno-wzg-twarz', .1); D_(mi(Z-1496.4, 1503.9-Z, X-.35, zp(Z, (1496.4, .55), (1500, 1.9), (1503.9, 2.75))-X), 'dno-tr-podj'); FS = zp(X, (.5, 1496.2), (1.6, 1497.0), (3.4, 1499.6), (5, 1502)); D_(mi(X-zp(Z, (1496.4, .75), (1500, 2.1), (1503.9, 2.95)), zp(Z, (1496, 2.0), (1499, 3.6), (1503, 4.1))-X, Z-FS-.25, 1503.6-Z), 'dno-tr-bled')
 D_(pas(Z-FS, .22)+np.where(X > 3.8, -1, 0), 'dno-sznur-rozdz', .1); D_(mi(FS-.25-Z, X-.3, Z-1494.4, 2.9-X), 'dno-pole-najdalsze'); D_(mi(X-XG-.6, np.minimum(1514.5-Z, Z-1499.5), X-3.6), 'dno-pole-przeds', .06); D_(1-np.hypot((X-9.4)/1.5, (Z-1504.3)/1.1), 'dno-guzek-sluch', .1); D_(1-np.hypot((X-4.3)/.75, (Z-1511.4)/1.05), 'dno-dolek-g', .1); D_(1-np.hypot((X-3.4)/.62, (Z-1501.9)/.8), 'dno-dolek-d', .12); D_(mi(X-XG-.15, .95-(X-XG-.15), Z-1516.5, 1526-Z), 'dno-miejsce-sin', .09)
-D_(.3-X, 'dno-br-posrod', .03); pasek('dno-br-gran', lambda P: P[:, 0]-X0-_I(P, XGp), .1, dol-.05, .05); D_(mi(ZP-.1-Z), 'dno-cz-dolna', .03); D_(mi(Z-ZP-.1), 'dno-cz-gorna', .03)
+pasek('dno-br-posrod', lambda P: P[:, 0]-X0, .13, dol-.05, .05); pasek('dno-br-gran', lambda P: P[:, 0]-X0-_I(P, XGp), .1, dol-.05, .05); D_(mi(ZP-.1-Z), 'dno-cz-dolna', .03); D_(mi(Z-ZP-.1), 'dno-cz-gorna', .03)
 mow('dno')
 # ——— punkty na powierzchni i włókna leżące na niej ———
 def tylY(a, b):
@@ -99,7 +99,7 @@ for i, zz in enumerate((1485.6, 1484.2, 1482.8, 1481.4, 1480.0, 1478.6)): s = 1 
 B['skrzyz-piramid'] = M.rury(L, boki=10, krok=.4)
 KA = np.linspace(177, 52, 40); P = np.array([obwod(a, 1528.6+max(0, 150-a)*.034, -80 if a < 150 else -78) for a in KA]); P = nd.gaussian_filter1d(P, 1.6, axis=0, mode='nearest'); o_ = P-[X0, -80, 0]; o_[:, 2] = 0; B['nerw-iv'] = M.rury([(P+.45*o_/np.linalg.norm(o_, axis=1)[:, None], [.45, .5, .5])], boki=9, krok=.6)
 ZZ = np.linspace(1494.0, 1505.2, 26); PT = np.array([(X0+a, tylY(a, b), b) for a, b in ((float(np.interp(b, [1493.4, 1495, 1497, 1499, 1501, 1502.6, 1504, 1505.6], [.3, 1.05, 2.4, 4.1, 6.5, 9.2, 11.0, 10.6])), b) for b in ZZ)]); PT = PT[~np.isnan(PT[:, 1])]; PT = nd.gaussian_filter1d(PT, 1.0, axis=0, mode='nearest'); B['tasma'] = M.rury([(PT+[0, .1, 0], [.14, .24, .26, .2])], boki=7, krok=.5)
-PO = np.array([(X0+a, (tylY(abs(a), 1493.4+.32*abs(a)) or -59)+.05, 1493.4+.32*abs(a)) for a in np.linspace(-2.2, 2.2, 13)]); PO = nd.gaussian_filter1d(PO, 1.0, axis=0, mode='nearest'); B['zasuwka'] = M.rury([(PO, [.12, .34, .42, .34, .12])], boki=8, krok=.4)
+PO = np.array([(X0+a, (tylY(abs(a), 1493.5+.55*abs(a)) or -59)+.05, 1493.4+.32*abs(a)) for a in np.linspace(-1.2, 1.2, 11)]); PO = nd.gaussian_filter1d(PO, 1.0, axis=0, mode='nearest'); B['zasuwka'] = M.rury([(PO, [.14, .24, .3, .24, .14])], boki=8, krok=.4)
 # ——— zasłona rdzeniowa górna: cienka blaszka zamykająca górną część dołu ———
 PZ = np.where(R.any(1), OY[R.shape[1]-1-np.argmax(R[:, ::-1], 1)], -99); PZ = PZ[tuple(i2)]; PZ = nd.gaussian_filter(np.concatenate([PZ[::-1], PZ]), 2.)[NX:]; za = np.minimum(np.minimum(PELNA+.3, f2[:, None]+.5), np.minimum(np.minimum(.5-np.abs(y-PZ[:, None]-.1), z-1517.6), 1529.4-z)); B['zaslona'] = prosto(*siatka(gs(za, .25), False), 1400)
 w_ = np.maximum(rura([(X0, -67.6, 1531.2), (X0, -68.9, 1529.4), (X0, -70.2, 1527.4)], (.55, .3)), -1); B['wedzidelko'] = prosto(*siatka(w_, False), 260)
