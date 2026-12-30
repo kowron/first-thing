@@ -11,6 +11,13 @@ import { odslon } from './odslon.js';
 
 const ZMYSLY = [['oko', 'Oko'], ['ucho', 'Ucho'], ['wech', 'Węch'], ['smak', 'Smak'], ['skora', 'Skóra']], KROKOW = 12;
 
+/** człon serii nerwów rdzeniowych („nerwy-szyjne.c6”) nie ma własnego wpisu, a schemat pyta o jego nazwę, np. w tytule karty po przecięciu */
+const SERIE = { szyjne: 'szyjny', piersiowe: 'piersiowy', ledzwiowe: 'lędźwiowy', krzyzowe: 'krzyżowy' };
+function czlonSerii(id) {
+  const m = /^nerwy-(szyjne|piersiowe|ledzwiowe|krzyzowe)\.(c|th|l|s)(\d+)$/.exec(id); if (!m) return null;
+  const seg = m[2][0].toUpperCase() + m[2].slice(1) + m[3];
+  return { id, pl: `nerw ${SERIE[m[1]]} ${seg}`, la: null, skr: null, segmenty: null, wlokna: null, strona: null };
+}
 export class Powloka {
   constructor(A, el, o) {
     this.A = A; this.el = el; this.o = o; this.hist = []; this.skad = []; this.dotyk = false; this.rejestr = null;
@@ -76,7 +83,7 @@ export class Powloka {
   /** opis karty dla dowolnej struktury: z postaci (dociąga jej paczkę) albo z samego rejestru */
   async opis(id) { const y = await this.A.szczegoly(id); return y ? opisStruktury(this.A, y) : opisZRejestru(await this.wczytajRejestr(), id); }
   wczytajRejestr() { return (this.rejP ||= this.A.D.spis && this.A.D.spis.rejestr ? this.A.paczki.wez('rejestr').then(q => (this.rejestr = q[1].r)).catch(() => (this.rejP = null)) : Promise.resolve(null)); }
-  struktura(id) { const S = this.A.D.st.get(id) || this.A.D.grupy.get(id), q = this.rejestr && this.rejestr[id]; return S ? { id, pl: S.nazwa || S.pl, la: S.la || null, skr: S.skr || null, segmenty: S.seg || (q && q[3]) || null, wlokna: (q && q[4]) || null, strona: S.s || (q && q[5]) || null } : q ? { id, pl: q[0], la: q[1], skr: q[2], segmenty: q[3], wlokna: q[4], strona: q[5] } : null; }
+  struktura(id) { const S = this.A.D.st.get(id) || this.A.D.grupy.get(id), q = this.rejestr && this.rejestr[id]; return S ? { id, pl: S.nazwa || S.pl, la: S.la || null, skr: S.skr || null, segmenty: S.seg || (q && q[3]) || null, wlokna: (q && q[4]) || null, strona: S.s || (q && q[5]) || null } : q ? { id, pl: q[0], la: q[1], skr: q[2], segmenty: q[3], wlokna: q[4], strona: q[5] } : czlonSerii(id); }
   jestNaPostaci(id) { return !!id && this.A.jest(id); }
   /** czy tę strukturę (albo cały schemat s, gdy nic nie jest wybrane) pokazuje rozkładane oko, a nie postać */
   wOku(id, s) { return id ? !this.jestNaPostaci(id) && this.oko.ma(id) : !!s && this.oko.jest && (s.okolice || []).some(o => this.oko.okolica(o)) && !(s.okolice || []).some(o => this.maOkolice(o)); }
