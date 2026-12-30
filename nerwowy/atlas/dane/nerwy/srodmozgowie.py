@@ -17,7 +17,7 @@ def ta_sama(pl, *L):
     O.pola_ciecia = getattr(O, 'pola_ciecia', {}); O.pola_ciecia.setdefault(slug(pl), [pl, []])[1].extend(S(*L))
 ta_sama('istota czarna', *CZ); ta_sama('jądro czerwienne', *CR)
 O.z_podstawy('konary mózgu', 'odnogi-mozgu', 'srodmozgowie-wlasna', strona='L+P'); O.z_podstawy('pokrywa śródmózgowia', 'wzgorki-gorne', 'wzgorki-dolne'); O.z_podstawy('ramiona wzgórków', 'ramie-wzgorka-gornego', 'ramie-wzgorka-dolnego', poziom=3)
-O.pola_ciecia.setdefault('nakrywka-srodmozgowia', ['nakrywka śródmózgowia', []])[1].append('srodmozgowie-wlasna')
+O.z_podstawy('nakrywka śródmózgowia', 'srodmozgowie-wlasna')
 tkanka(O, 'srodmozgowie-bok', 'srod', 'L')
 
 O.dodaj_widok('od-tylu', 'od tyłu', az=164, el=20, cel=(0, -66, 1538.6), szer=62, wys=41, gleb=False, prawa=1, bok=None, tel=dict(cel=(0, -66, 1537), szer=44, wys=70), tlo={**BEZ, **SC, **SASIEDZI, **nie(*CZ, *CR, *SKR, *POZ), 'pien': 'pelny', **POW, 'konar-gorny-mozdzku': 'pelny', 'korzen-nerwu-iv': 'pelny', 'cialo-kolankowate-*': 'pelny'}, podpisy=['wzgórki górne', 'wzgórki dolne', 'ramię wzgórka górnego', 'ramię wzgórka dolnego', 'trójkąt wstęgi', 'nerw bloczkowy', 'odnogi mózgu', 'konar górny móżdżku', 'ciało kolankowate boczne', 'ciało kolankowate przyśrodkowe', 'pokrywa śródmózgowia', 'ramiona wzgórków', 'blaszka pokrywy'])
