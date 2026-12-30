@@ -1,4 +1,4 @@
-// Trzy drogi odpływu płynu mózgowo-rdzeniowego (t. IV, s. 465, 467). Druga droga przyjęta nie przez wszystkich autorów.
+// Trzy drogi odpływu płynu mózgowo-rdzeniowego (t. IV, s. 465, 467). Co do drugiej drogi zdania są podzielone.
 import { przekroj, elipsa, pas } from '../rdzen/klocki.js';
 import pia from '../plytki/opona-miekka-naczynia.js';
 import opony from '../plytki/opony-glowa.js';

@@ -1,9 +1,9 @@
-// Móżdżek w tylnym dole czaszki: przekrój pośrodkowy (t. IV, s. 455, 463). Kość i opony dorysowane schematycznie; migdałek leży obok płaszczyzny cięcia.
+// Gdzie leży móżdżek i z czym sąsiaduje: przekrój pośrodkowy (t. IV, s. 455, 463). Kość i opony dorysowane schematycznie; migdałek leży obok płaszczyzny cięcia.
 import { przekroj, elipsa, pas } from '../rdzen/klocki.js';
 import robak from '../plytki/robak.js';
 
 export default przekroj({
-  id: 's-mozdzek-polozenie', tytul: 'Móżdżek w tylnym dole czaszki', la: 'cerebellum', temat: ['mozdzek'],
+  id: 's-mozdzek-polozenie', tytul: 'Gdzie leży móżdżek', la: 'cerebellum', temat: ['mozdzek'],
   podklad: robak,
   bez: ['wierzch', 'spadzistosc', 'placik-srodkowy', 'czub', 'lisc-robaka', 'guz-robaka', 'piramida-robaka', 'czopek', 'grudka', 'jezyczek-mozdzku', 'szczelina-pierwsza', 'drzewo-zycia', 'cialo-rdzenne', 'zaslona-rdzeniowa-gorna', 'splot-naczyniowkowy-komory-czwartej'],
   pola: [
