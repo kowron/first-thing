@@ -1,10 +1,10 @@
 // Siatkówka: część wzrokowa i ślepa, granica w rąbku zębatym (t. V, s. 517–526). Obrys gałki z przekroju poziomego.
-import { przekroj, pas } from '../rdzen/klocki.js';
+import { narzad, pas } from '../rdzen/klocki.js';
 import galka from '../plytki/galka-oczna.js';
 
 const luk = (od, doo, r, n = 40) => Array.from({ length: n + 1 }, (_, i) => { const a = (od + (doo - od) * i / n) * Math.PI / 180; return [Math.round((2 + r * Math.cos(a)) * 10) / 10, Math.round(r * Math.sin(a) * 10) / 10]; });
 
-export default przekroj({
+export default narzad({
   id: 's-siatkowka-czesci', tytul: 'Siatkówka – co widzi, a co nie', la: 'retina', temat: ['siatkowka'],
   podklad: galka,
   bez: ['komora-przednia-galki-ocznej', 'komora-tylna-galki-ocznej', 'zrenica', 'jadro-soczewki', 'obwodka-rzeskowa', 'miesien-prosty-boczny', 'miesien-prosty-przysrodkowy', 'kat-teczowkowo-rogowkowy', 'blaszka-sitowa-twardowki', 'miesien-rzeskowy', 'wyrostki-rzeskowe', 'czesc-plaska-ciala-rzeskowego', 'soczewka', 'twardowka', 'rogowka', 'cialo-szkliste'],

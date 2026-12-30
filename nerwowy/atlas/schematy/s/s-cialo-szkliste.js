@@ -1,8 +1,8 @@
 // Ciało szkliste – kształt i miejsca przyczepu (t. V, s. 553–554)
-import { przekroj, pas, elipsa } from '../rdzen/klocki.js';
+import { narzad, pas, elipsa } from '../rdzen/klocki.js';
 import galka from '../plytki/galka-oczna.js';
 
-export default przekroj({
+export default narzad({
   id: 's-cialo-szkliste', tytul: 'Ciało szkliste', la: 'corpus vitreum', temat: ['cialo-szkliste'],
   podklad: galka,
   bez: ['komora-przednia-galki-ocznej', 'zrenica', 'jadro-soczewki', 'obwodka-rzeskowa', 'miesien-prosty-boczny', 'miesien-prosty-przysrodkowy', 'kat-teczowkowo-rogowkowy', 'blaszka-sitowa-twardowki', 'miesien-rzeskowy', 'wyrostki-rzeskowe', 'czesc-plaska-ciala-rzeskowego', 'twardowka', 'naczyniowka', 'rogowka', 'rabek-rogowki', 'teczowka', 'nerw-wzrokowy', 'plamka-zolta', 'dolek-srodkowy'],
