@@ -214,27 +214,27 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 | scena A | scena B | wspólne | udział (wszystkich) | udział krótszej | ta sama paczka |
 |---|---|---|---|---|---|
-| `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | tak |
+| `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | nie |
 | `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | nie |
 | `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | tak |
 | `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
-| `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | tak |
-| `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | tak |
+| `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | nie |
+| `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | nie |
 | `s-nerw-szczekowy` | `s-zwoj-skrzydlowo-podniebienny` | 27 | 50% | 84% | nie |
 | `s-przekroj-czolowy-skrzyzowanie` | `s-przekroj-czolowy-rogi-przednie` | 19 | 50% | 83% | tak |
-| `s-drogi-rdzenia-na-przekroju` | `s-somatotopia-rdzenia` | 9 | 19% | 82% | tak |
+| `s-drogi-rdzenia-na-przekroju` | `s-somatotopia-rdzenia` | 9 | 19% | 82% | nie |
 | `s-niskowzgorze` | `s-przekroj-czolowy-miedzymozgowia` | 16 | 34% | 80% | nie |
 | `s-opony-mozgowia-przekroj` | `s-ziarnistosci` | 8 | 32% | 80% | tak |
-| `s-jadra-rdzenia` | `s-jadra-rogu-przedniego` | 10 | 32% | 77% | tak |
+| `s-jadra-rdzenia` | `s-jadra-rogu-przedniego` | 10 | 32% | 77% | nie |
 | `s-nerw-zuchwowy` | `s-zwoj-podzuchwowy` | 10 | 17% | 77% | nie |
 | `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | nie |
 | `s-nerw-zuchwowy` | `s-zwoj-uszny` | 15 | 25% | 75% | nie |
 | `s-czesc-srodkowa-komory` | `s-komora-trzecia-strop` | 17 | 55% | 74% | tak |
-| `s-przekroj-skrzyzowanie-wsteg` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 17 | 52% | 74% | tak |
+| `s-przekroj-skrzyzowanie-wsteg` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 17 | 52% | 74% | nie |
 | `s-mozdzek-trzy-czesci` | `s-drogi-domozdzkowe` | 23 | 44% | 74% | nie |
-| `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | tak |
-| `s-droga-przedsionkowa` | `s-droga-przedsionkowo-rdzeniowa` | 8 | 28% | 73% | tak |
-| `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | tak |
+| `s-drogi-pozapiramidowe` | `s-drogi-siatkowo-rdzeniowe` | 8 | 35% | 73% | nie |
+| `s-droga-przedsionkowa` | `s-droga-przedsionkowo-rdzeniowa` | 8 | 28% | 73% | nie |
+| `s-drogi-rdzenia-na-przekroju` | `s-drogi-na-poziomach` | 11 | 22% | 73% | nie |
 | `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | nie |
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
 | `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | nie |
@@ -245,8 +245,8 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | nie |
 | `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | nie |
 | `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | tak |
-| `s-przekroj-skrzyzowanie-piramid` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 15 | 48% | 65% | tak |
-| `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | tak |
+| `s-przekroj-skrzyzowanie-piramid` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 15 | 48% | 65% | nie |
+| `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | nie |
 | `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | tak |
 | `s-miedzymozgowie-podzial` | `s-miedzymozgowie-przekroj-posrodkowy` | 15 | 33% | 65% | nie |
 | `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | tak |
@@ -256,9 +256,9 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
 | `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | nie |
-| `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | tak |
+| `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | nie |
 | `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | tak |
-| `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | tak |
+| `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | nie |
 | `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | nie |
 | `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | nie |
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
@@ -277,12 +277,10 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
 
-## Paczki, w których coś trzeba uzgodnić z inną paczką (4)
+## Paczki, w których coś trzeba uzgodnić z inną paczką (2)
 
 Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 
-- `p-oko-autonomiczne` (Droga): `s-petla-gamma` uzgodnić z `s-wrzeciono-miesniowe` (ten sam rysunek, inna paczka)
-- `p-miedzymozgowie-podzial` (Przekrój): `s-kora-mozdzku-warstwy` uzgodnić z `s-kora-mozdzku-obwod` (ten sam rysunek, inna paczka)
 - `p-ucho` (Przekrój narządu): `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka)
 - `p-trabka-sluchowa` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
 
