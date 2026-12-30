@@ -1,4 +1,4 @@
-// Róg przedni komory bocznej – trzy ściany (t. IV, s. 362–365)
+// Róg przedni komory bocznej – trzy ściany (t. IV, s. 340)
 import { przekroj, elipsa, pas } from '../rdzen/klocki.js';
 import rog from '../plytki/rog-przedni-przekroj.js';
 
