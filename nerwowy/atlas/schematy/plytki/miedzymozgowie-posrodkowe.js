@@ -1,0 +1,4 @@
+// Międzymózgowie, przekrój pośrodkowy. Zdjęcie i pola: wolumen mózgowia (malarz/z_wolumenu.py; Allen Human Reference Atlas – 3D, CC BY 4.0).
+import { zWolumenu } from '../rdzen/klocki.js';
+import W from './wolumen/miedzymozgowie-posrodkowe.js';
+export default zWolumenu(W, { nazwa: 'Międzymózgowie', poziom: 'przekrój pośrodkowy', la: null, str: '261–300', orient: ['wzgorze', 'podwzgorze', 'cialo-modzelowate', 'sklepienie', 'szyszynka'] });

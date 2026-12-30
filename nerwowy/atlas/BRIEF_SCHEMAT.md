@@ -91,23 +91,25 @@ Kolejność nerwów dobierz tak, żeby nici krzyżowały się jak najmniej. Nerw
 
 ## 5. Droga
 
-Droga przez kilka przekrojów to wieża pięter. Podajesz piętra od góry; skrzyżowanie, neurony i końce rysują się same. **Krótsza droga, łuk albo krąg** (odruch źrenicy, krąg limbiczny) to schemat połączeń z polem `rodzina: 'droga'` – szkic sam wybiera postać.
+Droga biegnie przez stos prawdziwych przekrojów. Podajesz piętra od góry; skrzyżowanie, neurony i końce rysują się same. **Krótsza droga, łuk albo krąg** (odruch źrenicy, krąg limbiczny) to schemat połączeń z polem `rodzina: 'droga'` – szkic sam wybiera postać.
 
 ```js
+import wzgorkiGorne from '../plytki/pien-8-wzgorki-gorne.js';       // podkłady: spis w p. 7
 export default droga({                                // w dół: s/s-droga-czerwienno-rdzeniowa.js, w górę: s/s-drogi-rdzeniowo-opuszkowe.js
   id: 's-droga-czerwienno-rdzeniowa', tytul: 'Droga czerwienno-rdzeniowa', la: 'tractus rubrospinalis', temat: ['droga-czerwienno-rdzeniowa'], ton: 'ruch',
   pietra: [
-    { p: srodmozgowie, w: 'jadro-czerwienne', s: 'L', str: '110', o: 'Zaczyna się w **jądrze czerwiennym** i przechodzi na drugą stronę.' },
-    { p: most, w: [88, 6, 11, 9], s: 'P', str: '110', o: 'W moście trzyma się **strony bocznej**.' },
-    { p: szyjna, w: [88, 10, 14, 8], s: 'P', str: '110', o: 'Leży w **sznurze bocznym**.' },
+    { p: wzgorkiGorne, w: 'jadro-czerwienne', s: 'L', str: '110', o: 'Zaczyna się w **jądrze czerwiennym** i przechodzi na drugą stronę.' },
+    { p: most, w: [87, 2, 8, 7], s: 'P', str: '110', o: 'W moście trzyma się **strony bocznej**.' },
+    { p: szyjny, w: 'droga-czerwienno-rdzeniowa', s: 'P', str: '110', o: 'Leży w **sznurze bocznym**.', nazwy: ['rog-przedni-rdzenia-kregowego'] },
   ],
   konce: [{ pietro: 2, do: 'mięśnie' }],              // droga w górę: ton: 'czucie', poczatki: [{ pietro: 2, od: 'skóra' }]
 });
 ```
 
-- `p` – płytka z `plytki/` (spis: `node plytki.mjs`, obraz z siatką: `node plytki.mjs <nazwa>`); `w` – pole płytki albo `[x, y, promień]`; `s` – strona obrazu, a gdzie się zmienia, tam jest skrzyżowanie; `o` – jedno, dwa krótkie zdania.
+- `p` – podkład; `w` – nazwa pola na nim (`node plytki.mjs` wypisuje wszystkie) albo `[x, y, szerokość, wysokość]`; `s` – strona obrazu, a gdzie się zmienia, tam jest skrzyżowanie; `o` – jedno, dwa krótkie zdania.
 - `n: 'jądro'` – tu kończy się jeden neuron, a zaczyna następny; `neurony: ['…', '…']` – nazwy kolejnych odcinków.
-- `dodaj: [{ n, cel, x, y }]` – nazwa miejsca na przekroju, `bez: ['id']` – pole bez nazwy.
+- Najwyższe piętro bywa półkulą (`polkule-wzgorze`, `polkule-suteczkowate`): zamiast `w` podajesz `kora: .2` (gdzie na korze: 0 – przy szczelinie, 1 – z boku), a gdy droga przełącza się we wzgórzu: `n: ['jadro-…', 27, -14]`.
+- Nazwy na dużym przekroju: sama droga i kilka punktów orientacyjnych podkładu. Inne punkty: `nazwy: ['id', …]`; dopisek: `dodaj: [{ n, cel, x, y }]`; `bez: ['id']` usuwa pole razem z nazwą (np. `sznur-tylny`, gdy świecą w nim pęczki – wtedy dopisz `grupy: { 'sznur-tylny': ['peczek-smukly', 'peczek-klinowaty'] }`).
 
 ## 6. Schemat połączeń, Obieg
 
@@ -138,38 +140,81 @@ export default polaczenia({                           // s/s-cialo-suteczkowate.
 
 ## 7. Przekrój, Przekrój narządu, Mapa skóry
 
-Pola na jednym obrysie; nazwy ustawiają się same (jedna kolumna, przy wielu nazwach dwie, na telefonie numery).
+Rysunek ma wyglądać jak **preparat albo rycina z dobrego atlasu, nie jak kolorowanka**: istota biała kremowa z włóknami, szara szaroróżowa, mięsień z pęczkami. Tkanki maluje program (malarz); Ty podajesz kształty i nazwy tkanek. Pełna barwa wchodzi dopiero na strukturę, której ktoś dotknie.
+
+### Najpierw gotowy podkład
+
+Do większości schematów jest gotowy podkład: obraz z nazwanymi polami. Szkic sam go wybiera (lista: `schematy/malarz/propozycje.mjs`), a wtedy plik ma kilka wierszy:
 
 ```js
-export default narzad({                               // s/s-galka-przekroj.js; mózgowie i rdzeń: przekroj({ … }), wzór s/s-przekroj-rdzenia.js
-  id: 's-galka-przekroj', tytul: 'Gałka oczna w przekroju', la: 'bulbus oculi', temat: ['galka-oczna'],
-  pola: [                                             // od najniższej warstwy: [identyfikator, barwa, kształt, { opcje }]; null zamiast identyfikatora – tło
-    ['twardowka', 'laczna', pierscien(0, 0, 92, 100, -140, 140)],          // środek, dwa promienie, kąty (0 – w prawo, 90 – w dół)
-    ['rogowka', 'szklo', pas([[-76, -62], [-114, 0], [-76, 62]], 7)],      // pas wzdłuż linii, grubość 7 (albo zmienna: [7, 4])
-    ['soczewka', 'szklo', elipsa(-60, 0, 13, 30)],                         // środek, pół szerokości, pół wysokości, obrót
-    ['cialo-rzeskowe', 'naczyniowka', [[-84, -58], [-66, -64], [-58, -46]]],   // gładka krzywa przez punkty
+import { przekroj } from '../rdzen/klocki.js';
+import podklad from '../plytki/pien-8-wzgorki-gorne.js';
+
+export default przekroj({ id: 's-przekroj-wzgorki-gorne', tytul: 'Śródmózgowie – wzgórki górne', la: 'mesencephalon', temat: ['srodmozgowie'], podklad });
+```
+
+- Na ekranie są tylko te pola podkładu, które ma lista struktur sceny. Nazwę od razu mają struktury z listy „podpisy”, reszta – po dotknięciu.
+- Szkic wypisuje w komentarzu, czego na podkładzie nie ma. Masz na to cztery sposoby:
+
+```js
+  pola: [
+    ['droga-…', 'cz', [[60, 10], [72, 14], [66, 30]]],              // strefa: cienka granica i lekkie zabarwienie; barwa mówi o czynności albo rozróżnia sąsiadów
+    ['tetnica-…', 'tet', pas([[0, 90], [2, 40], [30, 10]], [4, 2])],     // z nazwą tkanki – domalowane na podkładzie jak prawdziwe naczynie
   ],
-  dodaj: [['zrenica', -80, 0]],                       // sama nazwa w miejscu x, y
+  dodaj: [['jadro-…', 34, -4]],                                     // sama nazwa w miejscu x, y
+  grupy: { 'istota-…': ['pole-a', 'pole-b'] },                      // co ma świecić zamiast struktury bez własnego miejsca
+  bez: { 'pole-…': 'powód' },                                       // pole podkładu, które tu przeszkadza
+  pokaz: ['pole-…'],                                                // pole podkładu spoza listy struktur sceny, a tu potrzebne (to z „grupy” włącza się samo)
+```
+
+- **Barwy stref:** `cz` czucie, `ru` ruch, `pw` przywspółczulne, `ws` współczulne, `zl` włókna, `am` bez znaczenia; `n1`–`n8` – osiem spokojnych barw dla sąsiadujących pól (nerwy skóry, płaty); bez barwy (`0`) – sama kreskowana granica.
+- **Współrzędne:** `node plytki.mjs <podkład>` albo `node plytki.mjs s/<id>.js` → obraz z siatką i nazwami pól w `_robocze/plytki/`. Na przekrojach rdzenia i pnia podajesz prawą połowę (x > 0), lewa powstaje z odbicia; `{ strona: 1 }` – tylko z jednej strony, `{ srodek: 1 }` – pole w linii pośrodkowej. Tył u góry, przód u dołu.
+- **Kilka podkładów:** `obok: [{ p: glowa, napis: 'z boku', pola: […] }, { p: cialo, napis: 'z przodu', pola: […] }]` (wzór `s/s-wlosy-rodzaje.js`) albo jeden pod drugim: `poziomy: [[szyjny, 'część szyjna'], [ledzwiowy, 'część lędźwiowa']]` – wybrana struktura świeci na wszystkich.
+- **Mapa skóry:** `narzad({ rodzina: 'mapa-skory', podklad, pola })`; strefy same przycinają się do sylwetki (wzór `s/s-jezyk.js`).
+
+| podkłady | co jest |
+|---|---|
+| rdzeń | `rdzen-szyjny` `rdzen-piersiowy` `rdzen-ledzwiowy` `rdzen-krzyzowy` – rogi, sznury, jądra, blaszki I–X, wszystkie drogi; `kregoslup-przekroj` – opony, korzenie, zwój, gałęzie nerwu, pień współczulny |
+| pień | `pien-1-piramidy` `pien-2-wstegi` `pien-3-oliwki` `pien-4-most-dolny` `pien-5-most-srodkowy` `pien-6-most-gorny` `pien-7-wzgorki-dolne` `pien-8-wzgorki-gorne` |
+| półkule, czołowe od przodu do tyłu | `polkule-rogi-przednie` `polkule-skrzyzowanie` `polkule-suteczkowate` `polkule-wzgorze` `polkule-rog-tylny`; poziome `polkule-poziomy-jadra` `polkule-srodek-polowalny`; `mozgowie-posrodkowe` |
+| zbliżenia półkul | `miedzymozgowie-przod` `-guz` `-suteczkowate` `-wzgorze` `-tyl` `-posrodkowe`, `jadra-poziomo`, `rog-przedni-przekroj` `rog-tylny-przekroj`, `hipokamp` (rysowany, z zakrętem zębatym) `hipokamp-przekroj` (całe otoczenie), `cialo-migdalowate-przekroj` |
+| móżdżek, opony | `robak` `mozdzek-jadra` `opony-glowa` `siodlo-tureckie` (przysadka, zatoki jamiste) |
+| pod mikroskopem | `kora-mozgu-warstwy` `kora-mozdzku-warstwy` `siatkowka` `przewod-slimakowy` `nerw-przekroj` |
+| oko, ucho | `galka-oczna` `oko-przod` `oko-kat` `powieka` `oczodol-czolowy` `oczodol-gleboki`; `ucho-czolowo` `slimak-os` `malzowina` (sam zarys) |
+| skóra, ciało | `skora` `cialo-przod` `cialo-tyl` `tulow-przod` `tulow-tyl` `glowa-bok` `glowa-tyl` `ramie-przekroj` `przedramie-przekroj` `udo-przekroj` `podudzie-przekroj` `jezyk` `podniebienie` `podstawa-czaszki` `przepona-gora` `przepona-dol` |
+
+### Rysunek własny
+
+Gdy podkładu nie ma, podajesz kształty od najniższej warstwy – obraz tkanki powstaje sam przy kontroli:
+
+```js
+export default narzad({
+  id: 's-…', tytul: '…', la: '…', temat: ['…'],
+  pola: [                                             // [identyfikator, tkanka, kształt, { opcje }]; 0 zamiast identyfikatora – tło bez nazwy, 0 zamiast tkanki – samo miejsce do dotknięcia
+    [0, 'kosc', [[-90, -20], [-40, -44], [30, -40], [80, -10], [60, 40], [-70, 44]]],      // gładka krzywa przez punkty
+    ['jama-…', 'swiatlo', elipsa(-10, 0, 30, 14, 20)],                     // środek, pół szerokości, pół wysokości, obrót
+    ['nerw-…', 'nerw', pas([[-90, 10], [-30, 4], [40, 20]], [8, 6, 4])],   // pas wzdłuż linii; grubość na początku, …, na końcu
+    ['zrazik-…', 'gruczol', [elipsa(50, 0, 8, 6), elipsa(60, 12, 7, 6)]],  // kilka kształtów jednej struktury
+  ],
+  wierzch: [['pasma', [[-40, 10], [0, 4], [40, 12]], { szer: [10, 6, 12], ile: 12, sila: .5 }]],      // cienkie włókna na wierzchu, tylko dla oka; tlo: […] – to samo pod spodem
 });
 ```
 
-- **Barwy.** Mózgowie: `sz sz2 szH` istota szara, `wl` włókna, `cz` czucie, `ru` ruch, `pw ws` autonomiczne, `pl` płyn, `ci` istota czarna. Narządy: `kosc chrzastka miesien tluszcz skora naskorek sluz gruczol laczna naczyniowka siatkowka szklo swiatlo tet zyl wlos barwnik nerw wlokno`.
-- **Opcje:** `{ n: 'inny napis' }`, `{ wz: 'komorki' }` – deseń (`komorki slupki wlokna kropki zraziki`), `{ od: 1 }` nazwa od razu, `{ od: 0 }` po dotknięciu, `{ w: [x, y] }` miejsce kropki, `{ gladkosc: 0 }` proste boki.
-- **`przekroj`:** podajesz prawą połowę, lewa powstaje z odbicia. `obrys` od środka u góry do środka u dołu (ok. 90–170 jednostek szerokości), tył u góry, przód u dołu; pole pośrodku `{ srodek: 1 }`, tylko z jednej strony `{ strona: 1 }`. Gotowa płytka: `plytka: oliwki` – sama albo z własnymi `pola`. Przekrój potrzebny też drodze zapisz jako plik w `plytki/`.
-- **Warstwy** (skóra, siatkówka, kora; wzór `s/s-skora-warstwy.js`) – wiersz na warstwę od góry, a w `pola` to, co leży na nich (x od −100 do 100, y od 0 do 260):
+- **Układ nerwowy:** `bi` biała, `wl` z wyraźnymi włóknami, `pk` pęczek przecięty w poprzek, `mi` mieszana (pień), `ts` twór siatkowaty; `sz sz2` szara i jaśniejsza, `sg` galaretowata, `ru cz pw` jądra ruchowe, czuciowe, autonomiczne, `ci` istota czarna, `rubin` jądro czerwienne, `kora`, `splot`, `zwoj`, `nerw` (z boku), `nerwp` (w poprzek).
+- **Jamy, płyny, naczynia:** `jama` komora, `swiatlo` kanał z powietrzem, `pl` płyn, `ciecz`; `tet zyl chl` naczynie z boku; w poprzek: ściana `scianat scianaz`, a w niej `krew krewz`.
+- **Tkanki:** `kosc gabczasta chrzastka miesien miesienp` (w poprzek) `sciegno laczna powiez tluszcz skora wlasciwa naskorek rogowa paznokiec wlos mieszek sluz gruczol przewod opona pajecza miekka`; oko: `twardowka rogowka soczewka szkliste naczyniowka siatkowka teczowka barwnik`.
+- **Pod mikroskopem:** `m-nablonek m-plaski m-walcowaty m-geste` (gęste jądra) `m-rzadkie m-wlokniste m-splotowate m-komorka` (jeden kształt = jedna komórka z jądrem).
+- **Opcje (rzadko potrzebne):** `kol: '#C8A08E'` inna barwa tej samej tkanki (naturalna, nie z palety strony), `wl: 90` kierunek włókien w stopniach albo `'wzdluz'`, `'promien'`, `{ linie: [[…]] }`; `peczki: .6` drobniejszy deseń, `sila` wyrazistość włókien, `miekko: 3` rozmyty brzeg, `neurony: 2` komórki rozsiane po jądrze, `w: [x, y]` miejsce kropki, `n: '…'` własny napis, `od: 1` albo `od: 0` nazwa od razu albo po dotknięciu, `gladkosc: 0` proste boki, `cienkie: 1` łatwiejszy dotyk wąskiego pola.
+- **Warstwy** (`warstwy:` – wiersz na warstwę od góry: `identyfikator grubość tkanka [fala]`, wcięte pod `grupa:`) dają prosty klocek; gdy warstwy mają mieć komórki, lepszy jest rysunek własny jak w `plytki/siatkowka.js`.
+- Wspólny rysunek dla dwóch i więcej schematów zapisz jako podkład: plik w `plytki/` z `podklad({ id: 'nazwa-pliku', nazwa, poziom, str, bezOdbicia: 1, pola })` i dopisz go do `malarz/propozycje.mjs`.
 
-```js
-  warstwy: `
-    naskorek:                                         // grupa z nazwą
-      warstwa-zrogowaciala 12 naskorek wlokna         // identyfikator, grubość, barwa, deseń
-      warstwa-podstawna 10 naskorek slupki fala       // fala – falista granica pod spodem
-    tkanka-podskorna 64 tluszcz zraziki
-  `,
-```
+### Czego podkłady nie umieją
 
-- **Kilka przekrojów pod sobą:** `poziomy: [[szyjna, 'część szyjna'], [ledzwiowa, 'część lędźwiowa']]` – wybrana struktura świeci na wszystkich.
-- Mapa skóry i narząd bez przekroju: `narzad({ rodzina: 'mapa-skory', … })` – zarys narządu i pola na nim.
-- Kształty obejrzysz na siatce współrzędnych: `node plytki.mjs s/<id>.js` → obraz w `_robocze/plytki/`.
+- Nie ruszają się: „przed i po”, „patrzę daleko – patrzę blisko” to dwa rysunki w `obok`.
+- Zdjęć z wolumenu i brył 3D (`plytki/wolumen/`) nie zmienisz; możesz na nich malować i kłaść strefy.
+- Drobnych jąder podwzgórza, warstw ciała kolankowatego i mięśni małżowiny na podkładach nie ma – dorysuj strefy.
+
+**Malowanie** trwa 5–15 sekund na obraz i dzieje się samo przy `kontrola.mjs` i `zbuduj.mjs`. Obrazy leżą w `podklady/`: **commituj je razem ze schematem** (`git add s/s-….js podklady/`). Obejrzyj wynik i zapytaj: czy to mogłoby być zdjęcie preparatu? Jeśli wygląda jak kolorowanka, zwykle brakuje warstw pod spodem (tłuszczu, powięzi, włókien) albo barwa jest za czysta.
 
 ## 8. Kontrola
 
@@ -181,6 +226,7 @@ export default narzad({                               // s/s-galka-przekroj.js; 
 | brakuje struktur, które muszą tu być | dopisz wiersz albo pole; bez własnego miejsca → `grupy`; z ważnego powodu → `bez` |
 | napis na napisie, napis na nici | skróć napis (`= …`), przenieś gałąź na drugą stronę (`^` `v`); w splotach i przekrojach daj nazwie `2`; w połączeniach przestaw węzły |
 | napis nie mieści się w oknie | za dużo wierszy albo węzłów w rzędzie: połącz drobne w jedną nazwę zbiorczą |
+| Malarz nie namalował, nie ma tkanki „…” | literówka w nazwie tkanki (lista w p. 7) |
 | litery mniejsze niż … px | to samo: schemat jest za duży na telefon |
 | napis inny niż nazwa w rejestrze | sprawdź, czy identyfikator jest właściwy |
 

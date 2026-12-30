@@ -7,22 +7,25 @@
 //   warstwy: `identyfikator grubość barwa [deseń] [fala]`   jeden wiersz = jedna warstwa od góry; wiersz „identyfikator:” = nazwa grupy, a jej warstwy są wcięte
 //   dodaj: [['identyfikator', x, y], …]                       miejsce z nazwą, które nie ma własnego pola
 //   Nazwę od razu mają struktury z listy ● (podpisy sceny); pozostałe pokazują ją po dotknięciu. Zmienia to opcja { od: 1 } albo { od: 0 }.
+//   obok: [{ p: podkład, napis: 'z przodu', pola: […] }, …]       kilka podkładów obok siebie, każdy z własnymi polami (ciało z przodu i z tyłu, głowa)
 //   poziomy: [[płytka, 'podpis'], …]                         kilka przekrojów pod sobą (ta sama struktura na każdym świeci razem)
 import { schemat } from '../opis.js';
-import { symetria, rozciagnij } from '../plytki.js';
+import { symetria, rozciagnij, podkladPole } from '../plytki.js';
 
-const pole = q => (Array.isArray(q) ? { cel: q[0] || undefined, b: q[1], k: q[2], ...q[3] } : q);
+const pole = q => podkladPole(q);
 export function przekroj(o) {
-  const { obrys, odbij = 1, pola = [], gladkosc, warstwy, poziomy, plytka, podklad, tlo, wierzch, bryla, malarz, dodaj: dod, bez, drogi, ton, strona, pol, ramka, grupy, ...reszta } = o, S = warstwy ? stos(warstwy, pola.map(pole)) : null, dodaj = (dod || []).map(q => (Array.isArray(q) ? { cel: q[0], x: q[1], y: q[2], ...q[3] } : q));
-  const pod = podklad || plytka, p = pod ? naPodkladzie(pod, o) : (S ? S.plytka : poziomy ? { czesci: poziomy.map(([p, napis]) => ({ p, napis })), pola: [], bezOdbicia: 1 } : { id: o.rodzina === 'polaczenia' ? undefined : o.id, tlo, wierzch, bryla, malarz, nazwa: o.tytul, obrys: obrys && odbij ? symetria(obrys) : obrys, gladkosc, bezOdbicia: odbij ? 0 : 1, pole: ramka, pola: pola.map(pole), drogi: {} });
+  const { obrys, odbij = 1, pola = [], gladkosc, warstwy, poziomy, obok, pokaz, plytka, podklad, tlo, wierzch, bryla, malarz, dodaj: dod, bez, drogi, ton, strona, pol, ramka, grupy, ...reszta } = o, S = warstwy ? stos(warstwy, pola.map(pole)) : null, dodaj = (dod || []).map(q => (Array.isArray(q) ? { cel: q[0], x: q[1], y: q[2], ...q[3] } : q));
+  const pod = podklad || plytka, p = pod ? naPodkladzie(pod, o) : (S ? S.plytka : obok ? { obok: 1, bezOdbicia: 1, pola: [], czesci: obok.map((q, i) => ({ napis: q.napis, s: q.skala, p: naPodkladzie(q.p, { pokaz, grupy, bez, ...q, id: o.id + '-' + (i + 1) }) })) } : poziomy ? { czesci: poziomy.map(([p, napis], i) => ({ p: p.pola ? naPodkladzie(p, { pokaz, grupy, bez, id: o.id + '-' + (i + 1) }) : p, napis })), pola: [], bezOdbicia: 1 } : { id: o.rodzina === 'polaczenia' ? undefined : o.id, tlo, wierzch, bryla, malarz, nazwa: o.tytul, obrys: obrys && odbij ? symetria(obrys) : obrys, gladkosc, bezOdbicia: odbij ? 0 : 1, pole: ramka, pola: pola.map(pole), drogi: {} });
   const czesci = p.czesci ? p.czesci.map(c => c.p) : [p], idy = [...new Set([...czesci.flatMap(c => [...c.pola.map(q => q.cel), ...Object.keys(c.drogi || {}).filter(d => (drogi || []).includes(d))]), ...dodaj.map(q => q.cel), ...Object.keys(S?.grupy || {})].filter(Boolean))];
-  return schemat({ rodzina: 'przekroj', umie: [], temat: [], ...reszta, idy, grupy: { ...p.grupy, ...S?.grupy, ...grupy }, przekroj: { plytka: S ? Object.assign(p, { id: o.id, malarz, wierzch }) : p, dodaj, bez, drogi, ton, strona, pol, naglowki: S?.naglowki } });
+  return schemat({ rodzina: 'przekroj', umie: [], temat: [], ...reszta, ...(bez && !Array.isArray(bez) ? { bez } : {}), idy, grupy: { ...p.grupy, ...S?.grupy, ...grupy }, przekroj: { plytka: S ? Object.assign(p, { id: o.id, malarz, wierzch }) : p, dodaj, bez: Array.isArray(bez) ? bez : Object.keys(bez || {}), drogi, ton, strona, pol, naglowki: S?.naglowki } });
 }
 /** pola schematu na gotowym podkładzie: bez tkanki (sama barwa czynności albo nic) – strefa z cienką granicą; z tkanką – domalowane, więc schemat dostaje własny obraz */
-const CZYNNOSC = new Set(['cz', 'ru', 'pw', 'ws', 'zl', 'am']);
-function naPodkladzie(pod, { id, pola = [], tlo, wierzch }) {
+const CZYNNOSC = new Set(['cz', 'ru', 'pw', 'ws', 'zl', 'am', 'n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8']);
+function naPodkladzie(pod, { id, pola = [], tlo, wierzch, bez, pokaz, grupy }) {
+  const uz = new Set([...(pokaz || []), ...Object.values(grupy || {}).flat()]);                   // pola podkładu spoza listy sceny, których schemat używa
+  const nie = Array.isArray(bez) ? bez : Object.keys(bez || {}); if (nie.length) pod = { ...pod, pola: pod.pola.map(q => (nie.includes(q.cel) ? { ...q, cel: undefined } : q)) };
   const P = pola.map(pole).map(q => (q.b && !CZYNNOSC.has(q.b) ? { ...q, na: 1 } : { ...q, strefa: q.ukryte ? undefined : 1 })), wlasny = tlo || wierzch || P.some(q => q.na);
-  return { ...pod, id: wlasny ? id : pod.id, tlo: [...(pod.tlo || []), ...(tlo || [])], wierzch: [...(pod.wierzch || []), ...(wierzch || [])], pola: [...pod.pola.filter(q => !P.some(w => w.cel && w.cel === q.cel && !w.dodatkowe)).map(q => (q.cel ? { ...q, n: undefined, zp: 1 } : q)), ...P, ...pod.pola.filter(q => P.some(w => w.cel && w.cel === q.cel && !w.dodatkowe)).map(q => ({ ...q, cel: undefined }))] };
+  return { ...pod, id: wlasny ? id : pod.id, ...(wlasny && pod.zdjecie ? { zdjecie: { ...pod.zdjecie, z: pod.zdjecie.z || pod.id } } : {}), tlo: [...(pod.tlo || []), ...(tlo || [])], wierzch: [...(pod.wierzch || []), ...(wierzch || [])], pola: [...pod.pola.filter(q => !P.some(w => w.cel && w.cel === q.cel && !w.dodatkowe)).map(q => (q.cel ? { ...q, n: undefined, nk: q.n, zp: uz.has(q.cel) ? undefined : 1 } : q)), ...P, ...pod.pola.filter(q => P.some(w => w.cel && w.cel === q.cel && !w.dodatkowe)).map(q => ({ ...q, cel: undefined }))] };
 }
 /** narząd: cały rysunek podany w całości, bez odbijania */
 export const narzad = o => przekroj({ rodzina: 'narzad', odbij: 0, ...o });

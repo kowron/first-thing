@@ -103,21 +103,21 @@ def nerwowa(p, kol, wl=.5, ziarno=1., plamy=1., kropki=0., dl=16, grub=1.):
 def kora_(p, kol):
     """kora: jaśniejsza warstwa zewnętrzna, ciemniejszy środek"""
     c, h, g = nerwowa(p, kol, 0); return c*(1+.06*np.exp(-(p.d/1.2)**2)-.03*np.exp(-((p.d-4)/2)**2))[..., None], h, g
-def zbilgotna(p, kol, wl=1., grub=1., dl=22, kontr=1., drugi=None, polysk=.6, falist=0):
+def zbilgotna(p, kol, wl=1., grub=1., dl=22, kontr=1., drugi=None, polysk=.6, falist=0, rel=.8):
     """tkanka z wyraźnych włókien: łączna, mięsień wzdłuż, ścięgno, opona"""
     if falist: p.o.setdefault('chwiej', falist)
-    c = np.ones((*p.ks, 3), 'f4')*rgb(kol); f1, f2, f3 = p.wlokna(.7*grub, dl), p.wlokna(1.9*grub, dl*1.5), p.wlokna(5*grub, dl*2); du = p.szum(26); lum = 1+kontr*wl*(.045*f1+.055*f2+.035*f3)+.02*du+.012*p.szum(.8)
+    kontr = kontr*p.o.get('sila', 1); c = np.ones((*p.ks, 3), 'f4')*rgb(kol); f1, f2, f3 = p.wlokna(.7*grub, dl), p.wlokna(1.9*grub, dl*1.5), p.wlokna(5*grub, dl*2); du = p.szum(26); lum = 1+kontr*wl*(.045*f1+.055*f2+.035*f3)+.02*du+.012*p.szum(.8)
     if drugi: c = mieszaj(c, rgb(drugi), .5-.42*(.5*f2+.6*f3))
-    return _odcien(c, lum), wl*(.22*f1+.38*f2+.35*f3), polysk
+    return _odcien(c, lum), rel*wl*(.22*f1+.38*f2+.35*f3), polysk
 def zraziki(p, kol, ciemny, wiel=9, polysk=.8, przegr=None, drobne=0, wyp=1.):
     """zraziki: tłuszcz, gruczoł"""
-    a, b, i, los = p.komorki(wiel*p.o.get('peczki', 1), .85); t = np.clip(b/.42, 0, 1); w = np.sqrt(np.clip(1-(1-t)**2, 0, 1)); c = mieszaj(rgb(ciemny), rgb(kol), .25+.75*w); c = c*(1+.075*(los[i]-.5)*2+.02*p.szum(1))[..., None]
+    a, b, i, los = p.komorki(wiel*p.o.get('peczki', 1), .62); t = np.clip(b/.30, 0, 1); w = np.sqrt(np.clip(1-(1-t)**2, 0, 1))*np.sqrt(np.clip(1-(a/.95)**2, 0, 1)); c = mieszaj(rgb(ciemny), rgb(kol), .25+.75*w); c = c*(1+.075*(los[i]-.5)*2+.02*p.szum(1))[..., None]
     if drobne: a2, b2, i2, l2 = p.komorki(wiel*drobne, .9); c = c*(1-.10*np.exp(-(b2/.2)**2)+.05*(l2[i2]-.5))[..., None]; w = w+.25*np.clip(b2*2, 0, 1)
-    if przegr: c = mieszaj(c, rgb(przegr), np.exp(-(b/.055)**2)*.75)
-    return c, 2.6*w*wiel/9*wyp, polysk
+    if przegr: c = mieszaj(c, rgb(przegr), np.exp(-(b/.06)**2)*.5)
+    return c, 1.9*w*wiel/9*wyp, polysk
 def peczki_(p, kol, ciemny, wiel=8, splaszcz=1, polysk=.6):
     """mięsień albo nerw przecięty w poprzek: pęczki rozdzielone tkanką łączną"""
-    a, b, i, los = p.komorki(wiel*p.o.get('peczki', 1), .8, p.o.get('wl') if isinstance(p.o.get('wl'), (int, float)) else 0, splaszcz); a2, b2, i2, l2 = p.komorki(wiel*.19, .9); c = np.ones((*p.ks, 3), 'f4')*rgb(kol); c = c*(1+.10*(los[i]-.5)*2+.09*(l2[i2]-.5)-.10*np.exp(-(b2/.22)**2)+.015*p.szum(18))[..., None]; prz = np.exp(-(b/.10)**2); return mieszaj(c, rgb(ciemny), prz*.85), 1.5*np.clip(b/.35, 0, 1)-.2*prz, polysk
+    a, b, i, los = p.komorki(wiel*p.o.get('peczki', 1), .8, p.o.get('wl') if isinstance(p.o.get('wl'), (int, float)) else 0, splaszcz); a2, b2, i2, l2 = p.komorki(wiel*.19, .9); c = np.ones((*p.ks, 3), 'f4')*rgb(kol); c = c*(1+.10*(los[i]-.5)*2+.09*(l2[i2]-.5)-.10*np.exp(-(b2/.22)**2)+.015*p.szum(18))[..., None]; prz = np.exp(-(b/.085)**2); return mieszaj(c, rgb(ciemny), prz*p.o.get('przegrody', .55)), .10*wiel*np.clip(b/.35, 0, 1), polysk
 def gabczasta(p):
     """kość gąbczasta: beleczki i szpik w oczkach"""
     a, b, i, los = p.komorki(6.5*p.o.get('peczki', 1), 1., p.o.get('wl') if isinstance(p.o.get('wl'), (int, float)) else 0, 1.25); g = .17+.05*p.szum(8); be = 1/(1+np.exp((b-g)*26)); sz = mieszaj(rgb('#8C4A3C'), rgb('#B9705A'), .5+.3*p.szum(3)+.5*(los[i]-.5)); gl = np.clip((b-g)*2.2, 0, 1); sz = sz*(1-.30*gl)[..., None]; k = rgb('#EFE2C6')*(1+.03*p.szum(1.1)+.03*p.szum(12))[..., None]; return mieszaj(sz, k, be), 3.2*be, .5
@@ -142,35 +142,52 @@ def splot_(p):
     a, b, i, l = p.komorki(3.6, 1.); a2, b2, i2, l2 = p.komorki(1.5, 1.); w = np.sqrt(np.clip(b*1.5, 0, 1)); c = mieszaj(rgb('#5E2A28'), rgb('#C98378'), .10+.65*w+.35*np.clip(b2, 0, .8)); return c*(1+.10*(l[i]-.5))[..., None], 1.5*w+.5*np.clip(b2*2, 0, 1), 1.4
 def naczyniowkowa(p):
     a, b, i, l = p.komorki(3.2, 1.); c = mieszaj(rgb('#4F2A24'), rgb('#93473B'), .30+.5*np.clip(b*1.6, 0, 1)+.12*p.szum(5)); return c, .8*np.clip(b*2, 0, 1), .7
+def mozdzek(p):
+    """móżdżek na przekroju: gałązki istoty białej (o.galezie: [[punkty, grubość], …]), dookoła każdej kora zwinięta w listki, między listkami szczeliny"""
+    H, W = p.ks; y0, x0 = p.sl[0].start, p.sl[1].start; f = lambda q: [((x-p.ob.x0)*p.px-x0, (y-p.ob.y0)*p.px-y0) for x, y in q]; nr = Image.new('I', (W, H), 0); d = ImageDraw.Draw(nr); gr = [0.]; bi = Image.new('L', (W, H), 0); e = ImageDraw.Draw(bi)
+    for P, g in sorted(p.o['galezie'], key=lambda q: -q[1]):
+        gr.append(g); d.line(f(P), fill=len(gr)-1, width=max(1, int(.5*p.px))); w = max(1, int(round(g*p.px))); e.line(f(P), fill=255, width=w, joint='curve')
+        for q in f(P): e.ellipse([q[0]-w/2, q[1]-w/2, q[0]+w/2, q[1]+w/2], fill=255)
+    N = np.asarray(nr); bi = gauss(np.asarray(bi, 'f4')/255, .35*p.px); D, ix = nd.distance_transform_edt(N == 0, return_indices=True); N = N[tuple(ix)]; bm = bi > .5; dw = nd.distance_transform_edt(~bm)/p.px
+    gx, gy = np.gradient(gauss(dw.astype('f4'), .25*p.px)); grz = np.hypot(gx, gy)*p.px; p.dw = dw; szcz = np.maximum(np.clip((.80-grz)/.45, 0, 1)*np.clip((dw-1.1)/.8, 0, 1), np.clip((dw-p.o.get('kora', 3.1))/.5, 0, 1))                    # grzbiet pola odległości = miejsce, w którym stykają się dwa listki
+    zi = 1.25+.18*p.szum(3); mo = np.clip((dw-zi)/.45, 0, 1); c = np.ones((H, W, 3), 'f4')*rgb('#B98C7D'); c = mieszaj(c, rgb('#CFA797'), mo); c = c*(1+.016*p.szum(8)+.02*p.szum(.7))[..., None]; wl = p.wlokna(.5, 12, 'wzdluz') if min(H, W) > 8 else 0; b = rgb('#F6EADC')*(1+.02*wl+.012*p.szum(6))[..., None]; c = mieszaj(c, b, np.clip((bi-.35)/.3, 0, 1)); c = mieszaj(c, rgb('#7A5044'), szcz*.8); return c, .5*bi-1.1*szcz, .5
 # preparat mikroskopowy: jądra komórkowe fiołkowe, reszta różowa
 def mikro(p, kol, jadro='#7A5785', wiel=5., gest=1., rozm=.26, blony=.25, splaszcz=1., kat=0, slupki=0):
-    a, b, i, l = p.komorki(wiel*p.o.get('peczki', 1), .62, p.o.get('wl') if isinstance(p.o.get('wl'), (int, float)) else kat, splaszcz); c = np.ones((*p.ks, 3), 'f4')*rgb(kol); c = c*(1+.03*p.szum(2.2)+.012*p.szum(.7)+.06*(l[i]-.5)-blony*.45*np.exp(-(b/.11)**2))[..., None]; r = rozm*(.8+.4*l[i]); j = 1/(1+np.exp((a-r)*30))*(l[i] < gest); jj = mieszaj(rgb(jadro)*.82, rgb(jadro)*1.18, .5+.4*p.szum(.55)); return mieszaj(c, jj, .88*j), .5*j+.25*np.clip(b*2, 0, 1), .15
+    a, b, i, l = p.komorki(wiel*p.o.get('peczki', 1), .62, p.o.get('wl') if isinstance(p.o.get('wl'), (int, float)) else kat, splaszcz); c = np.ones((*p.ks, 3), 'f4')*rgb(kol); c = c*(1+.03*p.szum(2.2)+.012*p.szum(.7)+.06*(l[i]-.5)-blony*.45*np.exp(-(b/.11)**2))[..., None]; r = rozm*(.8+.4*l[i]); jadro = p.o.get('jadro', jadro); j = 1/(1+np.exp((a-r)*30))*(l[i] < gest); jj = mieszaj(rgb(jadro)*.86, rgb(jadro)*1.14, .5+.4*p.szum(.55)); return mieszaj(c, jj, p.o.get('jadra', .8)*j), .5*j+.25*np.clip(b*2, 0, 1), .15
+
+def komorka(p, kol, jadro='#6A4A74'):
+    """pojedyncza komórka: ciało i jedno jądro w najgrubszym miejscu każdego kształtu"""
+    d = p.d; e, n = nd.label(d > 0); mx = np.concatenate([[1.], np.atleast_1d(nd.maximum(d, e, np.arange(1, n+1)))]) if n else np.ones(1); R = np.maximum(mx[e], .2); c = np.ones((*p.ks, 3), 'f4')*rgb(kol)*(1+.04*p.szum(1.2)+.02*p.szum(.5))[..., None]; t = d/R; c = mieszaj(c, rgb(kol)*.78, np.exp(-(d/.5)**2)*.7); j = 1/(1+np.exp((.50-t)*18)); jj = mieszaj(rgb(p.o.get('jadro', jadro))*.9, rgb(p.o.get('jadro', jadro))*1.25, np.clip((t-.6)*2, 0, 1)); return mieszaj(c, jj, .85*j), .5*np.minimum(d, 2), .25
 
 T = {
     # układ nerwowy
     'biala': (nerwowa, dict(kol='#F8EADD', wl=.75)), 'wlokna': (nerwowa, dict(kol='#F8EDE0', wl=1.35, dl=24)), 'peczek': (nerwowa, dict(kol='#F6EADE', wl=.12, kropki=.8)), 'mieszana': (nerwowa, dict(kol='#DBC6B7', wl=.75, plamy=1.5)), 'siatkowata': (nerwowa, dict(kol='#D3BAAB', wl=.6, plamy=2.2, kropki=.35)),
     'szara': (nerwowa, dict(kol='#BD9B8E', wl=.10, plamy=1.25)), 'szara-jasna': (nerwowa, dict(kol='#CCB0A3', wl=.12, plamy=1.2)), 'galaretowata': (nerwowa, dict(kol='#D8C2B7', wl=.10, ziarno=.6)), 'szara-ruch': (nerwowa, dict(kol='#B48E82', wl=.06, plamy=1.3)), 'szara-czucie': (nerwowa, dict(kol='#AF9C95', wl=.06, plamy=1.3)), 'szara-auto': (nerwowa, dict(kol='#BBA085', wl=.06, plamy=1.3)),
     'czarna': (nerwowa, dict(kol='#5F4C47', wl=.10, plamy=3.2, ziarno=2.4)), 'czerwienne': (nerwowa, dict(kol='#C79C8C', wl=.35, plamy=1.4)), 'sinawe': (nerwowa, dict(kol='#938D9A', wl=0, ziarno=2)), 'kora': (kora_, dict(kol='#BF9C90')), 'splot': (splot_, {}),
-    'zwoj': (zraziki, dict(kol='#DDB79E', ciemny='#B98F78', wiel=4, polysk=.5, wyp=.5)), 'nerw': (rurka, dict(kol='#F4E8D2', ciemny='#C4A98C', wl=1.5, polysk=.6)), 'nerw-przekroj': (peczki_, dict(kol='#EAD6B0', ciemny='#FBF3E3', wiel=9)),
+    'mozdzek': (mozdzek, {}), 'zwoj': (zraziki, dict(kol='#DDB79E', ciemny='#B98F78', wiel=4, polysk=.5, wyp=.5)), 'nerw': (rurka, dict(kol='#F4E8D2', ciemny='#C4A98C', wl=1.5, polysk=.6)), 'nerw-przekroj': (peczki_, dict(kol='#EAD6B0', ciemny='#FBF3E3', wiel=9)),
     # opony, płyny, jamy
-    'twardowka-opona': (zbilgotna, dict(kol='#E2D3C4', kontr=.7)), 'pajecza': (blona, dict(kol='#E8DAD0', zyly=.5)), 'miekka': (blona, dict(kol='#DDB6A8')), 'plyn': (szklista, dict(kol='#B9C9CF', jasny='#D9E3E5', polysk=.7)), 'jama': (swiatlo, dict(dno='#3B2826', sciana='#B58E80')), 'powietrze': (swiatlo, dict(dno='#5A403B', sciana='#D7A698')),
+    'twardowka-opona': (zbilgotna, dict(kol='#E2D3C4', kontr=.7)), 'pajecza': (blona, dict(kol='#E8DAD0', zyly=.5)), 'miekka': (blona, dict(kol='#DDB6A8')), 'plyn': (szklista, dict(kol='#A3BAC5', jasny='#BFD0D8', polysk=.45)), 'jama': (swiatlo, dict(dno='#3B2826', sciana='#B58E80')), 'powietrze': (swiatlo, dict(dno='#5A403B', sciana='#D7A698')),
     # naczynia
     'tetnica': (rurka, dict(kol='#C6453B', ciemny='#7E1F1D')), 'zyla': (rurka, dict(kol='#6A7FA8', ciemny='#38466E')), 'chlonne': (rurka, dict(kol='#A9BF8E', ciemny='#6F8757')), 'krew': (swiatlo, dict(dno='#5E1618', sciana='#B84C43')), 'krew-zylna': (swiatlo, dict(dno='#2F2338', sciana='#6D5C86')), 'sciana-tetnicy': (zbilgotna, dict(kol='#D98A78', kontr=.6)), 'sciana-zyly': (zbilgotna, dict(kol='#9BA3BE', kontr=.5)),
     # podpora, ruch, powłoki
-    'kosc': (zbilgotna, dict(kol='#EADDC2', kontr=.42, polysk=.35, dl=12)), 'gabczasta': (gabczasta, {}), 'chrzastka': (nerwowa, dict(kol='#D3DCD8', wl=.08, ziarno=.35, plamy=.8)), 'miesien': (zbilgotna, dict(kol='#A9483E', drugi='#C97764', kontr=1.25)), 'miesien-przekroj': (peczki_, dict(kol='#A84A40', ciemny='#DDB09F')), 'sciegno': (zbilgotna, dict(kol='#E8E0D2', kontr=.9, polysk=1.)), 'laczna': (zbilgotna, dict(kol='#E6D2C4', kontr=.8, falist=16)), 'powiez': (zbilgotna, dict(kol='#E9E1D6', kontr=.7, polysk=1.)), 'tluszcz': (zraziki, dict(kol='#F2CF7C', ciemny='#D49F45', przegr='#F8E9C6')),
-    'skora': (nerwowa, dict(kol='#E2AC90', wl=.05, ziarno=1.4, plamy=1.6)), 'skora-wlasciwa': (zbilgotna, dict(kol='#E3A896', drugi='#EFC6B6', kontr=.8, falist=26, dl=14, grub=1.3)), 'naskorek': (nerwowa, dict(kol='#CF967C', wl=.25, plamy=1.4)), 'rogowa': (zbilgotna, dict(kol='#E9CDB2', kontr=1., dl=14, falist=9)), 'paznokiec': (szklista, dict(kol='#E3B9A6', jasny='#F3DDCF', warstw=2)), 'wlos': (rurka, dict(kol='#7A5138', ciemny='#3A2216', wl=.8)),
+    'kosc': (zbilgotna, dict(kol='#EADDC2', kontr=.42, polysk=.35, dl=12)), 'gabczasta': (gabczasta, {}), 'chrzastka': (nerwowa, dict(kol='#D3DCD8', wl=.08, ziarno=.35, plamy=.8)), 'miesien': (zbilgotna, dict(kol='#A9483E', drugi='#C97764', kontr=1.25)), 'miesien-przekroj': (peczki_, dict(kol='#A9524A', ciemny='#D9A495', wiel=5)), 'sciegno': (zbilgotna, dict(kol='#E8E0D2', kontr=.9, polysk=1.)), 'laczna': (zbilgotna, dict(kol='#E6D2C4', kontr=.8, falist=16)), 'powiez': (zbilgotna, dict(kol='#E9E1D6', kontr=.7, polysk=1.)), 'tluszcz': (zraziki, dict(kol='#F1D692', ciemny='#D9AE62', przegr='#F6E6C4', polysk=1.)),
+    'skora': (nerwowa, dict(kol='#E2AC90', wl=.05, ziarno=1.4, plamy=1.6)), 'skora-wlasciwa': (zbilgotna, dict(kol='#E2AB9A', drugi='#EDC5B6', kontr=.5, falist=26, dl=14, grub=1.1, polysk=.4, rel=.45)), 'naskorek': (nerwowa, dict(kol='#CF967C', wl=.25, plamy=1.4)), 'rogowa': (zbilgotna, dict(kol='#E9CDB2', kontr=1., dl=14, falist=9)), 'paznokiec': (szklista, dict(kol='#E3B9A6', jasny='#F3DDCF', warstw=2)), 'przewod': (rurka, dict(kol='#D79A85', ciemny='#9A5A49', polysk=.9)), 'mieszek': (rurka, dict(kol='#CF9580', ciemny='#A8695A', polysk=.4)), 'wlos': (rurka, dict(kol='#7A5138', ciemny='#3A2216', wl=.8)),
     'sluz': (nerwowa, dict(kol='#D48D80', wl=.15, plamy=1.8)), 'gruczol': (zraziki, dict(kol='#DDA68C', ciemny='#B5715C', wiel=7, drobne=.3, przegr='#EFD5C6')),
     # oko
-    'twardowka': (zbilgotna, dict(kol='#EEE8DC', kontr=.55, polysk=.9)), 'rogowka': (szklista, dict(kol='#B7C8CC', jasny='#DCE7E8', warstw=3)), 'soczewka': (szklista, dict(kol='#CFC19B', jasny='#EFE8CF', warstw=6, polysk=1.6)), 'szkliste': (szklista, dict(kol='#C9D3D1', jasny='#E6ECE9')), 'ciecz': (szklista, dict(kol='#BCCFD5', jasny='#DDE8EA')), 'naczyniowka': (naczyniowkowa, {}), 'siatkowka': (nerwowa, dict(kol='#DDB596', wl=.2, plamy=1.4)), 'teczowka': (zbilgotna, dict(kol='#7D5233', drugi='#A97A4C', kontr=1.6)), 'barwnik': (nerwowa, dict(kol='#38251F', wl=0, ziarno=3, plamy=2)),
+    'twardowka': (zbilgotna, dict(kol='#EEE8DC', kontr=.55, polysk=.9)), 'rogowka': (szklista, dict(kol='#B7C8CC', jasny='#DCE7E8', warstw=3)), 'soczewka': (szklista, dict(kol='#CFC19B', jasny='#EFE8CF', warstw=6, polysk=1.6)), 'szkliste': (szklista, dict(kol='#AEBFC0', jasny='#E2EAE7', polysk=.25)), 'ciecz': (szklista, dict(kol='#B2C8D0', jasny='#D6E4E8', polysk=.3)), 'naczyniowka': (naczyniowkowa, {}), 'siatkowka': (nerwowa, dict(kol='#DDB596', wl=.2, plamy=1.4)), 'teczowka': (zbilgotna, dict(kol='#7D5233', drugi='#A97A4C', kontr=1.6)), 'barwnik': (nerwowa, dict(kol='#38251F', wl=0, ziarno=3, plamy=2)),
     # preparat mikroskopowy
-    'm-nablonek': (mikro, dict(kol='#E7B9BC')), 'm-plaski': (mikro, dict(kol='#EBC3BF', wiel=7, splaszcz=2.6, rozm=.2)), 'm-walcowaty': (mikro, dict(kol='#E6B7BC', wiel=9, splaszcz=.42, rozm=.34)), 'm-geste': (mikro, dict(kol='#C9A6BC', wiel=2.6, rozm=.4, blony=.1)), 'm-rzadkie': (mikro, dict(kol='#EBCDCB', wiel=8, gest=.55, rozm=.16, blony=0)), 'm-wlokniste': (zbilgotna, dict(kol='#EAC0C2', drugi='#F4DCDA', kontr=.7, falist=12)), 'm-splotowate': (nerwowa, dict(kol='#EBD0D0', wl=.2, ziarno=1.8)), 'm-duze': (mikro, dict(kol='#E9C8C6', wiel=13, rozm=.26, gest=.8, blony=.35)), 'm-slupki': (mikro, dict(kol='#DDB8C4', wiel=6, splaszcz=.16, gest=0, blony=.9)),
+    'm-nablonek': (mikro, dict(kol='#E7B9BC')), 'm-plaski': (mikro, dict(kol='#EBC3BF', wiel=7, splaszcz=2.6, rozm=.2)), 'm-walcowaty': (mikro, dict(kol='#E6B7BC', wiel=9, splaszcz=.42, rozm=.34)), 'm-geste': (mikro, dict(kol='#C9A6BC', wiel=2.6, rozm=.4, blony=.1)), 'm-rzadkie': (mikro, dict(kol='#EBCDCB', wiel=8, gest=.55, rozm=.16, blony=0)), 'm-wlokniste': (zbilgotna, dict(kol='#EAC0C2', drugi='#F4DCDA', kontr=.7, falist=12)), 'm-splotowate': (nerwowa, dict(kol='#EBD0D0', wl=.2, ziarno=1.8)), 'm-komorka': (komorka, dict(kol='#C99BA8')), 'm-duze': (mikro, dict(kol='#E9C8C6', wiel=13, rozm=.26, gest=.8, blony=.35)), 'm-slupki': (mikro, dict(kol='#DDB8C4', wiel=6, splaszcz=.16, gest=0, blony=.9)),
 }
 # domyślna miękkość brzegu (jedn.), cienka granica [barwa, szerokość, krycie] i uniesienie ponad sąsiada
-BRZEG = {**{k: (1.5, ('#8E6355', .6, .24), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (1.5, ('#A98672', .8, .20), .12), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
+BRZEG = {**{k: (1.5, ('#8E6355', .6, .24), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (1.5, ('#A98672', .8, .20), .12), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'mozdzek': (.3, None, 0), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
 
 class Obraz:
     def __init__(s, z):
+        if z.get('podloze'): im = Image.open(z['podloze']).convert('RGBA'); z['px'] = im.width/(z['granice'][2]-z['granice'][0])
         s.px = z['px']; s.x0, s.y0, s.x1, s.y1 = z['granice']; s.W, s.H = int(np.ceil((s.x1-s.x0)*s.px)), int(np.ceil((s.y1-s.y0)*s.px)); s.kol = np.zeros((s.H, s.W, 3), 'f4'); s.a = np.zeros((s.H, s.W), 'f4'); s.h = np.zeros((s.H, s.W), 'f4'); s.g = np.zeros((s.H, s.W), 'f4'); s.rng = np.random.default_rng(z.get('ziarno', 7)); s.wz = [s.rng.standard_normal((s.H//int(8*s.px)+12, s.W//int(8*s.px)+12)).astype('f4') for _ in (0, 1)]
+    def podloz(s, z):
+        """gotowe zdjęcie (przekrój z wolumenu, bryła) jako spód"""
+        a = np.asarray(Image.open(z['podloze']).convert('RGBA').resize((s.W, s.H)), 'f4')/255; s.kol[:] = a[..., :3]; s.a[:] = a[..., 3]
     def maska(s, K, margin=0, otwarte=False):
         """obwody → pokrycie 0–1 (nadpróbkowane 3×) i wycinek"""
         P = [np.asarray(k, 'f4') for k in K if len(k) > 2]; A = np.concatenate(P); lo, hi = (A.min(0)-[s.x0, s.y0])*s.px-margin, (A.max(0)-[s.x0, s.y0])*s.px+margin; x0, y0 = np.maximum(np.floor(lo).astype(int), 0); x1, y1 = np.minimum(np.ceil(hi).astype(int)+1, [s.W, s.H])
@@ -188,20 +205,28 @@ class Obraz:
         if n == 'pasma': return s.pasma(w, o)
         if n not in T: raise SystemExit(f'Nie ma tkanki „{n}”. Są: {", ".join(sorted(T))}, pasma.')
         f, dom = T[n]; dom = dict(dom); mk, br, up = BRZEG.get(n, (.5, ('#8E6355', .5, .22), 0)); mk, br, up = o.get('miekko', mk), o.get('brzeg', br), o.get('wys', up)
-        if o.get('kol'): dom['kol'] = o['kol']
+        if o.get('kol'):
+            if 'kol' in dom:
+                hx = lambda c: '#%02X%02X%02X' % tuple(int(round(255*float(x))) for x in np.clip(c, 0, 1)); dom['kol'] = o['kol']
+                if 'jasny' in dom: dom['jasny'] = hx(rgb(o['kol'])*.5+.5)
+                if 'ciemny' in dom and f is not peczki_: dom['ciemny'] = hx(rgb(o['kol'])*[.66, .58, .55])
+            else: o['odcien'] = [o['kol'], .55]
         m, sl = s.maska(w['k'], int(3*mk*s.px)+4)
         if m is None: return
         m = s.faluj(m, sl, o.get('fala', w.get('fala', .55))); ob = m
         if o.get('grubosc'): s.bok(m, sl, o['grubosc'], o.get('bok', '#CDB4A4'))
         p = Pole(s, sl, m, np.random.default_rng(zlib.crc32(json.dumps(w['k'][0][:3]).encode())+s.rng.integers(9)*0), o); c, h, g = f(p, **dom); c = c*o.get('jasn', 1)
+        if n == 'mozdzek':                                                     # listki zaokrąglone: co leży dalej od istoty białej, niż sięga kora, jest już szczeliną albo tym, co na zewnątrz
+            pusto = (p.dw > o.get('kora', 3.1)+.35) | (m < .5); et, _ = nd.label(np.pad(pusto, 1, constant_values=True)); m = m*np.clip(gauss((et != et[0, 0])[1:-1, 1:-1].astype('f4'), .3*s.px)*2-.5, 0, 1); ob = m
         if mk > .05: m = np.clip(gauss(m, mk*s.px*.6), 0, 1)
+        if getattr(s, 'krawedz', None) is not None and not o.get('grubosc') and f in (nerwowa, kora_) and not o.get('poza'): m = m*s.krawedz[sl]
         if o.get('odcien'): c = mieszaj(c, rgb(o['odcien'][0]), np.full(p.ks, o['odcien'][1], 'f4'))
         if o.get('obwod'): c = mieszaj(c, rgb(o['obwod'][0]), np.exp(-(p.d/o['obwod'][1]))*o['obwod'][2])          # inna barwa przy brzegu, zanika w głąb
         if br: d2 = nd.distance_transform_edt(ob <= .5)/s.px+nd.distance_transform_edt(ob > .5)/s.px; r = np.exp(-((d2-.3)/br[1])**2)*br[2]
         kr = m*o.get('kryc', 1); K, A = s.kol[sl], s.a[sl]; na = kr+A*(1-kr); K[:] = np.where(na[..., None] > 1e-4, (c*kr[..., None]+K*(A*(1-kr))[..., None])/np.maximum(na, 1e-4)[..., None], K); s.a[sl] = na
         if br: K[:] = mieszaj(K, rgb(br[0]), r*(s.a[sl] > .02))
         if o.get('grubosc'): s.h[sl] *= 1-kr
-        s.h[sl] = s.h[sl]*(1-kr*(.85 if n in ('jama', 'powietrze', 'krew', 'krew-zylna') or f is rurka else .5))+kr*(h*o.get('relief', 1)+up); s.g[sl] = s.g[sl]*(1-kr)+g*o.get('polysk', 1)*kr
+        s.h[sl] = s.h[sl]*(1-kr*(.5 if o.get('kryc') or mk > 2.5 else 1))+kr*(h*o.get('relief', 1)+up); s.g[sl] = s.g[sl]*(1-kr)+g*o.get('polysk', 1)*kr
     def bok(s, m, sl, gr, barwa):
         """boczna ściana plastra pod jego dolnym brzegiem"""
         n = max(1, int(gr*s.px)); a = np.zeros_like(s.a); a[sl] = m; do, gl = a.copy(), np.zeros_like(a)
@@ -238,15 +263,24 @@ class Obraz:
         if z.get('brzeg', 1):
             if getattr(s, 'krawedz', None) is not None: d = nd.distance_transform_edt(s.krawedz > .5)/px; d = np.where(s.krawedz > .5, d, 99)
             b = rgb(z.get('brzegBarwa', '#8B5A4C')); r = np.exp(-((d-.35)/.55)**2)*.50*z.get('brzeg', 1); kol = mieszaj(kol, b, r); kol = kol*(1-.10*z.get('brzeg', 1)*np.exp(-d/3.2))[..., None]
+        ok = z.get('okno')
+        if ok:                                                                   # wycinek z zaokrąglonymi rogami zamiast twardo uciętego brzegu
+            rg = ok*px; Y, X = np.mgrid[:a.shape[0], :a.shape[1]].astype('f4'); m = 9*px+rg; q = np.hypot(np.maximum(np.maximum(m-X, X-(a.shape[1]-1-m)), 0), np.maximum(np.maximum(m-Y, Y-(a.shape[0]-1-m)), 0)); a = a*np.clip((rg-q)/2+.5, 0, 1)
         ci = z.get('cien', 1)
-        if ci: q = gauss(a, 5*px); n = int(6*px); f = np.zeros_like(q); f[n:] = q[:-n]; f = np.clip(f*1.1, 0, 1)*.26*ci*(1-a); na = a+f; kol = np.where(na[..., None] > 1e-4, (kol*a[..., None]+rgb('#4A2E88')*f[..., None])/np.maximum(na, 1e-4)[..., None], kol); a = na
+        if ci: q = gauss(a, 5*px); n = int(6*px); f = np.zeros_like(q); f[n:] = q[:-n]; Y_, X_ = np.mgrid[:a.shape[0], :a.shape[1]]; f = np.clip(f*1.1, 0, 1)*.26*ci*(1-a)*np.clip(np.minimum.reduce([Y_, X_, a.shape[0]-1-Y_, a.shape[1]-1-X_])/(5*px), 0, 1); na = a+f; kol = np.where(na[..., None] > 1e-4, (kol*a[..., None]+rgb('#4A2E88')*f[..., None])/np.maximum(na, 1e-4)[..., None], kol); a = na
         kol = np.clip(kol, 0, 1); o = np.dstack([kol, np.clip(a, 0, 1)]); o[..., :3] = np.where(a[..., None] > .004, o[..., :3], .85); return Image.fromarray((o*255+.5).astype('u1'), 'RGBA')
 
 def maluj(z):
     ob = Obraz(z)
+    if z.get('podloze'): ob.podloz(z)
     for w in z['warstwy']: ob.warstwa(w)
-    im = ob.gotowe(z); b = io.BytesIO(); im.save(b, 'WEBP', quality=z.get('jakosc', 80), alpha_quality=92, method=6); return im, b.getvalue()
+    im = ob.gotowe(z); b = io.BytesIO(); im.save(b, 'WEBP', quality=z.get('jakosc', 72), alpha_quality=92, method=6); return im, b.getvalue()
 
+def _jedno(z):
+    t = time.time(); im, b = maluj(z); open(z['do'], 'wb').write(b); print(f"  {z.get('nazwa', '')}: {im.size[0]} × {im.size[1]} px, {len(b)/1024:.0f} KB, {time.time()-t:.1f} s", flush=True)
 if __name__ == '__main__':
-    for z in json.load(open(sys.argv[1])):
-        t = time.time(); im, b = maluj(z); open(z['do'], 'wb').write(b); print(f"  {z.get('nazwa', '')}: {im.size[0]} × {im.size[1]} px, {len(b)/1024:.0f} KB, {time.time()-t:.1f} s", flush=True)
+    Z = json.load(open(sys.argv[1])); _smugi(np.zeros((4, 4), 'f4'), np.ones((4, 4), 'f4'), np.zeros((4, 4), 'f4'), 2, 1.)      # kompilacja raz, zanim ruszą procesy
+    if len(Z) < 4: [_jedno(z) for z in Z]
+    else:
+        from multiprocessing import get_context
+        with get_context('spawn').Pool(3) as P: P.map(_jedno, Z, chunksize=1)

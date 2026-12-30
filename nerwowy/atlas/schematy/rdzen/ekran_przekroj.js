@@ -7,16 +7,25 @@ import { naWiersze } from './kartka.js';
 
 /** nazwy z rejestru dla pól zapisanych bez własnego napisu; poziomy ustawione pod sobą */
 function gotowa(p, I) {
-  const naz = q => (q.cel && !q.n && !q.bezNazwy ? { ...q, n: (I[q.cel] || [q.cel])[0], cicho: q.od == null ? !!(I[q.cel] || [])[4] : !q.od } : q);
+  const naz = q => (q.cel && !q.n && !q.bezNazwy ? { ...q, n: ((I[q.cel] || [q.cel])[0].length > 34 && q.nk) || (I[q.cel] || [q.cel])[0], cicho: q.od == null ? !!(I[q.cel] || [])[4] : !q.od } : q);
+  if (p.obok) { let x = 0; const H = 260; return { ...p, czesci: p.czesci.map(c => { const q = gotowa(c.p, I), g = granice(q), s = c.s || H / (g.y1 - g.y0), w = { ...c, p: q, s, x: x - g.x0 * s, y: -(g.y0 + g.y1) / 2 * s, gora: -H / 2, sr: x + (g.x1 - g.x0) * s / 2 }; x += (g.x1 - g.x0) * s + 26; return w; }) }; }
   if (p.czesci) { let y = 0; return { ...p, czesci: p.czesci.map(c => { const g = granice(c.p), h = g.y1 - g.y0, w = { ...c, p: gotowa(c.p, I), x: 0, y: y - g.y0, gora: y }; y += h * 1.02 + 34; return w; }) }; } return { ...p, pola: p.pola.filter(q => !(q.zp && (I[q.cel] || [])[4] === 2)).map(naz) };
 }
 const OPCJE = q => ({ strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, bez: q.bez || [] });
 /** nazwy, które pokazują się dopiero po dotknięciu: przy samym miejscu */
-function ciche(R, C, x, y, skala) { for (const s of C) { const g = R.cel(s.cel), t = naWiersze(s.n, 22), px = x + s.x * skala, py = y + s.y * skala; el('circle', { cx: px, cy: py, r: 3, class: 'kropka szcz swoj' }, g); const e = R.napis(px, py - 9 - (t.length - 1) * 15, 'nap-m ciemny', t, { r: g, kot: 'middle', wys: 15, obrys: true, poziom: 3 }), b = e?.getBBox?.(), o = !b?.width ? 0 : b.x < R.pole[0] + 4 ? R.pole[0] + 4 - b.x : Math.min(0, R.pole[0] + R.pole[2] - 4 - b.x - b.width); if (o) for (const s of [e, ...e.children]) s.setAttribute('x', +s.getAttribute('x') + o); const d = !b?.height ? 0 : Math.max(0, R.pole[1] + 4 - b.y); if (d) for (const s of [e, ...e.children]) if (s.hasAttribute('y')) s.setAttribute('y', +s.getAttribute('y') + d); } }
+function ciche(R, C, x, y, skala) {
+  const B = [...R.svg.querySelectorAll('text')].map(e => e.getBBox?.()).filter(b => b?.width), [X0, Y0, W, H] = R.pole, zle = b => B.reduce((s, q) => s + Math.max(0, Math.min(b.x + b.width, q.x + q.width) - Math.max(b.x, q.x) + 3) * Math.max(0, Math.min(b.y + b.height, q.y + q.height) - Math.max(b.y, q.y) + 2), 0);
+  for (const s of C) {
+    const g = R.cel(s.cel), t = naWiersze(s.n, 22), px = x + s.x * skala, py = y + s.y * skala; el('circle', { cx: px, cy: py, r: 3, class: 'kropka szcz swoj' }, g); const e = R.napis(px, py - 9 - (t.length - 1) * 15, 'nap-m ciemny', t, { r: g, kot: 'middle', wys: 15, obrys: true, poziom: 3 }), b = e?.getBBox?.(); if (!b?.width) continue;
+    // nad kropką, a gdy tam stoi inna nazwa – pod nią albo z boku; zawsze w oknie
+    let naj = null; for (const [dx, dy] of [[0, 0], [0, b.height + 20], [b.width / 2 + 10, b.height / 2 + 8], [-b.width / 2 - 10, b.height / 2 + 8], [0, -18], [0, b.height + 38], [b.width / 2 + 10, -8], [-b.width / 2 - 10, -8]]) { const q = { x: Math.max(X0 + 4, Math.min(X0 + W - 4 - b.width, b.x + dx)), y: Math.max(Y0 + 4, Math.min(Y0 + H - 4 - b.height, b.y + dy)), width: b.width, height: b.height }, k = zle(q); if (!naj || k < naj.k - .5) naj = { k, dx: q.x - b.x, dy: q.y - b.y }; if (k < .5) break; }
+    for (const [at, o] of [['x', naj.dx], ['y', naj.dy]]) if (o) for (const s of [e, ...e.children]) if (s.hasAttribute(at)) s.setAttribute(at, +s.getAttribute(at) + o);
+  }
+}
 function rysuj(R, q, p, L, { x, y, skala, pol, kolumny, szerokosc, wysWiersza, C }) {
   const g = R.plytka(p, { x, y, skala, ...OPCJE(q) });
   if (pol) { const id = R.id('pol'), f = R.id('brzeg'); el('linearGradient', { id: f, x1: 0, x2: 1 }, R.defs).innerHTML = '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>'; const m = el('mask', { id, maskUnits: 'userSpaceOnUse', x: x - 40, y: 0, width: 2000, height: 4000 }, R.defs); el('rect', { x: x - 26, y: 0, width: 26, height: 4000, fill: `url(#${f})` }, m); el('rect', { x: x - .5, y: 0, width: 2000, height: 4000, fill: '#fff' }, m); const w = el('g', { mask: `url(#${id})` }); g.replaceWith(w); w.append(g); }
-  for (const c of p.czesci || []) if (c.napis) R.napis(x, y + (c.gora - 9) * skala, 'nap-cz', c.napis, { kot: 'middle' });
+  for (const c of p.czesci || []) if (c.napis) R.napis(x + (c.sr || 0) * skala, y + (c.gora - 9) * skala, 'nap-cz', c.napis, { kot: 'middle' });
   for (const k of kolumny) R.odnosniki(p, { x, y, skala, ...OPCJE(q), lista: k.L, nx: k.nx, lewo: k.lewo, yo: k.yo, krok: k.krok, wys: k.wys, szerokosc, wysWiersza, pod: { min: pol ? x : 0 } }); ciche(R, C, x, y, skala); q.dopisz?.(R, { x, y, skala });
 }
 /** telefon, szeroki narząd: numery na rysunku, nazwy w dwóch kolumnach pod nim */
@@ -25,7 +34,7 @@ function rysujNumery(R, q, p, L, { W, wysP, sk, rz, C }) {
   for (let r = 0; r < 60; r++) for (let i = 0; i < K.length; i++) for (let j = i + 1; j < K.length; j++) { const a = K[i], c = K[j], d = Math.hypot(a.kx - c.kx, a.ky - c.ky) || .1, br = (20 - d) / 2; if (br > 0) { const ux = (a.kx - c.kx) / d || .7, uy = (a.ky - c.ky) / d || .7; a.kx += ux * br; a.ky += uy * br; c.kx -= ux * br; c.ky -= uy * br; for (const s of [a, c]) { s.kx = Math.max(11, Math.min(W - 11, s.kx)); s.ky = Math.max(11, s.ky); } } }
   const krazek = (g, x, y, nr, w) => { el('circle', { cx: x, cy: y, r: 9.5, class: 'numer' + (w ? ' wazny' : '') }, g); const t = el('text', { x, y: y + 4, 'text-anchor': 'middle', class: 't nap-nr' }, g); t.textContent = nr; }, y0 = 12 + (b.y1 - b.y0) * skala + 26;
   for (const k of K) { const g = R.cel(k.cel); if (Math.hypot(k.kx - k.px, k.ky - k.py) > 7) { el('path', { d: `M${k.px} ${k.py}L${k.kx} ${k.ky}`, class: 'odnosnik' }, g); el('circle', { cx: k.px, cy: k.py, r: 2, class: 'kropka' }, g); } krazek(g, k.kx, k.ky, k.nr, k.wazne); }
-  K.forEach((k, i) => { const c = Math.floor(i / rz), X = c * W / 2 + 4, Y = y0 + (i % rz + .5) * sk, t = naWiersze(k.n, 20), g = R.cel(k.cel); krazek(g, X + 11, Y - 4, k.nr, k.wazne); R.napis(X + 26, Y - (t.length - 1) * 7, 'nap-m ciemny', t, { r: g, wys: 14 }); }); ciche(R, C, x, y, skala);
+  K.forEach((k, i) => { const c = Math.floor(i / rz), X = c * W / 2 + 4, Y = y0 + (i % rz + .5) * sk, t = naWiersze(k.n, 19), g = R.cel(k.cel); krazek(g, X + 11, Y - 4, k.nr, k.wazne); R.napis(X + 26, Y - (t.length - 1) * 7, 'nap-m ciemny', t, { r: g, wys: 14 }); }); ciche(R, C, x, y, skala);
 }
 export class EkranPrzekroju extends Ekran {
   zbuduj() { this.w.classList.add(kl('rodzina-przekroj')); super.zbuduj(); }
@@ -33,12 +42,12 @@ export class EkranPrzekroju extends Ekran {
     const q = this.spec.przekroj, I = this.spec.dane?.struktury || {}, waski = e && this.czyWaski(e), tel = waski && e.urz === 'telefon', W = waski ? Math.round(e.w) : 1280, H = waski ? Math.max(e.h - e.wolne.y - this.dolPas(e), 380) : 800, kol = tel ? 158 : 236, naz = s => (s.n ? s : { ...s, n: (I[s.cel] || [s.cel])[0], cicho: s.od == null ? !!(I[s.cel] || [])[4] : !s.od });
     let p = gotowa(q.plytka, I); if (waski && p.wyzszy) p = gotowa(p.wyzszy(Math.min(640, Math.max(260, (H - 80) / ((W - kol - 62) / 200)))), I); const N0 = [...podpisyPlytki(p, OPCJE(q)), ...(q.dodaj || []).map(naz).map(s => (p.razy ? { ...s, y: s.y * p.razy } : s))], juz = new Set(), L = N0.filter(s => !s.cicho && !(s.cel && juz.has(s.cel)) && (juz.add(s.cel), true)); this.ciche = N0.filter(s => s.cicho && !juz.has(s.cel) && (juz.add(s.cel), true)); const C = this.ciche; for (const s of q.naglowki || []) L.push({ ...naz(s), y: (L.find(x => x.cel === s.przed)?.y ?? 0) - .01 }); L.sort((a, b) => a.y - b.y); const b = granice(p), sz = b.x1 - b.x0, wy = b.y1 - b.y0, dol = L.some(s => s.dol) ? 44 : 0, ile = L.filter(s => !s.dol).length;
     if (!waski) {
-      if (!p.czesci && !p.warstwy && ile > (p.bezOdbicia ? 7 : malowana(p) ? 9 : 13)) { // po obu stronach: pola z lewej w lewo; płytka z odbicia – na przemian
+      if ((!p.czesci || p.obok) && !p.warstwy && ile > (p.obok ? 3 : p.bezOdbicia ? 7 : malowana(p) ? 9 : 13)) { // po obu stronach: pola z lewej w lewo; płytka z odbicia – na przemian
         const sr = (b.x0 + b.x1) / 2, K = L.filter(s => !s.dol), W = !p.bezOdbicia && !q.plytka.pola.some(s => s.strona) ? K.map((s, i) => (i % 2 && !s.wazne ? { ...s, x: -s.x, l: 1 } : s)) : (() => { const S = K.slice().sort((a, c) => a.x - c.x), n = Math.max(ile - Math.ceil(ile * .6), Math.min(Math.ceil(ile * .6), S.filter(s => s.x < sr).length)); return S.map((s, i) => (i < n ? { ...s, l: 1 } : s)).sort((a, c) => a.y - c.y); })();
         const skala = q.skala || Math.min(640 / sz, 610 / wy, 3), x = 640 - sr * skala, pd = sz * skala / 2, y = 438 - (b.y0 + b.y1) / 2 * skala - dol / 2, kol = lewo => { const l = W.filter(s => !!s.l === lewo); return { L: lewo ? l : [...l, ...L.filter(s => s.dol)], lewo, nx: 640 + (lewo ? -1 : 1) * Math.max(330, Math.min(390, pd + 64)), yo: 436, krok: Math.min(56, Math.max(36, wy * skala / Math.max(1, l.length))), wys: 650 }; };
         return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y, skala, kolumny: [kol(true), kol(false)], szerokosc: 27, wysWiersza: 17 }) };
       }
-      const skala = q.skala || Math.min((p.warstwy ? 520 : 700) / sz, 610 / wy, 2.7), x0 = p.warstwy || p.czesci ? 150 : 60, x = x0 - b.x0 * skala, prawo = x + b.x1 * skala, nx = p.warstwy || p.czesci ? prawo + 80 : Math.max(880, prawo + 90);
+      const mal = malowana(p) || p.czesci?.some(c => malowana(c.p)), skala = q.skala || Math.min((p.warstwy ? 520 : 700) / sz, 610 / wy, mal ? 3.8 : 2.7), x0 = mal ? Math.max(50, (1280 - sz * skala - 90 - 290) / 2) : p.warstwy || p.czesci ? 150 : 60, x = x0 - b.x0 * skala, prawo = x + b.x1 * skala, nx = mal || p.warstwy || p.czesci ? prawo + 80 : Math.max(880, prawo + 90);
       return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y: 440 - (b.y0 + b.y1) / 2 * skala - dol / 2, skala, kolumny: [{ L, nx, yo: 436, krok: Math.min(p.warstwy ? 62 : 50, Math.max(34, wy * skala / Math.max(1, ile))), wys: 660 }], szerokosc: 34, wysWiersza: 17 }) };
     }
     const pol = tel && q.pol !== false && !malowana(p) && b.x0 < -20 && !p.bezOdbicia && !p.pola.some(s => s.strona === -1);
