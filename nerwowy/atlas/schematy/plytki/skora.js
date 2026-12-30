@@ -8,7 +8,8 @@ const kl = (x, y, R) => [[x, y - R], [x + R, y - R * .4], [x + R * .5, y + R * .
 // powierzchnia i boczna ściana słupka
 const GORA = [[-100, 0], [-78, -24], [122, -24], [100, 0]], BOK = (a, b) => [[100, a], [122, a - 24], [122, b - 24], [100, b]];
 const bok = [['rogowa', 0, 12], ['szkliste', 12, 16], ['naskorek', 16, 50], ['wlasciwa', 50, 172], ['tluszcz', 172, 238], ['powiez', 238, 250], ['miesien', 250, 260]].map(([b, a, d]) => [b, BOK(a, d), { gladkosc: 0, jasn: .78, fala: 0, ...(b === 'szkliste' ? { kol: '#E4CDB2' } : {}), wl: 0 }]);
-export default podklad({
+// nad – podmiana pól podkładu (np. inny wycinek pod własną nazwą)
+export const skora = (nad = {}) => podklad({
   id: 'skora', nazwa: 'Skóra', poziom: 'słupek skóry owłosionej', la: 'cutis', str: 't. V, s. 302, 319–367', bezOdbicia: 1,
   tlo: [['skora', [[-100, 4], ...GORA.slice(1, 3), [100, 4]], { gladkosc: 0, jasn: 1.04 }], ...bok],
   pola: [
@@ -37,4 +38,6 @@ export default podklad({
     ...[[-86, -9], [-52, -12], [-8, -16], [24, -9], [62, -15], [96, -12], [6, -5], [80, -5]].map(([x, y]) => ['jama', elipsa(x, y, 1.5, .8), { brzeg: null, kryc: .6 }]), ['jama', elipsa(40, -1.5, 2.6, 1.2)], ['jama', elipsa(-43.5, -3, 3.4, 1.6), { kryc: .7 }],
     ['wlos', pas([[-30, -92], [-36, -56], [-43, -4]], [2.4, 3.6, 4.6])], ...[[-74, -16, -58], [98, -16, -70], [66, -12, -52]].map(([x, y, g]) => ['wlos', pas([[x + 14, g], [x + 6, y - 16], [x, y]], [.8, 1.6, 2])]),
   ],
+  ...nad,
 });
+export default skora();
