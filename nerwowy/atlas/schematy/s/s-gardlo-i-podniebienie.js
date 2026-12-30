@@ -26,7 +26,7 @@ export default polaczenia({
   karty: {
     'splot-gardlowy': { opis: 'Leży na błonie mięśniowej gardła. Włókna ruchowe idą do mięśni gardła i podniebienia miękkiego, czuciowe i wydzielnicze do błony śluzowej gardła.', zrodlo: 't. V, s. 230' },
     'miesien-dzwigacz-podniebienia-miekkiego': { tytul: 'Mięśnie splotu gardłowego', opis: 'Dźwigacz podniebienia miękkiego, mięsień języczka, podniebienno-językowy i podniebienno-gardłowy oraz zwieracze gardła.', zrodlo: 't. V, s. 230' },
-    'galezie-gardlowe-nerwu-blednego': { opis: 'Prowadzą też liczne włókna gałęzi wewnętrznej nerwu dodatkowego.', zrodlo: 't. V, s. 230' },
+    'galezie-gardlowe-nerwu-blednego': { opis: 'Sporo ich włókien pochodzi od nerwu XI – z jego gałęzi wewnętrznej.', zrodlo: 't. V, s. 230' },
     'nerw-miesnia-napinacza-podniebienia-miekkiego': { opis: 'Od nerwu skrzydłowego przyśrodkowego (V3); część autorów wywodzi te włókna ze splotu gardłowego.', zrodlo: 't. V, s. 199, 207' },
   },
 });

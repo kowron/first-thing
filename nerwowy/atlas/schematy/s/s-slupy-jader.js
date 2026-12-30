@@ -27,7 +27,7 @@ export default narzad({
   },
   karty: {
     'slup-tylno-przysrodkowy-jader-ruchowych': { opis: 'Jądra nerwów XII, VI, IV oraz główne i środkowe III – dla mięśni z miotomów.', zrodlo: 't. IV, s. 171–173' },
-    'slup-przednio-boczny-jader-ruchowych': { opis: 'Jądro dwuznaczne, twarzowego i ruchowe trójdzielnego – dla mięśni z łuków skrzelowych. Leżą w bocznej części nakrywki, z dala od istoty szarej środkowej.', zrodlo: 't. IV, s. 173–174' },
+    'slup-przednio-boczny-jader-ruchowych': { opis: 'Jądro dwuznaczne, twarzowego i ruchowe trójdzielnego – dla mięśni z łuków skrzelowych. Odsunięte od istoty szarej środkowej ku bokowi nakrywki.', zrodlo: 't. IV, s. 173–174' },
     'jadra-autonomiczne': { opis: 'Przywspółczulne: w istocie szarej środkowej lub obok niej.', zrodlo: 't. IV, s. 174' },
     'jadra-krancowe': { opis: 'Czuciowe: trójdzielnego, pasma samotnego, ślimakowe i przedsionkowe.', zrodlo: 't. IV, s. 171, 174' },
   },

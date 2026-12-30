@@ -35,7 +35,7 @@ export default polaczenia({
     'cialo-migdalowate': { opis: 'Część korowo-przyśrodkowa (starsza) i podstawno-boczna (większa). Połączenia najczęściej w obie strony, niemal ze wszystkimi ośrodkami układu limbicznego.', zrodlo: 't. IV, s. 386–387' },
     'opuszka-wechowa': { opis: 'Włókna dochodzą do jądra korowego ciała migdałowatego.', zrodlo: 't. IV, s. 387' },
     'droga-migdalowata-brzuszna': { opis: 'Biegnie pod jądrem soczewkowatym.', zrodlo: 't. IV, s. 387' },
-    'jadro-przysrodkowe-wzgorza': { opis: 'Dochodzą też włókna z jądra przyśrodkowego poduszki i z jąder istoty szarej środkowej.', zrodlo: 't. IV, s. 387' },
+    'jadro-przysrodkowe-wzgorza': { opis: 'Dołączają się tu sygnały z poduszki (jej jądra przyśrodkowego) oraz z jąder w istocie szarej środkowej.', zrodlo: 't. IV, s. 387' },
     'jadro-miejsca-sinawego': { opis: 'Tak samo swoje aksony wysyła do ciała migdałowatego jądro grzbietowe szwu i inne ośrodki tworu siatkowatego.', zrodlo: 't. IV, s. 387–388' },
   },
 });

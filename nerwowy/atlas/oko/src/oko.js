@@ -52,7 +52,7 @@ export function oko(S) {
   const rs = d('siatkowka', -11.5, 10.8, [[sciana(10.78, 10.38, 1.02), { mcap: mc.ametyst, barwa: '#ffffff', jasnosc: 1.16, wnetrze: .82 }]]);
   d('naczyniowka', -23.5, 11.2, [[sciana(11.2, 10.82, .98), { ...po, barwa: '#A34B70', wzor: 3 }]]);
   d('twardowka', -35.5, 12, [[sciana(12, 11.24, LIM), { ...po, barwa: '#FFFFFF' }]]);
-  // nerw wzrokowy: złoty pęczek włókien w porcelanowej osłonce; wychodzi 3 mm przyśrodkowo i 0,7 mm powyżej bieguna tylnego (s. 526)
+  // nerw wzrokowy: złoty pęczek włókien w porcelanowej osłonce; wychodzi z gałki nieco przyśrodkowo (o 3 mm) i ledwo wyżej (o 0,7 mm) niż biegun tylny (s. 526)
   const TX = 3.0, TY = .7, PX = -1.32, PY = -.25, gn = new Group(), go = new Group(); kaw(gn, obrot([[0, 0], [1.5, 0], [1.5, -14.9], [1.42, -15], [0, -15]], 0, 2 * PI, 48), { mcap: mc.zloto, barwa: '#fff', wzor: 4 }); kaw(gn, obrot([[1.62, -.5], [2.3, -.9], [2.3, -11.4], [2.2, -11.55], [1.62, -11.55]], 0, 2 * PI, 48), { ...po, barwa: '#FBF6FF' }).userData.id = 'pochewka-zewnetrzna-nerwu-wzrokowego'; gn.position.set(TX * 1.06, TY * 1.06, -10.69); gn.rotation.set(.04, -.215, 0); go.add(gn); Gw.add(go); W.push({ id: 'nerw-wzrokowy', g: go, rozsun: -43, r: 2.3 });
   // dno: tarcza nerwu wzrokowego (średnica 1,6 mm), plamka żółta z dołkiem 3,5 mm bocznie od brzegu tarczy i trochę niżej, drzewko naczyń siatkówki
   const plaski = (u, v, r, op, h = .1) => { const s = kaw(rs, obrot([[0, h], [r * .82, h], [r, 0], [0, 0]], 0, 2 * PI, 40), op); s.position.copy(naDnie(u, v, 10.36)); s.lookAt(0, 0, 0); return s; };

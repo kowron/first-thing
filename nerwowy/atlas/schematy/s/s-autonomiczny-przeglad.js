@@ -40,7 +40,7 @@ export default polaczenia({
     'czesc-wspolczulna': { opis: 'Ośrodki w jądrze pośrednio-bocznym rdzenia (C8–L2); przełączenie w zwojach pnia i przedkręgowych.', zrodlo: 't. V, s. 251, 254' },
     'czesc-przywspolczulna': { opis: 'Ośrodki w pniu mózgu (n. III, VII, IX, X) i w rdzeniu krzyżowym; przełączenie blisko narządu lub w jego ścianie.', zrodlo: 't. V, s. 251, 263' },
     'czesc-glowowa-ukladu-przywspolczulnego': { opis: 'Zwoje: rzęskowy, skrzydłowo-podniebienny, podżuchwowy i uszny.', zrodlo: 't. V, s. 263, 275–277' },
-    'nerw-bledny': { opis: 'Trzewa szyi, klatki piersiowej i większość jamy brzusznej – do okrężnicy poprzecznej.', zrodlo: 't. V, s. 277' },
+    'nerw-bledny': { opis: 'Narządy szyi i klatki oraz większość brzusznych – po poprzecznicę.', zrodlo: 't. V, s. 277' },
     'nerwy-trzewne-miedniczne': { opis: 'Część krzyżowa: końcowe jelito, pęcherz, narządy płciowe.', zrodlo: 't. V, s. 292' },
     'galka-oczna': { tytul: 'Oko i gruczoły głowy', opis: 'Współczulnie rozszerza źrenicę i szparę powiekową; przywspółczulnie zwęża źrenicę i pobudza gruczoły łzowe i ślinowe.', zrodlo: 't. V, s. 263–265, 275' },
     'splot-sercowy': { tytul: 'Serce i płuca', opis: 'Współczulnie: szybsza i silniejsza praca serca, rozkurcz oskrzeli. Przywspółczulnie: wolniejsza praca serca, skurcz oskrzeli.', zrodlo: 't. V, s. 263, 265' },

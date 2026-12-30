@@ -31,9 +31,9 @@ export default drzewko({
     'jadro-pasma-srodmozgowiowego-nerwu-trojdzielnego': 'jądro w śródmózgowiu – na schematach części ośrodkowej', 'jadro-ruchowe-nerwu-trojdzielnego': 'jądro ruchowe – na schematach części ośrodkowej' },
   karty: {
     'nerw-trojdzielny': { opis: 'Mieszany. Gruby korzeń czuciowy ze zwojem troistym i cienki korzeń ruchowy; ruchowy biegnie pod zwojem i wchodzi tylko do nerwu żuchwowego.', zrodlo: 't. V, s. 181–185' },
-    'nerw-oczny': { opis: 'Pierwsza gałąź, czuciowa: oko, oczodół, skóra czoła. Wchodzi do oczodołu przez szczelinę oczodołową górną.', zrodlo: 't. V, s. 185–186' },
-    'nerw-szczekowy': { opis: 'Druga gałąź, czuciowa: środkowe piętro twarzy. Wychodzi przez otwór okrągły do dołu skrzydłowo-podniebiennego.', zrodlo: 't. V, s. 190–191' },
-    'nerw-zuchwowy': { opis: 'Trzecia gałąź, mieszana: dolne piętro twarzy i mięśnie żucia. Wychodzi z czaszki przez otwór owalny.', zrodlo: 't. V, s. 198' },
+    'nerw-oczny': { opis: 'Pierwsza gałąź, czuciowa: oko, oczodół, skóra czoła. Trafia do oczodołu szczeliną górną.', zrodlo: 't. V, s. 185–186' },
+    'nerw-szczekowy': { opis: 'Druga gałąź, czuciowa: środkowe piętro twarzy. Opuszcza czaszkę otworem okrągłym; dalej leży w dole skrzydłowo-podniebiennym.', zrodlo: 't. V, s. 190–191' },
+    'nerw-zuchwowy': { opis: 'Trzecia gałąź, mieszana: dolne piętro twarzy i mięśnie żucia. Czaszkę opuszcza otworem owalnym.', zrodlo: 't. V, s. 198' },
     'zwoj-troisty': { opis: 'Zwój czuciowy nerwu trójdzielnego w jamie zwoju troistego na części skalistej kości skroniowej.', zrodlo: 't. V, s. 182–183' },
   },
 });

@@ -52,7 +52,7 @@ export default polaczenia({
     'droga-przedsionkowo-mozdzkowa': { opis: 'Z jąder przedsionkowych i zwoju przedsionka, przez ciało przypowrózkowe; kończy się w jądrze wierzchu i płacie grudkowo-kłaczkowym, część włókien w płacie przednim lub tylnym.', zrodlo: 't. IV, s. 220' },
     'drogi-rdzeniowo-mozdzkowe': { opis: 'Tylna i przednia: impulsy głównie z narządów ruchu. Tylna przez konar dolny, przednia owija się wokół konaru górnego.', zrodlo: 't. IV, s. 220' },
     'droga-klinowo-mozdzkowa': { opis: 'Impulsy z kończyny górnej i szyi – jak gdyby przedłużenie pęczka klinowatego.', zrodlo: 't. IV, s. 221' },
-    'droga-jadrowo-mozdzkowa': { opis: 'Z jąder nerwu trójdzielnego i jądra pasma samotnego.', zrodlo: 't. IV, s. 221' },
+    'droga-jadrowo-mozdzkowa': { opis: 'Źródło: jądra n. V oraz jądro pasma samotnego.', zrodlo: 't. IV, s. 221' },
     'droga-siatkowo-mozdzkowa': { opis: 'Głównie z jądra bocznego rdzenia przedłużonego i komórek w pobliżu szwu.', zrodlo: 't. IV, s. 221' },
     'mozdzek': { opis: 'Włókna mostowo-móżdżkowe kończą się prawdopodobnie w całej korze z wyjątkiem płata grudkowo-kłaczkowego – w móżdżku starym i nowym.', zrodlo: 't. IV, s. 221' },
     'droga-mostowo-mozdzkowa': { opis: 'Drugi neuron drogi od kory mózgu do móżdżku; w większości przechodzi na stronę przeciwległą i wnika konarem środkowym.', zrodlo: 't. IV, s. 221' },

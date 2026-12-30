@@ -19,6 +19,7 @@ git push origin HEAD:claude/zen-hawking-d99r94      # odrzucone? git pull --reba
 node zeszyt.mjs p-dwa-neurony              # następne 5
 ```
 
+- **Teksty własnymi słowami** (repozytorium jest publiczne): po zmianach `node kontrola_tekst.mjs` ma dać 0 zdań do przepisania (bez katalogu roboczego z książką pomija się).
 - **Zapisuj i wypychaj co 5–8 schematów.** Po przerwaniu to samo polecenie `zeszyt.mjs` pokaże, co zrobione, co jest szkicem, a co ma błąd kontroli. `--po 0` pokazuje sam stan, `--po 10` daje więcej naraz.
 - Kontrola trwa ok. pół minuty na schemat. Dłuższą puszczaj w tle z dziennikiem, a wiele schematów w częściach: `--czesc 1/3`, `--czesc 2/3`, `--czesc 3/3` naraz.
 - Commitujesz tylko swoje pliki `s/*.js` i ewentualne nowe `plytki/*.js`. Szkiców i `_robocze/` nie commitujesz. Po skończonej paczce (i po każdej zmianie wspólnego kodu) `node zbuduj.mjs wszystko` i commit `wyjscie/` razem ze źródłami – z repozytorium buduje się strona robocza. Inni pracują w tym samym katalogu: nie cofaj, nie odkładaj i nie poprawiaj ich plików. Kodu w `rdzen/` nie zmieniasz.
@@ -97,7 +98,7 @@ export default droga({                                // w dół: s/s-droga-czer
   id: 's-droga-czerwienno-rdzeniowa', tytul: 'Droga czerwienno-rdzeniowa', la: 'tractus rubrospinalis', temat: ['droga-czerwienno-rdzeniowa'], ton: 'ruch',
   pietra: [
     { p: srodmozgowie, w: 'jadro-czerwienne', s: 'L', str: '110', o: 'Zaczyna się w **jądrze czerwiennym** i przechodzi na drugą stronę.' },
-    { p: most, w: [88, 6, 11, 9], s: 'P', str: '110', o: 'Biegnie w **bocznej części** mostu.' },
+    { p: most, w: [88, 6, 11, 9], s: 'P', str: '110', o: 'W moście trzyma się **strony bocznej**.' },
     { p: szyjna, w: [88, 10, 14, 8], s: 'P', str: '110', o: 'Leży w **sznurze bocznym**.' },
   ],
   konce: [{ pietro: 2, do: 'mięśnie' }],              // droga w górę: ton: 'czucie', poczatki: [{ pietro: 2, od: 'skóra' }]

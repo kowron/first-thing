@@ -37,7 +37,7 @@ export default polaczenia({
   `,
   grupy: { 'niskowzgorze': ['jadro-niskowzgorzowe'], 'skorupa': ['prazkowie'], 'jadro-ogoniaste': ['prazkowie'] },
   karty: {
-    'jadro-niskowzgorzowe': { opis: 'Połączenia nie są jeszcze dokładnie zbadane. Uszkodzenie daje gwałtowne ruchy mimowolne (hemibalizm), głównie tułowia i bliższych części kończyn.', zrodlo: 't. IV, s. 297' },
+    'jadro-niskowzgorzowe': { opis: 'Jego połączenia są na razie słabo poznane. Uszkodzenie daje gwałtowne ruchy mimowolne (hemibalizm), głównie tułowia i bliższych części kończyn.', zrodlo: 't. IV, s. 297' },
     'galka-blada': { opis: 'Włókna z gałki bladej przebijają torebkę wewnętrzną i tworzą pęczek niskowzgórzowy; jądro niskowzgórzowe wysyła też włókna z powrotem do gałki.', zrodlo: 't. IV, s. 383, 385' },
     'prazkowie': { opis: 'Skorupa i jądro ogoniaste.', zrodlo: 't. IV, s. 297' },
   },

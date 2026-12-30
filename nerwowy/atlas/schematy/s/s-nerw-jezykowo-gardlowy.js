@@ -29,7 +29,7 @@ export default drzewko({
   grupy: { 'czesc-przysrodkowa-otworu-szyjnego': ['otwor-szyjny'], 'kanalik-bebenkowy': ['nerw-bebenkowy'],
     'rozwor-kanalu-nerwu-skalistego-mniejszego': ['nerw-skalisty-mniejszy'], 'bruzda-nerwu-skalistego-mniejszego': ['nerw-skalisty-mniejszy'] },
   karty: {
-    'splot-bebenkowy': { opis: 'Leży na wzgórku jamy bębenkowej. Tworzą go nerw bębenkowy, gałąź od nerwu twarzowego i nerwy szyjno-bębenkowe (współczulne, ze splotu tętnicy szyjnej wewnętrznej).', zrodlo: 't. V, s. 222–223' },
+    'splot-bebenkowy': { opis: 'Oplata wzgórek w jamie bębenkowej. Tworzą go nerw bębenkowy, gałąź od nerwu twarzowego i nerwy szyjno-bębenkowe (współczulne, ze splotu tętnicy szyjnej wewnętrznej).', zrodlo: 't. V, s. 222–223' },
     'nerw-skalisty-mniejszy': { opis: 'Prowadzi włókna przedzwojowe dla ślinianki przyusznej: przełączają się w zwoju usznym i dochodzą do niej nerwem uszno-skroniowym.', zrodlo: 't. V, s. 224' },
   },
 });

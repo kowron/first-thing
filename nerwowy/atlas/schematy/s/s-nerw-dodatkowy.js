@@ -16,7 +16,7 @@ export default drzewko({
   `,
   grupy: { 'czesc-rdzeniowa-nerwu-dodatkowego': ['korzenie-rdzeniowe-nerwu-dodatkowego'] },
   karty: {
-    'korzenie-czaszkowe-nerwu-dodatkowego': { opis: '3–6 pęczków z rdzenia przedłużonego, między oliwką a konarem dolnym móżdżku, z jądra dwuznacznego. Po krótkim wspólnym biegu przechodzą w gałąź wewnętrzną.', zrodlo: 't. V, s. 238' },
+    'korzenie-czaszkowe-nerwu-dodatkowego': { opis: 'Z jądra dwuznacznego; 3–6 nitek opuszcza rdzeń przedłużony za oliwką, przed konarem dolnym móżdżku. Po krótkim wspólnym biegu przechodzą w gałąź wewnętrzną.', zrodlo: 't. V, s. 238' },
     'korzenie-rdzeniowe-nerwu-dodatkowego': { opis: '5–7 korzeni z rdzenia szyjnego, między korzeniami przednimi i tylnymi. Jako wspólny pień wstępują do czaszki przez otwór wielki.', zrodlo: 't. V, s. 238' },
     'czesc-rdzeniowa-nerwu-dodatkowego': { opis: 'Pień z korzeni rdzeniowych: wstępuje do czaszki przez otwór wielki, a po wyjściu z niej tworzy gałąź zewnętrzną.', zrodlo: 't. V, s. 238' },
     'galaz-zewnetrzna-nerwu-dodatkowego': { opis: 'Do mięśnia mostkowo-obojczykowo-sutkowego i czworobocznego; oba dostają też włókna ze splotu szyjnego.', zrodlo: 't. V, s. 238–239' },

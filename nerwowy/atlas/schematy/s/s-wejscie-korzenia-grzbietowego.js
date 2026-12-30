@@ -34,11 +34,11 @@ export default polaczenia({
     'droga-rdzeniowo-mozdzkowa-tylna': ['jadro-piersiowe'], 'bruzda-boczna-tylna': ['zwoj-rdzeniowy'],
   },
   karty: {
-    'wiazka-przysrodkowa-korzenia-grzbietowego': { opis: 'Większa. Włókna dzielą się w kształcie litery Y na gałąź wstępującą i krótszą zstępującą.', zrodlo: 't. IV, s. 86–87' },
+    'wiazka-przysrodkowa-korzenia-grzbietowego': { opis: 'Większa. Każde włókno rozwidla się jak Y: dłuższe ramię idzie w górę, krótsze w dół.', zrodlo: 't. IV, s. 86–87' },
     'wiazka-boczna-korzenia-grzbietowego': { opis: 'Cienkie włókna; przekazuje głównie ból, ciepło i zimno.', zrodlo: 't. IV, s. 89' },
     'sznur-tylny': { opis: 'Włókna wstępujące tworzą pęczki smukły i klinowaty aż do rdzenia przedłużonego; zstępujące są krótkie, w niższych segmentach idą w pęczku przegrodowo-brzeżnym.', zrodlo: 't. IV, s. 87' },
     'jadro-piersiowe': { opis: 'Włókna do jądra piersiowego biegną bocznie w sznurze tylnym, potem skręcają ku górze.', zrodlo: 't. IV, s. 88' },
     'jadra-ruchowe': { opis: 'Droga odruchowa: impuls czuciowy przechodzi wprost na neuron ruchowy.', zrodlo: 't. IV, s. 88' },
-    'droga-grzbietowo-boczna': { opis: 'Włókna dzielą się tu na krótkie gałęzie zstępujące i dłuższe wstępujące; droga zawiera też aksony komórek rogu tylnego.', zrodlo: 't. IV, s. 89' },
+    'droga-grzbietowo-boczna': { opis: 'Po wejściu włókno oddaje krótkie ramię w dół i dłuższe w górę. Biegną tędy również neuryty komórek rogu tylnego.', zrodlo: 't. IV, s. 89' },
   },
 });

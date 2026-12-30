@@ -14,7 +14,7 @@ export default naczynia({
       zyla-oczna-dolna
   `,
   karty: {
-    'zyly-wirowate': { opis: 'Górne uchodzą do żyły ocznej górnej, dolne do żyły ocznej dolnej.', zrodlo: 't. V, s. 556', konce: false },
-    'zyly-rzeskowe-przednie': { opis: 'Uchodzą do obu żył ocznych.', zrodlo: 't. V, s. 557', konce: false },      // drzewko pokazuje jedno ujście, więc wiersza „Uchodzi do” nie dajemy
+    'zyly-wirowate': { opis: 'Każda spływa do żyły ocznej po swojej stronie: górnej albo dolnej.', zrodlo: 't. V, s. 556', konce: false },
+    'zyly-rzeskowe-przednie': { opis: 'Spływają i do górnej, i do dolnej ocznej.', zrodlo: 't. V, s. 557', konce: false },      // drzewko pokazuje jedno ujście, więc wiersza „Uchodzi do” nie dajemy
   },
 });

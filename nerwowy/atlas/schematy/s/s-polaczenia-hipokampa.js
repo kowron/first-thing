@@ -29,10 +29,10 @@ export default polaczenia({
     'podwzgorze': ['ciala-suteczkowate'], 'prazek-podluzny-przysrodkowy': ['przegroda-kresomozgowia'], 'prazek-podluzny-boczny': ['przegroda-kresomozgowia'], 'cialo-migdalowate': ['hipokamp'],
   },
   karty: {
-    'sklepienie': { opis: 'Łączy hipokamp z podwzgórzem, przegrodą i jądrami przednimi wzgórza.', zrodlo: 't. IV, s. 375' },
-    'spoidlo-sklepienia': { opis: 'Włókna spoidłowe łączą z sobą oba hipokampy.', zrodlo: 't. IV, s. 375' },
-    'obrecz': { opis: 'Włókna zaczynają się głównie w zakręcie obręczy; znaczna część dochodzi do hipokampa i podkładki.', zrodlo: 't. IV, s. 375' },
+    'sklepienie': { opis: 'Wiąże z hipokampem przegrodę, podwzgórze i przednie jądra wzgórza.', zrodlo: 't. IV, s. 375' },
+    'spoidlo-sklepienia': { opis: 'Prawy i lewy hipokamp porozumiewają się przez włókna spoidłowe.', zrodlo: 't. IV, s. 375' },
+    'obrecz': { opis: 'Źródłem jest przede wszystkim zakręt obręczy; sporo włókien dociera aż do podkładki i hipokampa.', zrodlo: 't. IV, s. 375' },
     'zakret-hipokampa': { opis: 'Wiele włókien dochodzi stąd do kory hipokampa: jedne przez koryto, inne jako włókna przeszywające do warstwy drobinowej.', zrodlo: 't. IV, s. 375' },
-    'przegroda-kresomozgowia': { opis: 'Aksony z przegrody kończą się w korze hipokampa; prążki podłużne uważa się za połączenia hipokampa z zakrętem przykrańcowym.', zrodlo: 't. IV, s. 370, 374' },
+    'przegroda-kresomozgowia': { opis: 'Przegroda wysyła aksony do kory hipokampa. Prążkom podłużnym przypisuje się rolę łącznika między zakrętem przykrańcowym a hipokampem.', zrodlo: 't. IV, s. 370, 374' },
   },
 });

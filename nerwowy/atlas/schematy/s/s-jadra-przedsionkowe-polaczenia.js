@@ -25,9 +25,9 @@ export default polaczenia({
   grupy: { 'konar-dolny-mozdzku': ['droga-przedsionkowo-mozdzkowa'], 'jadro-nerwu-bloczkowego': ['jadra-nerwu-okoruchowego'], 'jadro-nerwu-odwodzacego': ['jadra-nerwu-okoruchowego'], 'peczek-podluzny-przysrodkowy': ['droga-przedsionkowo-podluzna'], 'zwoj-przedsionkowy': ['wlokna-korzeniowe-nerwu-przedsionkowo-slimakowego'], 'nerw-przedsionkowo-slimakowy': ['wlokna-korzeniowe-nerwu-przedsionkowo-slimakowego'] },
   karty: {
     'droga-przedsionkowo-rdzeniowa': { opis: 'Głównie z jądra bocznego, częściowo z dolnego i przyśrodkowego. U człowieka nieliczne włókna.', zrodlo: 't. IV, s. 111–112' },
-    'droga-przedsionkowo-mozdzkowa': { opis: 'Przez konar dolny móżdżku; zaczyna się w jądrach przedsionkowych i w samym zwoju przedsionkowym.', zrodlo: 't. IV, s. 182, 220' },
+    'droga-przedsionkowo-mozdzkowa': { opis: 'Źródłem są jądra przedsionkowe, a także wprost zwój przedsionkowy; do móżdżku wchodzi konarem dolnym.', zrodlo: 't. IV, s. 182, 220' },
     'droga-przedsionkowo-podluzna': { opis: 'Przez twór siatkowaty do pęczka podłużnego przyśrodkowego obu stron – koordynacja mięśni oka, głowy i szyi.', zrodlo: 't. IV, s. 249–250' },
     'droga-przedsionkowo-wzgorzowa': { opis: 'Nie została dotąd dokładnie stwierdzona.', zrodlo: 't. IV, s. 182' },
-    'droga-mozdzkowo-przedsionkowa': { opis: 'Zaczyna się głównie w jądrze wierzchu i w najstarszej części kory móżdżku.', zrodlo: 't. IV, s. 182, 222' },
+    'droga-mozdzkowo-przedsionkowa': { opis: 'Wychodzi przede wszystkim z jądra wierzchu oraz z filogenetycznie najstarszej kory móżdżku.', zrodlo: 't. IV, s. 182, 222' },
   },
 });

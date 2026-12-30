@@ -35,7 +35,7 @@ export default polaczenia({
     'uklad-nerwowy-osrodkowy': { opis: 'Mózgowie i rdzeń kręgowy, otoczone oponami.', zrodlo: 't. IV, s. 3' },
     'uklad-nerwowy-obwodowy': { opis: 'Nerwy z ich zwojami – jakby przedłużenie i rozgałęzienie części ośrodkowej w całym ciele.', zrodlo: 't. IV, s. 3' },
     'uklad-nerwowy-autonomiczny': { opis: 'Nie jest osobną trzecią częścią: należy do obu pozostałych i nie jest od nich ostro odgraniczony. Zaopatruje mięśnie gładkie, serce i gruczoły.', zrodlo: 't. IV, s. 3–4' },
-    'pien-wspolczulny': { opis: 'Leży po obu stronach kręgosłupa.', zrodlo: 't. IV, s. 3' },
+    'pien-wspolczulny': { opis: 'Biegnie parzyście, wzdłuż kręgosłupa.', zrodlo: 't. IV, s. 3' },
     'sploty-ukladu-autonomicznego': { opis: 'Szczególnie obfite wokół naczyń krwionośnych.', zrodlo: 't. IV, s. 3' },
   },
 });

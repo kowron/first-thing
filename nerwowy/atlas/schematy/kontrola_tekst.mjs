@@ -1,0 +1,86 @@
+// Czy opisy w atlasie nie powtarzają zdań z książki (repozytorium jest publiczne). Trafienie: wspólny ciąg ≥ 8 słów
+// albo ≥ 70% zdania w ciągach (po ≥ 4 słowa) wziętych z książki. Teksty: napisy i komentarze w s/*.js, wartości w ../dane/rejestr_*.json.
+//   node kontrola_tekst.mjs [plik.js …] [--wyliczenia]      kod wyjścia 1 = są zdania do przepisania
+// Książka leży w katalogu roboczym (ATLAS_SCRATCH albo ATLAS_KSIAZKA), bez niej sprawdzian się pomija. Niczego nie zapisuje do plików.
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const TU = path.dirname(fileURLToPath(import.meta.url)), DANE = path.join(TU, '..', 'dane');
+const KSIAZKA = process.env.ATLAS_KSIAZKA || (process.env.ATLAS_SCRATCH || '/tmp/claude-0/s/560123589124/scratchpad') + '/nerw/zrodla/tekst';
+if (!fs.existsSync(KSIAZKA)) { console.log('brak tekstu książki, pominięto'); process.exit(0); }
+
+// same litery i cyfry, bez znaków polskich – rozpoznany tekst książki gubi je nierówno
+const slowa = t => t.toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]+/g) || [];
+
+const B = [], strona = [], gdzie = new Map();
+for (const f of fs.readdirSync(KSIAZKA).filter(f => f.endsWith('.txt')).sort())
+  for (const w of slowa(fs.readFileSync(path.join(KSIAZKA, f), 'utf8').replace(/-\s*\n\s*/g, ''))) { B.push(w); strona.push(f.replace('.txt', '').replace('_s', ' s. ')); }
+for (let i = 0; i + 3 < B.length; i++) { const k = B[i] + ' ' + B[i + 1] + ' ' + B[i + 2] + ' ' + B[i + 3]; (gdzie.get(k) || gdzie.set(k, []).get(k)).push(i); }
+
+function porownaj(S) {
+  const w = new Array(S.length).fill(false); let naj = 0, gdzieNaj = '';
+  for (let i = 0; i + 3 < S.length; i++) for (const p of gdzie.get(S.slice(i, i + 4).join(' ')) || []) {
+    let k = 4; while (i + k < S.length && B[p + k] === S[i + k]) k++;
+    w.fill(true, i, i + k); if (k > naj) { naj = k; gdzieNaj = strona[p]; }
+  }
+  return { naj, pokrycie: w.filter(Boolean).length / S.length, strona: gdzieNaj };
+}
+
+// wyliczenie nazw: same nazwy jedna po drugiej – bez orzeczenia i bez przyimków (te robią z nazw opis położenia)
+const rejestry = fs.readdirSync(DANE).filter(f => /^rejestr_.*\.json$/.test(f)).sort().map(f => [f, JSON.parse(fs.readFileSync(path.join(DANE, f), 'utf8'))]);
+const nazwy = new Set(), ident = new Set(), rdzen = w => w.slice(0, Math.max(3, Math.min(5, w.length - 1)));
+for (const [, d] of rejestry) for (const s of [...d.struktury, ...(d.odsylacze || [])]) {
+  if (s.id.includes('-')) ident.add(s.id);
+  for (const n of [s.pl, s.skr, ...(Array.isArray(s.inne) ? s.inne : [s.inne])]) if (n) slowa(n).forEach(w => { for (let k = 3; k <= 5; k++) nazwy.add(w.slice(0, k)); });
+}
+const SPOJKI = new Set('i oraz a albo lub'.split(' '));
+const PRZYIMKI = new Set('z w do od na po ze we przez pod nad przy ku dla za o u bez miedzy obok'.split(' '));
+const ORZECZENIE = /^(jest|sa|ma|maja|sie|dzieli|daje|daja|idzie|ida)$|(uje|uja|odzi|odza|iegnie|iegna|worzy|worza|aczy|acza|ezy|eza|era|eraja|ega|egaja|ika|ikaja|acza|dziela|ylega|pada|yka|ykaja)$/;
+const BEZ_ZNACZENIA = /^([ivx]+|\d+|[a-z]|mm|nn|tt)$/;          // numery, skróty „m.”, „nn.”
+const wyliczenie = S => { const T = S.filter(w => !SPOJKI.has(w) && !BEZ_ZNACZENIA.test(w)); return !S.some(w => ORZECZENIE.test(w) || PRZYIMKI.has(w)) &&
+  (S.includes('m') || S.includes('mm') || T.filter(w => nazwy.has(rdzen(w))).length >= .8 * T.length); };       // „m. …, m. …” to lista mięśni
+
+// napisy i komentarze ze źródła JS, z numerem wiersza
+function zeZrodla(src) {
+  const W = []; let i = 0, nr = 1, przed = '(';
+  const dodaj = (t, od) => t.split('\n').forEach((c, k) => W.push([c, od + k])), wiersze = t => t.split('\n').length - 1;
+  while (i < src.length) {
+    const c = src[i], d = src[i + 1];
+    if (c === '/' && d === '/') { let j = src.indexOf('\n', i); if (j < 0) j = src.length; dodaj(src.slice(i + 2, j), nr); i = j; continue; }
+    if (c === '/' && d === '*') { const j = src.indexOf('*/', i + 2), t = src.slice(i + 2, j); W.push([t.replace(/\n\s*\*?/g, ' '), nr]); nr += wiersze(t); i = j + 2; continue; }
+    if (c === '"' || c === "'" || c === '`') {
+      let j = i + 1, t = ''; while (j < src.length && src[j] !== c) { if (src[j] === '\\') { t += src[j + 1] === 'n' ? '\n' : src[j + 1]; j += 2; } else t += src[j++]; }
+      dodaj(t, nr); nr += wiersze(src.slice(i, j)); i = j + 1; przed = c; continue;
+    }
+    if (c === '/' && '(,=:[!&|?{};+'.includes(przed)) { let j = i + 1, kl = false; while (j < src.length && src[j] !== '\n' && (kl || src[j] !== '/')) { if (src[j] === '\\') j++; else if (src[j] === '[') kl = true; else if (src[j] === ']') kl = false; j++; } i = j + 1; przed = 'x'; continue; }
+    if (c === '\n') nr++; else if (!/\s/.test(c)) przed = c;
+    i++;
+  }
+  return W;
+}
+// kropka po skrócie (m., n., t., ok. …) nie kończy zdania; „|” rozdziela pola rysunku; [znaczniki] i identyfikatory nie są tekstem
+const zdania = t => t.replace(/\[[^\]\n]*\]/g, ' ').replace(/(?<![\p{L}-])[a-z0-9]+(-[a-z0-9]+)+(?![\p{L}-])/gu, m => (ident.has(m) ? ' ' : m))
+  .replace(/\s+/g, ' ').split(/\||(?<=[.!?])(?<!\b(?:m|n|mm|nn|t|tt|s|ok|np|tzw|wg|itd|itp)\.)\s+(?=[„(]?[\p{Lu}])/u);
+
+const arg = process.argv.slice(2), pokazWyliczenia = arg.includes('--wyliczenia'), pliki = arg.filter(a => !a.startsWith('--'));
+const teksty = [];
+for (const f of pliki.length ? pliki : fs.readdirSync(path.join(TU, 's')).filter(f => f.endsWith('.js')).sort().map(f => path.join(TU, 's', f)))
+  for (const [t, nr] of zeZrodla(fs.readFileSync(f, 'utf8'))) teksty.push([`${path.relative(TU, path.resolve(f))}:${nr}`, t]);
+// z rejestrów: pola opisowe; nazwy (także oboczne i łacińskie), spisy części i odsyłacze to nie zdania
+const NAZWY = new Set('id rodzic pl la skr inne inne_pl inne_la seria seria_la czesci sceny strona strona_dod okolica wspolne przy rejestr'.split(' '));
+if (!pliki.length) for (const [f, d] of rejestry) {
+  const idz = (x, k) => { if (typeof x === 'string') teksty.push([`dane/${f} · ${k}`, x]); else if (x && typeof x === 'object') for (const [n, v] of Object.entries(x)) if (!NAZWY.has(n)) idz(v, x.id ? `${x.id}.${n}` : k ? `${k}.${n}` : n); };
+  idz(d, '');
+}
+
+let ile = 0, sprawdzone = 0; const W = [];
+for (const [skad, t] of teksty) for (const z of zdania(t)) {
+  const S = slowa(z); if (S.length < 5) continue; sprawdzone++;
+  const r = porownaj(S); if (r.naj < 8 && r.pokrycie < .7) continue;
+  const opis = `${skad}  pokrycie ${Math.round(r.pokrycie * 100)}% · ciąg ${r.naj} sł. · ${r.strona}\n  „${z.trim()}”`;
+  if (wyliczenie(S)) W.push(opis); else { ile++; console.log(opis); }
+}
+if (pokazWyliczenia && W.length) console.log('\nSame wyliczenia nazw (nie są naruszeniem):\n' + W.join('\n'));
+console.log(`\nzdań sprawdzonych: ${sprawdzone} · do przepisania: ${ile} · wyliczeń nazw pominiętych: ${W.length}`);
+process.exit(ile ? 1 : 0);

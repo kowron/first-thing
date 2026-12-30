@@ -25,7 +25,7 @@ export default drzewko({
   `,
   karty: {
     'nerw-przedsionkowo-slimakowy': { opis: 'Wychodzi z przewodu słuchowego wewnętrznego razem z nerwem twarzowym i pośrednim i wstępuje do mózgowia w kącie móżdżkowo-mostowym.', zrodlo: 't. V, s. 172' },
-    'zwoj-przedsionkowy': { opis: 'Leży na dnie przewodu słuchowego wewnętrznego, w miejscu połączenia gałęzi górnej i dolnej; ma część górną i dolną.', zrodlo: 't. V, s. 171' },
+    'zwoj-przedsionkowy': { opis: 'Siedzi w głębi wewnętrznego przewodu słuchowego, gdzie schodzą się obie gałęzie; sam też dzieli się na piętro górne i dolne.', zrodlo: 't. V, s. 171' },
     'zwoj-spiralny': { opis: 'Leży we wrzecionku ślimaka. Wypustki obwodowe komórek biegną od narządu spiralnego, dośrodkowe tworzą nerw ślimaka.', zrodlo: 't. V, s. 172' },
   },
 });

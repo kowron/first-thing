@@ -36,10 +36,10 @@ export default polaczenia({
     'splot-odbytniczy-dolny': ['splot-odbytniczy-srodkowy'],
   },
   karty: {
-    'splot-trzewny': { opis: 'Największy splot autonomiczny; otacza pień trzewny. Ku dołowi przechodzi w splot międzykrezkowy.', zrodlo: 't. V, s. 286' },
-    'splot-krezkowy-gorny': { opis: 'Idzie z t. krezkową górną do trzustki, dwunastnicy, jelita cienkiego i grubego – do granicy środkowej i lewej trzeciej części okrężnicy poprzecznej.', zrodlo: 't. V, s. 289' },
+    'splot-trzewny': { opis: 'Największy splot autonomiczny; otacza pień trzewny. Niżej jego przedłużeniem jest splot międzykrezkowy.', zrodlo: 't. V, s. 286' },
+    'splot-krezkowy-gorny': { opis: 'Rozchodzi się wzdłuż t. krezkowej górnej: trzustka, dwunastnica, jelito cienkie i grube, aż po 2/3 poprzecznicy.', zrodlo: 't. V, s. 289' },
     'splot-nerkowy': { opis: 'Towarzyszy t. nerkowej. Ze splotu nerkowego odchodzą gałązki do moczowodu; splot jądrowy lub jajnikowy ma tu jeden z korzeni.', zrodlo: 't. V, s. 288' },
-    'splot-miedzykrezkowy': { opis: 'Od początku t. krezkowej górnej do odejścia t. krezkowej dolnej, na aorcie.', zrodlo: 't. V, s. 289' },
+    'splot-miedzykrezkowy': { opis: 'Leży na aorcie, między odejściami obu tętnic krezkowych.', zrodlo: 't. V, s. 289' },
     'splot-krezkowy-dolny': { opis: 'Idzie z t. krezkową dolną do lewej trzeciej części okrężnicy poprzecznej, okrężnicy zstępującej, esowatej i odbytnicy.', zrodlo: 't. V, s. 289–290' },
     'splot-podbrzuszny-gorny': { opis: 'Przed dolnym odcinkiem aorty i wzgórkiem; poniżej wzgórka dzieli się na prawy i lewy n. podbrzuszny.', zrodlo: 't. V, s. 290' },
     'splot-podbrzuszny-dolny': { opis: 'Na dnie miednicy, po obu stronach odbytnicy i pęcherza; daje sploty narządów miednicy.', zrodlo: 't. V, s. 292' },

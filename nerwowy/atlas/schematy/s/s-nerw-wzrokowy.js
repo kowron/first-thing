@@ -18,6 +18,6 @@ export default drzewko({
   karty: {
     'nerw-wzrokowy': { opis: 'Cztery odcinki: wewnątrzgałkowy ok. 0,7 mm, wewnątrzoczodołowy ok. 30 mm, w kanale wzrokowym 5 mm i wewnątrzczaszkowy ok. 10 mm. To część mózgowia: otaczają go pochewki odpowiadające oponom.', zrodlo: 't. V, s. 168–170' },
     'skrzyzowanie-wzrokowe': { opis: 'Skrzyżowanie jest częściowe: włókna z nosowej połowy siatkówki przechodzą na drugą stronę, włókna ze skroniowej idą po tej samej stronie.', zrodlo: 't. V, s. 169' },
-    'kanal-wzrokowy': { opis: 'Razem z nerwem biegnie tętnica oczna, poniżej i bocznie. W kanale nerw traci pochewkę zewnętrzną, która zrasta się z okostną.', zrodlo: 't. V, s. 168–169' },
+    'kanal-wzrokowy': { opis: 'Razem z nerwem biegnie tętnica oczna, poniżej i bocznie. Pochewka zewnętrzna kończy się w kanale jako osobna warstwa – stapia się tam z okostną.', zrodlo: 't. V, s. 168–169' },
   },
 });

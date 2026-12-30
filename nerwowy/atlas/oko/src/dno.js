@@ -1,5 +1,5 @@
 // DNO OKA (widok s-dno-oka): to, co widać przez źrenicę. Obraz jest namalowany raz na płótnie i leży na wklęsłej czaszy, więc przy obracaniu ma prawdziwą głębię. Oko prawe: strona nosowa po prawej, skroniowa po lewej.
-// Położenie według rejestru (Bochenek, t. V, s. 526, 534–538): tarcza 3 mm przyśrodkowo i 0,7 mm powyżej bieguna tylnego, średnica 1,6 mm; dołek 3,5 mm bocznie od brzegu tarczy i trochę niżej; tętnice jaśniejsze i węższe, żyły ciemniejsze i szersze; plamka bez naczyń.
+// Położenie według rejestru (Bochenek, t. V, s. 526, 534–538): tarcza o średnicy 1,6 mm, przesunięta od bieguna tylnego o 3 mm w stronę nosa i o 0,7 mm w górę; dołek 3,5 mm bocznie od brzegu tarczy i trochę niżej; tętnice jaśniejsze i węższe, żyły ciemniejsze i szersze; plamka bez naczyń.
 import { Mesh, ShaderMaterial, CanvasTexture, DoubleSide, NoColorSpace, LinearFilter, LinearMipmapLinearFilter, Vector3 } from 'three';
 import { obrot, luk, PI } from './oko.js';
 const R0 = 10.4, POLE = 11.6, T = [3.0, .7], D = [-1.32, -.25], los = z => () => { z = (z * 16807) % 2147483647; return z / 2147483647; };

@@ -32,7 +32,7 @@ export default polaczenia({
   grupy: { 'jadra-ruchowe': ['komorki-korzeniowe'], 'zwoj-rdzeniowy': ['komorki-pozornie-jednobiegunowe'], 'jadro-pasma-srodmozgowiowego-nerwu-trojdzielnego': ['komorki-jednobiegunowe'] },
   karty: {
     'komorki-jednobiegunowe': { opis: 'Jedyną wypustką jest neuryt. Przykład: jądro pasma śródmózgowiowego nerwu trójdzielnego.', zrodlo: 't. IV, s. 5' },
-    'komorki-dwubiegunowe': { opis: 'Dwie wypustki, często obie o charakterze neurytów.', zrodlo: 't. IV, s. 5' },
+    'komorki-dwubiegunowe': { opis: 'Z ciała wychodzą dwie wypustki; nierzadko każda jest neurytem.', zrodlo: 't. IV, s. 5' },
     'komorki-pozornie-jednobiegunowe': { opis: 'Z komórki wychodzi jedna wypustka, która po chwili dzieli się na neuryt dośrodkowy i obwodowy.', zrodlo: 't. IV, s. 5' },
     'komorki-wielobiegunowe': { opis: 'Najliczniejsze w ośrodkowym układzie nerwowym: jeden neuryt i więcej dendrytów.', zrodlo: 't. IV, s. 5' },
     'komorki-wielobiegunowe-z-dlugim-aksonem': { opis: 'Przykład: komórka ruchowa rogu przedniego. Neuryt może być dłuższy niż metr.', zrodlo: 't. IV, s. 5' },

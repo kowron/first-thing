@@ -2,10 +2,10 @@
 import { rysuj, NERWY, KORZENIE } from './splot_ramienny.js'; import { h, ik, ZNAK, gora, guzik, doWybranego, miejsceNaKarte } from '../ui.js'; import { el } from './nici.js';
 const seg = s => s === 'Th1' ? 'Th₁' : 'C' + '₀₁₂₃₄₅₆₇₈₉'[s[1]], zk = l => l ? l.charAt(0).toUpperCase() + l.slice(1) : l, pelna = s => s.replace(/^nn\. /, 'Nerwy ').replace(/^n\. /, 'Nerw ');
 const laPelna = s => s.replace(/^nn\. /, 'nervi ').replace(/^n\. /, 'nervus ');
-const ODC = { pg: ['Pień górny', 'truncus superior', 'z korzeni C5 i C6'], ps: ['Pień środkowy', 'truncus medius', 'przedłużenie C7'], pd: ['Pień dolny', 'truncus inferior', 'z korzeni C8 i Th1'], pb_: ['Pęczek boczny', 'fasciculus lateralis', 'z części przednich pnia górnego i środkowego'], pt: ['Pęczek tylny', 'fasciculus posterior', 'z części tylnych wszystkich trzech pni'], pp_: ['Pęczek przyśrodkowy', 'fasciculus medialis', 'z części przedniej pnia dolnego'] };
+const ODC = { pg: ['Pień górny', 'truncus superior', 'z korzeni C5 i C6'], ps: ['Pień środkowy', 'truncus medius', 'przedłużenie C7'], pd: ['Pień dolny', 'truncus inferior', 'z korzeni C8 i Th1'], pb_: ['Pęczek boczny', 'fasciculus lateralis', 'z części przednich pnia górnego i środkowego'], pt: ['Pęczek tylny', 'fasciculus posterior', 'z tylnych podziałów całej trójki pni'], pp_: ['Pęczek przyśrodkowy', 'fasciculus medialis', 'przedni podział pnia dolnego'] };
 // zespoły porażeń: Bochenek, obwodowy, s. 39–40
 const ZESP = {
-  pg: ['Zespół górny (Erba-Duchenne’a)', ['m. naramienny', 'przednia grupa mięśni ramienia', 'niekiedy m. nadgrzebieniowy, m. obły mniejszy i m. odwracacz'], 'boczna strona ramienia i przedramienia', 'Ręka zwisa przywiedziona i nawrócona.'],
+  pg: ['Zespół Erba-Duchenne’a (typ górny)', ['m. naramienny', 'przednia grupa mięśni ramienia', 'niekiedy m. nadgrzebieniowy, m. obły mniejszy i m. odwracacz'], 'boczna strona ramienia i przedramienia', 'Ręka zwisa przywiedziona i nawrócona.'],
   ps: ['Zespół środkowy', ['słabsze prostowanie w łokciu', 'słabsze prostowniki ręki i palców'], 'wąski pas na grzbiecie przedramienia i ręki', 'Sam zdarza się rzadko – zwykle razem z pniem górnym albo dolnym.'],
   pd: ['Zespół dolny (Klumpkego)', ['mięśnie przedramienia i palców, zginacze bardziej niż prostowniki'], 'przyśrodkowa strona ramienia, przedramienia i ręki', 'Podobny do porażenia n. pośrodkowego i n. łokciowego naraz; ręka zasiniona, zmiany paznokci.'],
 };

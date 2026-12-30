@@ -41,7 +41,7 @@ export default polaczenia({
     'jadra-srodblaszkowe': { opis: 'Włókna wzgórzowo-prążkowiowe wychodzą przede wszystkim z jądra środkowo-pośrodkowego i innych jąder śródblaszkowych.', zrodlo: 't. IV, s. 382–383' },
     'wlokna-z-istoty-czarnej-do-prazkowia': { opis: 'Bogate w dopaminę. Ich zniszczenie powoduje spadek dopaminy w prążkowiu, jak w chorobie Parkinsona.', zrodlo: 't. IV, s. 383' },
     'pole-h-forela': { opis: 'Tu łączą się pętla soczewkowa i pęczek soczewkowy i skręcają ku górze jako pęczek wzgórzowy.', zrodlo: 't. IV, s. 383' },
-    'petla-soczewkowa': { opis: 'Otacza od dołu torebkę wewnętrzną i przednią część odnogi mózgu.', zrodlo: 't. IV, s. 383' },
+    'petla-soczewkowa': { opis: 'Zawija się pod torebką wewnętrzną i pod przodem odnogi mózgu.', zrodlo: 't. IV, s. 383' },
     'peczek-soczewkowy': { opis: 'Przebija torebkę wewnętrzną.', zrodlo: 't. IV, s. 383' },
   },
 });

@@ -30,6 +30,6 @@ export default polaczenia({
     'warstwa-siatkowata-istoty-czarnej': { opis: 'Z przodu, wpukla się w odnogę mózgu; luźny układ komórek, barwa żółtawoczerwona.', zrodlo: 't. IV, s. 241–242' },
     'wlokna-z-istoty-czarnej-do-prazkowia': { opis: 'Bogate w dopaminę. Ich zwyrodnienie wiąże się z chorobą Parkinsona. Razem z drogą z prążkowia zamykają obwód regulujący napięcie mięśni.', zrodlo: 't. IV, s. 383–384' },
     'polaczenia-prazkowia-z-istota-czarna': { opis: 'Prążkowie i istota czarna są połączone w obie strony drogami o odmiennych przekaźnikach.', zrodlo: 't. IV, s. 242–243, 384' },
-    'wlokna-z-galki-bladej-do-istoty-czarnej': { opis: 'Część tych połączeń jest bogata w kwas gamma-aminomasłowy.', zrodlo: 't. IV, s. 242–243' },
+    'wlokna-z-galki-bladej-do-istoty-czarnej': { opis: 'W części z nich dużo jest GABA (kwasu γ-aminomasłowego).', zrodlo: 't. IV, s. 242–243' },
   },
 });

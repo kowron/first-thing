@@ -29,6 +29,6 @@ export default drzewko({
     'pole-skory-nerwu-szczekowego': ['gesia-stopka-mniejsza'] },
   karty: {
     'nerw-szczekowy': { opis: 'Czysto czuciowy, unerwia środkowe piętro twarzy. Przez otwór okrągły dochodzi do dołu skrzydłowo-podniebiennego; jego przedłużeniem jest nerw podoczodołowy.', zrodlo: 't. V, s. 190–191' },
-    'nerw-jarzmowy': { opis: 'Wchodzi do oczodołu przez szczelinę oczodołową dolną i dzieli się na gałęzie skroniową i twarzową.', zrodlo: 't. V, s. 190–191' },
+    'nerw-jarzmowy': { opis: 'Dostaje się do oczodołu dolną szczeliną i tam rozdwaja: na gałąź skroniową oraz twarzową.', zrodlo: 't. V, s. 190–191' },
   },
 });

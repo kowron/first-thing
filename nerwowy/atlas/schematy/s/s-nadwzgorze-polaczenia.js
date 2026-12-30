@@ -33,8 +33,8 @@ export default polaczenia({
     'okolica-przedpokrywowa': ['spoidlo-tylne'], 'jadro-czerwienne': ['peczek-tylozgiety'],
   },
   karty: {
-    'jadra-uzdeczki': { opis: 'W trójkącie uzdeczki. Prawdopodobnie ośrodek czynności wegetatywnych, związany z układem limbicznym i podwzgórzem.', zrodlo: 't. IV, s. 285–286' },
-    'peczek-tylozgiety': { opis: 'Biegnie po przyśrodkowej stronie jądra czerwiennego. Większość włókien kończy się w jądrze międzykonarowym, niektóre we wzgórkach górnych i tworze siatkowatym.', zrodlo: 't. IV, s. 286' },
+    'jadra-uzdeczki': { opis: 'W trójkącie uzdeczki. Uważane za ośrodek autonomiczny; ma powiązania z podwzgórzem i układem limbicznym.', zrodlo: 't. IV, s. 285–286' },
+    'peczek-tylozgiety': { opis: 'Mija jądro czerwienne od strony przyśrodkowej. Głównym celem jest jądro międzykonarowe; pojedyncze włókna docierają też do tworu siatkowatego i wzgórków górnych.', zrodlo: 't. IV, s. 286' },
     'prazek-rdzenny-wzgorza': { opis: 'Główna droga doprowadzająca do jąder uzdeczki.', zrodlo: 't. IV, s. 286' },
     'spoidlo-uzdeczek': { opis: 'Włókna z jądra przyśrodkowego uzdeczki, ale większość z prążków rdzennych wzgórza.', zrodlo: 't. IV, s. 286' },
     'jadro-spoidla-tylnego': { opis: 'Komórki rozrzucone między włóknami spoidła tylnego.', zrodlo: 't. IV, s. 286' },

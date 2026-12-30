@@ -25,7 +25,7 @@ export default naczynia({
       zyly-blednika
   `,
   karty: {
-    'tetnica-blednika': { opis: 'Najczęściej od tętnicy dolnej przedniej móżdżku, rzadziej od podstawnej. Zwykle dzieli się na trzy gałęzie, czasem na dwie.' },
+    'tetnica-blednika': { opis: 'Zwykle oddaje ją przednia dolna tętnica móżdżku, czasem wprost tętnica podstawna. Zwykle dzieli się na trzy gałęzie, czasem na dwie.' },
     'zyla-kanalika-slimaka': { opis: 'Główna droga odpływu ze ślimaka i przedsionka. Żyły błędnika są bardzo zmienne.' },
     'zyly-blednika': { opis: 'Droga zapasowa, przez przewód słuchowy wewnętrzny.' },
   },

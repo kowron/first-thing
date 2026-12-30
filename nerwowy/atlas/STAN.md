@@ -158,3 +158,4 @@
   - **Przeniesione do pnia** (nie budować gdzie indziej): wzgórki z ramionami, istota dziurkowana tylna, dół międzykonarowy, trójkąt podszyszynkowy, blaszka pokrywy, konar górny móżdżku, wstęga przyśrodkowa, pole najdalsze.
   - Nerwy czaszkowe w okolicach pnia to krótkie ucięte korzenie (`korzenie-nerwu-…`), a całe nerwy z okolic głowy są tam schowane.
   - Pułapki: bryła dodana przez `O.dolacz` pokaże się tylko wtedy, gdy jej struktura jest na liście widoku (wystarczy dopisać nazwę na końcu `podpisy`); w `tlo` wygrywa kolejno: nazwa bryły, nazwa struktury, grupa, wzór z gwiazdką; budując jedną okolicę pnia, podać w `--z` pozostałe cztery i `komora_trzecia`.
+- Porządki, druga partia (start): zdania zbyt bliskie książce w schematach i rejestrach, potem usterki nawigacji.

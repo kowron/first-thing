@@ -10,7 +10,7 @@ export const OPIS = {
   most: ['Most', 'na wysokości wzgórka twarzowego', ['W części brzusznej wiązka rozdziela się na **pęczki podłużne**, między którymi leżą jądra mostu.'], '104, 159–161'],
   oliw: ['Rdzeń przedłużony', 'przez jądra oliwki', ['Włókna zbierają się z powrotem w jedną wiązkę – tworzy ona **piramidę** na przedniej powierzchni.'], '105'],
   skrz: ['Skrzyżowanie piramid', 'na granicy z rdzeniem kręgowym', ['**80–90%** włókien przechodzi na drugą stronę – to droga **boczna**.', '**10–20%** zostaje po swojej stronie – to droga **przednia**.', 'Uszkodzenie powyżej tego miejsca osłabia przeciwną stronę ciała, a w rdzeniu – tę samą.'], '105, 108'],
-  szyj: ['Rdzeń, część szyjna', 'zgrubienie szyjne', ['Droga boczna leży w tylnej części sznura bocznego. Tu kończy się **55%** jej włókien.', 'Droga przednia leży przy szczelinie pośrodkowej; zwykle kończy się tutaj albo w części piersiowej.'], '106–107'],
+  szyj: ['Rdzeń, część szyjna', 'zgrubienie szyjne', ['Miejsce drogi bocznej: sznur boczny, bliżej tyłu. Tu kończy się **55%** jej włókien.', 'Droga przednia leży przy szczelinie pośrodkowej; zwykle kończy się tutaj albo w części piersiowej.'], '106–107'],
   pier: ['Rdzeń, część piersiowa', '', ['Kończy się **20%** włókien drogi bocznej.', 'Od zewnątrz przykrywa ją droga rdzeniowo-móżdżkowa tylna.'], '106'],
   ledz: ['Rdzeń, część lędźwiowa', 'zgrubienie lędźwiowe', ['Zostało **25%** włókien. Droga boczna leży tu najbliżej powierzchni.', 'Jej koniec wypada zwykle na wysokości **trzeciego segmentu krzyżowego**.'], '106'],
 };

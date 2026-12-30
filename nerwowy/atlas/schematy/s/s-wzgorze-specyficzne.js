@@ -43,10 +43,10 @@ export default polaczenia({
   `,
   grupy: { 'jadra-boczne-wzgorza': ['jadro-brzuszne-tylne', 'jadro-brzuszne-posrednie'], 'jadra-przednie-wzgorza': ['jadra-przekaznikowe-wzgorza'] },
   karty: {
-    'jadra-specyficzne-wzgorza': { opis: 'Mają połączenia ze ściśle określonymi okolicami kory, przede wszystkim kory nowej. Podział dotyczy wzgórza, nie podwzgórza.', zrodlo: 't. IV, s. 284' },
+    'jadra-specyficzne-wzgorza': { opis: 'Każde z nich łączy się z konkretnym polem, głównie w korze nowej. Podział dotyczy wzgórza, nie podwzgórza.', zrodlo: 't. IV, s. 284' },
     'jadra-niespecyficzne-wzgorza': { opis: 'Działają szeroko; niemal wszystkie wysyłają włókna do kory – oprócz środkowo-pośrodkowego i siatkowatego. Granica z układem specyficznym nie jest ostra.', zrodlo: 't. IV, s. 284' },
     'jadra-przekaznikowe-wzgorza': { opis: 'Jądra włączone w układy dróg, np. czuciowych: przekazują impulsy do określonego pola kory.', zrodlo: 't. IV, s. 284' },
-    'jadra-kojarzeniowe-wzgorza': { opis: 'Ich aksony kończą się w polach kojarzeniowych kory.', zrodlo: 't. IV, s. 284' },
+    'jadra-kojarzeniowe-wzgorza': { opis: 'Neuryty wysyłają do kory kojarzeniowej.', zrodlo: 't. IV, s. 284' },
     'jadro-srodkowo-posrodkowe': { opis: 'Niespecyficzne, ale nie wysyła aksonów do kory.', zrodlo: 't. IV, s. 284' },
     'jadro-siatkowate-wzgorza': { opis: 'Niespecyficzne; nie wysyła aksonów do kory.', zrodlo: 't. IV, s. 282, 284' },
   },

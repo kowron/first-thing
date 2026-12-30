@@ -19,7 +19,7 @@ export default drzewko({
   bez: { 'struna-bebenkowa': 'przechodzi przez jamę bębenkową, ale jej nie unerwia' },
   karty: {
     'nerw-bebenkowy': { opis: 'Od nerwu językowo-gardłowego. Prowadzi włókna czuciowe dla jamy bębenkowej i trąbki oraz wydzielnicze dla ślinianki przyusznej i gruczołów policzkowych; do jamy wchodzi kanalikiem bębenkowym.', zrodlo: 't. V, s. 226–227' },
-    'nerwy-szyjno-bebenkowe': { opis: 'Włókna współczulne ze splotu szyjno-tętniczego wewnętrznego.', zrodlo: 't. V, s. 227' },
+    'nerwy-szyjno-bebenkowe': { opis: 'Dopływ współczulny: od splotu na tętnicy szyjnej wewnętrznej.', zrodlo: 't. V, s. 227' },
     'nerw-skalisty-mniejszy': { opis: 'Główne przedłużenie splotu. Przebija sklepienie jamy bębenkowej, wychodzi z czaszki przez szczelinę klinowo-skalistą i wstępuje do zwoju usznego; po drodze przyjmuje gałąź nerwu twarzowego.', zrodlo: 't. V, s. 227' },
   },
 });

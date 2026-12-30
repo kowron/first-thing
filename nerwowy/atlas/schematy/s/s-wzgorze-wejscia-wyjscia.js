@@ -51,7 +51,7 @@ export default polaczenia({
     'jadra-przednie-wzgorza': { opis: 'Dochodzi pęczek suteczkowo-wzgórzowy; połączenia z zakrętem obręczy.', zrodlo: 't. IV, s. 284' },
     'jadro-przysrodkowe-wzgorza': { opis: 'Połączone z płatem czołowym (częścią przed korą ruchową), ciałem migdałowatym i podwzgórzem.', zrodlo: 't. IV, s. 284, 387' },
     'jadro-brzuszne-przednie': { opis: 'Odbiera włókna z gałki bladej (pęczek wzgórzowy); rzutuje do kory ruchowej i przedruchowej oraz do prążkowia.', zrodlo: 't. IV, s. 283–284, 383' },
-    'jadro-brzuszne-posrednie': { opis: 'Przekazuje impulsy z móżdżku do kory ruchowej.', zrodlo: 't. IV, s. 284' },
+    'jadro-brzuszne-posrednie': { opis: 'Przystanek między móżdżkiem a korą ruchową.', zrodlo: 't. IV, s. 284' },
     'jadra-poduszki': { opis: 'Jądra kojarzeniowe: połączone z polami kojarzeniowymi płatów ciemieniowego, potylicznego i skroniowego.', zrodlo: 't. IV, s. 284' },
     'jadro-siatkowate-wzgorza': { opis: 'Dostaje włókna z kory, a nie wysyła aksonów do kory – biegną w dół, do pnia.', zrodlo: 't. IV, s. 282, 284' },
     'jadra-srodblaszkowe': { opis: 'Jądra niespecyficzne: z tworem siatkowatym i prążkowiem.', zrodlo: 't. IV, s. 282, 284' },

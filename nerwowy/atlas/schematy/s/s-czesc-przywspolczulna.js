@@ -41,7 +41,7 @@ export default drzewko({
     'jadro-slinowe-dolne': { opis: 'Ośrodek w rdzeniu przedłużonym; włókna idą n. językowo-gardłowym do zwoju usznego.', zrodlo: 't. V, s. 277' },
     'jadro-grzbietowe-nerwu-blednego': { opis: 'Ośrodek w rdzeniu przedłużonym dla trzew szyi, klatki piersiowej i większości jamy brzusznej.', zrodlo: 't. V, s. 277' },
     'jadro-krzyzowe-przywspolczulne': { opis: 'Ośrodek części krzyżowej; włókna wychodzą korzeniami brzusznymi nerwów S2–S4.', zrodlo: 't. V, s. 291' },
-    'nerw-jezykowo-gardlowy': { opis: 'Włókna biegną przez n. bębenkowy, splot bębenkowy i n. skalisty mniejszy do zwoju usznego.', zrodlo: 't. V, s. 277' },
+    'nerw-jezykowo-gardlowy': { opis: 'Droga do zwoju usznego: nerwem bębenkowym, splotem bębenkowym, na końcu nerwem skalistym mniejszym.', zrodlo: 't. V, s. 277' },
     'nerw-bledny': { opis: 'Największy nerw części przywspółczulnej. Przełączenie w drobnych zwojach w pniu i gałęziach, najczęściej w splotach i ścianach narządów.', zrodlo: 't. V, s. 277' },
     'granica-unerwienia-na-okreznicy-poprzecznej': { opis: 'Do tego miejsca sięga n. błędny; od końcowej trzeciej części okrężnicy poprzecznej unerwiają nerwy trzewne miedniczne.', zrodlo: 't. V, s. 292' },
     'nerwy-trzewne-miedniczne': { opis: 'Zaopatrują końcową trzecią część okrężnicy poprzecznej i dalsze jelito, pęcherz, cewkę i narządy płciowe.', zrodlo: 't. V, s. 292' },

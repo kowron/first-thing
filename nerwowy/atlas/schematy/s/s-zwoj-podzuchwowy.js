@@ -17,6 +17,6 @@ export default drzewko({
   karty: {
     'zwoj-podzuchwowy': { opis: 'Zwój przywspółczulny pod nerwem językowym, nad ślinianką podżuchwową. Przełączają się w nim tylko włókna przywspółczulne.', zrodlo: 't. V, s. 202–203' },
     'korzen-przywspolczulny-zwoju-podzuchwowego': { opis: 'Przedzwojowe włókna przywspółczulne ze struny bębenkowej (nerw twarzowy), dochodzące drogą nerwu językowego.', zrodlo: 't. V, s. 202' },
-    'galaz-podjezykowa': { opis: 'Włókna wydzielnicze dla ślinianki podjęzykowej pochodzą ze zwoju podżuchwowego, przypuszczalnie także z komórek rozsianych po nerwie (zwój podjęzykowy).', zrodlo: 't. V, s. 202' },
+    'galaz-podjezykowa': { opis: 'Śliniankę podjęzykową zaopatrują neurony zwoju podżuchwowego, a być może również drobne skupiska komórek wzdłuż nerwu, zwane zwojem podjęzykowym.', zrodlo: 't. V, s. 202' },
   },
 });

@@ -35,7 +35,7 @@ export default narzad({
   karty: {
     'jadra-podstawne': { opis: 'Istota szara w głębi półkul: ciało prążkowane, przedmurze i ciało migdałowate.', zrodlo: 't. IV, s. 375' },
     'cialo-prazkowane': { opis: 'Jądro ogoniaste i jądro soczewkowate.', zrodlo: 't. IV, s. 379' },
-    'prazkowie': { opis: 'Jądro ogoniaste i skorupa – mają taką samą budowę wewnętrzną.', zrodlo: 't. IV, s. 382' },
+    'prazkowie': { opis: 'Jądro ogoniaste + skorupa; histologicznie jednakowe.', zrodlo: 't. IV, s. 382' },
     'jadro-soczewkowate': { opis: 'Dwie różne części: skorupa (bocznie) i gałka blada (przyśrodkowo), przedzielone blaszką rdzenną boczną.', zrodlo: 't. IV, s. 382' },
     'jadro-pollezace': { opis: 'Odpowiada dnu prążkowia – przednio-dolnej części prążkowia.', zrodlo: 't. IV, s. 382' },
     'galka-blada-boczna': { opis: 'Od przyśrodkowej dzieli ją blaszka rdzenna przyśrodkowa.', zrodlo: 't. IV, s. 382' },

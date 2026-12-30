@@ -49,6 +49,6 @@ export default polaczenia({
     'polkule-mozgu': { opis: 'Wypuklają się ze ścian bocznych kresomózgowia; w nich powstają komory boczne.', zrodlo: 't. IV, s. 25' },
     'komora-trzecia': { opis: 'Ściany komory trzeciej dają międzymózgowie i mała nieparzysta część kresomózgowia.', zrodlo: 't. IV, s. 25' },
     'komora-boczna': { opis: 'Łączą się z komorą trzecią przez otwory międzykomorowe.', zrodlo: 't. IV, s. 25' },
-    'wodociag-mozgu': { opis: 'Wąski kanał łączący komorę trzecią z czwartą.', zrodlo: 't. IV, s. 25' },
+    'wodociag-mozgu': { opis: 'Cienki przewód pomiędzy komorą III a IV.', zrodlo: 't. IV, s. 25' },
   },
 });
