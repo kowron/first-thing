@@ -275,13 +275,12 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
 
-## Paczki, w których coś trzeba uzgodnić z inną paczką (6)
+## Paczki, w których coś trzeba uzgodnić z inną paczką (5)
 
 Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 
 - `p-oko-autonomiczne` (Droga): `s-petla-gamma` uzgodnić z `s-wrzeciono-miesniowe` (ten sam rysunek, inna paczka)
 - `p-miedzymozgowie-podzial` (Przekrój): `s-kora-mozdzku-warstwy` uzgodnić z `s-kora-mozdzku-obwod` (ten sam rysunek, inna paczka)
-- `p-slupy-jader` (Schemat połączeń): `s-kora-mozdzku-obwod` uzgodnić z `s-kora-mozdzku-warstwy` (ten sam rysunek, inna paczka)
 - `p-komora-trzecia-polaczenia` (Obieg): `s-ciecz-wodnista` uzgodnić z `s-przedni-odcinek` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-akomodacja` (ten sam rysunek, inna paczka); `s-ciecz-wodnista` uzgodnić z `s-kat-teczowkowo-rogowkowy` (ten sam rysunek, inna paczka)
 - `p-ucho` (Przekrój narządu): `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka)
 - `p-trabka-sluchowa` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)

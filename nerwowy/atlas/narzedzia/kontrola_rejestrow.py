@@ -11,7 +11,7 @@ Co ma być prawdą:
   2. odsyłacz wskazuje istniejący pełny wpis we właściwym rejestrze i powtarza jego nazwę, łacinę i stronę;
   3. rodzic, części, okolica, sceny i wszystkie identyfikatory w polach wpisów i scen istnieją;
   4. scena wspólna ma jeden opis w pliku gospodarza; pozostałe pliki mają `plik_glowny`, `dopisane` i tę samą treść;
-     widok (lista `widoki`) należy do jednej okolicy 3D, a okolica wymienia go w polu `widoki`; scena wycofana (lista `wycofane`) ma powód i nikt jej nie wskazuje;
+     widok (lista `widoki`) należy do jednej okolicy 3D, a okolica wymienia go w polu `widoki` (identyfikator „s-…”, a z polem `z_okolicy` – taki jak w pliku okolicy); scena wycofana (lista `wycofane`) ma powód i nikt jej nie wskazuje;
   5. pola mają wartości z jednego słownika i są opisane w `opis` swojego pliku;
   6. scena ma ryciny albo zdanie `uklad_z_opisu`.
 `--popraw` liczy od nowa: `sceny`, `wspolne`, `kolej`, listy `odsylacze`, pole `widoki` przy okolicach, wspólną treść scen w plikach dopisujących, liczniki w `opis` i pliki .md.
@@ -251,7 +251,8 @@ def sprawdz(D):
                 i = s['id']; st = s['struktury']
                 if i in juz: b('scena dwa razy w jednym pliku', f'{w} `{i}`')
                 juz.add(i)
-                if i[:2] != ('o-' if l == 'okolice3d' else 's-') or (s.get('forma') == '3d') != (l == 'okolice3d') or (s.get('forma') == 'widok') != (l == 'widoki') or (s.get('rodzaj') == 'widok') != (l == 'widoki'): b('scena na złej liście', f'{w} `{i}`')
+                zly_id = i[:2] in ('o-', 's-') if l == 'widoki' and s.get('z_okolicy') else i[:2] != ('o-' if l == 'okolice3d' else 's-')      # widok z pliku okolicy ma jej identyfikator, bez „s-”
+                if zly_id or (s.get('forma') == '3d') != (l == 'okolice3d') or (s.get('forma') == 'widok') != (l == 'widoki') or (s.get('rodzaj') == 'widok') != (l == 'widoki'): b('scena na złej liście', f'{w} `{i}`')
                 if l == 'widoki' and (D.sc.get(s.get('okolica')) or [(0, 0)])[0][1] != 'okolice3d': b('widok bez okolicy 3D', f'{w} `{i}`: {s.get("okolica")}')
                 if l == 'widoki' and not s.get('styl'): b('brak pola w scenie', f'{w} `{i}`: styl')
                 if l == 'okolice3d' and lista(s.get('widoki')) != D.widoki.get(i, []): b('nieaktualne pole `widoki` przy okolicy', f'{w} `{i}` (--popraw)')

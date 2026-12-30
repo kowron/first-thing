@@ -191,10 +191,11 @@ def zbior(ok):
 
 
 def widoki_scen():
-    """id → widok z list `widoki` we wszystkich dane/sceny_*.json; ten sam widok w dwóch plikach: listy struktur się sumują"""
+    """id → widok z list `widoki` we wszystkich dane/sceny_*.json; ten sam widok w dwóch plikach: listy struktur się sumują.
+    Wpisy `z_okolicy` są tylko dla spisów: całe ujęcie opisuje plik okolicy i budowanie niczego z nich nie bierze"""
     W = {}
     for f in sorted((ATLAS/'dane').glob('sceny_*.json')):
-        for w in json.loads(f.read_text()).get('widoki', []): a = W.setdefault(w['id'], {**w}); a['struktury'] = list(dict.fromkeys([*a.get('struktury', []), *w.get('struktury', [])]))
+        for w in (w for w in json.loads(f.read_text()).get('widoki', []) if not w.get('z_okolicy')): a = W.setdefault(w['id'], {**w}); a['struktury'] = list(dict.fromkeys([*a.get('struktury', []), *w.get('struktury', [])]))
     return W
 POLA = ('id', 'cz', 'pl', 'la', 'nazwa', 'skr', 'ozn', 'rodzaj', 'poziom', 'okolica', 'wlokna', 'seg', 'segr', 's', 'miesnie', 'mies', 'skora', 'bryly', 'widok', 'splot', 'bezNapisu', 'waga', 'tryb', 'karta')
 ZMYSLY = {'oko', 'ucho', 'smak-wech', 'skora'}                              # rejestry zmysłów (gdy scena sama nie mówi, do którego trybu należy)
