@@ -14,7 +14,7 @@ def jadro_przy(P, prog=1.6):
 def zapisz(O, *wspolne):
     """bryły tej okolicy są tylko jej (dom=1) – poza wymienionymi, które mają prawo pokazać się u innych"""
     for b, w in O.B.items():
-        if b not in wspolne and not w.get('wid'): w['dom'] = 1
+        if b not in wspolne and not w.get('wid'): w.setdefault('dom', 1)
     O.zapisz()
 def ciecie(O, nz, plik=None, przed=None, sciany={}):
     """bryły jednego cięcia: wszystko pod nazwą „kresomózgowie”, żeby nie przeciekało do okolic, które mają na liście korę albo istotę białą; sciany – {część: (nazwa, barwa)} dla ścian otwartej komory. Zwraca identyfikatory"""
@@ -22,10 +22,14 @@ def ciecie(O, nz, plik=None, przed=None, sciany={}):
     for k_, b in G.items():
         if not k_.startswith(nz+'-'): continue
         c = k_[len(nz)+1:]; pl, n = {'kora': ('kresomózgowie', KORA), 'ciecie-szare': ('kresomózgowie', SZARE), 'ciecie-biale': ('kresomózgowie', BIALE), 'sciana-biala': ('kresomózgowie', '#EADBC8')}.get(c) or sciany.get(c) or ('kresomózgowie', '#EADBC8'); pl = (przed or {}).get(c, pl); CZ = [(pl, k_, b['t'])]
-        if c == 'ciecie-szare': g = jadro_przy(b['v'][b['t']].mean(1)); CZ = [(pl, k_, b['t'][g < 0]), *[(p, f'{nz}-sz-{slug(p)}', b['t'][g == i]) for i, p in enumerate(JADRA) if (g == i).sum() > 25]]
+        if c == 'ciecie-szare':
+            g = jadro_przy(b['v'][b['t']].mean(1))
+            for i in range(len(JADRA)):
+                if (g == i).sum() <= 25: g[g == i] = -1                       # drobne skrawki zostają przy korze, inaczej byłaby tam dziura
+            CZ = [(pl, k_, b['t'][g < 0]), *[(p, f'{nz}-sz-{slug(p)}', b['t'][g == i]) for i, p in enumerate(JADRA) if (g == i).sum() > 25]]
         for p, id, t in CZ:
             if not len(t): continue
-            i, t = np.unique(t, return_inverse=True); O.dolacz(p, id, b['v'][i], t.reshape(-1, 3), n=b['n'][i], a=b['a'][i], mat='tkanka', strona='L+P', czesc=True, zr='allen'); O.B[id].update(n=n, barwa=n, dom=1); L.append(id)
+            i, t = np.unique(t, return_inverse=True); O.dolacz(p, id, b['v'][i], t.reshape(-1, 3), n=b['n'][i], a=b['a'][i], mat='tkanka', strona='L+P', czesc=True, zr='allen'); O.B[id].update(n=n, barwa=n, dom=2); L.append(id)
     return L
 def wiazka(P, sz, gr=None, ile=28, r=.62, rng=1, kat=0., koniec=1.5, krok=2.4, boki=5):
     """wiązka włókien: pasemka rozłożone w spłaszczonym przekroju wzdłuż osi P (x od linii pośrodkowej). sz, gr – półosie przekroju w mm (liczba albo lista wzdłuż osi), kat – obrót spłaszczenia, koniec – jak bardzo pasemka rozchodzą się na końcach"""
