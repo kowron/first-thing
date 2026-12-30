@@ -31,6 +31,8 @@ export default podklad({
     w('guzek-nadskrawkowy', elipsa(-29, -3, 5.5, 4), JASNA, { w: [-29, -3], miekko: 1.4 }),
     w('wciecie-przednie-ucha', elipsa(-31, -12, 6, 3.4, 20), CIEN, { w: [-32, -12], miekko: 1.8 }),
     w('wciecie-miedzyskrawkowe', pas([[-19, 29], [-10, 34], [-2, 31]], [3, 7, 3]), GLEB, { w: [-10, 33], miekko: 2 }),
+    // bruzda tylna – płytkie wgłębienie za przeciwskrawkiem i nad nim, oddziela go od grobelki
+    w('bruzda-tylna-malzowiny', pas([[10, 22], [17, 26], [21, 34]], [2.6, 5, 2.6]), CIEN, { w: [18, 27], miekko: 1.6 }),
     w('przeciwskrawek', [[-2, 30], [6, 24], [16, 26], [19, 35], [10, 40], [1, 38]], '#EDBDA1', { w: [9, 32], miekko: 1.6 }),
     // płatek
     w('platek-malzowiny', [[-26, 46], [-14, 44], [2, 46], [20, 48], [26, 56], [13, 68], [7, 81], [-6, 88], [-19, 82], [-26, 66]], '#EEBEA6', { w: [-7, 66], miekko: 3.5 }),
