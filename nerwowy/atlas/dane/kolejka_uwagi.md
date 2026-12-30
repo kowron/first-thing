@@ -216,15 +216,15 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 |---|---|---|---|---|---|
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | nie |
 | `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | nie |
-| `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | tak |
+| `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | nie |
 | `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | nie |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | nie |
 | `s-nerw-szczekowy` | `s-zwoj-skrzydlowo-podniebienny` | 27 | 50% | 84% | nie |
-| `s-przekroj-czolowy-skrzyzowanie` | `s-przekroj-czolowy-rogi-przednie` | 19 | 50% | 83% | tak |
+| `s-przekroj-czolowy-skrzyzowanie` | `s-przekroj-czolowy-rogi-przednie` | 19 | 50% | 83% | nie |
 | `s-drogi-rdzenia-na-przekroju` | `s-somatotopia-rdzenia` | 9 | 19% | 82% | nie |
 | `s-niskowzgorze` | `s-przekroj-czolowy-miedzymozgowia` | 16 | 34% | 80% | nie |
-| `s-opony-mozgowia-przekroj` | `s-ziarnistosci` | 8 | 32% | 80% | tak |
+| `s-opony-mozgowia-przekroj` | `s-ziarnistosci` | 8 | 32% | 80% | nie |
 | `s-jadra-rdzenia` | `s-jadra-rogu-przedniego` | 10 | 32% | 77% | nie |
 | `s-nerw-zuchwowy` | `s-zwoj-podzuchwowy` | 10 | 17% | 77% | nie |
 | `s-autonomiczny-przeglad` | `s-czesc-przywspolczulna` | 19 | 43% | 76% | nie |
@@ -238,26 +238,26 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-uklad-pozapiramidowy` | `s-wspolna-droga-koncowa` | 13 | 30% | 72% | nie |
 | `s-oczodol-przekroj-czolowy` | `s-szczelina-oczodolowa` | 17 | 46% | 71% | nie |
 | `s-przekroj-poziomy` | `s-przedmurze-i-torebki` | 10 | 25% | 71% | nie |
-| `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | tak |
+| `s-przekroj-czolowy-ciala-suteczkowate` | `s-przedmurze-i-torebki` | 10 | 19% | 71% | nie |
 | `s-komora-trzecia-sciany` | `s-miedzymozgowie-przekroj-posrodkowy` | 19 | 42% | 70% | nie |
-| `s-trabka-sluchowa` | `s-trabka-sluchowa-miesnie` | 11 | 44% | 69% | tak |
+| `s-trabka-sluchowa` | `s-trabka-sluchowa-miesnie` | 11 | 44% | 69% | nie |
 | `s-siatkowka-warstwy` | `s-plamka-w-przekroju` | 11 | 39% | 69% | nie |
 | `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | nie |
 | `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | nie |
 | `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | tak |
 | `s-przekroj-skrzyzowanie-piramid` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 15 | 48% | 65% | nie |
 | `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | nie |
-| `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | tak |
+| `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | nie |
 | `s-miedzymozgowie-podzial` | `s-miedzymozgowie-przekroj-posrodkowy` | 15 | 33% | 65% | nie |
 | `s-czesc-srodkowa-komory` | `s-przekroj-czolowy-miedzymozgowia` | 15 | 29% | 65% | tak |
 | `s-wzgorze-blaszki` | `s-przekroj-czolowy-miedzymozgowia` | 11 | 22% | 65% | nie |
 | `s-wzgorze-wejscia-wyjscia` | `s-wzgorze-specyficzne` | 11 | 21% | 65% | nie |
-| `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | tak |
+| `s-powieka-przekroj` | `s-brzeg-powieki` | 14 | 36% | 64% | nie |
 | `s-przekroj-czolowy-miedzymozgowia` | `s-komora-trzecia-strop` | 16 | 31% | 64% | tak |
 | `s-skora-warstwy` | `s-naskorek-warstwy` | 9 | 26% | 64% | nie |
 | `s-przekroj-oliwki` | `s-przekroj-skrzyzowanie-wsteg` | 17 | 34% | 63% | nie |
 | `s-droga-wzrokowa-uszkodzenia` | `s-droga-wzrokowa-odwzorowanie` | 8 | 40% | 62% | nie |
-| `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | tak |
+| `s-torebka-somatotopia` | `s-unaczynienie-jader-i-torebki` | 10 | 40% | 62% | nie |
 | `s-przekroj-mostu-dolny` | `s-przekroj-mostu-srodkowy` | 16 | 34% | 62% | nie |
 | `s-krazenie-plynu` | `s-komora-trzecia-polaczenia` | 8 | 30% | 62% | nie |
 | `s-skora-warstwy` | `s-skora-dwa-typy` | 8 | 24% | 62% | nie |
@@ -265,9 +265,9 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | nie |
 | `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | nie |
 | `s-przekroj-wzgorki-gorne` | `s-przekroj-wzgorki-dolne` | 17 | 40% | 61% | nie |
-| `s-przekroj-czolowy-ciala-suteczkowate` | `s-budowa-polkuli` | 11 | 20% | 61% | tak |
-| `s-hipokamp-przekroj` | `s-rog-dolny` | 15 | 41% | 60% | tak |
-| `s-powieka-przekroj` | `s-otwieranie-oka` | 12 | 31% | 60% | tak |
+| `s-przekroj-czolowy-ciala-suteczkowate` | `s-budowa-polkuli` | 11 | 20% | 61% | nie |
+| `s-hipokamp-przekroj` | `s-rog-dolny` | 15 | 41% | 60% | nie |
+| `s-powieka-przekroj` | `s-otwieranie-oka` | 12 | 31% | 60% | nie |
 
 ### Zdania o wspólnym rysunku, z których nie da się odczytać drugiej sceny (3)
 
@@ -277,11 +277,10 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
 
-## Paczki, w których coś trzeba uzgodnić z inną paczką (2)
+## Paczki, w których coś trzeba uzgodnić z inną paczką (1)
 
 Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 
-- `p-ucho` (Przekrój narządu): `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka)
 - `p-trabka-sluchowa` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
 
 ## Formy bez rodziny (0 scen)
@@ -292,6 +291,9 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (0)
+## Ostrzeżenia skryptu (4)
 
-Brak.
+- okolica `komora_boczna` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/komora_boczna.json – jej widoki liczone jako niezrobione
+- okolica `uklad_limbiczny` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/uklad_limbiczny.json – jej widoki liczone jako niezrobione
+- okolica `wyspa` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/wyspa.json – jej widoki liczone jako niezrobione
+- okolica `wlokna_polkul` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/wlokna_polkul.json – jej widoki liczone jako niezrobione

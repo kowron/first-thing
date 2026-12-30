@@ -10,9 +10,9 @@ Z tego, co jest na dysku (zasady w nagłówku skryptu). „Zrobione” nie znacz
 
 | dział | okolice 3D | widoki | schematy |
 |---|---|---|---|
-| układ nerwowy | 35 / 51 | 70 / 127 | 170 / 243 |
-| zmysły | 3 / 9 | 4 / 7 | 21 / 81 |
-| razem | 38 / 60 | 74 / 134 | 191 / 324 |
+| układ nerwowy | 39 / 51 | 70 / 127 | 195 / 243 |
+| zmysły | 3 / 9 | 4 / 7 | 40 / 81 |
+| razem | 42 / 60 | 74 / 134 | 235 / 324 |
 
 Powierzchnie i miejsca pokazuje 3D (widoki okolic), schematy są proste i dotyczą jednej struktury albo jednej myśli.
 
@@ -47,7 +47,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 |---|---|---|---|---|---|
 | obwodowy | 14 | 7 | 0 | 21 | 21 |
 | pien | 5 | 0 | 0 | 5 | 5 |
-| kresomozgowie | 7 | 2 | 0 | 9 | 5 |
+| kresomozgowie | 7 | 2 | 0 | 9 | 9 |
 | miedzymozgowie | 3 | 1 | 0 | 4 | 4 |
 | drogi-opony | 2 | 5 | 0 | 7 | 0 |
 | rdzen | 1 | 1 | 0 | 2 | 0 |
@@ -56,7 +56,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 | ucho | 3 | 1 | 0 | 4 | 1 |
 | smak-wech | 0 | 1 | 0 | 1 | 0 |
 | skora | 0 | 1 | 0 | 1 | 0 |
-| **razem** | 38 | 22 | 0 | 60 | 38 |
+| **razem** | 38 | 22 | 0 | 60 | 42 |
 
 ### Widoki okolic
 
@@ -77,35 +77,35 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 
 | świat | fala 1 | fala 2 | fala 3 | razem | w tym zrobione |
 |---|---|---|---|---|---|
-| obwodowy | 44 | 20 | 5 | 69 | 57 |
-| pien | 13 | 15 | 6 | 34 | 29 |
-| kresomozgowie | 16 | 11 | 4 | 31 | 10 |
-| miedzymozgowie | 15 | 14 | 1 | 30 | 16 |
-| drogi-opony | 23 | 17 | 4 | 44 | 34 |
-| rdzen | 10 | 6 | 5 | 21 | 16 |
-| mozdzek | 5 | 6 | 3 | 14 | 8 |
-| oko | 18 | 13 | 2 | 33 | 11 |
-| ucho | 12 | 7 | 4 | 23 | 6 |
-| smak-wech | 6 | 2 | 0 | 8 | 0 |
-| skora | 1 | 9 | 7 | 17 | 4 |
-| **razem** | 163 | 120 | 41 | 324 | 191 |
+| obwodowy | 44 | 20 | 5 | 69 | 62 |
+| pien | 13 | 15 | 6 | 34 | 31 |
+| kresomozgowie | 16 | 11 | 4 | 31 | 19 |
+| miedzymozgowie | 15 | 14 | 1 | 30 | 17 |
+| drogi-opony | 23 | 17 | 4 | 44 | 37 |
+| rdzen | 10 | 6 | 5 | 21 | 20 |
+| mozdzek | 5 | 6 | 3 | 14 | 9 |
+| oko | 18 | 13 | 2 | 33 | 22 |
+| ucho | 12 | 7 | 4 | 23 | 12 |
+| smak-wech | 6 | 2 | 0 | 8 | 1 |
+| skora | 1 | 9 | 7 | 17 | 5 |
+| **razem** | 163 | 120 | 41 | 324 | 235 |
 
 ## Rodzina × fala
 
 | rodzina | fala 1 | fala 2 | fala 3 | razem | w tym zrobione |
 |---|---|---|---|---|---|
-| Okolica 3D | 38 | 22 | 0 | 60 | 38 |
+| Okolica 3D | 38 | 22 | 0 | 60 | 42 |
 | Widok okolicy | 80 | 47 | 7 | 134 | 74 |
 | Splot | 7 | 0 | 1 | 8 | 8 |
 | Drzewko nerwu | 31 | 9 | 1 | 41 | 41 |
 | Droga | 26 | 19 | 6 | 51 | 51 |
-| Przekrój | 40 | 34 | 14 | 88 | 24 |
+| Przekrój | 40 | 34 | 14 | 88 | 48 |
 | Mapa skóry | 0 | 3 | 6 | 9 | 2 |
 | Schemat połączeń | 20 | 17 | 3 | 40 | 40 |
 | Drzewko naczyń | 5 | 6 | 2 | 13 | 13 |
 | Obieg | 4 | 3 | 1 | 8 | 8 |
-| Przekrój narządu | 30 | 29 | 7 | 66 | 4 |
-| **razem** | 281 | 189 | 48 | 518 | 303 |
+| Przekrój narządu | 30 | 29 | 7 | 66 | 24 |
+| **razem** | 281 | 189 | 48 | 518 | 351 |
 
 ### Rodziny przypisane regułą dla form
 
@@ -141,69 +141,69 @@ Suma 0–1 → **trud 1**, 2–3 → **2**, 4 → **3**, 5 i więcej → **4**. 
 
 | trud | okolice 3D | schematy | razem | fala 1 | fala 2 | fala 3 |
 |---|---|---|---|---|---|---|
-| 1 | 8 | 43 | 51 | 23 | 21 | 7 |
-| 2 | 17 | 169 | 186 | 78 | 78 | 30 |
-| 3 | 5 | 77 | 82 | 59 | 21 | 2 |
-| 4 | 30 | 35 | 65 | 41 | 22 | 2 |
+| 1 | 9 | 43 | 52 | 23 | 22 | 7 |
+| 2 | 16 | 169 | 185 | 78 | 77 | 30 |
+| 3 | 6 | 77 | 83 | 60 | 21 | 2 |
+| 4 | 29 | 35 | 64 | 40 | 22 | 2 |
 
 | trud | fala 1 | fala 2 | fala 3 | razem | w tym zrobione |
 |---|---|---|---|---|---|
-| 1 | 23 | 21 | 7 | 51 | 48 |
-| 2 | 78 | 78 | 30 | 186 | 101 |
-| 3 | 59 | 21 | 2 | 82 | 47 |
-| 4 | 41 | 22 | 2 | 65 | 33 |
-| **razem** | 201 | 142 | 41 | 384 | 229 |
+| 1 | 23 | 22 | 7 | 52 | 50 |
+| 2 | 78 | 77 | 30 | 185 | 122 |
+| 3 | 60 | 21 | 2 | 83 | 61 |
+| 4 | 40 | 22 | 2 | 64 | 44 |
+| **razem** | 201 | 142 | 41 | 384 | 277 |
 
 ### Po 10 przykładów z każdej klasy
 
 Wybrane równo z całej klasy (po identyfikatorze), bez gotowych wzorów. „pkt” = punkty w kolejności z tabeli wzoru.
 
-#### trud 1 (51 pozycji)
+#### trud 1 (52 pozycji)
 
 | id | rodzina | praca | struktur | bryły do zbud. / częśc. | pkt | tytuł |
 |---|---|---|---|---|---|---|
 | `o-jezyk` | Okolica 3D | mała | 13 | 1 / 1 | 1+0+0+0+0 | Język – gdzie jest smak |
 | `o-stopa` | Okolica 3D | mała | 28 | 2 / 2 | 0+0+0+0+0 | Stopa |
-| `s-droga-przedsionkowo-rdzeniowa` | Droga | mała | 11 | – | 0+0+0+0 | Droga przedsionkowo-rdzeniowa – prostowniki po tej samej stronie |
-| `s-drogi-rdzeniowe-krotsze` | Droga | mała | 15 | – | 0+0+0+0 | Cztery krótsze drogi w górę – do pokrywy, tworu siatkowatego, szyi i oliwki |
-| `s-jadro-nerwu-bloczkowego` | Droga | mała | 13 | – | 0+0+0+0 | Nerw bloczkowy – cały się krzyżuje i wychodzi z tyłu |
+| `s-droga-pokrywowo-rdzeniowa` | Droga | mała | 9 | – | 0+0+0+0 | Droga pokrywowo-rdzeniowa |
+| `s-drogi-autonomiczne` | Droga | mała | 12 | – | 0+0+0+0 | Rozkazy dla narządów wewnętrznych – z pnia i podwzgórza do rdzenia |
+| `s-dwa-neurony-ruchowe` | Droga | mała | 14 | – | 0+0+0+0 | Neuron ośrodkowy i obwodowy – dwa ogniwa ruchu dowolnego |
 | `s-nerw-pachowy` | Drzewko nerwu | mała | 7 | – | 0+0+0+0 | Nerw pachowy |
 | `s-nerw-wzrokowy` | Drzewko nerwu | mała | 16 | – | 0+0+0+0 | Nerw wzrokowy (II) – od gałki do pasma |
 | `s-pecherz-moczowy` | Droga | średnia | 17 | – | 0+0+1+0 | Pęcherz moczowy – zatrzymanie i opróżnienie |
 | `s-pola-forela` | Droga | mała | 15 | – | 0+0+0+0 | Pola Forela – jak włókna z gałki bladej skręcają do wzgórza |
 | `s-wzgorze-ruch` | Droga | średnia | 18 | – | 0+0+1+0 | Ruch przez wzgórze – z gałki bladej i z móżdżku |
 
-#### trud 2 (186 pozycji)
+#### trud 2 (185 pozycji)
 
 | id | rodzina | praca | struktur | bryły do zbud. / częśc. | pkt | tytuł |
 |---|---|---|---|---|---|---|
 | `o-reka` | Okolica 3D | średnia | 38 | 4 / 2 | 0+0+1+1+0 | Ręka |
-| `s-cialo-suteczkowate` | Schemat połączeń | mała | 22 | – | 2+1+0+0 | Ciało suteczkowate – sklepienie wchodzi, jeden pęczek wychodzi i dzieli się na dwa |
-| `s-dwa-skrzyzowania` | Schemat połączeń | mała | 14 | – | 2+0+0+0 | Dwa skrzyżowania rdzenia przedłużonego – piramid i wstęg |
+| `s-cialo-szkliste` | Przekrój narządu | mała | 16 | – | 2+0+0+0 | Ciało szkliste – do czego się przyczepia |
+| `s-galezie-laczace` | Droga | średnia | 21 | – | 0+1+1+0 | Gałęzie łączące – biała wchodzi, szara wraca |
 | `s-kolankowate-warstwy` | Przekrój narządu | mała | 9 | – | 2+0+0+0 | Sześć warstw ciała kolankowatego bocznego – które oko do której |
-| `s-nerw-lokciowy` | Drzewko nerwu | średnia | 24 | – | 0+1+1+0 | Nerw łokciowy |
+| `s-nerw-piszczelowy` | Drzewko nerwu | średnia | 28 | – | 0+1+1+0 | Nerw piszczelowy |
 | `s-paznokiec-z-gory` | Przekrój narządu | mała | 9 | – | 2+0+0+0 | Paznokieć z góry – co widać na palcu |
-| `s-przekroje-konczyny-dolnej` | Przekrój | średnia | 15 | – | 2+0+1+0 | Udo i podudzie w przekroju – gdzie leży nerw |
+| `s-przekroje-konczyny-gornej` | Przekrój | mała | 14 | – | 2+0+0+0 | Ramię i przedramię w przekroju – gdzie leży nerw |
 | `s-slimak-rozwiniety` | Przekrój narządu | średnia | 15 | – | 2+0+1+0 | Ślimak rozwinięty – wysokie tony u podstawy, niskie u szczytu |
 | `s-torebka-somatotopia` | Przekrój | mała | 16 | – | 2+0+0+0 | Torebka wewnętrzna – kolejność części ciała |
 | `s-wzgorze-srodek` | Przekrój | mała | 17 | – | 2+0+0+0 | Małe jądra: przy komorze, w blaszce i na obrzeżu |
 
-#### trud 3 (82 pozycji)
+#### trud 3 (83 pozycji)
 
 | id | rodzina | praca | struktur | bryły do zbud. / częśc. | pkt | tytuł |
 |---|---|---|---|---|---|---|
 | `o-srodmozgowie` | Okolica 3D | średnia | 53 | 5 / 6 | 0+1+1+1+1 | Śródmózgowie – odnogi, nakrywka, pokrywa |
-| `s-droga-dzwieku` | Obieg | średnia | 27 | – | 2+1+1+0 | Jak dźwięk dochodzi do narządu spiralnego |
-| `s-jezyk` | Mapa skóry | średnia | 25 | – | 2+1+1+0 | Język – czucie, smak i ruch |
-| `s-nerw-oczny` | Drzewko nerwu | duża | 37 | – | 0+2+2+0 | Nerw oczny (V1) |
-| `s-oczodol-powiezie` | Przekrój narządu | średnia | 25 | – | 2+1+1+0 | Osłony oczodołu – okostna, przegroda, pochewka gałki i tłuszcz |
-| `s-podwzgorze-dochodzace` | Schemat połączeń | średnia | 23 | – | 2+1+1+0 | Co dochodzi do podwzgórza |
-| `s-receptory-skory` | Przekrój narządu | średnia | 23 | – | 2+1+1+0 | Receptory skóry – co leży w której warstwie |
-| `s-spojowka` | Przekrój narządu | średnia | 28 | – | 2+1+1+0 | Spojówka – trzy części i worek między nimi |
-| `s-trzy-pasy-mozdzku` | Schemat połączeń | średnia | 25 | – | 2+1+1+0 | Trzy pasy kory – każdy ma swoje jądro i swój cel |
-| `s-z-rdzenia-do-rdzenia-przedluzonego` | Przekrój | średnia | 23 | – | 2+1+1+0 | Od rdzenia kręgowego do rdzenia przedłużonego – jak istota szara rozpada się na jądra |
+| `s-czucie-glebokie` | Przekrój narządu | średnia | 21 | – | 2+1+1+0 | Czucie głębokie – gdzie leżą receptory |
+| `s-jadro-czerwienne` | Schemat połączeń | średnia | 22 | – | 2+1+1+0 | Jądro czerwienne – skąd dostaje i dokąd wysyła |
+| `s-nerw-bledny` | Drzewko nerwu | duża | 51 | – | 0+2+2+0 | Nerw błędny (X) – głowa, szyja, klatka, brzuch |
+| `s-niskowzgorze` | Przekrój | średnia | 20 | – | 2+1+1+0 | Niskowzgórze warstwa po warstwie – między wzgórzem a odnogą mózgu |
+| `s-plamki-i-grzebienie` | Przekrój narządu | średnia | 21 | – | 2+1+1+0 | Plamki i grzebienie – pięć czujników równowagi |
+| `s-rdzen-na-czterech-poziomach` | Przekrój | średnia | 19 | – | 1+1+1+1 | Szyja, klatka, lędźwie, krzyż – po czym poznać poziom przekroju |
+| `s-sploty-naczyniowkowe` | Przekrój | średnia | 19 | – | 2+1+1+0 | Sploty naczyniówkowe – w których komorach i z czego zbudowane |
+| `s-trabka-sluchowa` | Przekrój narządu | średnia | 20 | – | 2+1+1+0 | Trąbka słuchowa – od jamy bębenkowej do gardła |
+| `s-wzgorki` | Schemat połączeń | średnia | 27 | – | 2+1+1+0 | Wzgórki górne dla wzroku, dolne dla słuchu |
 
-#### trud 4 (65 pozycji)
+#### trud 4 (64 pozycji)
 
 | id | rodzina | praca | struktur | bryły do zbud. / częśc. | pkt | tytuł |
 |---|---|---|---|---|---|---|
@@ -212,9 +212,9 @@ Wybrane równo z całej klasy (po identyfikatorze), bez gotowych wzorów. „pkt
 | `o-polkule-z-zewnatrz` | Okolica 3D | średnia | 64 | 0 / 0 | 0+2+1+0+2 | Półkule mózgu z zewnątrz – płaty, bruzdy i zakręty |
 | `o-twarz-gleboka` | Okolica 3D | duża | 67 | 22 / 3 | 0+2+2+2+0 | Szczęka, żuchwa i język – okolice głębokie twarzy |
 | `o-zyly-mozgowia` | Okolica 3D | średnia | 42 | 6 / 2 | 1+1+1+1+1 | Żyły mózgowia – głębokie, powierzchowne i żyły móżdżku |
-| `s-krazenie-plynu` | Obieg | duża | 22 | – | 2+1+2+0 | Płyn mózgowo-rdzeniowy – od splotów do ziarnistości |
+| `s-miedzymozgowie-przekroj-posrodkowy` | Przekrój | duża | 37 | – | 2+2+2+0 | Międzymózgowie w przekroju pośrodkowym – wszystko z bliska |
 | `s-powieka-przekroj` | Przekrój narządu | średnia | 31 | – | 2+2+1+0 | Powieka w przekroju – cztery warstwy i brzeg |
-| `s-przekroj-oliwki` | Przekrój | duża | 40 | – | 1+2+2+0 | Przekrój 3 – rdzeń przedłużony przez oliwki |
+| `s-przekroj-posrodkowy` | Przekrój | duża | 44 | – | 2+2+2+0 | Mózgowie przecięte pośrodku |
 | `s-strefy-tetnic-pnia` | Przekrój | średnia | 43 | – | 2+2+1+0 | Który kawałek przekroju zaopatruje która tętnica |
 | `s-wzgorze-trzy-przekroje` | Przekrój | duża | 24 | – | 2+1+2+0 | Wzgórze w trzech przekrojach czołowych – przód, środek, tył |
 
@@ -698,15 +698,15 @@ Poza kolejką. Wpis stoi w pliku scen na liście `wycofane`, więc da się go pr
 
 ## Paczki dla wykonawców
 
-5 paczek, w nich 133 schematów do zrobienia; okolice 3D i ich widoki paczek nie mają (widoki robi autor okolicy). Zasada: jedna rodzina, do 50 schematów, światy i fale mogą się mieszać; w paczce porządek według świata i stron książki. Identyfikator paczki pochodzi od jej pierwszego schematu; zbudowane i oddane schematy znikają z paczek bez przetasowania reszty.
+5 paczek, w nich 89 schematów do zrobienia; okolice 3D i ich widoki paczek nie mają (widoki robi autor okolicy). Zasada: jedna rodzina, do 50 schematów, światy i fale mogą się mieszać; w paczce porządek według świata i stron książki. Identyfikator paczki pochodzi od jej pierwszego schematu; zbudowane i oddane schematy znikają z paczek bez przetasowania reszty.
 
 | paczka | rodzina | świat | schematów | fale (ile) | suma trud | schematy | uwagi |
 |---|---|---|---|---|---|---|---|
-| `p-przekroj-nerwu` | Przekrój | obwodowy + pien + kresomozgowie + miedzymozgowie | 32 | 1: 15, 2: 13, 3: 4 | 87 | `s-nerw-rdzeniowy`, `s-nerwy-miedzyzebrowe`, `s-przekroje-konczyny-dolnej`, `s-zatoka-jamista`, `s-szczelina-oczodolowa`, `s-czesc-srodscienna`, `s-oliwka`, `s-strefy-tetnic-pnia`, `s-wodociag`, `s-srodmozgowie-warstwy`, `s-odnoga-mozgu`, `s-przekroj-posrodkowy`, `s-miedzymozgowie-przekroj-posrodkowy`, `s-zakret-i-bruzda`, `s-czesc-srodkowa-komory`, `s-komora-trzecia-strop`, `s-rog-przedni`, `s-cialo-migdalowate`, `s-hipokamp-przekroj`, `s-rog-dolny`, `s-rog-tylny`, `s-budowa-polkuli`, `s-przekroj-czolowy-ciala-suteczkowate`, `s-przekroj-czolowy-miedzymozgowia`, `s-przekroj-czolowy-skrzyzowanie`, `s-przekroj-czolowy-rogi-przednie`, `s-przedmurze-i-torebki`, `s-srodek-polowalny`, `s-torebka-wewnetrzna-drogi`, `s-torebka-somatotopia`, `s-trzy-rodzaje-wlokien`, `s-unaczynienie-jader-i-torebki` | – |
-| `p-miedzymozgowie-podzial` | Przekrój | miedzymozgowie + drogi-opony + rdzen + mozdzek + oko | 32 | 1: 15, 2: 11, 3: 6 | 78 | `s-miedzymozgowie-podzial`, `s-niskowzgorze`, `s-podwzgorze-podzial`, `s-przysadka-budowa`, `s-komora-trzecia-sciany`, `s-szyszynka`, `s-wzgorze-blaszki`, `s-wzgorze-srodek`, `s-wzgorze-trzy-przekroje`, `s-przekroj-czolowy-guz`, `s-worek-oponowy`, `s-sploty-naczyniowkowe`, `s-tetnice-rdzenia-przekroj`, `s-galezie-srodkowe-i-korowe`, `s-przestrzenie-okolonaczyniowe`, `s-naklucia`, `s-opony-mozgowia-przekroj`, `s-zbiorniki`, `s-ziarnistosci`, `s-odplyw-plynu`, `s-rdzen-na-czterech-poziomach`, `s-drogi-na-poziomach`, `s-kanal-srodkowy`, `s-rog-boczny-rdzenia`, `s-wlokna-zstepujace-sznura-tylnego`, `s-mozdzek-polozenie`, `s-komora-czwarta-sciany`, `s-robak-przekroj`, `s-jadra-mozdzku`, `s-jadro-zebate`, `s-drogi-wlasne-mozdzku`, `s-oczodol-przekroj-czolowy` | – |
+| `p-przekroj-nerwu` | Przekrój | obwodowy + pien + kresomozgowie + miedzymozgowie | 18 | 1: 7, 2: 8, 3: 3 | 51 | `s-nerwy-miedzyzebrowe`, `s-czesc-srodscienna`, `s-strefy-tetnic-pnia`, `s-wodociag`, `s-odnoga-mozgu`, `s-przekroj-posrodkowy`, `s-miedzymozgowie-przekroj-posrodkowy`, `s-zakret-i-bruzda`, `s-czesc-srodkowa-komory`, `s-komora-trzecia-strop`, `s-rog-przedni`, `s-cialo-migdalowate`, `s-rog-dolny`, `s-rog-tylny`, `s-przekroj-czolowy-miedzymozgowia`, `s-torebka-wewnetrzna-drogi`, `s-trzy-rodzaje-wlokien`, `s-unaczynienie-jader-i-torebki` | – |
+| `p-miedzymozgowie-podzial` | Przekrój | miedzymozgowie + drogi-opony + rdzen + mozdzek | 22 | 1: 10, 2: 8, 3: 4 | 52 | `s-miedzymozgowie-podzial`, `s-niskowzgorze`, `s-podwzgorze-podzial`, `s-przysadka-budowa`, `s-komora-trzecia-sciany`, `s-szyszynka`, `s-wzgorze-blaszki`, `s-wzgorze-srodek`, `s-przekroj-czolowy-guz`, `s-worek-oponowy`, `s-sploty-naczyniowkowe`, `s-galezie-srodkowe-i-korowe`, `s-przestrzenie-okolonaczyniowe`, `s-naklucia`, `s-zbiorniki`, `s-odplyw-plynu`, `s-kanal-srodkowy`, `s-mozdzek-polozenie`, `s-komora-czwarta-sciany`, `s-robak-przekroj`, `s-jadro-zebate`, `s-drogi-wlasne-mozdzku` | – |
 | `p-jezyk` | Mapa skóry | obwodowy + skora | 7 | 2: 2, 3: 5 | 18 | `s-opona-twarda`, `s-przepona-oplucna-otrzewna`, `s-nos`, `s-zeby-dziasla-podniebienie`, `s-skora-bruzdy-szwy-kaletki`, `s-linie-napiecia`, `s-gruczoly-skory-miejsca` | – |
-| `p-ucho` | Przekrój narządu | obwodowy + kresomozgowie + miedzymozgowie + oko + ucho | 30 | 1: 14, 2: 14, 3: 2 | 79 | `s-ucho`, `s-oko-i-powieki`, `s-prazki-kory`, `s-warstwy-kory`, `s-opuszka-wechowa`, `s-kolankowate-warstwy`, `s-tarcza-nerwu`, `s-otwieranie-oka`, `s-oczodol-powiezie`, `s-galka-osie`, `s-rogowka`, `s-sciana-galki`, `s-spojowka`, `s-kat-teczowkowo-rogowkowy`, `s-akomodacja`, `s-przedni-odcinek`, `s-cialo-rzeskowe`, `s-teczowka`, `s-siatkowka-czesci`, `s-czopki-i-preciki`, `s-plamka-w-przekroju`, `s-cialo-szkliste`, `s-soczewka`, `s-brzeg-powieki`, `s-powieka-przekroj`, `s-woreczek-lzowy`, `s-gruczol-lzowy-polozenie`, `s-ucho-przekroj`, `s-malzowina-uszna`, `s-blednik-bloniasty` | `s-kat-teczowkowo-rogowkowy` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-akomodacja` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka); `s-przedni-odcinek` uzgodnić z `s-ciecz-wodnista` (ten sam rysunek, inna paczka) |
-| `p-trabka-sluchowa` | Przekrój narządu | ucho + smak-wech + skora | 32 | 1: 12, 2: 15, 3: 5 | 75 | `s-trabka-sluchowa`, `s-trabka-sluchowa-miesnie`, `s-plamki-i-grzebienie`, `s-slimak-przekroj`, `s-chrzastka-malzowiny`, `s-miesnie-malzowiny`, `s-blona-bebenkowa-warstwy`, `s-trabka-dziecko-i-dorosly`, `s-blona-bebenkowa-naczynia-i-nerwy`, `s-blednik-na-powierzchni-piramidy`, `s-faldy-i-zachylki-jamy-bebenkowej`, `s-dno-przewodu-sluchowego-wewnetrznego`, `s-slimak-rozwiniety`, `s-narzad-spiralny`, `s-wrzeciono-miesniowe`, `s-okolica-wechowa`, `s-zatoka-i-klebek-szyjny`, `s-receptory-skory`, `s-cialka-czuciowe-z-bliska`, `s-czucie-glebokie`, `s-brodawki-jezyka`, `s-kubek-smakowy`, `s-skora-dwa-typy`, `s-wlos-przekroj`, `s-naskorek-warstwy`, `s-skora-naczynia`, `s-gruczoly-skory`, `s-sutek-przekroj`, `s-wlos-oslonki`, `s-cykl-wlosa`, `s-paznokiec-przekroj`, `s-paznokiec-z-gory` | `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka) |
+| `p-ucho` | Przekrój narządu | obwodowy + kresomozgowie + miedzymozgowie + oko | 15 | 1: 6, 2: 8, 3: 1 | 36 | `s-oko-i-powieki`, `s-warstwy-kory`, `s-opuszka-wechowa`, `s-kolankowate-warstwy`, `s-tarcza-nerwu`, `s-rogowka`, `s-cialo-rzeskowe`, `s-teczowka`, `s-siatkowka-czesci`, `s-czopki-i-preciki`, `s-plamka-w-przekroju`, `s-cialo-szkliste`, `s-soczewka`, `s-woreczek-lzowy`, `s-gruczol-lzowy-polozenie` | – |
+| `p-trabka-sluchowa` | Przekrój narządu | ucho + smak-wech + skora | 27 | 1: 9, 2: 13, 3: 5 | 62 | `s-plamki-i-grzebienie`, `s-slimak-przekroj`, `s-chrzastka-malzowiny`, `s-miesnie-malzowiny`, `s-blona-bebenkowa-warstwy`, `s-trabka-dziecko-i-dorosly`, `s-blona-bebenkowa-naczynia-i-nerwy`, `s-blednik-na-powierzchni-piramidy`, `s-faldy-i-zachylki-jamy-bebenkowej`, `s-dno-przewodu-sluchowego-wewnetrznego`, `s-slimak-rozwiniety`, `s-wrzeciono-miesniowe`, `s-okolica-wechowa`, `s-zatoka-i-klebek-szyjny`, `s-receptory-skory`, `s-cialka-czuciowe-z-bliska`, `s-czucie-glebokie`, `s-kubek-smakowy`, `s-skora-dwa-typy`, `s-wlos-przekroj`, `s-naskorek-warstwy`, `s-skora-naczynia`, `s-sutek-przekroj`, `s-wlos-oslonki`, `s-cykl-wlosa`, `s-paznokiec-przekroj`, `s-paznokiec-z-gory` | `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka) |
 
 ## Kolejka
 
@@ -740,8 +740,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 22 | `o-podstawa-mozgowia` | kresomozgowie | Okolica 3D | 3d | 3 | średnia | 50 | zrobiona | – | `o-podstawa-czaszki`, `o-pien-mozgu` | `o-podstawa-czaszki` | Podstawa mózgu – zakręty od spodu i węchomózgowie |
 | 23 | `o-osrodki-korowe` | kresomozgowie | Okolica 3D | 3d | 4 | średnia | 64 | zrobiona | – | – | – | Ośrodki kory – mapa na półkulach |
 | 24 | `o-jadra-podstawne` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 65 | zrobiona | – | – | `o-miedzymozgowie` | Jądra podstawne i torebka wewnętrzna w przezroczystej półkuli |
-| 25 | `o-komora-boczna` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 56 | do zrobienia | – | – | – | Komora boczna i splot naczyniówkowy |
-| 26 | `o-uklad-limbiczny` | kresomozgowie | Okolica 3D | 3d | 4 | średnia | 56 | do zrobienia | – | – | – | Układ limbiczny – hipokamp, sklepienie i płat limbiczny |
+| 25 | `o-komora-boczna` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 56 | zrobiona | – | – | – | Komora boczna i splot naczyniówkowy |
+| 26 | `o-uklad-limbiczny` | kresomozgowie | Okolica 3D | 3d | 3 | średnia | 56 | zrobiona | – | – | – | Układ limbiczny – hipokamp, sklepienie i płat limbiczny |
 | 27 | `o-miedzymozgowie` | miedzymozgowie | Okolica 3D | 3d | 2 | mała | 45 | zrobiona | – | – | `o-pien-mozgu`, `o-jadra-podstawne` | Międzymózgowie z zewnątrz – od dołu, od góry i od tyłu |
 | 28 | `o-wzgorze` | miedzymozgowie | Okolica 3D | 3d | 4 | średnia | 58 | zrobiona | – | – | – | Jądra wzgórza i niskowzgórze |
 | 29 | `o-podwzgorze` | miedzymozgowie | Okolica 3D | 3d | 4 | średnia | 56 | zrobiona | – | – | – | Podwzgórze i przysadka – jądra i drogi |
@@ -834,7 +834,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 116 | `s-miesnie-galki` | oko | Widok okolicy | widok w `o-miesnie-oka` | – | średnia | 21 | zrobiony na ekranie oka | – | – | – | Mięśnie oka – skąd dokąd |
 | 117 | `s-tarczka` | oko | Widok okolicy | widok w `o-powieki-i-lzy` | – | średnia | 22 | do zrobienia | – | – | – | Tarczka – szkielet powieki |
 | 118 | `s-kat-przysrodkowy-oka` | oko | Widok okolicy | widok w `o-powieki-i-lzy` | – | mała | 16 | do zrobienia | – | – | – | Kąt przyśrodkowy oka – fałd, mięsko, jeziorko i dwa punkty |
-| 119 | `s-nerw-rdzeniowy` | obwodowy | Przekrój | Przekrój | 3 | średnia | 19 | do zrobienia | `p-przekroj-nerwu` | – | – | Nerw rdzeniowy – dwa korzenie, pień, cztery gałęzie |
+| 119 | `s-nerw-rdzeniowy` | obwodowy | Przekrój | Przekrój | 3 | średnia | 19 | zrobiony | – | – | – | Nerw rdzeniowy – dwa korzenie, pień, cztery gałęzie |
 | 120 | `s-splot-szyjny` | obwodowy | Splot | Splot | 2 | średnia | 30 | zrobiony | – | – | – | Splot szyjny – pętle, nerwy skóry i nerwy mięśni |
 | 121 | `s-splot-ramienny` | obwodowy | Splot | Splot | 3 | duża | 38 | gotowa jako wzór | – | – | – | Splot ramienny – korzenie, pnie, pęczki, nerwy |
 | 122 | `s-nerwy-krotkie-ramienne` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 21 | zrobiony | – | – | – | Nerwy krótkie splotu ramiennego – który do którego mięśnia |
@@ -849,7 +849,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 131 | `s-nerw-kulszowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 19 | zrobiony | – | – | – | Nerw kulszowy – dwa nerwy w jednym |
 | 132 | `s-nerw-piszczelowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 28 | zrobiony | – | – | – | Nerw piszczelowy |
 | 133 | `s-nerw-strzalkowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 22 | zrobiony | – | – | – | Nerw strzałkowy wspólny i nerw łydkowy |
-| 134 | `s-zatoka-jamista` | obwodowy | Przekrój | Przekrój | 2 | mała | 23 | do zrobienia | `p-przekroj-nerwu` | – | – | Zatoka jamista – nerwy w ścianie i w środku |
+| 134 | `s-zatoka-jamista` | obwodowy | Przekrój | Przekrój | 2 | mała | 23 | zrobiony | – | – | – | Zatoka jamista – nerwy w ścianie i w środku |
 | 135 | `s-nerw-wzrokowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 1 | mała | 16 | zrobiony | – | – | – | Nerw wzrokowy (II) – od gałki do pasma |
 | 136 | `s-nerwy-galki-ocznej` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 32 | zrobiony | – | – | – | Nerwy ruchowe oka (III, IV, VI) – który mięsień czyj |
 | 137 | `s-nerw-trojdzielny` | obwodowy | Drzewko nerwu | Drzewko nerwu | 3 | duża | 46 | zrobiony | – | – | – | Nerw trójdzielny (V) – trzy gałęzie na jednym rysunku |
@@ -890,8 +890,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 172 | `s-peczek-podluzny-przysrodkowy` | pien | Droga | Droga | 1 | średnia | 18 | zrobiony | – | – | – | Pęczek podłużny przyśrodkowy – od przedsionka do mięśni oka |
 | 173 | `s-jadra-przedsionkowe-polaczenia` | pien | Schemat połączeń | Schemat połączeń | 3 | średnia | 24 | zrobiony | – | – | – | Jądra przedsionkowe – cztery jądra, pięć kierunków |
 | 174 | `s-istota-czarna` | pien | Schemat połączeń | Schemat połączeń | 2 | średnia | 17 | zrobiony | – | – | – | Istota czarna – dwie warstwy i wymiana z prążkowiem |
-| 175 | `s-srodmozgowie-warstwy` | pien | Przekrój | Przekrój | 1 | mała | 16 | do zrobienia | `p-przekroj-nerwu` | – | – | Śródmózgowie – z czego się składa |
-| 176 | `s-hipokamp-przekroj` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 27 | do zrobienia | `p-przekroj-nerwu` | – | – | Hipokamp w przekroju – kora zwinięta w literę S |
+| 175 | `s-srodmozgowie-warstwy` | pien | Przekrój | Przekrój | 1 | mała | 16 | zrobiony | – | – | – | Śródmózgowie – z czego się składa |
+| 176 | `s-hipokamp-przekroj` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 27 | zrobiony | – | – | – | Hipokamp w przekroju – kora zwinięta w literę S |
 | 177 | `s-sklepienie` | kresomozgowie | Droga | Droga | 2 | średnia | 21 | zrobiony | – | – | – | Sklepienie – z hipokampa do ciała suteczkowatego |
 | 178 | `s-rog-przedni` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 16 | do zrobienia | `p-przekroj-nerwu` | – | – | Róg przedni – trzy ściany |
 | 179 | `s-czesc-srodkowa-komory` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 23 | do zrobienia | `p-przekroj-nerwu` | `s-komora-trzecia-strop` | – | Część środkowa komory – pięć tworów na dnie |
@@ -899,14 +899,14 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 181 | `s-rog-tylny` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 19 | do zrobienia | `p-przekroj-nerwu` | – | – | Róg tylny – ostroga ptasia i obicie |
 | 182 | `s-jadra-podstawne-podzial` | kresomozgowie | Schemat połączeń | Schemat połączeń | 2 | mała | 19 | zrobiony | – | – | – | Jądra podstawne – kto z kim |
 | 183 | `s-przekroj-poziomy` | kresomozgowie | Przekrój | Przekrój | 4 | duża | 36 | zrobiony | – | – | – | Przekrój poziomy przez jądra podstawne |
-| 184 | `s-przekroj-czolowy-ciala-suteczkowate` | kresomozgowie | Przekrój | Przekrój | 4 | duża | 49 | do zrobienia | `p-przekroj-nerwu` | `s-przekroj-czolowy-miedzymozgowia` | `s-przekroj-czolowy-miedzymozgowia` | Przekrój czołowy przez ciała suteczkowate |
-| 185 | `s-przedmurze-i-torebki` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 14 | do zrobienia | `p-przekroj-nerwu` | – | – | Od skorupy do wyspy – przedmurze między dwiema torebkami |
+| 184 | `s-przekroj-czolowy-ciala-suteczkowate` | kresomozgowie | Przekrój | Przekrój | 4 | duża | 49 | zrobiony | – | `s-przekroj-czolowy-miedzymozgowia` | `s-przekroj-czolowy-miedzymozgowia` | Przekrój czołowy przez ciała suteczkowate |
+| 185 | `s-przedmurze-i-torebki` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 14 | zrobiony | – | – | – | Od skorupy do wyspy – przedmurze między dwiema torebkami |
 | 186 | `s-polaczenia-prazkowia` | kresomozgowie | Schemat połączeń | Schemat połączeń | 3 | średnia | 28 | zrobiony | – | – | – | Połączenia prążkowia – obwód przez gałkę bladą i wzgórze |
 | 187 | `s-uklad-pozapiramidowy` | kresomozgowie | Schemat połączeń | Schemat połączeń | 4 | średnia | 39 | zrobiony | – | – | – | Układ pozapiramidowy – ośrodki od kory po rdzeń kręgowy |
-| 188 | `s-budowa-polkuli` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 18 | do zrobienia | `p-przekroj-nerwu` | – | – | Z czego zbudowana jest półkula – kora, istota biała, jądra, komora |
+| 188 | `s-budowa-polkuli` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 18 | zrobiony | – | – | – | Z czego zbudowana jest półkula – kora, istota biała, jądra, komora |
 | 189 | `s-trzy-rodzaje-wlokien` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 23 | do zrobienia | `p-przekroj-nerwu` | – | – | Trzy rodzaje włókien – rzutowe, spoidłowe, kojarzeniowe |
 | 190 | `s-torebka-wewnetrzna-drogi` | kresomozgowie | Przekrój | Przekrój | 4 | średnia | 32 | do zrobienia | `p-przekroj-nerwu` | `s-torebka-somatotopia` | – | Torebka wewnętrzna – co którędy biegnie |
-| 191 | `s-torebka-somatotopia` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 16 | do zrobienia | `p-przekroj-nerwu` | `s-torebka-wewnetrzna-drogi` | – | Torebka wewnętrzna – kolejność części ciała |
+| 191 | `s-torebka-somatotopia` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 16 | zrobiony | – | `s-torebka-wewnetrzna-drogi` | – | Torebka wewnętrzna – kolejność części ciała |
 | 192 | `s-miedzymozgowie-podzial` | miedzymozgowie | Przekrój | Przekrój | 2 | mała | 23 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Międzymózgowie – z czego się składa |
 | 193 | `s-ciala-kolankowate` | miedzymozgowie | Schemat połączeń | Schemat połączeń | 3 | średnia | 24 | zrobiony | – | – | – | Ciała kolankowate – boczne dla wzroku, przyśrodkowe dla słuchu |
 | 194 | `s-wzgorze-blaszki` | miedzymozgowie | Przekrój | Przekrój | 2 | średnia | 17 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Blaszka rdzenna dzieli wzgórze – siedem grup jąder |
@@ -940,7 +940,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 222 | `s-galezie-srodkowe-i-korowe` | drogi-opony | Przekrój | Przekrój | 2 | mała | 18 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Dwa rodzaje gałęzi – w głąb do jąder i na powierzchnię do kory |
 | 223 | `s-zyly-glebokie` | drogi-opony | Drzewko naczyń | Drzewko naczyń | 3 | średnia | 20 | zrobiony | – | – | – | Żyła wielka mózgu – z czego powstaje i dokąd uchodzi |
 | 224 | `s-zatoki-uklad` | drogi-opony | Drzewko naczyń | Drzewko naczyń | 3 | średnia | 22 | zrobiony | – | – | – | Zatoki opony twardej – grupa górna i dolna |
-| 225 | `s-opony-mozgowia-przekroj` | drogi-opony | Przekrój | Przekrój | 3 | średnia | 23 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Od skóry do kory – opony na szczycie głowy |
+| 225 | `s-opony-mozgowia-przekroj` | drogi-opony | Przekrój | Przekrój | 3 | średnia | 23 | zrobiony | – | – | – | Od skóry do kory – opony na szczycie głowy |
 | 226 | `s-opony-rdzenia-przekroj` | drogi-opony | Przekrój | Przekrój | 3 | średnia | 21 | zrobiony | – | – | – | Rdzeń w kanale kręgowym – opony i trzy przestrzenie |
 | 227 | `s-krazenie-plynu` | drogi-opony | Obieg | Obieg | 4 | duża | 22 | zrobiony | – | – | – | Płyn mózgowo-rdzeniowy – od splotów do ziarnistości |
 | 228 | `s-odplyw-plynu` | drogi-opony | Przekrój | Przekrój | 2 | mała | 8 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Trzy drogi odpływu płynu |
@@ -948,8 +948,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 230 | `s-przekroj-rdzenia` | rdzen | Przekrój | Przekrój | 3 | średnia | 35 | zrobiony | – | – | – | Przekrój rdzenia – rogi w środku, sznury dookoła |
 | 231 | `s-jadra-rdzenia` | rdzen | Przekrój | Przekrój | 3 | średnia | 28 | zrobiony | – | – | – | Jądra rdzenia – z przodu ruch, z tyłu czucie, pośrodku narządy |
 | 232 | `s-blaszki-istoty-szarej` | rdzen | Przekrój | Przekrój | 2 | mała | 24 | zrobiony | – | – | – | Dziesięć blaszek – ta sama istota szara, inny podział |
-| 233 | `s-rog-boczny-rdzenia` | rdzen | Przekrój | Przekrój | 2 | mała | 20 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Róg boczny – skąd wychodzi układ współczulny |
-| 234 | `s-rdzen-na-czterech-poziomach` | rdzen | Przekrój | Przekrój | 3 | średnia | 19 | do zrobienia | `p-miedzymozgowie-podzial` | `s-drogi-na-poziomach` | `s-drogi-na-poziomach` | Szyja, klatka, lędźwie, krzyż – po czym poznać poziom przekroju |
+| 233 | `s-rog-boczny-rdzenia` | rdzen | Przekrój | Przekrój | 2 | mała | 20 | zrobiony | – | – | – | Róg boczny – skąd wychodzi układ współczulny |
+| 234 | `s-rdzen-na-czterech-poziomach` | rdzen | Przekrój | Przekrój | 3 | średnia | 19 | zrobiony | – | `s-drogi-na-poziomach` | `s-drogi-na-poziomach` | Szyja, klatka, lędźwie, krzyż – po czym poznać poziom przekroju |
 | 235 | `s-wejscie-korzenia-grzbietowego` | rdzen | Schemat połączeń | Schemat połączeń | 2 | mała | 22 | zrobiony | – | – | – | Dwie wiązki korzenia grzbietowego – tu rozchodzą się rodzaje czucia |
 | 236 | `s-drogi-wlasne` | rdzen | Przekrój | Przekrój | 2 | mała | 17 | zrobiony | – | – | – | Drogi własne rdzenia – pas tuż przy istocie szarej |
 | 237 | `s-luk-odruchowy` | rdzen | Droga | Droga | 2 | średnia | 19 | zrobiony | – | – | – | Łuk odruchowy – prosty z dwóch neuronów, złożony z wielu |
@@ -957,35 +957,35 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 239 | `s-typy-neuronow` | rdzen | Schemat połączeń | Schemat połączeń | 3 | średnia | 20 | zrobiony | – | – | – | Typy neuronów – cztery sposoby podziału |
 | 240 | `s-mozdzek-trzy-czesci` | mozdzek | Schemat połączeń | Schemat połączeń | 4 | średnia | 31 | zrobiony | – | – | – | Móżdżek dawny, stary i nowy – z czym połączony i za co odpowiada |
 | 241 | `s-robak-przekroj` | mozdzek | Przekrój | Przekrój | 4 | średnia | 33 | do zrobienia | `p-miedzymozgowie-podzial` | `s-komora-czwarta-sciany` | `s-komora-czwarta-sciany` | Drzewo życia – robak przecięty pośrodku |
-| 242 | `s-jadra-mozdzku` | mozdzek | Przekrój | Przekrój | 2 | średnia | 17 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Jądra móżdżku – cztery, od boku ku środkowi |
+| 242 | `s-jadra-mozdzku` | mozdzek | Przekrój | Przekrój | 2 | średnia | 17 | zrobiony | – | – | – | Jądra móżdżku – cztery, od boku ku środkowi |
 | 243 | `s-konary-mozdzku` | mozdzek | Schemat połączeń | Schemat połączeń | 4 | średnia | 31 | zrobiony | – | – | – | Trzy konary móżdżku – co którym wchodzi i wychodzi |
 | 244 | `s-komora-czwarta-sciany` | mozdzek | Przekrój | Przekrój | 2 | średnia | 23 | do zrobienia | `p-miedzymozgowie-podzial` | `s-robak-przekroj` | `s-robak-przekroj` | Komora czwarta – namiot nad dołem równoległobocznym |
 | 245 | `s-galka-przekroj` | oko | Przekrój narządu | Przekrój narządu | 4 | średnia | 31 | zrobiony | – | – | – | Gałka oczna w przekroju – trzy błony i to, co w środku |
-| 246 | `s-sciana-galki` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 21 | do zrobienia | `p-ucho` | – | – | Ściana gałki – warstwa po warstwie, od twardówki do siatkówki |
+| 246 | `s-sciana-galki` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 21 | zrobiony | – | – | – | Ściana gałki – warstwa po warstwie, od twardówki do siatkówki |
 | 247 | `s-rogowka` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 18 | do zrobienia | `p-ucho` | – | – | Rogówka – pięć warstw i jej brzeg |
-| 248 | `s-przedni-odcinek` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 22 | do zrobienia | `p-ucho` | `s-ciecz-wodnista`, `s-akomodacja`, `s-kat-teczowkowo-rogowkowy` | `s-ciecz-wodnista`, `s-kat-teczowkowo-rogowkowy`, `s-akomodacja` | Komory oka – co je ogranicza |
+| 248 | `s-przedni-odcinek` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 22 | zrobiony | – | `s-ciecz-wodnista`, `s-akomodacja`, `s-kat-teczowkowo-rogowkowy` | `s-ciecz-wodnista`, `s-kat-teczowkowo-rogowkowy`, `s-akomodacja` | Komory oka – co je ogranicza |
 | 249 | `s-ciecz-wodnista` | oko | Obieg | Obieg | 3 | średnia | 24 | zrobiony | – | `s-przedni-odcinek`, `s-akomodacja`, `s-kat-teczowkowo-rogowkowy` | `s-przedni-odcinek` | Ciecz wodnista – skąd się bierze i którędy odpływa |
 | 250 | `s-cialo-rzeskowe` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 24 | do zrobienia | `p-ucho` | – | – | Ciało rzęskowe – obrączka, wieniec i mięsień |
 | 251 | `s-teczowka` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | do zrobienia | `p-ucho` | – | – | Tęczówka – z przodu i w przekroju |
 | 252 | `s-soczewka` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 20 | do zrobienia | `p-ucho` | – | – | Soczewka – powierzchnie i warstwy |
-| 253 | `s-akomodacja` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | do zrobienia | `p-ucho` | `s-przedni-odcinek`, `s-ciecz-wodnista`, `s-kat-teczowkowo-rogowkowy` | `s-przedni-odcinek`, `s-kat-teczowkowo-rogowkowy` | Patrzę daleko, patrzę blisko – jak soczewka zmienia kształt |
+| 253 | `s-akomodacja` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | zrobiony | – | `s-przedni-odcinek`, `s-ciecz-wodnista`, `s-kat-teczowkowo-rogowkowy` | `s-przedni-odcinek`, `s-kat-teczowkowo-rogowkowy` | Patrzę daleko, patrzę blisko – jak soczewka zmienia kształt |
 | 254 | `s-siatkowka-czesci` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 17 | do zrobienia | `p-ucho` | – | – | Siatkówka – część, która widzi, i część ślepa |
 | 255 | `s-siatkowka-warstwy` | oko | Przekrój narządu | Przekrój narządu | 4 | duża | 23 | zrobiony | – | `s-plamka-w-przekroju` | `s-plamka-w-przekroju` | Dziesięć warstw siatkówki i trzy neurony |
 | 256 | `s-ruchy-galki` | oko | Schemat połączeń | Schemat połączeń | 2 | średnia | 16 | zrobiony | – | – | – | Który mięsień w którą stronę kieruje oko |
-| 257 | `s-oczodol-przekroj-czolowy` | oko | Przekrój | Przekrój | 4 | duża | 30 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Oczodół w przekroju – co nad gałką, co obok, co pod nią |
-| 258 | `s-powieka-przekroj` | oko | Przekrój narządu | Przekrój narządu | 4 | średnia | 31 | do zrobienia | `p-ucho` | – | – | Powieka w przekroju – cztery warstwy i brzeg |
-| 259 | `s-spojowka` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 28 | do zrobienia | `p-ucho` | – | – | Spojówka – trzy części i worek między nimi |
+| 257 | `s-oczodol-przekroj-czolowy` | oko | Przekrój | Przekrój | 4 | duża | 30 | zrobiony | – | – | – | Oczodół w przekroju – co nad gałką, co obok, co pod nią |
+| 258 | `s-powieka-przekroj` | oko | Przekrój narządu | Przekrój narządu | 4 | średnia | 31 | zrobiony | – | – | – | Powieka w przekroju – cztery warstwy i brzeg |
+| 259 | `s-spojowka` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 28 | zrobiony | – | – | – | Spojówka – trzy części i worek między nimi |
 | 260 | `s-droga-lez` | oko | Obieg | Obieg | 3 | średnia | 25 | zrobiony | – | – | – | Droga łez – z gruczołu do nosa |
 | 261 | `s-naczynia-galki` | oko | Drzewko naczyń | Drzewko naczyń | 3 | średnia | 24 | zrobiony | – | – | – | Naczynia gałki ocznej – dwa osobne układy |
 | 262 | `s-nerwy-w-galce` | oko | Schemat połączeń | Schemat połączeń | 3 | średnia | 21 | zrobiony | – | – | – | Nerwy w gałce ocznej – czucie, zwężanie, rozszerzanie |
-| 263 | `s-ucho-przekroj` | ucho | Przekrój narządu | Przekrój narządu | 4 | duża | 30 | do zrobienia | `p-ucho` | – | – | Ucho w przekroju czołowym – zewnętrzne, środkowe, wewnętrzne |
-| 264 | `s-malzowina-uszna` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 26 | do zrobienia | `p-ucho` | – | – | Małżowina uszna od strony bocznej |
+| 263 | `s-ucho-przekroj` | ucho | Przekrój narządu | Przekrój narządu | 4 | duża | 30 | zrobiony | – | – | – | Ucho w przekroju czołowym – zewnętrzne, środkowe, wewnętrzne |
+| 264 | `s-malzowina-uszna` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 26 | zrobiony | – | – | – | Małżowina uszna od strony bocznej |
 | 265 | `s-blona-bebenkowa-warstwy` | ucho | Przekrój narządu | Przekrój narządu | 2 | średnia | 18 | do zrobienia | `p-trabka-sluchowa` | – | – | Trzy warstwy błony bębenkowej i dwa kierunki włókien |
 | 266 | `s-splot-bebenkowy` | ucho | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 24 | zrobiony | – | – | – | Nerw bębenkowy i splot na wzgórku – czucie jamy bębenkowej |
-| 267 | `s-trabka-sluchowa` | ucho | Przekrój narządu | Przekrój narządu | 3 | średnia | 20 | do zrobienia | `p-trabka-sluchowa` | `s-trabka-sluchowa-miesnie` | – | Trąbka słuchowa – od jamy bębenkowej do gardła |
-| 268 | `s-trabka-sluchowa-miesnie` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | do zrobienia | `p-trabka-sluchowa` | `s-trabka-sluchowa` | – | Kto otwiera trąbkę słuchową |
+| 267 | `s-trabka-sluchowa` | ucho | Przekrój narządu | Przekrój narządu | 3 | średnia | 20 | zrobiony | – | `s-trabka-sluchowa-miesnie` | – | Trąbka słuchowa – od jamy bębenkowej do gardła |
+| 268 | `s-trabka-sluchowa-miesnie` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | zrobiony | – | `s-trabka-sluchowa` | – | Kto otwiera trąbkę słuchową |
 | 269 | `s-dno-przewodu-sluchowego-wewnetrznego` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 24 | do zrobienia | `p-trabka-sluchowa` | – | – | Dno przewodu słuchowego wewnętrznego – cztery pola i otwór pojedynczy |
-| 270 | `s-blednik-bloniasty` | ucho | Przekrój narządu | Przekrój narządu | 4 | średnia | 29 | do zrobienia | `p-ucho` | – | – | Błędnik błoniasty – części i połączenia |
+| 270 | `s-blednik-bloniasty` | ucho | Przekrój narządu | Przekrój narządu | 4 | średnia | 29 | zrobiony | – | – | – | Błędnik błoniasty – części i połączenia |
 | 271 | `s-srodchlonka-i-przychlonka` | ucho | Obieg | Obieg | 3 | średnia | 27 | zrobiony | – | – | – | Śródchłonka i przychłonka – gdzie są, skąd, dokąd |
 | 272 | `s-plamki-i-grzebienie` | ucho | Przekrój narządu | Przekrój narządu | 3 | średnia | 21 | do zrobienia | `p-trabka-sluchowa` | – | – | Plamki i grzebienie – pięć czujników równowagi |
 | 273 | `s-slimak-przekroj` | ucho | Przekrój narządu | Przekrój narządu | 3 | średnia | 26 | do zrobienia | `p-trabka-sluchowa` | – | – | Ślimak przecięty wzdłuż osi |
@@ -993,7 +993,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 275 | `s-receptory-skory` | smak-wech | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | do zrobienia | `p-trabka-sluchowa` | `s-skora-warstwy` | `s-skora-warstwy` | Receptory skóry – co leży w której warstwie |
 | 276 | `s-czucie-glebokie` | smak-wech | Przekrój narządu | Przekrój narządu | 3 | średnia | 21 | do zrobienia | `p-trabka-sluchowa` | – | – | Czucie głębokie – gdzie leżą receptory |
 | 277 | `s-wrzeciono-miesniowe` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | mała | 11 | do zrobienia | `p-trabka-sluchowa` | `s-petla-gamma` | – | Wrzeciono mięśniowe i wrzeciono ścięgna |
-| 278 | `s-brodawki-jezyka` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | średnia | 12 | do zrobienia | `p-trabka-sluchowa` | – | – | Brodawki języka – które mają kubki i gdzie |
+| 278 | `s-brodawki-jezyka` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | średnia | 12 | zrobiony | – | – | – | Brodawki języka – które mają kubki i gdzie |
 | 279 | `s-kubek-smakowy` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | mała | 9 | do zrobienia | `p-trabka-sluchowa` | – | – | Kubek smakowy – od otworka do włókna nerwu |
 | 280 | `s-okolica-wechowa` | smak-wech | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | do zrobienia | `p-trabka-sluchowa` | – | – | Okolica węchowa – od śluzu przez blaszkę sitową do opuszki |
 | 281 | `s-skora-warstwy` | skora | Przekrój narządu | Przekrój narządu | 4 | średnia | 29 | zrobiony | – | `s-receptory-skory` | `s-receptory-skory`, `s-skora-naczynia`, `s-wlos-przekroj`, `s-gruczoly-skory`, `s-skora-dwa-typy` | Skóra w przekroju – naskórek, skóra właściwa, tkanka podskórna |
@@ -1009,8 +1009,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 286 | `o-miednica-i-krocze` | obwodowy | Okolica 3D | 3d | 4 | duża | 55 | zrobiona | – | – | – | Miednica i krocze – nerw sromowy i splot podbrzuszny dolny |
 | 287 | `o-stopa` | obwodowy | Okolica 3D | 3d | 1 | mała | 28 | zrobiona | – | – | – | Stopa |
 | 288 | `o-uklad-autonomiczny` | obwodowy | Okolica 3D | 3d | 2 | średnia | 52 | zrobiona | – | – | – | Układ autonomiczny – pień współczulny i sploty od szyi do miednicy |
-| 289 | `o-wyspa` | kresomozgowie | Okolica 3D | 3d | 2 | średnia | 29 | do zrobienia | – | – | – | Wyspa i wieczka – bruzda boczna otwarta |
-| 290 | `o-wlokna-polkul` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 60 | do zrobienia | – | – | – | Istota biała – ciało modzelowate, spoidła i pęczki włókien |
+| 289 | `o-wyspa` | kresomozgowie | Okolica 3D | 3d | 1 | średnia | 29 | zrobiona | – | – | – | Wyspa i wieczka – bruzda boczna otwarta |
+| 290 | `o-wlokna-polkul` | kresomozgowie | Okolica 3D | 3d | 4 | duża | 60 | zrobiona | – | – | – | Istota biała – ciało modzelowate, spoidła i pęczki włókien |
 | 291 | `o-komora-trzecia` | miedzymozgowie | Okolica 3D | 3d | 2 | mała | 49 | zrobiona | – | – | – | Komora trzecia i nadwzgórze |
 | 292 | `o-zyly-mozgowia` | drogi-opony | Okolica 3D | 3d | 4 | średnia | 42 | do zrobienia | – | – | – | Żyły mózgowia – głębokie, powierzchowne i żyły móżdżku |
 | 293 | `o-opony-i-naczynia-rdzenia` | drogi-opony | Okolica 3D | 3d | 4 | średnia | 42 | do zrobienia | – | – | `o-rdzen-kregowy` | Rdzeń w kanale kręgowym – opony, tętnice i żyły |
@@ -1077,8 +1077,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 354 | `s-nerw-pachowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 1 | mała | 7 | zrobiony | – | – | – | Nerw pachowy |
 | 355 | `s-przekroje-konczyny-gornej` | obwodowy | Przekrój | Przekrój | 2 | mała | 14 | zrobiony | – | – | – | Ramię i przedramię w przekroju – gdzie leży nerw |
 | 356 | `s-nerw-sromowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 1 | średnia | 18 | zrobiony | – | – | – | Nerw sromowy – krocze męskie i żeńskie |
-| 357 | `s-przekroje-konczyny-dolnej` | obwodowy | Przekrój | Przekrój | 2 | średnia | 15 | do zrobienia | `p-przekroj-nerwu` | – | – | Udo i podudzie w przekroju – gdzie leży nerw |
-| 358 | `s-szczelina-oczodolowa` | obwodowy | Przekrój | Przekrój | 3 | średnia | 24 | do zrobienia | `p-przekroj-nerwu` | – | – | Szczyt oczodołu – kto przez pierścień, kto obok |
+| 357 | `s-przekroje-konczyny-dolnej` | obwodowy | Przekrój | Przekrój | 2 | średnia | 15 | zrobiony | – | – | – | Udo i podudzie w przekroju – gdzie leży nerw |
+| 358 | `s-szczelina-oczodolowa` | obwodowy | Przekrój | Przekrój | 3 | średnia | 24 | zrobiony | – | – | – | Szczyt oczodołu – kto przez pierścień, kto obok |
 | 359 | `s-nerw-twarzowy-uszkodzenia` | obwodowy | Droga | Droga | 2 | średnia | 22 | zrobiony | – | – | – | Nerw twarzowy – gdzie uszkodzony, co przestaje działać |
 | 360 | `s-nerw-przedsionkowo-slimakowy` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 29 | zrobiony | – | – | – | Nerw przedsionkowo-ślimakowy (VIII) |
 | 361 | `s-nerwy-krtani` | obwodowy | Drzewko nerwu | Drzewko nerwu | 1 | średnia | 18 | zrobiony | – | – | – | Nerwy krtani – górny, wsteczny prawy i lewy |
@@ -1086,7 +1086,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 363 | `s-nos` | obwodowy | Mapa skóry | Mapa skóry | 4 | średnia | 30 | do zrobienia | `p-jezyk` | – | – | Jama nosowa – ściana boczna i przegroda |
 | 364 | `s-zeby-dziasla-podniebienie` | obwodowy | Mapa skóry | Narząd | 4 | średnia | 31 | do zrobienia | `p-jezyk` | – | – | Zęby, dziąsła i podniebienie |
 | 365 | `s-gardlo-i-podniebienie` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 20 | zrobiony | – | – | – | Gardło i podniebienie miękkie – splot gardłowy |
-| 366 | `s-ucho` | obwodowy | Przekrój narządu | Przekrój narządu | 4 | średnia | 35 | do zrobienia | `p-ucho` | – | – | Unerwienie ucha – czyj jest który kawałek |
+| 366 | `s-ucho` | obwodowy | Przekrój narządu | Przekrój narządu | 4 | średnia | 35 | zrobiony | – | – | – | Unerwienie ucha – czyj jest który kawałek |
 | 367 | `s-sploty-na-aorcie` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 24 | zrobiony | – | – | – | Od splotu trzewnego do miednicy |
 | 368 | `s-czesc-przywspolczulna` | obwodowy | Drzewko nerwu | Drzewko nerwu | 2 | średnia | 25 | zrobiony | – | – | – | Część przywspółczulna – cztery nerwy głowy i kość krzyżowa |
 | 369 | `s-czesc-srodscienna` | obwodowy | Przekrój | Przekrój | 2 | mała | 9 | do zrobienia | `p-przekroj-nerwu` | – | – | Część śródścienna – sploty w ścianie jelita |
@@ -1099,7 +1099,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 376 | `s-jadro-nerwu-bloczkowego` | pien | Droga | Droga | 1 | mała | 13 | zrobiony | – | – | – | Nerw bloczkowy – cały się krzyżuje i wychodzi z tyłu |
 | 377 | `s-skrzyzowania-pnia` | pien | Droga | Droga | 2 | średnia | 24 | zrobiony | – | – | – | Co krzyżuje się w pniu i na jakiej wysokości |
 | 378 | `s-odnoga-mozgu` | pien | Przekrój | Przekrój | 2 | średnia | 16 | do zrobienia | `p-przekroj-nerwu` | – | – | Odnoga mózgu – kolejność dróg |
-| 379 | `s-oliwka` | pien | Przekrój | Przekrój | 3 | średnia | 21 | do zrobienia | `p-przekroj-nerwu` | – | – | Oliwka – pofałdowany woreczek i jego połączenia |
+| 379 | `s-oliwka` | pien | Przekrój | Przekrój | 3 | średnia | 21 | zrobiony | – | – | – | Oliwka – pofałdowany woreczek i jego połączenia |
 | 380 | `s-jadra-mostu` | pien | Droga | Droga | 2 | średnia | 24 | zrobiony | – | – | – | Z kory do móżdżku – przesiadka w moście |
 | 381 | `s-jadro-czerwienne` | pien | Schemat połączeń | Schemat połączeń | 3 | średnia | 22 | zrobiony | – | – | – | Jądro czerwienne – skąd dostaje i dokąd wysyła |
 | 382 | `s-wzgorki` | pien | Schemat połączeń | Schemat połączeń | 3 | średnia | 27 | zrobiony | – | – | – | Wzgórki górne dla wzroku, dolne dla słuchu |
@@ -1113,12 +1113,12 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 390 | `s-polaczenia-hipokampa` | kresomozgowie | Schemat połączeń | Schemat połączeń | 2 | mała | 19 | zrobiony | – | – | – | Połączenia hipokampa – cztery drogi |
 | 391 | `s-cialo-migdalowate` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 21 | do zrobienia | `p-przekroj-nerwu` | – | – | Ciało migdałowate – dwie grupy jąder |
 | 392 | `s-polaczenia-ciala-migdalowatego` | kresomozgowie | Schemat połączeń | Schemat połączeń | 2 | mała | 19 | zrobiony | – | – | – | Połączenia ciała migdałowatego |
-| 393 | `s-przekroj-czolowy-skrzyzowanie` | kresomozgowie | Przekrój | Przekrój | 4 | duża | 34 | do zrobienia | `p-przekroj-nerwu` | – | – | Przekrój czołowy przez skrzyżowanie wzrokowe i spoidło przednie |
-| 394 | `s-przekroj-czolowy-rogi-przednie` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 23 | do zrobienia | `p-przekroj-nerwu` | – | – | Przekrój czołowy przez rogi przednie |
+| 393 | `s-przekroj-czolowy-skrzyzowanie` | kresomozgowie | Przekrój | Przekrój | 4 | duża | 34 | zrobiony | – | – | – | Przekrój czołowy przez skrzyżowanie wzrokowe i spoidło przednie |
+| 394 | `s-przekroj-czolowy-rogi-przednie` | kresomozgowie | Przekrój | Przekrój | 3 | średnia | 23 | zrobiony | – | – | – | Przekrój czołowy przez rogi przednie |
 | 395 | `s-unaczynienie-jader-i-torebki` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 19 | do zrobienia | `p-przekroj-nerwu` | – | – | Kto zaopatruje jądra podstawne i torebkę wewnętrzną |
 | 396 | `s-promienistosci` | kresomozgowie | Droga | Droga | 2 | średnia | 25 | zrobiony | – | – | – | Dwie promienistości, wzrokowa i słuchowa – z ciał kolankowatych na korę |
 | 397 | `s-kolankowate-warstwy` | miedzymozgowie | Przekrój narządu | Przekrój narządu | 2 | mała | 9 | do zrobienia | `p-ucho` | – | – | Sześć warstw ciała kolankowatego bocznego – które oko do której |
-| 398 | `s-wzgorze-trzy-przekroje` | miedzymozgowie | Przekrój | Przekrój | 4 | duża | 24 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Wzgórze w trzech przekrojach czołowych – przód, środek, tył |
+| 398 | `s-wzgorze-trzy-przekroje` | miedzymozgowie | Przekrój | Przekrój | 4 | duża | 24 | zrobiony | – | – | – | Wzgórze w trzech przekrojach czołowych – przód, środek, tył |
 | 399 | `s-wzgorze-czucie` | miedzymozgowie | Droga | Droga | 1 | średnia | 15 | zrobiony | – | – | – | Czucie całego ciała we wzgórzu – twarz przyśrodkowo, noga bocznie |
 | 400 | `s-wzgorze-ruch` | miedzymozgowie | Droga | Droga | 1 | średnia | 18 | zrobiony | – | – | – | Ruch przez wzgórze – z gałki bladej i z móżdżku |
 | 401 | `s-komora-trzecia-polaczenia` | miedzymozgowie | Obieg | Obieg | 2 | mała | 13 | zrobiony | – | – | – | Skąd płyn wpływa do komory trzeciej i dokąd wypływa |
@@ -1139,11 +1139,11 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 416 | `s-droga-czerwienno-rdzeniowa` | drogi-opony | Droga | Droga | 1 | mała | 10 | zrobiony | – | – | – | Droga czerwienno-rdzeniowa |
 | 417 | `s-drogi-siatkowo-rdzeniowe` | drogi-opony | Droga | Droga | 1 | mała | 11 | zrobiony | – | – | – | Drogi siatkowo-rdzeniowe – jedna pobudza, druga hamuje |
 | 418 | `s-droga-przedsionkowo-rdzeniowa` | drogi-opony | Droga | Droga | 1 | mała | 11 | zrobiony | – | – | – | Droga przedsionkowo-rdzeniowa – prostowniki po tej samej stronie |
-| 419 | `s-tetnice-rdzenia-przekroj` | drogi-opony | Przekrój | Przekrój | 2 | mała | 10 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Wnętrze rdzenia – gałęzie środkowe i obwodowe |
+| 419 | `s-tetnice-rdzenia-przekroj` | drogi-opony | Przekrój | Przekrój | 2 | mała | 10 | zrobiony | – | – | – | Wnętrze rdzenia – gałęzie środkowe i obwodowe |
 | 420 | `s-zyly-rdzenia` | drogi-opony | Drzewko naczyń | Drzewko naczyń | 2 | mała | 13 | zrobiony | – | – | – | Żyły rdzenia – z istoty szarej do splotów w kanale |
 | 421 | `s-odplyw-zylny` | drogi-opony | Obieg | Obieg | 2 | średnia | 17 | zrobiony | – | – | – | Od kory do żyły szyjnej – którędy wraca krew |
 | 422 | `s-splyw-zatok` | drogi-opony | Drzewko naczyń | Drzewko naczyń | 2 | mała | 8 | zrobiony | – | – | – | Spływ zatok – co wpada, co wypada |
-| 423 | `s-ziarnistosci` | drogi-opony | Przekrój | Przekrój | 2 | mała | 10 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Ziarnistość pajęczynówki z bliska – cztery warstwy |
+| 423 | `s-ziarnistosci` | drogi-opony | Przekrój | Przekrój | 2 | mała | 10 | zrobiony | – | – | – | Ziarnistość pajęczynówki z bliska – cztery warstwy |
 | 424 | `s-worek-oponowy` | drogi-opony | Przekrój | Przekrój | 2 | średnia | 13 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Dolny koniec – gdzie kończy się rdzeń, gdzie worek |
 | 425 | `s-naklucia` | drogi-opony | Przekrój | Przekrój | 2 | mała | 15 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Dwa nakłucia – lędźwiowe i podpotyliczne, warstwa po warstwie |
 | 426 | `s-przestrzenie-okolonaczyniowe` | drogi-opony | Przekrój | Przekrój | 2 | mała | 7 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Naczynie wchodzi do mózgu – płaszcz z płynu dokoła tętniczki |
@@ -1160,15 +1160,15 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 437 | `s-kora-mozdzku-obwod` | mozdzek | Schemat połączeń | Schemat połączeń | 3 | średnia | 21 | zrobiony | – | `s-kora-mozdzku-warstwy` | – | Jak działa kora móżdżku – dwa wejścia, jedno wyjście |
 | 438 | `s-drogi-domozdzkowe` | mozdzek | Schemat połączeń | Schemat połączeń | 4 | średnia | 44 | zrobiony | – | – | – | Co wchodzi do móżdżku – siedem dróg starych, dwie nowe |
 | 439 | `s-drogi-odmozdzkowe` | mozdzek | Schemat połączeń | Schemat połączeń | 4 | średnia | 29 | zrobiony | – | – | – | Co wychodzi z móżdżku – konarem dolnym i górnym |
-| 440 | `s-galka-osie` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | do zrobienia | `p-ucho` | – | – | Bieguny, równik i osie gałki |
+| 440 | `s-galka-osie` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | zrobiony | – | – | – | Bieguny, równik i osie gałki |
 | 441 | `s-cialo-szkliste` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | do zrobienia | `p-ucho` | – | – | Ciało szkliste – do czego się przyczepia |
-| 442 | `s-kat-teczowkowo-rogowkowy` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 17 | do zrobienia | `p-ucho` | `s-przedni-odcinek`, `s-ciecz-wodnista`, `s-akomodacja` | `s-akomodacja`, `s-przedni-odcinek` | Kąt tęczówkowo-rogówkowy z bliska |
+| 442 | `s-kat-teczowkowo-rogowkowy` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 17 | zrobiony | – | `s-przedni-odcinek`, `s-ciecz-wodnista`, `s-akomodacja` | `s-akomodacja`, `s-przedni-odcinek` | Kąt tęczówkowo-rogówkowy z bliska |
 | 443 | `s-czopki-i-preciki` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 14 | do zrobienia | `p-ucho` | – | – | Czopki i pręciki – czym się różnią i gdzie są |
 | 444 | `s-plamka-w-przekroju` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | do zrobienia | `p-ucho` | `s-siatkowka-warstwy` | `s-siatkowka-warstwy` | Dołek środkowy w przekroju – dlaczego widzi najostrzej |
 | 445 | `s-tarcza-nerwu` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 22 | do zrobienia | `p-ucho` | – | – | Początek nerwu wzrokowego – tarcza, blaszka sitowa, pochewki |
-| 446 | `s-oczodol-powiezie` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 25 | do zrobienia | `p-ucho` | – | – | Osłony oczodołu – okostna, przegroda, pochewka gałki i tłuszcz |
-| 447 | `s-brzeg-powieki` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 22 | do zrobienia | `p-ucho` | – | – | Brzeg powieki z bliska |
-| 448 | `s-otwieranie-oka` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 20 | do zrobienia | `p-ucho` | – | – | Kto podnosi powiekę, a kto ją zamyka |
+| 446 | `s-oczodol-powiezie` | oko | Przekrój narządu | Przekrój narządu | 3 | średnia | 25 | zrobiony | – | – | – | Osłony oczodołu – okostna, przegroda, pochewka gałki i tłuszcz |
+| 447 | `s-brzeg-powieki` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 22 | zrobiony | – | – | – | Brzeg powieki z bliska |
+| 448 | `s-otwieranie-oka` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 20 | zrobiony | – | – | – | Kto podnosi powiekę, a kto ją zamyka |
 | 449 | `s-naczynia-powiek` | oko | Drzewko naczyń | Drzewko naczyń | 2 | mała | 20 | zrobiony | – | – | – | Tętnice powiek i spojówki – dwa łuki i dwie grupy gałązek |
 | 450 | `s-gruczol-lzowy-polozenie` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 17 | do zrobienia | `p-ucho` | – | – | Gruczoł łzowy – gdzie leży i co go dzieli |
 | 451 | `s-woreczek-lzowy` | oko | Przekrój narządu | Przekrój narządu | 2 | mała | 19 | do zrobienia | `p-ucho` | – | – | Kanaliki, woreczek i przewód nosowo-łzowy |
@@ -1178,14 +1178,14 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 455 | `s-blona-bebenkowa-naczynia-i-nerwy` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 17 | do zrobienia | `p-trabka-sluchowa` | – | – | Błona bębenkowa – naczynia i nerwy z dwóch stron |
 | 456 | `s-faldy-i-zachylki-jamy-bebenkowej` | ucho | Przekrój narządu | Przekrój narządu | 3 | średnia | 21 | do zrobienia | `p-trabka-sluchowa` | – | – | Fałdy błony śluzowej i zachyłki błony bębenkowej |
 | 457 | `s-trabka-dziecko-i-dorosly` | ucho | Przekrój narządu | Przekrój narządu | 2 | mała | 11 | do zrobienia | `p-trabka-sluchowa` | – | – | Trąbka słuchowa dziecka i dorosłego |
-| 458 | `s-narzad-spiralny` | ucho | Przekrój narządu | Przekrój narządu | 4 | duża | 29 | do zrobienia | `p-trabka-sluchowa` | – | – | Narząd spiralny – komórki słuchowe i ich podpory |
+| 458 | `s-narzad-spiralny` | ucho | Przekrój narządu | Przekrój narządu | 4 | duża | 29 | zrobiony | – | – | – | Narząd spiralny – komórki słuchowe i ich podpory |
 | 459 | `s-tetnice-ucha` | ucho | Drzewko naczyń | Drzewko naczyń | 4 | średnia | 35 | zrobiony | – | – | – | Skąd krew ma ucho – trzy części, trzy zestawy tętnic |
 | 460 | `s-cialka-czuciowe-z-bliska` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | średnia | 12 | do zrobienia | `p-trabka-sluchowa` | – | – | Ciałka czuciowe z bliska – co jest w torebce |
 | 461 | `s-zatoka-i-klebek-szyjny` | smak-wech | Przekrój narządu | Przekrój narządu | 2 | mała | 11 | do zrobienia | `p-trabka-sluchowa` | – | – | Zatoka i kłębek szyjny – ciśnienie i skład krwi |
 | 462 | `s-naskorek-warstwy` | skora | Przekrój narządu | Przekrój narządu | 2 | mała | 14 | do zrobienia | `p-trabka-sluchowa` | – | – | Naskórek – pięć warstw od dna do powierzchni |
 | 463 | `s-skora-dwa-typy` | skora | Przekrój narządu | Przekrój narządu | 2 | mała | 13 | do zrobienia | `p-trabka-sluchowa` | – | `s-skora-warstwy` | Dwa typy skóry – tułów i dłoń |
 | 464 | `s-skora-naczynia` | skora | Przekrój narządu | Przekrój narządu | 3 | średnia | 23 | do zrobienia | `p-trabka-sluchowa` | – | `s-skora-warstwy` | Naczynia skóry – trzy piętra tętnic, dwa piętra żył |
-| 465 | `s-gruczoly-skory` | skora | Przekrój narządu | Przekrój narządu | 2 | średnia | 13 | do zrobienia | `p-trabka-sluchowa` | – | `s-skora-warstwy` | Trzy rodzaje gruczołów skóry – potowy, wielki kłębkowaty, łojowy |
+| 465 | `s-gruczoly-skory` | skora | Przekrój narządu | Przekrój narządu | 2 | średnia | 13 | zrobiony | – | – | `s-skora-warstwy` | Trzy rodzaje gruczołów skóry – potowy, wielki kłębkowaty, łojowy |
 | 466 | `s-sutek-przekroj` | skora | Przekrój narządu | Przekrój narządu | 2 | średnia | 14 | do zrobienia | `p-trabka-sluchowa` | – | – | Gruczoł sutkowy – od żebra do brodawki |
 | 467 | `s-sutek-naczynia` | skora | Drzewko naczyń | Drzewko naczyń | 2 | średnia | 11 | zrobiony | – | – | – | Sutek – trzy źródła krwi, cztery drogi chłonki |
 | 468 | `s-wlos-przekroj` | skora | Przekrój narządu | Przekrój narządu | 3 | średnia | 19 | do zrobienia | `p-trabka-sluchowa` | – | `s-skora-warstwy` | Włos w skórze – mieszek, gruczoł łojowy, mięsień przywłosowy |
@@ -1215,9 +1215,9 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 487 | `s-strefy-tetnic-pnia` | pien | Przekrój | Przekrój | 4 | średnia | 43 | do zrobienia | `p-przekroj-nerwu` | – | – | Który kawałek przekroju zaopatruje która tętnica |
 | 488 | `s-zespoly-uszkodzen-pnia` | pien | Przekrój | Przekrój | 4 | duża | 31 | zrobiony | – | – | – | Uszkodzenia pnia – nerw po tej samej stronie, kończyny po przeciwnej |
 | 489 | `s-zakret-i-bruzda` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 9 | do zrobienia | `p-przekroj-nerwu` | – | – | Zakręt i bruzda w przekroju – kora ukryta w głębi |
-| 490 | `s-prazki-kory` | kresomozgowie | Przekrój narządu | Przekrój narządu | 2 | mała | 19 | do zrobienia | `p-ucho` | – | – | Prążki i promienie – włókna w korze |
+| 490 | `s-prazki-kory` | kresomozgowie | Przekrój narządu | Przekrój narządu | 2 | mała | 19 | zrobiony | – | – | – | Prążki i promienie – włókna w korze |
 | 491 | `s-opuszka-wechowa` | kresomozgowie | Przekrój narządu | Przekrój narządu | 2 | mała | 16 | do zrobienia | `p-ucho` | – | – | Opuszka węchowa – pięć warstw i kłębuszek |
-| 492 | `s-srodek-polowalny` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 11 | do zrobienia | `p-przekroj-nerwu` | – | – | Środek półowalny – cięcie nad ciałem modzelowatym |
+| 492 | `s-srodek-polowalny` | kresomozgowie | Przekrój | Przekrój | 2 | mała | 11 | zrobiony | – | – | – | Środek półowalny – cięcie nad ciałem modzelowatym |
 | 493 | `s-wzgorze-srodek` | miedzymozgowie | Przekrój | Przekrój | 2 | mała | 17 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Małe jądra: przy komorze, w blaszce i na obrzeżu |
 | 494 | `s-drogi-rdzeniowe-krotsze` | drogi-opony | Droga | Droga | 1 | mała | 15 | zrobiony | – | – | – | Cztery krótsze drogi w górę – do pokrywy, tworu siatkowatego, szyi i oliwki |
 | 495 | `s-droga-pokrywowo-rdzeniowa` | drogi-opony | Droga | Droga | 1 | mała | 9 | zrobiony | – | – | – | Droga pokrywowo-rdzeniowa |
@@ -1225,8 +1225,8 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 497 | `s-drogi-autonomiczne` | drogi-opony | Droga | Droga | 1 | mała | 12 | zrobiony | – | – | – | Rozkazy dla narządów wewnętrznych – z pnia i podwzgórza do rdzenia |
 | 498 | `s-poziom-uszkodzenia` | rdzen | Schemat połączeń | Schemat połączeń | 2 | mała | 14 | zrobiony | – | – | – | Im wyżej, tym więcej – przecięcie rdzenia na czterech wysokościach |
 | 499 | `s-kanal-srodkowy` | rdzen | Przekrój | Przekrój | 2 | mała | 13 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Kanał środkowy – od komory czwartej do nici końcowej |
-| 500 | `s-drogi-na-poziomach` | rdzen | Przekrój | Przekrój | 2 | średnia | 15 | do zrobienia | `p-miedzymozgowie-podzial` | `s-rdzen-na-czterech-poziomach` | `s-rdzen-na-czterech-poziomach` | Te same drogi na czterech poziomach – co ubywa ku dołowi |
-| 501 | `s-wlokna-zstepujace-sznura-tylnego` | rdzen | Przekrój | Przekrój | 2 | mała | 15 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Przecinek, pasek, owal, trójkąt – włókna zstępujące sznura tylnego |
+| 500 | `s-drogi-na-poziomach` | rdzen | Przekrój | Przekrój | 2 | średnia | 15 | zrobiony | – | `s-rdzen-na-czterech-poziomach` | `s-rdzen-na-czterech-poziomach` | Te same drogi na czterech poziomach – co ubywa ku dołowi |
+| 501 | `s-wlokna-zstepujace-sznura-tylnego` | rdzen | Przekrój | Przekrój | 2 | mała | 15 | zrobiony | – | – | – | Przecinek, pasek, owal, trójkąt – włókna zstępujące sznura tylnego |
 | 502 | `s-petla-gamma` | rdzen | Droga | Droga | 1 | mała | 17 | zrobiony | – | `s-wrzeciono-miesniowe` | – | Mięsień i dwie komórki ruchowe – alfa kurczy, gamma napina czujnik |
 | 503 | `s-jadro-zebate` | mozdzek | Przekrój | Przekrój | 2 | mała | 12 | do zrobienia | `p-miedzymozgowie-podzial` | – | – | Jądro zębate z bliska – woreczek z wnęką |
 | 504 | `s-konar-srodkowy-peczki` | mozdzek | Schemat połączeń | Schemat połączeń | 2 | mała | 12 | zrobiony | – | – | – | Trzy pęczki konaru środkowego |
