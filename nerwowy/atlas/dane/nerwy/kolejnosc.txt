@@ -36,3 +36,7 @@ polkule_z_zewnatrz
 polkula_przysrodkowa
 podstawa_mozgowia
 osrodki_korowe
+komora_boczna
+uklad_limbiczny
+wyspa
+wlokna_polkul

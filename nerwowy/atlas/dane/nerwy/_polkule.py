@@ -15,7 +15,8 @@ NIESTALE = ('bruzda-czolowa-przyposrodkowa', 'bruzda-czolowa-srodkowa', 'bruzda-
 BRUZDY = [q for q in B if q.startswith(('bruzd', 'galaz-', 'czesc-podcz', 'czesc-brz', 'czesc-prz')) and q not in NIESTALE]
 bez = lambda *L: dict.fromkeys(L, 'brak'); tak = lambda *L: dict.fromkeys(L, 'pelny')
 # wszystko, co w środku mózgu ma swoje okolice i co tutaj zasłaniałoby albo przeciekało przez wspólne nazwy
-WNETRZE = {**SCB, **bez(*NERWY, 'rdzen-kregowy', 'rdzen-kregowy-poczatek', 'k-przekroj-rama', 'wzgorze-wlasna', 'wzgorze-z-zewnatrz', 'poduszka-z-zewnatrz', 'poduszka-wzgorza', 'polowa-*', 'pole-najdalsze-w-bryle', 'komora-trzecia', 'komora-trzecia-odlew', 'przegroda-blaszka', 'cialo-modzelowate', 'sklepienie', 'spoidlo-przednie', 'spoidlo-tylne', 'hipokamp', 'szyszynka')}
+CIETE = [q for p in sorted((Path(__file__).parent/'bryly').glob('glab_*.npz')) for q in wczytaj_bryly(p.stem)]                       # czyste cięcia półkuli (_glab.py) mają nazwę „kresomózgowie”, której nie ma w scenach innych okolic
+WNETRZE = {**SCB, **bez(*CIETE, 'bruzda-okolna-w-oknie', 'wyspa-plat', 'pien-czapka-przekroj-przedni', 'pien-czapka-przekroj-tylny', *NERWY, 'rdzen-kregowy', 'rdzen-kregowy-poczatek', 'k-przekroj-rama', 'wzgorze-wlasna', 'wzgorze-z-zewnatrz', 'poduszka-z-zewnatrz', 'poduszka-wzgorza', 'polowa-*', 'pole-najdalsze-w-bryle', 'komora-trzecia', 'komora-trzecia-odlew', 'przegroda-blaszka', 'cialo-modzelowate', 'sklepienie', 'spoidlo-przednie', 'spoidlo-tylne', 'hipokamp', 'szyszynka')}
 TLO = {**WNETRZE, 'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny', 'komory': 'brak', 'istota-biala': 'brak', **bez(*KIKUTY, *NIESTALE, *BRZEGI), 'pasmo-wzrokowe': 'pelny', 'skrzyzowanie-wzrokowe-wlasna': 'pelny', 'ciala-suteczkowate': 'pelny'}
 def lata(O, pl, id, strona='L+P', n=None, **kw):
     """kawałek powierzchni kory pod nazwą pl; n – barwa wprost ('#…')"""

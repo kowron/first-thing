@@ -75,3 +75,10 @@ def tkanka(O, id, k, strona='L+P', lus=False):
     for q, pl, f in (('rdzen', 'pień mózgu', -g1), ('most', 'pień mózgu', np.minimum(g1, -g2)), ('srod', 'pień mózgu', g2)):
         if (f > 0).sum() < 9: continue
         a = W.przytnij(v, t, f, n, 0.); O.dolacz(pl, f'{id}-{q}', *a[:2], n=a[2], mat='mozg', strona=strona, czesc=True, zr='bp3d'); O.B[f'{id}-{q}']['n'] = 'most'
+def czapka(O, id, pl='odnogi mózgu'):
+    """zamknięcie pnia na płaszczyźnie widoku-przekroju mózgowia: pień w atlasie jest pusty w środku, więc bez tego w miejscu cięcia widać dziurę. Leży tuż za zdjęciem przekroju i pokazuje się tylko tam, gdzie zdjęcia nie ma"""
+    import shapely as sh
+    w = next(q for q in O.widok['widoki'] if q['id'] == id); nn = np.array(w['ciecie']['n'], float); nn /= np.linalg.norm(nn); d = w['ciecie']['d']; u = np.cross([0, 0, 1.], nn); u = u/np.linalg.norm(u) if np.linalg.norm(u) > .1 else np.array([1., 0, 0]); v = np.cross(nn, u); p = np.array([X0, -76, 1510.]); p = p-nn*(nn@p+d); g = np.arange(-60, 60, .25); U, V = np.meshgrid(g, g, indexing='ij'); P = p+U.reshape(-1, 1)*u+V.reshape(-1, 1)*v; F = _pr(_pola(), P).reshape(U.shape); ok = (P[:, 2] > OZ[0]+.5) & (P[:, 2] < OZ[-1]-.5) & (P[:, 1] > OY[0]) & (P[:, 1] < OY[-1]); F = np.where(ok.reshape(U.shape), F, -1); vv, tt, o = [], [], 0
+    for q in M._wielokaty(nd.gaussian_filter(F, .8), .25): A = np.array([np.asarray(x.exterior.coords)[:3] for x in sh.constrained_delaunay_triangles(q.simplify(.4)).geoms]); x, ix = np.unique(A.reshape(-1, 2).round(4), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x)
+    if not vv: return
+    c = np.concatenate(vv); t = np.concatenate(tt); X = p+((c[:, :1]-1)*.25+g[0])*u+((c[:, 1:2]-1)*.25+g[0])*v-nn*.45; zn = np.einsum('ij,j->i', np.cross(X[t[:, 1]]-X[t[:, 0]], X[t[:, 2]]-X[t[:, 0]]), nn) < 0; t[zn] = t[zn][:, ::-1]; b = f'pien-czapka-{id}'; O.dolacz(pl, b, X, t, n=np.tile(nn, (len(X), 1)), mat='mozg', strona='S', czesc=True, zr='bp3d'); O.B[b]['n'] = '#E3CDBA'; O.widok.setdefault('tlo', {})[b] = 'brak'; w['tlo'][b] = 'pelny'; w['pod'] = [*w['pod'], *([slug(pl)] if slug(pl) not in w['pod'] else [])]

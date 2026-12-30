@@ -105,7 +105,8 @@ PZ = np.where(R.any(1), OY[R.shape[1]-1-np.argmax(R[:, ::-1], 1)], -99); PZ = PZ
 w_ = np.maximum(rura([(X0, -67.6, 1531.2), (X0, -68.9, 1529.4), (X0, -70.2, 1527.4)], (.55, .3)), -1); B['wedzidelko'] = prosto(*siatka(w_, False), 260)
 # ——— lewe połowy przecięte pośrodku, z wodociągiem i komorą czwartą (dla okolicy komory trzeciej i przekrojów pośrodkowych) ———
 wd = sdf(MAS['wod'] | MAS['ck'], .25)+.15; wd = np.maximum(wd, rura([(X0, -78.0, 1546.5), (X0, -76.6, 1542), (X0, -74.4, 1536), (X0, -73.6, 1530), (X0, -74.4, 1526)], (.75, .8))); ci = utnij(c, wd, .3); mx = np.maximum(sr, od)
-for k, q in (('srodmozgowie', np.minimum(ci, mx-np.maximum(mo, rd))), ('most', np.minimum(ci, mo-np.maximum(mx, rd))), ('rdzen-przedluzony', np.minimum(ci, rd-np.maximum(mx, mo)))): a_, b_ = siatka(q, True); B['pol-'+k] = prosto(a_, b_, 6000)
+a_, b_ = siatka(ci, True); a_, b_, c_ = prosto(a_, b_, 17000); gm_, gs_ = a_[:, 2]-1503.9-.09*(a_[:, 1]+84), a_[:, 2]-1531.6+.11*(a_[:, 1]+92)          # jedna powierzchnia; części tylko do dotknięcia, więc na przecięciu nie ma szwów ani zaokrąglonych krawędzi
+for k, q in (('srodmozgowie', gs_), ('most', np.minimum(gm_, -gs_)), ('rdzen-przedluzony', -gm_)): B['pol-'+k] = W.przytnij(a_, b_, q+.004, c_)
 B['wodociag'] = prosto(*siatka(gs(np.minimum(rura([(X0, -78.0, 1546), (X0, -76.6, 1542), (X0, -74.4, 1536), (X0, -73.6, 1530), (X0, -74.4, 1527.5)], (.7, .75)), 1546.2-z), .2), False), 700)
 from nerwy import zapisz_bryly
 np.savez_compressed(TU/'pien_pola.npz', c=np.round(c*20).clip(-127, 127).astype('i1'), ci=np.round(ci*20).clip(-127, 127).astype('i1'))
