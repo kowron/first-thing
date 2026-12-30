@@ -36,9 +36,9 @@ Nowy układ:
 - po prawej **sam tekst**;
 - **lewy dolny róg to miejsce na rycinę**, która automatycznie dopasowuje się do tego, co się właśnie czyta – żeby nie trzeba było przewijać w górę i w dół;
 - ryciny można też przełączać ręcznie przyciskami ← →, np. żeby zobaczyć analogiczną strukturę przy czytaniu innej;
-- po ręcznym przełączeniu automatyczne przełączanie **chwilowo się wyłącza**, żeby przy przewijaniu nie wskoczyła rycina, której ktoś nie chciał.
+- po ręcznym przełączeniu na inną rycinę automatyczne przełączanie **się wyłącza**, żeby przy przewijaniu nie wskoczyła rycina, której ktoś nie chciał;
+- automat **włącza się sam z powrotem**, gdy użytkownik sam wróci (strzałkami) na rycinę pasującą do czytanego właśnie tekstu. Do tego czasu zostaje wyłączony – bez licznika czasu i bez osobnego przycisku.
 
 ## Do ustalenia przy starcie notatek (odczytanie koordynatora, nie słowa właściciela)
 
-- Jak długo trwa „chwilowe” wyłączenie automatu i jak się go włącza z powrotem (np. przycisk „dopasuj do tekstu” albo powrót po dojściu do następnego nagłówka).
 - Znaczniki „N× w bazie” stawiamy rozsądnie – przy podrozdziale, który jest odpowiedzią, a nie przy każdym, który ją muska (zasada z Brzuszka z 29.12).
