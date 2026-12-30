@@ -265,6 +265,8 @@ Widok „warstwy” to oryginalne oko ze wzorca wyglądu (`wizja/src/3d/oko.js`,
 | `oko/src/ekran.js`, `napisy.js`, `scena.js` | ekran, wybór, kamera; napisy w dwóch kolumnach; pętla rysowania |
 | `silnik/powloka/oko.js` | wejście z atlasu, góra ekranu, powrót, przejście na postać |
 
+**Telefon.** Karta wysuwa się od dołu, a przełącznik widoków staje wtedy nad nią (`ekran.js` podaje stylom jej wysokość, `--an-oko-karta`; napisy i kadr dna oka nie wchodzą pod żadne z nich). Na niskim telefonie karta jest krótsza i przewija treść. Dotknięcie widoku zamyka kartę i przełącza widok, jak na tablecie.
+
 **Układ i skala.** Środek gałki = 0, +Z przód, +Y góra, +X nos; oko prawe. Gałka modelu ciała ma promień 13,13 mm, nasza 12, więc cały oczodół jest pomniejszony do 0,914. Ścięgna mięśni prostych kończą się 5,5 · 6,5 · 7 · 7,7 mm od rogówki.
 
 **Budowanie.** `node oko/buduj.mjs` składa `oko.js` z `oko.css` (198 KB po spakowaniu, w tym three.js) i `oczodol.js` (353 KB, pobierany przy pierwszym wejściu do oczodołu); `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/oko/`. Okno próbne: `index.html?okolica=o-galka-oczna&wybrana=soczewka`, `?okolica=o-miesnie-oka`.
