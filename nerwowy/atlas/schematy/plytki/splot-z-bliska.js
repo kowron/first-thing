@@ -1,5 +1,5 @@
 // Fragment splotu naczyniówkowego w powiększeniu: kosmki z rdzeniem opony miękkiej i naczyniami włosowatymi, pokryte nabłonkiem.
-// Budowa według opisu w Bochenku (t. IV, s. 330); rysunek z wiedzy ogólnej, ryciny nie przerysowywano.
+// Kosmkowata, palczasto rozgałęziona postać porównana z opisem w Bochenku (t. IV, s. 271, 335); układ warstw kosmka z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, elipsa } from '../rdzen/klocki.js';
 
 // kosmek: zarys falisty wokół linii łamanej (grubość r), ten sam ruch dla nabłonka i rdzenia
@@ -19,7 +19,7 @@ const OSIE = [
 ];
 
 export default podklad({
-  id: 'splot-z-bliska', nazwa: 'Splot w powiększeniu', poziom: 'kosmki splotu', la: 'plexus choroideus', str: '330', bezOdbicia: 1,
+  id: 'splot-z-bliska', nazwa: 'Splot w powiększeniu', poziom: 'kosmki splotu', la: 'plexus choroideus', str: '271, 335', bezOdbicia: 1,
   pole: [-52, -52, 52, 48], malarz: { okno: 3, naczynka: 0 },
   pola: [
     [0, 'jama', elipsa(0, -4, 50, 46)],

@@ -1,4 +1,4 @@
-// Sploty naczyniówkowe: w których komorach, z czego zbudowane i czym unaczynione (t. IV, s. 330). Przebieg orientacyjny.
+// Sploty naczyniówkowe: w których komorach, z czego zbudowane i czym unaczynione (t. IV, s. 271, 335). Przebieg orientacyjny.
 import { przekroj, elipsa, pas } from '../rdzen/klocki.js';
 import mozg from '../plytki/mozgowie-posrodkowe.js';
 import splot from '../plytki/splot-z-bliska.js';

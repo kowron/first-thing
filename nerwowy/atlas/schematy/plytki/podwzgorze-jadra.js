@@ -1,11 +1,11 @@
 // Jądra podwzgórza w powiększeniu: połowa przekroju czołowego przez guz popielaty (przyśrodek po lewej, komora trzecia jako szpara).
-// Układ i nazwy jąder porównane z opisem w Bochenku (t. IV, s. 287–290); wielkość i granice orientacyjne, ryciny nie przerysowywano.
+// Układ i nazwy jąder porównane z opisem w Bochenku (t. IV, s. 287, 290); wielkość i granice orientacyjne, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const B = { brzeg: ['#7A5560', 1, .5] };
 
 export default podklad({
-  id: 'podwzgorze-jadra', nazwa: 'Jądra podwzgórza', poziom: 'przekrój czołowy przez guz popielaty', la: 'hypothalamus', str: '287–290', bezOdbicia: 1,
+  id: 'podwzgorze-jadra', nazwa: 'Jądra podwzgórza', poziom: 'przekrój czołowy przez guz popielaty', la: 'hypothalamus', str: '287, 290', bezOdbicia: 1,
   pole: [-14, -72, 134, 92], malarz: { okno: 4, naczynka: 0.4 },
   pola: [
     [0, 'pk', [[4, -66], [50, -68], [96, -60], [128, -34], [130, 16], [106, 52], [74, 62], [40, 70], [14, 80], [4, 72], [6, 40], [4, 0]]],
