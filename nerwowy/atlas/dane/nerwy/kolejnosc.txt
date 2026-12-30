@@ -32,3 +32,7 @@ dol_rownolegloboczny
 srodmozgowie
 jadra_nerwow_czaszkowych
 wnetrze_pnia
+polkule_z_zewnatrz
+polkula_przysrodkowa
+podstawa_mozgowia
+osrodki_korowe

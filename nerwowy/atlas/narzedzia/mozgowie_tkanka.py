@@ -61,6 +61,7 @@ def tabela():
 RDZENIE = [('jądra ogoniastego', 'jądro ogoniaste'), ('ciała migdałowatego', 'ciało migdałowate'), ('migdałowat', 'ciało migdałowate'), ('torebki wewnętrznej', 'torebka wewnętrzna'), ('poduszki', 'poduszka wzgórza'), ('kolankowat', 'ciało kolankowate przyśrodkowe'), ('wzgórza', 'wzgórze'), ('podwzgórz', 'podwzgórze'), ('hipokamp', 'hipokamp'), ('kom', 'komora')]
 def barwa_tkanki(nazwa, grupa=None, mat=None):
     """naturalna barwa bryły: grupa wspólnej podstawy (kora, pien…), potem nazwa z rejestru, na końcu materiał (włókna – istota biała, reszta – szara)"""
+    if (nazwa or '').startswith('#'): return nazwa                                                              # barwa podana wprost (n='#…'): miękkie brzegi pól kory
     if mat == 'biala': return '#F0E1D0'
     if grupa in POWIERZCHNIE: return POWIERZCHNIE[grupa]
     n = (nazwa or '').lower(); w = TKANKI.get(n) or TKANKI.get(next((k for r, k in RDZENIE if r in n), None)) or next((w for k, w in TKANKI.items() if n.startswith(k) or n.endswith(k)), None)
