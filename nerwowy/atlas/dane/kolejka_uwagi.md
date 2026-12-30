@@ -50,7 +50,7 @@ Brak.
 
 Brak.
 
-## Sceny wyglądające na to samo pod różnymi identyfikatorami – kandydaci (24)
+## Sceny wyglądające na to samo pod różnymi identyfikatorami – kandydaci (26)
 
 Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych światach ≥ 65% krótszej listy; albo podobny tytuł lub identyfikator i ≥ 15% wspólnych. To tylko podejrzenia: do rozstrzygnięcia, w kolejce stoją osobno.
 
@@ -67,6 +67,7 @@ Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych świ
 | `s-wyjscia-z-mozgowia` (39) | `s-pien-z-boku` (28) | obwodowy / pien | 20 | 43% | Dwanaście par na podstawie mózgowia ‖ Pień z boku – od odnogi mózgu do bruzdy za oliwką |
 | `s-przekroj-wzgorki-gorne` (31) | `s-przekroj-wzgorki-dolne` (28) | pien / pien | 17 | 40% | Przekrój 8 – śródmózgowie na wysokości wzgórków górnych ‖ Przekrój 7 – śródmózgowie na wysokości wzgórków dolnych |
 | `s-wrzeciono-miesniowe` (11) | `s-petla-gamma` (17) | smak-wech / rdzen | 8 | 40% | Wrzeciono mięśniowe i wrzeciono ścięgna ‖ Mięsień i dwie komórki ruchowe – alfa kurczy, gamma napina czujnik |
+| `s-wyjscia-z-mozgowia` (39) | `nerwy` (15) | obwodowy / pien | 15 | 38% | Dwanaście par na podstawie mózgowia ‖ Wyjścia nerwów – gdzie który nerw opuszcza pień |
 | `s-ruchy-galki` (16) | `s-szczelina-oczodolowa` (24) | oko / obwodowy | 11 | 38% | Który mięsień w którą stronę kieruje oko ‖ Szczyt oczodołu – kto przez pierścień, kto obok |
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-drogi-wlasne` (17) | drogi-opony / rdzen | 17 | 37% | Przekrój rdzenia – która droga w którym sznurze ‖ Drogi własne rdzenia – pas tuż przy istocie szarej |
 | `s-droga-wzrokowa` (28) | `s-droga-wzrokowa-odwzorowanie` (13) | drogi-opony / drogi-opony | 11 | 37% | Droga wzrokowa – cztery neurony od siatkówki do kory ‖ Cztery ćwiartki siatkówki – gdzie są w nerwie, paśmie, ciele kolankowatym i korze |
@@ -80,6 +81,7 @@ Wykryte po liście struktur: wspólne / wszystkie ≥ 55%; albo w różnych świ
 | `s-torebka-wewnetrzna-drogi` (32) | `s-torebka-somatotopia` (16) | kresomozgowie / kresomozgowie | 9 | 23% | Torebka wewnętrzna – co którędy biegnie ‖ Torebka wewnętrzna – kolejność części ciała |
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-przekroj-rdzenia` (35) | drogi-opony / rdzen | 15 | 23% | Przekrój rdzenia – która droga w którym sznurze ‖ Przekrój rdzenia – rogi w środku, sznury dookoła |
 | `s-drogi-rdzenia-na-przekroju` (46) | `s-drogi-na-poziomach` (15) | drogi-opony / rdzen | 11 | 22% | Przekrój rdzenia – która droga w którym sznurze ‖ Te same drogi na czterech poziomach – co ubywa ku dołowi |
+| `s-otwory-podstawy-czaszki` (49) | `nerwy` (15) | obwodowy / pien | 10 | 19% | Podstawa czaszki – którędy wychodzi który nerw ‖ Wyjścia nerwów – gdzie który nerw opuszcza pień |
 
 ## Osobne identyfikatory, o których pliki same mówią, że to wspólny rysunek lub bryła (38)
 
@@ -262,7 +264,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-szyszynka` | `s-miedzymozgowie-przekroj-posrodkowy` | 10 | 23% | 62% | nie |
 | `s-nerwy-galki-ocznej` | `s-zwoj-rzeskowy` | 8 | 22% | 62% | nie |
 | `s-uklad-pozapiramidowy` | `s-niskowzgorzowe-polaczenia` | 10 | 22% | 62% | nie |
-| `s-przekroj-wzgorki-gorne` | `s-przekroj-wzgorki-dolne` | 17 | 40% | 61% | tak |
+| `s-przekroj-wzgorki-gorne` | `s-przekroj-wzgorki-dolne` | 17 | 40% | 61% | nie |
 | `s-przekroj-czolowy-ciala-suteczkowate` | `s-budowa-polkuli` | 11 | 20% | 61% | tak |
 | `s-hipokamp-przekroj` | `s-rog-dolny` | 15 | 41% | 60% | tak |
 | `s-powieka-przekroj` | `s-otwieranie-oka` | 12 | 31% | 60% | tak |
