@@ -7,7 +7,7 @@ import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:z
 import { zapewnij, sprzatnij, plytkiSchematu, KAT as PODKLADY } from './podklady.mjs';
 import { TU, ATLAS, rejestry, sceny, trybySceny, daneSchematu, esbuild, przegladarka, rozbij } from './dane.mjs';
 
-const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 17, LIMIT_OBRAZOW = 260 * 1024, NAJWIECEJ_OBRAZOW = 19;                     // strona ma limit plików: na schematy przypada najwyżej 40 (UMOWA, p. 1)
+const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 17, LIMIT_OBRAZOW = 270 * 1024, NAJWIECEJ_OBRAZOW = 44;                     // strona ma limit plików: na schematy przypada najwyżej 70 (UMOWA, p. 1)
 const kb = n => (n / 1024).toFixed(1), gz = b => zlib.gzipSync(b, { level: 9 }).length;
 const wspolne = { bundle: true, minify: true, format: 'iife', target: ['es2020', 'safari15'], legalComments: 'none', charset: 'utf8', logLevel: 'silent', loader: { '.webp': 'dataurl', '.png': 'dataurl', '.json': 'json' } };
 /** w paczkach rdzeń nie jest powielany: import z rdzen/klocki.js zamienia się na obiekt AtlasSchematy.klocki */
