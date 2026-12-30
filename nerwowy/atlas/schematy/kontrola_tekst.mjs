@@ -109,7 +109,8 @@ for (const [skad, t] of teksty) for (const z of zdania(t)) {
   const S = slowa(z); if (S.length < 5) continue; sprawdzone++;
   const r = porownaj(S); if (r.naj < 8 && r.pokrycie < .7) continue;
   const opis = `${skad}  pokrycie ${Math.round(r.pokrycie * 100)}% · ciąg ${r.naj} sł. · ${r.strona}\n  „${z.trim()}”`;
-  if (wyliczenie(S)) W.push(opis); else { ile++; console.log(opis); }
+  // „identyfikator = nazwa” w komentarzu to też sama nazwa (po wycięciu identyfikatora zostaje „= nazwa”)
+  if (wyliczenie(S) || /^\s*=/.test(z)) W.push(opis); else { ile++; console.log(opis); }
 }
 if (pokazWyliczenia && W.length) console.log('\nSame wyliczenia nazw (nie są naruszeniem):\n' + W.join('\n'));
 console.log(`\nzdań sprawdzonych: ${sprawdzone} · do przepisania: ${ile} · wyliczeń nazw pominiętych: ${W.length}`);
