@@ -133,6 +133,7 @@ export default polaczenia({                           // s/s-cialo-suteczkowate.
 - **Ta sama struktura w drugim miejscu** (druga strona, inne piętro): `identyfikator#2 = napis` – wybranie zapala oba. Ramka może obejmować ramkę zapisaną wcześniej.
 - **Rysunek nad napisem węzła:** komórki `[kom1] [kom2] [komp] [komw] [komk]`, tkanka `[jadro] [pole] [blaszka] [peczek] [droga] [skrzyzowanie] [rzutowa] [kojarzeniowa] [spoidlowa]`.
 - **Karta** sama dopisuje „Włókna biegną z / do” (obieg: „Dopływa z / Płynie do”). Gdy kreski nie są włóknami ani przepływem (rozwój, podział, hormony): `bezKoncow: 1`. Bez impulsu: `umie: []`.
+- **Sam podpis** (kierunek, nagłówek – nie struktura, więc bez dotyku i karty): węzeł `~klucz = napis`, np. `~gora = w górę`. W napisie węzła ` / ` łamie wiersz (nazwa, pod nią krótki dopisek, np. nerw).
 
 ## 7. Przekrój, Przekrój narządu, Mapa skóry
 
