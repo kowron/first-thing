@@ -1,6 +1,6 @@
 {
- "o-cala-postac": {"warstwy": {"mozg": "o-jadra-podstawne"}, "cel": [0, -90, 785], "szer": 900, "wys": 1790, "az": 26, "el": 4, "nazwy": [
-  ["mózgowie", [29.0, -149.0, 1596.0], "o-jadra-podstawne", 1],
+ "o-cala-postac": {"warstwy": {"mozg": "o-polkule-z-zewnatrz"}, "cel": [0, -90, 785], "szer": 900, "wys": 1790, "az": 26, "el": 4, "nazwy": [
+  ["mózgowie", [29.0, -149.0, 1596.0], "o-polkule-z-zewnatrz", 1],
   ["splot ramienny", "splot-ramienny", "o-splot-ramienny", 1, [84, -88, 1337]],
   ["nerwy międzyżebrowe", "nerwy-miedzyzebrowe", "o-klatka-piersiowa", 1, [104, -126, 1173]],
   ["nerwy kończyny górnej", "nerw-posrodkowy", "o-ramie-i-przedramie", 1, [230, -95, 921]],
