@@ -14,7 +14,8 @@ await p.evaluate(() => {
     const d = a.diag(), v = a.widokTeraz && a.widokTeraz(); return { wyb: a.wyb && a.wyb.klucz, okol: a.okol && a.sk ? a.okol : null, widok: v && v.id, wezel: a.wezelGl().id, m: +a.K.m.toFixed(2), karta: !!document.querySelector('.an-karta.an-jest'), n: R.map(q => q.t), zle, tr: d.trojkatyKlatki, wyw: d.wywolan }; };
   window.srodek = (sel, t) => { const e = [...document.querySelectorAll(sel)].find(q => (!t || q.innerText.replace(/\s+/g, ' ').trim().toLowerCase().startsWith(t.toLowerCase())) && q.getBoundingClientRect().width && +getComputedStyle(q).opacity > .3); if (!e) return null; if (e.closest('.an-karta,.an-okno')) e.scrollIntoView({ block: 'nearest' }); else if (e.closest('.an-widoki')) e.scrollIntoView({ block: 'nearest', inline: 'nearest' }); const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
   /** punkt ekranu, w którym dotknięcie trafi w bryłę: [x, y, struktura] */
-  window.punktBryly = () => { const w = innerWidth, h = innerHeight, L = []; for (let y = 120; y < h - 90; y += 12) for (let x = 30; x < w - 30; x += 12) { const e = document.elementFromPoint(x, y); if (!e || e.closest('button,.an-karta,.an-widoki,.an-gleb')) continue; const B = a.trafBryle(x, y), S = B && B.wl && !B.baza && a.brylaStruktura(B); if (S) L.push([x, y, S]); } const n = new Map(); for (const q of L) n.set(q[2], (n.get(q[2]) || 0) + 1); const naj = [...n].sort((p, q) => q[1] - p[1])[0]; if (!naj) return null; const T = L.filter(q => q[2] === naj[0]); return T[T.length >> 1]; };
+  window.nalezy = () => { const d = [...document.querySelectorAll('.an-karta details[open]')].find(d => d.querySelector('summary')?.innerText.trim().toLowerCase().startsWith('należy do')), e = d && d.querySelector('button, a'); if (!e) return null; e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; };
+  window.punktBryly = (bez = []) => { const w = innerWidth, h = innerHeight, L = []; for (let y = 120; y < h - 90; y += 12) for (let x = 30; x < w - 30; x += 12) { const e = document.elementFromPoint(x, y); if (!e || e.closest('button,.an-karta,.an-widoki,.an-gleb')) continue; const B = a.trafBryle(x, y), S = B && B.wl && !B.baza && a.brylaStruktura(B); if (S && !bez.includes(S)) L.push([x, y, S]); } const n = new Map(); for (const q of L) n.set(q[2], (n.get(q[2]) || 0) + 1); const naj = [...n].sort((p, q) => q[1] - p[1])[0]; if (!naj) return null; const T = L.filter(q => q[2] === naj[0]); return T[T.length >> 1]; };
 });
 let nr = 0; const krok = async (n, f, spr) => { const przed = await p.evaluate(() => stan()), t = Date.now(), w = await f(); if (w === null) { W.push(`${n}: NIE MA CZEGO DOTKNĄĆ`); return przed; } await p.waitForTimeout(150); await p.evaluate(() => cisza(30000)); await p.waitForTimeout(400); const po = await p.evaluate(() => stan()), s = spr ? spr(przed, po) : null; if (s) W.push(`${n}: ${s}`); if (po.zle.length) W.push(`${n}: napisy: ${po.zle.join(' · ')}`); Z.push(await p.screenshot()); console.log(String(++nr).padStart(2), n.padEnd(36), `wyb ${po.wyb || '–'} · widok ${po.widok || '–'} · ${po.wezel} · ×${po.m} · ${(po.tr / 1000).toFixed(0)} tys. tr. · ${po.wyw} poleceń · napisów ${po.n.length}: ${po.n.join(', ')}`.slice(0, 300)); return po; };
 const dotknij = (sel, t) => async () => { const q = await p.evaluate(([s, t]) => srodek(s, t), [sel, t]); if (!q) return null; await p.waitForTimeout(120); const r = await p.evaluate(([s, t]) => srodek(s, t), [sel, t]) || q; await tap(...r); }, wstecz = dotknij('.an-gora button[aria-label="Wróć"]');
@@ -27,7 +28,28 @@ for (const [id, n] of widoki.slice(1)) await krok(`widok „${n}”`, dotknij(`.
 const naBryle = n => krok(n, async () => { const q = await p.evaluate(() => punktBryly()); if (!q) return null; await tap(q[0], q[1]); }, (x, y) => (!y.wyb && 'nic nie wybrano') || (!y.karta && 'brak karty') || (y.widok !== x.widok && `widok zmienił się na ${y.widok}`));
 if (widoki.some(w => w[2])) { await naBryle('dotknięcie pola na przekroju'); await krok('krzyżyk karty', dotknij('.an-karta .an-zamknij'), (x, y) => y.wyb && 'nadal wybrane'); }
 if (widoki.length > 1) await krok(`widok „${widoki[0][1]}”`, dotknij(`.an-widoki button[data-w="${widoki[0][0]}"]`, ''), (x, y) => y.widok !== widoki[0][0] && 'widok się nie zmienił');
-await naBryle('dotknięcie bryły'); await krok('„Należy do” z karty', dotknij('.an-karta details[open] button, .an-karta details[open] a', ''), (x, y) => y.wyb === x.wyb && 'karta nie przeszła dalej'); await krok('wstecz', wstecz, (x, y) => y.wyb === x.wyb && 'nie wróciło do poprzedniej struktury'); await krok('wstecz (zamyka kartę)', wstecz, (x, y) => (y.wyb && 'nadal wybrane') || (y.okol !== okolica && 'wyszło z okolicy'));
+// „Należy do” mają nie wszystkie struktury (ścięty pień nie ma), więc dotykamy kolejnych brył, w razie potrzeby w kolejnych widokach, aż któraś je ma; gdy żadna – krok pomijamy bez błędu
+let zNalezy = false;
+await krok('dotknięcie bryły', async () => {
+  const uspokoj = async () => { await p.waitForTimeout(150); await p.evaluate(() => cisza(30000)); }, zamknij = async () => { if (await p.evaluate(() => stan().karta)) { await dotknij('.an-karta .an-zamknij')(); await uspokoj(); } };
+  const tu = await p.evaluate(() => stan().widok), przelacz = async w => { await zamknij(); if (await dotknij(`.an-widoki button[data-w="${w}"]`, '')() === null) return false; await uspokoj(); return true; };
+  let dotkniete = 0;
+  for (const w of [tu, ...widoki.map(q => q[0]).filter(q => q !== tu)]) {
+    if (w !== tu && !await przelacz(w)) continue;
+    for (const bylo = []; bylo.length < 6 && !zNalezy;) {
+      await zamknij(); const q = await p.evaluate(b => punktBryly(b), bylo); if (!q) break;
+      bylo.push(q[2]); dotkniete++; await tap(q[0], q[1]); await uspokoj(); zNalezy = await p.evaluate(() => !!nalezy());
+    }
+    if (zNalezy) break;
+  }
+  if (!dotkniete) return null;
+  if (!zNalezy) { if (widoki.length > 1) await przelacz(tu); await zamknij(); const q = await p.evaluate(() => punktBryly()); if (q) await tap(q[0], q[1]); }
+}, (x, y) => (!y.wyb && 'nic nie wybrano') || (!y.karta && 'brak karty'));
+if (zNalezy) {
+  await krok('„Należy do” z karty', async () => { await p.evaluate(() => nalezy()); await p.waitForTimeout(150); const q = await p.evaluate(() => nalezy()); if (!q) return null; await tap(...q); }, (x, y) => y.wyb === x.wyb && 'karta nie przeszła dalej');
+  await krok('wstecz', wstecz, (x, y) => y.wyb === x.wyb && 'nie wróciło do poprzedniej struktury');
+} else console.log('„Należy do”: żadna z dotkniętych struktur go nie ma – krok pominięty');
+await krok('wstecz (zamyka kartę)', wstecz, (x, y) => (y.wyb && 'nadal wybrane') || (y.okol !== okolica && 'wyszło z okolicy'));
 if (opc.szukaj) { await krok('szukaj', dotknij('.an-gora button[aria-label^="Szukaj"]')); await krok(`wpisane „${opc.szukaj}”`, async () => { const q = await p.evaluate(() => srodek('.an-okno input')); if (!q) return null; await tap(...q); await p.keyboard.type(opc.szukaj); }); await krok('wynik szukania', dotknij('.an-okno .an-wynik', opc.szukaj), (x, y) => (!y.wyb && 'nic nie wybrano') || (y.okol !== okolica && 'inna okolica: ' + y.okol)); await krok('wstecz po szukaniu', wstecz, (x, y) => y.wyb && 'nadal wybrane'); }
 await krok('wstecz na postać', wstecz, (x, y) => y.okol && 'nadal w okolicy');
 if (opc.szukaj) { await krok('szukaj z postaci', dotknij('.an-gora button[aria-label^="Szukaj"]')); await krok(`wpisane „${opc.szukaj}”`, async () => { const q = await p.evaluate(() => srodek('.an-okno input')); if (!q) return null; await tap(...q); await p.keyboard.type(opc.szukaj); }); await krok('wynik szukania z postaci', dotknij('.an-okno .an-wynik', opc.szukaj), (x, y) => (!y.wyb && 'nic nie wybrano') || (y.okol !== okolica && 'nie weszło w okolicę: ' + y.okol)); }
