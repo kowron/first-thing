@@ -197,3 +197,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Do rewizji rejestrów, dopisane po kresomózgowiu: opuszka i pasmo węchowe mają różną strukturę nadrzędną w obwodowym i kresomózgowiu; `s-konary-wzgorza` i przekrój czołowy przez ciała suteczkowate są w dwóch światach (uzgodnić jeden); nerwu krańcowego nie ma w żadnym rejestrze; dodatkowe pola kresomózgowia (`skr`, `miejsce`, `pola_kory`, `czesci_ciala`) ujednolicić z resztą.
 - Do rewizji rejestrów (xhigh, po komplecie światów): zgodność identyfikatorów i pól `wspolne` między światami; w rejestrze obwodowym poprawić stan modelu przy części większej i mniejszej n. V (bryły Z-Anatomy „korzenie” to jądra); nie używać jąder przedsionkowych z Z-Anatomy; prywatna lista potrzeb myli się co do gładkiej powierzchni pnia (jest dobrze wyrzeźbiona).
 - Uwaga do budżetu: sam pień to 52 schematy, więc schematów w całym atlasie będzie raczej ok. 350–400 niż 250. Budujemy falami: najpierw fala 1 wszystkich światów; o falach 2 i 3 decyduje pomiar kosztu po pierwszych schematach.
+
+### 30.12, ok. 21:10 – pień gotowy, porządki 2 gotowe
+- Pień mózgu: 5 okolic (`o-pien-mozgu`, `o-dol-rownolegloboczny`, `o-srodmozgowie`, `o-jadra-nerwow-czaszkowych`, `o-wnetrze-pnia`), commit `0ce5262`, ok. 480 tys. tokenów. Wygląd przyjęty (tkanka, jądra w tkance, przekroje jak preparat).
+- Porządki 2 (commit `ea323ef`): sprawdzian zbieżności z książką `schematy/kontrola_tekst.mjs` (0 do przepisania w kartach schematów i rejestrach), lista okolic mózgowia pod nazwą okolicy + przycisk „Otwórz: …” na karcie, poprawki telefonu, „wstecz” po impulsie, obrót kamery do schowanego nerwu.
+- Spis automatyczny: okolice 34/60, widoki 40/123, schematy 126/324. Szacunek całości: ok. 46%.
+- Do decyzji właściciela: stare brzmienia zdań zostają w historii publicznego repozytorium (usunięcie = przepisanie historii; nie robimy bez zgody).
+- Uruchomione: półkule z zewnątrz (4 okolice, 23 widoki; ten sam autor co pień), porządki 3 (11 własnych widoków pnia do scen, 47 krótkich podpisów, próba dotykowa, trzy niesprawdzone rzeczy). Wygląd przekrojów i dróg – w toku, obraz przed/po wysłany właścicielowi.
+- Następne: wysyłka strony roboczej po zakończeniu wyglądu przekrojów i porządków 3; masowa produkcja 198 schematów w nowym wyglądzie; partia 5 (półkule w głąb).
