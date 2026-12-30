@@ -3,7 +3,7 @@ import { przekroj } from '../rdzen/klocki.js';
 import szyja from '../plytki/rdzen-kregowy-szyjny.js';
 
 export default przekroj({
-  id: 's-przekroj-rdzenia', tytul: 'Przekrój rdzenia', la: 'medulla spinalis', temat: ['rdzen-kregowy'], plytka: szyja,
+  id: 's-przekroj-rdzenia', tytul: 'Przekrój rdzenia', la: 'medulla spinalis', temat: ['rdzen-kregowy'], plytka: szyja, pol: false,
   pola: [
     ['sznur-tylny', 'wl', [[2, -74], [10, -80], [44, -80], [56, -71], [44, -56], [26, -30], [12, -15], [2, -14]]],
     ['sznur-boczny', 'wl', [[72, -66], [92, -58], [116, -20], [114, 18], [94, 48], [87, 44], [88, 20], [68, 2], [48, -5], [47, -17], [62, -40]]],
