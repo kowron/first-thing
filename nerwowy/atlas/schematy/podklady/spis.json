@@ -96,6 +96,7 @@
 "s-ucho-1": {"skrot":"c5f8c9c97bd0","g":[-79,-101,87,119],"kb":57.9},
 "s-unaczynienie-jader-i-torebki-1": {"skrot":"8d0775e62978","g":[-148.4,-148.6,148.5,81.6],"kb":36.5},
 "s-unaczynienie-jader-i-torebki-2": {"skrot":"7a5eb0bcde4f","g":[-125.5,-155,125.6,83.6],"kb":88.7},
+"s-wzgorze-srodek-2": {"skrot":"09bf75ce8724","g":[-95,-115,95,131],"kb":52.2},
 "sciana-bebenkowa-splot": {"skrot":"f38f58fc4e43","g":[-81,-75,101,83],"kb":75.5},
 "sciana-galki-warstwy": {"skrot":"528b19711188","g":[-127,-33,105,281],"kb":88.6},
 "siatkowka": {"skrot":"e248cc6cafe0","g":[-139,-45,139,239],"kb":93},
@@ -112,6 +113,8 @@
 "tulow-tyl": {"skrot":"model","g":[-118.2,-147.6,118.2,151.4],"kb":50.5},
 "ucho-czolowo": {"skrot":"f912d1719b5e","g":[-151.4,-119.5,182.4,141],"kb":106},
 "udo-przekroj": {"skrot":"6a3984b59f72","g":[-137.1,-144.2,85.8,113.5],"kb":94.1},
+"wzgorze-jadra-gora": {"skrot":"c5c8c4c3380d","g":[-95,-115,95,131],"kb":51.9},
+"wzgorze-jadra-przod": {"skrot":"e5f5b294a23c","g":[-95,-81,105,85],"kb":87.4},
 "zakret-bruzda": {"skrot":"ce6a4d244b98","g":[-165,-101,277,113],"kb":56.3},
 "ziarnistosc": {"skrot":"8f8a23359192","g":[-113,-85,113,89],"kb":57.6}
 }
