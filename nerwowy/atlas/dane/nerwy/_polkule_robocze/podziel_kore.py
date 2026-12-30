@@ -27,7 +27,7 @@ def dodaj(nz_, f, od=0.):
     f = np.asarray(f, float)
     if (f > 0).sum() < 3: print('PUSTE', nz_); return
     q = W.przytnij(v, t, f, n, od); B[nz_] = (*q[:3], ao(q[0]))
-lt = nr[t]; mies = np.nonzero((lt != lt[:, :1]).any(1))[0]; wiek = np.where(lt[:, 1] == lt[:, 2], lt[:, 1], lt[:, 0])                   # pod szwami między zakrętami leży podszewka z całych trójkątów, więc nigdzie nie ma dziury
+lt = nr[t]; dru = np.argsort(Q, 0)[-2][t]; mies = np.nonzero((lt != lt[:, :1]).any(1) & ~((np.array([len(set(q)) for q in lt]) == 2) & np.array([set(a_) <= set(b_) for a_, b_ in zip(dru, lt)])))[0]; wiek = np.where(lt[:, 1] == lt[:, 2], lt[:, 1], lt[:, 0])                   # pod szwami między zakrętami leży podszewka z całych trójkątów, więc nigdzie nie ma dziury
 for i, k in enumerate(GK):
     nz_ = k if k != 'przekroj' else 'k-przekroj'; dodaj(nz_, F[k]); tp = t[mies[wiek[mies] == i]]
     if len(tp) and nz_ in B: u, inv = np.unique(tp, return_inverse=True); q = B[nz_]; B[nz_] = (np.r_[q[0], v[u]-n[u]*.07], np.r_[q[1], inv.reshape(-1, 3)+len(q[0])], np.r_[q[2], n[u]], np.r_[q[3], a0[u]])

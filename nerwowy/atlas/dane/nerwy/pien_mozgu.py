@@ -3,7 +3,7 @@ from _wspolne import *
 from nerwy import *
 import mozgowie as M
 import _miedzymozgowie as W
-B = wczytaj_bryly('pien', pelne=True); from _pien import SCB
+B = wczytaj_bryly('pien', pelne=True); from _pien import SCB as SCB_, KORA_ZARYS; SCB = {**SCB_, **KORA_ZARYS}
 X0 = -.65
 NERWY = ('nerw-okoruchowy', 'nerw-bloczkowy', 'nerw-trojdzielny', 'nerw-odwodzacy', 'nerw-twarzowy', 'nerw-przedsionkowo-slimakowy', 'nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy', 'nerw-podjezykowy'); KIKUTY = ('korzenie-nerwu-podjezykowego', 'korzenie-nerwu-ix', 'korzenie-nerwu-x', 'korzenie-nerwu-iii', 'korzen-nerwu-iv', 'korzenie-nerwu-vi', 'korzen-nerwu-vii', 'korzen-nerwu-viii', 'korzen-nerwu-v'); BEZ = {**SCB, **dict.fromkeys(NERWY, 'brak'), **dict.fromkeys(KIKUTY, 'pelny'), 'kora': .05, 'mozdzek': 'brak'}
 

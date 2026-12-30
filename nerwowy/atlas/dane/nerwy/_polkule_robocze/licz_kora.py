@@ -15,7 +15,7 @@ def pole():
 if __name__ == '__main__':
     f = pole(); mow('pole', f.shape); f = np.concatenate([np.full((1, *f.shape[1:]), -.5, 'f4'), f]); v, t, *_ = measure.marching_cubes(np.pad(f, 1, constant_values=-.5), 0.); v = v-1-[1, 0, 0]; T = trimesh.Trimesh(v, t, process=False).split(only_watertight=False); q = max(T, key=lambda q: len(q.faces)); v, t = np.asarray(q.vertices), np.asarray(q.faces); mow('siatka', len(t))
     p = v*M.OCZKO+M.POCZ; p[:, 0] = np.maximum(p[:, 0], 0) if M.POCZ[0] >= -1 else p[:, 0]; n0 = np.einsum('ij,ij->i', p[t[:, 0]], np.cross(p[t[:, 1]], p[t[:, 2]])).sum(); t = t[:, ::-1] if n0 < 0 else t; sr = p[:, 0] < .3; p = M.wygladz(p, t, 10, .35); p[sr, 0] = 0; P = M._wol_do_ciala(p); t = t[:, ::-1] if np.linalg.det(M.M) < 0 else t; n = M.normalne(P, t); mow('w układzie postaci', P.min(0), P.max(0))
-    P, t, n = M.uprosc(P, t, 46000, n, waga=.35); mow('uproszczona', len(t))
+    P, t, n = M.uprosc(P, t, 37000, n, waga=.35); mow('uproszczona', len(t))
     # ——— przynależność do zakrętów: dla każdego wierzchołka miękkie wagi wszystkich etykiet tuż pod powierzchnią ———
     N1 = {**mp.ZAKRETY}; N1['przekroj'] = [q for q in WSZ if not any(q in w for w in N1.values()) and q not in pien]
     q = (M._cialo_do_wol(P-n*.8)-M.POCZ)/M.OCZKO; p = {}
