@@ -3,7 +3,7 @@ import { elipsa, pas, podklad, przesun, symetria } from '../rdzen/klocki.js';
 // jeden przecięty zakręt po prawej stronie osi: x0, y0 – brzeg wrzecionka, s – wielkość
 const ZAKR = [[17, 62, 1], [-14, 58, .9], [15, 24, .82], [-12, 18, .74], [10, -10, .62]], w = (x, z, L) => L.map(([a, b]) => [x + z * a, b]);
 const cz = ZAKR.map(([x0, y0, s]) => { const z = Math.sign(x0), q = L => L.map(([a, b]) => [Math.round((x0 + z * a * s) * 10) / 10, Math.round((y0 + b * s) * 10) / 10]); return { sp: q([[4, -4], [10, -20], [28, -26], [46, -20], [50, -8], [20, -3]]), sb: q([[4, 4], [24, 4], [48, 6], [50, 12], [40, 24], [22, 26], [8, 18]]), ps: q([[22, -2], [47, -20], [52, -10], [51, 4], [30, 3]]), wi: q([[46, -21], [54, -16], [56, 0], [53, 12], [48, 6], [51, -4]]), bl: q([[-2, -1], [12, -2], [25, -1], [25, 3], [12, 3], [-2, 2]]), ns: q([[29, 2], [33, -3], [39, -4], [42, 2]]), zw: q([[-3, 0]])[0], re: q([[22, -3], [47, -21]]), pp: q([[25, -2], [34, -6], [41, -5]]), pod: q([[24, 3], [49, 5]]), s, nr: q([[-4, 0], [10, .5], [24, 1]]) }; });
-export default podklad({
+const stojacy = podklad({
   id: 'slimak-os', nazwa: 'Ślimak', poziom: 'przekrój wzdłuż osi', la: 'cochlea', str: 't. V, s. 444–455', bezOdbicia: 1,
   tlo: [['kosc', [[0, -52], [30, -46], [52, -26], [64, 2], [78, 26], [86, 56], [82, 88], [60, 104], [26, 108], [-26, 108], [-58, 102], [-80, 84], [-82, 54], [-72, 26], [-58, 0], [-46, -28], [-28, -46]], { wl: 'wzdluz', sila: .8 }], ['nerw', pas([[0, 150], [0, 120], [0, 96]], [30, 28, 24], { prosty: 1 })]],
   pola: [
@@ -15,3 +15,14 @@ export default podklad({
   ],
   wierzch: [...cz.flatMap(q => [['pasma', q.re, { szer: 1.4 * q.s, ile: 2, sila: .9, kol: '#EFE6E6', cale: 1 }], ['laczna', pas(q.pp, 2 * q.s), { kol: '#E8DCE4' }], ['pasma', q.pod, { szer: 2 * q.s, ile: 3, sila: .9, kol: '#E9DDC8', cale: 1 }], ['pasma', q.nr, { szer: 3.4 * q.s, ile: 5, sila: .9, kol: '#F4E8D2' }]]), ['pasma', [[0, 110], [2, 70], [2, 20], [0, -4]], { szer: [22, 16, 9, 4], ile: 16, sila: .6 }]],
 });
+
+// ten sam przekrój położony na boku (oś pozioma, szczyt w prawo) – stojący za bardzo przypominał pień z oknami
+const P = ([x, y]) => [-y, x];
+const obroc = k => (!k || typeof k !== 'object' ? k : k.d ? { ...k, tr: 'rotate(90)' + (k.tr ? ' ' + k.tr : ''), s: k.s && P(k.s), os: k.os && k.os.map(P), g: k.g && [-k.g[3], k.g[0], -k.g[1], k.g[2]] }
+  : k.e ? { e: [-k.e[1], k.e[0], k.e[3], k.e[2], k.e[4]] } : typeof k[0]?.[0] === 'number' ? k.map(P) : k.map(obroc));
+const warstwa = ([t, k, o]) => [t, obroc(k), o];
+export const bokiem = {
+  ...stojacy, id: 'slimak-os-bokiem', tlo: stojacy.tlo.map(warstwa), wierzch: stojacy.wierzch.map(warstwa),
+  pola: stojacy.pola.map(q => ({ ...q, k: obroc(q.k), kilka: obroc(q.kilka), w: q.w && P(q.w) })),
+};
+export default stojacy;
