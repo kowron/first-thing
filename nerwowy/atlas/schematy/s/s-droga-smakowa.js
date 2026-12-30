@@ -1,0 +1,36 @@
+// Droga smakowa – trzy zwoje, pasmo samotne, wzgórze po drugiej stronie, kora (t. IV, s. 177–178, 411–412; t. V, s. 212, 221, 227)
+import { polaczenia } from '../rdzen/klocki.js';
+
+export default polaczenia({
+  id: 's-droga-smakowa', rodzina: 'droga', tytul: 'Droga smakowa', la: null, temat: ['droga-smakowa'],
+  uklad: `
+    ~kora = zakręt / zaśrodkowy | kora-smakowa |
+    | |
+    ~wzg = wzgórze / po drugiej stronie | jadro-lukowate-dodatkowe |
+    | |
+    | wlokna-z-jadra-pasma-samotnego-do-wzgorza = włókna do wzgórza |
+    | |
+    podwzgorze | jadro-pasma-samotnego |
+    | pasmo-samotne |
+    zwoj-kolanka [zwoj] | zwoj-dolny-nerwu-jezykowo-gardlowego = zwój dolny / n. IX [zwoj] | zwoj-dolny-nerwu-blednego = zwój dolny / n. X [zwoj]
+    struna-bebenkowa | nerw-jezykowo-gardlowy | nerw-bledny
+    | kubki-smakowe |
+  `,
+  polaczenia: `
+    kubki-smakowe -> struna-bebenkowa [przyw]
+    kubki-smakowe -> nerw-jezykowo-gardlowy [przyw]
+    kubki-smakowe -> nerw-bledny [przyw]
+    struna-bebenkowa -> zwoj-kolanka : nerw-twarzowy [przyw]
+    nerw-jezykowo-gardlowy -> zwoj-dolny-nerwu-jezykowo-gardlowego [przyw]
+    nerw-bledny -> zwoj-dolny-nerwu-blednego [przyw]
+    zwoj-kolanka -> pasmo-samotne [czucie]
+    zwoj-dolny-nerwu-jezykowo-gardlowego -> pasmo-samotne [czucie]
+    zwoj-dolny-nerwu-blednego -> pasmo-samotne [czucie]
+    pasmo-samotne -> jadro-pasma-samotnego [czucie x3]
+    jadro-pasma-samotnego -> wlokna-z-jadra-pasma-samotnego-do-wzgorza [czucie2 x3]
+    wlokna-z-jadra-pasma-samotnego-do-wzgorza -> jadro-lukowate-dodatkowe [czucie2 x3]
+    jadro-pasma-samotnego -> podwzgorze : wlokna-z-jadra-pasma-samotnego-do-podwzgorza [ws]
+    jadro-lukowate-dodatkowe -> kora-smakowa : wlokna-wzgorzowo-korowe [czucie2 x2]
+  `,
+  ramki: { 'jadro-brzuszne-tylno-przysrodkowe': ['jadro-lukowate-dodatkowe'] },
+});
