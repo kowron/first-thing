@@ -31,7 +31,8 @@ export class Schematy {
   /** polecenia powłoki dla schematu (umowa, p. 4) */
   polecenia(a) {
     const P = this.P, T = this; return {
-      wybrano: (id, dod) => { T.krok(a, id || null); a.wybrana = id || null; if (!id) return T.chowaj(a); T.kartaStruktury(a, id, dod); }, karta: d => { if (!d) return T.chowaj(a); a.wybrana = null; a.gdzie = d.id || null; T.karta(a, d, d.id); }, przyciski: L => { a.guziki = (L || []).slice(0, 2); T.rysGore(); }, tytul: t => { Object.assign(a, t); T.rysGore(); },
+      // odznaczenie (dotknięcie tła, „Puść impuls”, „Przetnij”) to jak krzyżyk karty: nie jest krokiem, do którego „Wróć” miałoby wracać
+      wybrano: (id, dod) => { if (!id) { if (!a.cofa) a.kroki.length = 0; return T.chowaj(a); } T.krok(a, id); a.wybrana = id; T.kartaStruktury(a, id, dod); }, karta: d => { if (!d) return T.chowaj(a); a.wybrana = null; a.gdzie = d.id || null; T.karta(a, d, d.id); }, przyciski: L => { a.guziki = (L || []).slice(0, 2); T.rysGore(); }, tytul: t => { Object.assign(a, t); T.rysGore(); },
       naPostaci: id => T.naPostaci(id || a.wybrana), schemat: (id, w) => T.otworz(id, w, 'schemat'), zamknij: () => T.zamknij(), struktura: id => P.struktura(id), jestNaPostaci: id => P.jestNaPostaci(id), zdjecie: o => P.A.zdjecie(o), blad: e => P.blad(e), ui: { h, ik, ZNAK, guzik },
     };
   }
