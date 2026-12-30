@@ -21,7 +21,7 @@ node zeszyt.mjs p-dwa-neurony              # następne 5
 
 - **Zapisuj i wypychaj co 5–8 schematów.** Po przerwaniu to samo polecenie `zeszyt.mjs` pokaże, co zrobione, co jest szkicem, a co ma błąd kontroli. `--po 0` pokazuje sam stan, `--po 10` daje więcej naraz.
 - Kontrola trwa ok. pół minuty na schemat. Dłuższą puszczaj w tle z dziennikiem, a wiele schematów w częściach: `--czesc 1/3`, `--czesc 2/3`, `--czesc 3/3` naraz.
-- Commitujesz tylko swoje pliki `s/*.js` i ewentualne nowe `plytki/*.js`. Szkiców, `_robocze/` i `wyjscie/` nie commitujesz. Inni pracują w tym samym katalogu: nie cofaj, nie odkładaj i nie poprawiaj ich plików. Kodu w `rdzen/` nie zmieniasz.
+- Commitujesz tylko swoje pliki `s/*.js` i ewentualne nowe `plytki/*.js`. Szkiców i `_robocze/` nie commitujesz. Po skończonej paczce (i po każdej zmianie wspólnego kodu) `node zbuduj.mjs wszystko` i commit `wyjscie/` razem ze źródłami – z repozytorium buduje się strona robocza. Inni pracują w tym samym katalogu: nie cofaj, nie odkładaj i nie poprawiaj ich plików. Kodu w `rdzen/` nie zmieniasz.
 - Zwykły schemat to 10–25 wierszy i kilka minut. Gdy coś nie daje się zapisać w krótkiej postaci, zostaw szkic, idź dalej i zgłoś to w podsumowaniu.
 
 ## 2. Zasady wspólne
@@ -128,7 +128,11 @@ export default polaczenia({                           // s/s-cialo-suteczkowate.
 
 - Ustaw węzły tak, jak leżą (kora u góry, rdzeń u dołu). **Najwyżej 3–4 w rzędzie i ok. 12 w całości** – inaczej telefon nie pokaże tego czytelnie; więcej (ok. 18) mieści tylko pionowy słup z dopływami po bokach, 2–3 w rzędzie i bez nazw na liniach (np. `s/s-pien-wspolczulny.js`, `s/s-wspolczulny-szyja-i-glowa.js`). Jądra zbiorcze zamiast listy drobnych, tylko te połączenia, które niosą myśl schematu.
 - **Całość z częściami** (jądro i jego części, układ z członami): `ramki: { 'jadro-czerwienne': ['czesc-…', 'czesc-…'] }` – obwódka z nazwą wokół tych węzłów (ustaw je w `uklad` obok siebie, w jednym słupku albo rzędzie); połączenie może iść od ramki albo do niej (`jadro-czerwienne -> …`), a wybranie ramki zapala części. Wzór `s/s-jadro-czerwienne.js`.
-- Barwy połączeń: `ruch czucie przyw wspol`, bez podania złota. Kółko węzła: `id [ruch]` (`ruch czucie pw ws zwoj` – tu przywspółczulne i współczulne to `pw` i `ws`; dla dwóch warstw istoty czarnej `ciemna` i `rdzawa`). `a <-> b` to jedna linia z grotami na obu końcach; `[przer]` – linia przerywana, gdy połączenie jest niepewne. Krew zamiast płynu: `obieg({ plynie: 'tet' })` albo `'zyl'`.
+- Barwy połączeń: `ruch czucie przyw wspol`, bez podania złota (`z1`…`z5` – odcienie od jasnego do ciemnego, np. co wchodzi jasne, co wychodzi ciemne). Kółko węzła: `id [ruch]` (`ruch czucie pw ws zwoj` – tu przywspółczulne i współczulne to `pw` i `ws`; dla dwóch warstw istoty czarnej `ciemna` i `rdzawa`). `a <-> b` to jedna linia z grotami na obu końcach; `[przer]` – linia przerywana, gdy połączenie jest niepewne. Krew zamiast płynu: `obieg({ plynie: 'tet' })` albo `'zyl'`.
+- **Dużo węzłów w kilku kolumnach:** `tabela: 1` – na wąskim ekranie kolumny trzymają pion, napisy łamią się w krótkie wiersze, rysunek przewija się w dół (najwyżej ok. 12 rzędów po 3; przy 4 kolumnach litery są za małe). `ukladSzeroki` – te same węzły inaczej rozmieszczone na szeroki ekran.
+- **Ta sama struktura w drugim miejscu** (druga strona, inne piętro): `identyfikator#2 = napis` – wybranie zapala oba. Ramka może obejmować ramkę zapisaną wcześniej.
+- **Rysunek nad napisem węzła:** komórki `[kom1] [kom2] [komp] [komw] [komk]`, tkanka `[jadro] [pole] [blaszka] [peczek] [droga] [skrzyzowanie] [rzutowa] [kojarzeniowa] [spoidlowa]`.
+- **Karta** sama dopisuje „Włókna biegną z / do” (obieg: „Dopływa z / Płynie do”). Gdy kreski nie są włóknami ani przepływem (rozwój, podział, hormony): `bezKoncow: 1`. Bez impulsu: `umie: []`.
 
 ## 7. Przekrój, Przekrój narządu, Mapa skóry
 
