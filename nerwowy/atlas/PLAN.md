@@ -211,3 +211,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Uwagi: kontrola dotyku złagodzona w tych rodzinach (pole 6–12 px = uwaga) – sprawdzić palcem na tablecie; nowe wzorce nieoglądane w trybie nocnym; limit paczek obrazów do podniesienia (zlecone autorowi schematów).
 - Pracują (5 punktów): półkule z zewnątrz (Opus high), masowa produkcja schematów paczkami po 50 z arkuszami `schematy/_robocze/arkusz-paczka-N.png` (Sonnet xhigh), porządki 3 (Sonnet xhigh), wysyłka strony roboczej (Sonnet xhigh).
 - Gdy zwolnią się 2 punkty: okolice zmysłów (autor oka: `o-powieki-i-lzy`, potem ucho/błędnik/trąbka, język, skóra).
+
+### 30.12, ok. 22:00 – strona robocza wysłana, porządki 3 gotowe
+- Strona robocza: wersja `1798667154-5011` z commita `b87da80` (150 plików, wydanie 18,0 MB): pień, lista okolic mózgowia, nowe przekroje i drogi, 126 schematów. Sprawdzone przeze mnie odczytem: dostęp tylko właściciel.
+- Porządki 3 (commit `ae95689`): 11 widoków pnia w scenach, sprawdzian tekstu na wszystkich tekstach (0 do przepisania), próba dotykowa bez fałszywego alarmu, „Przetnij” na telefonie pokazuje nazwę nerwu.
+- Usterki po wysyłce: nerw odwodzący w oczodole nadal schowany po „Pokaż na postaci” i brak napisu „mózgowie” na telefonie (zlecone agentowi porządków); poszarpany pień pod przekrojem przednim wzgórza (dla autora okolic mózgowia); 8 okolic ponad 450 tys. trójkątów (najcięższa `o-szyja-gleboka` 844 tys.) i przekrój wzgórza 17–40 s do pełnego obrazu (etap płynności, po wynikach pomiaru z tabletu).
+- Uruchomione: ekran „Pomiar płynności” (Sonnet xhigh) – wejdzie do następnej wysyłki.
+- Koszty: wysyłka ok. 360 tys. tokenów Sonnet, porządki 3 ok. 290 tys., wygląd przekrojów ok. 280 tys. Opus.
