@@ -4,9 +4,10 @@
 //   node zbuduj.mjs wszystko                wspólny wynik: wyjscie/ (tylko osoba scalająca partię)
 // Zepsuty plik innego autora nie przeszkadza: przy jednym schemacie w ogóle nie jest czytany, przy „wszystko” zostaje pominięty i wypisany.
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { pathToFileURL } from 'node:url';
+import { zapewnij, sprzatnij, plytkiSchematu, KAT as PODKLADY } from './podklady.mjs';
 import { TU, ATLAS, rejestry, sceny, trybySceny, daneSchematu, esbuild, przegladarka, rozbij } from './dane.mjs';
 
-const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 34;                     // strona ma limit plików: na schematy przypada najwyżej 40 (UMOWA, p. 1)
+const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 17, LIMIT_OBRAZOW = 260 * 1024, NAJWIECEJ_OBRAZOW = 19;                     // strona ma limit plików: na schematy przypada najwyżej 40 (UMOWA, p. 1)
 const kb = n => (n / 1024).toFixed(1), gz = b => zlib.gzipSync(b, { level: 9 }).length;
 const wspolne = { bundle: true, minify: true, format: 'iife', target: ['es2020', 'safari15'], legalComments: 'none', charset: 'utf8', logLevel: 'silent', loader: { '.webp': 'dataurl', '.png': 'dataurl', '.json': 'json' } };
 /** w paczkach rdzeń nie jest powielany: import z rdzen/klocki.js zamienia się na obiekt AtlasSchematy.klocki */
@@ -21,7 +22,7 @@ async function paczka(es, nazwa, P) {
 }
 /** opis schematu odczytany z jego pliku (bez przeglądarki): rodzina, tytuły, temat */
 async function opis(es, p) {
-  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [], bez: s.bez || null, idy: s.idy || null };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
+  const r = await es.build({ ...wspolne, minify: false, format: 'esm', stdin: { contents: `import s from ${JSON.stringify(p)}; export default { id: s.id, rodzina: s.rodzina, tytul: s.tytul, la: s.la ?? null, temat: s.temat || [], bez: s.bez || null, idy: s.idy || null, calosc: s };`, resolveDir: TU, loader: 'js' }, write: false, platform: 'node' });
   return (await import('data:text/javascript;base64,' + Buffer.from(r.outputFiles[0].contents).toString('base64'))).default;
 }
 
@@ -30,7 +31,7 @@ function tekstSpisu(L) { const N = [...new Set(L.flatMap(s => s.cele))].sort(), 
 
 export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko, cicho = false } = {}) {
   const es = esbuild(), SC = sceny(), log = cicho ? () => {} : console.log, odrzucone = []; let S = [];
-  for (const x of lista) try { const p = plik(x), o = await opis(es, p), sc = SC.get(o.id); if (path.dirname(p) === path.join(TU, 's') && path.basename(p, '.js') !== o.id) throw new Error(`plik nazywa się inaczej niż schemat (id: ${o.id})`); S.push({ ...o, plik: p, sc, dane: daneSchematu(sc, o.temat, o.idy), wzor: !sc }); } catch (e) { odrzucone.push([x, bladBudowania(e)]); }
+  for (const x of lista) try { const p = plik(x), o = await opis(es, p), sc = SC.get(o.id); if (path.dirname(p) === path.join(TU, 's') && path.basename(p, '.js') !== o.id) throw new Error(`plik nazywa się inaczej niż schemat (id: ${o.id})`); const pl = plytkiSchematu(o.calosc); delete o.calosc; S.push({ ...o, pl, plik: p, sc, dane: daneSchematu(sc, o.temat, o.idy), wzor: !sc }); } catch (e) { odrzucone.push([x, bladBudowania(e)]); }
   if (!S.length) throw new Error('Nie ma czego zbudować.\n' + odrzucone.map(q => q.join(': ')).join('\n'));
   fs.rmSync(wyj, { recursive: true, force: true }); fs.mkdirSync(wyj, { recursive: true });
   // rdzeń i style; miniatura w spisie nie leży w .an-schemat, więc te same reguły obowiązują też w .sch-mini
@@ -41,9 +42,13 @@ export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko
   for (const s of S) try { s.waga = (await paczka(es, s.id, [s])).length; } catch (e) { odrzucone.push([s.id, bladBudowania(e)]); s.zly = 1; }
   S = S.filter(s => !s.zly); for (;;) { P.length = 0; for (const s of S) { const q = P[P.length - 1], sw = s.sc?.swiat || 'wzor'; if (q && q.swiat === sw && q.waga + s.waga <= limit) { q.L.push(s); q.waga += s.waga; } else P.push({ swiat: sw, waga: s.waga, L: [s] }); } if (P.length <= NAJWIECEJ_PACZEK) break; limit *= 1.2; }
   const nr = {}; for (const q of P) { const ile = P.filter(x => x.swiat === q.swiat).length; q.nazwa = `r-${q.swiat}` + (ile > 1 ? '-' + (nr[q.swiat] = (nr[q.swiat] || 0) + 1) : ''); W[q.nazwa + '.js'] = await paczka(es, q.nazwa, q.L); for (const s of q.L) s.paczka = q.nazwa; }
+  // podkłady przekrojów: malują się tylko brakujące; obrazy używane razem trafiają do wspólnych paczek p-*.js, a schemat wczytuje tylko swoje
+  if (wszystko) await sprzatnij(S.flatMap(s => s.pl.map(p => p.id))); const GR = zapewnij(S.flatMap(s => s.pl), { log }), OB = new Map(); let lim = LIMIT_OBRAZOW, B = []; for (const s of S) for (const p of s.pl) if (GR[p.id] && !OB.has(p.id)) { const w = 'data:image/webp;base64,' + fs.readFileSync(path.join(PODKLADY, p.id + '.webp')).toString('base64'); OB.set(p.id, { w, waga: w.length }); }
+  if (OB.size) for (;;) { B = []; for (const [id, q] of OB) { const b = B[B.length - 1]; if (b && b.waga + q.waga <= lim) { b.L.push(id); b.waga += q.waga; } else B.push({ waga: q.waga, L: [id] }); } if (B.length <= NAJWIECEJ_OBRAZOW) break; lim *= 1.15; }
+  B.forEach((b, i) => { b.nazwa = 'p-' + (i + 1); W[b.nazwa + '.js'] = Buffer.from(`self.AtlasSchematy.obrazy({${b.L.map(id => `${JSON.stringify(id)}:{g:${JSON.stringify(GR[id])},url:"${OB.get(id).w}"}`).join(',')}});`); }); const wPaczce = id => B.find(b => b.L.includes(id))?.nazwa;
   for (const f in W) fs.writeFileSync(path.join(wyj, f), W[f]);
   // co da się wybrać na gotowym rysunku – pytamy sam rysunek
-  const spis = S.map(s => ({ id: s.id, tytul: s.tytul, la: s.la, grupa: s.sc?.grupa || 'Wzory', kolej: s.sc?.kolej ?? 990000, forma: s.rodzina, tryb: s.sc?.tryb || 'uklad', tryby: trybySceny(s.sc).length > 1 ? trybySceny(s.sc) : undefined, okolice: s.sc?.okolice || [], temat: s.temat, cele: [], p: s.paczka })), zapisz = L => fs.writeFileSync(path.join(wyj, 'spis.js'), tekstSpisu(L)); zapisz(spis);
+  const spis = S.map(s => ({ id: s.id, tytul: s.tytul, la: s.la, grupa: s.sc?.grupa || 'Wzory', kolej: s.sc?.kolej ?? 990000, forma: s.rodzina, tryb: s.sc?.tryb || 'uklad', tryby: trybySceny(s.sc).length > 1 ? trybySceny(s.sc) : undefined, okolice: s.sc?.okolice || [], temat: s.temat, cele: [], p: s.paczka, o: ((L) => (L.length ? L : undefined))([...new Set(s.pl.map(p => wPaczce(p.id)).filter(Boolean))]) })), zapisz = L => fs.writeFileSync(path.join(wyj, 'spis.js'), tekstSpisu(L)); zapisz(spis);
   const b = await przegladarka().launch(), str = await b.newPage({ viewport: { width: 1280, height: 800 } }); fs.writeFileSync(path.join(wyj, '_cele.html'), `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="schematy.css"><body><div class="an"><div class="an-schemat" id="k" style="position:relative;width:1280px;height:800px"></div></div><script src="spis.js"></script><script src="schematy.js"></script>`);
   await str.goto(pathToFileURL(path.join(wyj, '_cele.html')).href);
   for (const q of spis) { const sc = SC.get(q.id), r = await str.evaluate(async ([id, lista]) => { const el = document.getElementById('k'), ekran = { urz: 'tablet', w: 1280, h: 800, pion: false, karta: null, wolne: { x: 0, y: 84, w: 1280, h: 716 } }; try { const s = await AtlasSchematy.otworz(el, { id, ekran, ruch: false, P: {} }), W = s.cele(); for (const x of lista) if (!W.includes(x) && s.jest(x)) W.push(x); s.zwolnij(); return { cele: W }; } catch (e) { return { blad: String(e.message || e).slice(0, 300) }; } }, [q.id, sc?.struktury || []]); if (r.blad) { odrzucone.push([q.id, 'nie rysuje się: ' + r.blad]); q.zly = 1; } else q.cele = r.cele; }

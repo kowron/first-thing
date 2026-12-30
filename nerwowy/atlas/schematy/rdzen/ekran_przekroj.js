@@ -2,13 +2,13 @@
 //   przekroj: { plytka, strona, drogi: ['droga-…'], ton, bez: [cel], dodaj: [{ n, cel, x, y }], pol: false – w pionie cała płytka (domyślnie prawa połowa, bo lewa jest jej odbiciem), dopisz(R, m) }
 import { Ekran } from './ekran.js';
 import { el, kl } from './nici.js';
-import { granice, podpisyPlytki } from './plytki.js';
+import { granicePelne as granice, podpisyPlytki, malowana } from './plytki.js';
 import { naWiersze } from './kartka.js';
 
 /** nazwy z rejestru dla pól zapisanych bez własnego napisu; poziomy ustawione pod sobą */
 function gotowa(p, I) {
   const naz = q => (q.cel && !q.n && !q.bezNazwy ? { ...q, n: (I[q.cel] || [q.cel])[0], cicho: q.od == null ? !!(I[q.cel] || [])[4] : !q.od } : q);
-  if (p.czesci) { let y = 0; return { ...p, czesci: p.czesci.map(c => { const g = granice(c.p), h = g.y1 - g.y0, w = { ...c, p: gotowa(c.p, I), x: 0, y: y - g.y0, gora: y }; y += h * 1.02 + 34; return w; }) }; } return { ...p, pola: p.pola.map(naz) };
+  if (p.czesci) { let y = 0; return { ...p, czesci: p.czesci.map(c => { const g = granice(c.p), h = g.y1 - g.y0, w = { ...c, p: gotowa(c.p, I), x: 0, y: y - g.y0, gora: y }; y += h * 1.02 + 34; return w; }) }; } return { ...p, pola: p.pola.filter(q => !(q.zp && (I[q.cel] || [])[4] === 2)).map(naz) };
 }
 const OPCJE = q => ({ strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, bez: q.bez || [] });
 /** nazwy, które pokazują się dopiero po dotknięciu: przy samym miejscu */
@@ -34,14 +34,14 @@ export class EkranPrzekroju extends Ekran {
     let p = gotowa(q.plytka, I); if (waski && p.wyzszy) p = gotowa(p.wyzszy(Math.min(640, Math.max(260, (H - 80) / ((W - kol - 62) / 200)))), I); const N0 = [...podpisyPlytki(p, OPCJE(q)), ...(q.dodaj || []).map(naz).map(s => (p.razy ? { ...s, y: s.y * p.razy } : s))], juz = new Set(), L = N0.filter(s => !s.cicho && !(s.cel && juz.has(s.cel)) && (juz.add(s.cel), true)); this.ciche = N0.filter(s => s.cicho && !juz.has(s.cel) && (juz.add(s.cel), true)); const C = this.ciche; for (const s of q.naglowki || []) L.push({ ...naz(s), y: (L.find(x => x.cel === s.przed)?.y ?? 0) - .01 }); L.sort((a, b) => a.y - b.y); const b = granice(p), sz = b.x1 - b.x0, wy = b.y1 - b.y0, dol = L.some(s => s.dol) ? 44 : 0, ile = L.filter(s => !s.dol).length;
     if (!waski) {
       if (!p.czesci && !p.warstwy && ile > (p.bezOdbicia ? 7 : 13)) { // po obu stronach: pola z lewej w lewo; płytka z odbicia – na przemian
-        const sr = (b.x0 + b.x1) / 2, K = L.filter(s => !s.dol), W = !p.bezOdbicia && !q.plytka.pola.some(s => s.strona) ? K.map((s, i) => (i % 2 && !s.wazne && !s.srodek ? { ...s, x: -s.x, l: 1 } : s)) : (() => { const S = K.slice().sort((a, c) => a.x - c.x), n = Math.max(ile - Math.ceil(ile * .6), Math.min(Math.ceil(ile * .6), S.filter(s => s.x < sr).length)); return S.map((s, i) => (i < n ? { ...s, l: 1 } : s)).sort((a, c) => a.y - c.y); })();
-        const skala = q.skala || Math.min(620 / sz, 600 / wy, 2.7), x = 640 - sr * skala, pd = sz * skala / 2, y = 438 - (b.y0 + b.y1) / 2 * skala - dol / 2, kol = lewo => { const l = W.filter(s => !!s.l === lewo); return { L: lewo ? l : [...l, ...L.filter(s => s.dol)], lewo, nx: 640 + (lewo ? -1 : 1) * Math.max(330, Math.min(390, pd + 64)), yo: 436, krok: Math.min(56, Math.max(36, wy * skala / Math.max(1, l.length))), wys: 650 }; };
+        const sr = (b.x0 + b.x1) / 2, K = L.filter(s => !s.dol), W = !p.bezOdbicia && !q.plytka.pola.some(s => s.strona) ? K.map((s, i) => (i % 2 && !s.wazne ? { ...s, x: -s.x, l: 1 } : s)) : (() => { const S = K.slice().sort((a, c) => a.x - c.x), n = Math.max(ile - Math.ceil(ile * .6), Math.min(Math.ceil(ile * .6), S.filter(s => s.x < sr).length)); return S.map((s, i) => (i < n ? { ...s, l: 1 } : s)).sort((a, c) => a.y - c.y); })();
+        const skala = q.skala || Math.min(640 / sz, 610 / wy, 3), x = 640 - sr * skala, pd = sz * skala / 2, y = 438 - (b.y0 + b.y1) / 2 * skala - dol / 2, kol = lewo => { const l = W.filter(s => !!s.l === lewo); return { L: lewo ? l : [...l, ...L.filter(s => s.dol)], lewo, nx: 640 + (lewo ? -1 : 1) * Math.max(330, Math.min(390, pd + 64)), yo: 436, krok: Math.min(56, Math.max(36, wy * skala / Math.max(1, l.length))), wys: 650 }; };
         return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y, skala, kolumny: [kol(true), kol(false)], szerokosc: 27, wysWiersza: 17 }) };
       }
       const skala = q.skala || Math.min((p.warstwy ? 520 : 700) / sz, 610 / wy, 2.7), x0 = p.warstwy || p.czesci ? 150 : 60, x = x0 - b.x0 * skala, prawo = x + b.x1 * skala, nx = p.warstwy || p.czesci ? prawo + 80 : Math.max(880, prawo + 90);
       return { klucz: 'caly', rysuj: R => rysuj(R, q, p, L, { C, x, y: 440 - (b.y0 + b.y1) / 2 * skala - dol / 2, skala, kolumny: [{ L, nx, yo: 436, krok: Math.min(p.warstwy ? 62 : 50, Math.max(34, wy * skala / Math.max(1, ile))), wys: 660 }], szerokosc: 34, wysWiersza: 17 }) };
     }
-    const pol = tel && q.pol !== false && b.x0 < -20 && !p.bezOdbicia && !p.pola.some(s => s.strona === -1);
+    const pol = tel && q.pol !== false && !malowana(p) && b.x0 < -20 && !p.bezOdbicia && !p.pola.some(s => s.strona === -1);
     if (tel && !pol && sz / wy > .8) { const N = L.filter(s => !s.naglowek), rz = Math.ceil(N.length / 2), wysP = Math.min(wy * (W - 24) / sz, Math.max(150, H - 40 - rz * 31)), sk = Math.max(29, Math.min(38, (H - 44 - wysP) / rz)), ph = Math.max(H, 44 + wysP + rz * sk); return { klucz: `nr${W}x${H}`, waski: 1, pole: [0, 0, W, ph], rysuj: R => rysujNumery(R, q, p, N, { C, W, wysP, sk, rz }) }; }
     // pion: płytka po lewej, nazwy po prawej, wszystko w szerokości ekranu
     const skala = Math.min((W - kol - (pol ? 74 : 62)) / (pol ? b.x1 + 14 : sz), (H - 60 - dol) / wy), wys = Math.max(H - 40, ile * (tel ? 26 : 30)), ph = Math.max(H, wys + 40), yo = ph / 2;

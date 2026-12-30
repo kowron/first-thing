@@ -4,6 +4,7 @@ import { Ekran } from './ekran.js';
 import { EkranDrogi } from './ekran_droga.js';
 import { EkranPrzekroju } from './ekran_przekroj.js';
 import { h } from './ekran.js';
+import { OBRAZY } from './plytki.js';
 
 const ja = document.currentScript?.src || '', BAZA = ja.replace(/[^/]*$/, ''), WERSJA = (ja.match(/\?.*$/) || [''])[0];   // paczki leżą obok tego pliku
 const S = new Map(), W = new Map();
@@ -17,13 +18,15 @@ function paczka(n, baza, wersja) {
   return W.get(n);
 }
 async function wez(id, o = {}) {
-  if (S.has(id)) return S.get(id); const w = (self.ATLAS_SCHEMATY || []).find(q => q.id === id); if (!w || !w.p) throw blad(`Nie ma schematu „${id}”.`, 'brak');
-  await paczka(w.p, o.baza, o.wersja); if (!S.has(id)) throw blad(`W paczce „${w.p}” nie ma schematu „${id}”.`, 'brak'); return S.get(id);
+  const w = (self.ATLAS_SCHEMATY || []).find(q => q.id === id); if (S.has(id) && !w?.o) return S.get(id); if (!w || !w.p) throw blad(`Nie ma schematu „${id}”.`, 'brak');
+  await Promise.all([w.p, ...(w.o || [])].map(n => paczka(n, o.baza, o.wersja))); if (!S.has(id)) throw blad(`W paczce „${w.p}” nie ma schematu „${id}”.`, 'brak'); return S.get(id);
 }
 self.AtlasSchematy = {
   wersja: 1, klocki,
   /** wołają to paczki */
   dodaj(L) { for (const s of L) S.set(s.id, s); },
+  /** podkłady przekrojów: { id płytki: { url, g } } */
+  obrazy(O) { for (const id in O) OBRAZY.set(id, O[id]); },
   async otworz(el, o) { try { const s = await wez(o.id, o); return new (klasa(s))(el, o, s); } catch (e) { o.P?.blad?.(e); throw e; } },
   /** mały, nieklikalny rysunek (pole 1280 : 800). o.zdjecie – to samo polecenie co P.zdjecie, dla schematów z obrazem bryły */
   async miniatura(id, el, o = {}) {

@@ -12,7 +12,7 @@
 //   w – gdzie stoi kropka odnośnika (domyślnie środek pola) · srodek: 1 – pole leży w linii pośrodkowej, więc jest jedno
 //   strona: 1 albo −1 – pole tylko po prawej albo tylko po lewej (np. po jednej stronie jądra, po drugiej drogi) · bezOdbicia: 1 przy całej płytce – rysunek podany w całości, bez odbijania (przekrój pośrodkowy, narząd)
 //   ukryte: 1 – część większego pola (róg przedni w całej istocie szarej): widać ją dopiero po wybraniu; ytnij: [y od, y do, x od?] – który kawałek kształtu k
-import { el } from './nici.js';
+import { el, kl } from './nici.js';
 const r1 = x => Math.round(x * 10) / 10;
 /** gładka zamknięta krzywa przez punkty → ścieżka */
 export function zamk(P, s = 1) { const n = P.length, k = s / 6; let d = `M${P[0][0]} ${P[0][1]}`; for (let i = 0; i < n; i++) { const a = P[(i - 1 + n) % n], b = P[i], c = P[(i + 1) % n], e = P[(i + 2) % n]; d += `C${r1(b[0] + (c[0] - a[0]) * k)} ${r1(b[1] + (c[1] - a[1]) * k)} ${r1(c[0] - (e[0] - b[0]) * k)} ${r1(c[1] - (e[1] - b[1]) * k)} ${c[0]} ${c[1]}`; } return d + 'Z'; }
@@ -39,6 +39,9 @@ export const rozciagnij = (k, f) => (k.d ? { ...k, tr: `scale(1 ${r1(f * 100) / 
 /** prostokąt, w którym mieści się płytka: { x0, y0, x1, y1 } */
 export function granice(p) { const X = [], Y = [], daj = k => { if (!k || typeof k === 'function') return; if (k.g) { X.push(k.g[0], k.g[2]); Y.push(k.g[1], k.g[3]); } else if (k.e) { X.push(k.e[0] - k.e[2], k.e[0] + k.e[2]); Y.push(k.e[1] - k.e[3], k.e[1] + k.e[3]); } else for (const q of k) { X.push(q[0]); Y.push(q[1]); } }; if (p.czesci) { const G = p.czesci.map(c => ({ ...granice(c.p), c })); return { x0: Math.min(...G.map(g => g.x0 + g.c.x)), x1: Math.max(...G.map(g => g.x1 + g.c.x)), y0: Math.min(...G.map(g => g.y0 + g.c.y)), y1: Math.max(...G.map(g => g.y1 + g.c.y)) }; } if (p.pole) return { x0: p.pole[0], y0: p.pole[1], x1: p.pole[2], y1: p.pole[3] }; for (const o of p.obrysy || (p.obrys ? [p.obrys] : [])) daj(o); if (!X.length) { for (const q of p.pola) (q.kilka || [q.k]).forEach(daj); if (!p.bezOdbicia) X.push(...X.map(x => -x)); } return { x0: Math.min(...X), x1: Math.max(...X), y0: Math.min(...Y), y1: Math.max(...Y) }; }
 
+/** jak wyżej, ale z tym, co na malowanej płytce wystaje poza obrys (korzenie, naczynia); 9 jednostek brzegu obrazu to miejsce na cień */
+export function granicePelne(p) { if (p.czesci) { const G = p.czesci.map(c => ({ ...granicePelne(c.p), c })); return { x0: Math.min(...G.map(g => g.x0 + g.c.x)), x1: Math.max(...G.map(g => g.x1 + g.c.x)), y0: Math.min(...G.map(g => g.y0 + g.c.y)), y1: Math.max(...G.map(g => g.y1 + g.c.y)) }; } const b = granice(p), o = p.id && !p.pole && OBRAZY.get(p.id); if (!o) return b; const [x0, y0, x1, y1] = o.g, r = p.razy || 1; return { x0: Math.min(b.x0, x0 + 9), x1: Math.max(b.x1, x1 - 9), y0: Math.min(b.y0, y0 * r + 9), y1: Math.max(b.y1, y1 * r - 12) }; }
+
 export const BARWY = { sz: 'url(#sch-p-sz)', sz2: 'url(#sch-p-sz2)', szH: 'url(#sch-p-szH)', cz: 'url(#sch-p-cz)', ru: 'url(#sch-p-ru)', pw: 'url(#sch-p-pw)', ws: 'url(#sch-p-ws)', pl: 'url(#sch-p-pl)', ci: 'url(#sch-p-ci)', wl: 'url(#sch-p-wl)', odn: '#FFFDF6', rubin: 'url(#sch-p-rubin)', spoidlo: '#FFF7E3', kora: 'url(#sch-p-szH)', ...Object.fromEntries(['kosc', 'chrzastka', 'miesien', 'tluszcz', 'skora', 'naskorek', 'sluz', 'gruczol', 'laczna', 'naczyniowka', 'siatkowka', 'szklo', 'swiatlo', 'tet', 'zyl', 'wlos', 'barwnik', 'nerw', 'wlokno'].map(b => [b, `url(#sch-p-${b})`])) };
 /** blada wersja barwy drogi: ta sama droga po drugiej stronie, o której teraz nie mowa */
 const BLADE = { ruch: '#F3C6D1', czucie: '#C8DBF6', wspol: '#BCE4D6', przyw: '#FBD8B4', z2: '#FBE6B4' };
@@ -55,13 +58,27 @@ export function srodekPola(q, cale) {
 export function drogaNaPlytce(p, id) { const d = (p.drogi || {})[id]; if (d) return d; const q = p.pola.find(s => s.cel === id && s.k); return q ? { n: q.n, k: q.k, kilka: q.kilka, w: srodekPola(q, p.bezOdbicia), os: srodekPola(q, p.bezOdbicia), srodek: q.srodek } : null; }
 
 let nr = 0;
+/** podkłady: obrazy tkanki wczytane z paczek p-*.js; id płytki → { url, g: [x0, y0, x1, y1] } */
+export const OBRAZY = new Map();
+export const malowana = p => !!p.id && OBRAZY.has(p.id);
+/** akcent wybranego pola: barwa czynności albo ametyst */
+const AKCENT = { cz: 'cz', ru: 'ru', pw: 'pw', ws: 'ws', zl: 'zl', pl: 'pl', jama: 'pl', tet: 'ru', krew: 'ru' };
+const polePow = k => (k.e ? Math.PI * k.e[2] * k.e[3] : k.d ? (k.g ? (k.g[2] - k.g[0]) * (k.g[3] - k.g[1]) * .5 : 0) : Array.isArray(k) ? Math.abs(k.reduce((a, p, i) => { const q = k[(i + 1) % k.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0)) / 2 : 0);
+/** malowana płytka: obraz tkanki, a na nim niewidoczne pola do dotykania. Strefa (pole dołożone przez schemat bez własnej tkanki) ma cienką granicę i lekkie zabarwienie */
+function rysujMalowana(q, p, { duzy, cele }) {
+  const { url, g } = OBRAZY.get(p.id); q.setAttribute('class', q.getAttribute('class') + ' ' + kl('malowana')); if (!duzy && p.obrys) el('path', { d: zamk(p.obrys, p.gladkosc), fill: 'none', stroke: 'none', class: 'plyta' }, q);
+  el('image', { href: url, x: g[0], y: g[1] * (p.razy || 1), width: g[2] - g[0], height: (g[3] - g[1]) * (p.razy || 1), preserveAspectRatio: 'none', class: 'tkanka' }, q); if (!cele && !p.pola.some(s => s.strefa)) return;
+  // mniejsze pole leży na większym, więc palec trafia w szczegół, a obok niego – w całość
+  for (const s of p.pola.filter(s => (s.cel || s.strefa) && (s.k || s.kilka) && (cele || s.strefa)).map(s => [s, (s.kilka || [s.k]).reduce((a, k) => a + polePow(k), 0)]).sort((a, b) => b[1] - a[1]).map(q => q[0])) { const h = el('g', { class: 'pole ak-' + (s.ak || AKCENT[s.b] || 'am') + (s.strefa ? ' strefa' : '') + (s.strefa && !s.b ? ' pusta' : ''), 'data-cel': cele ? s.cel : null }, q), L = s.kilka || [s.k], bok = p.bezOdbicia || s.srodek;
+    for (const k of L) for (const w of k.cienki || s.cienkie ? [{ class: 'zapas' }, {}] : [{}]) { const a = { ...w, gladkosc: s.gladkosc ?? p.gladkosc, 'fill-rule': 'evenodd' }; if (s.ytnij) { const id = `sch-ytnij-${++nr}`, c = el('clipPath', { id }, h), [y0, y1, x0 = 0] = s.ytnij; for (const x of x0 ? [-400, x0] : [-400]) el('rect', { x, y: y0, width: x0 ? 400 - x0 : 800, height: y1 - y0 }, c); a['clip-path'] = `url(#${id})`; } if (bok) { ksztalt(h, s.srodek && !p.bezOdbicia && Array.isArray(k) ? symetria(k) : k, a); continue; } if (s.strona !== -1) ksztalt(h, k, a); if (s.strona !== 1) ksztalt(h, lustro(k), a); } }
+}
 /** Rysuje płytkę. o: { strona: −1 | 1 – po której stronie obrazu biegnie omawiana droga; duzy – więcej światła i linii; ton – barwa drogi; drogi: ['droga-…'] – które zaznaczyć; cele – pola do dotykania } */
 export function rysujPlytke(g, p, { strona = 1, duzy = false, ton = 'ruch', drogi = [], cele = false } = {}) {
   if (p.czesci) { for (const c of p.czesci) rysujPlytke(el('g', { transform: `translate(${c.x} ${c.y})` }, g), c.p, { strona, duzy, ton, drogi, cele }); return g; }
   const q = el('g', { class: 'tkanki' }, g), d = p.obrys && zamk(p.obrys, p.gladkosc);
-  if (p.kora) return rysujKore(q, p, d, { duzy, cele });
-  for (const d of (p.obrysy || (p.obrys ? [p.obrys] : [])).map(o => zamk(o, p.gladkosc))) { el('path', { d, fill: 'url(#sch-p-plyta)', stroke: '#fff', 'stroke-width': duzy ? 5 : 4, class: 'plyta' }, q); el('path', { d, fill: 'none', stroke: '#A893CF', 'stroke-width': duzy ? 1.4 : 2 }, q); }
-  for (const s of p.pola) pole(q, s, { duzy, cele, cale: p.bezOdbicia });
+  const mal = malowana(p); if (mal) rysujMalowana(q, p, { duzy, cele }); else if (p.kora) return rysujKore(q, p, d, { duzy, cele });
+  if (!mal) for (const d of (p.obrysy || (p.obrys ? [p.obrys] : [])).map(o => zamk(o, p.gladkosc))) { el('path', { d, fill: 'url(#sch-p-plyta)', stroke: '#fff', 'stroke-width': duzy ? 5 : 4, class: 'plyta' }, q); el('path', { d, fill: 'none', stroke: '#A893CF', 'stroke-width': duzy ? 1.4 : 2 }, q); }
+  if (!mal) for (const s of p.pola) pole(q, s, { duzy, cele, cale: p.bezOdbicia });
   const dr = el('g', { class: 'drogi' }, q);
   for (const id of drogi) {
     const s = drogaNaPlytce(p, id); if (!s) continue; const h = cele ? el('g', { class: 'pole wazne', 'data-cel': id }, dr) : dr;
