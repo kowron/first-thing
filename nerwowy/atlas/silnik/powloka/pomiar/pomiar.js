@@ -45,8 +45,13 @@ class Pomiar {
     this.el = h('div', { class: 'an-pom', role: 'dialog', 'aria-label': 'Pomiar płynności' }, h('div', { class: 'an-pom-karta an-mleko' },
       h('div', { class: 'an-pom-tekst' }, h('b', {}, 'Mierzę płynność'), h('p', {}, 'Nie dotykaj ekranu. Atlas sam przejdzie przez kilka miejsc – do dwóch minut.'), this.co, h('div', { class: 'an-pom-pasek' }, this.pasek)),
       h('button', { type: 'button', class: 'an-guzik an-szklo an-pom-przerwij', onclick: () => this.przerwij() }, h('span', {}, 'Przerwij'))));
-    P.el.append(this.el); P.wyjmij(this.el); this.biegnij();
+    P.el.append(this.el); P.wyjmij(this.el);
+    // tablet, którego nikt nie dotyka przez dwie minuty, sam wygasiłby ekran i przerwał pomiar; gdzie przeglądarka nie umie go przytrzymać, trudno
+    if (navigator.wakeLock) navigator.wakeLock.request('screen').then(b => { if (this.stan === 'biegnie') this.blokada = b; else b.release().catch(() => { }); }, () => { });
+    this.biegnij();
   }
+  /** ekran znów może gasnąć */
+  pusc() { if (this.blokada) this.blokada.release().catch(() => { }); this.blokada = null; }
 
   // ——— czekanie (każde da się przerwać) ———
   async czekaj(p) { const w = await Promise.race([p, this.sygnal]); if (this.stop) throw STOP; return w; }
@@ -159,7 +164,7 @@ class Pomiar {
     return h('table', { class: 'an-pom-tab' }, h('thead', {}, h('tr', {}, ['Miejsce', 'Wczytanie', 'W ruchu', 'Ocena'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, this.wyniki.map(wiersz)));
   }
   wynik() {
-    this.stan = 'wynik'; this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.el.remove();
+    this.stan = 'wynik'; this.pusc(); this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.el.remove();
     const tekst = [this.urzadzenie(), ...this.wyniki.map((w, i) => `${i + 1}. ${w.n}: ${linia(w)}`)].join('\n');
     this.pole = h('textarea', { class: 'an-pom-pole', readonly: true, spellcheck: 'false', 'aria-label': 'Wynik jako tekst do skopiowania' }); this.pole.value = tekst; this.mowi = h('p', { class: 'an-pom-mowi', role: 'status' });
     this.el = h('section', { class: 'an-pom-wyniki', role: 'dialog', 'aria-label': 'Wynik pomiaru płynności' }, h('div', { class: 'an-pom-kol' },
@@ -181,7 +186,7 @@ class Pomiar {
     if (this.stan !== 'biegnie') return; this.stop = true; this.daj(); const p = this.wTrakcie, id = this.schematId; this.zamknij(); this.sprzatnij(); this.P.komunikat(t);
     if (p) p.then(() => { const a = this.P.schematy.akt; if (a && a.s.id === id) this.P.schematy.zamknij(true); }, () => { });          // schemat, który jeszcze się otwierał, zamyka się, gdy dojdzie
   }
-  zamknij() { this.stan = 'zamkniety'; this.ob.disconnect(); removeEventListener('keydown', this.fKl, true); document.removeEventListener('visibilitychange', this.fWid); this.el.remove(); this.po(); }
+  zamknij() { this.stan = 'zamkniety'; this.pusc(); this.ob.disconnect(); removeEventListener('keydown', this.fKl, true); document.removeEventListener('visibilitychange', this.fWid); this.el.remove(); this.po(); }
   zwolnij() { this.stop = true; this.daj(); if (this.stan !== 'zamkniety') this.zamknij(); }
   /** „wstecz” i Escape */
   cofnij() { if (this.stan === 'biegnie') { this.przerwij(); return true; } if (this.stan === 'wynik') { this.zamknij(); return true; } return false; }
