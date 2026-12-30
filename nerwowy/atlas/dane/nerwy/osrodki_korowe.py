@@ -18,7 +18,7 @@ Pk = dict(paczka='kora-pola')
 for k_, (pl, barwa) in POLA.items():
     barwa = mieszaj(barwa, KORA, .34 if 'asocj' not in k_ else 0)                                    # światło w atlasie podbija nasycenie, więc pole jest bliżej barwy kory
     b = B[k_]; O.bryla(pl, b['v'], b['t'], n=b['n'], a=b['a'], bryla_=k_, mat='mozg', strona='L+P', czesc=True, zr='allen', **Pk); O.B[k_]['n'] = barwa
-    for q in OBW[k_]: b = B[q]; i = q.replace('~', '-brzeg-'); O.dolacz(pl, i, b['v'], b['t'], n=b['n'], a=b['a'], mat='mozg', strona='L+P', czesc=True, zr='allen', **Pk); O.B[i]['n'] = mieszaj(KORA, barwa, int(q[-1])/(len(OBW[k_])+1))
+    for q in OBW[k_]: b = B[q]; i = q.replace('~', '-brzeg-'); O.dolacz(pl, i, b['v'], b['t'], n=b['n'], a=b['a'], mat='mozg', strona='L+P', czesc=True, zr='allen', **Pk); O.B[i]['n'] = mieszaj(KORA, barwa, int(q[-1])/(len(OBW[k_])+1)); O.B[i].update(kt=O.B[k_].get('kt') or O.B[i].get('kt'))                    # napis zawsze wskazuje środek pola, nigdy obwódkę
     O.pola_ciecia = getattr(O, 'pola_ciecia', {}); O.pola_ciecia.pop(slug(pl), None); next(s for s in O.S if s['id'] == slug(pl))['bryly'] = ID(k_)
 zb = lambda pl, *L, **kw: O.z_podstawy(pl, *ID(*L), **kw)
 zb('kora ruchowa', *RU); zb('kora czuciowa', *CZ); zb('kora wzrokowa', *WZ); zb('kora słuchowa', *SL); zb('kora węchowa', *WE, poziom=3); zb('wtórna kora węchowa', 'pole-srodwechowe', poziom=4); zb('pola rzutowe', *RU, *CZ, *WZ, *SL, 'kora-smakowa', *WE, poziom=3); zb('pola kojarzeniowe', *AS, poziom=3); O.z_podstawy('kora mózgu', *WSZYSTKIE)

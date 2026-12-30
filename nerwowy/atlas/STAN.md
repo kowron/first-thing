@@ -169,6 +169,8 @@
   - **Bruzda** to płat od wargi do wargi w barwie kory, który ciemnieje dopiero w głąb: szwu nie widać, a da się jej dotknąć. **Ośrodek** to rdzeń i trzy coraz bledsze obwódki (`<pole>-brzeg-1…3`), więc brzeg jest miękki bez szkła. Barwę bryły można teraz podać wprost: `O.B[id]['n'] = '#…'`.
   - **Jeden płat naraz**: pozostałe zakręty są zdjęte, a pod nimi widać istotę białą. Cięcie pośrodkowe do użycia w innych okolicach: `CIECIE` i `CI_NAZWY` w `_polkule.py`.
   - **Przeniesione z okolicy wzgórza**: bruzdy środkowa i ostrogowa, kora ruchowa, przedruchowa, czuciowa, wzrokowa, słuchowa.
+  - Punkt napisu ośrodka jest przypięty do rdzenia pola (`kt` obwódek = `kt` rdzenia); inaczej napis potrafi wskazać sąsiednie pole.
+  - Opuszka i pasmo węchowe, skrzyżowanie i pasmo wzrokowe mają w rejestrze okolicę `o-podstawa-czaszki`, więc szukanie z postaci otwiera ją, a nie `o-podstawa-mozgowia`.
   - Nadal nie ma: numerów pól na mapie (nie ma ich w rejestrze jako podpisów), rozsuwania półkul po dotknięciu szczeliny podłużnej, kolejności części ciała na zakrętach przed- i zaśrodkowym.
 
 ## Pomiar płynności (wydanie robocze)
@@ -177,3 +179,4 @@
 - **Wersja końcowa: `PRZYCISK_POMIARU = False` w `narzedzia/zbuduj.py`** i zbudować od nowa – w `atlas.js` nie ma wtedy przycisku, a plików `pomiar.*` nie ma wcale.
 - Zaczep w silniku (tylko dodający): `silnik/src/index.js` zapisuje `a.tOtwarcia` i `a.tGotowy` (początek i koniec otwierania atlasu) – z nich jest czas wczytania „całej postaci”. Reszta korzysta z tego, co już było: `rozwijanie.poKlatce`, `diag()`, `K.v` (obrót jak po machnięciu palcem), `klatek`, `dpr`.
 - Liczby z prób tutaj są z przeglądarki bez karty graficznej i nie mówią nic o tablecie; pierwsze prawdziwe dadzą wyniki właściciela.
+- Dwie zaległe usterki telefonu (oko) poprawione w `oko/src`: telefon trzymany poziomo (szerokość od 700 px, wysokość poniżej 500 px; klasa `an-nisko`) ma jeden rząd sterowania przy dole i przełącznik widoków nie nachodzi już na kartę, suwak ani napisy; po zmianie widoku nazwy części stają od razu (`tetnica-oczna`: stary podpis nie zostaje pod kartą). Nie sprawdzane: telefony węższe niż 700 px w poziomie.
