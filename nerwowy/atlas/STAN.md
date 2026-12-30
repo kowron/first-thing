@@ -170,3 +170,10 @@
   - **Jeden płat naraz**: pozostałe zakręty są zdjęte, a pod nimi widać istotę białą. Cięcie pośrodkowe do użycia w innych okolicach: `CIECIE` i `CI_NAZWY` w `_polkule.py`.
   - **Przeniesione z okolicy wzgórza**: bruzdy środkowa i ostrogowa, kora ruchowa, przedruchowa, czuciowa, wzrokowa, słuchowa.
   - Nadal nie ma: numerów pól na mapie (nie ma ich w rejestrze jako podpisów), rozsuwania półkul po dotknięciu szczeliny podłużnej, kolejności części ciała na zakrętach przed- i zaśrodkowym.
+
+## Pomiar płynności (wydanie robocze)
+
+- Na ekranie startowym atlasu (cała postać) stoi przycisk „Pomiar płynności”. Sam przechodzi przez 11 miejsc (lista `STACJE` w `silnik/powloka/pomiar/pomiar.js`), mierzy czas do pierwszego i pełnego obrazu oraz ok. 3 s ruchu i pokazuje wynik z przyciskiem „Kopiuj wynik”. Niczego nie wysyła ani nie zapisuje. Moduł to osobne pliki `pomiar.js` i `pomiar.css`, pobierane dopiero po dotknięciu (`silnik/powloka/plynnosc.js`). Próba: `node narzedzia/testy/miernik.mjs` (cztery ekrany, kilka minut na ekran – puszczać w tle).
+- **Wersja końcowa: `PRZYCISK_POMIARU = False` w `narzedzia/zbuduj.py`** i zbudować od nowa – w `atlas.js` nie ma wtedy przycisku, a plików `pomiar.*` nie ma wcale.
+- Zaczep w silniku (tylko dodający): `silnik/src/index.js` zapisuje `a.tOtwarcia` i `a.tGotowy` (początek i koniec otwierania atlasu) – z nich jest czas wczytania „całej postaci”. Reszta korzysta z tego, co już było: `rozwijanie.poKlatce`, `diag()`, `K.v` (obrót jak po machnięciu palcem), `klatek`, `dpr`.
+- Liczby z prób tutaj są z przeglądarki bez karty graficznej i nie mówią nic o tablecie; pierwsze prawdziwe dadzą wyniki właściciela.

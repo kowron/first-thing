@@ -22,6 +22,7 @@ from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
 from nerwy import GOTOWE, DANE, MOJE, lacina, odbicie, pliki_gotowe, skrot, slug, zapisz_plik
 
 PACZKI = WSPOLNE = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'; WYJSCIE = ATLAS/'silnik/wyjscie'
+PRZYCISK_POMIARU = True                                                    # „Pomiar płynności” na ekranie startowym: wydanie robocze. WERSJA KOŃCOWA: False (i zbudować od nowa)
 KAT = None                                                                 # katalog autora okolicy; None = wspólne wyniki
 def gotowe(): return pliki_gotowe(KAT)
 KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
@@ -482,12 +483,13 @@ def bryly(ktore=None):
 def strona(kompiluj=True, schematy=None, z_indeksem=True):
     """strona atlasu: index.html + atlas.js + atlas.css + grafika/ + paczki/ + schematy/ – działa z dysku i po wstawieniu na serwer. kompiluj=False: silnik i powłoka ze wspólnego silnik/wyjscie"""
     PROBA.mkdir(parents=True, exist_ok=True)
-    if kompiluj or not (WYJSCIE/'atlas.js').exists(): subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs'), '--do', str(WYJSCIE)], check=True)
+    if kompiluj or not (WYJSCIE/'atlas.js').exists(): subprocess.run(['node', str(ATLAS/'silnik/zbuduj.mjs'), '--do', str(WYJSCIE)], check=True, env={**os.environ, 'ATLAS_POMIAR': '1' if PRZYCISK_POMIARU else '0'})
     if PACZKI != PROBA/'paczki':
         shutil.rmtree(PROBA/'paczki', ignore_errors=True); (PROBA/'paczki').mkdir()
         for f in PACZKI.glob('*.js'): shutil.copy(f, PROBA/'paczki')
     if WYJSCIE != PROBA:
         for f in ('atlas.js', 'atlas.css'): shutil.copy(WYJSCIE/f, PROBA)
+        for f in ('pomiar.js', 'pomiar.css'): (PROBA/f).unlink(missing_ok=True); (WYJSCIE/f).exists() and shutil.copy(WYJSCIE/f, PROBA)
         shutil.copytree(WYJSCIE/'grafika', PROBA/'grafika', dirs_exist_ok=True)
     sch = Path(schematy) if schematy else ATLAS/'schematy/wyjscie'; shutil.rmtree(PROBA/'schematy', ignore_errors=True); (PROBA/'schematy').mkdir()      # umowa: UMOWA_SCHEMATY.md, p. 1
     if (sch/'spis.js').exists(): shutil.copytree(sch, PROBA/'schematy', dirs_exist_ok=True)
