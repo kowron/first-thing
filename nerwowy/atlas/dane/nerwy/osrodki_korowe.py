@@ -2,7 +2,7 @@
 from _polkule import *
 # jedna rodzina barw tkanki: ruch cieplejszy, czucie wrzosowe, wzrok chłodny, słuch i mowa ochrowe, kojarzenie jasne
 POLA = {'pierwotna-kora-ruchowa': ('pierwotna kora ruchowa', '#B4665A'), 'kora-przedruchowa': ('kora przedruchowa', '#CC8A78'), 'dodatkowe-pole-ruchowe': ('dodatkowe pole ruchowe', '#BE7E62'), 'korowy-osrodek-spojrzenia-w-bok': ('korowy ośrodek spojrzenia w bok', '#A9764E'),
-        'pierwotna-kora-czuciowa': ('pierwotna kora czuciowa', '#96708C'), 'wtorna-kora-czuciowa': ('wtórna kora czuciowa', '#B997A6'), 'drugie-przedstawicielstwo-czuciowe': ('drugie przedstawicielstwo czuciowe', '#A27F92'),
+        'pierwotna-kora-czuciowa': ('pierwotna kora czuciowa', '#A37F8A'), 'wtorna-kora-czuciowa': ('wtórna kora czuciowa', '#BC9CA0'), 'drugie-przedstawicielstwo-czuciowe': ('drugie przedstawicielstwo czuciowe', '#A88790'),
         'pole-prazkowe': ('pole prążkowe', '#6F6F8E'), 'pole-przyprazkowe': ('pole przyprążkowe', '#8F8CA2'), 'pole-okoloprazkowe': ('pole okołoprążkowe', '#AEA3AD'),
         'pierwotna-kora-sluchowa': ('pierwotna kora słuchowa', '#A07A50'), 'wtorne-pole-sluchowe': ('wtórne pole słuchowe', '#BE9A78'), 'osrodek-ruchowy-mowy': ('ośrodek ruchowy mowy', '#A46C44'), 'osrodek-czuciowy-mowy': ('ośrodek czuciowy mowy', '#BE925E'),
         'kora-smakowa': ('kora smakowa', '#97713F'), 'kora-wyspowa': ('kora wyspowa', '#B58474'), 'pierwotna-kora-wechowa': ('pierwotna kora węchowa', '#8A8066'), 'pole-srodwechowe': ('pole śródwęchowe', '#ABA283'),
