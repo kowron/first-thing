@@ -1,6 +1,6 @@
 // KLOCKI – jedyny plik, z którego importują schematy, płytki i wspólne rysunki:  import { schemat, symetria, elipsa } from '../rdzen/klocki.js';
 export { el, krzywa, sciezka } from './nici.js';
-export { symetria, elipsa, zamk, pas, pierscien } from './plytki.js';
+export { symetria, elipsa, zamk, pas, pierscien, gniazda, podklad, przesun, zWolumenu, linijka } from './plytki.js';
 
 export { schemat } from './opis.js';
 export { drzewko, naczynia, waskieDrzewko } from './rodziny/drzewko.js';

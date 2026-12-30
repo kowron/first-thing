@@ -67,15 +67,15 @@ class Pole:
         kt = kt+np.deg2rad(s.o.get('chwiej', 5))*s.szum(14/s.gr); r = np.cos(kt).astype('f4'), np.sin(kt).astype('f4'); s._z = k, r; return r
     def neurony(s, c, gest):
         """rozrzucone ciała komórek z krótkimi wypustkami – jądro pod lupą"""
-        H, W = s.ks; N = 3; im = Image.new('L', (W*N, H*N)); dr = ImageDraw.Draw(im); K = np.argwhere(gauss((s.m > .5).astype('f4'), 1.2*s.px) > .8); wl = s.o.get('neuron', .85)*s.px*N; ile = int(len(K)/s.px**2*gest*.02)
+        H, W = s.ks; N = 3; im = Image.new('L', (W*N, H*N)); dr = ImageDraw.Draw(im); K = np.argwhere(gauss((s.m > .5).astype('f4'), 1.2*s.px) > .8); wl = s.o.get('neuron', .75)*s.px*N; ile = int(len(K)/s.px**2*gest*.02)
         zaj = []
         for y, x in K[s.rng.integers(0, max(1, len(K)), ile*3)] if len(K) else []:
             if len(zaj) >= ile: break
             if any((y-a)**2+(x-b)**2 < (3.1*wl/N)**2 for a, b in zaj): continue
             zaj.append((y, x)); r = wl*s.rng.uniform(.75, 1.25); n = int(s.rng.integers(4, 7)); a0 = s.rng.uniform(0, 6.28); P = []
-            for k in range(2*n): q = r*(s.rng.uniform(1.5, 2.6) if k % 2 == 0 else .62); a = a0+np.pi*k/n+s.rng.uniform(-.15, .15); P.append((x*N+q*np.cos(a), y*N+q*np.sin(a)))
+            for k in range(2*n): q = r*(s.rng.uniform(1.15, 2.) if k % 2 == 0 else .72); a = a0+np.pi*k/n+s.rng.uniform(-.15, .15); P.append((x*N+q*np.cos(a), y*N+q*np.sin(a)))
             dr.polygon(P, fill=int(s.rng.uniform(150, 235)))
-        m = gauss(np.asarray(im.resize((W, H), Image.BOX), 'f4')/255, .12*s.px); return mieszaj(c, rgb(s.o.get('neuron_barwa', '#6E4238')), m*.72)
+        m = gauss(np.asarray(im.resize((W, H), Image.BOX), 'f4')/255, .16*s.px); return mieszaj(c, rgb(s.o.get('neuron_barwa', '#6E4238')), m*.58)
     def wlokna(s, grub, dl, w=None):
         """włókna o tej grubości i długości"""
         dx, dy = s.kier(w); kr = 26; a = _smugi(s.szum(grub), dx, dy, kr, max(.7, dl*s.gr*s.px/kr)); return (a-a.mean())/max(a.std(), 1e-6)
@@ -95,7 +95,7 @@ def nerwowa(p, kol, wl=.5, ziarno=1., plamy=1., kropki=0., dl=16, grub=1.):
     c = np.ones((*p.ks, 3), 'f4')*rgb(kol); du, sr, dr = p.szum(24), p.szum(6), p.szum(.8); si = p.o.get('sila', 1)*wl; lum = 1+plamy*(.014*du+.013*sr)+ziarno*.013*dr; h = .018*dr*ziarno
     if si: f1, f2 = p.wlokna(.75*grub, dl), p.wlokna(2.1*grub, dl*1.7); lum += si*(.021*f1+.019*f2); h = h+si*(.035*f1+.045*f2)
     if kropki:                                                              # pęczki przecięte w poprzek: jaśniejsze środki, ciemniejsze przegródki
-        a, b, i, los = p.komorki(3.4*p.o.get('peczki', 1)); sz = np.exp(-(b/.16)**2); lum += kropki*(.030*(los[i]-.5)*2-.085*sz+.02); h = h+kropki*(.5*np.clip(b*2, 0, 1))
+        a, b, i, los = p.komorki(2.7*p.o.get('peczki', 1)); sz = np.exp(-(b/.2)**2); lum += kropki*(.022*(los[i]-.5)*2-.05*sz+.012); h = h+kropki*.13*np.clip(b*2, 0, 1)
     c = _odcien(c, lum); c = c+((.35*sr+.45*du)*.35)[..., None]*np.array([.012, .000, -.006], 'f4')*plamy
     ne = p.o.get('neurony', 0)
     if ne: c = p.neurony(c, ne)
@@ -148,9 +148,9 @@ def mikro(p, kol, jadro='#7A5785', wiel=5., gest=1., rozm=.26, blony=.25, splasz
 
 T = {
     # układ nerwowy
-    'biala': (nerwowa, dict(kol='#F8EADD', wl=.75)), 'wlokna': (nerwowa, dict(kol='#F8EDE0', wl=1.35, dl=24)), 'peczek': (nerwowa, dict(kol='#FAF0E4', wl=.12, kropki=.8)), 'mieszana': (nerwowa, dict(kol='#DBC6B7', wl=.75, plamy=1.5)), 'siatkowata': (nerwowa, dict(kol='#D3BAAB', wl=.6, plamy=2.2, kropki=.35)),
-    'szara': (nerwowa, dict(kol='#BD9B8E', wl=.10, plamy=1.25)), 'szara-jasna': (nerwowa, dict(kol='#CCB0A3', wl=.12, plamy=1.2)), 'galaretowata': (nerwowa, dict(kol='#D8C2B7', wl=.10, ziarno=.6)), 'szara-ruch': (nerwowa, dict(kol='#B5877B', wl=.06, plamy=1.3)), 'szara-czucie': (nerwowa, dict(kol='#AE9794', wl=.06, plamy=1.3)), 'szara-auto': (nerwowa, dict(kol='#BB9A7B', wl=.06, plamy=1.3)),
-    'czarna': (nerwowa, dict(kol='#5F4C47', wl=.10, plamy=3.2, ziarno=2.4)), 'czerwienne': (nerwowa, dict(kol='#CF917B', wl=.35, plamy=1.4)), 'sinawe': (nerwowa, dict(kol='#8A8597', wl=0, ziarno=2)), 'kora': (kora_, dict(kol='#BF9C90')), 'splot': (splot_, {}),
+    'biala': (nerwowa, dict(kol='#F8EADD', wl=.75)), 'wlokna': (nerwowa, dict(kol='#F8EDE0', wl=1.35, dl=24)), 'peczek': (nerwowa, dict(kol='#F6EADE', wl=.12, kropki=.8)), 'mieszana': (nerwowa, dict(kol='#DBC6B7', wl=.75, plamy=1.5)), 'siatkowata': (nerwowa, dict(kol='#D3BAAB', wl=.6, plamy=2.2, kropki=.35)),
+    'szara': (nerwowa, dict(kol='#BD9B8E', wl=.10, plamy=1.25)), 'szara-jasna': (nerwowa, dict(kol='#CCB0A3', wl=.12, plamy=1.2)), 'galaretowata': (nerwowa, dict(kol='#D8C2B7', wl=.10, ziarno=.6)), 'szara-ruch': (nerwowa, dict(kol='#B48E82', wl=.06, plamy=1.3)), 'szara-czucie': (nerwowa, dict(kol='#AF9C95', wl=.06, plamy=1.3)), 'szara-auto': (nerwowa, dict(kol='#BBA085', wl=.06, plamy=1.3)),
+    'czarna': (nerwowa, dict(kol='#5F4C47', wl=.10, plamy=3.2, ziarno=2.4)), 'czerwienne': (nerwowa, dict(kol='#C79C8C', wl=.35, plamy=1.4)), 'sinawe': (nerwowa, dict(kol='#938D9A', wl=0, ziarno=2)), 'kora': (kora_, dict(kol='#BF9C90')), 'splot': (splot_, {}),
     'zwoj': (zraziki, dict(kol='#DDB79E', ciemny='#B98F78', wiel=4, polysk=.5, wyp=.5)), 'nerw': (rurka, dict(kol='#F4E8D2', ciemny='#C4A98C', wl=1.5, polysk=.6)), 'nerw-przekroj': (peczki_, dict(kol='#EAD6B0', ciemny='#FBF3E3', wiel=9)),
     # opony, płyny, jamy
     'twardowka-opona': (zbilgotna, dict(kol='#E2D3C4', kontr=.7)), 'pajecza': (blona, dict(kol='#E8DAD0', zyly=.5)), 'miekka': (blona, dict(kol='#DDB6A8')), 'plyn': (szklista, dict(kol='#B9C9CF', jasny='#D9E3E5', polysk=.7)), 'jama': (swiatlo, dict(dno='#3B2826', sciana='#B58E80')), 'powietrze': (swiatlo, dict(dno='#5A403B', sciana='#D7A698')),
@@ -166,7 +166,7 @@ T = {
     'm-nablonek': (mikro, dict(kol='#E7B9BC')), 'm-plaski': (mikro, dict(kol='#EBC3BF', wiel=7, splaszcz=2.6, rozm=.2)), 'm-walcowaty': (mikro, dict(kol='#E6B7BC', wiel=9, splaszcz=.42, rozm=.34)), 'm-geste': (mikro, dict(kol='#C9A6BC', wiel=2.6, rozm=.4, blony=.1)), 'm-rzadkie': (mikro, dict(kol='#EBCDCB', wiel=8, gest=.55, rozm=.16, blony=0)), 'm-wlokniste': (zbilgotna, dict(kol='#EAC0C2', drugi='#F4DCDA', kontr=.7, falist=12)), 'm-splotowate': (nerwowa, dict(kol='#EBD0D0', wl=.2, ziarno=1.8)), 'm-duze': (mikro, dict(kol='#E9C8C6', wiel=13, rozm=.26, gest=.8, blony=.35)), 'm-slupki': (mikro, dict(kol='#DDB8C4', wiel=6, splaszcz=.16, gest=0, blony=.9)),
 }
 # domyślna miękkość brzegu (jedn.), cienka granica [barwa, szerokość, krycie] i uniesienie ponad sąsiada
-BRZEG = {**{k: (.9, ('#8E6355', .55, .34), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (.9, ('#B08B74', .5, .30), .4), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
+BRZEG = {**{k: (1.5, ('#8E6355', .6, .24), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (1.5, ('#A98672', .8, .20), .12), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
 
 class Obraz:
     def __init__(s, z):

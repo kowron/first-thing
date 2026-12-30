@@ -13,3 +13,7 @@ Zadanie: realistyczne podkłady (jak preparat, WIZJA.md p. 20), krótkie pliki d
 
 - [x] malarz, budowanie, wyświetlanie, wybór z akcentem
 - [x] rdzeń: szyjny, piersiowy, lędźwiowy, krzyżowy
+- [x] pień: osiem poziomów `pien-1-piramidy` … `pien-8-wzgorki-gorne` (porównane z rycinami Bochenka)
+- [x] półkule i międzymózgowie ze wspólnego wolumenu (`malarz/z_wolumenu.py`): obrazy i pola; ręczne dopiski jąder – w `plytki/<id>.js`
+- [x] rodzina Droga na malowanych płytkach; wzorce: `s-drogi-rdzeniowo-opuszkowe` (czuciowa), `s-droga-czerwienno-rdzeniowa`, `s-droga-korowo-rdzeniowa`
+- [x] obraz `_robocze/przekroje-przed-po.png` (skrypt `_robocze/przed-po.py`, lokalny)

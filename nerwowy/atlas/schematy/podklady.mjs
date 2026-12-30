@@ -7,7 +7,7 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 import { TU } from './dane.mjs'; import { warstwyPlytki, graniceObrazu } from './malarz/warstwy.mjs';
 
 export const KAT = path.join(TU, 'podklady'), SPIS = path.join(KAT, 'spis.json'), BOK = 1080;      // najdłuższy bok obrazu w px
-const WERSJA = 4;                                                            // zmiana wyglądu malarza: podnieś, a wszystkie podkłady namalują się od nowa
+const WERSJA = 6;                                                            // zmiana wyglądu malarza: podnieś, a wszystkie podkłady namalują się od nowa
 export const spis = () => (fs.existsSync(SPIS) ? JSON.parse(fs.readFileSync(SPIS, 'utf8')) : {});
 /** płytki, z których składa się schemat (przekrój, przekroje pod sobą, piętra drogi) */
 export const plytkiSchematu = s => [...new Set([...(s.przekroj ? (s.przekroj.plytka.czesci ? s.przekroj.plytka.czesci.map(c => c.p) : [s.przekroj.plytka]) : []), ...(s.pietra || []).map(q => q.plytka)])].filter(p => p?.id);

@@ -3,7 +3,7 @@
 import { Nici, el, sciezka } from './nici.js';
 import { Kartka } from './kartka.js';
 import { Ekran, h } from './ekran.js';
-import { rysujPlytke, drogaNaPlytce, srodekPola, zamk } from './plytki.js';
+import { rysujPlytke, drogaNaPlytce, srodekPola, zamk, malowana, granicePelne } from './plytki.js';
 import * as Z from './znaki.js';
 
 const WIEZA = { x: 392, skala: .62, kat: .37 };                          // oś stosu, skala płytek, spłaszczenie (widok z góry)
@@ -17,7 +17,7 @@ export class Wieza {
   constructor(spec) { this.w = { ...WIEZA, ...spec.wieza }; this.pietra = spec.pietra; }
   pietro(id) { const p = this.pietra.find(q => q.id === id); if (!p) throw new Error(`Nie ma piętra „${id}”.`); return p; }
   /** punkt płytki → punkt w stosie; strona −1: lewa na obrazie */
-  punkt(id, [x, y], strona = 1) { const p = this.pietro(id), { x: cx, skala, kat } = this.w; return p.stoi ? [cx + strona * x, p.y + y] : [cx + strona * x * skala, p.y + y * skala * kat]; }
+  punkt(id, [x, y], strona = 1) { const p = this.pietro(id), { x: cx, skala, kat } = this.w; const ss = p.plytka.skalaStoi || 1; return p.stoi ? [cx + strona * x * ss, p.y + (y + (p.plytka.dyStoi || 0)) * ss] : [cx + strona * x * skala, p.y + y * skala * kat]; }
   /** miejsce drogi na piętrze */
   miejsce(id, droga) { const p = this.pietro(id), k = droga || (p.drogi || [])[0], s = drogaNaPlytce(p.plytka, k); if (!s) throw new Error(`Na płytce piętra „${id}” nie ma drogi „${k}”.`); return this.punkt(id, s.os || srodekPola(s), s.nieskrzyzowana ? -p.strona : p.strona); }
   /** odcinek stojący na piętrze: nici przechodzą przez płytkę z góry na dół (gore: true – z dołu do góry) */
@@ -45,9 +45,9 @@ function rysujStos(R, spec, T) {
   const kula = p => { for (const q of [].concat(p.kula || [])) { const s = q.z ? null : drogaNaPlytce(p.plytka, (p.drogi || [])[0]), [x, y] = T.punkt(p.id, q.z || s.os || srodekPola(s), q.strona ?? p.strona); Z.zwoj(cel(q.cel), x, y, q.r || 6.5, q.barwa || 'czucie', { sp: .8 }); } };
   const cel = (c, ids) => { if (ids?.length) R.zwiaz(c, { nici: ids }); return el('g', { class: 'cel', 'data-cel': c, tabindex: 0, role: 'button' }, stos); };
   const plytka = p => {
-    const g = E[p.id] = el('g', { class: 'pietro' + (p.stoi ? ' stoi' : ''), 'data-pietro': p.id, tabindex: 0, role: 'button', 'aria-label': p.tytul, filter: p.stoi ? 'url(#sch-f-cien2)' : null }, stos), opt = { strona: p.strona, drogi: p.drogi || [], ton: p.ton || spec.ton || 'ruch' };
-    if (p.stoi) { rysujPlytke(el('g', { transform: `translate(${CX} ${p.y})` }, g), p.plytka, { ...opt, drogi: [] }); return; }
-    const d = zamk(p.plytka.obrys); el('path', { d, transform: `translate(${CX} ${p.y + 13}) scale(${SK * 1.05} ${SK * KAT * 1.12})`, fill: '#5A3E9A', opacity: .13 }, g); el('path', { d, transform: `translate(${CX} ${p.y + 7}) scale(${SK} ${SK * KAT})`, fill: 'url(#sch-p-bok)', stroke: '#A893CF', 'stroke-width': 1.6 }, g);
+    const g = E[p.id] = el('g', { class: 'pietro' + (p.stoi ? ' stoi' : ''), 'data-pietro': p.id, tabindex: 0, role: 'button', 'aria-label': p.tytul, filter: p.stoi && !malowana(p.plytka) ? 'url(#sch-f-cien2)' : null }, stos), opt = { strona: p.strona, drogi: p.drogi || [], ton: p.ton || spec.ton || 'ruch' };
+    if (p.stoi) { rysujPlytke(el('g', { transform: `translate(${CX} ${p.y}) scale(${p.plytka.skalaStoi || 1}) translate(0 ${p.plytka.dyStoi || 0})` }, g), p.plytka, { ...opt, drogi: [] }); return; }
+    const d = zamk(p.plytka.obrys); el('path', { d, transform: `translate(${CX} ${p.y + 13}) scale(${SK * 1.05} ${SK * KAT * 1.12})`, fill: '#5A3E9A', opacity: .13 }, g); el('path', { d, transform: `translate(${CX} ${p.y + 7}) scale(${SK} ${SK * KAT})`, fill: malowana(p.plytka) ? 'url(#sch-p-boktk)' : 'url(#sch-p-bok)', stroke: malowana(p.plytka) ? '#8B6A5A' : '#A893CF', 'stroke-width': malowana(p.plytka) ? 1 : 1.6 }, g); if (malowana(p.plytka)) el('path', { d, transform: `translate(${CX} ${p.y + 3.5}) scale(${SK} ${SK * KAT})`, fill: 'url(#sch-p-boktk)' }, g);
     rysujPlytke(el('g', { transform: `translate(${CX} ${p.y}) scale(${SK} ${SK * KAT})` }, g), p.plytka, opt);
   };
   // neuron poza stosem: komórka w rogu przednim i nić do mięśnia albo (doRdzenia: true) nić od skóry przez zwój do rdzenia
@@ -64,6 +64,8 @@ function rysujStos(R, spec, T) {
 
 export class EkranDrogi extends Ekran {
   zbuduj() {
+    // z podkładu zostaje to, co należy do tego schematu: droga, punkty orientacyjne (orient) i struktury z listy sceny
+    const I = this.spec.dane?.struktury || {}; this.spec = { ...this.spec, pietra: this.spec.pietra.map(p => (p.plytka.id && p.plytka.orient ? { ...p, tylko: p.nazwy || p.plytka.orient, plytka: { ...p.plytka, pola: p.plytka.pola.filter(q => q.cel && !(p.bez || []).includes(q.cel) && ((p.drogi || []).includes(q.cel) || (p.nazwy || p.plytka.orient).includes(q.cel) || (I[q.cel] && I[q.cel][4] !== 2))).map(q => (q.n ? q : { ...q, n: (I[q.cel] || [q.cel])[0] })) } } : p)) };
     const { spec, pl } = this, P = this.pietra = spec.pietra; this.R = new Kartka(pl, spec); this.T = new Wieza(spec); Object.assign(this, rysujStos(this.R, spec, this.T)); const R = this.R; R.svg.classList.add('sch-wieza'); this.w.classList.add('sch-z-wieza');
     // nazwy pięter – jednocześnie przyciski windy
     const win = el('g', { class: 'winda' }, R.napisy), y0 = P[0].y, y1 = P[P.length - 1].y; this.W = {}; el('path', { d: `M40 ${y0}V${y1}`, class: 'winda-nic' }, win); this.oslonka = el('path', { d: '', class: 'winda-oslonka' }, win);
@@ -87,10 +89,10 @@ export class EkranDrogi extends Ekran {
     this.opis.replaceChildren(h('h2', {}, p.tytul), h('p', { class: 'gdzie' }, p.podtytul || ''), ...(p.opis || []).map(t => h('p', { class: 'zdanie' }, pogrub(t))), h('p', { class: 'zrodlo' }, 'Bochenek, ' + (/^t\./.test(p.str) ? '' : 's. ') + p.str)); this.opis.scrollTop = 0;
     this.lista.querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.pietro === id ? 'step' : 'false')); this.ster.children[0].disabled = i === 0; this.ster.children[1].disabled = i === P.length - 1; if (this.wyb != null) this.pokazCiche(this.wyb); return true;
   }
-  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; return { x: DUZY.x, y: DUZY.y, skala: p.duzaSkala || DUZY.skala, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, szerokosc: tel ? 22 : 26, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
+  opcjePietra(p) { const tel = !!this.ekran && this.ekran.urz === 'telefon'; const m = malowana(p.plytka) ? granicePelne(p.plytka) : null, sk = m ? Math.min(292 / (m.x1 - m.x0), 300 / (m.y1 - m.y0)) : p.duzaSkala || DUZY.skala; return { x: DUZY.x, y: m ? DUZY.y - (m.y0 + m.y1) / 2 * sk : DUZY.y, skala: sk, sr: m ? DUZY.y : undefined, nx: DUZY.nx, strona: p.strona, drogi: p.drogi || [], ton: p.ton || this.spec.ton || 'ruch', bez: p.bez, tylko: p.tylko, dodaj: (p.dodaj || []).filter(q => !(q.poziom > 1) || (this.wyb != null && this.przyWyborze(q))), wysWiersza: tel ? 20 : 15, szerokosc: tel ? 22 : 26, krok: tel ? 45 : 38, wys: tel ? 356 : 296 }; }
   /** nazwa poziomu 2–3 pojawia się, gdy wybrano ją samą albo coś z jej listy „przy” */
   przyWyborze(q) { const s = this.rozwin(this.wyb); return s.has(q.cel) || (q.przy || []).some(c => s.has(c)); }
-  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, pod: { min: 746, lewy: 672, prawy: 1238 } }); }
+  duzy(p) { const R = this.R2, o = this.opcjePietra(p); for (const w of ['tlo', 'spod', 'splot', 'wierzch', 'napisy']) R[w].replaceChildren(); R.grupyCeli.clear(); R.przy.clear(); const g = R.plytka(p.plytka, { ...o, drogi: p.stoi ? [] : o.drogi }); if (p.nad) p.nad(g, el); R.odnosniki(p.plytka, { ...o, yo: o.sr ?? o.y, pod: { min: 746, lewy: 672, prawy: 1238 } }); }
   /** na którym piętrze jest struktura; najpierw to, na którym stoimy */
   naPietrach(id) { const ma = p => { return this.celePietra(p).includes(id); }; return [this.pietra.find(p => p.id === this.akt), ...this.pietra].filter(p => p && ma(p)).map(p => p.id); }
   cele() { const W = new Set(this.R.cele()); for (const p of this.pietra) for (const c of this.celePietra(p)) W.add(c); return [...W]; }

@@ -1,0 +1,26 @@
+// Rdzeń przedłużony na wysokości skrzyżowania wstęg. Własny rysunek; porównane z ryc. 102 i 103 (t. IV, s. 150).
+import { symetria, elipsa, pas, podklad } from '../rdzen/klocki.js';
+export default podklad({
+  id: 'pien-2-wstegi', orient: ['jadro-smukle', 'jadro-klinowate', 'skrzyzowanie-wsteg', 'piramida-rdzenia-przedluzonego', 'istota-szara-srodkowa-rdzenia-przedluzonego'], nazwa: 'Rdzeń przedłużony', poziom: 'skrzyżowanie wstęg', la: 'medulla oblongata', str: '147–152',
+  obrys: symetria([[0, -90], [5, -98], [20, -102], [38, -97], [56, -90], [76, -78], [90, -54], [99, -26], [103, 4], [97, 34], [85, 57], [66, 75], [42, 88], [20, 90], [8, 84], [4, 72], [3, 56], [0, 47]]),
+  bryla: 'mi', bryla_o: { wl: { linie: [[[30, -46], [40, -16], [28, 8], [0, 28]], [[70, -14], [54, 14], [20, 30]], [[96, -20], [96, 20], [80, 54]]] } },
+  pola: [
+    ['peczek-smukly', 'pk', [[1.5, -90], [7, -98], [21, -101], [35, -96], [32, -72], [22, -48], [10, -38], [1.5, -42]], { n: 'pęczek smukły', w: [28, -90], ak: 'cz' }], ['peczek-klinowaty', 'pk', [[38, -96], [57, -89], [75, -77], [72, -58], [56, -46], [40, -48], [32, -66]], { n: 'pęczek klinowaty', w: [64, -78], ak: 'cz' }],
+    ['jadro-smukle', 'sz', [[12, -86], [24, -84], [27, -66], [19, -46], [10, -42], [9, -62]], { n: 'jądro smukłe', w: [18, -68], neurony: 1.4, neuron: .6 }], ['jadro-klinowate', 'sz', [[40, -76], [54, -78], [63, -66], [57, -50], [44, -38], [32, -40], [34, -58]], { n: 'jądro klinowate', w: [48, -62], neurony: 1.4, neuron: .6 }],
+    ['pasmo-rdzeniowe-nerwu-trojdzielnego', 'pk', [[77, -68], [90, -48], [95, -22], [87, -15], [87, -36], [75, -55]], { w: [90, -40], ak: 'cz' }], ['jadro-pasma-rdzeniowego-nerwu-trojdzielnego', 'cz', elipsa(71, -31, 13, 18, -14), { n: 'jądro pasma rdzeniowego n. trójdzielnego', w: [72, -32], neurony: 1.2, neuron: .5 }],
+    ['istota-szara-srodkowa-rdzenia-przedluzonego', 'sz', [[0, -42], [12, -40], [23, -30], [26, -14], [17, 1], [0, 5]], { srodek: 1, n: 'istota szara środkowa', w: [20, -12] }], ['kanal-srodkowy-rdzenia-przedluzonego', 'jama', [[0, -30], [2.6, -21], [2, -14], [0, -9]], { srodek: 1, n: 'kanał środkowy', w: [0, -20] }],
+    ['jadro-nerwu-podjezykowego', 'ru', elipsa(9, -3, 6, 4.6), { n: 'jądro n. podjęzykowego', w: [10, -3], neurony: 3.2, neuron: .8 }], ['jadro-grzbietowe-nerwu-blednego', 'pw', elipsa(13, -19, 5, 4.6), { w: [13, -19], neurony: 2, neuron: .55 }], ['jadro-pasma-samotnego', 'cz', elipsa(14, -32, 5.5, 4.6), { w: [14, -32] }],
+    ['twor-siatkowaty', 'ts', [[32, -14], [50, -14], [62, 0], [62, 16], [46, 26], [30, 22], [26, 6]], { w: [40, 6], miekko: 3, brzeg: null, kryc: .8 }], ['jadro-dwuznaczne', 'ru', elipsa(54, 3, 4.5, 5), { n: 'jądro dwuznaczne', w: [54, 3], neurony: 3.2, neuron: .8 }], ['jadro-boczne-rdzenia-przedluzonego', 'sz', elipsa(75, 24, 7, 6), { w: [75, 24], neurony: 1.6, neuron: .7 }],
+    ['skrzyzowanie-wsteg', 0, [[0, 6], [16, 6], [20, 20], [12, 38], [0, 42]], { srodek: 1, n: 'skrzyżowanie wstęg', w: [6, 22], ak: 'cz' }], ['wlokna-lukowate-wewnetrzne', 0, [[26, -42], [36, -36], [44, -16], [36, 8], [18, 20], [14, 10], [28, 0], [32, -18]], { n: 'włókna łukowate wewnętrzne', w: [37, -14], ak: 'cz' }], ['wstega-przysrodkowa', 0, [[2, 30], [12, 28], [14, 44], [4, 50]], { w: [8, 40], ak: 'cz' }],
+    ['jadro-dodatkowe-przysrodkowe-oliwki', 'sz', pas([[18, 34], [32, 34], [48, 42]], [5, 6, 4]), { w: [32, 35] }], ['jadro-dodatkowe-grzbietowe-oliwki', 'sz', pas([[42, 22], [56, 20], [66, 14]], 4), { w: [56, 20] }],
+    ['wstega-rdzeniowa', 0, elipsa(88, 28, 5, 9, 14), { w: [88, 28], ak: 'cz' }], ['droga-rdzeniowo-wzgorzowa-boczna', 0, elipsa(86, 30, 4, 7, 14), { w: [86, 32], ak: 'cz' }], ['droga-rdzeniowo-mozdzkowa-tylna', 0, pas([[93, -44], [99, -20], [101, -2]], 5), { w: [99, -22], ak: 'cz' }], ['droga-rdzeniowo-mozdzkowa-przednia', 0, pas([[101, 2], [97, 24], [90, 42]], 5), { w: [98, 18], ak: 'cz' }],
+    ['piramida-rdzenia-przedluzonego', 'pk', [[5, 52], [18, 46], [40, 46], [60, 54], [66, 64], [56, 76], [40, 86], [20, 88], [9, 82], [5, 70]], { n: 'piramida', w: [32, 66], ak: 'ru', peczki: 2 }], ['jadra-lukowate', 'sz2', [[12, 87], [28, 88], [44, 85], [58, 78], [46, 87], [22, 90]], { w: [40, 88] }], ['wlokna-lukowate-zewnetrzne', 0, pas([[99, 28], [86, 56], [66, 74], [44, 87]], 4), { w: [80, 64] }],
+    ['odcinek-podoliwkowy-rdzenia-przedluzonego', 0, elipsa(92, 46, 4, 8, 20), { w: [92, 47] }],
+  ],
+  wierzch: [
+    // z jąder smukłego i klinowatego dookoła istoty szarej na drugą stronę, za piramidy
+    ['pasma', [[20, -52], [32, -30], [30, -6], [10, 14], [-14, 34]], { szer: [10, 10, 9, 8, 12], ile: 16, sila: .62, cien: '#A78571' }], ['pasma', [[42, -44], [44, -14], [28, 12], [0, 26], [-18, 40]], { szer: [10, 10, 10, 8, 12], ile: 16, sila: .6, cien: '#A78571' }], ['pasma', [[54, -20], [46, 8], [20, 26], [-10, 38]], { szer: [8, 10, 10, 10], ile: 12, sila: .42 }],
+    ['pasma', [[100, 26], [87, 56], [66, 74], [42, 87], [14, 88]], { szer: 3, ile: 5, sila: .55 }], ['pasma', [[2, -96], [2, -44]], { szer: 1.4, ile: 2, sila: .6, kol: '#B58D7C' }], ['pasma', [[37, -96], [33, -70], [24, -48]], { szer: 1.8, ile: 3, sila: .55, kol: '#BC9886' }],
+    ...[[14, 58, 58, 60], [12, 68, 60, 70], [14, 78, 52, 78]].map(([a, b, c, d]) => ['pasma', [[a, b], [(a + c) / 2, (b + d) / 2 + 3], [c, d]], { szer: 2, ile: 3, sila: .4, kol: '#C3A493', cien: '#C3A493' }]),
+  ],
+});

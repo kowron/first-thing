@@ -32,6 +32,14 @@ export function pas(P, szer = 8, { prosty = 0 } = {}) {
   const W = [].concat(szer), sz = t => { const u = t * (W.length - 1), i = Math.min(W.length - 2, Math.floor(u)); return W.length < 2 ? W[0] : W[i] + (W[i + 1] - W[i]) * (u - i); }, L = [], R = [], N = Q.length - 1; Q.forEach((q, i) => { const a = Q[Math.max(0, i - 1)], b = Q[Math.min(N, i + 1)], d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, x = -(b[1] - a[1]) / d, y = (b[0] - a[0]) / d, h = sz(i / N) / 2; L.push([r1(q[0] + x * h), r1(q[1] + y * h)]); R.unshift([r1(q[0] - x * h), r1(q[1] - y * h)]); });
   const h0 = r1(sz(0) / 2), h1 = r1(sz(1) / 2), X = [...L, ...R].map(p => p[0]), Y = [...L, ...R].map(p => p[1]); return { cienki: Math.max(...W) < 12 ? 1 : 0, d: `M${L.join('L')}${prosty ? 'L' : `A${h1} ${h1} 0 0 0 `}${R.join('L')}${prosty ? '' : `A${h0} ${h0} 0 0 0 ${L[0]}`}Z`, s: Q[N >> 1].map(r1), g: [Math.min(...X), Math.min(...Y), Math.max(...X), Math.max(...Y)] };
 }
+/** kilka–kilkadziesiąt drobnych pęczków w obrębie elipsy (pęczki podłużne mostu, zraziki): lista kształtów do pola „kilka”; zawsze ten sam układ */
+export function gniazda(x, y, a, b, ile = 9, r = 4) { const W = []; let z = Math.round(Math.abs(x * 7 + y * 13 + ile)) + 1; const los = () => (z = (z * 16807) % 2147483647) / 2147483647; for (let i = 0; i < ile * 40 && W.length < ile; i++) { const k = los() * 2 * Math.PI, q = Math.sqrt(los()), rr = r * (.65 + los() * .7), px = x + a * q * Math.cos(k), py = y + b * q * Math.sin(k); if (W.every(w => Math.hypot(w.e[0] - px, w.e[1] - py) > (Math.max(w.e[2], w.e[3]) + rr) * .86)) W.push(elipsa(r1(px), r1(py), r1(rr * (1 + los() * .5)), r1(rr * (.75 + los() * .3)), Math.round(los() * 50 - 25))); } return W; }
+/** podkład ze zdjęcia przekroju z wolumenu (plytki/wolumen/*.js) i własne pola: dodaj – jak pola w podklad(), nazwy – krótkie nazwy na płytce drogi, bez – pola, których tu nie pokazujemy */
+export const zWolumenu = (w, { nazwy = {}, bez = [], dodaj = [], ...o } = {}) => ({ ...w, ...o, pola: [...w.pola.filter(q => !bez.includes(q.cel)).map(q => (nazwy[q.cel] ? { ...q, n: nazwy[q.cel] } : q)), ...podklad({ pola: dodaj }).pola] });
+/** brzeg półkuli jako linia: t 0–1 od szczeliny podłużnej do bruzdy bocznej, w – ile w głąb kory */
+export const linijka = (P, [cx, cy]) => { const D = [0]; for (let i = 1; i < P.length; i++) D.push(D[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); return (t, w = 5) => { const d = Math.max(0, Math.min(.9999, t)) * D.at(-1), i = Math.max(0, D.findIndex(x => x > d) - 1), u = (d - D[i]) / (D[i + 1] - D[i]), x = P[i][0] + (P[i + 1][0] - P[i][0]) * u, y = P[i][1] + (P[i + 1][1] - P[i][1]) * u, r = Math.hypot(x - cx, y - cy); return [x - (x - cx) / r * w, y - (y - cy) / r * w]; }; };
+/** opis podkładu w krótkiej postaci: pola: [identyfikator, tkanka albo 0 (samo miejsce do dotknięcia), kształt, { opcje }]; n – krótka nazwa na płytce drogi */
+export const podklad = o => ({ ...o, pola: o.pola.filter(Boolean).map(q => (Array.isArray(q) ? { cel: q[0] || undefined, b: q[1] || undefined, ...(Array.isArray(q[2]) && (q[2][0]?.e || q[2][0]?.d) ? { kilka: q[2] } : { k: q[2] }), ...q[3] } : q)) });
 /** kształt przesunięty i przeskalowany (gdy kilka płytek leży obok siebie) */
 export const przesun = (k, x, y, s = 1) => (k.d ? { ...k, tr: `translate(${r1(x)} ${r1(y)}) scale(${s})` + (k.tr ? ' ' + k.tr : ''), s: k.s && [k.s[0] * s + x, k.s[1] * s + y] } : k.e ? { e: [k.e[0] * s + x, k.e[1] * s + y, k.e[2] * s, k.e[3] * s, k.e[4]] } : k.map(p => [p[0] * s + x, p[1] * s + y]));
 /** kształt rozciągnięty w pionie (klocek warstw na wysokim ekranie) */
@@ -55,7 +63,7 @@ export function srodekPola(q, cale) {
 }
 
 /** droga na płytce: z listy drogi albo zwykłe pole o tym identyfikatorze (pęczek smukły, wstęga przyśrodkowa) */
-export function drogaNaPlytce(p, id) { const d = (p.drogi || {})[id]; if (d) return d; const q = p.pola.find(s => s.cel === id && s.k); return q ? { n: q.n, k: q.k, kilka: q.kilka, w: srodekPola(q, p.bezOdbicia), os: srodekPola(q, p.bezOdbicia), srodek: q.srodek } : null; }
+export function drogaNaPlytce(p, id) { const d = (p.drogi || {})[id]; if (d) return d; const q = p.pola.find(s => s.cel === id && (s.k || s.kilka)); return q ? { n: q.n, k: q.k, kilka: q.kilka, w: srodekPola(q, p.bezOdbicia), os: srodekPola(q, p.bezOdbicia), srodek: q.srodek } : null; }
 
 let nr = 0;
 /** podkłady: obrazy tkanki wczytane z paczek p-*.js; id płytki → { url, g: [x0, y0, x1, y1] } */

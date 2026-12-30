@@ -1,8 +1,19 @@
 {
+"miedzymozgowie-guz": {"skrot":"wolumen","g":[-146.6,-121.2,146.7,119.4],"kb":51.5},
+"pien-1-piramidy": {"skrot":"f05d91b6b1ac","g":[-116.5,-109.2,116.5,114],"kb":83.9},
+"pien-2-wstegi": {"skrot":"7816ad213530","g":[-118,-117,118,113.4],"kb":85.5},
+"pien-3-oliwki": {"skrot":"1529be236f03","g":[-172,-114.1,172,148.7],"kb":87},
+"pien-4-most-dolny": {"skrot":"1e38f0fe12b8","g":[-167.4,-120.5,167.4,136],"kb":92.6},
+"pien-5-most-srodkowy": {"skrot":"f5fd93763d31","g":[-202.8,-132.1,202.8,143.5],"kb":78.1},
+"pien-6-most-gorny": {"skrot":"8bcbe6cd8bb1","g":[-141,-93.1,141,136.7],"kb":85.9},
+"pien-7-wzgorki-dolne": {"skrot":"0d9df3382f5e","g":[-169.3,-125.1,169.3,144.1],"kb":88.9},
+"pien-8-wzgorki-gorne": {"skrot":"7f59a3af9d94","g":[-186.9,-125.4,186.9,148],"kb":90.7},
+"polkule-suteczkowate": {"skrot":"wolumen","g":[-125.5,-155,125.6,83.6],"kb":95.5},
+"polkule-wzgorze": {"skrot":"wolumen","g":[-127.6,-156.8,127.7,73.7],"kb":97.4},
 "rdzen-krzyzowy": {"skrot":"7d142416b1e9","g":[-93.5,-119.2,93.5,90.4],"kb":66.3},
-"rdzen-ledzwiowy": {"skrot":"4c7a729de684","g":[-116.5,-142.2,116.5,114.1],"kb":75.1},
-"rdzen-piersiowy": {"skrot":"aee33b74f78a","g":[-142.6,-120.3,142.6,129.5],"kb":84.5},
-"rdzen-szyjny": {"skrot":"eca394049422","g":[-145.6,-135.6,145.6,138.4],"kb":90.2},
-"s-galka-przekroj": {"skrot":"8954ca314ad9","g":[-126.5,-109,177,117],"kb":99.7},
-"s-skora-warstwy": {"skrot":"c2cb029390e1","g":[-109,-26.4,109,277],"kb":88.2}
+"rdzen-ledzwiowy": {"skrot":"b8f2ed22badf","g":[-124.7,-117.3,124.7,128.2],"kb":95},
+"rdzen-piersiowy": {"skrot":"b4fdd21c51b1","g":[-97.3,-112,97.3,113.4],"kb":84.8},
+"rdzen-szyjny": {"skrot":"addb25414d5f","g":[-145.6,-135.6,145.6,138.4],"kb":99.8},
+"s-galka-przekroj": {"skrot":"cbacd3e9e39a","g":[-126.5,-109,177,117],"kb":99.7},
+"s-skora-warstwy": {"skrot":"9a917f9729dc","g":[-109,-26.4,109,277],"kb":88.2}
 }
