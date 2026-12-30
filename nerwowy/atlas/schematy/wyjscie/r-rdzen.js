@@ -64,13 +64,12 @@
     komorki-wewnetrzne -> neuron-odsrodkowy
     komorki-spoidlowe -> neuron-odsrodkowy#druga
   `,grupy:{"uklad-wlasny-rdzenia-kregowego":["drogi-wlasne-rdzenia-kregowego","neurony-posredniczace","neuron-dosrodkowy","neuron-odsrodkowy"],"korzen-grzbietowy":["neuron-dosrodkowy"],"zwoj-rdzeniowy":["neuron-dosrodkowy"],"korzen-brzuszny":["neuron-odsrodkowy"],"jadra-ruchowe":["neuron-odsrodkowy"],"odruch-zgiecia":["neurony-posredniczace"]},karty:{"neuron-dosrodkowy":{opis:"Włókno korzenia grzbietowego dzieli się w rdzeniu na gałąź wstępującą i zstępującą, więc sięga kilku neuromerów.",zrodlo:"t. IV, s. 87"},"drogi-wlasne-rdzenia-kregowego":{opis:"Krótkie włókna, których początek i koniec leżą w rdzeniu; łączą jego poszczególne części w jedną czynnościową całość.",zrodlo:"t. IV, s. 89"},"peczki-wlasne":{opis:"Włókna własne skupione tuż wokół istoty szarej; w sznurze tylnym przemieszane z gałęziami włókien korzeniowych.",zrodlo:"t. IV, s. 90"},"neurony-posredniczace":{opis:"Odruchy wieloneuronowe (np. zgięcia) biegną przez neurony pośredniczące; odruchy własne mięśni – tylko przez dwa neurony.",zrodlo:"t. IV, s. 90–91"},"komorki-spoidlowe":{opis:"Ich akson przechodzi na drugą stronę rdzenia.",zrodlo:"t. IV, s. 75–76"}}});var x=z(r(),1),v=(0,x.polaczenia)({id:"s-podzial-ukladu-nerwowego",tytul:"Podział układu nerwowego",la:"systema nervosum",temat:["uklad-nerwowy-osrodkowy"],umie:[],tabela:1,ukladSzeroki:`
-    mozgowie = mózgowie | | nerwy-czaszkowe = nerwy czaszkowe
-    rdzen-kregowy = rdzeń kręgowy | | nerwy-rdzeniowe = nerwy rdzeniowe
-    | | zwoje = zwoje
-    | |
-    | |
-    mozgowie#osrodki = ośrodki w mózgowiu | | pien-wspolczulny = pień współczulny
-    rdzen-kregowy#osrodki = ośrodki w rdzeniu | | sploty-ukladu-autonomicznego = sploty autonomiczne
+    |
+    |
+    mozgowie = mózgowie | rdzen-kregowy = rdzeń kręgowy | nerwy-czaszkowe = nerwy czaszkowe | nerwy-rdzeniowe = nerwy rdzeniowe | zwoje = zwoje
+    mozgowie#osrodki = ośrodki w mózgowiu | rdzen-kregowy#osrodki = ośrodki w rdzeniu | pien-wspolczulny = pień współczulny | sploty-ukladu-autonomicznego = sploty autonomiczne |
+    |
+    |
   `,uklad:`
     mozgowie = mózgowie | nerwy-czaszkowe = nerwy czaszkowe
     rdzen-kregowy = rdzeń kręgowy | nerwy-rdzeniowe = nerwy rdzeniowe
