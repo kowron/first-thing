@@ -38,6 +38,13 @@ export class Schematy {
   rysGore() {
     const a = this.akt, P = this.P; if (!a) return; const tel = P.A.urz === 'telefon', g = a.guziki.map(b => guzik(b.ikona, b.napis, b.na, { 'aria-pressed': b.wcisniety == null ? null : String(!!b.wcisniety), 'data-id': b.id })), cel = a.wybrana || a.gdzie, oko = P.wOku(cel, a.s), post = oko ? guzik('warstwy', 'W oku', () => this.wOku(cel)) : guzik('postac', 'Na postaci', () => this.naPostaci(cel)), jest = oko || (cel ? P.jestNaPostaci(cel) : (a.s.okolice || []).some(o => P.maOkolice(o)) || (a.s.temat || []).some(t => P.jestNaPostaci(t)));
     a.gora.replaceChildren(guzik('wroc', '', () => P.cofnij(), { 'aria-label': 'Wróć' }), h('div', { class: 'an-tytul' }, h('h2', { class: a.tytul.length > 16 ? 'an-dlugi' : null }, a.tytul), a.la && h('p', { lang: 'la' }, a.la)), ...(tel ? [] : [h('div', { class: 'an-prawe' }, g, jest && post)])); a.kciuk.replaceChildren(...(tel ? [...g, jest ? post : ''] : [])); a.kciuk.classList.toggle('an-same-ikony', g.length + !!jest > 2);
+    this.naKarcie(a, tel);
+  }
+  /** telefon: otwarta karta zakrywa przyciski spod kciuka, więc „Puść impuls” i „Przetnij” stoją na jej dole */
+  naKarcie(a, tel) {
+    a.karta.querySelectorAll('.an-z-kciuka').forEach(e => e.remove()); if (!tel || !a.karta.classList.contains('an-jest') || !a.guziki.length) return;
+    let r = a.karta.querySelector('.an-przejscia'); if (!r) a.karta.append(r = h('div', { class: 'an-przejscia' }));
+    r.prepend(...a.guziki.map(b => h('button', { type: 'button', class: 'an-przejscie an-z-kciuka', 'data-id': b.id, 'aria-pressed': b.wcisniety == null ? null : String(!!b.wcisniety), onclick: b.na }, ik(b.ikona), b.napis)));
   }
   async kartaStruktury(a, id, dod) { dod ??= a.x && a.x.dodatki ? a.x.dodatki(id) : null; const d = (await this.P.opis(id)) || (dod && dod.tytul ? { wiersze: [] } : null); if (this.akt !== a || a.wybrana !== id) return; if (!d) return this.chowaj(a); if (dod) { if (dod.opis) d.opis = dod.opis; if (dod.tytul) d.tytul = dod.tytul; if (dod.wiersze) { const mam = new Set(d.wiersze.map(w => w.tytul)), nowe = dod.wiersze.filter(w => !(w.gdyBrak && mam.has(w.tytul))), juz = new Set(nowe.map(w => w.tytul)); d.wiersze = [...nowe, ...d.wiersze.filter(w => !juz.has(w.tytul))]; } } for (const w of d.wiersze) delete w.na; this.karta(a, d, id); }
   /** pamięta, co było zaznaczone przed tym krokiem; samo polecenie wybierz() z powłoki krokiem nie jest */
