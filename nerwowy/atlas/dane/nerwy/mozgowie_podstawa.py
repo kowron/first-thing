@@ -29,7 +29,7 @@ O.bryla('ciało modzelowate', **B['cialo-modzelowate'], mat='wlokna', strona='S'
 
 # z brył naszej postaci (BodyParts3D 4.0): pień, móżdżek i to, do czego dochodzą nerwy
 N = dict(zr='bp3d', paczka='mozgowie-pien')
-O.bryla('śródmózgowie', **B['srodmozgowie'], mat='mozg', strona='S', grupa='pien', czesc=True, **N); O.bryla('odnogi mózgu', **B['odnogi-mozgu'], mat='mozg', strona='L+P', grupa='pien', czesc=True, **N); O.bryla('most', **B['most'], mat='mozg', strona='S', grupa='pien', czesc=True, **N); O.bryla('rdzeń przedłużony', **B['rdzen-przedluzony'], mat='mozg', strona='S', grupa='pien', czesc=True, **N)
+O.bryla('śródmózgowie', **B['srodmozgowie'], mat='mozg', strona='S', grupa='pien', **N); O.bryla('odnogi mózgu', **B['odnogi-mozgu'], mat='mozg', strona='L+P', grupa='pien', **N); O.bryla('most', **B['most'], mat='mozg', strona='S', grupa='pien', **N); O.bryla('rdzeń przedłużony', **B['rdzen-przedluzony'], mat='mozg', strona='S', grupa='pien', **N)
 O.bryla(None, **B['mozdzek'], bryla_='mozdzek-bryla', mat='mozg', strona='S', grupa='mozdzek', **N); O.z_podstawy('móżdżek', 'mozdzek-bryla', strona='S', poziom=1); O.bryla('komora czwarta', **B['komora-czwarta'], mat='plyn', strona='S', barwa='#7FD0E2', grupa='komory', **N); O.bryla('wodociąg mózgu', **B['wodociag-mozgu'], mat='plyn', strona='S', barwa='#5FB4D6', grupa='komory', **N)
 O.bryla('pasmo wzrokowe', **B['pasmo-wzrokowe'], mat='wlokna', strona='L+P', prazki='przod-tyl', **N); O.bryla('skrzyżowanie wzrokowe', **B['skrzyzowanie-wzrokowe'], mat='wlokna', strona='S', prazki='przod-tyl', **N)
 if __name__ == '__main__': O.zapisz()

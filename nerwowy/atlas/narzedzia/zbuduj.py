@@ -355,6 +355,12 @@ def nerwy():
         if k in ok and k not in SC and moje: ok[k] = {'n': d['nazwa'], **ok[k], 'st': moje, 'pod': list(dict.fromkeys(S[i]['id'] for i in moje))}
     for k, q in ok.items():                                                # okolica, w której prawie nic nie ma poziomu 1–2 (np. jądra wzgórza), pokazuje poziom 3 od razu
         if 'poziom' not in q and k != 'o-cala-postac' and sum(S[i]['poziom'] <= 2 for i in q.get('st', [])) < 4 and q.get('st'): q['poziom'] = 3
+    dom_ = {b: w['ok'] for b, w in opB.items() if w.get('dom')}; nazw_ = {b: {q['id'] for q in S if b in (q.get('bryly') or [])} | {g_['id'] for g_ in gr if b in (g_.get('bryly') or [])} for b in dom_}
+    for k, q in ok.items():                                                # bryła z polem dom= (czyste cięcie, preparat włókien) istnieje tylko w swojej okolicy: tam, gdzie jej nazwa coś zapala u innych, dostaje „brak”
+        if not q.get('podstawa') or k in dom_.values(): continue
+        q['tlo'] = q.get('tlo') or {}; id_ = {S[i]['id'] for i in q.get('st', [])} | set(q.get('gr', []))
+        for w in [q['tlo'], *[w['tlo'] for w in q.get('widoki') or [] if w.get('tlo')], *[g_['tlo'] for g_ in q.get('glebokosc') or [] if g_.get('tlo')]]:
+            wz_ = [re.compile('^'+x.replace('*', '.*')+'$') for x in w if '*' in x]; w.update({b: 'brak' for b in dom_ if b not in w and ((w is q['tlo'] and nazw_[b] & id_) or nazw_[b] & set(w) or any(x.match(n_) for x in wz_ for n_ in (b, *nazw_[b])))})
     ok = {**{k: ok[k] for k in SC if k in ok}, **ok}; import cialo as Z; uz = {m for q in S for m in q.get('miesnie') or []}; nb = {i: o['n'] for (i, s_), (p_, o) in Z.spis().items() if i in uz}
     wej = [n for n, p in pacz.items() if p.get('wejscie')]
     def czyje(p):                                                              # nerw, którego jest pole skóry: ten, który ma najmniej innych pól, a z równych – ważniejszy (nerw przed swoją gałęzią)

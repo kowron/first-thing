@@ -73,8 +73,8 @@ P = {**{k: w for k, w in J.items() if k not in ('jądro łączące', 'jądra po�
 CIEC = dict(strona=1, tel=dict(cel=(6, -84, 1546), szer=66, wys=96), cel=(12, -84, 1552), szer=84, wys=50, pola=P)
 O.przekroj('przekroj-przedni', 'przekrój przedni', czolowy=-13, **CIEC, podpisy=['jądra przednie wzgórza', 'jądro przyśrodkowe wzgórza', 'jądro brzuszne przednie', 'jądro brzuszne pośrednie', 'blaszka rdzenna wewnętrzna wzgórza', 'jądro siatkowate wzgórza', 'jądro niskowzgórzowe', 'warstwa niepewna', 'pęczek soczewkowy', 'pęczek wzgórzowy', 'blaszka rdzenna zewnętrzna wzgórza', 'pole H Forela', 'pęczek suteczkowo-wzgórzowy', 'torebka wewnętrzna', 'istota czarna', 'komora trzecia', 'warstwa obwodowa wzgórza'])
 O.przekroj('przekroj-tylny', 'przekrój tylny', czolowy=-23, **CIEC, podpisy=['jądro przyśrodkowe wzgórza', 'jądro środkowo-pośrodkowe', 'jądro brzuszne tylno-boczne', 'jądro brzuszne tylno-przyśrodkowe', 'jądro boczne tylne', 'blaszka rdzenna wewnętrzna wzgórza', 'jądro siatkowate wzgórza', 'jądro poduszki przednie', 'blaszka rdzenna zewnętrzna wzgórza', 'jądro czerwienne', 'istota czarna', 'torebka wewnętrzna', 'komora trzecia'])
-from _pien import czapka
-for q in ('przekroj-przedni', 'przekroj-tylny'): czapka(O, q, 'istota biała półkul')
+# przekrój przedni wypada tuż przed pniem i ścina z niego tylko skrawki odnóg, więc pnia i móżdżku tu nie ma
+next(q for q in O.widok['widoki'] if q['id'] == 'przekroj-przedni')['tlo'].update(pien='brak', mozdzek='brak')
 # warstwy istoty czarnej i części jądra czerwiennego (okolica śródmózgowia) noszą też nazwy całych jąder; tutaj jest całe jądro, więc ich nie ma
 for q in (O.widok, *O.widok['widoki'], *(w for w in O.widok.get('glebokosc') or [] if w.get('tlo'))): q.setdefault('tlo', {}).update(dict.fromkeys(('warstwa-zbita-istoty-czarnej', 'warstwa-siatkowata-istoty-czarnej', 'czesc-wielkokomorkowa-jadra-czerwiennego', 'czesc-drobnokomorkowa-jadra-czerwiennego'), 'brak'))
 if __name__ == '__main__': O.zapisz()
