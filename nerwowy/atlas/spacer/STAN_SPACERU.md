@@ -19,7 +19,7 @@ Zlecenie: `../BRIEF_SPACER_UCHO.md`. Opis techniczny gotowej całości: `../OPIS
 
 ## Do zrobienia przez innych
 
-- `przewod-sluchowy-wewnetrzny` ma w `dane/rejestr_obwodowy.json` rodzica `nerw-przedsionkowo-slimakowy` – kanał nie jest częścią nerwu. W spacerze to powiązanie jest pominięte (`obce()` w `model/karty.py`); poprawić w rejestrze.
+- Poprawione 30.12: `przewod-sluchowy-wewnetrzny` należy w `dane/rejestr_obwodowy.json` do `ucho-wewnetrzne` (t. V, s. 385 i 447), nie do nerwu przedsionkowo-ślimakowego; karta w spacerze pokazuje to powiązanie.
 - Gdy powstanie okolica ucha, kamea „Ucho” otworzy ją sama, a spacer dostanie w niej przycisk „Wejdź do ucha”.
 
 ## Jak uruchomić

@@ -1,6 +1,6 @@
 # Rejestr struktur: obwodowy układ nerwowy
 
-732 struktur z pełnym wpisem – to samo co w `rejestr_obwodowy.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_obwodowy.json`. Na końcu odsyłacze (52): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+732 struktur z pełnym wpisem – to samo co w `rejestr_obwodowy.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_obwodowy.json`. Na końcu odsyłacze (53): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
@@ -12,9 +12,9 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 | splot szyjny | 29 |
 | splot ramienny | 105 |
 | splot lędźwiowo-krzyżowy | 130 |
-| nerwy czaszkowe | 276 |
+| nerwy czaszkowe | 274 |
 | układ nerwowy autonomiczny | 138 |
-| pozostałe | 4 |
+| pozostałe | 6 |
 
 ## nerwy rdzeniowe
 
@@ -367,8 +367,6 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
           - nerw bańkowy tylny – *nervus ampullaris posterior* · s. 171 · p4 · 3D+S · czuciowe · bryły brak · `nerw-bankowy-tylny`
     - część ślimakowa nerwu przedsionkowo-ślimakowego – *pars cochlearis nervi vestibulocochlearis* · s. 170 · p2 · 3D+S · czuciowe · bryła częściowa · `czesc-slimakowa-nerwu-przedsionkowo-slimakowego`
       - zwój spiralny – *ganglion spirale* · s. 170 · p2 · 3D+S · czuciowe · bryły brak · `zwoj-spiralny`
-    - przewód słuchowy wewnętrzny – *meatus acusticus internus* · s. 170 · p2 · 3D+S · miejsce · `przewod-sluchowy-wewnetrzny`
-      - pole nerwu twarzowego – *area nervi facialis* · s. 215 · p4 · 3D+S · miejsce · `pole-nerwu-twarzowego`
     - kąt móżdżkowo-mostowy · s. 172 · p3 · 3D+S · miejsce · `kat-mozdzkowo-mostowy`
   - nerw okoruchowy – *nervus oculomotorius* · s. 161 · p2 · 3D+S · ruchowe, czuciowe, przywspółczulne · bryła jest · `nerw-okoruchowy`
     - gałąź górna nerwu okoruchowego – *ramus superior nervi oculomotorii* · s. 175 · p2 · 3D+S · ruchowe · bryła jest · `galaz-gorna-nerwu-okoruchowego`
@@ -764,6 +762,8 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
 
 ## pozostałe
 
+- przewód słuchowy wewnętrzny – *meatus acusticus internus* · s. 170 · p2 · 3D+S · miejsce · `przewod-sluchowy-wewnetrzny`
+  - pole nerwu twarzowego – *area nervi facialis* · s. 215 · p4 · 3D+S · miejsce · `pole-nerwu-twarzowego`
 - dermatomy · s. 155 · p4 · 3D · czuciowe · ×29 · miejsce · `dermatomy`
   - linia graniczna dermatomów · s. 155 · p4 · 3D · miejsce · `linia-graniczna-dermatomow`
   - linia szczytowo-uszno-bródkowa · s. 158 · p4 · 3D · miejsce · `linia-szczytowo-uszno-brodkowa`
@@ -834,6 +834,10 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 ### móżdżek i komora czwarta: `rejestr_mozdzek.json` (1)
 
 - wędzidełko zasłony rdzeniowej górnej – *frenulum veli medullaris superioris* · t. IV, s. 227 · `wedzidelko-zaslony-rdzeniowej-gornej`
+
+### narząd przedsionkowo-ślimakowy (ucho): `rejestr_ucho.json` (1)
+
+- ucho wewnętrzne – *auris interna* · t. V, s. 383 · `ucho-wewnetrzne`
 
 ### czucie, smak i węch: `rejestr_smak-wech.json` (2)
 
