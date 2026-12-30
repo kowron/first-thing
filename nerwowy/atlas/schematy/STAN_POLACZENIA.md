@@ -3,24 +3,30 @@
 Paczki: `p-slupy-jader` (39), `p-splot-szyjny` (6), `p-komora-trzecia-polaczenia` (7). Stan każdej: `node zeszyt.mjs <paczka> --po 0`.
 
 ## Gotowe
-- `p-slupy-jader`: **32 z 39** (`node zeszyt.mjs p-slupy-jader --po 0`).
-- Zostało 7: `s-konar-srodkowy-peczki`, `s-drogi-odmozdzkowe`, `s-mozdzek-trzy-czesci`, `s-kora-mozdzku-obwod` (uzgodnić z `s-kora-mozdzku-warstwy`), `s-trzy-pasy-mozdzku`, `s-ruchy-galki`, `s-nerwy-w-galce`.
-- `p-splot-szyjny` (6) i `p-komora-trzecia-polaczenia` (7): **niezaczęte**.
-- `s-slupy-jader`: pasy jako rysunek `narzad`, nie węzły. `s-uklad-pozapiramidowy`: bez przełącznika „po uszkodzeniu” (kod go nie ma) – objawy w kartach.
+- `p-slupy-jader`: **komplet** (39).
+- `p-splot-szyjny`: **komplet** (6 – szyjny i krzyżowy jako splot z korzeniami; klatka piersiowa, sercowy, trzewny i podbrzuszny dolny jako schematy połączeń, bo to sploty bez korzeni).
+- `p-komora-trzecia-polaczenia`: **komplet** (7).
+- Regresja po zmianach wspólnego kodu (wszystkie 96 ówczesnych schematów): 96 ✓, jedna poprawka (przekrój rdzenia ucięty na telefonie). Schematy połączeń i obiegu sprawdzone ponownie po poprawce grotów.
+- `s-slupy-jader`: pasy jako rysunek `narzad`, nie węzły. `s-uklad-pozapiramidowy`: bez przełącznika „po uszkodzeniu” (kod go nie ma).
+- „Podział układu nerwowego”: na szerokim ekranie zwarty układ 2 × 2 (ośrodkowy, obwodowy, pas autonomiczny).
 
 ## Zmiany we wspólnym kodzie (opis zapisu: nagłówek `rdzen/rodziny/polaczenia.js`)
 - `ramki` (także zagnieżdżone, nazwa z obwiednią), `#2` – ta sama struktura w drugim miejscu, `tabela: 1` (wąski ekran; `rdzen/ekran.js` czyta `skalaMin`), `ukladSzeroki`, rysunki komórek i tkanek nad napisem, `przer`, szersze szukanie miejsca na nazwę drogi.
 - Karta w schematach połączeń i obiegu: osobno „Włókna biegną z / do” (obieg: „Dopływa z / Płynie do”). Przedtem pod „biegną do” stał początek kreski. `bezKoncow: 1` wyłącza te wiersze.
 - `rdzen/wzorniki.js`: kółka `ciemna`, `rdzawa`.
+- Węzeł `~klucz = napis` (sam podpis) i ` / ` jako łamanie wiersza w napisie węzła.
+- Krótka kreska: punkt sterujący nie wychodzi poza końce (przedtem grot potrafił patrzeć w przeciwną stronę).
+- Obieg: groty w kolorze odcinka (`[zyl]`, `[plyn2]`), drugi odcień płynu `plyn2`.
+- `rdzen/rodziny/splot.js`: więcej miejsc i węższy wariant dla nazw pni i pęczków.
+- `rdzen/ekran_przekroj.js`: ukryty podpis nie wychodzi nad płótno.
 
-## Braki (kod i instrukcja)
-- `BRIEF_SCHEMAT.md` §6 nie wymienia jeszcze: `tabela`, `ukladSzeroki`, `#2`, zagnieżdżonych ramek, rysunków komórek, `bezKoncow`, `umie: []`.
-- Nie ma: zarysów (mózgowie z boku, przekrój w tle), przełącznika dwóch stanów, stopniowego odsłaniania.
+## Braki (kod)
+- Nie ma: zarysów (mózgowie z boku, przekrój w tle), przełącznika dwóch stanów / wariantów (męska–żeńska, ciepło–zimno, trzy drogi dźwięku, dwie teorie śródchłonki), zamykania przewężenia palcem (płyn: „co puchnie”), stopniowego odsłaniania.
+- W obiegu grubość rury i `[przer]` nie działają; cienką przerywaną linię daje dopiero barwa włókien (`[przyw przer x1]`).
 
 ## Nie sprawdzone
-- Widok nocny tylko wyrywkowo.
-- **Zaległa kontrola regresji**: pozostałe rodziny (drzewka, naczynia, przekroje itd.) nie były sprawdzane po zmianach w `rdzen/ekran.js`, `schematy.css`, `wzorniki.js`. Schematy połączeń i obiegu (39 gotowych): `kontrola.mjs --szybko` – 0 błędów.
-- Ryciny otwierane tylko dla części schematów.
+- Schematy nie mają widoku nocnego (kod go nie przełącza), więc nie ma czego oglądać.
+- Ryciny otwierane tylko dla części schematów; dla splotu krzyżowego ryc. 50.
 
 ## Lista „do sprawdzenia” (anatomia)
 1. Słupy jąder: słup przednio-boczny narysowany bledszym pasem obok i pod autonomicznym (w książce: głębiej, w bocznej części nakrywki).
@@ -50,8 +56,24 @@ Paczki: `p-slupy-jader` (39), `p-splot-szyjny` (6), `p-komora-trzecia-polaczenia
 25. Układ własny: komórka sznurowa, wewnętrzna i spoidłowa w ramce „neurony pośredniczące”; „ruchowe innych pięter” jako jeden węzeł.
 26. Konary móżdżku: droga móżdżkowo-siatkowa górna od konaru wprost (bez skrzyżowania – włókna zstępujące); siatkowo-móżdżkowa tylko do konaru dolnego (reszta w karcie).
 27. Drogi domóżdżkowe: drogi siatkowa i jądrowa do „kory móżdżku” (książka nie podaje płata); węzeł „kora poza płatem grudkowo-kłaczkowym” ma identyfikator móżdżku; zarysu mózgowia z boku nie ma.
+28. Konar środkowy: układ pęczków tylko z tekstu; górny → dolna, głęboki → górna część; wymiana włókien górny → głęboki cienką kreską.
+29. Drogi odmóżdżkowe: włókna do jądra czerwiennego tylko z jądra zębatego; nieskrzyżowana nitka wstępująca podpisana „twór siatkowaty śródmózgowia”; siatkowa górna od konaru górnego przed skrzyżowaniem; pęczek haczykowaty z przeciwległego jądra wierzchu jako osobny węzeł.
+30. Móżdżek – trzy części: płat tylny w starym, płat środkowy w nowym (nazewnictwo płatów nie jest powszechne); cienka kreska mostowo → stary.
+31. Obwód kory móżdżku: źródła włókien kiciastych skrócone do „jądra mostu, rdzeń kręgowy”; duże komórki ziarniste hamują kłębuszki.
+32. Ruchy gałki: dla mięśni skośnych książka nie nazywa działania głównego; ramiona pokazują złożenie góra/dół i przyśrodkowo/bocznie, obrót w napisie.
+33. Nerwy w gałce: cienka nitka współczulna do mięśnia rzęskowego (s. 271); długie rzęskowe prowadzą współczulne wg s. 271.
+34. Splot szyjny: uszny wielki i poprzeczny tylko z C3; nadobojczykowe C3–C4; przeponowy C3, C4 (podwójnie), C5.
+35. Splot krzyżowy: sromowy S2–S4 wg ryc. 50 (przypis mówi o splocie sromowym „głównie z S4 i S5”); guziczny S4, S5, Co.
+36. Splot sercowy: gałęzie błędnego i nerwy sercowe prowadzone do całego splotu; z niego do płucnego, wieńcowego i aortowego.
+37. Splot trzewny: nerwy trzewne i lędźwiowe do całego splotu (nie do konkretnych zwojów); splot nerkowy bez osobnej nitki od nerwu najniższego.
+38. Splot podbrzuszny dolny: obie płci na jednym rysunku; splot nasieniowodowy narysowany od sterczowego (dostaje też z pęcherzowego i samego splotu).
+39. Komora trzecia: „wejście do wodociągu” jako osobny węzeł przed wodociągiem.
+40. Krążenie płynu: otwory boczne komory czwartej do „jamy podpajęczynówkowej” bez wskazania zbiornika; kanał środkowy jako ślepa odnoga.
+41. Odpływ żylny: żyły dolne tylko do zatoki poprzecznej; żyły móżdżku do zatoki prostej; zatoka skalista górna jako kreska jamista → esowata; spis dopływów zatok częściowo z rejestru (dawne wydanie, którego tu nie ma).
+42. Ciecz wodnista: odpływ przez tęczówkę (krypty) tej samej grubości co główny, bo rury nie mają grubości.
+43. Droga dźwięku: bez dróg przez powietrze jamy bębenkowej i przez kości czaszki oraz bez wielkości wychylenia strzemiączka.
+44. Płyny błędnika: przychłonka narysowana od kanalika ślimaka przez schody bębenka do schodów przedsionka i zbiornika (tekst mówi o swobodnym rozchodzeniu się, kierunek przyjęty umownie); teoria promienista linią przerywaną.
+45. Skóra: włókna autonomiczne do splotu żylnego i gruczołów potowych; „w cieple / w zimnie” jako same podpisy; naskórek tylko przez pętle brodawek.
 
-## Następny krok (po wznowieniu)
-1. `node kontrola.mjs wszystko --zrzuty` – zaległa regresja po zmianach we wspólnym kodzie; obejrzeć po jednym z każdej rodziny (także noc).
-2. `node zeszyt.mjs p-slupy-jader` – ostatnie 7, potem `p-splot-szyjny` i `p-komora-trzecia-polaczenia`.
-3. Dopisać zdania w `../BRIEF_SCHEMAT.md` §6.
+## Następny krok
+- Dozwolone rodziny z kolejki skończone (`dane/kolejka.json` ma poza nimi tylko Drogi, Przekroje, Przekroje narządu i Mapę skóry).

@@ -5,13 +5,12 @@ export default polaczenia({
   id: 's-podzial-ukladu-nerwowego', tytul: 'Podział układu nerwowego', la: 'systema nervosum', temat: ['uklad-nerwowy-osrodkowy'],
   umie: [], tabela: 1,
   ukladSzeroki: `
-    mozgowie = mózgowie | | nerwy-czaszkowe = nerwy czaszkowe
-    rdzen-kregowy = rdzeń kręgowy | | nerwy-rdzeniowe = nerwy rdzeniowe
-    | | zwoje = zwoje
-    | |
-    | |
-    mozgowie#osrodki = ośrodki w mózgowiu | | pien-wspolczulny = pień współczulny
-    rdzen-kregowy#osrodki = ośrodki w rdzeniu | | sploty-ukladu-autonomicznego = sploty autonomiczne
+    |
+    |
+    mozgowie = mózgowie | rdzen-kregowy = rdzeń kręgowy | nerwy-czaszkowe = nerwy czaszkowe | nerwy-rdzeniowe = nerwy rdzeniowe | zwoje = zwoje
+    mozgowie#osrodki = ośrodki w mózgowiu | rdzen-kregowy#osrodki = ośrodki w rdzeniu | pien-wspolczulny = pień współczulny | sploty-ukladu-autonomicznego = sploty autonomiczne |
+    |
+    |
   `,
   uklad: `
     mozgowie = mózgowie | nerwy-czaszkowe = nerwy czaszkowe
