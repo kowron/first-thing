@@ -226,3 +226,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Paczka 1 schematów (37 połączeń): arkusz `schematy/_robocze/arkusz-paczka-1.png` – czytelne, ale surowe kreski i pudełka; do przejścia artystycznego w kodzie rodziny.
 - Dysk: usunięte stare pliki podręczne `t3d/cache` (5,7 GB) z katalogu tymczasowego; wolne ok. 11 GB.
 - Pracują (5 punktów): partia 5 – półkule w głąb + 3 poprawki (Opus high), schematy (Sonnet xhigh), pomiar płynności (Sonnet xhigh), poprawki wejść + widok `od-gory` + rejestr opuszki (Sonnet xhigh).
+
+### 30.12, ok. 23:30 – pomiar płynności i poprawki wejść gotowe
+- Pomiar płynności: `f8e99c8`, `aee54c3`, `aaa4bb3` (przycisk w prawym dolnym rogu ekranu startowego; wyłączenie w wersji końcowej: `PRZYCISK_POMIARU = False` w `narzedzia/zbuduj.py`). Ok. 300 tys. tokenów Sonnet.
+- Poprawki wejść: `21a2984` (nerw odwodzący – obrót czeka na dane; przyczyna prawdopodobna, nie pewna), `03b0940` (napis „mózgowie” na telefonie), `35f090d`, `34ca89c` (widok `od-gory`, rejestr opuszki/pasma węchowego/skrzyżowania wzrokowego → `o-podstawa-mozgowia`). Zostało: pasmo wzrokowe nadal otwiera podstawę czaszki; podstawa mózgu po wyszukaniu pokazuje się nie od spodu.
+- Autor mózgowia uprzedzony: przebudować `silnik/paczki/spis.js` przed commitem.
+- Pracują (5 punktów): partia 5 mózgowia (Opus high), schematy (Sonnet xhigh), wysyłka strony – oszczędna (Sonnet xhigh), narzędzie arkuszy podglądowych + przegląd trybu nocnego i ekranu komputera (Sonnet xhigh; usterki dla autorów w `PRZEGLAD_ARKUSZE.md`, arkusze w katalogu tymczasowym `arkusze/`).
+- Gdy autor mózgowia skończy partię 5: okolice zmysłów (autor oka) i partia 6 mózgowia – dwa Opusy + schematy.
