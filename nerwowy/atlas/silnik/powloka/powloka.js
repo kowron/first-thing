@@ -31,7 +31,20 @@ export class Powloka {
     lacz('wybor', (S, x) => this.wybrano(S, x || {})); lacz('okolica', () => this.rys()); lacz('widok', () => this.rys()); lacz('tryb', () => this.rys()); lacz('motyw', () => { this.klasy(); this.oko.motyw(); }); lacz('glebokosc', () => this.rysGlebokosc()); lacz('odbudowa', () => this.poWyborze()); lacz('rozsun', () => this.rysRozsun(A.sk && A.okolicaTeraz())); lacz('rozmiar', () => { this.klasy(); if (this.kl) this.rysKarte(); this.rys(); this.schematy.rozmiar(); }); lacz('lupa', p => this.rysLupe(p)); lacz('paczka', () => this.kl && this.czeka && this.rysKarte()); lacz('gest', () => { if (this.szukaj.otwarte) this.szukaj.zamknij(); });
     if (!st.blad) na.blad = e => { console.error(e); if (e && e.kod === 'dane') this.komunikat('Nie udało się pobrać części atlasu. Sprawdź połączenie i spróbuj jeszcze raz.'); };
     document.addEventListener('keydown', this.fKl = e => { if (e.key !== 'Escape' || this.spacer.otwarty || A.koniec || A.ukryty || e.defaultPrevented) return; if (this.cofnij()) e.preventDefault(); });
+    this.wejscieDoMozgowia(); this.bezDoklikniec();
     this.klasy(); this.rys(true); const q = new URLSearchParams(location.search); if (o.miernik || q.get('miernik') === '1') this.miernik(true); this.tSp = setTimeout(() => this.schematy.wczytajSpis(), 1500);
+  }
+  /** dotknięcie sceny (np. napisu) otwiera okolicę już przy podniesieniu palca, a kliknięcie dosyłane przez przeglądarkę trafiało w przycisk, który właśnie się pod palcem pojawił */
+  bezDoklikniec() {
+    let zeSceny = false; const scena = t => !!t.closest('.an-plotno, .an-napisy');
+    this.el.addEventListener('pointerdown', e => { zeSceny = scena(e.target); }, true);
+    this.el.addEventListener('click', e => { if (zeSceny && e.detail && !scena(e.target)) { e.preventDefault(); e.stopPropagation(); } }, true);
+  }
+
+  /** napis „mózgowie” to jedyne oczywiste dotykowe wejście do mózgowia; na telefonie, gdzie napisów mieści się mniej, przegrywał z nazwami nerwów */
+  wejscieDoMozgowia() {
+    const A = this.A, nap = A.napisy, k0 = nap.kropki.bind(nap), ile = A.W.napisy.ile.telefon; A.W.napisy.ile.telefon = [ile[0] + 1, ...ile.slice(1)];
+    nap.kropki = (L, cal) => { const q = A.D.spis.okolice['o-cala-postac'], i = cal ? L.findIndex(x => { const j = cal.indexOf(x.S.id); return j >= 0 && q.nazwy[j][2] === q.warstwy.mozg; }) : -1; if (i > 0) L.unshift(...L.splice(i, 1)); return k0(L, cal); };
   }
   /** dotknięcia na przyciskach i kartach nie są gestami postaci */
   wyjmij(e) { for (const z of ['pointerdown', 'wheel', 'touchstart', 'gesturestart']) e.addEventListener(z, x => x.stopPropagation(), { passive: true }); }
