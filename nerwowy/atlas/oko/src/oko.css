@@ -32,3 +32,13 @@
 .an.an-noc .an-oko-dzialy { background: linear-gradient(112deg, rgba(190,165,255,.26), rgba(150,120,225,.16) 40%, rgba(190,165,255,.22)) !important; box-shadow: inset 0 0 0 1px rgba(200,180,255,.30); } .an-noc .an-oko-dzialy::before { display: none; } .an.an-noc .an-oko-dzialy button { color: #CDBDF0; } .an.an-noc .an-oko-dzialy [aria-selected=true] { color: #2A1A47; }
 .an-pion:not(.an-tel) .an-oko-dzialy { bottom: auto; top: 78px; } .an-tel .an-oko-dzialy { bottom: auto; top: 71px; left: 132px; height: 40px; } .an.an-tel .an-oko-dzialy button { height: 34px; padding: 0 9px; min-width: 0; font-size: 15px; } .an-tel .an-oko .an-zmysly { gap: 0; right: auto; } .an.an-tel .an-oko .an-zmysly button { width: 58px; } .an-tel .an-oko .an-pod-kciuk .an-guzik { width: 48px; padding: 0; } .an-tel .an-oko .an-pod-kciuk .an-guzik span { display: none; }
 .an-oko-scena { transition: opacity .25s; } .an-oko-czeka .an-oko-scena { opacity: .55; }
+/* telefon trzymany poziomo (szeroki i niski ekran): jeden rząd przy dolnej krawędzi – po lewej przełącznik widoków, po prawej suwak; „gałka / oczodół” pod przyciskiem wstecz; nazwy warstw w jednej linii */
+.an-oko.an-nisko .an-oko-dzialy { bottom: auto; top: 70px; }
+.an-oko.an-nisko .an-oko-widoki { left: 12px; bottom: 9px; transform: none; max-width: none; }
+.an-oko.an-nisko:not([data-wid=warstwy]) .an-oko-widoki { left: 50%; bottom: 9px; transform: translateX(-50%); }
+.an-oko.an-nisko.an-z-karta .an-oko-widoki { left: 12px; transform: none; max-width: calc(100% - 352px); overflow-x: auto; scrollbar-width: none; }          /* karta stoi z prawej: przełącznik kończy się przed nią */
+.an .an-oko.an-nisko .an-oko-widoki button { min-width: 0; padding: 0 9px; font-size: 15px; }
+.an-oko.an-nisko .an-oko-suwak { left: auto; right: 14px; bottom: 6px; transform: none; gap: 9px; font-size: 14.5px; }
+.an .an-oko.an-nisko .an-oko-suwak input { width: clamp(90px, calc(100vw - 640px), 220px); }
+.an-oko.an-nisko.an-z-karta .an-oko-suwak { opacity: 0; pointer-events: none; }
+.an-oko.an-nisko .an-oko-w i { display: none; } .an .an-oko.an-nisko .an-oko-w span { font-size: 16.5px; }
