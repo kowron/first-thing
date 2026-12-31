@@ -1,7 +1,16 @@
 """Szczęka, żuchwa i język – okolice głębokie twarzy (t. V, s. 180–207)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(kr='Szczęka i język', cel=(26, -118, 1486), szer=165, wys=150, az=72, el=4, bok='L'), tlo=dict(mozg=.14, twarz=.34, kregoslup=.3))
+from _obwod import CICHO, dodaj
+from _bryly_wspolne import wczytaj_tk
+from pathlib import Path
+# lewa połowa głowy bez łuku jarzmowego i gałęzi żuchwy; kanał podoczodołowy i kanał żuchwy otwarte od boku. Bryły liczy _obwod_robocze/licz_szczeka.py
+NG = ['nerw-trojdzielny', 'zwoj-troisty', 'nerw-szczekowy', 'nerw-jarzmowy', 'nerw-podoczodolowy', 'nerw-zuchwowy', 'galaz-oponowa-nerwu-zuchwowego', 'nerw-zebodolowy-dolny', 'nerw-brodkowy', 'nerw-jezykowy', 'nerw-policzkowy', 'nerw-uszno-skroniowy', 'nerw-zwaczowy', 'nerw-zuchwowo-gnykowy', 'zwoj-skrzydlowo-podniebienny']
+O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(kr='Szczęka i język', cel=(26, -128, 1478), szer=136, wys=128, az=78, el=6, bok='L', naturalne=1, tkanka=True, gleb=False, trwaly=1, stoj=1, zostan=['szcz'], poziom=4, napisow=10,
+    podpisy=['nerw szczękowy', 'nerw żuchwowy', 'nerw podoczodołowy', 'nerw językowy', 'nerw zębodołowy dolny', 'nerw policzkowy', 'nerw uszno-skroniowy', 'nerw jarzmowy', 'nerw żuchwowo-gnykowy', 'nerw żwaczowy', 'nerw bródkowy']),
+    tlo={**CICHO, **dict.fromkeys(NG, 'pelny'), 'szcz': 'pelny', 'skrzydlowy-przysrodkowy': 'pelny', 'jezyk': 'pelny'})
+b_ = wczytaj_tk('szczeka'); O.obraz((Path(__file__).parent/'bryly/szczeka_obraz.webp').read_bytes(), .2)
+for k, c1, c2, mk in (('kosc', '#E6D9BF', '#C9A07E', .22), ('zuchwa', '#E6D9BF', '#C9A07E', .22), ('ciecie', '#E6D9BF', None, .4), ('zeby-g', '#EFE6D2', None, .9), ('zeby-d', '#EFE6D2', None, .9)): dodaj(O, None, 'szcz-'+k, b_[k], 'tkanka', c1, ['calosc'], 'szczeka', c2, grupa='szcz', strona='L', mk=mk)
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
