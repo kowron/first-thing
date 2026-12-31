@@ -32,7 +32,7 @@ def b(pl, k, c, c2=None, nowa=True, **kw): return tk(O, pl, 'sk-'+k, A['sk-'+k],
 # ——— naskórek ———
 b('warstwa zrogowaciała', 'zrog', CIALO, RUM, poziom=3); b('warstwa zrogowaciała', 'p-zrog', '#F1D8C2', '#DDAE94', nowa=False); b('warstwa jasna', 'p-jasna', '#F4E7D2', poziom=4); b('warstwa ziarnista', 'ziarn', '#BE8E96', poziom=4); b('warstwa ziarnista', 'p-ziarn', '#CFA0A2', '#A06C7E', nowa=False)
 b('warstwa kolczysta', 'kolcz', '#E3AFA2', '#CC8A84', poziom=4); b('warstwa kolczysta', 'p-kolcz', '#E9B9AA', '#CC8882', nowa=False); b('warstwa podstawna', 'podst', '#B27468', '#8E5250', poziom=4); b('warstwa podstawna', 'p-podst', '#B4766C', '#8C5052', nowa=False)
-O.z_podstawy('naskórek', *NASK, *PNASK, poziom=2); O.z_podstawy('grzebienie skóry', 'sk-p-zrog', *WZORY, poziom=3)
+O.z_podstawy('naskórek', *NASK, *PNASK, poziom=2); O.z_podstawy('grzebienie skóry', 'sk-p-zrog', 'sk-wzor-petla', poziom=3); O.z_podstawy('dermatoglify', *WZORY, poziom=4); O.z_podstawy('opuszki palców', *WZORY, poziom=4)
 # ——— skóra właściwa, tkanka podskórna, powięź ———
 for p in ('', 'p-'): n_ = p == ''; b('brodawki skóry', p+'brodawki', SKW, SKW2, nowa=n_, **(dict(poziom=3) if n_ else {})); b('warstwa podbrodawkowa', p+'podbrodawkowa', SKW, SKW2, nowa=n_, **(dict(poziom=3) if n_ else {})); b('warstwa siateczkowata', p+'siateczkowata', SKW, SKW2, nowa=n_, **(dict(poziom=3) if n_ else {}))
 O.z_podstawy('warstwa brodawkowa', 'sk-brodawki', 'sk-p-brodawki', poziom=3); O.z_podstawy('skóra właściwa', *DER, *PDER, poziom=2); O.z_podstawy('skóra', *NASK, *DER, *PNASK, *PDER, poziom=2)
@@ -60,7 +60,7 @@ def sciana(k, zn):
 for k in ('zrog', 'ziarn', 'kolcz', 'podst', 'brodawki', 'podbrodawkowa', 'siateczkowata', 'tluszcz', 'powiez'): sciana(k, -1)
 for k in ('p-zrog', 'p-jasna', 'p-ziarn', 'p-kolcz', 'p-podst', 'p-brodawki', 'p-podbrodawkowa', 'p-siateczkowata'): sciana(k, 1)
 # ——— miejsca ———
-for pl, p, r, poz in [('sople naskórkowe', (0, 17, -9.6), 1.4, 4), ('bruzdy międzybrodawkowe', (-2.4, 15, -1.1), 1.2, 4), ('pólka skóry', (6, -10, .4), 3, 4), ('otwór potowy', (5.2, -16.8, .1), .8, 4), ('lejek mieszka włosa', (-7, -16.4, -1.2), 1.4, 4), ('dermatoglify', (0, -3, -20), 5, 4), ('opuszki palców', (22.5, -3, -14), 5, 4)]: O.miejsce(pl, m(*p), prom=r, poziom=poz, strona='L')
+for pl, p, r, poz in [('sople naskórkowe', (0, 17, -9.6), 1.4, 4), ('bruzdy międzybrodawkowe', (-2.4, 15, -1.1), 1.2, 4), ('pólka skóry', (6, -10, .4), 3, 4), ('otwór potowy', (5.2, -16.8, .1), .8, 4), ('lejek mieszka włosa', (-7, -16.4, -1.2), 1.4, 4)]: O.miejsce(pl, m(*p), prom=r, poziom=poz, strona='L')
 # ——— widoki ———
 O.dodaj_widok('warstwy', 'warstwy rozsunięte', rozsun=1, az=26, el=15, cel=m(0, 0, -21), szer=160, wys=138, gleb=False, tlo=tlo(*KLOCEK, *PRZOD), podpisy=['warstwa zrogowaciała', 'warstwa ziarnista', 'warstwa kolczysta', 'warstwa podstawna', 'brodawki skóry', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'powięź powierzchowna', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -21), szer=76, wys=132))
 PAL = PNASK+PDER+PODSK+SPOD+PGR+PNACZ+PREC+G('tet-skorna', 'zyl-skorna')

@@ -5,7 +5,9 @@
 {"id":"warstwa-kolczysta","pl":"warstwa kolczysta","la":"stratum spinosum","rodzaj":"bryla","poziom":4,"strona":"L","bryly":["sk-kolcz"],"od":[],"krzywe":[],"s":"t. V, s. 319"},
 {"id":"warstwa-podstawna","pl":"warstwa podstawna","la":"stratum basale","rodzaj":"bryla","poziom":4,"strona":"L","bryly":["sk-podst"],"od":[],"krzywe":[],"s":"t. V, s. 319"},
 {"id":"naskorek","pl":"naskórek","la":"epidermis","rodzaj":"bryla","poziom":2,"strona":"L+P","bryly":["sk-zrog","sk-ziarn","sk-kolcz","sk-podst","sk-p-zrog","sk-p-jasna","sk-p-ziarn","sk-p-kolcz","sk-p-podst"],"od":[],"krzywe":[],"s":"t. V, s. 302"},
-{"id":"grzebienie-skory","pl":"grzebienie skóry","la":"cristae cutis","rodzaj":"bryla","poziom":3,"strona":"L+P","bryly":["sk-p-zrog","sk-wzor-petla","sk-wzor-wir","sk-wzor-luk"],"od":[],"krzywe":[],"s":"t. V, s. 308"},
+{"id":"grzebienie-skory","pl":"grzebienie skóry","la":"cristae cutis","rodzaj":"bryla","poziom":3,"strona":"L+P","bryly":["sk-p-zrog","sk-wzor-petla"],"od":[],"krzywe":[],"s":"t. V, s. 308"},
+{"id":"dermatoglify","pl":"dermatoglify","la":null,"rodzaj":"bryla","poziom":4,"strona":"L+P","bryly":["sk-wzor-petla","sk-wzor-wir","sk-wzor-luk"],"od":[],"krzywe":[],"s":"t. V, s. 308"},
+{"id":"opuszki-palcow","pl":"opuszki palców","la":null,"rodzaj":"bryla","poziom":4,"strona":"L+P","bryly":["sk-wzor-petla","sk-wzor-wir","sk-wzor-luk"],"od":[],"krzywe":[],"s":"t. V, s. 359"},
 {"id":"brodawki-skory","pl":"brodawki skóry","la":"papillae cutis","rodzaj":"bryla","poziom":3,"strona":"L","bryly":["sk-brodawki"],"od":[],"krzywe":[],"s":"t. V, s. 323"},
 {"id":"warstwa-podbrodawkowa","pl":"warstwa podbrodawkowa","la":"stratum subpapillare","rodzaj":"bryla","poziom":3,"strona":"L","bryly":["sk-podbrodawkowa"],"od":[],"krzywe":[],"s":"t. V, s. 324"},
 {"id":"warstwa-siateczkowata","pl":"warstwa siateczkowata","la":"stratum reticulare","rodzaj":"bryla","poziom":3,"strona":"L","bryly":["sk-siateczkowata"],"od":[],"krzywe":[],"s":"t. V, s. 324"},
@@ -49,7 +51,5 @@
 {"id":"bruzdy-miedzybrodawkowe","pl":"bruzdy międzybrodawkowe","la":"sulci interpapillares","rodzaj":"miejsce","poziom":4,"strona":"L","p":[259.6,-125.0,798.9],"prom":1.2,"od":[],"krzywe":[],"s":"308"},
 {"id":"polka-skory","pl":"pólka skóry","la":"areae cutaneae","rodzaj":"miejsce","poziom":4,"strona":"L","p":[268.0,-150.0,800.4],"prom":3,"od":[],"krzywe":[],"s":"308"},
 {"id":"otwor-potowy","pl":"otwór potowy","la":"porus sudoriferus","rodzaj":"miejsce","poziom":4,"strona":"L","p":[267.2,-156.8,800.1],"prom":0.8,"od":[],"krzywe":[],"s":"332"},
-{"id":"lejek-mieszka-wlosa","pl":"lejek mieszka włosa","la":"infundibulum folliculi pili","rodzaj":"miejsce","poziom":4,"strona":"L","p":[255.0,-156.4,798.8],"prom":1.4,"od":[],"krzywe":[],"s":"350"},
-{"id":"dermatoglify","pl":"dermatoglify","la":null,"rodzaj":"miejsce","poziom":4,"strona":"L","p":[262.0,-143.0,780.0],"prom":5,"od":[],"krzywe":[]},
-{"id":"opuszki-palcow","pl":"opuszki palców","la":null,"rodzaj":"miejsce","poziom":4,"strona":"L","p":[284.5,-143.0,786.0],"prom":5,"od":[],"krzywe":[]}
+{"id":"lejek-mieszka-wlosa","pl":"lejek mieszka włosa","la":"infundibulum folliculi pili","rodzaj":"miejsce","poziom":4,"strona":"L","p":[255.0,-156.4,798.8],"prom":1.4,"od":[],"krzywe":[],"s":"350"}
 ]}
