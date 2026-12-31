@@ -116,6 +116,8 @@
 .an > .an-rozsun { width: max-content; max-width: calc(100% - 28px); } .an > .an-rozsun span { white-space: nowrap; } .an > .an-rozsun input { min-width: 0; flex: 0 1 320px; }
 /* lista okolic zasłania przełącznik widoków w całości, a nie wystaje spod jej rogu */
 .an:has(> .an-okolice) > .an-widoki { opacity: 0; pointer-events: none; }
+/* telefon, ekran oka: rząd czterech zmysłów zajmuje miejsce, w którym stał przełącznik „gałka / oczodół” – przełącznik staje pod rzędem, po prawej */
+.an.an-tel .an-oko:not(.an-nisko) .an-oko-dzialy { left: auto; right: 12px; top: 140px; }
 
 /* telefon */
 .an-tel .an-gora { left: 12px; right: 12px; top: max(10px, env(safe-area-inset-top)); gap: 10px; } .an.an-tel .an-tytul h2 { font-size: 25px; } .an.an-tel .an-tytul h2.an-dlugi { font-size: 21.5px; line-height: 1.02; } .an.an-tel .an-tytul p { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .an.an-tel .an-tryby button { padding: 0 13px; font-size: 16.5px; }
