@@ -433,3 +433,19 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Rdzeń: naprawa pustego ekranu (`d4a46bd`) i reszta poprawek (`f79a0bc`) w gałęzi; autor jeszcze rozszerza próbę wyboru.
 - Trzecia wysyłka dnia ruszyła (od HEAD z chwili startu, nie niżej niż `f79a0bc`) z dodatkowymi bramkami: wybór ze szukania/listy,
   ucho od dołu, schematy w pionie i na telefonie.
+
+### 31.12, ok. 15:30 – kontrola anatomii skończona; trzecia wysyłka wstrzymana do naprawy schematów piętrami
+
+- Kontrola anatomii: werdykt mają wszystkie 324 schematy – 274 zgodne, 44 poprawione przez kontrolera, 6 nierozstrzygniętych
+  (trzy z braku danych w dostępnych tomach, trzy czekają na tom z opisem przysadki i zatok). Żaden schemat nie wymaga przerysowania.
+  Commity kontroli: `b4e12c3`, `ba40840`, `042daf6`, `02ce0f2`, `b3deab4`, `274268f`. Pełny przebieg próby schematów 324/324 na `ba40840`.
+- PILNE z kontroli: zmiana układu `0cf6031` zepsuła osiem schematów dróg pokazywanych piętrami (po dojściu kroju pisma plansza się czyści,
+  dotyk nie wybiera). Na stronie tego NIE ma (druga wysyłka była z `4a5db9e`). Autor wyglądu schematów naprawia; wysyłka nr 3 czeka na
+  naprawę i dostała dodatkową bramkę na te osiem schematów. Po pracach nad układem – pełny przebieg próby bez skrótów.
+- Dzień/noc przy otwartym schemacie nie przełącza kartki – naprawa w powłoce, dostał pomocnik.
+- Okolice 3D, 11 pozycji z kontroli rozdane autorom: rdzeń (tabela odcinków: S1–S3 wyżej; zasięgi jąder ruchowych), drogi długie i drogi
+  zmysłów (korowo-jądrowa, rdzeniowo-móżdżkowa przednia, słuchowa, czucie twarzy, zapisy „umowne” na kartach), obwodowy (nerw jarzmowy
+  od nowa, czucie opony dołu przedniego), skóra (warstwy ciałek i splotu żylnego – czeka na wolny punkt dla autora zmysłów).
+- Autor obwodowego wznowiony: poprawki anatomii, słabe miejsca (nos i podniebienie, zatoka skalista dolna, mięśnie wyrazowe, brzeg skóry,
+  małe dermatomy) i niesprawdzone widoki. Uwaga na zbieg z odchudzaniem tych samych okolic – zakaz ruszania pliku z cudzymi zmianami.
+- Pracują: wygląd schematów, odchudzanie (potem drogi), rdzeń, obwodowy, pomocnik, wysyłka – 10 punktów.
