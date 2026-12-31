@@ -36,7 +36,7 @@ def kanal(P, r):
             a, b = Q[i], Q[i+1]; R = max(rr[i], rr[i+1]); lo = np.maximum(0, np.floor((np.minimum(a, b)-R-A0)/H).astype(int)); hi = np.minimum(N, np.ceil((np.maximum(a, b)+R-A0)/H).astype(int)+1); X = np.stack(np.meshgrid(*[G[k][lo[k]:hi[k]] for k in range(3)], indexing='ij'), -1); ab = b-a; u = np.clip(((X-a)@ab)/max(ab@ab, 1e-9), 0, 1); d = np.linalg.norm(X-a-u[..., None]*ab, axis=-1); W[lo[0]:hi[0], lo[1]:hi[1], lo[2]:hi[2]] |= d <= rr[i]+u*(rr[i+1]-rr[i])
     return W
 # przebieg nerwów przez podstawę czaszki – te same punkty prowadzą nerwy w okolicach (dane/nerwy/_obwod.py: DROGI)
-from _obwod import DROGI
+from _obwod import DROGI, SKALISTA_DOLNA
 def os_(id, okolica):
     for q in json.loads((D/f'gotowe/{okolica}.json').read_text())['struktury']:
         if q['id'] == id: return np.array(q['krzywe'][0]['os'], float)
@@ -58,6 +58,7 @@ if __name__ == '__main__':
     K |= kanal(DROGI['nerw-podjezykowy'][:4], (2.3, 1.8, 1.8, 2.4)) | kanal([(13.4, -95.5, 1512), (12.4, -96.5, 1504), (12.2, -97, 1497)], 2.6)                               # kanał n. podjęzykowego, otwór poszarpany
     for id, ok, r in (('nerw-wzrokowy', 'oczodol', 2.2), ('nerw-okoruchowy', 'oczodol', 1.4), ('nerw-bloczkowy', 'oczodol', .9), ('nerw-odwodzacy', 'oczodol', 1.1), ('nerw-oczny', 'oczodol', 1.6), ('nerw-szczekowy', 'twarz_gleboka', 1.8), ('nerw-zuchwowy', 'twarz_gleboka', 2.3)): p = os_(id, ok); K |= kanal(p[::2], r+.25)
     for id in ('nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy'): K |= kanal(DROGI[id], 1.35)
+    K |= kanal(SKALISTA_DOLNA, 1.7)
     for x in (1.6, 3.4): K |= kanal([(x, y, 1534) for y in (-142,)]+[(x, -142, 1524)], .01)
     for j, y in enumerate(np.arange(-158, -134, 2.6)):                          # blaszka sitowa: dwa rzędy drobnych otworów po każdej stronie grzebienia koguciego
         for x in (2.1, 4.): K |= kanal([(x, y+(1.3 if x > 3 else 0), 1536), (x, y+(1.3 if x > 3 else 0), 1522)], .62)

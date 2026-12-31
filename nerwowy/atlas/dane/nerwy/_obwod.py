@@ -49,6 +49,8 @@ DROGI = {'nerw-twarzowy': [(9.1, -77, 1505.8), (12.7, -78.5, 1506.9), (16.4, -80
     'nerw-bledny': [(11.5, -69.8, 1498.8), (18, -73, 1500), (24.5, -76.5, 1498.8), (28.3, -79.5, 1494), (28.6, -84, 1488)],
     'nerw-dodatkowy': [(6, -63, 1484), (11, -66, 1492), (17, -69.5, 1498.5), (24, -73.2, 1499.3), (29.5, -77, 1495.5), (32, -79, 1489), (33.5, -79.5, 1482)],
     'nerw-podjezykowy': [(8, -73.2, 1491.6), (12, -74.6, 1490.8), (16, -76.8, 1489), (21, -79.8, 1486.4), (25.5, -81, 1483)]}
+# zatoka skalista dolna: w bruździe szczeliny skalisto-potylicznej, przez część przyśrodkową otworu szyjnego do żyły szyjnej (s. 222); tędy też licz_czaszka.py robi jej miejsce
+SKALISTA_DOLNA = [(15.2, -90, 1512.6), (16, -84.8, 1509), (18.2, -81.8, 1505.2), (20.6, -81.2, 1501.6), (22.5, -82.5, 1498), (24.8, -84.9, 1493.6), (27.4, -86.7, 1489), (30.6, -86.2, 1484.4)]
 def przeprowadz(q, k, z0, kosc=None):
     """początek głównej osi nerwu (do wysokości z0) zastępuje drogą z DROGI – tak nerw trafia w swój otwór, a dalej biegnie jak dotąd"""
     from nerwy import krzywa; c = q['krzywe'][0]; P = np.array(c['os'], float); i = int(np.flatnonzero(P[:, 2] < z0)[0]); D_ = np.array(DROGI[k], float); r = np.atleast_1d(np.array(c['r'], float)); c['os'] = np.round(krzywa(np.vstack([D_, P[i::3], P[-1:]]) if (len(P)-1-i) % 3 else np.vstack([D_, P[i::3]]), 1.5), 2).tolist()
