@@ -54,15 +54,15 @@ Nie zrobione z opisów scen: suwaki i odsłanianie palcem (wypełnianie zachyłk
 
 Do sprawdzenia przez kogoś, kto zna anatomię (z wiedzy ogólnej): kształt ciała kolankowatego bocznego, względna grubość warstw opuszki węchowej, kości na przekroju powiek, kształty kosteczek słuchowych, dokładne miejsce rzutu błędnika na piramidę, budowa kłębka szyjnego i sąsiednie nerwy, naczynia w błonie węchowej, łuki tętnicze paznokcia, warstwy ściany oskrzela, wielkość ciałek buławkowatych i kolb, przebieg nerwów oczodołu sprowadzony do jednej płaszczyzny. **Sprzeczność w podręczniku:** stosunek części kostnej do chrzęstnej trąbki u dziecka (t. V, s. 499 a s. 431); narysowane według s. 499, podpis „noworodek”.
 
-#### Najsłabsze wizualnie – do przejścia artystycznego
+#### Najsłabsze wizualnie – stan po dwóch przejściach
 
-- `s-gruczoly-skory-miejsca`, `s-skora-bruzdy-szwy-kaletki`, `s-linie-napiecia` – same kropki, plamki i kreski na postaci, bez wycinków z rzeźbą.
-- `s-przepona-oplucna-otrzewna` – nerwy wyglądają jak białe patyczki położone na przeponie, opłucna to dwa owale.
-- `s-nos` – płaskie małżowiny, cienkie nitki, na telefonie bardzo drobne.
-- `s-opona-twarda` – pola jako przezroczyste owale, czaszka mała.
-- `s-przysadka-sasiedztwo`, `s-zatoka-jamista`, `s-przedmurze-i-torebki`, `s-torebka-somatotopia` – prostokątne wycinki z twardą krawędzią.
-- `s-oczodol-przekroj-czolowy`, `s-trabka-sluchowa`, `s-trabka-sluchowa-miesnie` – gęste, schematyczne, trudno odczytać bryłę.
-- `s-prazki-kory`, `s-kora-mozdzku-warstwy`, `s-warstwy-kory`, `s-czopki-i-preciki` – blade, płaskie pasy i bloki histologiczne.
-- `s-odnoga-mozgu`, `s-skora-naczynia`, `s-soczewka` – płaskie barwne pola, zygzaki albo pierścienie zamiast tkanki.
+Z dwudziestu z pierwszego przeglądu piętnaście przemalowano wcześniej na poziom tkanek; w ostatnim przejściu doszły cztery:
+
+- `s-nos` – ściana boczna i przegroda z brył naszej postaci (`malarz/wnetrze.py`: `nos-boczna`, `nos-przegroda`); nerwy złote, poprowadzone od nowa. Tory nerwów i położenie zwoju – z wiedzy ogólnej na tle prawdziwych kości i małżowin.
+- `s-czopki-i-preciki` – własny rysunek (`malarz/pojecia.py`: `fotoreceptory`); te same części i miejsca co przedtem.
+- `s-odnoga-mozgu` – pęczki przecięte w poprzek i istota czarna z komórkami (`odnoga-tkanka`); szerokości pasm bez zmian.
+- `s-gruczoly-skory-miejsca` – obok postaci przekrój powieki (gruczoły tarczkowe i rzęskowe) i sutek (gruczoły otoczki).
+
+Nadal słabsze od reszty: `s-skora-bruzdy-szwy-kaletki` (plamki i kreski na postaci; próba zbliżenia okolicy krzyżowej wyszła nieczytelna i odpadła) oraz `s-opona-twarda` (pola unerwienia jako przezroczyste owale na podstawie czaszki).
 
 Poprawione po przeglądzie arkuszy: groty nici w tonach pochodnych w barwie linii (`schematy.css`), ramki w `s-podzial-ukladu-nerwowego` bez nakładania, duże płytki ze spisem (opcja `numery: 1` rodziny „przekroj”) w `s-wstegi`, `s-skrzyzowania-pnia`, `s-drogi-rdzeniowe-krotsze`, `s-narzad-spiralny` bez kreski na brzegu. Źródło na karcie to samo „t. …, s. …” (`kontrola_tekst.mjs` pilnuje).

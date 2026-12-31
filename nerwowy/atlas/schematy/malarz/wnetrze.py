@@ -58,6 +58,10 @@ MO = ['prosty-gorny-oka', 'prosty-dolny-oka', 'prosty-boczny-oka', 'prosty-przys
 P_['oko-miesnie'] = dict(az=0, sr=(32, -150, 1519), okno=(74, 62), sk=4.2, dziury=0, zanik=7, warstwy=[
     dict(bryly=K('kosc', 'S', 'kosc-czolowa', 'kosc-klinowa', 'kosc-sitowa')+K('kosc', 'L', 'szczeka', 'kosc-jarzmowa', 'kosc-nosowa', 'kosc-lzowa', 'kosc-podniebienna'), blado=.25), dict(bryly=K('miesien', 'L', *MO)+K('biala', 'L', 'nerw-wzrokowy')+K('oko', 'L', 'twardowka'), cien=1.6), dict(bryly=K('jama', 'L', 'soczewka')), dict(bryly=K('teczowka', 'L', 'teczowka')), dict(bryly=K('rogowka', 'L', 'rogowka'), krycie=.35)])
 
+NOS = dict(az=90, sr=(0, -146, 1496), okno=(126, 88), sk=1.55, dziury=0, zanik=8, bok=1200)
+P_['nos-boczna'] = dict(**NOS, warstwy=[dict(bryly=K('tkanka', 'S', 'skora'), ciecie=-2.), dict(bryly=CZASZKA+K('sluz', 'S', 'p-podniebienie-twarde', 'p-podniebienie-miekkie')+K('sluz', 'P', 'o-blona-sluzowa-jamy-nosowej')+K('zeby', 'P', 'zeby-gorne')+K('sluz', 'S', 'p-gardlo'), ciecie=-2.), dict(bryly=K('sluz', 'P', 'o-malzowina-dolna', 'o-malzowina-srodkowa', 'o-malzowina-gorna'), cien=1.4)])
+P_['nos-przegroda'] = dict(**NOS, warstwy=[dict(bryly=K('tkanka', 'S', 'skora'), ciecie=0.), dict(bryly=CZASZKA+K('sluz', 'S', 'p-podniebienie-twarde', 'p-podniebienie-miekkie')+K('zeby', 'P', 'zeby-gorne')+K('sluz', 'S', 'p-gardlo'), ciecie=0.), dict(bryly=K('chrzastka', 'S', 'o-chrzastka-przegrody-nosa')+K('kosc', 'S', 'o-blaszka-pionowa', 'o-lemiesz'), cien=1.2)])
+
 def zrob(id_):
     t0 = time.time(); w = P_[id_]; C = A = None
     for q in w['warstwy']:

@@ -89,5 +89,52 @@ def neurony():
     # wielobiegunowa z krótkim aksonem
     c = np.array([124., -2]); h = np.zeros((K.H, K.W)); cialo(h, c, 7); [galaz(h, c+5*np.array([np.cos(a), np.sin(a)]), a, 15, 1.7, 6, glab=2) for a in np.linspace(0, 2*np.pi, 7)[:-1]+.35]; K.bryla(h, *FI, grudki=.11); jadro(c, 3); h = np.zeros((K.H, K.W)); P = [c+[1, 6], c+[5, 17], c+[1, 26]]; K.nic(h, P, [1, .7]); [galaz(h, P[-1], 1.57+a, 12, .7, 5, glab=1) for a in (-.8, 0, .8)]; K.bryla(h, *OS, cien=.6)
     K.zapisz('neurony', 'Neuron jedno-, dwu-, pozornie jednobiegunowy i dwa wielobiegunowe.')
+def fotoreceptory():
+    """Trzy pręciki i czopek z komórkami, do których dochodzą; te same miejsca co w plytki/czopek-i-precik.js"""
+    K = Kartka(-96, -112, 88, 132, px=8, ziarno=5); R_ = ('#7A3F55', '#C47E92', '#EBC0CB'); C_ = ('#6A3862', '#AE7197', '#E2BDD5'); W_ = ('#8A5A3E', '#D6A27C', '#F3D6B8'); KO = ('#4E3A78', '#8E74BC', '#D3C3EA'); N_ = ('#7A6A58', '#CDBBA2', '#F2E7D6'); GW = ('#7C4A62', '#C48FA6', '#EDCBD8')
+    obly = lambda w, kon, r: np.where(kon > 0, w-(r-np.sqrt(np.maximum(r*r-np.maximum(0, r-kon)**2, 0))), -1)      # zaokrąglone końce
+    def walec(x, y0, y1, w0, w1, krazki=0, wzdluz=0):
+        """bryła obrotowa o pionowej osi: krążki (człon zewnętrzny) albo podłużne prążkowanie (mitochondria)"""
+        s = np.clip((K.V-y0)/(y1-y0), 0, 1); w = w0+(w1-w0)*s; w = obly(w, np.minimum(K.V-y0, y1-K.V), min(3.4, w0, w1)); h = np.sqrt(np.maximum(w*np.abs(w)-(K.U-x)**2, 0))
+        if krazki: h = h*(1-.075*(np.sin(2*np.pi*(K.V+.018*(K.U-x)**2)/krazki) > .1))
+        if wzdluz: h = h*(1+.035*np.sin((K.U-x)*2.6+K.szum(5)*.5)*np.sin(K.V*.9+K.szum(4)*.6))
+        return h
+    def nic(P, w, k=N_):
+        from scipy.interpolate import CubicSpline; P = np.array(P, float); u = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]; h = np.zeros((K.H, K.W)); K.nic(h, CubicSpline(u, P, bc_type='natural')(np.linspace(0, u[-1], 40)) if len(P) > 2 else P, w); K.bryla(h, *k, cien=.7)
+    def kula(p, a, b, k, jad=None): h = np.sqrt(np.maximum(1-((K.U-p[0])/a)**2-((K.V-p[1])/b)**2, 0))*min(a, b); K.bryla(h, *k, grudki=.06); (lambda f: (setattr(K, 'C', K.C*(1-.72*f[..., None])+rgb(jad)*(.72*f)[..., None])))(np.clip((1-((K.U-p[0]-.4)/(a*.62))**2-((K.V-p[1])/(b*.62))**2)*2.2, 0, 1)) if jad else None
+    for x in (-62, -42, -22):
+        nic([[x, -46], [x, -36]], 1.1); nic([[x, -6], [x, 16]], 1.); nic([[x, 28], [x+1, 48]], 1.); K.bryla(walec(x, -96, -44, 6, 6, krazki=2.5), *R_, blask=.16); K.bryla(walec(x, -39, -3, 5.6, 6.4, wzdluz=1), *W_); kula((x, 22), 6, 8, GW, '#5D3F63'); kula((x+1, 51), 4.8, 5.4, W_)
+    nic([[-61, 55], [-52, 63], [-43, 68], [-40, 74]], 1.); nic([[-41, 55], [-40, 74]], 1.); nic([[-21, 55], [-30, 63], [-37, 68], [-40, 74]], 1.); nic([[-40, 87], [-37, 96], [-26, 102]], 1.1)
+    x = 30; nic([[x, -45], [x, -36]], 1.3); nic([[x, -4], [x, 6]], 1.4); nic([[x, 17], [x, 47]], 1.3); nic([[x, 55], [x, 74]], 1.3); nic([[x, 88], [x, 104]], 1.3)
+    K.bryla(walec(x, -74, -44, 2.4, 8, krazki=2.5), *C_, blask=.16); q = np.clip((K.V+40)/36, 0, 1); w = 7.6+5.2*np.sin(np.pi*np.clip(q, 0, 1))**.8; w = obly(w, np.minimum(K.V+40, -4-K.V), 5.5); h = np.sqrt(np.maximum(w*np.abs(w)-(K.U-x)**2, 0))*(1+.035*np.sin((K.U-x)*2.4+K.szum(5)*.5)*np.sin(K.V*.9+K.szum(4)*.6)); K.bryla(h, *W_)
+    kula((x, 9), 8, 10, GW, '#4E3058'); s = np.clip((K.V-43)/13, 0, 1); w = obly(5.5+8.5*s*s*(3-2*s), np.minimum(K.V-43, 57-K.V), 4.); h = np.sqrt(np.maximum(1-(K.U-x)**2/np.maximum(w, .1)**2, 0))*np.minimum(w, 7)*(w > 0); K.bryla(h, *W_)
+    for p in ((-40, 80), (30, 80)): kula(p, 7, 9, KO, '#5A4288')
+    nic([[37, 113], [48, 120], [80, 122]], [1.5, 1.2, 1.]); nic([[-15, 109], [-4, 119], [30, 123]], [1.4, 1.1, .9])
+    for p in ((31, 109), (-23, 106)): kula(p, 10.6, 9, KO, '#5A4288')
+    K.zapisz('fotoreceptory', 'Trzy pręciki i czopek z komórkami dwubiegunowymi i zwojowymi.')
+
+def odnoga():
+    """półksiężyc odnogi mózgu: pęczki włókien przecięte w poprzek, istota czarna z ciemnymi komórkami, skrawek nakrywki; kształt jak w plytki/odnoga-z-bliska.js"""
+    from scipy.spatial import cKDTree; from skimage.draw import polygon; from scipy.interpolate import CubicSpline
+    K = Kartka(-199, -99, 199, 143, px=5.4, ziarno=9); r = K.r
+    DW = [[-150, -20], [-110, 10], [-55, 40], [0, 50], [55, 40], [110, 10], [150, -20]]; ZW = [[-156, -6], [-122, 56], [-64, 98], [0, 110], [64, 98], [122, 58], [156, -8]]; SN = [[-152, -22], [-108, -4], [-55, 20], [0, 28], [55, 20], [108, -4], [152, -22]]; NA = [[-150, -24], [-124, -62], [-60, -74], [0, -78], [60, -74], [124, -62], [150, -24]]
+    g = lambda L: CubicSpline(np.arange(len(L)), np.array(L, float))(np.linspace(0, len(L)-1, 160)); maska = lambda P: (lambda m, rc: (m.__setitem__(rc, 1.), nd.gaussian_filter(m, 1.2))[1])(np.zeros((K.H, K.W)), polygon((P[:, 1]-K.g[1])*K.px, (P[:, 0]-K.g[0])*K.px, (K.H, K.W)))
+    od, sn, na = maska(np.r_[g(DW), g(ZW)[::-1]]), maska(np.r_[g(SN), g(DW)[::-1]]), maska(np.r_[g(NA), g(SN)[::-1]]); caly = np.clip(od+sn+na, 0, 1)
+    def pecz(n, a, rozm):                                                     # komórki Woronoja: pęczki rozdzielone cienkimi przegrodami
+        P = np.c_[r.uniform(-199, 199, n), r.uniform(-99, 143, n)]
+        for _ in range(3): d, i = cKDTree(P).query(np.c_[K.U[::4, ::4].ravel(), K.V[::4, ::4].ravel()]); s = np.bincount(i, minlength=n).clip(1); P = np.c_[np.bincount(i, K.U[::4, ::4].ravel(), n)/s, np.bincount(i, K.V[::4, ::4].ravel(), n)/s]
+        d, i = cKDTree(P).query(np.c_[(K.U+.5*K.szum(5)).ravel(), (K.V+.5*K.szum(5)).ravel()], k=2); return ((d[:, 1]-d[:, 0]).reshape(K.H, K.W), r.standard_normal(n)[i[:, 0]].reshape(K.H, K.W))
+    e, b = pecz(1500, 0, 0); f, c = pecz(9000, 0, 0); peczek = np.clip(e/1.5, 0, 1)*(.72+.28*np.clip(f/.7, 0, 1)); T_ = rgb('#CDB79A')*(1-peczek[..., None])+rgb('#F6EDDC')*peczek[..., None]; T_ = T_*(1+.022*b[..., None]+.018*c[..., None]+.012*K.szum(2)[..., None])
+    w = np.sin(K.V*.34+K.U*.05+2.2*K.szum(26)); T_ = T_*(1+.018*w[..., None])
+    S_ = rgb('#A98A7E')*(1+.05*K.szum(1.2)[..., None]+.05*K.szum(9)[..., None]); N_ = rgb('#DCC7B6')*(1+.035*K.szum(1.4)[..., None]+.03*K.szum(14)[..., None]+.03*np.sin(np.hypot(K.U, (K.V+200)*1.3)*.5+K.szum(18)*1.6)[..., None])
+    kom = np.zeros((K.H, K.W)); L = np.c_[r.uniform(-140, 140, 900), r.uniform(-25, 52, 900)]
+    for x, y in L:
+        j, k = int((y-K.g[1])*K.px), int((x-K.g[0])*K.px)
+        if sn[j, k] < .98: continue
+        a, bb, fi = r.uniform(1., 1.9), r.uniform(.7, 1.1), r.uniform(0, 3.1); q = slice(max(0, j-14), j+15), slice(max(0, k-14), k+15); u, v = K.U[q]-x, K.V[q]-y; m = 1-((u*np.cos(fi)+v*np.sin(fi))/a)**2-((v*np.cos(fi)-u*np.sin(fi))/bb)**2; kom[q] = np.maximum(kom[q], np.clip(m*1.6, 0, 1))
+    S_ = S_*(1-.8*kom[..., None])+rgb('#3A2A28')*(.8*kom)[..., None]
+    od_, sn_, na_ = (x[..., None] for x in (od, sn, na)); C = (T_*od_+S_*sn_+N_*na_)/np.maximum(od_+sn_+na_, 1e-3); br = np.exp(-(nd.distance_transform_edt(caly > .5)/K.px/1.6)**2); C = C*(1-.36*br[..., None])
+    gr = np.abs(np.gradient(nd.gaussian_filter(od, 2))[0])+np.abs(np.gradient(nd.gaussian_filter(sn, 2))[0]); C = C*(1-.9*np.clip(gr, 0, .22)[..., None]); K.kladz(np.clip(C, 0, 1), caly, 3, 3); K.zapisz('odnoga-tkanka', 'Odnoga mózgu w poprzek: pęczki włókien, istota czarna, skrawek nakrywki.')
+
 if __name__ == '__main__':
     for x in sys.argv[1:]: globals()[x]()
