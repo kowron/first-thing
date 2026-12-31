@@ -567,3 +567,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Maszyna została zrestartowana ok. 21:07; czterej pracujący agenci wznowili się sami, pliki robocze ocalały.
 - Czwarta wysyłka na stronę roboczą ruszyła (świeży pomocnik, średni wysiłek; 10 bramek; baza `1798734770-3f81`).
 - Punkty: 7/7 (głowa 2, schematy 1, rdzeń 1, tura 5A 1, wysyłka 1, tułów-resztki 1).
+
+### 31.12, 21:28 czasu warszawskiego – resztki schematów i spaceru oddane; mózgowie/szyja/spacer – nowe zlecenie
+- Oddane: 75c54ea (splot krzyżowy – zmiana układania nazw z kopii zatrzymanego autora, 4/4 schematy rodziny bez błędów; pełna próba 324/324), 7432f11 (zapiski kontroli), dd7e643 (wybór serii świeci korzenie wszystkich członów), 5016602 i 36e4b99 (spacer: maskotka w kadrze w pionie, odstęp nazwy na telefonie poziomo).
+- Skutki do sprawdzenia: w pionie inne miejsce startu w jamie bębenkowej i inny pierwszy przycisk; własne próby spaceru nie były puszczone.
+- Nowe zlecenie (świeże, średni wysiłek): móżdżek na telefonie poziomo (`niski=`), wstęga trójdzielna we wnętrzu pnia, szyja pod 90 poleceń rysowania (121 i 97), pełne przejście spaceru po zmianach.
+- Zostaje w kolejce: `nerwy-ledzwiowe` na liście sceny splotu krzyżowego (uwaga, nie błąd), gałąź oponowa do opony przedniego dołu czaszki (punkt 9 kontroli), tura 5 część B, recenzenci kodu, wydanie końcowe.
+- Dysk: usunięte katalogi zakończonych prac (kopie są na gałęzi); wolne ok. 6 GB.
+- Punkty: 7/7 (głowa 2, rdzeń 1, tura 5A 1, wysyłka 1, tułów-resztki 1, mózgowie-szyja-spacer 1).
