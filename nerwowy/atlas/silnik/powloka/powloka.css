@@ -117,15 +117,10 @@
 .an > .an-rozsun { width: max-content; max-width: calc(100% - 28px); } .an > .an-rozsun span { white-space: nowrap; } .an > .an-rozsun input { min-width: 0; flex: 0 1 320px; }
 /* lista okolic zasłania przełącznik widoków w całości, a nie wystaje spod jej rogu */
 .an:has(> .an-okolice) > .an-widoki { opacity: 0; pointer-events: none; }
-/* telefon, ekran oka: rząd czterech zmysłów zajmuje miejsce, w którym stał przełącznik „gałka / oczodół” – przełącznik staje pod rzędem, po prawej */
-.an.an-tel .an-oko:not(.an-nisko) .an-oko-dzialy { left: auto; right: 12px; top: 140px; }
-/* tablet w pionie, widoki z rzędem zmysłów: rząd górny nie mieści się w 768–834 px (lupa wychodziła za ekran) – „Schematy” zostają samą ikoną,
-   a przełącznik „gałka / oczodół” staje po prawej, żeby nie leżał na nazwie „rogówka” */
+/* tablet w pionie, widoki z rzędem zmysłów: rząd górny nie mieści się w 768–834 px (lupa wychodziła za ekran) – „Schematy” zostają samą ikoną */
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) { gap: 10px; }
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) .an-gl { width: 48px; padding: 0; justify-content: center; }
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) .an-gl span { display: none; }
-.an.an-pion:not(.an-tel) .an-oko:not(.an-nisko) .an-oko-dzialy { left: auto; right: 20px; top: 92px; }
-.an.an-pion:not(.an-tel) .an-oko.an-z-karta:not(.an-nisko) .an-oko-dzialy { left: 20px; right: auto; }        /* z kartą po prawej przełącznik wraca na lewą stronę */
 
 /* telefon */
 .an-tel .an-gora { left: 12px; right: 12px; top: max(10px, env(safe-area-inset-top)); gap: 10px; } .an.an-tel .an-tytul h2 { font-size: 25px; } .an.an-tel .an-tytul h2.an-dlugi { font-size: 21.5px; line-height: 1.02; } .an.an-tel .an-tytul p { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .an.an-tel .an-tryby button { padding: 0 13px; font-size: 16.5px; }
