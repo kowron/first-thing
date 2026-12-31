@@ -164,27 +164,27 @@ export const Wybor = {
     else if (o.nowa) { const q = this.okolicaTeraz(); if (q && q.podstawa && q.el != null) { az = q.az || 0; el = q.el; } }   // wejście z szukania do okolicy mózgowia: patrzymy tak, jak ona (podstawa mózgu – od dołu)
     const a = az * Math.PI / 180, e = el * Math.PI / 180, zModelu = zDotyku, R = zModelu ? K.R : [Math.cos(a), Math.sin(a), 0], U = zModelu ? K.U : [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)];    // dotknięcie z modelu zostawia obrót i przechył
     const { cel, pas: pas0 } = this.ramka(P, R, U), pas = tuK ? Math.max(tuK.sam ? Math.min(pas0, tuK.skala * 1.25) : pas0, tuK.skala * .9) : pas0;
+    const blis = this.skalaBliska(R, U);
     // nerw, który tylko przechodzi przez okolicę i wypełnia ją całą: zostaje kadr okolicy (sam nerw biegnie dalej poza ekran)
-    if (tuK && tuK.sam && pas0 < tuK.skala * 1.25) { K.lec({ ...this.kadrOkolicy(this.okolicaTeraz()), az, el }, this.W.ruch.lot); return; }
+    if (tuK && tuK.sam && !zModelu && blis < tuK.skala * 1.25 && pas0 < tuK.skala * 1.25) { K.lec({ ...this.kadrOkolicy(this.okolicaTeraz()), az, el }, this.W.ruch.lot); return; }
     // długa droga w okolicy mózgowia (od kory po rdzeń): zamiast oddalać się do całej postaci, zostajemy w kadrze widoku – widać, gdzie droga biegnie, a resztę pokazuje nić głębokości
     if (!zModelu && this.sk && !y.zGalka && (this.okolicaTeraz() || {}).podstawa && this.okolicaTeraz().moje !== 2 && pas < .55 * this.okM * K.calosc() && this.wKadrzeWidoku(y, this.kadrOkolicy(this.okolicaTeraz()), R, U) > .02) { K.lec(this.kadrOkolicy(this.okolicaTeraz()), this.W.ruch.lot); return; }
     // tak samo struktura ciągnąca się przez cały długi preparat (opona, korzenie, tętnica rdzeniowa): zostaje kadr widoku, jeśli ją w nim widać; inaczej oddaliłaby kamerę na cały kręgosłup
     if (!zModelu && dl && pas < .8 * this.okM * K.calosc()) { const k = this.kadrOkolicy(dl), kt = { ...k, az, el }; if (this.wKadrzeWidoku(y, kt, R, U) > .06) { K.lec(kt, this.W.ruch.lot); return; } }
-    const blis = tuK ? 0 : this.skalaBliska(R, U);
     if (zModelu) { const o2 = K.rzut(...cel, []), [sx, sy] = K.srodekEkranu(), wid = Math.abs(o2[0] - sx) < fw * .28 && Math.abs(o2[1] - sy) < fh * .3, maly = this.sk && blis > K.skala * 1.3 ? Math.min(blis, K.skala * 2.6) : 0; if (wid && K.skala >= pas * .72 && !maly) return; K.lec({ cel: K.skala > pas * 1.15 && !maly ? [0, 1, 2].map(i => K.cel[i] + ((o.p ? o.p[i] : cel[i]) - K.cel[i]) * .6) : cel, skala: Math.max(K.skala, maly, Math.min(pas, K.skala * 1.9)) }, 620); return; }
     const odsun = this.ciasnoObok();
     K.lec({ az, el, cel: odsun ? cel.map((v, i) => v + R[i] * 100 / pas) : cel, skala: Math.max(K.calosc(), this.malaOkolica() ? this.okM * K.calosc() * .75 : 0, Math.min(pas, Math.max(K.calosc() * 9, this.sk && y.L.some(s => this.sk.has(s.klucz)) ? Math.max(this.kadrPrzed && this.kadrPrzed.okol === this.okol ? Math.min(K.skala, this.kadrPrzed.skala) : K.skala, this.okM * K.calosc() * 1.15) : 0)), blis) }, this.W.ruch.lot);          // w okolicy drobna struktura nie odsuwa kamery, a w małej okolicy nic nie wyprowadza kadru poza nią
   },
   /** jak bardzo podejść do drobnej struktury: skala, przy której zajmuje ona BLISKO krótszego boku wolnego pola – ale nie więcej niż DO_TYLU razy bliżej niż kadr okolicy, żeby zostało otoczenie. 0 – struktura jest dość duża sama z siebie */
-  skalaBliska(R, U, P0) {
-    if (!this.sk) return 0; const y = this.wyb, q = this.punktyPowierzchni(y, P0), k = this.kadrOkolicy(this.okolicaTeraz()).skala; if (!q.length) return 0; const [fw, fh] = this.K.wolne(), sz = V => { const L = q.map(p => p[0] * V[0] + p[1] * V[1] + p[2] * V[2]).sort((a, b) => a - b), n = L.length - 1; return L[Math.round(n * .98)] - L[Math.round(n * .02)]; }, d = Math.max(.5, sz(R), sz(U));
+  skalaBliska(R, U) {
+    if (!this.sk) return 0; const y = this.wyb, q = this.punktyPowierzchni(y), k = this.kadrOkolicy(this.okolicaTeraz()).skala; if (!q.length) return 0; const [fw, fh] = this.K.wolne(), sz = V => { const L = q.map(p => p[0] * V[0] + p[1] * V[1] + p[2] * V[2]).sort((a, b) => a - b), n = L.length - 1; return L[Math.round(n * .98)] - L[Math.round(n * .02)]; }, d = Math.max(.5, sz(R), sz(U));
     return Math.min(BLISKO * Math.min(fw, fh) / d, k * DO_TYLU);
   },
   /** punkty tego, co wybrane (bez otoczenia): powierzchnia brył albo oś nerwu; pole na przekroju też się liczy */
-  punktyPowierzchni(y, P0) {
+  punktyPowierzchni(y) {
     const W = [], wd = this.sk && this.widokTeraz(); let L = this.brylyKadru(y).filter(B => B.kpC > 0 || B.kdC > 0); const pola = y.L.flatMap(S => this.brylyTu(S)).filter(b => this.poleTu(b, wd)).flatMap(b => ['L', 'P', 'S'].map(q => this.bl.get(b + '|' + q))).filter(Boolean); if (pola.length) L = pola;
     for (const B of L) { const o = this.lodDla(B); if (!o) continue; const P = o.pak.poz, [v0, n] = o.w, kr = Math.max(1, Math.floor(n / Math.max(12, 240 / L.length))); for (let i = v0; i < v0 + n; i += kr) W.push([P[3 * i] + B.o3[0], P[3 * i + 1] + B.o3[1], P[3 * i + 2] + B.o3[2]]); }
-    if (!W.length) return P0 || this.punktyWyboru(); if (!pola.length) for (const S of y.L) if (!this.naPreparacie(S)) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) { const o = os(this.D.E[n]); for (let i = 0; i < o.n; i += 4) W.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); } return W;
+    if (!W.length) return this.punktyWyboru(); if (!pola.length) for (const S of y.L) if (!this.naPreparacie(S)) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) { const o = os(this.D.E[n]); for (let i = 0; i < o.n; i += 4) W.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); } return W;
   },
   /** kadr zostaje taki, jak ustawił go widok (przekrój, stoj=1), chyba że wybrana struktura jest w nim drobna: wtedy kamera podchodzi pod tym samym kątem, najwyżej ile razy */
   podejdz(ile) {
