@@ -1,8 +1,10 @@
 // Obwód kory móżdżku: kiciaste → ziarniste → włókna poziome → gruszkowate, pnące wprost na gruszkowate, gruszkowate hamują jądra (t. IV, s. 209–214)
 import { polaczenia } from '../rdzen/klocki.js';
+import KORA from '../plytki/kora-mozdzku-warstwy.js';
 
 export default polaczenia({
   id: 's-kora-mozdzku-obwod', tytul: 'Obwód kory móżdżku', la: 'cortex cerebelli', temat: ['kora-mozdzku'],
+  plansza: { plytka: KORA, margines: 330 }, gdzie: { 'warstwa-drobinowa-kory-mozdzku': [104, 48], 'warstwa-zwojowa-kory-mozdzku': [104, 99], 'warstwa-ziarnista-kory-mozdzku': [104, 142], 'komorki-gruszkowate': [-42.6, 99, [9, 11]], 'komorki-koszyczkowe': [-62, 74.5, [5.5, 4]], 'komorki-gwiazdziste-male-kory-mozdzku': [-20.4, 30, [4.5, 4]], 'komorki-ziarniste-duze-kory-mozdzku': [-23, 122, [7, 5.5]], 'klebuszki-mozdzkowe': [16.5, 143.5, [9, 7]], 'komorki-ziarniste-male-kory-mozdzku': [4, 124, [3.4, 3.4]], 'jadra-mostu': [27, 254, 0], 'jadra-mozdzku': [-62, 254, 0], 'jadro-oliwki': [-30, 254, 0] }, tory: { 'wlokna-poziome-komorek-ziarnistych': [[4, 90], [3, 52], [-10, 42]], 'wlokna-pnace': [[-31, 172], [-32, 124]], 'wlokna-kiciaste': [[24, 196]] }, przez: { 'komorki-gruszkowate>jadra-mozdzku': [[-50, 130], [-60, 190]] },
   tabela: 1,
   uklad: `
     wlokna-poziome-komorek-ziarnistych = włókna poziome | komorki-koszyczkowe = komórki koszyczkowe |

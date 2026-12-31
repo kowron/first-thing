@@ -14,7 +14,7 @@ const GORA = 84;                                                      // górny 
 export class Ekran {
   constructor(host, o, spec) {
     this.host = host; this.o = o; this.P = o.P || {}; this.spec = spec; this.ruch = o.ruch !== false; this.wyb = null; this.tnie = false; this.czasy = new Set(); this.widok = null;
-    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (spec.naczynie ? ' krew-' + spec.naczynie : '') + (this.ruch ? '' : ' bez-ruchu') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
+    this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (spec.naczynie ? ' krew-' + spec.naczynie : '') + (this.ruch ? '' : ' bez-ruchu') + (o.motyw === 'noc' ? ' noc' : '') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
   }
@@ -50,7 +50,8 @@ export class Ekran {
   // ——— umowa z powłoką ———
   wybierz(id) { if (id == null) { this.odznacz(); return true; } if (!this.jest(id)) return false; this.odslon(id); this.zaznacz(id); this.doWybranego(); return true; }      // „null” nie zwija: zamknięta karta zostawia rozwiniętą gałąź
   cofnij() { if (!this.tnie) return false; this.ustTnie(false); this.P.wybrano?.(null); return true; }
-  motyw() {}
+  /** 'dzien' | 'noc' – w nocy ciemna kartka i jasne napisy (schematy.css, na końcu) */
+  motyw(m) { this.w.classList.toggle('sch-noc', m === 'noc'); }
   zwolnij() { this.impulsStop(); this.czasy.forEach(clearTimeout); this.czasy.clear(); for (const n in this.nasluch) this.w.removeEventListener(n, this.nasluch[n]); this.w.remove(); this.R = this.S = null; }
   przyciski() {
     const L = []; if (this.umie('przetnij')) L.push({ id: 'przetnij', ikona: 'nozyczki', napis: 'Przetnij', wcisniety: this.tnie, na: () => { this.ustTnie(!this.tnie); this.P.wybrano?.(null); } });

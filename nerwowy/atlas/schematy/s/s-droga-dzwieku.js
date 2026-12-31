@@ -1,8 +1,11 @@
 // Droga dźwięku: błona, kosteczki, okienko przedsionka, przychłonka obu schodów, okienko ślimaka; narząd spiralny w przewodzie ślimakowym (t. V, s. 409, 415, 446, 472)
 import { obieg } from '../rdzen/klocki.js';
+import SLIMAK from '../plytki/slimak-rozwiniety.js';
+import UCHO from '../plytki/ucho-czolowo.js';
 
 export default obieg({
   id: 's-droga-dzwieku', tytul: 'Droga dźwięku', la: 'auris', temat: ['narzad-spiralny'],
+  plansza: { plytka: UCHO, margines: 120, wstawki: [{ p: SLIMAK, u: 200, v: 214, sk: .62, wyc: [-295, -101, 271, 70], lupa: [80, 14, 27], dla: ['okienko-przedsionka', 'okienko-slimaka', 'schody-przedsionka', 'schody-bebenka', 'przewod-slimakowy', 'narzad-spiralny', 'szpara-osklepka'] }] }, gdzie: { 'miesien-napinacz-blony-bebenkowej': [58, 30, 0], 'miesien-strzemiaczkowy': [62, -30, 0] },
   impuls: { napis: 'Puść falę' },
   tabela: 1,
   uklad: `
@@ -37,7 +40,7 @@ export default obieg({
     blona-bebenkowa -> kosteczki-sluchowe
     mloteczek -> kowadelko
     kowadelko -> strzemiaczko
-    strzemiaczko -> okienko-przedsionka
+    strzemiaczko -> okienko-przedsionka [przer x1]
     okienko-przedsionka -> schody-przedsionka
     schody-przedsionka -> szpara-osklepka
     szpara-osklepka -> schody-bebenka

@@ -1,8 +1,10 @@
 // Ciecz wodnista: od wyrostków rzęskowych przez obie komory do kąta, zatoki żylnej twardówki i żył; cienki odpływ przez tęczówkę (t. V, s. 513–514, 544–545, 556–557)
 import { obieg } from '../rdzen/klocki.js';
+import KAT from '../plytki/oko-kat.js';
 
 export default obieg({
   id: 's-ciecz-wodnista', tytul: 'Ciecz wodnista', la: 'humor aquosus', temat: ['ciecz-wodnista'],
+  plansza: { plytka: KAT, margines: 330 }, gdzie: { 'wyrostki-rzeskowe': [-306, -314, [17, 14]], 'komora-tylna-galki-ocznej': [-342, -276, 0], zrenica: [-400, -194, 0], 'komora-przednia-galki-ocznej': [-432, -290, 0], 'kat-teczowkowo-rogowkowy': [-392, -352, 0], 'siateczka-beleczkowa': [-378, -386, 0], 'zatoka-zylna-twardowki': [-370, -416, 0], 'zyly-wodne': [-394, -442, 0], 'splot-nadtwardowkowy': [-345, -484, 0], 'zyly-rzeskowe-przednie': [-270, -541, 0], teczowka: [-384, -306, 0], 'przestrzen-przynaczyniowkowa': [-160, -516, 0] }, przez: { 'komora-tylna-galki-ocznej>zrenica': [[-366, -222]], 'zrenica>komora-przednia-galki-ocznej': [[-428, -206]], 'teczowka>przestrzen-przynaczyniowkowa': [[-364, -350], [-338, -418], [-262, -474]], 'teczowka>zyly-rzeskowe-przednie': [[-362, -352], [-340, -426], [-292, -508]] },
   tabela: 1,
   uklad: `
     wyrostki-rzeskowe = wyrostki rzęskowe | |
