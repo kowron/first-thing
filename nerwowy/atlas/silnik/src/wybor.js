@@ -43,10 +43,9 @@ export const Wybor = {
   przywrocUjecie() { this.lec(this.sk ? this.okol : 'calosc'); },
   /** mapa skóry: pole, które na ekranie jest mniejsze niż opuszka palca (S4, S5), łapie dotyk także tuż obok siebie; b – bryła dokładnie pod palcem */
   malePole(p, b, typ) {
-    if (typ !== 'touch' || !b || b.mat !== 'pole') return b; const K = this.K, ma = B => B.b[3] * K.skala < 18, male = B => B.mat === 'pole' && B.kp > .5 && ma(B) && ((this.D.st.get(this.brylaStruktura(B)) || {}).bryly || []).every(i => { const C = this.bl.get(i + '|' + B.str) || this.bl.get(i + '|S'); return !C || ma(C); }), q = [];                    // cała struktura drobna, a nie tylko jej tylny skrawek
-    if (male(b)) return b;
-    if (![...this.bl.values()].some(B => male(B) && (K.rzut(...B.b.slice(0, 3), q), Math.hypot(q[0] - p[0], q[1] - p[1]) < 18 + 20))) return b;
-    for (const r of [7, 13, 19]) for (let i = 0; i < 8; i++) { const c = this.trafBryle(p[0] + r * Math.cos(i * Math.PI / 4), p[1] + r * Math.sin(i * Math.PI / 4)); if (c && male(c)) return c; } return b;
+    if (typ !== 'touch' || !b || b.mat !== 'pole') return b; const K = this.K, q = [], prom = B => K.skala * Math.max(B.b[3], ...((this.D.st.get(this.brylaStruktura(B)) || {}).bryly || []).map(i => { const C = this.bl.get(i + '|' + B.str) || this.bl.get(i + '|S'); return C ? C.b[3] : 0; })), male = B => B.mat === 'pole' && B.kp > .5 && B.b[3] * K.skala < 24 && prom(B) < 24;                    // liczy się cała struktura, a nie jej drobny tylny skrawek
+    if (![...this.bl.values()].some(B => male(B) && (K.rzut(...B.b.slice(0, 3), q), Math.hypot(q[0] - p[0], q[1] - p[1]) < 24 + 13))) return b;
+    const m = male(b), r0 = prom(b); for (const r of m ? [6] : [6, 12]) for (let i = 0; i < 8; i++) { const c = this.trafBryle(p[0] + r * Math.cos(i * Math.PI / 4), p[1] + r * Math.sin(i * Math.PI / 4)); if (c && c !== b && male(c) && (!m || prom(c) < .6 * r0)) return c; } return b;                    // samo drobne pole ustępuje tylko dużo drobniejszemu sąsiadowi (S4 – S5)
   },
   /** bryła pod punktem ekranu (promień przez kule i trójkąty najbliższych brył widocznych w pełni) */
   trafBryle(x, y, zeSkora) {
