@@ -111,6 +111,8 @@ export class EkranDrogi extends Ekran {
   koniecImpulsu() { if (!this.ruch) this.ustaw(this.pietra[this.S.o.nici[0].wDol ? this.pietra.length - 1 : 0].id); }
 
   // ——— miejsce na ekranie ———
+  /** stos pięter nie zależy od szerokości nazw, więc zostaje; od nowa rysuje się duży przekrój z podpisami */
+  poKrojach() { this.ustaw(this.akt); }
   ukladNa() { return this.uklad || (this.uklad = { klucz: 'pietra' }); }
   rozmiar(e) { const tel = this.ekran?.urz === 'telefon'; this.w.classList.toggle('sch-nisko', this.czyWaski(e) && e.w > e.h); super.rozmiar(e); if (tel !== (e.urz === 'telefon')) this.ustaw(this.akt); }
   ulozCaly(e) {

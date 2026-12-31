@@ -18,9 +18,11 @@ export class Ekran {
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
     // krój pisma może dojść po pierwszym rysunku: nazwy zmierzone zastępczym krojem trzeba wtedy rozstawić jeszcze raz
-    if (document.fonts?.status === 'loading') document.fonts.ready.then(() => { if (!this.R || this.wyb != null || this.tnie || this.ciecie) return; this.narysuj(this.uklad); if (this.ekran) this.rozmiar(this.ekran); });
+    if (document.fonts?.status === 'loading') document.fonts.ready.then(() => { if (this.R && !this.tnie && !this.ciecie) this.poKrojach(); });
   }
   zbuduj() { this.narysuj(this.ukladNa(this.o.ekran)); }
+  /** po dojściu kroju pisma: ten sam rysunek z nazwami zmierzonymi już właściwym krojem; wybór zostaje */
+  poKrojach() { const w = this.wyb; this.impulsStop(); this.narysuj(this.uklad); if (w != null) { this.odslon(w); this.wyb = w; this.zaznacz(w); } if (this.ekran) this.rozmiar(this.ekran); }
   /** który rysunek pasuje do ekranu: zwykły (1280 × 800) albo liczony na wąski ekran (waski(R, { w, h, tel }) – tyle px ma na całość; pion: { pole, rysuj } – narysowany ręcznie) */
   ukladNa(e) {
     const s = this.spec, p = s.pion; if (!e || !this.czyWaski(e)) return { klucz: 'caly', rysuj: s.rysuj }; const w = Math.round(e.w), h = Math.round(e.h - e.wolne.y - this.dolPas(e));
