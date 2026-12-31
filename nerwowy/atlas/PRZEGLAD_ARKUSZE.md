@@ -2,6 +2,33 @@
 
 Obejrzane na arkuszach z `narzedzia/testy/arkusze.mjs`: tablet poziomo w nocy (wszystko) i komputer 1440×900 w dzień (okolice 3D, oko, ucho, co dziesiąty schemat). Stan: commit `6c288fd` i schematy z `79952c9`; okolice mózgowia obejrzane drugi raz (noc, tablet) na `0a18044`. Rysowanie bez karty graficznej – o płynności i ostrości te arkusze nic nie mówią. Numer po usterce to arkusz (`noc` = `tablet-noc`, `noc2` = `tablet-noc-nowe`, `komp` = `komputer-dzien`).
 
+## Tura 3
+
+Wersja ze strony (`29c15fa`). Obejrzane: trzy okolice rdzenia, wszystkie widoki i karta (tablet poziomo dzień i noc, tablet w pionie dzień, telefon noc – arkusze `tura3-rdzen-*`), znak wczytywania, spacer po uchu w nocy, na komputerze i na telefonie trzymanym poziomo (`tura3-ucho-*`). Wybór struktur i halo tytułu sprawdzone też na nowszym kodzie (`3024d64`, `73620f5`) – bez zmian. Nie oceniane: ucho po obróceniu i mapka „z zewnątrz”, mapy skóry, mięśnie według nerwu, poprawki mózgowia i zmysłów (w toku).
+
+### Rdzeń kręgowy (`dane/nerwy/` rdzenia i `silnik/src/`)
+
+1. Wnętrze rdzenia · wybór ze szukania albo z listy (nie dotknięciem nazwy): **pusty ekran**, sama karta. Istota szara (sprawdzona na 4 urządzeniach), róg przedni, róg tylny, kanał środkowy, jądra ruchowe (tablet); droga grzbietowo-boczna prawie pusto – razem 6 z 14 pozycji okolicy. Dotknięcie nazwy na widoku działa.
+2. „Opona twarda” ze szukania i „rdzeń kręgowy” z listy w okolicy: kamera patrzy od przodu, wybrana struktura jest schowana za trzonami kręgów.
+3. Długie preparaty wychodzą pod tytuł i pasek widoków. Telefon: opony warstwami, więzadło ząbkowane, tętnica wielka, żyły i sploty, koniec worka, stożek i ogon koński, ośrodki autonomiczne, kanał i komora końcowa. Tablet w pionie: opony warstwami, więzadło, tętnica wielka, żyły (góra i dół), koniec worka i stożek (góra), tętnice od przodu i „w kanale, od tyłu” (dół), kanał i komora. Tablet poziomo (tytułu nie zasłaniają, tylko dół pod paskiem): widoki opon poza przekrojem przez kręg, „w kanale”, „segmenty a kręgi”, „powierzchnia, od przodu”, „stożek”, „drogi w sznurach”, „kanał i komora”.
+4. Kadr po wyborze ze szukania · tablet: „istota biała” zjeżdża na dół pod pasek widoków, „opona miękka” zostaje maleńka i ledwie widoczna.
+5. „Ośrodki autonomiczne” · tablet: opisy odcinków (C8 … Co) są nieczytelnie małe.
+6. Zaznaczona opona twarda (po dotknięciu nazwy): prawie nie odróżnia się od wygaszonej reszty.
+
+### Powłoka (`silnik/powloka/`)
+
+1. Znak wczytywania: widać go i znika we wszystkich 12 próbach (Skóra, Błędnik, Opony i naczynia rdzenia × tablet, telefon × dzień, noc; paczki opóźnione o 1,8 s). Na 7 z 12 zrzutów pigułka była jednak pusta (nić akurat niewidoczna), a pod nią zostają blade nazwy z poprzedniego widoku.
+2. Spacer · telefon w nocy, ciemne widoki (kanały, ślimak, „z zewnątrz”): tytuł i podtytuł rozmyte jasną poświatą. Reguła dla jasnej tkanki obejmuje nagłówek spaceru, a jej nocna wersja nie (`powloka.css`, `.an.an-tel.an-noc` – spacer ma `su-noc`).
+
+### Spacer (`spacer/`)
+
+1. Telefon poziomo: pasek miejsc urywa się na „Śli…”, choć przed przełącznikiem zostaje ok. 110 px (`.su-niski .su-miejsca { right: 316px }` rezerwuje miejsce na kartę także wtedy, gdy jej nie ma).
+2. Noc (telefon, pion), komputer, telefon poziomo: poza powyższym bez nowych usterek; przełącznik nie leży na nazwach, 0 uwag z arkuszy.
+
+### Czas pierwszego otwarcia (`5200913` → `29c15fa`)
+
+Wydania zbudowane w czystej kopii i mierzone na przemian, na tej samej, mocno obciążonej maszynie. Mediany: tablet 18,4 → 20,0 s (po 13 pomiarów), telefon 17,7 → 19,3 s (po 8); czas procesora: tablet 5,31 → 5,51 s, telefon 4,81 → 5,59 s. Nowa wersja jest o kilka–kilkanaście procent wolniejsza, nie wielokrotnie: 32 s z pomiaru scalenia to obciążenie maszyny. Doszło: dodatkowa paczka `nerwy-glowa` (2,4 KB, `2bf0a5b`), 5–6 klatek rysowanych na starcie i 10 KB w wejściu po spakowaniu; liczba żądań ta sama, spis mniejszy na dysku.
+
 ## Tura 2
 
 Obejrzane: tablet poziomo w dzień (`td` = `tura2-tablet-dzien`: wszystko), tablet pionowo w dzień (`pd` = `tura2-pion-dzien`: powłoka, okolice, oko, ucho; schematy co trzeci oraz drogi i połączenia), telefon w nocy (`tel` = `tura2-telefon-noc`: jak w pionie), tablet w nocy (`tn` = `tura2-tablet-noc`: powłoka, nowe okolice, wszystkie schematy; oko w `tura2-tablet-noc-oko`). Budowa z `2f33373` i poprawek powłoki. Nie oceniane (w toku): rdzeń kręgowy, ucho po obróceniu i mapa w spacerze, mapy skóry, mięśnie według nerwu, „miejsca” (poniżej wyjątki z tury 1).
