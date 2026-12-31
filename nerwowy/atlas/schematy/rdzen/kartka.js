@@ -110,13 +110,13 @@ export class Kartka {
   // ——— kształty tła ———
   sciezkaKsztaltu(k) { return typeof k === 'string' ? k : zamk(k); }
   /** porcelanowy kształt pod nićmi: kość, narząd, płat. a: { z: 'porcelana' | 'kosc', kr, obrys, linia, cel, w } */
-  plyta(k, a = {}) { const d = this.sciezkaKsztaltu(k), { z = 'porcelana', kr, obrys = 3.2, linia = true } = a, r = this.gdzie(a, a.w || 'tlo'), g = el('g', { filter: 'url(#sch-f-cien2)', opacity: kr }, r); el('path', { d, fill: `url(#sch-g-${z === 'kosc' ? 'kosc' : 'porc'})`, stroke: '#fff', 'stroke-width': obrys, 'stroke-linejoin': 'round' }, g); if (linia) el('path', { d, fill: 'none', stroke: '#C2B0DE', 'stroke-width': 1 }, r); return g; }
+  plyta(k, a = {}) { const d = this.sciezkaKsztaltu(k), { z = 'porcelana', kr, obrys = 3.2, linia = true } = a, r = this.gdzie(a, a.w || 'tlo'), g = el('g', { filter: 'url(#sch-f-cien2)', opacity: kr }, r); el('path', { d, class: z === 'kosc' ? 'tlo-plyta tlo-kosc' : 'tlo-plyta', fill: `url(#sch-g-${z === 'kosc' ? 'kosc' : 'porc'})`, stroke: '#fff', 'stroke-width': obrys, 'stroke-linejoin': 'round' }, g); if (linia) el('path', { d, class: 'tlo-obrys', fill: 'none', stroke: '#C2B0DE', 'stroke-width': 1 }, r); return g; }
   /** wgłębienie w kości: jama, zatoka, dół */
-  wneka(k, a = {}) { return el('path', { d: this.sciezkaKsztaltu(k), fill: a.barwa || '#E1D5F1', filter: 'url(#sch-f-wglab)' }, this.gdzie(a, 'tlo')); }
+  wneka(k, a = {}) { return el('path', { d: this.sciezkaKsztaltu(k), class: 'tlo-wneka', fill: a.barwa || '#E1D5F1', filter: 'url(#sch-f-wglab)' }, this.gdzie(a, 'tlo')); }
   /** wyżłobiony kanał, którym biegną nici przez podane odcinki; przytnij – kształt kości, poza który nie wychodzi */
   kanal(ids, { szer = 106, przytnij, cel } = {}) {
     let kp = null; if (przytnij) { const id = this.id('kanal'); el('path', { d: this.sciezkaKsztaltu(przytnij) }, el('clipPath', { id }, this.defs)); kp = `url(#${id})`; }
-    const P = this.zestaw(ids[0]).osDrogi(ids); return el('path', { d: P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(''), fill: 'none', stroke: '#D0C0E8', 'stroke-width': szer, 'stroke-linejoin': 'round', filter: 'url(#sch-f-wglab)', 'clip-path': kp }, this.gdzie({ cel }, 'tlo'));
+    const P = this.zestaw(ids[0]).osDrogi(ids); return el('path', { d: P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(''), class: 'tlo-kanal', fill: 'none', stroke: '#D0C0E8', 'stroke-width': szer, 'stroke-linejoin': 'round', filter: 'url(#sch-f-wglab)', 'clip-path': kp }, this.gdzie({ cel }, 'tlo'));
   }
   /** cudzy nerw albo przewód: porcelanowa rurka */
   rurka(k, a = {}) { const d = typeof k === 'string' ? k : sciezka(krzywa(k, 6)), s = (a.szer || 17) / 17, g = el('g', { class: 'rurka' }, this.gdzie(a, a.w || 'tlo')); for (const [w, c] of [[17, '#A995CE'], [14.5, '#E6DDF3'], [5, '#FFFFFF']]) el('path', { d, fill: 'none', stroke: c, 'stroke-width': w * s, 'stroke-linecap': 'round', opacity: w < 6 ? .8 : 1, transform: w < 6 ? `translate(${-2 * s} ${-2 * s})` : null }, g); return g; }
