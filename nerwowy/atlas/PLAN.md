@@ -545,3 +545,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Czekają na koniec wgrywania poprawek dróg i rdzenia: tabela odcinków rdzenia (S1–S3 wyżej), wstęga trójdzielna we wnętrzu pnia,
   obejrzenie wgranych dróg. Potem: czwarta wysyłka, tura 5 arkuszy, dwóch recenzentów kodu, wersja końcowa.
 - Zasady wysiłku: bez dwóch najwyższych poziomów; wygląd 3D na wysokim, reszta na średnim, zadania mechaniczne dla tańszego modelu.
+
+### 31.12, 20:48 czasu warszawskiego – dwa raporty, dwa nowe zlecenia
+- Pełna próba schematów (stan bac3991): 323/324; jedyny błąd `s-splot-krzyzowy` (napis na nici, telefon). Karta serii (dfe8051) i pasek miejsc spaceru (7b6d128) zrobione.
+- Wgrane zaległe poprawki rdzenia i dróg: edf5174, a506ab9, e816270, eb06a99 (paczki df3e614, 2fda2fd; arkusz e242aac). Scalanie 0/0, 57 okolic.
+- Do naprawy u autora głowy: scena `s-miesnie-wyrazowe` w `dane/sceny_obwodowy.json` bez pola `struktury` (kontrola rejestrów pada) – przekazane.
+- Nowe zlecenia (świeże, średni wysiłek): (a) schematy i spacer – resztki: splot krzyżowy, niezatwierdzona zmiana splot.js z sch/wt, droga serii w wybor.js, maskotka i nazwa ściany na telefonie, móżdżek w telefonie poziomo; (b) rdzeń: ODCINEK S1–S3, kadry wnętrza rdzenia i dróg długich, próby po scaleniu.
+- Czeka: wstęga trójdzielna we wnętrzu pnia, czwarta wysyłka, tura 5 arkuszy, recenzenci kodu, wydanie końcowe.
+- Punkty: 7/7 (głowa 2, tułów 2, zmysły 1, schematy 1, rdzeń 1).
