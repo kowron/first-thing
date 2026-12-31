@@ -46,6 +46,8 @@ plaster(O, 'slimak', Q['p0'], Q['u'], Q['v'], np.asarray(Image.open(io.BytesIO(Q
 tyl_ = {}
 for i, k in enumerate(('blednik-slimak', 'blednik-osklepek', 'blednik-zakret-podstawny')): b_ = W[k]; f_ = -(b_['v']-Q['p0'])@nn_-.02; g_ = przytnij(np.c_[b_['v'], b_['a'], b_['w']], b_['t'], f_, np.c_[b_['n'], 0*b_['a'], 0*b_['w']], 0.); tyl_[k] = dict(v=g_[0][:, :3], a=g_[0][:, 3], w=g_[0][:, 4], n=g_[2][:, :3], t=g_[1])
 o_ = np.cumsum([0]+[len(x['v']) for x in tyl_.values()]); tk(O, 'ślimak', 'bl-slimak-tyl', dict(t=np.concatenate([x['t']+d for x, d in zip(tyl_.values(), o_)]), **{e: np.concatenate([x[e] for x in tyl_.values()]) for e in 'vnaw'}), KOSC, KOSC2, nowa=False, zr=OE); WSZ.append('bl-slimak-tyl')
+for k_, w_ in O.B.items():                                      # części kostne leżą na wspólnej kracie punktów: bez tego przy dużym zbliżeniu widać włosowe szpary na stykach
+    if k_.startswith('blednik-') or k_ == 'bl-slimak-tyl': w_['krata'] = 1
 SR_ = Q['p0']+Q['u']*ks_[0]*Q['px']*.5+Q['v']*ks_[1]*Q['px']*.5
 O.dodaj_widok('slimak', 'ślimak przecięty', az=80, el=7, cel=[round(float(x), 2) for x in SR_], szer=13.6, wys=10.6, gleb=False, ciecie=dict(n=[round(float(x), 4) for x in nn_], d=round(-float(nn_@Q['p0'])-26, 3)), plyta=1, tkanka=True, tlo=tlo('bl-slimak-tyl', 'nerw-viii-slimakowy', 'nerw-viii-przedsionkowy'), podpisy=['schody przedsionka', 'schody bębenka', 'przewód ślimakowy', 'narząd spiralny', 'blaszka spiralna kostna', 'wrzecionko', 'zwój spiralny', 'część ślimakowa nerwu przedsionkowo-ślimakowego'], tel=dict(cel=[round(float(x), 2) for x in SR_], szer=9.6, wys=15))
 # ——— trzy płaszczyzny kanałów: krążki z cienkiego szkła przez środki pętli ———
