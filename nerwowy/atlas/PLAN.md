@@ -283,3 +283,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Uruchomione przeniesienie na całą rodzinę (92 schematy, 3 rundy: ośrodkowe z `ramkami` i `obiegiem`, autonomiczne i obwodowe, pojęciowe) + na końcu 20 najsłabszych z listy; opcjonalnie ciemna kartka w trybie nocnym. Warunek: wierność podręcznikowi co do strony, poziomu i skrzyżowań; lista „z wiedzy ogólnej” w `STAN_POLACZENIA.md` dla kontroli anatomii.
 - Do kontroli anatomii (później, Opus xhigh): listy „z wiedzy ogólnej” z `STAN_PRZEKROJE.md` i `STAN_POLACZENIA.md` (m.in. kształt ciała kolankowatego bocznego, kości na przekroju powiek, rzut błędnika na piramidę, kłębek szyjny, milimetry jąder i tory dróg), sprzeczność trąbki dziecka (t. V, s. 499 a 431).
 - Punkty: mózgowie 2 + zmysły 2 + schematy 2 + wysyłka 1 = 7.
+
+### 31.12, ok. 4:00 – strona robocza z obrotem 3D i uchem z zewnątrz wysłana
+- Strona robocza: wersja `1798685918-3405` z commita `f38191a` (wydanie `b907b0c0`; 225 plików = 188 wydania + 37 `atlas-wzor`). Sprawdzone odczytem: dostęp tylko właściciel. Bramki: `scal` 0, `kontrola_tekst` 0, `nazwiska` 0, konsola 0, żądania na zewnątrz 0. Ok. 300 tys. tokenów Sonnet.
+- Na stronie: obrót 3D, większe przybliżenie, ucho z zewnątrz + przełącznik w spacerze (chodzenie po zmianie kamery sprawdzone), półkule w głąb, „mózgowie” → Półkule, karty bez nazwiska, 295 schematów. NIE ma jeszcze: partii 6 (naczynia, opony, komory), powiek, błędnika, trąbki, języka, 29 rysunków tkanek, plansz dróg.
+- Usterki z prób: ucho z zewnątrz na płaskim owalnym płacie skóry („deska”) i ikonka wędrowca zasłaniająca kropki stacji na telefonie – zlecone autorowi ucha; `obrot.mjs` nie działa na wydaniu (brak uchwytu) – zlecone porządkom (A6).
+- Wznowione porządki (Sonnet): A2–A4, A6, B (wpisy scen partii 5, 6 i zmysłów), C (10 widoków obwodowych).
+- Punkty: mózgowie 2 + zmysły 2 + schematy 2 + porządki 1 = 7.
