@@ -117,8 +117,8 @@ export const Wybor = {
   krokImpulsu(dt) { const i = this.imp; if (!i) return false; i.t += dt; const x = i.t / i.T; if (x >= 1) { this.imp = null; return true; } i.s = i.a + (i.b - i.a) * (x * x * (3 - 2 * x)); i.m = Math.min(1, x * 6, (1 - x) * 5); return true; },
   /** środek i powiększenie, przy których punkty P mieszczą się w wolnym polu ekranu z marginesem, patrząc tak, że w prawo biegnie R, a w górę U */
   ramka(P, R, U) {
-    const [fw, fh] = this.K.wolne(); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; const c = P.reduce((q, p) => q.map((v, i) => v + p[i] / P.length), [0, 0, 0]); for (const p of P) { const d = p.map((v, i) => v - c[i]), x = d[0] * R[0] + d[1] * R[1] + d[2] * R[2], z = d[0] * U[0] + d[1] * U[1] + d[2] * U[2]; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, z); y1 = Math.max(y1, z); }
-    return { cel: [0, 1, 2].map(i => c[i] + R[i] * (x0 + x1) / 2 + U[i] * (y0 + y1) / 2), pas: Math.min(fw * (this.urz === 'telefon' ? .84 : .62) / Math.max(30, x1 - x0), fh * .84 / Math.max(30, y1 - y0)) };
+    const [fw, fh] = this.K.wolne(), mn = this.otoczenie() * 3.75 /* 30 mm, w małej okolicy odpowiednio mniej */; let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; const c = P.reduce((q, p) => q.map((v, i) => v + p[i] / P.length), [0, 0, 0]); for (const p of P) { const d = p.map((v, i) => v - c[i]), x = d[0] * R[0] + d[1] * R[1] + d[2] * R[2], z = d[0] * U[0] + d[1] * U[1] + d[2] * U[2]; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, z); y1 = Math.max(y1, z); }
+    return { cel: [0, 1, 2].map(i => c[i] + R[i] * (x0 + x1) / 2 + U[i] * (y0 + y1) / 2), pas: Math.min(fw * (this.urz === 'telefon' ? .84 : .62) / Math.max(mn, x1 - x0), fh * .84 / Math.max(mn, y1 - y0)) };
   },
   /** kadr po wyborze: nigdy nie oddala bardziej, niż trzeba; z modelu – najwyżej lekkie przesunięcie; ze spisu – lot z najlepszej strony */
   kadruj(o = {}) {
@@ -132,15 +132,15 @@ export const Wybor = {
     const a = az * Math.PI / 180, e = el * Math.PI / 180, zModelu = o.skad === 'model' || o.skad === 'napis' || o.skad === 'lupa', R = zModelu ? K.R : [Math.cos(a), Math.sin(a), 0], U = zModelu ? K.U : [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)];    // dotknięcie z modelu zostawia obrót i przechył
     const { cel, pas } = this.ramka(P, R, U);
     if (zModelu) { const o2 = K.rzut(...cel, []), [sx, sy] = K.srodekEkranu(), wid = Math.abs(o2[0] - sx) < fw * .28 && Math.abs(o2[1] - sy) < fh * .3; if (wid && K.skala >= pas * .72) return; K.lec({ cel: K.skala > pas * 1.15 ? [0, 1, 2].map(i => K.cel[i] + ((o.p ? o.p[i] : cel[i]) - K.cel[i]) * .6) : cel, skala: Math.max(K.skala, Math.min(pas, K.skala * 1.9)) }, 620); return; }
-    K.lec({ az, el, cel, skala: Math.max(K.calosc(), Math.min(pas, Math.max(K.calosc() * 9, this.sk && y.L.some(s => this.sk.has(s.klucz)) ? Math.max(K.skala, this.okM * K.calosc() * 1.15) : 0))) }, this.W.ruch.lot);          // w okolicy drobna struktura nie odsuwa kamery
+    K.lec({ az, el, cel, skala: Math.max(K.calosc(), this.malaOkolica() ? this.okM * K.calosc() * .75 : 0, Math.min(pas, Math.max(K.calosc() * 9, this.sk && y.L.some(s => this.sk.has(s.klucz)) ? Math.max(K.skala, this.okM * K.calosc() * 1.15) : 0))) }, this.W.ruch.lot);          // w okolicy drobna struktura nie odsuwa kamery, a w małej okolicy nic nie wyprowadza kadru poza nią
   },
   punktMiejsca(S, str) { return str === 'P' && S.strona !== 'S' ? odbijPunkt(S.p) : S.p; },
   /** punkty, które mają się zmieścić w kadrze: bryła z otoczeniem (żeby było widać, gdzie leży), cały nerw z dalszym ciągiem i droga od splotu; drobna gałązka (krótsza niż .4 tej drogi) dostaje kadr dla siebie, a droga wychodzi poza ekran */
   punktyWyboru() {
-    const y = this.wyb, E = this.D.E, W = [], D = [], dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
+    const y = this.wyb, E = this.D.E, W = [], D = [], ot = this.otoczenie(), dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
     for (const S of y.L) {
       if (S.p) { const q = this.punktMiejsca(S, y.str), r = (S.prom || 6) * 5; for (const d of [[r, 0, 0], [-r, 0, 0], [0, 0, r], [0, 0, -r]]) W.push(d.map((v, i) => q[i] + v)); } for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) dod(W, n);
-      for (const b of [...this.brylyTu(S), ...(y.zGalka ? ['twardowka', 'rogowka'] : [])]) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(8, B.b[3] * 1.5))); }
+      for (const b of [...this.brylyTu(S), ...(y.zGalka ? ['twardowka', 'rogowka'] : [])]) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(ot, B.b[3] * 1.5))); }
     }
     if (this.W.poWyborze.kadr !== 'przebieg' || y.grupa || y.L[0].p) return W;
     const dalej = n => { const e = E[n]; return !!e && (this.rola[n] === 1 || (this.rola[n] === 3 && (e.poziom <= y.L[0].poziom || (e.odN >= 0 && (e.pocz === 1 || e.odU > .93) && dalej(e.odN))))); };             // gałęzie, na które nerw się dzieli na końcu, są jego dalszym ciągiem (n. promieniowy aż do ręki)

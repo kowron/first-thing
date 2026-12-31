@@ -3,6 +3,7 @@ import { ogr, sm } from './kamera.js';
 const SZKIELET = { kora: 1, mozdzek: 1, pien: 1 };                             // szklany zarys mózgowia – zawsze po obu stronach
 const KOSTNE = ['kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi'], KONCZYNY = { kosci_reki: 1, kosci_nogi: 1 }, jest = v => v != null && v !== 'brak' && v !== 0;
 
+const MALA = 125;
 export const Odkrywanie = {
   /** cele: ile z każdego odcinka ma być widać przy tym przybliżeniu i wyborze */
   przelicz(odRazu) {
@@ -23,10 +24,14 @@ export const Odkrywanie = {
     this.lodWys = this.lodWys ? K.m > 1.9 : K.m > 2.2; this.tloCele(odRazu); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna();
   },
   okolicaTeraz() { return this.okol && this.D.spis && this.D.spis.okolice[this.okol]; },
+  /** rozmiar kadru całej okolicy w mm, gdy jest mała (do MALA mm: błędnik, ucho, oko), inaczej 0. W małej okolicy wolno przybliżyć mocniej, a wybór struktury nie odsuwa kamery poza okolicę */
+  malaOkolica() { const q = this.sk && this.okolicaTeraz(), r = q ? Math.max(q.szer || 0, q.wys || 0) : 0; return r > MALA ? 0 : r; },
+  /** ile mm dokoła wybranej bryły musi się zmieścić w kadrze: 8, a w małej okolicy odpowiednio mniej */
+  otoczenie() { const r = this.malaOkolica(); return r ? 8 * r / MALA : 8; },
   /** największe przybliżenie (px na mm) w małej okolicy: najmniejsza nazwana bryła daje się rozciągnąć na pół wysokości ekranu (błędnik, ucho, oko) – liczy się samo z brył.
    *  Duże okolice (kadr ponad 125 mm) i cała postać: 0, czyli granica jak dotąd. Wyjątek ręczny: pole okolicy pow = największe powiększenie względem całej postaci. */
   zblizenieMax(c, H) {
-    const q = this.sk && this.okolicaTeraz(); if (!q) return 0; if (q.pow) return c * q.pow; if (Math.max(q.szer || 0, q.wys || 0) > 125) return 0;
+    const q = this.sk && this.okolicaTeraz(); if (!q) return 0; if (q.pow) return c * q.pow; if (!this.malaOkolica()) return 0;
     const klucz = this.okol + '|' + this.pakiB.length; if (!this.zbl || this.zbl.klucz !== klucz) this.zbl = { klucz, d: this.najmniejszaBryla() };
     return this.zbl.d ? .5 * H / this.zbl.d : 0;
   },

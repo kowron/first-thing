@@ -112,7 +112,7 @@ export class Powloka {
   poWyborze() { const y = this.A.wyb; this.kl = y ? y.klucz : null; if (y) this.rysKarte(); else { this.karta.classList.remove('an-jest'); this.el.classList.remove('an-z-karta'); } this.rys(); }
   rysKarte() {
     const A = this.A, y = A.wyb; if (!y) return; this.czeka = !!A.wToku.size; const s = this.schematy.dla(y.grupa ? y.grupa.id : y.L[0].id), o = this.okolicaKarty(y), d = opisStruktury(A, { L: y.L, G: y.grupa, klucz: y.klucz }), odcisk = JSON.stringify(d) + (s ? s.id : '') + (o || ''); if (this.kartaK === y.klucz && this.karta.classList.contains('an-jest') && this.kartaD === odcisk) return; this.kartaK = y.klucz; this.kartaD = odcisk;
-    rysujKarte(this.karta, d, { zamknij: () => A.wybierz(null, { skad: 'karta' }), dalej: k => this.zKarty(k, y.str), przyciski: [s && h('button', { type: 'button', class: 'an-przejscie', onclick: () => this.schematy.otworz(s.id, y.grupa ? y.grupa.id : y.L[0].id) }, ik('schemat'), 'Rozłóż na schemat'), o && h('button', { type: 'button', class: 'an-przejscie an-do-okolicy', onclick: () => this.skok(o, o === 'o-' + (y.grupa || y.L[0]).id ? null : [y.klucz, y.str]) }, ik('dalej'), 'Otwórz: ' + this.krotka(A.D.spis.okolice[o]))].filter(Boolean) }); this.karta.classList.add('an-jest'); this.el.classList.add('an-z-karta');
+    rysujKarte(this.karta, d, { zamknij: () => this.zamknijKarte(), dalej: k => this.zKarty(k, y.str), przyciski: [s && h('button', { type: 'button', class: 'an-przejscie', onclick: () => this.schematy.otworz(s.id, y.grupa ? y.grupa.id : y.L[0].id) }, ik('schemat'), 'Rozłóż na schemat'), o && h('button', { type: 'button', class: 'an-przejscie an-do-okolicy', onclick: () => this.skok(o, o === 'o-' + (y.grupa || y.L[0]).id ? null : [y.klucz, y.str]) }, ik('dalej'), 'Otwórz: ' + this.krotka(A.D.spis.okolice[o]))].filter(Boolean) }); this.karta.classList.add('an-jest'); this.el.classList.add('an-z-karta');
   }
   // ——— okolice mózgowia ———
   /** wszystkie zbudowane okolice mózgowia (w spisie mają wspólną podstawę) – nowa dochodzi sama */
@@ -149,6 +149,11 @@ export class Powloka {
   // ——— powrót ———
   /** jeden krok wstecz; false = nie ma już dokąd. zostan = true: na całej postaci nie zamykaj atlasu, tylko odpowiedz false (systemowe „wstecz” obsługuje strona) */
   cofnij(zostan) {
+  /** krzyżyk karty: w małej okolicy zostajemy w niej i wracamy do kadru sprzed wyboru; w dużej i na całej postaci kamera stoi tam, gdzie była */
+  zamknijKarte() {
+    const A = this.A, o = A.okol, w = A.sk ? A.wid : null, mala = A.malaOkolica(), p = mala && this.hist.find(x => !x.wyb); A.wybierz(null, { skad: 'karta' }); if (!mala || !A.sk || A.okol !== o) return;
+    if (p && p.okol === o && p.wid === w) this.kamera(p.cam); else if (w) A.ustWidok(w); else A.lec(o, { czas: 900 });
+  }
     const A = this.A; if (this.plynnosc && this.plynnosc.cofnij()) return true; if (this.zamknijListe() || this.spacer.cofnij()) return true; if (this.szukaj.otwarte) { this.szukaj.zamknij(); return true; } if (this.schematy.otwarty) return this.schematy.cofnij(); if (this.schematy.zamknijSpis()) { this.rys(); return true; } if (this.oko.cofnij() || this.oko.powrot()) return true;
     if (A.sk && this.skad.length && !this.hist.length) { this.wroc(); return true; }
     if (A.wyb) { const p = this.hist.pop(); if (p && p.wyb) { A.ustOkolice(p.okol); A.wybierz(p.wyb[0], { str: p.wyb[1], lot: false, skad: 'cofnij' }); this.kamera(p.cam); } else { A.wybierz(null, { skad: 'cofnij' }); this.poWyborze(); if (p) { A.ustOkolice(p.okol); if (p.okol && A.sk) A.lec(p.okol, { czas: 900, widok: p.wid }); else this.kamera(p.cam); } } return true; }
