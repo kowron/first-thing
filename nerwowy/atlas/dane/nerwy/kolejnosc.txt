@@ -42,6 +42,7 @@ wyspa
 wlokna_polkul
 tetnice_mozgowia
 blednik
+skora
 ucho
 trabka_sluchowa
 jezyk
@@ -51,3 +52,4 @@ zyly_mozgowia
 komory_i_zbiorniki
 mozdzek
 mozdzek_wnetrze
+komora_czwarta
