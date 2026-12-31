@@ -449,3 +449,18 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Autor obwodowego wznowiony: poprawki anatomii, słabe miejsca (nos i podniebienie, zatoka skalista dolna, mięśnie wyrazowe, brzeg skóry,
   małe dermatomy) i niesprawdzone widoki. Uwaga na zbieg z odchudzaniem tych samych okolic – zakaz ruszania pliku z cudzymi zmianami.
 - Pracują: wygląd schematów, odchudzanie (potem drogi), rdzeń, obwodowy, pomocnik, wysyłka – 10 punktów.
+
+### 31.12, 16:45 czasu warszawskiego – nowe zasady zużycia (od użytkownika)
+
+(Wcześniejsze godziny w tym pliku z dzisiaj są w czasie maszyny, o godzinę wcześniejszym niż warszawski.)
+
+- Zużycie w tym oknie było za duże. Od teraz: nikt na najwyższych dwóch poziomach wysiłku; zadania, które szły na wysokim – na średnim;
+  część dawnych bardzo wysokich też na średnim; kilka zadań dla pomocniczego, tańszego modelu.
+- Do 19:10: limit 2 punkty, pracujących nie przerywam, po ich zakończeniu nikogo nowego nie włączam. Po 19:10: 7 punktów.
+- Pracującym cofnięte dodatkowe zadania dopisane przed chwilą (wracają do kolejki): poprawki dróg z kontroli anatomii (p. 2–7),
+  tabele odcinków i jąder rdzenia (p. 1 i 11), słabe miejsca obwodowego i niesprawdzone widoki. Autor obwodowego robi tylko anatomię
+  (nerw jarzmowy, czucie opony, zatoka skalista dolna).
+- Schematy piętrami naprawione (`9ad00f9`); wysyłka nr 3 buduje od tego stanu; autor schematów puszcza pełny przebieg próby.
+- Kolejka po 19:10 (średni wysiłek, część dla tańszego modelu): drogi długie i drogi zmysłów; rdzeń – odcinki i jądra; obwodowy – nos
+  i podniebienie, mięśnie wyrazowe, brzeg skóry, dermatomy, próby w pionie i na telefonie; skóra – warstwy; ucho – szpary na ślimaku
+  i podpisy w pionie; kolejna wysyłka; dwóch recenzentów kodu; wersja końcowa.
