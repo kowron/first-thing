@@ -116,8 +116,8 @@ Załatwione w międzyczasie: na `6c288fd` `scal` kończył się dwoma błędami 
 
 ## Obwodowy
 
-1. `o-podstawa-czaszki` · widok: mózgowie w beżowo-fioletowych łatach (dwie przenikające się powierzchnie); dzień i noc. **nadal jest** częściowo (beżowo-pomarańczowe pierścienie przez fioletowe mózgowie, td okolice-09)
-2. `o-nos-i-podniebienie`, `o-kosc-skroniowa` · widok: kości, nos i jama bębenkowa prawie niewidoczne – sam nerw na niemal pustym tle. **nadal jest** (pd okolice-10, tel okolice-08)
+1. `o-podstawa-czaszki` · widok: mózgowie w beżowo-fioletowych łatach (dwie przenikające się powierzchnie); dzień i noc. **poprawione** (mózgowie z tkanki, bez drugiej powierzchni; `wizja/obwod-podstawa-czaszki-po-poprawce.jpg`), do potwierdzenia na arkuszu
+2. `o-nos-i-podniebienie`, `o-kosc-skroniowa` · widok: kości, nos i jama bębenkowa prawie niewidoczne – sam nerw na niemal pustym tle. **poprawione** (głowa i kość skroniowa przecięte, kości pełne; `wizja/obwod-nos-po-poprawce.jpg`, `obwod-kosc-skroniowa-po-poprawce.jpg`), do potwierdzenia na arkuszu
 
 ## Do decyzji (zrobione tak celowo, nie błędy autorów)
 
