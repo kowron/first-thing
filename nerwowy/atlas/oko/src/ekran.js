@@ -17,7 +17,7 @@ export function opisKarty(id) {
 /** o = { motyw, bez, jezyk: () => 'pl' | 'la', struktura, widok, ui: { h, rysujKarte }, przyciski: id => [elementy], dane: nazwa => obietnica danych, na: { wybor, widok, blad } } */
 export async function otworz(el, o) {
   const { h, rysujKarte } = o.ui, pl = h('div', { class: 'an-oko-scena' }), nap = h('div', { class: 'an-oko-napisy' }), svg = document.createElementNS(NS, 'svg'), karta = h('aside', { class: 'an-karta an-mleko', 'aria-live': 'polite' }); nap.append(svg); el.append(pl, nap);
-  const S = new Scena(pl, { mc: await kule(o.motyw), bez: o.bez }), O = oko(S), st = { k: 1, wyb: null, hist: [], wid: 'warstwy', noc: o.motyw === 'noc' }, E = {}, la = () => o.jezyk && o.jezyk() === 'la', pion = () => S.w < 700 || S.h > S.w * 1.15, niski = () => S.w >= 700 && S.h < 500 /* telefon trzymany poziomo */, KAT = { az: 31, el: 17 }; for (const w of O.W) w.g.traverse(s => { s.userData.w = w; });
+  const S = Object.assign(new Scena(pl, { mc: await kule(o.motyw), bez: o.bez }), { noc: o.motyw === 'noc' }), O = oko(S), st = { k: 1, wyb: null, hist: [], wid: 'warstwy', noc: o.motyw === 'noc' }, E = {}, la = () => o.jezyk && o.jezyk() === 'la', pion = () => S.w < 700 || S.h > S.w * 1.15, niski = () => S.w >= 700 && S.h < 500 /* telefon trzymany poziomo */, KAT = { az: 31, el: 17 }; for (const w of O.W) w.g.traverse(s => { s.userData.w = w; });
   // na telefonie karta wysuwa się od dołu, a przełącznik widoków staje nad nią (oko.css): napisy i kadr nie wchodzą pod żadne z nich
   const podKarta = () => karta.offsetHeight + (el.closest('.an-tel') ? pas.offsetHeight + 8 : 0);
   // ——— napisy ———
@@ -87,10 +87,11 @@ export async function otworz(el, o) {
   /** ujęcie nazwane (kat) stawia obraz prosto; bez kat obrót i przechył zostają */
   function lec(cel, czas = 750, kat) { if (kat) Object.assign(S.k, rownowazne(S.k.az, S.k.el, S.k.ro || 0)); const a = { ...S.k }; S.anim.delete(st.aL); st.lot = true; const da = kat ? zawin(kat.az - a.az) : 0, dr = kat ? zawin((kat.ro || 0) - (a.ro || 0)) : 0; st.aL = S.plynnie(czas, q => { const c = cel(); for (const x of ['cx', 'cy', 'cz']) S.k[x] = a[x] + (c[x] - a[x]) * q; S.k.d = Math.exp(Math.log(a.d) + (Math.log(c.d) - Math.log(a.d)) * q); if (kat) { S.k.az = a.az + da * q; S.k.el = a.el + (kat.el - a.el) * q; S.k.ro = zawin((a.ro || 0) + dr * q); } }, () => { st.lot = false; }); }
   function przesun(x, y) { const a = S.prz.x, b = S.prz.y; S.anim.delete(st.aP); st.aP = S.plynnie(600, q => { S.prz.x = a + (x - a) * q; S.prz.y = b + (y - b) * q; }); }
+  const naLewo = () => (S.w >= 1280 && S.urz !== 'tablet' && !matchMedia('(pointer: coarse)').matches ? -.085 : -.13);            // na komputerze obok karty jest dość miejsca, więc lewa kolumna nazw nie musi być ściśnięta
   function kadr(id) {
     if (wDnie()) { ramkaDna(); lec(przeglad, 500); return; }
-    if (wOcz()) { const szer = S.w >= 700, ko = id && BUD(id).ko; if (ko || st.obrO) lec(przeglad, 850, ko && !pion() ? { az: ko.kat[0], el: ko.kat[1] } : katy()); st.obrO = !!ko; przesun(id && szer && !pion() ? -.13 : 0, id && !szer ? .17 : id && szer && pion() ? -.08 : 0); return; }
-    if (!zwykly()) { const kk = id && !pion() && BUD(id).kw, szer = S.w >= 700; if (kk || st.obrW) lec(przeglad, 800, kk ? { az: kk[0], el: kk[1] } : katy()); st.obrW = !!kk; przesun(id && szer && !pion() ? -.13 : 0, id && !szer ? .17 : id && szer && pion() ? -.08 : 0); return; }
+    if (wOcz()) { const szer = S.w >= 700, ko = id && BUD(id).ko; if (ko || st.obrO) lec(przeglad, 850, ko && !pion() ? { az: ko.kat[0], el: ko.kat[1] } : katy()); st.obrO = !!ko; przesun(id && szer && !pion() ? naLewo() : 0, id && !szer ? .17 : id && szer && pion() ? -.08 : 0); return; }
+    if (!zwykly()) { const kk = id && !pion() && BUD(id).kw, szer = S.w >= 700; if (kk || st.obrW) lec(przeglad, 800, kk ? { az: kk[0], el: kk[1] } : katy()); st.obrW = !!kk; przesun(id && szer && !pion() ? naLewo() : 0, id && !szer ? .17 : id && szer && pion() ? -.08 : 0); return; }
     const szer = S.w >= 700, war = id && jedna(id), bliz = zwykly() && war && (st.k >= .45 || war === 'komory') ? war : null; if (bliz) { if (!st.bliz) st.kat = rownowazne(S.k.az, S.k.el, S.k.ro || 0); const kk = BUD(id).k, k = kk && !O.pion ? { az: kk[0], el: kk[1] } : st.obr ? st.kat : null; st.obr = !!(kk && !O.pion); if (st.bliz !== bliz || k) lec(() => zblizenie(bliz), 750, k); st.bliz = bliz; przesun(szer && !O.pion ? -.13 : 0, szer ? (O.pion ? -.10 : 0) : .155); return; }
     if (st.bliz) { lec(przeglad, 750, st.obr ? st.kat : null); st.bliz = null; st.obr = false; } const w1 = id && O.W.find(q => q.id === BUD(id).w[0]), ay = S.prz.y; przesun(id && szer && !O.pion ? -.13 : 0, w1 && !szer ? Math.max(0, Math.min(.5, ay + (S.rzut(...O.miejsce(w1, 0))[1] - S.h * .36) / S.h)) : 0);
   }
@@ -156,7 +157,7 @@ export async function otworz(el, o) {
     S, O, st, cz, BUDOWA, WIDOKI, widok, wybierz, get dzial() { return WD().dzial || 'galka'; }, get OC() { return OC; }, rozloz, podPalcem, punkty, el, odswiez: () => S.odrysuj(), get wybrana() { return st.wyb; },
     /** jeden krok wstecz: poprzednia część, potem zamknięcie karty; false – nie ma już czego cofać */
     cofnij() { if (!st.wyb) return false; wybierz(st.hist.pop() || null, { cofa: true }); return true; },
-    async motyw(m) { st.noc = m === 'noc'; if (D) D.noc(st.noc); const n = await kule(m), T = new Map(Object.keys(n).map(x => [S.mc[x], n[x]])); O.G.traverse(s => { const u = s.material && s.material.uniforms; if (!u) return; if (u.mcap && T.has(u.mcap.value)) u.mcap.value = T.get(u.mcap.value); if (u.noc) u.noc.value = m === 'noc' ? 1 : 0; }); for (const t of Object.values(S.mc)) t.dispose(); S.mc = n; S.odrysuj(); },
+    async motyw(m) { st.noc = S.noc = m === 'noc'; if (D) D.noc(st.noc); const n = await kule(m), T = new Map(Object.keys(n).map(x => [S.mc[x], n[x]])); O.G.traverse(s => { const u = s.material && s.material.uniforms; if (!u) return; if (u.mcap && T.has(u.mcap.value)) u.mcap.value = T.get(u.mcap.value); if (u.noc) u.noc.value = m === 'noc' ? 1 : 0; }); for (const t of Object.values(S.mc)) t.dispose(); S.mc = n; S.odrysuj(); },
     diag() { S.rysuj(); return { trojkaty: S.g.info.render.triangles, polecenia: S.g.info.render.calls }; }, zwolnij() { ob.disconnect(); obK.disconnect(); cz.zwolnij(); S.zwolnij(); },
   };
 }

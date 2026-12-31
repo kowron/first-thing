@@ -21,9 +21,9 @@ export const skorupa = (rz, rw, a, b, n = 44, z0 = 0) => [...luk(rz, z0, a, b, n
 const sciana = (rz, rw, a) => [obrot(skorupa(rz, rw, a, PI - .003, 56), A0, DA, 96), obrot(skorupa(rz, rw, CZASZA, PI - .003, 14), A0 + DA, 2 * PI - DA, 36)];
 export const barwaE = (b, j = 1) => new Color(b).convertLinearToSRGB().multiplyScalar(j);
 export function matOka(S, { mcap, barwa = '#fff', krycie = 1, szklo = 0, wzor = 0, jasnosc = 1, wnetrze = .70 }) {
-  const m = new ShaderMaterial({ transparent: krycie < 1 || szklo > 0, depthWrite: !szklo, side: DoubleSide, uniforms: { mcap: { value: mcap }, barwa: { value: barwaE(barwa, jasnosc) }, kr: { value: krycie }, zgas: { value: 0 }, wne: { value: wnetrze } },
+  const m = new ShaderMaterial({ transparent: krycie < 1 || szklo > 0, depthWrite: !szklo, side: DoubleSide, uniforms: { mcap: { value: mcap }, barwa: { value: barwaE(barwa, jasnosc) }, kr: { value: krycie }, zgas: { value: 0 }, noc: { value: S.noc ? 1 : 0 }, wne: { value: wnetrze } },
     vertexShader: `varying vec3 vN, vV; varying vec2 vU; varying vec3 vP; varying float vI; void main(){ vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalMatrix * normal; vV = -p.xyz; vU = uv; vP = position; vI = step(dot(normal, position), 0.); gl_Position = projectionMatrix * p; }`,
-    fragmentShader: `uniform sampler2D mcap; uniform vec3 barwa; uniform float kr, zgas, wne; varying vec3 vN, vV, vP; varying vec2 vU; varying float vI;
+    fragmentShader: `uniform sampler2D mcap; uniform vec3 barwa; uniform float kr, zgas, noc, wne; varying vec3 vN, vV, vP; varying vec2 vU; varying float vI;
       vec2 mcUV(vec3 n, vec3 v){ vec3 x = normalize(vec3(v.z, 0., -v.x)), y = cross(v, x); return vec2(dot(x, n), dot(y, n)) * .492 + .5; }
       void main(){ vec3 n = normalize(vN), v = normalize(vV); float dn = dot(n, v); if (dn < 0.) n = normalize(n - 2. * dn * v); float nv = abs(dn); vec3 m = texture2D(mcap, mcUV(n, v)).rgb; vec3 c = m * barwa; float a = kr;
         ${szklo ? '' : 'c *= mix(vec3(1.), mix(vec3(wne, wne * .90, wne * 1.06), vec3(1.), smoothstep(-13., 7., vP.z)), vI);'}
@@ -32,7 +32,7 @@ export function matOka(S, { mcap, barwa = '#fff', krycie = 1, szklo = 0, wzor = 
         ${wzor === 3 ? `float an = atan(vP.y, vP.x); float w = sin(an * 23. + sin(vP.z * 1.1 + an * 3.) * 1.4) * .5 + sin(an * 51. + sin(vP.z * 1.9 + an * 5.) * 1.1) * .35; c *= 1. + w * .13;` : ''}
         ${wzor === 4 ? `vec2 q = vP.xy * 3.2; vec2 g = fract(q + vec2(.5 * mod(floor(q.y), 2.), 0.)) - .5; float kr2 = smoothstep(.46, .30, length(g)) * step(vP.z, -14.7); c *= mix(1., .78, step(vP.z, -14.7)); c += kr2 * .20;` : ''}
         ${szklo ? `float fr = pow(1. - nv, 2.4); float bl = smoothstep(.84, 1., dot(m, vec3(.3, .5, .2))); a = clamp(kr * (.20 + 1.7 * fr) + bl * .5, 0., .96); c = mix(barwa * (.72 + .28 * m), vec3(1.), clamp(bl + fr * .10, 0., 1.));` : ''}
-        gl_FragColor = vec4(mix(c, vec3(.87, .83, .94), zgas * .62), a * mix(1., .20, zgas)); }` });
+        gl_FragColor = vec4(mix(c, mix(vec3(.87, .83, .94), vec3(.26, .19, .40), noc), zgas * mix(.62, .80, noc)), a * mix(1., mix(.20, .15, noc), zgas)); }` });
   m.userData.szklo = m.transparent; return m;
 }
 /** siatkówka od środka: punkt (mm w poziomie i pionie od bieguna tylnego) → miejsce na czaszy */
