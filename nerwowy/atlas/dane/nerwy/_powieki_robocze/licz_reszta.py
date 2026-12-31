@@ -14,19 +14,40 @@ for id, L, zn, ile, dl in (('gorne', KG, 1, 104, 8.6), ('dolne', KD, -1, 58, 5.4
 H = []; SB = krzywa2([(-15.5, 21.4), (-9, 23.2), (0, 24), (8, 24.4), (15, 23.6), (21, 21.2), (25.6, 17.8)], 200)
 for i in range(420):
     s = rng.uniform(0, 1)**1.0; k = s*199; u, v = [np.interp(k, np.arange(200), SB[:, j]) for j in (0, 1)]; sz_ = (2.3-1.5*s)*np.clip(s*9, .5, 1); o = rng.uniform(-1, 1); v += o*sz_; t_ = SB[min(199, int(k)+3)]-SB[max(0, int(k)-3)]; t_ = t_/np.linalg.norm(t_); wz = np.clip(1.15-s*2.4, 0, 1)*(1-.3*o); d2 = t_*(1-.75*wz)+np.array([.1, 1.])*wz-np.array([0, .42])*np.clip(o, 0, 1)*(1-wz)+np.array([0, .25])*np.clip(-o, 0, 1)*(1-wz); d2 /= np.linalg.norm(d2); d = rng.uniform(4.6, 7.6)*(1-.25*s)
-    if wycinek(np.array([u]), np.array([v]))[0] > -2.4: continue
+    if platek(np.array([u]), np.array([v]))[0] > -5.2: continue
     P = [];
     for q in (0, .35, .7, 1): a = np.array([u, v])+d2*d*q*(1-.08*q); P.append([a[0], a[1], W1(*a)+[-.35, .38, .55, .42][int(round(q*3))]*rng.uniform(.7, 1.15)])
     H.append(wlos(P, .062, 3))
 dod('brew', zloz(*H))
 # ——— gałka: bryła obrotowa z równym rąbkiem; spojówka gałki z drobnymi naczyniami ———
-rab = 5.75; wr = np.sqrt(RG**2-rab**2); apx = 2.55; rk = (rab**2+apx**2)/(2*apx); r1 = rab*np.sin(np.linspace(0, np.pi/2, 15)); p1 = np.c_[r1, wr+np.sqrt(rk**2-r1**2)-(rk-apx)]; f2 = np.linspace(np.arcsin(rab/RG), np.radians(114), 46); p2 = np.c_[RG*np.sin(f2), RG*np.cos(f2)]; nk = 120; fk = np.linspace(0, 2*np.pi, nk, endpoint=False)
+rab = 5.75; wr = np.sqrt(RG**2-rab**2); apx = 2.55; rk = (rab**2+apx**2)/(2*apx); r1 = rab*np.sin(np.linspace(0, np.pi/2, 15)); p1 = np.c_[r1, wr+np.sqrt(rk**2-r1**2)-(rk-apx)]; RABEK = np.radians(33); f2 = np.linspace(RABEK, np.radians(114), 44); p2 = np.c_[RG*np.sin(f2), RG*np.cos(f2)]; nk = 120; fk = np.linspace(0, 2*np.pi, nk, endpoint=False)
 SK = wczytaj_tk('powieki')['pow-skora']; zasl = [(lok(SK['v']), SK['t'])]
 def obrot(p): v = np.concatenate([np.c_[r*np.cos(fk), r*np.sin(fk), np.full(nk, w)] for r, w in p]); i = np.arange(len(p)-1)[:, None]*nk; k = np.arange(nk)[None]; k2 = (k+1) % nk; t = np.concatenate([np.stack([i+k, i+k2, i+nk+k], -1).reshape(-1, 3), np.stack([i+k2, i+nk+k2, i+nk+k], -1).reshape(-1, 3)]); return v, t
-v, t = obrot(p1); n = v-[0, 0, wr+apx-rk]; n /= np.linalg.norm(n, axis=1)[:, None]; r_ = np.hypot(v[:, 0], v[:, 1]); dod('rogowka', (v, zwrot(v, t, n), n), a=cien(v, n, zasl+[(v, t)], 5, 40, .7), w=np.clip((r_-4.7)/1.0, 0, 1))
+v, t = obrot(p1); n = v-[0, 0, wr+apx-rk]; n /= np.linalg.norm(n, axis=1)[:, None]; dod('rogowka', (v, zwrot(v, t, n), n), a=cien(v, n, zasl+[(v, t)], 5, 40, .7))          # przejrzysta kopuła; tęczówka leży za nią
+# ——— tęczówka: promieniste beleczki, zatoczki, jaśniejszy pierścień wokół źrenicy; w – udział jaśniejszej barwy, a – zacienienie (ciemny brzeg przy rąbku i przy źrenicy) ———
+RZ, RK, NT = 1.95, 3.05, 264; ft = np.linspace(0, 2*np.pi, NT, endpoint=False); faza = lambda k, m: sum(rng.normal()*np.sin(np.arange(1, m)[:, None]*ft+rng.uniform(0, 6.3, (m-1, 1)))[j]/np.sqrt(j+1.) for j in range(m-1))/k
+def krag(R_, W_): return np.concatenate([np.c_[r*np.cos(ft), r*np.sin(ft), np.full(NT, w)] for r, w in zip(R_, W_)])
+def pas_(n): i = np.arange(n-1)[:, None]*NT; k = np.arange(NT)[None]; k2 = (k+1) % NT; return np.concatenate([np.stack([i+k, i+k2, i+NT+k], -1).reshape(-1, 3), np.stack([i+k2, i+NT+k2, i+NT+k], -1).reshape(-1, 3)])
+bel = np.zeros((40, NT))                                                                          # wzór beleczek w układzie (promień, kąt)
+rr = np.linspace(RZ, 5.72, 40)
+for j in range(230): f0, sf, r0, r1, sk = rng.uniform(0, 2*np.pi), rng.uniform(.010, .030), rng.uniform(1.9, 3.2), rng.uniform(4.2, 5.9), rng.normal()*.035; d = np.angle(np.exp(1j*(ft[None]-f0-sk*np.sin((rr[:, None]-RZ)*1.5+rng.uniform(0, 6))))); bel += rng.uniform(.35, 1)*np.exp(-(d/sf)**2)*np.clip((rr[:, None]-r0)/.4, 0, 1)*np.clip((r1-rr[:, None])/.7, 0, 1)
+bel = np.clip(bel/1.5, 0, 1); zat = np.zeros_like(bel)
+for j in range(17): f0, r0, a_, b_ = rng.uniform(0, 2*np.pi), rng.uniform(3.2, 4.3), rng.uniform(.045, .10), rng.uniform(.22, .55); zat = np.maximum(zat, rng.uniform(.5, 1)*np.exp(-(np.angle(np.exp(1j*(ft[None]-f0)))/a_)**2-((rr[:, None]-r0)/b_)**2))
+kryza = RK+.16*np.sin(ft*9+1.3*np.sin(ft*4))+.10*np.sin(ft*17+2)                                    # zębaty brzeg kryzy
+wys = 11.28+.32*np.clip((5.6-rr)/3.2, 0, 1)-.16*np.clip((RZ+.25-rr)/.25, 0, 1)+.05*np.exp(-((rr-RK)/.25)**2); V_ = krag(rr, wys); V_[:, 2] += (.05*bel-.10*zat).ravel(); N_ = normalne(V_, zwrot(V_, pas_(40), np.tile([0, 0, 1.], (len(V_), 1)))); N_ *= np.sign(N_[:, 2:3]); c_ = cien(V_, N_, zasl, 5, 40, .55)
+we = np.clip((kryza[None]-rr[:, None])/.18+.5, 0, 1); brz = np.clip((rr[:, None]-4.75)/.95, 0, 1); zr_ = np.clip((RZ+.16-rr[:, None])/.16, 0, 1); a_ = c_*np.clip((1-.62*brz**1.6-.55*zat-.75*zr_)*(.80+.20*bel), .05, 1).ravel(); w_ = np.clip(.10+.62*bel*(1-.75*brz)-.35*zat+we*(.34+.12*np.sin(ft*46+3*np.sin(ft*7)))[None]-.5*zr_, 0, 1).ravel(); dod('teczowka', (V_, zwrot(V_, pas_(40), N_), N_), a=a_, w=w_)
+V_ = krag([.02, RZ*.55, RZ+.10], [11.05, 11.15, 11.36]); N_ = np.tile([0, 0, 1.], (len(V_), 1)); dod('zrenica', (V_, zwrot(V_, pas_(3), N_), N_), a=np.full(len(V_), .2))
+r_ = np.array([5.66, 5.72, 5.75]); V_ = krag(r_, [11.28, 11.46, 11.70]); N_ = np.tile([0, 0, 1.], (len(V_), 1)); dod('kat-przesaczania', (V_, zwrot(V_, pas_(3), N_), N_), a=np.full(len(V_), .35))
+# rąbek: pierwsze milimetry twardówki, szaroniebieskie przy rogówce i coraz bielsze (w = udział tej barwy)
+fr = np.linspace(np.arcsin(rab/RG), RABEK, 10); V_ = krag(RG*np.sin(fr), RG*np.cos(fr)); N_ = V_/np.linalg.norm(V_, axis=1)[:, None]; nier = 1+.16*np.sin(ft*5+1)+.10*np.sin(ft*13); s_r = np.linspace(0, 1, 10); dod('rabek', (V_, zwrot(V_, pas_(10), N_), N_), a=cien(V_, N_, zasl, 5, 40, .75), w=np.clip(np.repeat(.86*(1-s_r)**2.1, NT)*np.tile(nier, 10)+.05*0, 0, 1))
+def odblask(cx, cy, sx, sy, sila, n=15):
+    x, y = np.meshgrid(np.linspace(-1, 1, n), np.linspace(-1, 1, n), indexing='ij'); e = (np.abs(x)**3.2+np.abs(y)**3.2)**(1/3.2); X = np.stack([cx+x*sx+.10*y, cy+y*sy], -1).reshape(-1, 2); z = np.sqrt(np.maximum((rk+.05)**2-(X**2).sum(1), 0))-(rk-apx)+wr; V_ = np.c_[X, z]; i = np.arange(n*n).reshape(n, n); t = np.concatenate([np.stack([i[:-1, :-1], i[1:, :-1], i[1:, 1:]], -1).reshape(-1, 3), np.stack([i[:-1, :-1], i[1:, 1:], i[:-1, 1:]], -1).reshape(-1, 3)]); N_ = V_-[0, 0, wr+apx-rk]; N_ /= np.linalg.norm(N_, axis=1)[:, None]; return V_, zwrot(V_, t, N_), N_, np.clip((1-e)/.28, 0, 1).ravel()*sila
+q = [odblask(-1.75, 2.0, .62, .80, 1.)]; dod('odblask', zloz(*[x[:3] for x in q]), a=np.ones(sum(len(x[0]) for x in q)), w=np.concatenate([x[3] for x in q]))
 v, t = obrot(p2); n = v/np.linalg.norm(v, axis=1)[:, None]; r_ = np.hypot(v[:, 0], v[:, 1]); th = np.arctan2(v[:, 1], v[:, 0]); ala = np.degrees(np.arccos(np.clip(v[:, 2]/RG, -1, 1))); nac = np.zeros(len(v))
 for j in range(46): f0, q0 = rng.uniform(0, 2*np.pi), rng.uniform(34, 60); fl = f0+.09*np.sin(ala*.16+rng.uniform(0, 6))+.05*np.sin(ala*.41+rng.uniform(0, 6)); nac = np.maximum(nac, np.exp(-((np.angle(np.exp(1j*(th-fl))))*r_/.17)**2)*np.clip((ala-q0+8)/22, 0, 1)*rng.uniform(.4, 1))
 dod('twardowka', (v, zwrot(v, t, n), n), a=cien(v, n, zasl+[(v, t)], 5, 40, .75), w=np.clip(.05+.55*nac+.40*np.exp(-np.hypot(v[:, 0]+11.8, v[:, 1]+1)/2.6), 0, 1))
+# dno kąta przyśrodkowego: spojówka za mięskiem, żeby w kącie nie było widać tła
+g1, g2 = np.meshgrid(np.linspace(0, 2*np.pi, 36, endpoint=False), np.linspace(.04, np.pi-.04, 18)); N_ = np.stack([np.cos(g1)*np.sin(g2), np.sin(g1)*np.sin(g2), np.cos(g2)], -1).reshape(-1, 3); r_ = np.array([3.3, 3.4, 1.5]); V_ = N_*r_+[-11.4, -.7, 5.0]; i = np.arange(17*36).reshape(17, 36); j = np.roll(i, -1, 1); t = np.concatenate([np.stack([i, j, i+36], -1).reshape(-1, 3), np.stack([j, j+36, i+36], -1).reshape(-1, 3)]); n = N_/r_; n /= np.linalg.norm(n, axis=1)[:, None]; dod('dno-kata', (V_, zwrot(V_, t, n), n), a=cien(V_, n, zasl, 5, 40, .9), w=np.full(len(V_), .45))
 # ——— więzadła ———
 def wstega(P, sz, gr, N, boki=18):
     """taśma o eliptycznym przekroju: sz – półszerokość, gr – półgrubość, N – kierunek, w którym jest cienka"""
@@ -74,7 +95,7 @@ def przeg(id, k0, k1, wew):
     kr = R[np.arange(k0, k1) % len(R)]; kr = CubicSpline(np.linspace(0, 1, len(kr)), kr)(np.linspace(0, 1, 11)); q = plat([kr, kr*.52+np.array(wew)*.48+[0, 0, 1.1], wew], .22, 70, 14); dod(id, q, w=q[3])
 przeg('przegroda-gorna', 3, 22, [nad_brzegiem(u, KG, 1, wysT(u, 9.4)+1.3, RG+3.0) for u in np.linspace(10.6, -9.8, 11)]); przeg('przegroda-dolna', 26, 46, [nad_brzegiem(u, KD, -1, wysT(u, 4.7)+.9, RG+2.0) for u in np.linspace(-9.6, 10.6, 11)])
 zapisz_tk('powieki2', {'pow-'+k: {**b, 'v': cialo(b['v']), 'n': kier(b['n'])} for k, b in B.items()}); [print(k, len(b['t'])) for k, b in B.items()]
-if __name__ == '__main__':
+if __name__ == '__main__' and (ROB/'ren.py').exists():
     sys.path.insert(0, str(ROB)); from ren import ren; A = {k[4:]: dict(b, v=lok(b['v']), n=klok(b['n'])) for k, b in wczytaj_tk('powieki').items()}; A.update(B); KOL = {'skora': '#E5BFA9', 'podsk': '#EAD3A0', 'okre': '#B4574C', 'tarcz': '#E6DCC8', 'spoj': '#DDA296', 'skle': '#D58F82', 'tward': '#EFEAE2', 'rogo': '#8FA3AE', 'miesko': '#C9776C', 'miesien': '#B87066', 'fald': '#D99A8E', 'brod': '#E0A998', 'wor': '#8FB3C4', 'przewod-': '#86A9BC', 'kana': '#9CC0CF', 'grucz': '#D9A58C', 'rzes': '#3A2A22', 'brew': '#5A4030', 'wiez': '#EFE8D8', 'przeg': '#D9CDB8', 'blasz': '#E9E2D2', 'dzwi': '#A8504A', 'luk': '#B8322C', 'tetn': '#B8322C', 'kosc': '#E6D7BC', 'jezi': '#BFE0EE', 'kory': '#BFE0EE', 'przewodz': '#E8C8A0'}; kol = lambda q: next((x for y, x in KOL.items() if q.startswith(y)), '#ccc')
     L = lambda *a: [(b['v'][:, [0, 2, 1]]*[1, -1, 1], zwrot(b['v'], b['t'], b['n']), kol(q)) for q, b in A.items() if q.startswith(a)]
     ren(ROB/'p0.png', L('skora', 'podsk', 'tward', 'rogo', 'miesko', 'fald', 'brod', 'spoj', 'rzes', 'brew', 'jezi', 'kory'), -12, 6, (2, -10, 3), 60, ao=16); ren(ROB/'p1.png', L('tarcz', 'tward', 'rogo', 'spoj', 'skle', 'miesko', 'fald', 'brod', 'wor', 'przewod', 'kana', 'grucz', 'kosc', 'wiez', 'blasz', 'dzwi', 'luk', 'tetn', 'miesien'), -14, 6, (2, -8, 0), 66, ao=16); ren(ROB/'p2.png', L('tarcz', 'tward', 'rogo', 'miesko', 'fald', 'brod', 'grucz', 'kosc', 'wiez', 'przeg'), -8, 6, (2, -8, 0), 66, ao=16); ren(ROB/'p3.png', L('wor', 'przewod', 'kana', 'grucz', 'kosc', 'tward', 'rogo', 'spoj', 'skle', 'tarcz'), -88, 6, (-10, -8, -8), 66, ao=16)

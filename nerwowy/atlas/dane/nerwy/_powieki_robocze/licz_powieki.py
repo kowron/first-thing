@@ -1,7 +1,7 @@
 """Powieki lewego oka warstwami: skóra z rzęsami i brwią, mięsień okrężny, tarczki z gruczołami, więzadła, przegroda, spojówka, gałka; narząd łzowy; brzeg oczodołu → ../bryly/powieki.npz. Ok. 3 min."""
 from uklad import *; from scipy.spatial import cKDTree
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); K = .25; S = Siec((-23.5, 30), (-22, 30), (-6, 37), K); P = S.punkty(); ks = S.ks; U, V = np.meshgrid(S.o[0], S.o[1], indexing='ij'); rng = np.random.default_rng(3); B = {}
-W = skora_w(U, V); G = np.gradient(nd.gaussian_filter(W, 1.2), K); g = np.sqrt(1+G[0]**2+G[1]**2)[..., None]; w3 = P[:, 2].reshape(ks); dw = (w3-W[..., None])/g; ro = np.linalg.norm(P, axis=1).reshape(ks); sz = np.broadcast_to(szpara(U, V)[..., None], ks).astype('f4'); pr = np.broadcast_to(wycinek(U, V)[..., None], ks).astype('f4')
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); K = .25; S = Siec((-31, 35.5), (-25, 33.5), (-13, 49), K); P = S.punkty(); ks = S.ks; U, V = np.meshgrid(S.o[0], S.o[1], indexing='ij'); rng = np.random.default_rng(3); B = {}
+W = skora_w(U, V); G = np.gradient(nd.gaussian_filter(W, 1.2), K); g = np.sqrt(1+G[0]**2+G[1]**2)[..., None]; w3 = P[:, 2].reshape(ks); dw = (w3-W[..., None])/g; ro = np.linalg.norm(P, axis=1).reshape(ks); sz = np.broadcast_to(szpara(U, V)[..., None], ks).astype('f4'); pr = np.broadcast_to(platek(U, V)[..., None], ks).astype('f4')
 gora = np.broadcast_to((V > np.interp(U.ravel(), [-14.2, 12.7], [-.9, .7]).reshape(U.shape))[..., None], ks); u3, v3 = np.broadcast_to(U[..., None], ks), np.broadcast_to(V[..., None], ks)
 szum = lambda mm, z=1: (lambda q: q/q.std())(nd.zoom(nd.gaussian_filter(rng.normal(size=tuple(n//3+2 for n in ks)), mm/K/3), 3, order=1)[:ks[0], :ks[1], :ks[2]]).astype('f4')
 # ——— powieka jako całość: od skóry po powierzchnię przy gałce, z obłym brzegiem ———
@@ -11,14 +11,17 @@ def daj(id, d, ile, zasieg=6., moc=1., zasl=None, w=None, ao=None, **kw):
     v, t, n = S.siatka(d, ile=ile, **kw); b = dict(v=v, t=t, n=n); b['a'] = cien(v, n, [(v, t)]+(zasl or []), zasieg, 48, moc, od=.04) if ao is None else np.full(len(v), ao); b['w'] = np.zeros(len(v)) if w is None else np.clip(w(v, n), 0, 1); B[id] = b; return b
 nadS = lambda F, v: S.nad(F, v)
 # skóra: do szarej linii na brzegu powieki; z tyłu – jej spód
-skora = smax(smax(smax(cala, dskora-GR, .15), pr, .2), 14.9-ro-6*np.clip(np.abs(sz)-1.4, 0, 1), .25); b_ = smax(smax(smax(cala, ro-15.0-6*np.clip(np.abs(sz)-1.4, 0, 1), .12), RG+.42-ro, .1), sz-1.7, .3)                      # tylna połowa wolnego brzegu, od szarej linii do spojówki
+skora = smax(smax(smax(cala, dskora-GR, .15), pr, .2), 14.9-ro-6*np.clip(np.abs(sz)-1.4, 0, 1), .25); b_ = smax(smax(smax(cala, ro-15.0-6*np.clip(np.abs(sz)-1.4, 0, 1), .12), RG+.42-ro, .1), np.maximum(sz-1.7, -2-w3), .3)                      # tylna połowa wolnego brzegu, od szarej linii do spojówki
 czerw = lambda v, n: .62*np.exp(-np.clip(nadS(sz, v), 0, 9)/1.1)+.16*np.exp(-np.hypot(v[:, 0]+13, v[:, 1]+2)/5)+.10*nadS(szum(1.6), v)+.10
-b = daj('skora', skora, 52000, 5, .62, w=czerw)
-b = daj('brzeg', b_, 9000, 3, .8, zasl=[(b['v'], b['t'])]); vv = b['v']; us_ = np.round((vv[:, 0]+10.6)/.72)*.72-10.6; yb = np.where(vv[:, 1] > np.interp(vv[:, 0], [-14.2, 12.7], [-.9, .7]), np.interp(us_, KG[:, 0], KG[:, 1]), np.interp(us_, KD[:, 0], KD[:, 1])); b['w'] = np.clip(.15+.85*np.exp(-(np.hypot(vv[:, 0]-us_, np.linalg.norm(vv, axis=1)-RG-1.15)/.13)**2)*(np.abs(vv[:, 1]-yb) < .5)*(np.abs(vv[:, 0]) < 10.3), 0, 1)
+b = daj('skora', skora, 56000, 5, .62)
+# środek płata jest kryjący i dwubarwny, brzeg to osobna bryła o jednej barwie, która zanika (pole w = krycie); barwy schodzą się na granicy
+cal_ = b; pv = platek(b['v'][:, 0], b['v'][:, 1]); f_ = np.clip((-pv-ZANIK)/4.5, 0, 1); f_ = f_*f_*(3-2*f_); q_ = np.clip((pv+ZANIK-.3+.55*nadS(szum(5.), b['v']))/(ZANIK-1.2), 0, 1); q_ = np.where(pv < -ZANIK+.4, 0, q_)
+C_ = czesci(b['v'], b['t'], b['n'], {'skora': -pv-ZANIK, 'skora-brzeg': pv+ZANIK}, a=b['a'], w=np.clip(czerw(b['v'], b['n']), 0, 1)*f_+.12*(1-f_), kr=1-q_*q_*(3-2*q_)); B['skora'] = {k: C_['skora'][k] for k in 'vtnaw'}; B['skora-brzeg'] = dict(v=C_['skora-brzeg']['v'], t=C_['skora-brzeg']['t'], n=C_['skora-brzeg']['n'], a=C_['skora-brzeg']['a'], w=C_['skora-brzeg']['kr'])
+b = daj('brzeg', b_, 9000, 3, .8, zasl=[(cal_['v'], cal_['t'])]); vv = b['v']; us_ = np.round((vv[:, 0]+10.6)/.72)*.72-10.6; yb = np.where(vv[:, 1] > np.interp(vv[:, 0], [-14.2, 12.7], [-.9, .7]), np.interp(us_, KG[:, 0], KG[:, 1]), np.interp(us_, KD[:, 0], KD[:, 1])); b['w'] = np.clip(.15+.85*np.exp(-(np.hypot(vv[:, 0]-us_, np.linalg.norm(vv, axis=1)-RG-1.15)/.13)**2)*(np.abs(vv[:, 1]-yb) < .5)*(np.abs(vv[:, 0]) < 10.3), 0, 1)
 # tkanka podskórna: gruba od brwi i policzka, na powiekach prawie jej nie ma
-tk_ = np.clip((np.abs(sz)-10)/6, 0, 1); gl = GR+.02+(3.4+.45*szum(1.1)+.3*szum(2.4))*tk_-.25*(1-tk_); tl = smax(smax(GR+.03-dskora, dskora-gl, .3), pr+.15+.2*np.abs(szum(.9)), .25); daj('podskorna', tl, 15000, 4, .8)
+tk_ = np.clip((np.abs(sz)-10)/6, 0, 1); gl = GR+.02+(3.4+.45*szum(1.1)+.3*szum(2.4))*tk_*np.clip((-pr-ZANIK-.6)/6, 0, 1)-.25*(1-tk_); tl = smax(smax(GR+.03-dskora, dskora-gl, .3), pr+ZANIK+.6+.6*np.abs(szum(.9)), .25); daj('podskorna', tl, 15000, 4, .8)
 # ——— mięsień okrężny: pęczki wokół szpary; część powiekowa cienka, oczodołowa grubsza ———
-gm = .55+.75*np.clip((np.abs(sz)-7)/6, 0, 1); pod = GR+.05+np.clip((np.abs(sz)-10)/6, 0, 1)*2.6; pecz = .11*np.sin(np.abs(sz)*6.6+1.4*np.sin(u3*.35+v3*.2)+1.1*szum(2.5)); mo = smax(smax(np.abs(dskora-pod-gm*.5)-gm*.5-pecz*np.clip(gm, 0, 1), .55-np.abs(sz)-9*(sz < 0), .4), pr+.9, .3); mo = smax(mo, RG+1.9-ro, .2)
+gm = .55+.75*np.clip((np.abs(sz)-7)/6, 0, 1); pod = GR+.05+np.clip((np.abs(sz)-10)/6, 0, 1)*2.6; pecz = .11*np.sin(np.abs(sz)*6.6+1.4*np.sin(u3*.35+v3*.2)+1.1*szum(2.5)); mo = smax(smax(np.abs(dskora-pod-gm*.5)-gm*.5-pecz*np.clip(gm, 0, 1), .55-np.abs(sz)-9*(sz < 0), .4), pr+2.5, .3); mo = smax(smax(mo, np.abs(sz)-15.4-.9*szum(1.3), .4), RG+1.9-ro, .2)          # mięsień kończy się obłą obręczą, nie na brzegu wycinka
 b = daj('okrezny', mo, 40000, 3, .9); vv = b['v']; b['w'] = np.mod((np.abs(nadS(sz, vv))+.35*np.sin(vv[:, 0]*.35+vv[:, 1]*.2))/26, 1)*.98; b['czesc'] = nadS(sz, vv)
 # ——— tarczki: półksiężyce na gałce, w środku gruczoły ———
 def tarczka(L, wys, znak):
@@ -54,8 +57,8 @@ gv, gt = obj('FJ1299'); gv = lok(gv); import trimesh, wspolne_siec as WS; m = tr
 for id, d in (('gruczol-oczodolowa', smax(dg, .35-roz, .4)), ('gruczol-powiekowa', smax(dg-.2, roz+.05, .4))): daj(id, d, 9000, 2.5, 1.1, w=lambda v, n: .5+.35*nadS(szum(.9), v))
 zapisz = {}
 for k, b in B.items(): zapisz['pow-'+k] = {**{q: x for q, x in b.items() if q in 'taw'}, 'v': cialo(b['v']), 'n': kier(b['n'])}
-np.savez(ROB/'pow_pola.npz', cala=cala, skora=skora.astype('f4'), tl=tl.astype('f4'), mo=mo.astype('f4'), sp=sp.astype('f4'), fo=fo.astype('f4'), dw=dw.astype('f4'), ro=ro.astype('f4'), sz=sz, pr=pr, okr=B['okrezny']['czesc']); zapisz_tk('powieki', zapisz); [print(k, len(b['t'])) for k, b in B.items()]; np.savez(ROB/'pow_punkty.npz', **PUNKTY)
-if __name__ == '__main__':
+np.savez(ROB/'pow_pola.npz', cala=cala, skora=skora.astype('f4'), tl=tl.astype('f4'), mo=mo.astype('f4'), sp=sp.astype('f4'), fo=fo.astype('f4'), dw=dw.astype('f4'), ro=ro.astype('f4'), sz=sz, pr=np.broadcast_to(wycinek(U, V)[..., None], ks).astype('f4'), okr=B['okrezny']['czesc']); zapisz_tk('powieki', zapisz); [print(k, len(b['t'])) for k, b in B.items()]; np.savez(ROB/'pow_punkty.npz', **PUNKTY)
+if __name__ == '__main__' and (ROB/'ren.py').exists():
     sys.path.insert(0, str(ROB)); from ren import ren; KOL = {'skora': '#E5BFA9', 'podsk': '#EAD3A0', 'okre': '#B4574C', 'tarcz': '#E6DCC8', 'spoj': '#DDA296', 'skle': '#D58F82', 'tward': '#EFEAE2', 'rogo': '#8FA3AE', 'mies': '#C9776C', 'fald': '#D99A8E', 'brod': '#E0A998', 'wor': '#8FB3C4', 'przew': '#86A9BC', 'kana': '#9CC0CF', 'grucz': '#D9A58C'}; kol = lambda q: next((x for y, x in KOL.items() if q.startswith(y)), '#ccc')
     L = lambda *a: [(b['v'][:, [0, 2, 1]]*[1, -1, 1], zwrot(b['v'], b['t'], b['n']), kol(q)) for q, b in B.items() if q.startswith(a)]
     ren(ROB/'p0.png', L('skora', 'podsk', 'tward', 'rogo', 'mies', 'fald', 'brod', 'spoj'), -12, 6, (2, -10, 2), 58, ao=16); ren(ROB/'p1.png', L('okre', 'tward', 'rogo', 'mies', 'fald', 'grucz', 'spoj'), -12, 6, (2, -10, 2), 58, ao=16); ren(ROB/'p2.png', L('tarcz', 'tward', 'rogo', 'spoj', 'skle', 'mies', 'fald', 'brod', 'wor', 'przew', 'kana', 'grucz'), -20, 8, (0, -8, 0), 52, ao=16); ren(ROB/'p3.png', L('skora', 'tward', 'rogo', 'mies', 'fald', 'brod', 'spoj'), -20, 4, (-10, -10, -.5), 16, ao=24)

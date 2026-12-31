@@ -18,6 +18,7 @@ def _punkty():
     P += [(-14.2, -.9, 9.8), (-12.2, .5, 10.0), (-9.6, 2.5, 11.8), (-5, 4.5, 14.5), (0, 5.1, 15.45), (5, 4.6, 14.8), (9.0, 3.1, 12.4), (11.4, 1.7, 9.7), (12.7, .7, 7.6), (-12.4, -1.8, 10.0), (-9.8, -2.9, 11.6), (-5, -4.6, 14.2), (1, -5.4, 15.2), (6, -4.8, 14.1), (9.4, -3.1, 11.9), (11.6, -1, 9.3)]                                          # brzegi powiek
     P += [(-12.6, 5, 13.4), (-9, 7.4, 13.8), (-5, 8.4, 14.5), (0, 8.9, 14.75), (5, 8.5, 14.1), (10, 6.9, 11.6), (14, 4.2, 8.2), (-13.4, -5, 14.4), (-9, -7, 14.6), (-4, -8.6, 15.2), (1, -9.2, 15.3), (6, -8.6, 14.0), (11, -6.6, 11.2), (15, -3.4, 7.6)]
     P += [(-10, 11.8, 18.2), (-4, 13, 18.4), (2, 13.2, 18.3), (8, 12.2, 17.0), (13, 9.6, 13.2), (17.4, 6.4, 8.6), (-11, -11, 20.4), (-4, -13.2, 18.8), (3, -13.6, 17.9), (9, -12.6, 15.0), (14.5, -9, 10.2)]
+    P += [(-58.3-u, v, w) for u, v, w in P if u < -21]                                                                                  # za linią środkową nosa: odbicie, żeby grzbiet był obły
     return np.array(P, float)
 _f = None
 def W0(u, v):
@@ -34,8 +35,10 @@ def skora_w(u, v):
     w = W0(u, v); a, i = odl2(u, v, BRUZDA_G); s = i/len(BRUZDA_G); nad = v > np.interp(np.ravel(u), BRUZDA_G[:, 0], BRUZDA_G[:, 1]).reshape(np.shape(u)); w = w-1.25*np.exp(-(a/.55)**2)*np.sin(np.pi*np.clip(s, .02, .98))**.5+.55*np.exp(-((a-1.1)/.9)**2)*nad*np.sin(np.pi*np.clip(s, .02, .98))**.5
     b, j = odl2(u, v, BRUZDA_D); w = w-.32*np.exp(-(b/.7)**2)*np.sin(np.pi*np.clip(j/len(BRUZDA_D), .02, .98)); sz = szpara(u, v); f = np.exp(-((sz-5)/3.4)**2); w = w+.036*f*np.sin(sz*5.2+1.1*np.sin(u*.5)+.7*np.sin(u*1.7)); return w
 # wycinek okolicy
-SR, PA, PB = (3.4, 4.2), 25.2, 24.4
-def wycinek(u, v): return ((np.abs((u-SR[0])/PA)**2.7+np.abs((v-SR[1])/PB)**2.7)**(1/2.7)-1)*24.4
+def _elipsa(u, v, su, sv, pa, pb, p): return ((np.abs((u-su)/pa)**p+np.abs((v-sv)/pb)**p)**(1/p)-1)*pb
+def wycinek(u, v): return _elipsa(u, v, 3.4, 4.2, 25.2, 24.4, 2.7)                      # granica zdjęcia przekroju
+ZANIK = 9.5                                                                               # od tylu mm przed brzegiem skóra zaczyna zanikać
+def platek(u, v): return _elipsa(u, v, 2.2, 4.2, 31.2, 27.4, 2.3)                          # skóra wokół oka: szerszy, owalny płat od grzbietu nosa po skroń; ku brzegowi zanika, więc nie ma ścianek
 
 def nad_brzegiem(u, L, zn, s, R):
     """punkt na kuli o promieniu R, odległy o s mm (po powierzchni) od brzegu powieki"""
