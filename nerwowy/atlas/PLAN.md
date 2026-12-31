@@ -559,3 +559,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Moja ocena zrzutów: skóra poprawna, ale w pasie podbrodawkowym zrobiło się ciasno (linie podpisów się krzyżują); ucho w pionie – model wyraźnie mniejszy w widokach „od tyłu” i „z góry”. Obie sprawy do oceny w Turze 5.
 - Nowe zlecenie (świeże, średni wysiłek): Tura 5, część A – tylko przegląd: zmysły i mózgowie w nocy na tablecie, w telefonie poziomo i na komputerze; plus skóra po zmianie, ucho pion noc, ślimak przecięty. Jedna dozwolona poprawka: uwaga w rejestrze skóry.
 - Punkty: 7/7 (głowa 2, tułów 2, schematy 1, rdzeń 1, tura 5A 1).
+
+### 31.12, 21:11 czasu warszawskiego – tułów i kończyny oddane; czwarta wysyłka ruszyła
+- Autor tułowia i kończyn oddał komplet (3409087, 313f8b1, 078a916, 22ea44f, ef867ca, 3fef137, 9d432a2, 46434f8, 098187d, 9f56ece): „31 par” z widocznymi nerwami, jama brzuszna z aortą, nerkami i nadnerczami, kadr po wyborze (pole `wyborTu=1`), wybór na „Skórze całego ciała” zostaje na mapie, gładki brzeg map skóry, mięśnie w 6 grupach z legendą, S4/S5 łatwiejsze do trafienia, telefon poziomo (pole `niski=`, przełącznik w rogu). Obejrzałem trzy arkusze – przyjęte.
+- Zostało po nim (zlecone nowemu pomocnikowi, średni wysiłek): „dotknięcie bryły: nic nie wybrano” w Udzie/Podudziu/Ramieniu, ponowne próby na stanie końcowym, podpisy w Ręce/Jamie brzusznej/Ramieniu, brunatny pasek przy pasze, legenda pól Heada.
+- Nadal ponad cel 90 poleceń rysowania: szyja głęboka 121, splot szyjny 97 – w kolejce.
+- Maszyna została zrestartowana ok. 21:07; czterej pracujący agenci wznowili się sami, pliki robocze ocalały.
+- Czwarta wysyłka na stronę roboczą ruszyła (świeży pomocnik, średni wysiłek; 10 bramek; baza `1798734770-3f81`).
+- Punkty: 7/7 (głowa 2, schematy 1, rdzeń 1, tura 5A 1, wysyłka 1, tułów-resztki 1).
