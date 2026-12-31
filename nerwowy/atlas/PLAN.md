@@ -603,3 +603,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowi pomocnicy (świeże, bez wysokich wysiłków): (1) silnik – zachowanie po wyborze w całym atlasie: reszta przygasa zamiast znikać, podpisy niewybranych chowane, kadr podchodzi do małej struktury (średni wysiłek, 2 pkt); (2) głowa – resztki: podpisy na tkance na telefonie i w pionie, legenda mięśni na telefonie, kadr oczodołu, niesprawdzone układy, pełne scalenie, dwa drobiazgi w schematach (średni, 1 pkt).
 - Punkty: 7/7 (silnik–wybór 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, powłoka–telefon, głowa–resztki po 1).
 - Kolejka na następne 2 wolne punkty: wygląd zmysłów (kość skroniowa, skóra, widoki za blisko, ucho w pionie), potem wygląd komór mózgu.
+
+### 31.12 23:29 – powłoka na telefonie poziomo oddana
+- Ostatni commit `a2120ed`. Obejrzałem arkusz `wizja/powloka-telefon-poziomo-przed-po.jpg` – przyjęte: model mieści się między górnymi przyciskami a paskiem widoków (kosztem wielkości, ok. 75–80% dawnej wysokości), karta sięga od góry do dołu i się przewija, w spacerze widać wszystkie zakładki, w Zmysłach „Schemat” jest samą ikoną.
+- Skutek uboczny: wpisy `niski=` (móżdżek, ręka, udo, nos, oczodół) trzeba dobrać na nowo – dopiski wysłane do trzech pracujących pomocników.
+- Zostaje: „splot lędźwiowo-krzyżowy” na całej postaci (844×390) wchodzi na suwak; długie preparaty wystają i rozpływają się przy brzegach; niesprawdzone schematy przy otwartej karcie i spacer na 740×360.
+- Punkty: 6/7 (silnik–wybór 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, głowa–resztki po 1). Wolny punkt czeka na drugi – wygląd zmysłów.
