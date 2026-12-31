@@ -104,7 +104,7 @@ export const Odkrywanie = {
     for (const [n, p] of Object.entries(sp.paczki)) {
       if (this.gotowe.has(n) || this.wToku.has(n)) continue; if (p.tryb && p.tryb !== this.tryb) continue; const wid = cel || !p.b || K.wKadrze(p.b), blisko = !p.b || Math.hypot(p.b[0] * (p.lustro && c[0] < 0 ? -1 : 1) - c[0], p.b[1] - c[1], p.b[2] - c[2]) < p.b[3] + 160 / Math.max(.4, m / 3);
       if (p.typ === 'nerwy') { if (m > (p.od || 1.5) && wid && blisko) chce.push([n, 1]); continue; }
-      if (p.typ === 'zdjecie') { if (this.sk && p.ok === this.okol && !(this.zdjZle && this.zdjZle.has(n))) chce.push([n, (this.widokTeraz() || {}).zdj === n ? -1 : 3]); continue; }                     // zdjęcia przekrojów: najpierw to, na które się patrzy
+      if (p.typ === 'zdjecie') { if (this.sk && p.ok === this.okol && !(this.zdjZle && this.zdjZle.has(n))) chce.push([n, (this.widokTeraz() || {}).zdj === n || this.okolicaTeraz().obraz === n ? -1 : 3]); continue; }                     // zdjęcia przekrojów: najpierw to, na które się patrzy
       if (p.wlasne) { if (this.sk && (p.id || []).some(id => this.potrzebna(id))) chce.push([n, /^bryly-mozgowie/.test(n) ? 0 : 1]); continue; }                 // własne bryły: zawsze w swojej okolicy, bez względu na to, jak ustawiona jest ich warstwa
       if (this.sk && this.okolicaTeraz().podstawa && (p.war || []).includes('mozg')) continue;
       const war = (p.war || []).some(w => (w === 'kosc' ? KOSTNE.some(x => jest(wT[x])) : jest(wT[w]))) || (this.wyb && this.wyb.pakMiesni && this.wyb.pakMiesni.has(n)) || (p.id || []).some(id => jest(wT[id]));

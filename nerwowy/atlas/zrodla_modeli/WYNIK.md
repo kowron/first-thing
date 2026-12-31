@@ -120,6 +120,7 @@ Przed publikacją przepisać listę autorów ze strony „about” i potwierdzi�
 ### 4.4 OpenEar
 - https://zenodo.org/records/1473724, licencja rekordu `cc-by-4.0`. Obowiązek: podpis, oznaczenie zmian.
 > Ucho: D. Sieber i in., „The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing”, Scientific Data 2019, doi:10.1038/sdata.2018.297; dane doi:10.5281/zenodo.1473724, CC BY 4.0. Zmiany: wpasowanie w czaszkę, odbicie, uproszczenie.
+- W okolicy „Ucho” jest też kość skroniowa z segmentacji tomografii tego samego preparatu (ta sama licencja; `dane/nerwy/_ucho_robocze/preparat/kosc_openear.npz`), z wyciętym oknem i dorzeźbionymi brzegami.
 
 ### 4.5 Allen i AAN
 - Allen, https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/ (README.pdf): „These materials are now provided under the Attribution International 4.0 (CC BY 4.0) license as of Sept. 1, 2022”.

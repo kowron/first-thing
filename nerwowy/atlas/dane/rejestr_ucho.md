@@ -1,6 +1,6 @@
 # Rejestr struktur: narząd przedsionkowo-ślimakowy (ucho)
 
-386 struktur z pełnym wpisem – to samo co w `rejestr_ucho.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_ucho.json` (tryb Zmysły). Na końcu odsyłacze (63): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+386 struktur z pełnym wpisem – to samo co w `rejestr_ucho.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_ucho.json` (tryb Zmysły). Na końcu odsyłacze (64): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom V Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
@@ -486,7 +486,7 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 
 - płat skroniowy – *lobus temporalis* · t. IV, s. 316 · `plat-skroniowy`
 
-### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (9)
+### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (10)
 
 - tętnica szyjna wewnętrzna – *arteria carotis interna* · t. IV, s. 423 · `tetnica-szyjna-wewnetrzna`
 - tętnica dolna przednia móżdżku – *arteria cerebelli inferior anterior* · t. IV, s. 426 · `tetnica-dolna-przednia-mozdzku`
@@ -497,3 +497,4 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - tętnica oponowa środkowa – *arteria meningea media* · t. IV, s. 472 · `tetnica-oponowa-srodkowa`
 - zatoka skalista górna – *sinus petrosus superior* · t. V (dawne wydanie), s. 472 · `zatoka-skalista-gorna`
 - zatoka skalista dolna – *sinus petrosus inferior* · t. V (dawne wydanie), s. 473 · `zatoka-skalista-dolna`
+- żyła szyjna wewnętrzna – *vena jugularis interna* · t. IV, s. 421 · `zyla-szyjna-wewnetrzna`

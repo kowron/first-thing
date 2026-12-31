@@ -7,7 +7,7 @@ import { KULA_GLSL } from './kule.js';
 import { CIEN_GLSL } from './cien.js';
 import { TKANKA_GLSL } from './tkanka.js';
 
-export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, –] [barwa cienia rgb, –] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, 1 = nie tnij]
+export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, wilgotność (0 = zwykła)] [barwa cienia rgb, –] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, 1 = nie tnij]
 const ATR = ['aP', 'aN', 'aS', 'aW'];
 const VS = `${STAN_GLSL}
 in vec3 aP;in vec4 aN;in vec4 aS;in vec4 aW;uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uNr0;
@@ -21,14 +21,19 @@ void main(){int nr=int(aS.w*255.+.5)+256*int(aN.w*127.+.5)+int(uNr0+.5);vA=stan(
 const WSP = `${SRGB_GLSL}${TNIJ_GLSL}${KULA_GLSL}${CIEN_GLSL}${TKANKA_GLSL}uniform mat4 uV;
 in vec3 vP;in vec3 vN;in vec3 vC;in vec4 vL;in vec3 vW;flat in vec4 vA;flat in vec4 vB;flat in vec4 vD;flat in vec4 vE;flat in float vNT;out vec4 wy;
 uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float uJasnB,uWyroznM,uPrzygasM,uKuleM;
+uniform sampler2D uObr;uniform float uObrM;                                                     // malowana powierzchnia: obraz okolicy (barwa, a w kanale alfa rzeźba) kładziony na bryłę według położenia zapisanego w wierzchołkach
+vec3 rzezba(vec3 N,float h,float m){vec3 x=dFdx(vP),y=dFdy(vP),r=cross(y,N),t=cross(N,x);float d=dot(x,r);return normalize(abs(d)*N-sign(d)*(dFdx(h)*r+dFdy(h)*t)*m);}
 uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
 float okno(){if(uOkno<=0.)return 1.;vec4 m=texture(uMaska,gl_FragCoord.xy/uEkran);if(m.a<.01)return 1.;float z=uZakres.x+(uZakres.y-uZakres.x)*m.g/m.a;return 1.-uOkno*smoothstep(.02,.75,m.r)*smoothstep(-.5,2.,z+vP.z);}
-vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.125);vec3 b=vB.rgb;
+uniform vec4 uMrok,uMrokN;                                                                       // otwór w skórze: środek i promień, kierunek na zewnątrz i siła (układ kamery); co widać przez niego w głębi, ciemnieje
+float mrok(vec3 p){if(uMrokN.w<=0.)return 1.;float c=dot(uMrok.xyz,uMrokN.xyz),t=c/dot(p,uMrokN.xyz);if(c>0.||t<=0.||t>=1.)return 1.;return 1.-uMrokN.w*smoothstep(0.,uMrok.w*2.2,(1.-t)*length(p))*(1.-smoothstep(uMrok.w*.85,uMrok.w*1.1,length(p*t-uMrok.xyz)));}
+vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.125);vec3 b=vB.rgb;gMok=vB.w>0.?vB.w:1.;
  if(mod(q,2.)>=1.){float s=ro>=6.?smoothstep(.22,.78,vL.w):smoothstep(.35,.65,vL.w),f=sin(vL.y*37.+sin(vL.x*9.)*.6)*.5+sin(vL.z*31.+vL.y*11.)*.5;if(ro>=6.){f=f*.75+sin(vL.y*83.+vL.z*57.+sin(vL.x*7.)*1.1)*.35;b=mix(b*(1.+.15*f*(1.-.7*s)),vE.rgb*(1.+.05*f),s*.88);}else b=mix(b*(1.+.06*f),vec3(.93,.90,.90),s*.8);}       // mięsień: włókna i ścięgno
  if(ro==1.||ro==3.){vec2 u=ro==3.?vec2(vW.z*.8+vW.x*.6,vW.y):vW.yx;float w=sin(u.x*3.4+sin(u.y*.35)*.9+sin(u.x*.7)*2.)*.5+sin(u.x*8.1+u.y*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota; 1 – włókna góra–dół i w bok, 3 – przód–tył
  if(ro==5.){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=pow(1.+w*.075,2.2);}                                 // włókna biegną wzdłuż linii równej wartości zapisanej w bryle (np. promieniście)
  float a=smoothstep(.04,.86,vC.x);
  if(ro==7.&&vC.y<.995){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=1.+w*.055;}
+ if(ro==11.&&uObrM>0.){vec4 o=texture(uObr,vec2(dot(vL.xy,vec2(65280.,255.)),dot(vL.zw,vec2(65280.,255.)))/65535.);b=o.rgb;N=rzezba(N,o.a,uObrM);}                       // malowana powierzchnia cięcia
  if(ro==8.)b=mix(b,vE.rgb,vC.y);                                                                                                  // tkanka dwubarwna: druga barwa według pola w bryły
  if(ro==10.){float d=vC.y*20.,h=max(.55,fwidth(d)*.9),k=mix(mix(.40,.58,smoothstep(0.,9.,d))*(1.-.76*vA.z),.86,vA.y),l=(1.-smoothstep(h*.6,h*1.5,d))*(1.-.45*vA.z);b=mix(vE.rgb,vB.rgb,k);b=mix(b,mix(vE.rgb,vec3(1.),.45),l*.8);}         // pole na skórze: odcień nerwu położony na barwie skóry, słabszy przy granicy, a na samej granicy cienka jasna linia (w = odległość od niej, 1 = 20 mm)
  if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro>=8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
@@ -43,7 +48,7 @@ void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normali
  a=vA.x;if(floor((vE.w+.01)*.125)==9.)a*=vC.y;if(a<.995){                                                       // materiał 9: tkanka zanikająca ku brzegowi, pole w bryły = krycie
   float q=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));a=clamp(a+(q-.5)*.22,0.,1.);}a*=smoothstep(.42,.58,okno());if(a<.06)discard;
 #endif
- wy=vec4(sr(cienNerwu(stany(cieniuj(N,V),nv),-vP.z,gl_FragCoord.xy/uEkran)),a);}`;
+ wy=vec4(sr(cienNerwu(stany(cieniuj(N,V)*mrok(vP),nv),-vP.z,gl_FragCoord.xy/uEkran)),a);}`;
 // szkło: uRodz 0 – zwykłe (kość, mięsień), 1 – z odbiciami (mózgowie), 2 – skóra: cienka błona, widać tylko brzeg i odbicia
 const FDUCH = `${WSP}
 uniform float uRodz,uBlysk,uBlyskM,uSkoraM;uniform vec3 uSkoraB;

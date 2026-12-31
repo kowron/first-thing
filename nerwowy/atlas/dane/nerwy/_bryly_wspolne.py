@@ -75,10 +75,10 @@ def lekka(b, ile):
     """uproszczona kopia gotowej bryły na szklane tło: przy kryciu 0,1–0,25 różnicy nie widać, a szkło rysuje się kilka razy, więc pełna warstwa kosztuje tablet najwięcej"""
     import fast_simplification as fs; from scipy.spatial import cKDTree; v, t = fs.simplify(np.asarray(b['v'], 'f4'), np.asarray(b['t'], 'i4'), target_count=ile, agg=6); f = np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]); n = np.zeros(v.shape); [np.add.at(n, t[:, i], f) for i in range(3)]
     return {**b, 'v': v.astype(np.asarray(b['v']).dtype), 't': t.astype(np.asarray(b['t']).dtype), 'n': (n/np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]).astype('f4'), **{x: np.asarray(b[x])[cKDTree(b['v']).query(v)[1]] for x in ('a', 'w') if b.get(x) is not None}}
-def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, grupa=None, mat='tkanka', **kw):
-    """bryła z tkanki o podanej barwie; b – dict(v, t, n, a, w) albo (v, t[, n]). nowa=False – kolejny kształt struktury, która już ma nazwę (O.dolacz)"""
+def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, grupa=None, mat='tkanka', mk=None, **kw):
+    """bryła z tkanki o podanej barwie; b – dict(v, t, n, a, w[, u]) albo (v, t[, n]); mk – wilgotność (.05 sucha kość, 1 zwykła). nowa=False – kolejny kształt struktury, która już ma nazwę (O.dolacz)"""
     if not isinstance(b, dict): b = dict(zip('vtn', b))
-    barwa2 = barwa2 if 'w' in b else None; d = {k: b[k] for k in 'naw' if k in b and (k != 'w' or barwa2 or mat == 'pasmo')}; id_ = id
+    barwa2 = barwa2 if 'w' in b else None; d = {k: b[k] for k in 'nawu' if k in b and (k != 'w' or barwa2 or mat == 'pasmo')}; d.update({} if mk is None else {'mk': mk}); id_ = id
     if nowa: O.bryla(pl, b['v'], b['t'], bryla_=id_, mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d, **kw)
     else: O.dolacz(pl, id_, b['v'], b['t'], mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d)
     O.B[id_].update(n=barwa, **({'nazwa': pl} if pl else {}))
@@ -91,12 +91,13 @@ def zapisz_tk(plik, B, krok=.004):
     """{id: dict(v, t, n, a[, w])} → bryly/<plik>.npz (liczby całkowite, spakowane)"""
     D = {}; B = {k: czysta(b) for k, b in B.items()}
     for k, b in B.items():
-        v = np.asarray(b['v'], float); o = v.mean(0); q = np.rint((v-o)/krok); D[k+'|v'] = q.astype('i2' if np.abs(q).max() < 32000 else 'i4'); D[k+'|o'] = np.array([*o, krok]); D[k+'|t'] = np.asarray(zwrot(v, b['t'], np.asarray(b['n'])), 'u2' if len(v) < 65536 else 'u4'); D[k+'|n'] = np.rint(np.asarray(b['n'])*127).astype('i1')
+        v = np.asarray(b['v'], float); o = np.rint(v.mean(0)/krok)*krok; q = np.rint((v-o)/krok); D[k+'|v'] = q.astype('i2' if np.abs(q).max() < 32000 else 'i4'); D[k+'|o'] = np.array([*o, krok]); D[k+'|t'] = np.asarray(zwrot(v, b['t'], np.asarray(b['n'])), 'u2' if len(v) < 65536 else 'u4'); D[k+'|n'] = np.rint(np.asarray(b['n'])*127).astype('i1')
         for e in 'aw':
             if e in b: D[f'{k}|{e}'] = np.rint(np.clip(b[e], 0, 1)*255).astype('u1')
+        if 'u' in b: D[k+'|u'] = np.rint(np.clip(b['u'], 0, 1)*65535).astype('u2')          # miejsce na malowanym obrazie okolicy (O.obraz)
     f = Path(__file__).resolve().parent/'bryly'/f'{plik}.npz'; np.savez_compressed(f, **D); print(f'{f.name}: {len(B)} brył, {sum(len(b["t"]) for b in B.values())} trójkątów, {f.stat().st_size/1024:.0f} KB')
 def wczytaj_tk(plik):
-    z = np.load(Path(__file__).resolve().parent/'bryly'/f'{plik}.npz'); return {k[:-2]: {'v': z[k]*z[k[:-2]+'|o'][3]+z[k[:-2]+'|o'][:3], 't': z[k[:-2]+'|t'].astype('u4'), 'n': z[k[:-2]+'|n']/127., **{e: z[f'{k[:-2]}|{e}']/255. for e in 'aw' if f'{k[:-2]}|{e}' in z.files}} for k in z.files if k.endswith('|v')}
+    z = np.load(Path(__file__).resolve().parent/'bryly'/f'{plik}.npz'); return {k[:-2]: {'v': z[k]*z[k[:-2]+'|o'][3]+z[k[:-2]+'|o'][:3], 't': z[k[:-2]+'|t'].astype('u4'), 'n': z[k[:-2]+'|n']/127., **{e: z[f'{k[:-2]}|{e}']/255. for e in 'aw' if f'{k[:-2]}|{e}' in z.files}, **({'u': z[k[:-2]+'|u']/65535.} if k[:-2]+'|u' in z.files else {})} for k in z.files if k.endswith('|v')}
 def szum2(ks, mm, px, rng):
     """gładki szum na obrazie: plamki wielkości mm, odchylenie 1"""
     k = max(.6, mm/px/2.2); z = max(1, int(k)); a = nd.gaussian_filter(rng.standard_normal([int(np.ceil(s/z))+8 for s in ks]).astype('f4'), k/z); a = nd.zoom(a, z, order=1)[:ks[0], :ks[1]] if z > 1 else a[:ks[0], :ks[1]]; return (a-a.mean())/a.std()

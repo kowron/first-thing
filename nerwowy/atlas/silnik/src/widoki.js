@@ -36,16 +36,29 @@ export const Widoki = {
   poleTu(b, w) { const c = (this.cechy[b] || {}).wid; return !!(c && w && w.plyta && c[0] === this.okol && c[1] === w.id); },
   /** okolica zmysłów (i każda z polem moje=2) miewa kilka preparatów (skóra owłosiona i opuszka palca): struktury, której wszystkie bryły ten widok wprost ukrywa w każdym swoim węźle, trzeba szukać w innym widoku */
   ukryteW(S, w) {
-    const q = this.sk && this.okolicaTeraz(); if (!q || (q.tryb !== 'zmysly' && q.moje !== 2) || !w || S.p || S.grupa || (q.moje === 2 && (S.bryly || []).some(b => this.poleTu(b, w)))) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}); if (!B.length || !T.length) return false;
+    const q = this.sk && this.okolicaTeraz(); if (!q || (q.tryb !== 'zmysly' && q.moje !== 2) || !w || (S.p && !this.naPreparacie(S)) || S.grupa || (q.moje === 2 && (S.bryly || []).some(b => this.poleTu(b, w)))) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}); if (!B.length || !T.length) return false;
     return B.every(b => T.every(t => (t[b] ?? (q.tlo || {})[b]) === 'brak'));
   },
   /** węzeł nici głębokości, w którym strukturę widać, gdy bieżący wprost ją ukrywa (splot żylny w klocku skóry, młoteczek pod skórą ucha); tylko okolice zmysłów. null = zostaje bieżący */
   wezelDla(L) {
-    const q = this.sk && this.okolicaTeraz(), w = this.widokTeraz(); if (!q || q.tryb !== 'zmysly' || !q.glebokosc || this.bezGl() || (w && w.tlo) || L.some(S => S.p)) return null; const B = L.flatMap(S => this.brylyTu(S)).filter(b => !this.plyty.has(b)), G = this.wezlyGl(), T = this.wezelGl(), jak = (g, b) => (g.tlo || {})[b] ?? (q.tlo || {})[b];
+    const q = this.sk && this.okolicaTeraz(), w = this.widokTeraz(); if (!q || q.tryb !== 'zmysly' || !q.glebokosc || this.bezGl() || (w && w.tlo) || L.some(S => S.p && !this.naPreparacie(S))) return null; const B = L.flatMap(S => this.brylyTu(S)).filter(b => !this.plyty.has(b)), G = this.wezlyGl(), T = this.wezelGl(), jak = (g, b) => (g.tlo || {})[b] ?? (q.tlo || {})[b];
     if (!B.length || !T || B.some(b => jak(T, b) !== 'brak')) return null; return (G.find(g => B.some(b => jak(g, b) === 'pelny')) || G.find(g => B.some(b => jak(g, b) !== 'brak')) || {}).id ?? null;
   },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
-  widokDla(L) { const W = this.widokiOkolicy(), teraz = this.widokTeraz(); if (!teraz || L.some(S => this.widacS(S, teraz))) return null; return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null; },
+  widokDla(L, o = {}) {
+    const W = this.widokiOkolicy(), teraz = this.widokTeraz(), q = this.sk && this.okolicaTeraz(); if (!teraz) return null;
+    if (L.some(S => this.widacS(S, teraz))) {                                 // pole dookola= (preparat, który się obchodzi): wybrana ze spisu struktura jest w tym widoku, ale zasłonięta z tej strony – otwiera się widok, który ma ją w podpisach, a gdy żaden, to ten z dookola=
+      const M = L.filter(S => (!S.p || this.naPreparacie(S)) && !S.grupa); if (!q.dookola || /^(model|napis|lupa)$/.test(o.skad || '') || teraz.ciecie || !M.length || M.some(S => this.odslonieta(S))) return null; const ma = w => w !== teraz && !w.ciecie && L.some(S => this.widacS(S, w));
+      const ile = w => (w.pod || []).filter(i => L.some(S => S.id === i)).length;          // dla nazwy zbiorczej: widok, w którym jest najwięcej jej części
+      return ([...W.slice(1), W[0]].filter(w => ma(w) && ile(w)).sort((x, y) => ile(y) - ile(x))[0] || W.find(w => w.id === q.dookola && ma(w)) || {}).id ?? null;
+    }
+    return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null;
+  },
+  /** czy z obecnego miejsca kamery widać przynajmniej kawałek struktury (próbka wierzchołków jej brył i mapa głębokości) */
+  odslonieta(S) {
+    const K = this.K, o = [0, 0, 0]; let n = 0, w = 0; for (const b of this.brylyTu(S)) for (const s of ['L', 'P', 'S']) { const B = this.bl.get(b + '|' + s), ob = B && !B.wid && B.kpC > 0 && this.lodDla(B); if (!ob) continue; const P = ob.pak.poz, d = B.o3, [v0, m] = ob.w, kr = Math.max(1, Math.floor(m / 80)); for (let i = v0; i < v0 + m; i += kr) { K.rzut(P[3 * i] + d[0], P[3 * i + 1] + d[1], P[3 * i + 2] + d[2], o); n++; if (o[0] > 0 && o[0] < K.W && o[1] > 0 && o[1] < K.H && this.glebia.w(o[0], o[1]) >= o[2] - 1.5) w++; } }
+    return n ? w / n > .15 : !(S.bryly || []).length;
+  },
 
   // ——— płaszczyzna cięcia widoku ———
   /** pl: {n, d} – znika strona, w którą pokazuje n; płaszczyzna wsuwa się od zewnątrz, a gdy dojdzie na miejsce, pojawia się rysunek przekroju (pola struktur policzone przy budowaniu) */

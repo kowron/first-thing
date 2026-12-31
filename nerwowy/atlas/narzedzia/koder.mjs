@@ -6,7 +6,7 @@ const zz = v => v << 1 ^ v >> 31, vint = v => { while (v > 127) { od.push(v & 12
 let wlk = false
 for (const o of D.ob) {
   const n = o.nv, nt = o.nt, P = new Float32Array(B, o.p, n * 3), N = new Float32Array(B, o.nn, n * 3), I = new Uint32Array(B, o.t, nt * 3), At = new Uint8Array(B, o.a, n * (o.w ? 7 : 3)), na = o.w ? 7 : 3; wlk ||= !!o.w
-  const lo = [1e9, 1e9, 1e9]; for (let i = 0; i < n * 3; i++) lo[i % 3] = Math.min(lo[i % 3], P[i]); const krok = o.krok, q = [...lo.map(x => +x.toFixed(2)), krok], Q = new Int32Array(n * 3)
+  const lo = [1e9, 1e9, 1e9]; for (let i = 0; i < n * 3; i++) lo[i % 3] = Math.min(lo[i % 3], P[i]); const krok = o.krok, q = [...lo.map(x => o.krata ? +(Math.floor(x / krok + 1e-6) * krok).toFixed(2) : +x.toFixed(2)), krok], Q = new Int32Array(n * 3)
   for (let i = 0; i < n * 3; i++) Q[i] = Math.round((P[i] - q[i % 3]) / krok)
   // sąsiedztwo: krawędź skierowana → nieodwiedzony trójkąt
   const K = new Map(), byl = new Uint8Array(nt), nowyNr = new Int32Array(n).fill(-1), kol = [], tr = []

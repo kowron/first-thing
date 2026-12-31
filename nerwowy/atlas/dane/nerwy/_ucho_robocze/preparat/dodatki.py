@@ -1,0 +1,15 @@
+"""DODATKI: szklana skorupa kości (węzeł „w głębi kości”), wieko okna (przekrój czołowy), puszka kostna ucha środkowego (trzy części)"""
+import sys,os; sys.argv=['x']
+from kosc import *; from widocznosc import *; import pickle
+t_sk,pr=brzeg(); Q=np.load(f'{ROB}/kosc_{H}.npz'); k,E=Q['k'],Q['E']; ok=okno(X,Y,Z).astype('f4'); D={}
+# szklana skorupa: gładka powierzchnia kości bez komórek, na rzadszej sieci
+import fast_simplification as fs; from scipy.spatial import cKDTree
+a=nd.gaussian_filter(smax(E,pr,.1),1.3)[::3,::3,::3]; S3=Grid((1,70),(-122,-44),(1462,1553),H*3); S3.ks=a.shape; S3.o=[o[::3] for o in S.o]; v,t,n=siatka_z(S3,a,11000,najw=True); D['szklo']=dict(v=v,t=t,n=n); log('szkło',len(t))
+# kość na mapkę spaceru: ta sama i z tym samym oknem, policzona na rzadszej sieci
+a=smax(smax(k,ok,.12),pr,.10); a=nd.gaussian_filter(a,1.0)[::2,::2,::2]-.03; S2=Grid((1,70),(-122,-44),(1462,1553),H*2); S2.ks=a.shape; S2.o=[o[::2] for o in S.o]; v,t,n=siatka_z(S2,a,None,najw='duze'); R=scena([(v,t)]); m=poszerz(t,widoczne(R,v,t,ile=110),len(v),1); v,t,n=wez(v,t,m,n); G_=[nd.gaussian_filter(q_,.2) for q_ in np.gradient(nd.gaussian_filter(a,.7))]
+v2,t2=fs.simplify(v.astype('f4'),t.astype('i4'),target_count=30000,agg=4); v2=v2.astype(float); n2=np.stack([S2.nad(q_,v2) for q_ in G_],1); n2/=np.maximum(np.linalg.norm(n2,axis=1),1e-9)[:,None]; D['mapa-kosc']=dict(v=v2,t=zwrot(v2,t2,n2),n=n2); log('kość na mapkę',len(t2))
+# wieko: to, co okno odsłania – tylko powierzchnia zewnętrzna
+B=lambda q,z=3.5: S.bryla(U[q]['v'],U[q]['t'],z); ew,jm=B('przewod-sluchowy-zewnetrzny',2.5),B('jama-bebenkowa'); w=np.minimum(k,np.maximum(E,-(E+.95))); w=smax(smax(w,-(ew-.42),.1),-(np.where(X<44,jm,9)-.24),.1); w=smax(smax(w-.05,-ok-.55,.10),pr,.1); v,t,n=siatka_z(S,w,None,najw='duze'); w0=np.minimum(k,np.maximum(E,-(E+.95))); GR=[nd.gaussian_filter(q_,.4) for q_ in np.gradient(nd.gaussian_filter(w0,.7))]; na=np.abs(S.nad(w0,v))<.22; n0=np.stack([S.nad(q_,v) for q_ in GR],1); n0/=np.maximum(np.linalg.norm(n0,axis=1),1e-9)[:,None]; n=np.where(na[:,None],n0,n); K=pickle.load(open(ROB+'/siatki.pkl','rb'))['kosc']; R=scena([(v,t),(K['v'],K['t'])]); m=poszerz(t,widoczne(R,v,t,ile=96),len(v),2); v,t,n=wez(v,t,m,n); v2,t2=fs.simplify(v.astype('f4'),t.astype('i4'),target_count=16000,agg=4); D['wieko']=dict(v=v2.astype(float),t=t2,n=n[cKDTree(v).query(v2)[1]]); D['wieko']['t']=zwrot(D['wieko']['v'],t2,D['wieko']['n']); log('wieko',len(t2))
+# puszka: ściana kostna jamy bębenkowej i początku trąbki, otwarta od góry tym samym oknem
+jm=np.where(X<44,jm,9); gr=nd.gaussian_filter(jm,.8); kb=smax(gr-1.9,-(gr-.10),.25); kb=smax(kb,ok,.12); kb=smax(kb,-(B('przewod-sluchowy-zewnetrzny',2.5)-.42),.15); bl=np.minimum.reduce([B(n_,2.) for n_ in ('schody-bebenka','schody-przedsionka','przedsionek','kanal-polkolisty-boczny')]); kb=smax(kb,-(bl-.35),.2); v,t,n=siatka_z(S,kb.astype('f4'),15000,najw='duze'); D['puszka']=dict(v=v,t=t,n=n); log('puszka',len(t),v.min(0).round(1),v.max(0).round(1))
+pickle.dump(D,open(ROB+'/dodatki.pkl','wb')); log('dodatki')
