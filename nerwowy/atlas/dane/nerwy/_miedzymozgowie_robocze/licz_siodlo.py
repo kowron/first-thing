@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""Siodło tureckie w prawdziwej kości: kość klinowa z naszej postaci wygładzona i zagęszczona, a dookoła niej podstawa czaszki z bryly/czaszka_cieta.npz. Zapisuje bryly/siodlo.npz (kilkanaście sekund)."""
+import sys; from pathlib import Path; D = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(D.parents[1]/'narzedzia'), str(D)]
+import numpy as np, trimesh; from scipy.spatial import cKDTree; import cialo as C, mozgowie as M, mozgowie_podstawa as MP, _miedzymozgowie as W; from nerwy import zapisz_bryly
+v, t = C.siatka('kosc-klinowa', 'S'); m = trimesh.Trimesh(v, t, process=True); m = m.subdivide().subdivide(); v, t = np.asarray(m.vertices), np.asarray(m.faces); v = M.wygladz(v, t, 10, .5); n = M.normalne(v, t); a, b, c = M.uprosc(v, t, 15000, n)[:3]
+z = np.load(D/'bryly/czaszka_cieta.npz'); k = 'czaszka-podstawa'; pv, pt, pn = z[k+'|v'].astype(float), z[k+'|t'].astype(int), z[k+'|n'].astype(float); m2 = trimesh.sample.sample_surface(trimesh.Trimesh(a, b, process=False), 60000, seed=1)[0]; d = cKDTree(m2).query(pv)[0]
+q = W.przytnij(pv, pt, d-1.1, pn, 0.); B = {'siodlo-kosc': dict(v=a, t=b, n=c), 'siodlo-podstawa': dict(v=np.asarray(q[0]), t=np.asarray(q[1]), n=np.asarray(q[2]))}; ao = MP.zaciemnienie(B, sila=1.2); print({k: (len(w['t']), w['v'].min(0).round(), w['v'].max(0).round()) for k, w in B.items()}); zapisz_bryly('siodlo', {k: (w['v'], w['t'], w['n'], ao[k]) for k, w in B.items()})
