@@ -1,7 +1,11 @@
 """Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych (Bochenek, t. V, s. 161–242)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58), tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', obojczyk='brak', lopatka='brak', kosc='brak'))
+# części pnia i konary, które wchodzą do spisu okolicy przez widok „mózg od spodu”: tu pień zostaje gładki, jak bez nich
+CZESCI_PNIA = ('odnogi-mozgu', 'most-wlasna', 'polowa-mostu', 'piramida-rdzenia-przedluzonego', 'oliwka', 'konar-dolny-mozdzku', 'mz-konar-dolny', 'mw-konar-dolny',
+               'konar-srodkowy-mozdzku', 'mz-konar-srodkowy', 'mw-konar-srodkowy', 'trojkat-wstegi', 'wzgorki-dolne', 'brzeg-dolny-mostu',
+               'granica-mostu-i-konaru-srodkowego-mozdzku', 'bruzda-przysrodkowa-odnogi-mozgu', 'wedzidelko-zaslony-rdzeniowej-gornej', 'kc-wedzidelko')
+O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58), tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', obojczyk='brak', lopatka='brak', kosc='brak', **dict.fromkeys(CZESCI_PNIA, 'brak')))
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
