@@ -1,7 +1,10 @@
 // Czy opisy w atlasie nie powtarzają zdań z książki (repozytorium jest publiczne). Trafienie: wspólny ciąg ≥ 8 słów
-// albo ≥ 70% zdania w ciągach (po ≥ 4 słowa) wziętych z książki. Teksty: wszystko z listy MIEJSCA – w źródłach JS i Pythona
+// albo ≥ 70% zdania w ciągach (po ≥ 4 słowa) wziętych z książki. Jedna długa nazwa (≥ 8 słów pod rząd jak w książce)
+// też jest trafieniem, choć to nazwa – czytana z pól nazw w JSON i z każdego innego miejsca. Teksty: wszystko z listy MIEJSCA – w źródłach JS i Pythona
 // napisy i komentarze, w JSON wartości pól opisowych.
-//   node kontrola_tekst.mjs [plik …] [--wyliczenia]      kod wyjścia 1 = są zdania do przepisania
+//   node kontrola_tekst.mjs [plik lub katalog …] [--dlugie] [--wyliczenia]      kod wyjścia 1 = są zdania do przepisania
+// Przed wysyłką na stronę ten sam sprawdzian idzie po zbudowanym wydaniu: node kontrola_tekst.mjs --dlugie KATALOG_WYDANIA
+// (--dlugie zgłasza tylko ciągi ≥ 8 słów: w paczkach są spisy nazw i identyfikatorów, krótkie zbieżności to tam szum).
 // Książka leży w katalogu roboczym (ATLAS_SCRATCH albo ATLAS_KSIAZKA), bez niej sprawdzian się pomija. Niczego nie zapisuje do plików.
 import fs from 'fs';
 import path from 'path';
@@ -85,7 +88,11 @@ function zPythona(src) {
 const zdania = t => t.replace(/\[[^\]\n]*\]/g, ' ').replace(/(?<![\p{L}-])[so]-[a-z0-9]+(-[a-z0-9]+)*/gu, ' ').replace(/(?<![\p{L}-])[a-z0-9]+(-[a-z0-9]+)+(?![\p{L}-])/gu, m => (ident.has(m) ? ' ' : m))
   .replace(/\s+/g, ' ').split(/\||(?<=[.!?])(?<!\b(?:m|n|mm|nn|t|tt|s|ok|np|tzw|wg|itd|itp)\.)\s+(?=[„(]?[\p{Lu}])/u);
 
-const arg = process.argv.slice(2), pokazWyliczenia = arg.includes('--wyliczenia'), pliki = arg.filter(a => !a.startsWith('--'));
+const arg = process.argv.slice(2), pokazWyliczenia = arg.includes('--wyliczenia'), tylkoDlugie = arg.includes('--dlugie');
+// katalog = wszystkie pliki tekstowe w środku (tak się sprawdza zbudowane wydanie)
+const rozwin = a => fs.statSync(a).isDirectory() ? fs.readdirSync(a).sort().flatMap(n => rozwin(path.join(a, n))) : /\.(js|mjs|json|py|md|txt|html|css)$/.test(a) ? [a] : [];
+const podane = arg.filter(a => !a.startsWith('--')), pliki = podane.flatMap(rozwin);
+if (podane.length && !pliki.length) { console.log('w podanych miejscach nie ma plików tekstowych'); process.exit(1); }
 // gdzie w atlasie leży tekst (katalog, rozszerzenia, czy z podkatalogami); nowe miejsce z tekstem dopisz tutaj
 const MIEJSCA = [['schematy/s', 'js'], ['dane', 'json', false, /^(rejestr|sceny)_/], ['dane/nerwy', 'py json'], ['spacer/dane', 'json'], ['spacer/src', 'js', true], ['spacer/model', 'py', true],
   ['oko', 'py'], ['oko/dane', 'json'], ['oko/src', 'js', true], ['wizja/src', 'js json', true], ['wizja/dane', 'js json', true], ['silnik/powloka', 'js']];
@@ -95,27 +102,33 @@ function* znajdz([kat, roz, w_glab, wzor]) {
     if (e.isDirectory()) { if (w_glab) yield* znajdz([path.join(kat, e.name), roz, w_glab, wzor]); }
     else if (roz.split(' ').includes(e.name.split('.').pop()) && (!wzor || wzor.test(e.name))) yield path.join(d, e.name);
 }
-// z JSON: pola opisowe; nazwy (także oboczne i łacińskie), spisy części i odsyłacze to nie zdania
+// z JSON: pola opisowe; nazwy (także oboczne i łacińskie), spisy części i odsyłacze to nie zdania. Polskie nazwy
+// idą osobno: dla nich liczy się tylko długi wspólny ciąg (DLUGA), bo krótka nazwa anatomiczna brzmi wszędzie tak samo
 const NAZWY = new Set('id rodzic pl la skr inne inne_pl inne_la seria seria_la czesci sceny strona strona_dod okolica wspolne przy rejestr'.split(' '));
+const POLSKIE = new Set('pl skr inne inne_pl seria'.split(' ')), DLUGA = 8;
 const teksty = [];
 for (const f of pliki.length ? pliki : MIEJSCA.flatMap(m => [...znajdz(m)])) {
   const src = fs.readFileSync(f, 'utf8'), skad = path.relative(path.join(TU, '..'), path.resolve(f));
   if (f.endsWith('.json')) {
     // w spisach spaceru i wizji listy stacji i nazw to same nazwy anatomiczne (polska i łacińska)
     const bez = skad.startsWith('spacer') ? 'st' : skad.startsWith('wizja') ? 'nazwy' : '';
-    const idz = (x, k) => { if (typeof x === 'string') teksty.push([`${skad} · ${k}`, x]); else if (x && typeof x === 'object') for (const [n, v] of Object.entries(x)) if (!NAZWY.has(n) && n !== bez) idz(v, x.id ? `${x.id}.${n}` : k ? `${k}.${n}` : n); };
+    const idz = (x, k, nazwa) => { if (typeof x === 'string') teksty.push([`${skad} · ${k}`, x, nazwa]); else if (x && typeof x === 'object') for (const [n, v] of Object.entries(x)) if ((!NAZWY.has(n) || POLSKIE.has(n)) && n !== bez) idz(v, x.id ? `${x.id}.${n}` : k ? `${k}.${n}` : n, nazwa || POLSKIE.has(n)); };
     idz(JSON.parse(src), '');
-  } else for (const [t, nr] of (f.endsWith('.py') ? zPythona : zeZrodla)(src)) teksty.push([`${skad}:${nr}`, t]);
+  } else if (/\.(md|txt|html|css)$/.test(f)) src.split('\n').forEach((c, k) => c.split(/[·`*]/).forEach(x => teksty.push([`${skad}:${k + 1}`, x])));   // tekstem jest cały wiersz; „·”, ` i * dzielą go na pola
+  else for (const [t, nr] of (f.endsWith('.py') ? zPythona : zeZrodla)(src)) teksty.push([`${skad}:${nr}`, t]);
 }
 
 let ile = 0, sprawdzone = 0; const W = [];
-for (const [skad, t] of teksty) for (const z of zdania(t)) {
+for (const [skad, t, nazwa] of teksty) for (const z of zdania(t)) {
   const S = slowa(z); if (S.length < 5) continue; sprawdzone++;
-  const r = porownaj(S); if (r.naj < 8 && r.pokrycie < .7) continue;
+  const r = porownaj(S); if (r.naj < DLUGA && (nazwa || tylkoDlugie || r.pokrycie < .7)) continue;
+  const dlugaNazwa = r.naj >= DLUGA && (nazwa || calaNazwa.has(S.join(' ')));
   const opis = `${skad}  pokrycie ${Math.round(r.pokrycie * 100)}% · ciąg ${r.naj} sł. · ${r.strona}\n  „${z.trim()}”`;
   // „identyfikator = nazwa” w komentarzu to też sama nazwa (po wycięciu identyfikatora zostaje „= nazwa”)
-  if (wyliczenie(S) || /^\s*=/.test(z)) W.push(opis); else { ile++; console.log(opis); }
+  if (!dlugaNazwa && (wyliczenie(S) || /^\s*=/.test(z))) W.push(opis); else { ile++; console.log(opis); }
 }
+// identyfikator to ta sama nazwa zapisana łącznikami (repozytorium widać tak samo), więc długi też się liczy
+if (!pliki.length) for (const [f, d] of rejestry) for (const s of d.struktury) { const r = porownaj(slowa(s.id)); if (r.naj >= DLUGA) { ile++; console.log(`dane/${f} · identyfikator  ciąg ${r.naj} sł. · ${r.strona}\n  „${s.id}”`); } }
 if (pokazWyliczenia && W.length) console.log('\nSame wyliczenia nazw (nie są naruszeniem):\n' + W.join('\n'));
 console.log(`\nzdań sprawdzonych: ${sprawdzone} · do przepisania: ${ile} · wyliczeń nazw pominiętych: ${W.length}`);
 process.exit(ile || zNazwiskiem.length ? 1 : 0);
