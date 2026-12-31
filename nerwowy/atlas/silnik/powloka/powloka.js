@@ -1,6 +1,6 @@
 // POWŁOKA ATLASU: wszystko, co leży na scenie i czego się dotyka. Zbudowana z poleceń silnika (OPIS_TECHNICZNY.md, p. 7), układ i zachowanie według WIZJA.md.
 // Droga jest zawsze ta sama: cała postać → okolica → struktura → schemat. Strzałka wstecz cofa o jeden krok; krzyżyk karty wraca od razu do okolicy.
-import { h, ik, guzik, Wielka } from './ui.js';
+import { h, ik, guzik, czekanie, Wielka } from './ui.js';
 import { opisStruktury, opisZRejestru, rysujKarte } from './karta.js';
 import { Szukaj } from './szukaj.js';
 import { Schematy } from './schematy.js';
@@ -24,11 +24,11 @@ export class Powloka {
   constructor(A, el, o) {
     this.A = A; this.el = el; this.o = o; this.hist = []; this.skad = []; this.dotyk = false; this.rejestr = null;
     this.mgla = h('i', { class: 'an-mgla', 'aria-hidden': 'true' }); this.gora = h('header', { class: 'an-gora' }); this.gleb = h('div', { class: 'an-gleb', role: 'radiogroup', 'aria-label': 'Głębokość' }); this.kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); this.karta = h('aside', { class: 'an-karta an-mleko', 'aria-live': 'polite' }); this.pusto = h('div', { class: 'an-pusto an-mleko', hidden: true }); this.rozsun = h('div', { class: 'an-rozsun an-szklo', hidden: true }); this.widoki = h('div', { class: 'an-widoki', role: 'radiogroup', 'aria-label': 'Widok okolicy', hidden: true }); this.lupa = h('div', { class: 'an-lupa an-mleko', hidden: true });
-    el.append(this.mgla, this.pusto, this.gora, this.gleb, this.kciuk, this.rozsun, this.widoki, this.karta, this.lupa);
+    this.czekanie = czekanie(); el.append(this.mgla, this.pusto, this.gora, this.gleb, this.kciuk, this.rozsun, this.widoki, this.karta, this.lupa, this.czekanie);
     for (const e of [this.gora, this.gleb, this.kciuk, this.rozsun, this.widoki, this.karta]) this.wyjmij(e); el.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') this.dotyk = true; if (this.lo && !this.lo.contains(e.target) && !e.target.closest('.an-wybor-okol')) this.zamknijListe(); }, { capture: true, passive: true });
     this.schematy = new Schematy(this); this.spacer = new Spacer(this); this.oko = new Oko(this); this.szukaj = new Szukaj(this); this.wyjmij(this.szukaj.el); if (typeof ATLAS_POMIAR !== 'undefined' && ATLAS_POMIAR && o.pomiar !== false) this.plynnosc = new Plynnosc(this);          // „Pomiar płynności”: tylko wydanie robocze (PRZYCISK_POMIARU w narzedzia/zbuduj.py)
     const na = A.na, st = { ...na }, lacz = (n, f) => { na[n] = (...a) => { const w = st[n] && st[n](...a); if (w !== false) f(...a); return w; }; };
-    lacz('wybor', (S, x) => this.wybrano(S, x || {})); lacz('okolica', () => this.rys()); lacz('widok', () => this.rys()); lacz('tryb', () => this.rys()); lacz('motyw', () => { this.klasy(); this.oko.motyw(); }); lacz('glebokosc', () => this.rysGlebokosc()); lacz('odbudowa', () => this.poWyborze()); lacz('rozsun', () => this.rysRozsun(A.sk && A.okolicaTeraz())); lacz('rozmiar', () => { this.klasy(); if (this.kl) this.rysKarte(); this.rys(); this.schematy.rozmiar(); }); lacz('lupa', p => this.rysLupe(p)); lacz('paczka', () => this.kl && this.czeka && this.rysKarte()); lacz('gest', () => { if (this.szukaj.otwarte) this.szukaj.zamknij(); });
+    lacz('wybor', (S, x) => this.wybrano(S, x || {})); lacz('okolica', () => this.rys()); lacz('widok', () => this.rys()); lacz('tryb', () => this.rys()); lacz('motyw', () => { this.klasy(); this.oko.motyw(); }); lacz('glebokosc', () => this.rysGlebokosc()); lacz('odbudowa', () => this.poWyborze()); lacz('rozsun', () => this.rysRozsun(A.sk && A.okolicaTeraz())); lacz('rozmiar', () => { this.klasy(); if (this.kl) this.rysKarte(); this.rys(); this.schematy.rozmiar(); }); lacz('lupa', p => this.rysLupe(p)); lacz('paczka', () => { this.znakCzekania(); if (this.kl && this.czeka) this.rysKarte(); }); lacz('gest', () => { if (this.szukaj.otwarte) this.szukaj.zamknij(); });
     if (!st.blad) na.blad = e => { console.error(e); if (e && e.kod === 'dane') this.komunikat('Nie udało się pobrać części atlasu. Sprawdź połączenie i spróbuj jeszcze raz.'); };
     document.addEventListener('keydown', this.fKl = e => { if (e.key !== 'Escape' || this.spacer.otwarty || A.koniec || A.ukryty || e.defaultPrevented) return; if (this.cofnij()) e.preventDefault(); });
     this.wejscieDoMozgowia(); this.bezDoklikniec();
@@ -63,7 +63,20 @@ export class Powloka {
     const tryby = () => h('div', { class: 'an-tryby an-szklo', role: 'tablist', 'aria-label': 'Tryb atlasu' }, [['uklad', 'Układ nerwowy'], ['zmysly', 'Zmysły']].map(([k, n]) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(A.tryb === k), onclick: () => this.ustTryb(k) }, n)));
     this.gora.replaceChildren(...[wstecz && guzik('wroc', '', () => this.cofnij(), { 'aria-label': cal && !wyb ? 'Zamknij atlas' : 'Wróć' }), q ? tyt : tryby(), !q && h('span', { class: 'an-rozporka' }), cal && !wyb && zm.length ? this.kamee() : null, !wyb && !tel && uch, !wyb && !tel && gz, (!wyb || tel) && guzik('szukaj', '', () => this.szukaj.otworz(), { 'aria-label': 'Szukaj i spis' })].filter(Boolean)); this.kciuk.replaceChildren(...(tel && !wyb ? [uch, gz].filter(Boolean) : []));
     this.el.classList.toggle('an-w-okolicy', !!q); const pusto = A.tryb !== 'uklad' && cal && !wyb && !zm.length; this.pusto.hidden = !pusto; if (pusto) this.pusto.replaceChildren(h('div', { class: 'an-medale' }, ZMYSLY.map(([k]) => h('i', { class: 'an-medal an-m-' + k }))), h('h2', {}, 'Zmysły są w budowie'), h('p', {}, 'Oko, ucho, węch, smak i czucie skóry pojawią się tutaj, jeden po drugim.'));
-    this.rysGlebokosc(); this.rysRozsun(q); this.rysWidoki(); this.plynnosc?.rys(); this.marginesy(odRazu); this.prostokaty(); this.oko.rys();
+    this.rysGlebokosc(); this.rysRozsun(q); this.rysWidoki(); this.plynnosc?.rys(); this.marginesy(odRazu); this.prostokaty(); this.oko.rys(); this.znakCzekania();
+  }
+  // ——— czekanie na bryły ———
+  /** czy w tym miejscu brakuje jeszcze brył: własnych okolicy, zdjęcia przekroju albo tła, które właśnie się pobiera (dokładniejsze wersje i nerwy się nie liczą) */
+  brakBryl() {
+    const A = this.A, sp = A.D.spis; if (!sp || this.oko.otwarty || this.spacer.otwarty || this.schematy.otwarty) return false; const zdj = A.sk && (A.widokTeraz() || {}).zdj;
+    return Object.entries(sp.paczki).some(([n, p]) => !A.gotowe.has(n) && (!p.tryb || p.tryb === A.tryb) && (p.typ === 'zdjecie' ? n === zdj && !(A.zdjZle && A.zdjZle.has(n))
+      : p.typ === 'bryly' && (p.wlasne ? !!A.sk && (p.id || []).some(id => A.potrzebna(id)) : !p.lod && !p.od && A.wToku.has(n))));
+  }
+  /** nić widać od wejścia do narysowania klatki z bryłami; jeśli od dłuższej chwili nic się nie pobiera (np. brak sieci), gaśnie */
+  znakCzekania() {
+    clearTimeout(this.tCz); const A = this.A, z = this.czekanie.classList, t = performance.now();
+    if (this.brakBryl()) { if (A.wToku.size || this.ruchCz == null) this.ruchCz = t; z.toggle('an-widac', t - this.ruchCz < 4000); this.tCz = setTimeout(() => this.znakCzekania(), 150); return; }
+    this.ruchCz = null; if (z.contains('an-widac')) requestAnimationFrame(() => requestAnimationFrame(() => { if (this.brakBryl()) this.znakCzekania(); else z.remove('an-widac'); }));
   }
   /** kamee zmysłów; tu – zmysł, na którego ekranie jesteśmy */
   kamee(tu) { return h('nav', { class: 'an-zmysly', 'aria-label': 'Zmysły' }, this.zmysly().map(([k, n, L]) => h('button', { type: 'button', 'aria-current': k === tu ? 'page' : null, onclick: () => { if (k === tu) return; this.oko.zamknij(); if (L[0] === 'oko') this.oko.otworz(); else if (L[0] === 'spacer') this.spacer.otworz(); else this.A.lec(L[0]); } }, h('i', { class: 'an-medal an-m-' + k }), h('span', {}, n)))); }
@@ -165,5 +178,5 @@ export class Powloka {
 
   rysLupe(p) { const S = p && p.S, L = this.lupa; L.hidden = !S; if (!S) return; L.replaceChildren(h('b', {}, Wielka(S.nazwa || S.pl)), S.la ? h('i', { lang: 'la' }, S.la.replace(/^~/, '')) : ''); const w = L.offsetWidth, x = Math.max(8, Math.min(this.el.clientWidth - w - 8, p.x - w / 2)), y = p.y - L.offsetHeight - 46; L.style.transform = `translate(${Math.round(x)}px, ${Math.round(y < 8 ? p.y + 46 : y)}px)`; }
   miernik(t) { if (this.m) { this.m.zwolnij(); this.m = null; if (t === true && this.mBylo) { this.mBylo = false; return this.prostokaty(); } } if (t) { this.m = new Miernik(this); this.wyjmij(this.m.el); this.mBylo = true; } this.prostokaty(); }
-  zwolnij() { clearTimeout(this.tSp); document.removeEventListener('keydown', this.fKl); this.plynnosc?.zwolnij(); if (this.m) this.m.zwolnij(); this.schematy.zwolnij(); this.spacer.zamknij(); this.oko.zamknij(); this.zamknijListe(); for (const e of [this.mgla, this.gora, this.gleb, this.kciuk, this.karta, this.pusto, this.rozsun, this.widoki, this.lupa, this.szukaj.el]) e.remove(); for (const k of ['an-tel', 'an-tab', 'an-komp', 'an-pion', 'an-w-okolicy', 'an-z-karta', 'an-ma-rozsun', 'an-ma-widoki']) this.el.classList.remove(k); }
+  zwolnij() { clearTimeout(this.tSp); clearTimeout(this.tCz); document.removeEventListener('keydown', this.fKl); this.plynnosc?.zwolnij(); if (this.m) this.m.zwolnij(); this.schematy.zwolnij(); this.spacer.zamknij(); this.oko.zamknij(); this.zamknijListe(); for (const e of [this.mgla, this.gora, this.gleb, this.kciuk, this.karta, this.pusto, this.rozsun, this.widoki, this.lupa, this.czekanie, this.szukaj.el]) e.remove(); for (const k of ['an-tel', 'an-tab', 'an-komp', 'an-pion', 'an-w-okolicy', 'an-z-karta', 'an-ma-rozsun', 'an-ma-widoki']) this.el.classList.remove(k); }
 }

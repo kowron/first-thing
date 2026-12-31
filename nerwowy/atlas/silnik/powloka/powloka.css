@@ -92,6 +92,15 @@
 
 /* przytrzymanie palca: nazwa nad palcem */
 .an-lupa { position: absolute; z-index: 9; left: 0; top: 0; padding: 8px 15px 9px; --r: 20px; pointer-events: none; text-align: center; white-space: nowrap; } .an .an-lupa b { display: block; font: 560 18px/1.15 var(--tytuly); } .an .an-lupa i { font: italic 500 15px/1.15 var(--tytuly); color: var(--wrzos); }
+/* czekanie na bryły okolicy i oka: ta sama nić w małym szkle; zjawia się po chwili, żeby nie mrugać, gdy wszystko już jest */
+.an-czeka { position: absolute; z-index: 3; left: 50%; top: 50%; width: 104px; height: 44px; margin: -22px 0 0 -52px; border-radius: 22px; display: grid; place-items: center; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, visibility 0s .2s; }
+.an-czeka.an-widac { opacity: 1; visibility: visible; transition: opacity .25s .2s, visibility 0s .2s; }
+.an-czeka svg { width: 72px; height: 18px; overflow: visible; } .an .an-czeka path { fill: none; stroke: #E9A93A; stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: an-nic 1.6s var(--ruch-osi) infinite; }
+.an-z-karta:not(.an-tel) > .an-czeka { left: calc(50% - 168px); }
+.an-noc .an-czeka { background: rgba(24,13,50,.66) !important; box-shadow: inset 0 0 0 1px rgba(200,180,255,.30), 0 12px 18px -10px rgba(5,2,18,.8); }
+/* oko: ten sam znak na czas pobierania ekranu; przy dociąganiu oczodołu scena jest przygaszona, a pod nią miodowa kreska */
+.an-oko-czeka::after { content: ''; position: absolute; left: 50%; top: 50%; width: 72px; height: 3px; margin: -2px 0 0 -36px; border-radius: 2px; background: #E9A93A; animation: an-puls 1.2s ease-in-out infinite; pointer-events: none; } @keyframes an-puls { 50% { opacity: .25; transform: scaleX(.55); } }
+@media (prefers-reduced-motion: reduce) { .an .an-czeka path { animation: none; stroke-dashoffset: 0; } .an-oko-czeka::after { animation: none; } }
 /* pierwsze wczytanie: jedna nić */
 .an-wczytanie { position: absolute; z-index: 2; left: 50%; top: 50%; width: 240px; margin: -30px 0 0 -120px; transition: opacity .4s; pointer-events: none; } .an .an-wczytanie path { fill: none; stroke: #E9A93A; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: an-nic 1.6s var(--ruch-osi) infinite; } @keyframes an-nic { 55% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 .an-komunikat { position: absolute; z-index: 30; left: 50%; bottom: 26px; transform: translateX(-50%); max-width: calc(100% - 40px); padding: 13px 20px; --r: 22px; font-size: 15.5px; } .an-miernik { position: absolute; z-index: 40; left: 50%; top: 8px; transform: translateX(-50%); padding: 7px 12px; border-radius: 12px; background: rgba(24,14,48,.86); color: #F1EAFF; font: 600 14px/1.35 ui-monospace, Consolas, monospace !important; white-space: pre; text-align: left; cursor: pointer; pointer-events: auto; }

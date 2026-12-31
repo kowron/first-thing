@@ -1,6 +1,6 @@
 // Ekran „Oko” (katalog oko/ obok paczek; opis: OPIS_TECHNICZNY.md, rozdział o rozkładanym oku): okolice o-galka-oczna i o-miesnie-oka z trybu Zmysły. Pliki pobiera dopiero po dotknięciu; na czas oglądania usypia postać.
 // Tutaj jest góra ekranu, wejście i powrót; scena, napisy, suwak i karta: oko/src/ekran.js.
-import { h, ik, guzik, Wielka } from './ui.js';
+import { h, ik, guzik, Wielka, czekanie } from './ui.js';
 import { rysujKarte } from './karta.js';
 import SPIS from '../../oko/dane/spis.json';
 const plik = (t, a) => new Promise((ok, zle) => { const e = document.createElement(t); e.onload = ok; e.onerror = () => { e.remove(); zle(Error('Nie udało się pobrać: ' + a)); }; if (t === 'link') { e.rel = 'stylesheet'; e.href = a; } else e.src = a; document.head.append(e); });
@@ -16,9 +16,10 @@ export class Oko {
   async otworz(struktura, widok, skad) {
     const P = this.P, A = P.A, v = A.o.wersja ? '?v=' + A.o.wersja : ''; if (!this.jest) return; this.wroc = null; if (this.el) { if (!this.ekran) return; if (struktura) this.ekran.wybierz(struktura, { skad: 'szukanie' }); else if (widok) this.ekran.widok(widok); return; } if (A.tryb !== 'zmysly') P.ustTryb('zmysly'); this.skad = skad || null;
     const el = this.el = h('section', { class: 'an-warstwa an-oko', role: 'region', 'aria-label': Wielka(SPIS.n) }), gora = this.gora = h('header', { class: 'an-gora' }), kciuk = this.kciuk = h('div', { class: 'an-pod-kciuk an-prawe' }); P.wyjmij(el); P.el.append(el);
+    const nic = czekanie(); nic.classList.add('an-widac'); el.append(nic);
     try {
       await (wToku ||= Promise.all([plik('link', this.baza + 'oko.css' + v), plik('script', this.baza + 'oko.js' + v)]).catch(e => { wToku = null; throw e; })); if (this.el !== el) return; el.append(gora, kciuk); this.rysGore();
-      const e = await self.AtlasOko.otworz(el, { motyw: A.mot, bez: A.bez, jezyk: () => A.napisy.jezyk, struktura, widok, ui: { h, rysujKarte }, przyciski: id => this.przyciski(id), dane: n => plik('script', this.baza + n + '.js' + v).then(() => self['OKO_' + n.toUpperCase()]), na: { wybor: () => this.rysGore(), widok: () => this.rysGore(), blad: e => { P.blad(e, true); P.komunikat('Nie udało się pobrać tej części oka. Sprawdź połączenie i spróbuj jeszcze raz.'); } } }); if (this.el !== el) { e.zwolnij(); return; } this.ekran = e; A.uspij(true);
+      const e = await self.AtlasOko.otworz(el, { motyw: A.mot, bez: A.bez, jezyk: () => A.napisy.jezyk, struktura, widok, ui: { h, rysujKarte }, przyciski: id => this.przyciski(id), dane: n => plik('script', this.baza + n + '.js' + v).then(() => self['OKO_' + n.toUpperCase()]), na: { wybor: () => this.rysGore(), widok: () => this.rysGore(), blad: e => { P.blad(e, true); P.komunikat('Nie udało się pobrać tej części oka. Sprawdź połączenie i spróbuj jeszcze raz.'); } } }); if (this.el !== el) { e.zwolnij(); return; } nic.remove(); this.ekran = e; A.uspij(true);
     } catch (e) { this.zamknij(); P.blad(e, true); P.komunikat('Nie udało się otworzyć oka. Sprawdź połączenie i spróbuj jeszcze raz.'); }
   }
   /** pod kartą: przejście na schemat, który pokazuje tę strukturę (gdy taki już jest), a przy nerwach – na postać, do okolicy nerwów oczodołu */
