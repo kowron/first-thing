@@ -53,7 +53,7 @@ GR = wczytaj_tk('obw_grzbiet'); W = 's-galezie-grzbietowe'
 dodaj(O, 'obszar skórny gałęzi grzbietowych', 'grz-obszar', GR['obszar'], 'pole', B1, [W], 'skora-gr', SKORA, grupa='skora-gr', strona='L', nowa=dict(poziom=2, rodzaj='pole', od_=['gałęzie grzbietowe nerwów rdzeniowych'], widok=[170, 3]))
 dodaj(O, None, 'grz-tlo', GR['tlo'], 'tkanka', SKORA, [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L'); dodaj(O, None, 'grz-podszewka', GR['_podszewka'], 'tkanka', '#C98F7C', [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L')
 GMM = ['biodrowo-zebrowy-ledzwi', 'biodrowo-zebrowy-klatki', 'biodrowo-zebrowy-szyi', 'najdluzszy-klatki', 'najdluzszy-szyi', 'najdluzszy-glowy', 'kolcowy-klatki', 'polkolcowy-klatki', 'polkolcowy-szyi', 'prosty-tylny-wiekszy-glowy', 'prosty-tylny-mniejszy-glowy', 'skosny-gorny-glowy', 'skosny-dolny-glowy', 'posladkowy-sredni', 'posladkowy-wielki']
-O.dodaj_widok(W, 'gałęzie grzbietowe', az=172, el=3, cel=(0, -40, 1165), szer=400, wys=830, strona=0, gleb=False, poziom=4, naturalne=1, zostan=['skora-gr'], przez=.5, napisow=9,
+O.dodaj_widok(W, 'gałęzie grzbietowe', az=172, el=3, cel=(0, -40, 1165), szer=400, wys=830, strona=0, gleb=False, poziom=4, naturalne=1, zostan=['skora-gr'], przez=.5, napisow=8,
     tlo={**CICHO, **{k: 'pelny' for k in ('kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'kosc', 'skora-gr', *GMM, 'nerw-podpotyliczny', 'nerw-potyliczny-wiekszy', 'nerw-potyliczny-trzeci', 'splot-szyjny-tylny', 'galezie-skorne-*', 'nerwy-skorne-*', 'splot-krzyzowy-tylny', slug(GG))}, 'galezie-skorne-przednie-*': 'brak', 'galezie-skorne-boczne-piersiowe': 'brak', 'galezie-skorne-boczne-brzuszne': 'brak'}, tel=dict(cel=(0, -40, 1165), szer=330, wys=860))
 # ——— pola Heada (s. 297–298): narząd i pasy skóry z tych samych segmentów; skóra lewej połowy tułowia odsunięta w bok na tej samej wysokości ———
 W = 's-pola-heada'; H = wczytaj_tk('obw_heada'); T = wczytaj_tk('obw_trzewia'); DX = 205.; JEDNA = dict(strona='L')
@@ -69,5 +69,5 @@ for nr, (pl, a, b, N) in enumerate((('serce', 'Th3', 'Th4', ['serce']), ('przeł
     O.S.append(dict(id='pola-heada', cz=nr, ozn=str(nr), pl='pola Heada', nazwa=f'pole Heada – {pl}', skr=pl, rodzaj='pole', poziom=2, strona='S', seg=f'{a}–{b}', s='297', bryly=[f'heada-n-{n}' for n in N]+[f'heada-{p.lower()}' for p in zakres(a, b)], od=[], krzywe=[]))
 NH = [q for q in O.S if q['id'] == 'pola-heada']
 O.dodaj_widok(W, 'pola Heada', az=8, el=3, cel=(98, -110, 1062), szer=520, wys=690, strona=0, nic=[dict(id=f"h-{q['cz']}", n=q['skr'], barwa=BN[q['bryly'][0].rsplit('-', 1)[1]], wybierz=f"pola-heada#{q['cz']}") for q in NH], naturalne=1, zostan=['heada-skora', 'heada-narzady'], cykl=1, nazwyBryl=1, napisow=26, wybInne={f'pola-heada#{i}': dict(inne=.25, gr='heada-narzady') for i in range(1, 9)},
-    tlo={**CICHO, 'kregoslup': 'pelny', 'kosc': 'pelny', 'heada-skora': 'pelny', 'heada-narzady': 'pelny'}, tel=dict(cel=(98, -110, 1040), szer=500, wys=700))
+    tlo={**CICHO, 'kregoslup': 'pelny', 'kosc': 'pelny', 'heada-skora': 'pelny', 'heada-narzady': 'pelny'}, tel=dict(cel=(112, -110, 1040), szer=590, wys=720))
 if __name__ == '__main__': O.zapisz()

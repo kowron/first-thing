@@ -7,7 +7,7 @@ from nerwy import GOTOWE
 # mózgowie z prawdziwej tkanki, to samo co w okolicy „podstawa mózgu” (jej spis brył, które się pokazuje); reszta ciała ukryta, żeby nic nie przenikało się z korą
 CZN = ['nerw-wzrokowy', 'nerw-okoruchowy', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-trojdzielny', 'zwoj-troisty', 'nerw-oczny', 'nerw-szczekowy', 'nerw-zuchwowy', 'galaz-oponowa-nerwu-zuchwowego', 'nerw-twarzowy', 'nerw-skalisty-wiekszy', 'nerw-przedsionkowo-slimakowy', 'nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy', 'nerw-podjezykowy', 'nerwy-wechowe', 'zwoj-gorny-*', 'zwoj-dolny-*']
 MOZG = {**CICHO, **{k: v for k, v in json.loads((GOTOWE/'podstawa_mozgowia.json').read_text())['widok']['tlo'].items() if k not in CZN}, **dict.fromkeys([k for k in CZN if '*' not in k and k not in ('galaz-oponowa-nerwu-zuchwowego', 'nerw-skalisty-wiekszy')], 'pelny'), '=nerw-wzrokowy': 'brak', '=mozdzek': 'brak', 'dr-nerw-nos': 'brak', 'dr-nerw-skr': 'brak', 'dr-n-v': 'brak', 'dr-n-v2': 'brak', 'dr-zwoj-v': 'brak', 'nerw-vii': 'brak', 'nerw-viii-slimakowy': 'brak', 'nerw-viii-przedsionkowy': 'brak'}
-O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58, tkanka=True, naturalne=1, gleb=False, nazwa='wyjścia nerwów'), tlo=MOZG)
+O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58, tkanka=True, naturalne=1, gleb=False, zostan=['kora', 'mozdzek', 'pien'], nazwa='wyjścia nerwów'), tlo=MOZG)
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
@@ -16,7 +16,7 @@ M('nerwy węchowe', ['Left olfactory nerve'], start=(4, -140, 1535), r=(.7, .3),
 O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
 O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
 # ——— widoki (ujęcia z listy w plikach scen) ———
-O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', gleb=False, naturalne=1, az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
+O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', gleb=False, zostan=['kora', 'mozdzek', 'pien'], naturalne=1, az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
 # ——— otwory podstawy czaszki (s. 163–165, 244–246) i otwór szyjny z bliska (s. 222, 227–229, 238). Kości złożone w jedną bryłę z odpiłowanym sklepieniem: _obwod_robocze/licz_czaszka.py ———
 WO, WS = 's-otwory-podstawy-czaszki', 's-otwor-szyjny'
 dodaj(O, None, 'cz-pod-kosc', wczytaj_tk('obw_czaszka')['podstawa'], 'tkanka', '#E2D3BA', [WO, WS], 'cz-pod', '#D8BDA0', grupa='cz-pod', strona='S')
