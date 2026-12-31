@@ -553,3 +553,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowe zlecenia (świeże, średni wysiłek): (a) schematy i spacer – resztki: splot krzyżowy, niezatwierdzona zmiana splot.js z sch/wt, droga serii w wybor.js, maskotka i nazwa ściany na telefonie, móżdżek w telefonie poziomo; (b) rdzeń: ODCINEK S1–S3, kadry wnętrza rdzenia i dróg długich, próby po scaleniu.
 - Czeka: wstęga trójdzielna we wnętrzu pnia, czwarta wysyłka, tura 5 arkuszy, recenzenci kodu, wydanie końcowe.
 - Punkty: 7/7 (głowa 2, tułów 2, zmysły 1, schematy 1, rdzeń 1).
+
+### 31.12, 20:54 czasu warszawskiego – zmysły: trzy drobne poprawki oddane; rusza Tura 5 (część A)
+- Oddane: bfd8b7e (skóra – ciałka w warstwie podbrodawkowej, splot żylny płycej), 496c599 (błędnik – krata=1, szpary na ślimaku), 1fa2eed (ucho – kadry pion, podpisy obok modelu), 4f19728 (paczki). Scalanie 0/0.
+- Moja ocena zrzutów: skóra poprawna, ale w pasie podbrodawkowym zrobiło się ciasno (linie podpisów się krzyżują); ucho w pionie – model wyraźnie mniejszy w widokach „od tyłu” i „z góry”. Obie sprawy do oceny w Turze 5.
+- Nowe zlecenie (świeże, średni wysiłek): Tura 5, część A – tylko przegląd: zmysły i mózgowie w nocy na tablecie, w telefonie poziomo i na komputerze; plus skóra po zmianie, ucho pion noc, ślimak przecięty. Jedna dozwolona poprawka: uwaga w rejestrze skóry.
+- Punkty: 7/7 (głowa 2, tułów 2, schematy 1, rdzeń 1, tura 5A 1).
