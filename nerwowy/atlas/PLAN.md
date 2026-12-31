@@ -630,3 +630,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Przyjęte bez zmian: w węźle startowym „mózgowie” drogi sięgające rdzenia wychodzą dołem kadru – to kadr mózgowia, całość pokazuje węzeł „całość”.
 - Nie obejrzałem arkusza `wizja/rdzen-odcinki-przed-po.jpg` (różnica mała). Po `efa76ba` próby wyboru w rdzeniu nie były powtarzane – wejdzie w przegląd 5B.
 - Punkty: 6/7 (zmysły–wygląd 2; tułów–resztki, głowa–resztki, kadry, waga po 1). Wolny punkt czeka na drugi – kości obwodowe w naturalnych barwach.
+
+### 01.01 00:58 – tułów i kończyny: resztki oddane; ruszył kościec w naturalnych barwach
+- Ostatni commit `833725c`. Ręka z kartą (pion, telefon poziomo), jama brzuszna i ramię poziomo – podpisy poprawione; pole nerwu międzyżebrowo-ramiennego na mapie skóry różowe i podpisane; pola Heada w ośmiu wyraźnych barwach; udo i tułów na telefonie poziomo po wyborze z nazwami w jednej kolumnie (nowe pole `ciasno=`); próby: `widoki.mjs` nie zgłasza już fałszywego „nic nie wybrano”, `wybor.mjs` liczy gałęzie nerwu przechodzącego (oba wybory w podudziu przechodzą).
+- Obejrzałem pierwszą połowę arkusza `wizja/tulow-resztki-przed-po.jpg` – przyjęte.
+- Zostaje (do przeglądu 5B): ręka w pionie – napis dotyka kciuka; jama w pionie – nerw trzewny mniejszy zachodzi na nerkę; ramię poziomo – dłoń ucięta; pole międzyżebrowo-ramienne jak wąski płatek; nerwy międzyżebrowe na telefonie poziomo – kolumna nazw na klatce; tułów bez podpisów skóry; na ekranach niższych niż 480 px napis niemieszczący się w kolumnie teraz odpada (dotyczy wszystkich widoków – sprawdzić, czy nie gubi ważnych nazw); noc dla nowych barw niesprawdzona.
+- Nowy pomocnik (grafik, średni wysiłek, 2 pkt): kościec w okolicach obwodowych w naturalnych barwach zamiast liliowego szkła, centralnie i z jednym ustawieniem cofającym; sylwetka ciała zostaje szklana.
+- Punkty: 7/7 (zmysły–wygląd 2; kościec 2; głowa–resztki, kadry, waga po 1).
+- Kolejka: wygląd komór (czwarta, trzecia); piąta wysyłka; przegląd 5B; dwóch recenzentów kodu.
