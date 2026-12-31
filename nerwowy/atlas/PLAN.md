@@ -342,3 +342,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - **Pułapka budowania:** dwie budowy strony naraz w tym samym katalogu dają niepełny wynik bez błędu (154 zamiast 229 plików). Wszyscy pracujący autorzy uprzedzeni: budowa i testy w czystej kopii, jedna naraz, liczyć pliki.
 - Wznowiona druga tura arkuszy (Sonnet `a665a8e92b46bbde4`).
 - Punkty: rdzeń 2 + ucho max 2 + obwodowe 2 + arkusze 1 = 7.
+
+## 31.12, ok. 9:00 – arkusze, tura 2 skończona; proste poprawki u pomocnika
+
+- Tura 2 przeglądu arkuszy gotowa (`PRZEGLAD_ARKUSZE.md`, sekcja „Tura 2”): tablet w dzień (wszystko), tablet pionowo w dzień, telefon w nocy, tablet w nocy (nowe rzeczy). Powłoka poprawiona od ręki: nocna karta, spis, wyszukiwarka i wynik pomiaru (`c0260ec`), telefon (`a66fb88`), przełącznik „gałka / oczodół” (`32a474d`, `067f9db`, `f1422b2`), postać w Zmysłach (`0bcf66c`).
+- Obejrzałem sam dwa arkusze (tablet dzień, okolice 8 i 11): potwierdzam gałkę bez tęczówki w „Powieki i łzy” i siodło jak plastik w „Podwzgórze · przysadka”; móżdżek i komora trzecia wyglądają jak tkanka.
+- Pomocnik (ten sam, wznowiony) poprawia proste: brak „trąbki słuchowej” w Zmysłach na tablecie poziomo, białe plamy `s-nerw-twarzowy` w nocy, drobne napisy w 3 schematach, przełącznik w spacerze na pionie i telefonie, przeniesienie stylów przełącznika oka do `oko.css`.
+- Czeka na wolne punkty (autorzy na Opusie): mózgowie – 17 punktów z tury 2 (hak, kadry za bliskie, zaznaczenie rdzenia przedłużonego, siodło, karta dróg długich); zmysły – gałka w „Powieki i łzy”, nazwy odcisków w skórze, kadr trąbki, oczodół na telefonie; schematy – układ wieloplanszowych w pionie (`s-odplyw-plynu` i podobne), `s-drogi-rdzeniowe-krotsze`, odsyłacze wzgórza.
+- Nieobejrzane w arkuszach: komputer (poza dwoma sprawdzeniami), telefon w dzień i poziomo, tablet pionowo w nocy, rzeczy w toku (rdzeń, ucho po obróceniu, mapy skóry).
+- Spis: okolice 60/60, widoki 146/160, schematy 324/324.
