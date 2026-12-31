@@ -7,7 +7,7 @@ export class Glebia {
   zeruj() { this.b = null; this.jest = false; this.wToku = null; }
   rozmiar() { if (this.b) { this.b.zwolnij(); this.b = null; } this.jest = false; }
   nieaktualna() { this.stara = true; }
-  klucz_() { const K = this.A.K; return [K.az, K.elw, K.lnS, ...K.cel, K.mar.prawy, K.mar.dol].map(v => v.toFixed(3)).join(); }
+  klucz_() { const K = this.A.K; return [K.az, K.elw, K.ro, K.lnS, ...K.cel, K.mar.prawy, K.mar.dol].map(v => v.toFixed(3)).join(); }
   /** czy pomiar dotyczy tego, co widać teraz */
   swieza() { return this.jest && !this.stara && this.klucz === this.klucz_(); }
   czeka() { return !!this.t || !!this.wToku; }

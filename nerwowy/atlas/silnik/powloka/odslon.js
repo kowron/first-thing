@@ -1,6 +1,7 @@
 // „Pokaż na postaci”: gdy wybrany nerw chowa się za pełną bryłą (np. n. odwodzący za gałką), obraca widok tam, gdzie go widać.
 // Silnik daje mapę zasłonięć tylko dla bieżącego ujęcia, więc inne kąty sprawdzamy tu promieniami od oka do punktów nerwu.
 import { os } from '../src/rury.js';
+import { rownowazne } from '../src/obrot.js';
 
 const R = Math.PI / 180, OBROTY = [-45, 45, -80, 80, -115, 115, 180];
 const stoi = (ms) => new Promise(r => setTimeout(r, ms));
@@ -40,7 +41,7 @@ function widac(A, pkt, bryly, u, az, el) {
 }
 
 /** dokąd patrzy kamera: cel trwającego lotu albo bieżące ujęcie */
-const ujecie = K => K.lot ? { az: K.lot.b.az, el: K.lot.b.el, cel: K.lot.b.cel, skala: 1 / K.lot.b.w } : { az: K.az, el: K.elw, cel: K.cel, skala: K.skala };
+const ujecie = K => K.lot ? { ...rownowazne(K.lot.b.az, K.lot.b.el), cel: K.lot.b.cel, skala: 1 / K.lot.b.w } : { ...K.prosty(), cel: K.cel, skala: K.skala };
 
 /** gdy w tym ujęciu nerwu prawie nie widać, przestawia kamerę (także w trakcie lotu) na najbliższy kąt, pod którym go widać */
 function popraw(A) {

@@ -15,7 +15,7 @@ export class Tlo {
   /** W – barwy motywu (atlas.barwy), cien – siła cienia pod stopami 0–1 (w okolicy go nie ma) */
   rysuj(K, W, dpr, cien) {
     const { gl } = this; gl.disable(gl.DEPTH_TEST); gl.depthMask(false); gl.disable(gl.CULL_FACE); this.t.uzyj().daj({ uA: W.uA, uB: W.uB, uC: W.uC, uPos: [W.szer, W.wys, W.gora] }); this.s.rysuj([[0, 6]]);
-    if (W.cienMoc * cien > .01 && K.elw > -12) { const o = K.rzut(0, -92, -84, []), s = K.f / Math.max(1, o[2]); gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE); this.c.uzyj().daj({ uEl: [o[0] / K.W * 2 - 1, 1 - o[1] / K.H * 2, 340 * s / K.W * 2, 56 * (1 + Math.max(0, K.elw) * .055) * s / K.H * 2], uB: W.cien, uM: W.cienMoc * cien * sm(-12, -2, K.elw) }); this.s.rysuj([[0, 6]]); gl.disable(gl.BLEND); }
+    if (W.cienMoc * cien > .01 && K.F[2] < .208 && K.U[2] > -.01 && Math.abs(K.ro) < 25) { const o = K.rzut(0, -92, -84, []), s = K.f / Math.max(1, o[2]); gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE); this.c.uzyj().daj({ uEl: [o[0] / K.W * 2 - 1, 1 - o[1] / K.H * 2, 340 * s / K.W * 2, 56 * (1 + Math.max(0, K.elw) * .055) * s / K.H * 2], uB: W.cien, uM: W.cienMoc * cien * sm(-12, -2, K.elw) }); this.s.rysuj([[0, 6]]); gl.disable(gl.BLEND); }
     gl.enable(gl.CULL_FACE); gl.enable(gl.DEPTH_TEST); gl.depthMask(true);
   }
   zwolnij() { this.t.zwolnij(); this.c.zwolnij(); this.s.zwolnij(); }

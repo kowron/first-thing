@@ -16,7 +16,7 @@ export const Zdjecie = {
     try {
       if (wyb) await this.wybierz(null, { cicho: true }); this.motyw('dzien', true); K.przerwij(); K.margines(PUSTE, true); K.rozmiar(w, h); this.ustGestosc(Math.min(window.devicePixelRatio || 1, 2)); this.glebia.rozmiar();
       this.ustOkolice(o.okolica || null); this.warstwy = { ...(o.tlo || {}) }; if (o.glebokosc) this.glebokosc(o.glebokosc); const cel = bierz('cel') || [0, -80, 1560], szer = bierz('szer') || 200, wys = o.wys ?? (o.szer ? o.szer * h / w : q.wys || szer * h / w);
-      K.az = bierz('az') ?? 90; K.elw = bierz('el') ?? 0; K.cel = [...cel]; K.lnS = Math.log(Math.min(w / szer, h / wys)); K.skok = true; K.licz(); this.przelicz(true);
+      K.az = bierz('az') ?? 90; K.elw = bierz('el') ?? 0; K.ro = 0; K.cel = [...cel]; K.lnS = Math.log(Math.min(w / szer, h / wys)); K.skok = true; K.licz(); this.przelicz(true);
       for (let cisza = 0, i = 0; cisza < 3 && i < 500; i++) { this.dociagnij(cel, K.m); await czekaj(20); if (stop()) return null; cisza = this.wToku.size ? 0 : cisza + 1; }
       this.przelicz(true); for (let i = 0; i < 4; i++) this.krokStanow(60); this.bezNerwow = !o.nerwy; this.lekko = false;
       if (o.nerwy) for (let i = 0, dal = true; dal && i < 300; i++) { dal = false; for (const R of this.rury) if (R.dokladaj(K, this.wzC, 40, K.skala * this.dpr)) dal = true; await czekaj(0); if (stop()) return null; }
