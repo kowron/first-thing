@@ -10,9 +10,9 @@ Z tego, co jest na dysku (zasady w nagłówku skryptu). „Zrobione” nie znacz
 
 | dział | okolice 3D | widoki | schematy |
 |---|---|---|---|
-| układ nerwowy | 46 / 51 | 113 / 137 | 243 / 243 |
+| układ nerwowy | 46 / 51 | 117 / 137 | 243 / 243 |
 | zmysły | 9 / 9 | 22 / 22 | 81 / 81 |
-| razem | 55 / 60 | 135 / 159 | 324 / 324 |
+| razem | 55 / 60 | 139 / 159 | 324 / 324 |
 
 Powierzchnie i miejsca pokazuje 3D (widoki okolic), schematy są proste i dotyczą jednej struktury albo jednej myśli.
 
@@ -62,7 +62,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 
 | świat | fala 1 | fala 2 | fala 3 | razem | w tym zrobione |
 |---|---|---|---|---|---|
-| obwodowy | 7 | 11 | 1 | 19 | 0 |
+| obwodowy | 7 | 11 | 1 | 19 | 4 |
 | pien | 19 | 7 | 0 | 26 | 26 |
 | kresomozgowie | 25 | 15 | 3 | 43 | 43 |
 | miedzymozgowie | 13 | 4 | 1 | 18 | 18 |
@@ -73,7 +73,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 | ucho | 7 | 4 | 0 | 11 | 11 |
 | smak-wech | 0 | 3 | 0 | 3 | 3 |
 | skora | 0 | 1 | 0 | 1 | 1 |
-| **razem** | 91 | 61 | 7 | 159 | 135 |
+| **razem** | 91 | 61 | 7 | 159 | 139 |
 
 ### Schematy
 
@@ -97,7 +97,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 | rodzina | fala 1 | fala 2 | fala 3 | razem | w tym zrobione |
 |---|---|---|---|---|---|
 | Okolica 3D | 38 | 22 | 0 | 60 | 55 |
-| Widok okolicy | 91 | 61 | 7 | 159 | 135 |
+| Widok okolicy | 91 | 61 | 7 | 159 | 139 |
 | Splot | 7 | 0 | 1 | 8 | 8 |
 | Drzewko nerwu | 31 | 9 | 1 | 41 | 41 |
 | Droga | 26 | 19 | 6 | 51 | 51 |
@@ -107,7 +107,7 @@ Scena wspólna liczy się raz, w świecie głównym (`swiat`).
 | Drzewko naczyń | 5 | 6 | 2 | 13 | 13 |
 | Obieg | 4 | 3 | 1 | 8 | 8 |
 | Przekrój narządu | 30 | 29 | 7 | 66 | 66 |
-| **razem** | 292 | 203 | 48 | 543 | 514 |
+| **razem** | 292 | 203 | 48 | 543 | 518 |
 
 ### Rodziny przypisane regułą dla form
 
@@ -751,7 +751,7 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 36 | `o-ucho` | ucho | Okolica 3D | 3d | 2 | średnia | 40 | zrobiona | – | `o-jama-bebenkowa`, `o-blednik`, `o-kosc-skroniowa`, `o-trabka-sluchowa` | `o-kosc-skroniowa`, `o-jama-bebenkowa`, `o-blednik`, `o-trabka-sluchowa` | Ucho – trzy części wzdłuż drogi dźwięku |
 | 37 | `o-jama-bebenkowa` | ucho | Okolica 3D | 3d | 3 | duża | 189 | zrobiona jako spacer | – | `o-ucho`, `o-blednik`, `o-kosc-skroniowa`, `o-trabka-sluchowa` | `o-kosc-skroniowa`, `o-ucho`, `o-blednik` | Spacer po uchu – przewód, jama bębenkowa, jama sutkowa, przedsionek |
 | 38 | `o-blednik` | ucho | Okolica 3D | 3d | 4 | średnia | 72 | zrobiona | – | `o-ucho`, `o-jama-bebenkowa`, `o-kosc-skroniowa`, `o-trabka-sluchowa` | `o-kosc-skroniowa`, `o-ucho`, `o-jama-bebenkowa` | Błędnik – kostny ze szkła, błoniasty w środku |
-| 39 | `s-wyjscia-z-mozgowia` | obwodowy | Widok okolicy | widok w `o-podstawa-czaszki` | – | średnia | 39 | do zrobienia | – | `s-podstawa-mozgowia` | `s-podstawa-mozgowia` | Dwanaście par na podstawie mózgowia |
+| 39 | `s-wyjscia-z-mozgowia` | obwodowy | Widok okolicy | widok w `o-podstawa-czaszki` | – | średnia | 39 | zrobiony | – | `s-podstawa-mozgowia` | `s-podstawa-mozgowia` | Dwanaście par na podstawie mózgowia |
 | 40 | `s-otwory-podstawy-czaszki` | obwodowy | Widok okolicy | widok w `o-podstawa-czaszki` | – | duża | 49 | do zrobienia | – | – | – | Podstawa czaszki – którędy wychodzi który nerw |
 | 41 | `s-skora-konczyny-gornej` | obwodowy | Widok okolicy | widok w `o-ramie-i-przedramie` | – | duża | 27 | do zrobienia | – | – | – | Skóra kończyny górnej – mapa pól |
 | 42 | `s-miesnie-konczyny-gornej` | obwodowy | Widok okolicy | widok w `o-ramie-i-przedramie` | – | duża | 21 | do zrobienia | – | – | – | Mięśnie kończyny górnej w kolorach nerwów |
@@ -1036,10 +1036,10 @@ Porządek: fala, potem okolice, ich widoki i schematy, świat, miejsce w pliku. 
 | 316 | `s-galezie-grzbietowe` | obwodowy | Widok okolicy | widok w `o-tulow` | – | średnia | 15 | do zrobienia | – | – | – | Gałęzie grzbietowe – kark, grzbiet, pośladek |
 | 317 | `s-nerwy-reki` | obwodowy | Widok okolicy | widok w `o-reka` | – | duża | 37 | do zrobienia | – | – | – | Ręka – trzy nerwy i nerwy palców |
 | 318 | `s-przejscia-konczyny-gornej` | obwodowy | Widok okolicy | widok w `o-splot-ramienny` | – | mała | 14 | do zrobienia | – | – | – | Kończyna górna – ciasne miejsca, przez które idą nerwy |
-| 319 | `s-posladek` | obwodowy | Widok okolicy | widok w `o-splot-ledzwiowo-krzyzowy` | – | średnia | 19 | do zrobienia | – | – | – | Otwór nad- i podgruszkowy – co wychodzi na pośladek |
-| 320 | `s-nerwy-stopy` | obwodowy | Widok okolicy | widok w `o-stopa` | – | średnia | 28 | do zrobienia | – | – | – | Stopa – nerwy podeszwy, grzbietu i palców |
+| 319 | `s-posladek` | obwodowy | Widok okolicy | widok w `o-splot-ledzwiowo-krzyzowy` | – | średnia | 19 | zrobiony | – | – | – | Otwór nad- i podgruszkowy – co wychodzi na pośladek |
+| 320 | `s-nerwy-stopy` | obwodowy | Widok okolicy | widok w `o-stopa` | – | średnia | 28 | zrobiony | – | – | – | Stopa – nerwy podeszwy, grzbietu i palców |
 | 321 | `s-przejscia-konczyny-dolnej` | obwodowy | Widok okolicy | widok w `o-splot-ledzwiowo-krzyzowy` | – | średnia | 24 | do zrobienia | – | – | – | Kończyna dolna – ciasne miejsca, przez które idą nerwy |
-| 322 | `s-otwor-szyjny` | obwodowy | Widok okolicy | widok w `o-podstawa-czaszki` | – | średnia | 19 | do zrobienia | – | – | – | Otwór szyjny – IX z przodu, X i XI z tyłu |
+| 322 | `s-otwor-szyjny` | obwodowy | Widok okolicy | widok w `o-podstawa-czaszki` | – | średnia | 19 | zrobiony | – | – | – | Otwór szyjny – IX z przodu, X i XI z tyłu |
 | 323 | `s-miesnie-glowy-i-szyi` | obwodowy | Widok okolicy | widok w `o-twarz` | – | duża | 27 | do zrobienia | – | – | – | Mięśnie głowy i szyi w kolorach nerwów |
 | 324 | `s-dermatomy` | obwodowy | Widok okolicy | widok w `o-cala-postac` | – | duża | 10 | do zrobienia | – | – | – | Dermatomy – skóra podzielona na segmenty |
 | 325 | `s-pola-heada` | obwodowy | Widok okolicy | widok w `o-tulow` | – | mała | 6 | do zrobienia | – | – | – | Pola Heada – gdzie na skórze odzywa się narząd |

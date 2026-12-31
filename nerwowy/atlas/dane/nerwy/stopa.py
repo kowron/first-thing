@@ -37,4 +37,6 @@ O.pole('stopa-boczna', [((104, -36, 30), (112, -52, -30), 24), ((112, -52, -34),
 O.pole('podeszwa', [((66, -34, -60), (84, -80, -88), 36), ((84, -80, -92), (112, -170, -94), 44), ((104, -205, -90), (156, -190, -88), 34)], obok=['stopa-boczna', 'stopa-grzbiet', 'golen-przysrodkowa', 'lydka'], s_='130–133')
 # ——— miejsca ———
 O.miejsce('kanał kostki przyśrodkowej', pkt('kanal-kostki-przysrodkowej'), prom=8, poziom=2, od='nerw piszczelowy', widok=[-120, 5])
+# ——— widoki (ujęcia z listy w plikach scen) ———
+O.dodaj_widok('s-nerwy-stopy', 'od podeszwy', az=30, el=-62)
 if __name__ == '__main__': O.zapisz()

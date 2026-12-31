@@ -9,4 +9,8 @@ ZT = (21, -87.5, 1517)
 M('nerwy węchowe', ['Left olfactory nerve'], start=(4, -140, 1535), r=(.7, .3), poziom=3, wlokna='c', s_='166', seg='I')
 O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
 O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
+# ——— widoki (ujęcia z listy w plikach scen) ———
+O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
+O.dodaj_widok('s-otwor-szyjny', 'otwór szyjny', az=0, el=-72, cel=(22, -76, 1497), szer=66, wys=62, tlo={'mozg': 'brak', 'czaszka': 'pelny'},
+              podpisy=['otwór szyjny', 'nerw językowo-gardłowy', 'nerw błędny', 'nerw dodatkowy', 'nerw podjęzykowy'])
 if __name__ == '__main__': O.zapisz()
