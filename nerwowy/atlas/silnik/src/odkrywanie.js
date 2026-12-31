@@ -18,7 +18,7 @@ export const Odkrywanie = {
     for (const e of E) if (e) {
       const n = e.nr; let g = zmysly && e.S.tryb !== this.tryb ? 0 : prog[n] < -5 ? 1 : sm(prog[n], prog[n] + dr, lm);
       // okolica: jej własne struktury od razu, drobniejsze przy dalszym zbliżaniu; z reszty ciała zostają tylko główne pnie jako porcelanowe nici
-      if (zb) { const p0 = po[e.poziom] || 0; g = zb.has(e.S.klucz) ? (p0 <= 0 ? 1 : sm(Math.log(p0), Math.log(p0) + dr, lo)) : e.poziom === 1 && !zmysly && !ok.podstawa ? 1 : 0; if (g) { const tn = this.tloNerwu(e.S); if (tn === 'brak') g = 0; } }
+      if (zb) { const p0 = po[e.poziom] || 0; g = zb.has(e.S.klucz) ? (p0 <= 0 ? 1 : sm(Math.log(p0), Math.log(p0) + dr, lo)) : e.poziom === 1 && !zmysly && !ok.podstawa && ok.tryb !== 'zmysly' ? 1 : 0; if (g) { const tn = this.tloNerwu(e.S); if (tn === 'brak') g = 0; } }
       if (this.wyb) { const rs = this.W.poWyborze.reszta; g = this.rola[n] ? 1 : rs === 'brak' ? 0 : rs === 'glowne' ? (e.poziom === 1 ? g : 0) : g; }
       if (bokL && e.str === 'P' && !this.rola[n]) g = 0; if (this.tylkoPnie && e.poziom > this.tylkoPnie) g = 0; if (this.nerwyK && this.nerwyK.has(n)) g = Math.min(g, this.nerwyK.get(n)); this.wzC[n] = g; if (odRazu && this.wejF == null) { this.wz[n] = g; this.sN.ust(n, 0, g); }
     }
