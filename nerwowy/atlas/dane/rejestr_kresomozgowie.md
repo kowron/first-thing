@@ -1,6 +1,6 @@
 # Rejestr struktur: kresomózgowie
 
-377 struktur z pełnym wpisem – to samo co w `rejestr_kresomozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_kresomozgowie.json`. Na końcu odsyłacze (101): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+377 struktur z pełnym wpisem – to samo co w `rejestr_kresomozgowie.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_kresomozgowie.json`. Na końcu odsyłacze (110): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
@@ -486,7 +486,7 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - jądra boczne wzgórza – *nuclei laterales thalami* · t. IV, s. 274 · `jadra-boczne-wzgorza`
 - jądra poduszki – *nuclei pulvinaris* · t. IV, s. 280 · `jadra-poduszki`
 
-### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (21)
+### drogi nerwowe, naczynia, opony i płyn: `rejestr_drogi-opony.json` (30)
 
 - drogi korowo-rdzeniowe – *tractus corticospinales* · t. IV, s. 104 · `drogi-korowo-rdzeniowe`
 - droga czerwienno-rdzeniowa – *tractus rubrospinalis* · t. IV, s. 110 · `droga-czerwienno-rdzeniowa`
@@ -509,6 +509,15 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - żyła wzgórzowo-prążkowiowa – *vena thalamostriata* · t. IV, s. 439 · `zyla-wzgorzowo-prazkowiowa`
 - żyła wewnętrzna mózgu – *vena cerebri interna* · t. IV, s. 438 · `zyla-wewnetrzna-mozgu`
 - sierp mózgu – *falx cerebri* · t. IV, s. 455 · `sierp-mozgu`
+- tętnica czołowo-oczodołowa – *arteria frontoorbitalis* · t. IV, s. 430 · `tetnica-czolowo-oczodolowa`
+- tętnica przedśrodkowa – *arteria precentralis* · t. IV, s. 430 · `tetnica-przedsrodkowa`
+- tętnica środkowa bruzdy środkowej – *arteria centralis* · t. IV, s. 430 · `tetnica-srodkowa-bruzdy-srodkowej`
+- tętnica skroniowa tylna – *arteria temporalis posterior* · t. IV, s. 429 · `tetnica-skroniowa-tylna`
+- tętnica oczodołowa – *arteria orbitalis* · t. IV, s. 430 · `tetnica-oczodolowa`
+- gałęzie skroniowe tętnicy środkowej mózgu – *rami temporales* · t. IV, s. 430 · `galezie-skroniowe-tetnicy-srodkowej-mozgu`
+- tętnica zaśrodkowa – *arteria postcentralis* · t. IV, s. 431 · `tetnica-zasrodkowa`
+- tętnica ciemieniowa tylna – *arteria parietalis posterior* · t. IV, s. 431 · `tetnica-ciemieniowa-tylna`
+- tętnica zakrętu kątowego – *arteria gyri angularis* · t. IV, s. 431 · `tetnica-zakretu-katowego`
 
 ### móżdżek i komora czwarta: `rejestr_mozdzek.json` (3)
 

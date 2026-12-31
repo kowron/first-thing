@@ -1,6 +1,6 @@
 # Rejestr struktur: drogi nerwowe, naczynia, opony i płyn
 
-285 struktur z pełnym wpisem – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu odsyłacze (291): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
+285 struktur z pełnym wpisem – to samo co w `rejestr_drogi-opony.json`, w postaci drzewa. Podział na okolice 3D i schematy: `sceny_drogi-opony.json`. Na końcu odsyłacze (292): struktury z innych części atlasu, które pojawiają się w tych scenach. Plik tworzy `narzedzia/kontrola_rejestrow.py --popraw` – nie poprawiać ręcznie.
 
 Jak czytać wiersz: nazwa polska – *łacińska* · strona (tom IV Bochenka, jeśli nie podano innego) · p1–p4: poziom · gdzie (3D, S – schemat) · numer warstwy, włókna, segmenty rdzenia, liczba członów – jeśli są · stan bryły 3D („miejsce” – do zaznaczenia na istniejącej bryle; „nazwa zbiorcza” – podświetla swoje części, spis w polu `czesci`) · `identyfikator`. Kolejność jak w opisie. „3D” obejmuje też widoki okolic.
 
@@ -458,7 +458,7 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - jądra nerwu okoruchowego – *nuclei nervi oculomotorii* · t. IV, s. 255 · `jadra-nerwu-okoruchowego`
 - jądro dodatkowe nerwu okoruchowego – *nucleus accessorius nervi oculomotorii* · t. IV, s. 257 · `jadro-dodatkowe-nerwu-okoruchowego`
 
-### kresomózgowie: `rejestr_kresomozgowie.json` (77)
+### kresomózgowie: `rejestr_kresomozgowie.json` (78)
 
 - blaszka krańcowa – *lamina terminalis* · t. IV, s. 312 · `blaszka-krancowa`
 - ciało modzelowate – *corpus callosum* · t. IV, s. 312 · `cialo-modzelowate`
@@ -537,6 +537,7 @@ Pełny wpis jest w rejestrze podanym w nagłówku.
 - połączenia kory z jądrem czerwiennym – *tractus corticorubralis* · t. IV, s. 392 · `polaczenia-kory-z-jadrem-czerwiennym`
 - połączenia kory z gałką bladą – *tractus corticopallidalis* · t. IV, s. 393 · `polaczenia-kory-z-galka-blada`
 - wtórna kora węchowa · t. IV, s. 412 · `wtorna-kora-wechowa`
+- kłębek naczyniówkowy – *glomus choroideum* · t. IV, s. 335 · `klebek-naczyniowkowy`
 
 ### międzymózgowie: `rejestr_miedzymozgowie.json` (32)
 
