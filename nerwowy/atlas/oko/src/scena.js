@@ -11,7 +11,7 @@ export class Scena {
     this.el = el; this.mc = mc; this.bez = bez;
     const g = this.g = new WebGLRenderer({ antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'high-performance' }); g.outputColorSpace = LinearSRGBColorSpace; g.autoClear = false; g.setClearColor(0, 0); g.info.autoReset = false;
     this.dprMax = Math.min(devicePixelRatio || 1, 2); this.dprRuch = Math.min(this.dprMax, Math.max(1, this.dprMax * .62)); el.appendChild(g.domElement); g.domElement.className = 'an-oko-plotno'; g.domElement.addEventListener('webglcontextrestored', () => { this.utrata = true; this.odrysuj(); });
-    this.sc = new Scene(); this.kam = new PerspectiveCamera(20, 1, 40, 14000); this.k = { cx: 0, cy: 0, cz: 0, az: 31, el: 17, d: 240 }; this.prz = { x: 0, y: 0 };          // prz – przesunięcie kadru (ułamek ekranu), gdy z boku leży karta
+    this.sc = new Scene(); this.kam = new PerspectiveCamera(20, 1, 40, 14000); this.k = { cx: 0, cy: 0, cz: 0, az: 31, el: 17, ro: 0, d: 240 }; this.prz = { x: 0, y: 0 };          // prz – przesunięcie kadru (ułamek ekranu), gdy z boku leży karta
     this.brud = true; this.sluch = []; this.anim = new Set(); this.w = this.h = 1; this.ob = new ResizeObserver(() => this.rozmiar()); this.ob.observe(el); this.rozmiar(); this.petla = this.petla.bind(this); this.rq = requestAnimationFrame(this.petla);
   }
   rozmiar() { const r = this.el.getBoundingClientRect(); if (!r.width || !r.height) return; this.w = r.width; this.h = r.height; this.ustDpr(this.dpr || this.dprMax); }
@@ -21,8 +21,9 @@ export class Scena {
   plynnie(czas, f, po) { if (this.bez || !czas) { f(1); po && po(); this.odrysuj(); return null; } const t0 = performance.now(), a = t => { const k = Math.min(1, Math.max(0, (t - t0) / czas)); f(k * k * (3 - 2 * k)); if (k >= 1 && po) po(); return k < 1; }; this.anim.add(a); this.odrysuj(); return a; }
   ustawKamere() {
     if (this.granice) this.granice(this.k);
-    const { cx, cy, cz, az, el, d } = this.k, a = az * Math.PI / 180, e = el * Math.PI / 180, c = new Vector3(cx, cz, -cy), k = this.kam; k.aspect = this.w / this.h;
-    k.position.set(c.x + d * Math.sin(a) * Math.cos(e), c.y + d * Math.sin(e), c.z + d * Math.cos(a) * Math.cos(e)); k.lookAt(c); k.near = Math.max(1, d * .12); k.far = d + 2600; k.setViewOffset(this.w, this.h, -this.prz.x * this.w, this.prz.y * this.h, this.w, this.h); k.updateProjectionMatrix(); k.updateMatrixWorld(true);
+    const { cx, cy, cz, az, el, ro = 0, d } = this.k, a = az * Math.PI / 180, e = el * Math.PI / 180, c = new Vector3(cx, cz, -cy), k = this.kam; k.aspect = this.w / this.h;
+    k.position.set(c.x + d * Math.sin(a) * Math.cos(e), c.y + d * Math.sin(e), c.z + d * Math.cos(a) * Math.cos(e)); { const r = ro * Math.PI / 180, cr = Math.cos(r), sr = Math.sin(r), se = Math.sin(e); k.up.set(-Math.sin(a) * se * cr - Math.cos(a) * sr, Math.cos(e) * cr, -Math.cos(a) * se * cr + Math.sin(a) * sr); }   // „góra” liczona wprost: działa przez bieguny i przy przechyle
+    k.lookAt(c); k.near = Math.max(1, d * .12); k.far = d + 2600; k.setViewOffset(this.w, this.h, -this.prz.x * this.w, this.prz.y * this.h, this.w, this.h); k.updateProjectionMatrix(); k.updateMatrixWorld(true);
     this.mmPx = d * 2 * Math.tan(k.fov * Math.PI / 360) / this.h;
   }
   rysuj() { const g = this.g; this.ustawKamere(); g.info.reset(); g.setRenderTarget(null); g.clear(true, true, false); g.render(this.sc, this.kam); this.klatek = (this.klatek || 0) + 1; for (const f of this.sluch) f(this); }
