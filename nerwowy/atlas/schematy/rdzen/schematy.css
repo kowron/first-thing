@@ -51,7 +51,7 @@
 .an-schemat .sch-nici-cien.sch-cien-razem { opacity: .1; } .an-schemat .sch-nici-cien.sch-cien-razem path { opacity: 1; } .an-schemat .sch-nici-cien.sch-cien-razem path.sch-cicha { opacity: .06; }
 /* rozwijanie dużych drzewek: plakietka „+ 5 gałęzi” przy zwiniętej gałęzi, „+ 4 dalsze” przy pozycji zbiorczej, „zwiń” przy rozwiniętej */
 .an-schemat .sch-rozwin, .an-schemat .sch-plakietka { cursor: pointer; outline: none; }
-.an-schemat .sch-plakietka rect:not(.sch-traf) { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.2; } .an-schemat .sch-plakietka .sch-t { fill: #4A2E88; font: 600 13.4px/1 var(--tekst); }
+.an-schemat .sch-plakietka rect:not(.sch-traf) { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.2; } .an-schemat .sch-plakietka .sch-t { fill: #4A2E88; font: 600 13.8px/1 var(--tekst); }
 .an-schemat .sch-plakietka.sch-zwin rect:not(.sch-traf) { fill: #F1ECFA; stroke: #A896CE; }
 .an-schemat .sch-rozwin:focus-visible rect { outline: 3px solid var(--ametyst); }
 .an-schemat .sch-plus circle:not(.sch-traf) { fill: #FBF3DF; stroke: #B98A2C; stroke-width: 1.6; } .an-schemat .sch-plus path { stroke: #6A4BA3; stroke-width: 2.2; stroke-linecap: round; fill: none; }
