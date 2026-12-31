@@ -366,3 +366,5 @@
   - Kamera podchodzi do drobnych struktur (do ok. ⅓ krótszego boku, najwyżej 2,5 raza), nerw przechodzący dostaje kadr z części leżącej w okolicy, a po krzyżyku karty kadr wraca także w dużych okolicach.
   - Ekran oka, dział „oczodół”: to samo i podpisy tylko tego, co wybrane, z parą mięsień–nerw. Rozkładana gałka bez zmian.
   - Nowe pole `wybSzklo=1` przywraca dawne szkło; żadna okolica go teraz nie potrzebuje.
+- 31.12 – RDZEŃ I DROGI, resztki po kontroli (commit 48b624d i dalsze). `ODCINEK`: S1–S3 przy dolnej części trzonu Th12, S4–Co przy L1 (t. IV, s. 66–67); korzenie wychodzą tymi samymi otworami co przedtem. Arkusz: `wizja/rdzen-odcinki-przed-po.jpg`.
+  - `o-wnetrze-rdzenia`: po wyborze kadr nie odjeżdża (tablet i telefon, `wybor.mjs` bez uwag). Drogi: korowo-jądrowa i oliwkowa mieszczą się w kadrze; rdzeniowo-móżdżkowa w węźle „całość” nie ma uciętych końców, w węźle „mózgowie” część rdzeniowa nadal wychodzi dołem (to zbliżenie na mózgowie).
