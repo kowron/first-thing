@@ -1,8 +1,8 @@
 """Komora czwarta i jej strop (t. IV, s. 130–132, 140–144, 197, 225–230; ryc. 91, 92, 98, 133, 148). Komora: własna bryła ciała. Blaszki stropu to cienkie błony zdjęte z jej tylnej ściany, dno należy do okolicy dołu równoległobocznego."""
 from _mozdzek import *
 import trimesh
-O = Okolica('komora_czwarta', 'Komora czwarta', widok=dict(podstawa=True, tkanka=True, kr='Komora czwarta', nazwa='w przekroju', cel=(-2, -58, 1512), szer=78, wys=51, az=276, el=4, poziom=4, bok='L', prawa='brak',
-    tel=dict(cel=(-2, -58, 1512), szer=52, wys=74), pion=dict(cel=(-2, -58, 1512), szer=64, wys=66),
+O = Okolica('komora_czwarta', 'Komora czwarta', widok=dict(podstawa=True, tkanka=True, kr='Komora czwarta', nazwa='w przekroju', cel=(-2, -60, 1511), szer=112, wys=74, az=276, el=4, poziom=4, bok='L', prawa='brak',
+    tel=dict(cel=(-2, -58, 1512), szer=66, wys=92), pion=dict(cel=(-2, -58, 1511), szer=100, wys=100),
     glebokosc=[dict(id='przekroj', n='przekrój', start=True), dict(id='komora', n='sama komora w pniu', tlo={**bez(*PL_ID.values(), *PRZ_ID)})]), tlo={})
 KW = wczytaj_bryly('mozgowie_podstawa', pelne=True)['komora-czwarta']; m_ = trimesh.Trimesh(np.asarray(KW['v'], float), np.asarray(KW['t'], int), process=True); m_ = m_ if m_.volume > 0 else trimesh.Trimesh(m_.vertices, m_.faces[:, ::-1]); m_ = m_.subdivide(); v, t = np.asarray(m_.vertices), np.asarray(m_.faces); v = M.wygladz(v, t, 3, .3); n = M.normalne(v, t); x, y, z = (lambda p: (p[:, 0]-X0, p[:, 1], p[:, 2]))(v)
 WODA, GL = '#7FBACF', '#5593AF'
@@ -44,7 +44,7 @@ OD.append(dolacz_rure('kanał środkowy rdzenia przedłużonego', 'kc-kanal', [(
 for id, p, r in (('komora-arancjusza', (0, -58.4, 1495), 1.4), ('opona-miekka-mozgowia', (4, -60.6, 1502.6), 1.2), ('blaszka-naczyniowkowo-nablonkowa', (6, -60.6, 1503.6), 1.2), ('zachylek-pozazasuwkowy', (0, -56.4, 1493), 1.4)): O.miejsce(pl_(id), p, prom=r, poziom=4)
 # grudka i kłaczki jako zamknięte bryły: tu móżdżek jest zdjęty, więc widać je ze wszystkich stron
 lg_ = np.random.default_rng(4); q = W.zlacz(*[W.bulka((X0+lg_.normal(0, .22), -59+1.5*np.cos(a_), 1509+2.9*np.sin(a_)), (3.9-.7*abs(np.sin(a_))+lg_.normal(0, .25), 2.5, 1.05+lg_.uniform(-.12, .2)), (lg_.normal(0, .08), np.cos(a_), np.sin(a_)), nier=.12, rng=i, poziom=2) for i, a_ in enumerate(np.linspace(-1.7, 1.4, 8))]); O.dolacz('grudka', 'kc-grudka', q[0], q[1], n=q[2], mat='tkanka', strona='S', czesc=True); O.B['kc-grudka'].update(n=MZ, barwa=MZ)
-q = W.zlacz(*[W.bulka((X0+19.6+4.6*np.sin(f_)+lg_.normal(0, .15)+2.6*r_, -65.4-1.3*np.cos(f_)*0-.3*r_, 1500+2.5*np.sin(f_*1.4)*.6+(.8-r_)*1.4), (.95+lg_.uniform(-.1, .2), 2.1+lg_.uniform(-.4, .3), 1.7+lg_.uniform(-.4, .3)), (.5*np.sin(f_), 1, .3*np.cos(f_)), nier=.12, rng=int(20+9*f_+3*r_), poziom=2) for r_ in (0, .8) for f_ in np.linspace(-1.1, 1.2, 6)]); O.dolacz('kłaczek', 'kc-klaczek', q[0], q[1], n=q[2], mat='tkanka', strona='L+P', czesc=True); O.B['kc-klaczek'].update(n=MZ, barwa=MZ)
+q = W.zlacz(*[W.bulka((X0+22+4.2*np.sin(f_)+lg_.normal(0, .15)+2.6*r_, -65.4-1.3*np.cos(f_)*0-.3*r_, 1500+2.5*np.sin(f_*1.4)*.6+(.8-r_)*1.4), (.95+lg_.uniform(-.1, .2), 2.1+lg_.uniform(-.4, .3), 1.7+lg_.uniform(-.4, .3)), (.5*np.sin(f_), 1, .3*np.cos(f_)), nier=.12, rng=int(20+9*f_+3*r_), poziom=2) for r_ in (0, .8) for f_ in np.linspace(-1.1, 1.2, 6)]); O.dolacz('kłaczek', 'kc-klaczek', q[0], q[1], n=q[2], mat='tkanka', strona='L+P', czesc=True); O.B['kc-klaczek'].update(n=MZ, barwa=MZ)
 JAMA = odlew('komora czwarta', 'kc-jama', [lambda p: p[:, 0]-X0-.02], '#5A3E36'); O.B['kc-jama'].update(cichy=1)
 przekroj_robaka(O)
 # ——— widoki ———
