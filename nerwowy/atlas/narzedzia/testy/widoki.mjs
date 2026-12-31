@@ -33,17 +33,17 @@ let zNalezy = false;
 await krok('dotknięcie bryły', async () => {
   const uspokoj = async () => { await p.waitForTimeout(150); await p.evaluate(() => cisza(30000)); }, zamknij = async () => { if (await p.evaluate(() => stan().karta)) { await dotknij('.an-karta .an-zamknij')(); await uspokoj(); } };
   const tu = await p.evaluate(() => stan().widok), przelacz = async w => { await zamknij(); if (await dotknij(`.an-widoki button[data-w="${w}"]`, '')() === null) return false; await uspokoj(); return true; };
-  let dotkniete = 0;
+  let dotkniete = 0, zBryla = null;                                                  // widok, w którym było w co trafić (w widoku z samymi nerwami i kośćmi pełnych brył nie ma)
   for (const w of [tu, ...widoki.map(q => q[0]).filter(q => q !== tu)]) {
     if (w !== tu && !await przelacz(w)) continue;
     for (const bylo = []; bylo.length < 6 && !zNalezy;) {
       await zamknij(); const q = await p.evaluate(b => punktBryly(b), bylo); if (!q) break;
-      bylo.push(q[2]); dotkniete++; await tap(q[0], q[1]); await uspokoj(); zNalezy = await p.evaluate(() => !!nalezy());
+      bylo.push(q[2]); dotkniete++; zBryla = zBryla || w; await tap(q[0], q[1]); await uspokoj(); zNalezy = await p.evaluate(() => !!nalezy());
     }
     if (zNalezy) break;
   }
   if (!dotkniete) return null;
-  if (!zNalezy) { if (widoki.length > 1) await przelacz(tu); await zamknij(); const q = await p.evaluate(() => punktBryly()); if (q) await tap(q[0], q[1]); }
+  if (!zNalezy) { if (widoki.length > 1 && zBryla !== await p.evaluate(() => stan().widok)) await przelacz(zBryla); await zamknij(); const q = await p.evaluate(() => punktBryly()); if (q) await tap(q[0], q[1]); }
 }, (x, y) => (!y.wyb && 'nic nie wybrano') || (!y.karta && 'brak karty'));
 if (zNalezy) {
   await krok('„Należy do” z karty', async () => { await p.evaluate(() => nalezy()); await p.waitForTimeout(150); const q = await p.evaluate(() => nalezy()); if (!q) return null; await tap(...q); }, (x, y) => y.wyb === x.wyb && 'karta nie przeszła dalej');
