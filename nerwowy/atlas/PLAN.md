@@ -531,3 +531,17 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   `obwod-nos-przegroda.jpg`, `obwod-zatoka-skalista-dolna.jpg` – jeszcze przeze mnie nieobejrzane (oszczędzanie limitu).
 - Nadal słabe w nosie: gładkie płaszczyzny cięcia kości, ucięte zęby, część podpisów na kości.
 - Do kolejki po 19:10 wracają: mięśnie wyrazowe, brzeg skóry, dwa pola dermatomów, próby w pionie i na telefonie, uwagi z tury 4.
+
+### 31.12, 19:20 czasu warszawskiego – nowe okno; kolejka ruszona na 7 punktów wg nowych zasad wysiłku
+
+- Od 18:20 (za zgodą użytkownika, 2 punkty) pracują dwaj pomocnicy na średnim wysiłku: (1) wgranie gotowych poprawek rdzenia
+  (dwa commity z prywatnej kopii zatrzymanego autora) i dróg (dwie łatki) z przeliczeniem i bramkami; (2) pełny przebieg próby 324
+  schematów, karta serii (`dfe8051`), pasek miejsc w spacerze (`7b6d128`), szybki przegląd nocy i telefonu poziomo.
+- Od 19:15 doszli (nowi agenci, bo wznowienie dawnych przywróciłoby ich dawny, zbyt wysoki wysiłek):
+  - głowa – wygląd (wysoki wysiłek): nos i podniebienie, oczodół, „szczęka i język”, mięśnie wyrazowe twarzy, kadry po wyborze;
+  - tułów, kończyny, mapy skóry (średni): „31 par”, splot trzewny z otoczeniem, kadry po wyborze, „Skóra całego ciała”, mapy skóry
+    okolic, widoki mięśni (mniej grup, legenda), małe dermatomy;
+  - pomocnik (średni): warstwy ciałek i splotu żylnego w skórze, szpary na ślimaku, podpisy ucha w pionie.
+- Czekają na koniec wgrywania poprawek dróg i rdzenia: tabela odcinków rdzenia (S1–S3 wyżej), wstęga trójdzielna we wnętrzu pnia,
+  obejrzenie wgranych dróg. Potem: czwarta wysyłka, tura 5 arkuszy, dwóch recenzentów kodu, wersja końcowa.
+- Zasady wysiłku: bez dwóch najwyższych poziomów; wygląd 3D na wysokim, reszta na średnim, zadania mechaniczne dla tańszego modelu.
