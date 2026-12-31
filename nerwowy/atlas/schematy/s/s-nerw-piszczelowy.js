@@ -35,5 +35,9 @@ export default drzewko({
   grupy: { 'galaz-laczaca-strzalkowa': ['nerw-lydkowy'] },
   karty: {
     'nerw-piszczelowy': { opis: 'Grubsza gałąź końcowa nerwu kulszowego. Za kostką przyśrodkową przechodzi kanałem na podeszwę, gdzie dzieli się na dwa nerwy podeszwowe.', zrodlo: 't. V, s. 126–131' },
+    'galezie-miesniowe-nerwu-podeszwowego-przysrodkowego': { porusza: ['m. odwodziciel palucha', 'm. zginacz krótki palców', 'm. zginacz krótki palucha – głowa przyśrodkowa'], zrodlo: 't. V, s. 131, 134' },
+    'nerwy-podeszwowe-wspolne-palcow': { porusza: ['mm. glistowate I i II'], czuje: ['zwrócone do siebie brzegi palców I–IV'], zrodlo: 't. V, s. 131, 134' },
+    'galaz-powierzchowna-nerwu-podeszwowego-bocznego': { porusza: ['m. zginacz krótki palca małego', 'm. przeciwstawiacz palca małego', 'mm. glistowate III i IV', 'mm. międzykostne czwartej przestrzeni'], czuje: ['bok palca małego i czwarta przestrzeń międzypalcowa'], zrodlo: 't. V, s. 131, 134' },
+    'galaz-gleboka-nerwu-podeszwowego-bocznego': { porusza: ['mm. międzykostne przestrzeni I–III', 'm. przywodziciel palucha', 'm. zginacz krótki palucha – głowa boczna'], zrodlo: 't. V, s. 131–132, 134' },
   },
 });

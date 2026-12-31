@@ -1,4 +1,4 @@
-// Dwie cienkie nici: z oliwki w dół i z rdzenia do oliwki (t. IV, s. 110)
+// Dwie cienkie nici: z oliwki w dół i z rdzenia do oliwki (t. IV, s. 104, 112). Strony, po której biegnie droga oliwkowo-rdzeniowa, książka nie podaje; rdzeniowo-oliwkowa przeważnie skrzyżowana
 import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({

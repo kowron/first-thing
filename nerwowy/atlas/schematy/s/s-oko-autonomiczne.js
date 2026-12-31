@@ -24,6 +24,7 @@ export default polaczenia({
     zwoj-szyjny-gorny -> splot-szyjno-tetniczy-wewnetrzny : nerw-szyjno-tetniczy-wewnetrzny [wspol x2]
     splot-szyjno-tetniczy-wewnetrzny -> splot-jamisty [wspol x2]
     splot-jamisty -> zwoj-rzeskowy : korzen-wspolczulny-zwoju-rzeskowego [wspol 1]
+    zwoj-rzeskowy -> miesien-rozwieracz-zrenicy [wspol]
     splot-jamisty -> nerw-nosowo-rzeskowy [wspol]
     nerw-nosowo-rzeskowy -> miesien-rozwieracz-zrenicy : nerwy-rzeskowe-dlugie [wspol 1]
     splot-jamisty -> galezie-oczodolowe-splotu-jamistego [wspol]

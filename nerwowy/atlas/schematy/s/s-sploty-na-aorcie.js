@@ -28,7 +28,8 @@ export default polaczenia({
     splot-miedzykrezkowy -> splot-krezkowy-dolny [x2 wspol]
     splot-miedzykrezkowy -> splot-odbytniczy-gorny [x1 wspol]
     splot-podbrzuszny-gorny -> splot-biodrowy [x1 wspol]
-    splot-podbrzuszny-dolny -> splot-odbytniczy-srodkowy [x2 wspol przyw]
+    splot-podbrzuszny-dolny -> splot-odbytniczy-srodkowy [wspol]
+    splot-podbrzuszny-dolny -> splot-odbytniczy-srodkowy [przyw]
   `,
   grupy: {
     'zwoje-ledzwiowe': ['nerwy-trzewne-ledzwiowe'], 'zwoje-krzyzowe': ['nerwy-trzewne-krzyzowe'],
@@ -38,6 +39,7 @@ export default polaczenia({
     'splot-odbytniczy-dolny': ['splot-odbytniczy-srodkowy'],
   },
   karty: {
+    'nerwy-trzewne-ledzwiowe': { opis: 'Na rysunku tylko do splotu międzykrezkowego; część z nich dochodzi też do splotu trzewnego, nerkowego i podbrzusznego górnego.', zrodlo: 't. V, s. 286, 290' },
     'splot-trzewny': { opis: 'Największy splot autonomiczny; otacza pień trzewny. Niżej jego przedłużeniem jest splot międzykrezkowy.', zrodlo: 't. V, s. 286' },
     'splot-krezkowy-gorny': { opis: 'Rozchodzi się wzdłuż t. krezkowej górnej: trzustka, dwunastnica, jelito cienkie i grube, aż po 2/3 poprzecznicy.', zrodlo: 't. V, s. 289' },
     'splot-nerkowy': { opis: 'Towarzyszy t. nerkowej. Ze splotu nerkowego odchodzą gałązki do moczowodu; splot jądrowy lub jajnikowy ma tu jeden z korzeni.', zrodlo: 't. V, s. 288' },

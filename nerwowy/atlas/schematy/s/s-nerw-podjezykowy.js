@@ -21,5 +21,7 @@ export default drzewko({
     'nerw-podjezykowy': { opis: 'Zaopatruje wszystkie mięśnie języka. Przy porażeniu jednostronnym wysunięty język zbacza w stronę porażoną.', zrodlo: 't. V, s. 239–242' },
     'galaz-gorna-petli-szyjnej': { opis: 'Prowadzi włókna 1. i 2. nerwu szyjnego, które tylko biegną razem z nerwem podjęzykowym. Łączy się z gałęzią dolną w pętlę szyjną.', zrodlo: 't. V, s. 241' },
     'galaz-do-miesnia-tarczowo-gnykowego-i-brodkowo-gnykowego': { opis: 'Włókna pochodzą z nerwów szyjnych, nerw podjęzykowy jest dla nich tylko drogą.', zrodlo: 't. V, s. 241' },
+    'galezie-laczace-nerwu-podjezykowego-ze-zwojem-szyjnym-gornym': { opis: 'Dopływ, nie odpływ: ze zwoju wchodzą do nerwu włókna naczynioruchowe dla naczyń języka.', zrodlo: 't. V, s. 241' },
+    'galaz-laczaca-nerwu-podjezykowego-z-nerwem-jezykowym': { opis: 'Dopływ, nie odpływ: nerw językowy oddaje nerwowi podjęzykowemu włókna czuciowe.', zrodlo: 't. V, s. 202, 241' },
   },
 });

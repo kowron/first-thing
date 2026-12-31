@@ -9,8 +9,8 @@ export default drzewko({
       galaz-namiotu > namiot móżdżku [^ c1]
       szczelina-oczodolowa-gorna [miejsce 1]
       nerw-lzowy [^]
-        galaz-gorna-nerwu-lzowego > skóra i spojówka bocznego kąta oka [skora c1]
-        galaz-dolna-nerwu-lzowego > gruczoł łzowy [gruczol c1]
+        galaz-gorna-nerwu-lzowego > gruczoł łzowy (czucie), boczny kąt oka [skora c1]
+        galaz-dolna-nerwu-lzowego > gruczoł łzowy (wydzielanie) [~ gruczol p1]
       nerw-czolowy
         nerw-nadbloczkowy > przyśrodkowa skóra czoła [skora c1]
         nerw-nadoczodolowy > skóra czoła do szczytu głowy [skora c2]
@@ -19,7 +19,7 @@ export default drzewko({
           zwoj-rzeskowy [1]
           nerwy-rzeskowe-krotkie > gałka oczna [c1]
         nerwy-rzeskowe-dlugie > rogówka i tęczówka [c2]
-        nerw-sitowy-tylny > komórki sitowe [c1]
+        nerw-sitowy-tylny > komórki sitowe, zatoka klinowa [c1]
         nerw-sitowy-przedni
           otwory-sitowe [miejsce]
           galezie-nosowe-wewnetrzne-nerwu-sitowego-przedniego > błona śluzowa jamy nosowej [c2]

@@ -20,6 +20,8 @@ export default drzewko({
       nerw-grzbietowy-lechtaczki > łechtaczka [skora c2]
   `,
   karty: {
-    'nerw-sromowy': { opis: 'Wychodzi z miednicy otworem podgruszkowym i wraca otworem kulszowym mniejszym; w kanale sromowym dzieli się na nerwy krocza.', zrodlo: 't. V, s. 142–145' },
+    'nerw-sromowy': { opis: 'Wychodzi z miednicy otworem podgruszkowym i wraca otworem kulszowym mniejszym; w kanale sromowym dzieli się na nerwy kroczowe i nerw grzbietowy prącia (łechtaczki).', zrodlo: 't. V, s. 142–145' },
+    'nerw-grzbietowy-pracia': { porusza: ['m. poprzeczny głęboki krocza', 'm. zwieracz zewnętrzny cewki moczowej'], czuje: ['skóra prącia i żołędzi'], zrodlo: 't. V, s. 145' },
+    'nerw-grzbietowy-lechtaczki': { porusza: ['m. poprzeczny głęboki krocza', 'm. zwieracz zewnętrzny cewki moczowej'], czuje: ['skóra łechtaczki'], zrodlo: 't. V, s. 145' },
   },
 });

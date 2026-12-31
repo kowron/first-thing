@@ -11,8 +11,8 @@ const NERWY = {
   ms: ['nerw-miesniowo-skorny', 'C5 C6 C7', ['m. kruczo-ramienny', 'm. dwugłowy ramienia', 'm. ramienny'], ['boczna strona przedramienia']],
   pach: ['nerw-pachowy', 'C5 C6', ['m. naramienny', 'm. obły mniejszy'], ['nad m. naramiennym']],
   prom: ['nerw-promieniowy', 'C5 C6 C7 C8 Th1', ['mięśnie tylne ramienia i przedramienia', 'm. ramienno-promieniowy', 'mm. prostowniki promieniowe nadgarstka', 'm. odwracacz', 'm. odwodziciel długi kciuka'], ['tył ramienia i przedramienia', 'boczna część grzbietu ręki']],
-  po: ['nerw-posrodkowy', 'C5 C6 C7 C8 Th1', ['mięśnie przednie przedramienia (bez łokciowych)', 'mięśnie kłębu kciuka (bez przywodziciela)', 'mm. glistowate I i II'], ['boczna część dłoni']],
-  lok: ['nerw-lokciowy', 'C8 Th1', ['m. zginacz łokciowy nadgarstka', 'przyśrodkowa część zginacza głębokiego palców', 'mięśnie kłębu palca V', 'mm. międzykostne', 'm. przywodziciel kciuka', 'mm. glistowate III i IV'], ['przyśrodkowa część ręki'], 'Na ryc. 19 dochodzi do niego także włókno C₇ z pęczka bocznego.'],
+  po: ['nerw-posrodkowy', 'C5 C6 C7 C8 Th1', ['mięśnie przednie przedramienia (bez łokciowych)', 'mięśnie kłębu kciuka (bez przywodziciela i głowy głębokiej zginacza krótkiego)', 'mm. glistowate I i II'], ['boczna część dłoni']],
+  lok: ['nerw-lokciowy', 'C8 Th1', ['m. zginacz łokciowy nadgarstka', 'przyśrodkowa część zginacza głębokiego palców', 'mięśnie kłębu palca V', 'mm. międzykostne', 'm. przywodziciel kciuka', 'm. zginacz krótki kciuka – głowa głęboka', 'm. dłoniowy krótki', 'mm. glistowate III i IV'], ['przyśrodkowa część ręki'], 'Na ryc. 19 dochodzi do niego także włókno C₇ z pęczka bocznego.'],
   skp: ['nerw-skorny-przysrodkowy-przedramienia', 'C8 Th1', [], ['przyśrodkowa strona przedramienia']], skr: ['nerw-skorny-przysrodkowy-ramienia', 'C8 Th1', [], ['przyśrodkowa strona ramienia']],
 };
 // ile nici z korzenia do nerwu (grubość na rysunku); bez wpisu 1

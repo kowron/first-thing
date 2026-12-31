@@ -33,8 +33,8 @@ export default drzewko({
   grupy: { 'miesnie-galki-ocznej': ['miesien-prosty-gorny', 'miesien-prosty-dolny', 'miesien-prosty-przysrodkowy', 'miesien-skosny-dolny', 'miesien-skosny-gorny', 'miesien-prosty-boczny'],
     'miesien-zwieracz-zrenicy': ['nerwy-rzeskowe-krotkie'], 'miesien-rzeskowy': ['nerwy-rzeskowe-krotkie'], 'wedzidelko-zaslony-rdzeniowej-gornej': ['skrzyzowanie-nerwow-bloczkowych'], 'wzgorek-nerwu-twarzowego': ['nerw-odwodzacy'] },
   karty: {
-    'nerw-okoruchowy': { opis: 'Z mózgu wyłania się między odnogami; dalej idzie boczną ścianą zatoki jamistej. Porażenie: powieka opada, gałka kieruje się bocznie i ku dołowi, źrenica się rozszerza.', zrodlo: 't. V, s. 176–177' },
-    'nerw-bloczkowy': { opis: 'Jedyny nerw czaszkowy wychodzący po stronie grzbietowej; biegnie ścianą zatoki jamistej i szczeliną oczodołową górną. Porażenie: widzenie podwójne, najsilniejsze przy patrzeniu w dół.', zrodlo: 't. V, s. 178–179' },
-    'nerw-odwodzacy': { opis: 'Wychodzi na dolnym brzegu mostu, biegnie przez zatokę jamistą i szczelinę oczodołową górną. Porażenie: zez zbieżny.', zrodlo: 't. V, s. 179–180' },
+    'nerw-okoruchowy': { opis: 'Z mózgu wyłania się między odnogami; dalej idzie boczną ścianą zatoki jamistej i wchodzi w pierścień ścięgnisty wspólny. Porażenie: powieka opada, gałka kieruje się bocznie i ku dołowi, źrenica się rozszerza.', zrodlo: 't. V, s. 176–177' },
+    'nerw-bloczkowy': { opis: 'Jedyny nerw czaszkowy wychodzący po stronie grzbietowej; biegnie ścianą zatoki jamistej i szczeliną oczodołową górną, z boku i powyżej pierścienia ścięgnistego. Porażenie: widzenie podwójne, najsilniejsze przy patrzeniu w dół.', zrodlo: 't. V, s. 178–179' },
+    'nerw-odwodzacy': { opis: 'Wychodzi na dolnym brzegu mostu, biegnie wewnątrz zatoki jamistej, obok tętnicy szyjnej, i przez szczelinę oczodołową górną oraz pierścień ścięgnisty. Porażenie: zez zbieżny.', zrodlo: 't. V, s. 179–180' },
   },
 });

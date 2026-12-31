@@ -39,4 +39,8 @@ export default polaczenia({
     'zwoj-szyjny-srodkowy': ['nerw-sercowy-szyjny-srodkowy'], 'zwoj-szyjno-piersiowy': ['nerw-sercowy-szyjny-dolny'], 'zwoje-piersiowe': ['nerwy-sercowe-piersiowe'],
     'nerwy-sercowe-szyjne': ['nerw-sercowy-szyjny-gorny', 'nerw-sercowy-szyjny-srodkowy', 'nerw-sercowy-szyjny-dolny'],
   },
+  karty: {
+    'czesc-powierzchowna-splotu-sercowego': { opis: 'Mniejsza, pod łukiem aorty. Dochodzą do niej zwykle dwa nerwy z lewej strony: nerw sercowy szyjny górny i dolna gałąź sercowa nerwu błędnego.', zrodlo: 't. V, s. 281' },
+    'czesc-gleboka-splotu-sercowego': { opis: 'Większa, za aortą. Wchodzi do niej większość nerwów sercowych.', zrodlo: 't. V, s. 281' },
+  },
 });

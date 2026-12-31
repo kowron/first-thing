@@ -8,7 +8,7 @@ export default drzewko({
     nerw-lokciowy
       galaz-nerwu-lokciowego-do-stawu-lokciowego > staw łokciowy [^ staw c1]
       bruzda-nerwu-lokciowego [miejsce 1]
-      galezie-miesniowe-nerwu-lokciowego-na-przedramieniu > zginacze przedramienia [miesien r2]
+      galezie-miesniowe-nerwu-lokciowego-na-przedramieniu > zginacz łokciowy i część głębokiego [miesien r2]
       galaz-naczyniowa-do-tetnicy-lokciowej > tętnica łokciowa [^]
       galaz-grzbietowa-reki [v]
         nerwy-grzbietowe-palcow > grzbiet 2½ palca [skora c3]

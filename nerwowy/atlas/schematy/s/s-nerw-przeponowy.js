@@ -16,6 +16,6 @@ export default drzewko({
   bez: { 'splot-trzewny': 'na schemacie splotów na aorcie' },
   grupy: { 'nerwy-szyjne': ['splot-szyjny'], 'splot-przeponowy': ['galaz-tylna-przeponowo-brzuszna'] },
   karty: {
-    'nerw-przeponowy': { opis: 'Jedyny nerw ruchowy przepony. Prawy dochodzi do niej obok otworu żyły głównej dolnej; lewy, dłuższy, w pobliżu koniuszka serca.', zrodlo: 't. V, s. 32–34' },
+    'nerw-przeponowy': { opis: 'Jedyny nerw ruchowy przepony; czucie prowadzi z opłucnej, osierdzia i otrzewnej pod przeponą. Prawy dochodzi do niej obok otworu żyły głównej dolnej; lewy, dłuższy, w pobliżu koniuszka serca.', zrodlo: 't. V, s. 32–36' },
   },
 });

@@ -14,8 +14,8 @@ export default drzewko({
       szyjka-strzalki [miejsce 1]
       nerw-strzalkowy-powierzchowny [v]
         galezie-miesniowe-nerwu-strzalkowego-powierzchownego > mm. strzałkowe długi i krótki [miesien r2]
-        nerw-skorny-grzbietowy-przysrodkowy > grzbiet i palce stopy [skora c2]
-        nerw-skorny-grzbietowy-posredni > grzbiet stopy [skora c2]
+        nerw-skorny-grzbietowy-przysrodkowy > grzbiet stopy, paluch, II i III [skora c2]
+        nerw-skorny-grzbietowy-posredni > grzbiet stopy, palce III–V [skora c2]
       nerw-strzalkowy-gleboki
         galezie-miesniowe-nerwu-strzalkowego-glebokiego-na-podudziu > prostowniki goleni [miesien r2]
         galezie-stawowe-nerwu-strzalkowego-glebokiego > stawy [staw c1]

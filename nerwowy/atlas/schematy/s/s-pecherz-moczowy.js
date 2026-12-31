@@ -16,8 +16,10 @@ export default polaczenia({
     osrodek-wspolczulny-pecherza-moczowego -> splot-podbrzuszny-gorny : nerwy-trzewne-ledzwiowe [wspol x2 1]
     splot-podbrzuszny-gorny -> splot-podbrzuszny-dolny : nerwy-podbrzuszne [wspol x2 1]
     osrodek-przywspolczulny-pecherza-moczowego -> splot-podbrzuszny-dolny : nerwy-trzewne-miedniczne [przyw x2 1]
-    splot-podbrzuszny-dolny -> splot-pecherzowy [wspol x2]
-    splot-pecherzowy -> ~pecherz [przyw x2]
+    splot-podbrzuszny-dolny -> splot-pecherzowy [wspol]
+    splot-podbrzuszny-dolny -> splot-pecherzowy [przyw]
+    splot-pecherzowy -> ~pecherz [wspol]
+    splot-pecherzowy -> ~pecherz [przyw]
     ~pecherz -> osrodek-przywspolczulny-pecherza-moczowego : wlokna-dosrodkowe-trzewne [czucie 1]
     ~rog -> ~zwieracz : nerw-sromowy [ruch x2 1]
   `,

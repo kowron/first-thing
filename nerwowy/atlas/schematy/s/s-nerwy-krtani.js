@@ -23,7 +23,7 @@ export default drzewko({
   karty: {
     'nerw-krtaniowy-gorny': { opis: 'Początek: dół zwoju dolnego n. X. Rozdwaja się na gałąź ruchową (zewnętrzną) i czuciową (wewnętrzną).', zrodlo: 't. V, s. 230' },
     'nerw-krtaniowy-wsteczny': { opis: 'Zawraca w klatce piersiowej: po lewej pod łukiem aorty (bocznie od więzadła tętniczego), po prawej pod tętnicą podobojczykową, i wraca do krtani w bruździe między tchawicą a przełykiem.', zrodlo: 't. V, s. 233–234' },
-    'nerw-krtaniowy-dolny': { opis: 'Końcowy odcinek nerwu wstecznego po przebiciu zwieracza gardła dolnego.', zrodlo: 't. V, s. 236' },
+    'nerw-krtaniowy-dolny': { opis: 'Końcowy odcinek nerwu wstecznego po przebiciu zwieracza gardła dolnego. Porusza wszystkie mięśnie krtani oprócz pierścienno-tarczowego i czuje błonę śluzową poniżej szpary głośni.', zrodlo: 't. V, s. 234–235' },
     'galaz-wewnetrzna-nerwu-krtaniowego-gornego': { opis: 'Czucie błony śluzowej krtani do szpary głośni, okolica nagłośni; łączy się z gałęzią tylną nerwu krtaniowego dolnego.', zrodlo: 't. V, s. 233' },
   },
 });

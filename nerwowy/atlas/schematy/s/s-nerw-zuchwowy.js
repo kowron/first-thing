@@ -19,7 +19,7 @@ export default drzewko({
           nerw-miesnia-napinacza-blony-bebenkowej > napinacz błony bębenkowej [miesien r1]
         nerw-policzkowy > skóra i śluzówka policzka [skora c2]
       nerw-jezykowy
-        struna-bebenkowa = struna bębenkowa (z VII) [nerw s1]
+        struna-bebenkowa = struna bębenkowa (z VII) [nerw s1 p1]
         zwoj-podzuchwowy [zwoj]
         galezie-jezykowe-nerwu-jezykowego > przednie 2/3 języka [skora c2]
         galezie-ciesni-gardzieli > cieśń gardzieli [c1]

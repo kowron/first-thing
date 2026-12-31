@@ -1,5 +1,5 @@
 // Szczyt prawego oczodołu od przodu (przyśrodek po prawej): kanał wzrokowy, szczelina oczodołowa górna i pierścień ścięgnisty. Własny rysunek;
-// co przechodzi przez pierścień, a co obok niego, porównane z opisem w podręczniku (t. V, s. 175, 186–187); ryciny nie przerysowywano.
+// co przechodzi przez pierścień, a co obok niego, porównane z opisem w podręczniku (t. V, s. 175, 186–187) i z ryc. 89: żyła oczna górna leży najbardziej z boku, dalej nerw łzowy, czołowy i bloczkowy; ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const nerw = (cel, x, y, r, w) => [cel, 'nerwp', elipsa(x, y, r, r), { w: w || [x, y], miekko: .3 }];
@@ -21,9 +21,9 @@ export default podklad({
     nerw('nerw-wzrokowy', 36, -22, 11), ['tetnica-oczna', 'krew', elipsa(31, -8, 4.6, 4.2), { w: [31, -8], brzeg: ['#7A2A2A', 1, .8] }],
     // w pierścieniu (przez szczelinę)
     nerw('galaz-gorna-nerwu-okoruchowego', -6, -9, 5.4), nerw('nerw-nosowo-rzeskowy', 7, 3, 4), nerw('nerw-odwodzacy', -13, 8, 4.4), nerw('galaz-dolna-nerwu-okoruchowego', 5, 19, 6),
-    // nad pierścieniem (przez szczelinę)
-    nerw('nerw-lzowy', -59, -42, 3.4), nerw('nerw-czolowy', -46, -33, 5), nerw('nerw-bloczkowy', -31, -27, 3.2),
-    ['zyla-oczna-gorna', 'krewz', elipsa(-34, -16, 5.4, 4.4, 30), { w: [-34, -16], brzeg: ['#4A3A5A', 1, .8] }], ['zyla-oczna-dolna', 'krewz', elipsa(4, 59, 4.6, 4), { w: [4, 59], brzeg: ['#4A3A5A', 1, .8] }],
+    // poza pierścieniem, od boku ku środkowi (przez szczelinę)
+    nerw('nerw-lzowy', -50.5, -37, 3.4), nerw('nerw-czolowy', -39.5, -29.5, 4.8), nerw('nerw-bloczkowy', -28.5, -24, 3.2),
+    ['zyla-oczna-gorna', 'krewz', elipsa(-61.5, -43.5, 4.8, 4, 30), { w: [-61.5, -43.5], brzeg: ['#4A3A5A', 1, .8] }], ['zyla-oczna-dolna', 'krewz', elipsa(4, 59, 4.6, 4), { w: [4, 59], brzeg: ['#4A3A5A', 1, .8] }],
   ],
   drogi: {},
 });

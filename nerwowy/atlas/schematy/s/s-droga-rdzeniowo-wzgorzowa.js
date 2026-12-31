@@ -16,7 +16,7 @@ export default droga({
     { p: most, w: 'wstega-rdzeniowa', s: 'L', str: '96', o: 'W nakrywce mostu wstęga rdzeniowa trzyma się strony bocznej.' },
     { p: oliwki, w: 'wstega-rdzeniowa', s: 'L', str: '158', o: 'W rdzeniu przedłużonym leży za jądrem oliwki, blisko powierzchni.' },
     { p: szyjny, w: 'droga-rdzeniowo-wzgorzowa-boczna', s: 'L', str: '94–95', o: ['Z boku biegną **ból i temperatura**, z przodu **dotyk i ucisk**.'], nazwy: ['droga-rdzeniowo-wzgorzowa-przednia', 'rog-przedni-rdzenia-kregowego'] },
-    { p: ledzwiowy, w: 'rog-tylny-rdzenia-kregowego', s: 'P', n: 'jadro-wlasne-rogu-tylnego', str: '92–95', o: 'Neuron **drugi** zaczyna się w rogu tylnym i zaraz przechodzi na drugą stronę, tuż obok **kanału środkowego**.', dodaj: [{ n: 'istota pośrednia środkowa', cel: 'istota-posrednia-srodkowa', x: 14, y: 3, wazne: 1 }] },
+    { p: ledzwiowy, w: 'rog-tylny-rdzenia-kregowego', s: 'P', n: 'jadro-wlasne-rogu-tylnego', str: '92–95', o: 'Neuron **drugi** zaczyna się w rogu tylnym i zaraz przechodzi na drugą stronę: droga boczna tuż obok **kanału środkowego**, przednia przez **spoidło białe**.', dodaj: [{ n: 'istota pośrednia środkowa', cel: 'istota-posrednia-srodkowa', x: 14, y: 3, wazne: 1 }] },
   ],
   poczatki: [{ pietro: 5, od: 'skóra' }],
 });

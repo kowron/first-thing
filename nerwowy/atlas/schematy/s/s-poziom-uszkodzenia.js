@@ -37,9 +37,9 @@ export default polaczenia({
     'czesc-szyjna-rdzenia-kregowego': { opis: 'Osiem neuromerów. Przerwanie rdzenia powyżej czwartego prowadzi do śmierci: ośrodki oddechowe pnia tracą połączenie z jądrami mięśni oddechowych.', zrodlo: 't. IV, s. 66, 115' },
     'czesc-piersiowa-rdzenia-kregowego': { opis: 'Dwanaście neuromerów. Uszkodzenie tu dotyczy głównie kończyn dolnych (paraplegia).', zrodlo: 't. IV, s. 66, 115' },
     'czesc-ledzwiowa-rdzenia-kregowego': { opis: 'Pięć neuromerów. Uszkodzenie części lędźwiowo-krzyżowej daje różne obrazy, zależnie od miejsca.', zrodlo: 't. IV, s. 66, 115' },
-    'czesc-krzyzowa-rdzenia-kregowego': { opis: 'Pięć neuromerów (razem z guzicznym). Tu leżą ośrodki przywspółczulne rdzenia.', zrodlo: 't. IV, s. 66, 115' },
+    'czesc-krzyzowa-rdzenia-kregowego': { opis: 'Pięć neuromerów; razem z guzicznym tworzą część krzyżowo-guziczną. Tu leżą ośrodki przywspółczulne rdzenia.', zrodlo: 't. IV, s. 66, 115' },
     'neuromery': { opis: 'Neuromer to odcinek rdzenia łączący się z korzeniami jednej pary nerwów. Razem 31 (C 8, Th 12, L 5, S 5, Co 1). Zaburzenia po uszkodzeniu dotyczą tego, co leży na jego wysokości i poniżej.', zrodlo: 't. IV, s. 66, 114' },
     'zgrubienie-szyjne': { opis: 'Od dolnych szyjnych po Th1 – stąd nerwy idą do kończyn górnych.', zrodlo: 't. IV, s. 59' },
-    'zgrubienie-ledzwiowe': { opis: 'Stąd nerwy idą do nóg.', zrodlo: 't. IV, s. 59' },
+    'zgrubienie-ledzwiowe': { opis: 'Wszystkie neuromery lędźwiowe i trzy górne krzyżowe – stąd nerwy idą do kończyn dolnych.', zrodlo: 't. IV, s. 66' },
   },
 });

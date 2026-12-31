@@ -10,7 +10,7 @@ export default drzewko({
     zwoj-uszny
       galaz-laczaca-zwoju-usznego-z-nerwem-uszno-skroniowym = przez n. uszno-skroniowy > ślinianka przyuszna [gruczol p2 w1]
       galezie-ruchowe-zwoju-usznego > m. skrzydłowy przyśrodkowy i napinacze [miesien r2]
-      galaz-laczaca-zwoju-usznego-z-nerwem-policzkowym = do n. policzkowego > czucie [c1]
+      galaz-laczaca-zwoju-usznego-z-nerwem-policzkowym = do n. policzkowego > gruczoły policzka [gruczol p1]
   `,
   grupy: { 'nerw-skalisty-mniejszy': ['korzen-przywspolczulny-zwoju-usznego'], 'jadro-slinowe-dolne': ['korzen-przywspolczulny-zwoju-usznego'], 'nerw-bebenkowy': ['korzen-przywspolczulny-zwoju-usznego'],
     'nerw-zuchwowy': ['korzen-czuciowy-zwoju-usznego'], 'splot-tetnicy-oponowej-srodkowej': ['korzen-wspolczulny-zwoju-usznego'], 'nerw-skalisty-gleboki': ['korzen-wspolczulny-zwoju-usznego'],
@@ -20,6 +20,7 @@ export default drzewko({
   karty: {
     'zwoj-uszny': { opis: 'Zwój przywspółczulny tuż pod otworem owalnym, przy przyśrodkowej stronie nerwu żuchwowego. Tylko włókna przywspółczulne przełączają się w zwoju.', zrodlo: 't. V, s. 205–206' },
     'korzen-przywspolczulny-zwoju-usznego': { opis: 'Nerw skalisty mniejszy: włókna przedzwojowe z nerwu językowo-gardłowego, przez nerw bębenkowy.', zrodlo: 't. V, s. 205' },
+    'galaz-laczaca-zwoju-usznego-z-nerwem-policzkowym': { opis: 'Zapewne pobudza drobne gruczoły policzka – to nie jest gałąź czuciowa.', zrodlo: 't. V, s. 207' },
     'galezie-ruchowe-zwoju-usznego': { opis: 'Do mięśnia skrzydłowego przyśrodkowego i napinaczy; włókna ruchowe przechodzą przez zwój bez przełączenia. Porażenie napinacza podniebienia nie następuje po przerwaniu samego nerwu żuchwowego.', zrodlo: 't. V, s. 206–207' },
   },
 });
