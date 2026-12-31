@@ -154,6 +154,8 @@ export class Powloka {
     const A = this.A, o = A.sk ? A.okol : null, w = o ? A.wid : null, p = this.hist.find(x => !x.wyb); if (!o) return A.wybierz(null, { skad: 'karta' });
     A.trzymaj = true; A.wybierz(null, { skad: 'karta' }); A.trzymaj = false; if (!A.malaOkolica() && !A.pozaKadrem()) return; if (p && p.okol === o && p.wid === w) this.kamera(p.cam); else if (w) A.ustWidok(w); else A.lec(o, { czas: 900 });
   }
+  /** jeden krok wstecz; false = nie ma już dokąd. zostan = true: na całej postaci nie zamykaj atlasu, tylko odpowiedz false (systemowe „wstecz” obsługuje strona) */
+  cofnij(zostan) {
     const A = this.A; if (this.plynnosc && this.plynnosc.cofnij()) return true; if (this.zamknijListe() || this.spacer.cofnij()) return true; if (this.szukaj.otwarte) { this.szukaj.zamknij(); return true; } if (this.schematy.otwarty) return this.schematy.cofnij(); if (this.schematy.zamknijSpis()) { this.rys(); return true; } if (this.oko.cofnij() || this.oko.powrot()) return true;
     if (A.sk && this.skad.length && !this.hist.length) { this.wroc(); return true; }
     if (A.wyb) { const p = this.hist.pop(); if (p && p.wyb) { A.ustOkolice(p.okol); A.wybierz(p.wyb[0], { str: p.wyb[1], lot: false, skad: 'cofnij' }); this.kamera(p.cam); } else { A.wybierz(null, { skad: 'cofnij' }); this.poWyborze(); if (p) { A.ustOkolice(p.okol); if (p.okol && A.sk) A.lec(p.okol, { czas: 900, widok: p.wid }); else this.kamera(p.cam); } } return true; }
