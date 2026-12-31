@@ -15,7 +15,7 @@ ZT = (21, -87.5, 1517)
 # wiązki nici węchowych: z opuszki przez dwa rzędy otworów blaszki sitowej – boczny do małżowiny nosowej górnej, przyśrodkowy do przegrody (s. 166)
 q = O.nerw('nerwy węchowe', None, poziom=3, wlokna='c', s_='166', seg='I')
 for x, y in [(4., -151.5+2.6*i) for i in range(5)]+[(2.1, -150.2+2.6*i) for i in range(4)]:
-    w = (y+146.5)*.75; O._krzywa(q, [(x-.2, y+.2, 1532.6), (x, y, 1528), (x, y, 1522), (3.4, y+w*.45, 1518), (3.1, y+w+1.5, 1514.6)] if x > 3 else [(x+.4, y+.2, 1532.6), (x, y, 1528), (x, y, 1522), (1.4, y+w*.5, 1516.6), (1.3, y+w+1, 1512.4)], (.38, .2), [], [], [(.25, .55)], False, None, None)
+    w = (y+146.5)*.75; O._krzywa(q, [(x-.2, y+.2, 1532.6), (x, y, 1528), (x, y, 1522), (3.4, y+w*.45, 1518), (3.1, y+w+1.5, 1514.6)] if x > 3 else [(x+.4, y+.2, 1532.6), (x, y, 1528), (x, y, 1522), (1.4, y+w*.5, 1516.6), (1.3, y+w+1, 1512.4)], (.38, .2), [], [], [(.25, 1)], False, None, None)
 O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
 O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
 # ——— widoki (ujęcia z listy w plikach scen) ———
