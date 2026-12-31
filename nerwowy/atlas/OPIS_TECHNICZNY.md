@@ -181,6 +181,14 @@ Przyciski, karta i spis: `silnik/powloka/powloka.css`, barwy i kroje: `zmienne.c
 
 Atlas używa szkła, a w okolicach mózgowia także przekrojów – jako widoków na przełączniku. Okno jest poleceniem bez przycisku.
 
+### Po wyborze struktury
+
+- Reszta modelu **przygasa, ale zostaje pełna** (kształt i cieniowanie): barwa schodzi ku szarości zabarwionej tłem. Siła: `motywy.*.przygaszonaBryla` (`tlo`, `jasnosc`, `odbarwienie`) w `wyglad.js`; działa na bryły, plaster przekroju, domknięcia cięcia i nerwy. To jedna liczba w teksturze stanu, więc nie dokłada poleceń rysowania.
+- **Przejrzyste robi się tylko to, co zasłania** wybraną strukturę (`silnik/src/zaslony.js`): próbka jej punktów i trójkąty brył przed nią, liczone raz na ustawienie kamery (10–80 ms). Bryły ustępują od tej, która zasłania najwięcej, aż widać ok. 70% próbek. Kora, móżdżek i pień ustępują całymi grupami. Po obróceniu liczy się od nowa.
+- Pole okolicy albo widoku `wybSzklo=1` przywraca dawne zachowanie (cała reszta jako blade szkło). Dziś nie używa go żadna okolica. `trwaly=1` działa jak dotąd (nic nie robi się przejrzyste, mięśnie zostają czerwone).
+- **Kadr**: do drobnej struktury kamera podchodzi pod tym samym kątem, aż zajmie ona ok. ⅓ krótszego boku wolnego pola, ale najwyżej 2,5 raza bliżej niż kadr okolicy (na przekroju i przy `stoj=1` – 1,9). Stałe `BLISKO`, `DO_TYLU` w `wybor.js`. Nerw, który tylko przechodzi przez okolicę, dostaje kadr z tej części, która w niej leży, we wszystkich okolicach nerwowych poza mózgowiem i `moje=2` (`wyborTu=0` wyłącza). Po zamknięciu karty krzyżykiem kamera wraca.
+- Ekran oka, dział „oczodół”, działa tak samo (`oko/src/ekran.js`: `zaslony()`, `drobna()`); podpisane jest tylko to, co wybrane, i jego para mięsień–nerw. Rozkładana gałka („warstwy”) bez zmian.
+
 ## 10. Płynność
 
 - Rysujemy tylko wtedy, gdy coś się zmienia, i tylko to, co w kadrze. Schemat na całym ekranie i ukryta zakładka zatrzymują rysowanie postaci.

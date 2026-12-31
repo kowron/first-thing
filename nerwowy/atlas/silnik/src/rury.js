@@ -165,10 +165,10 @@ export class Rury {
     }
     return false;
   }
-  /** rysuje to, co jest w kadrze i już wyrosło; tylko – warunek na numer odcinka; lekko – lekka siatka; zwraca liczbę wywołań karty */
-  rysuj(K, wzrost, tylko, lekko, pmm) {
+  /** rysuje to, co jest w kadrze i już wyrosło; tylko – warunek na numer odcinka; lekko – lekka siatka; kawalki – tylko te kawałki siatki, w których jest taki odcinek (cały kawałek to jedno polecenie); zwraca liczbę wywołań karty */
+  rysuj(K, wzrost, tylko, lekko, pmm, kawalki) {
     const Z0 = []; let w = 0; for (const k of this.kaw) {
-      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005)) continue; if (dok) w += k.s.rysuj([[0, k.nI]]); else Z0.push([k.od, k.ile]); continue; }
+      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005 && (!kawalki || kawalki(e.nr)))) continue; if (dok) w += k.s.rysuj([[0, k.nI]]); else Z0.push([k.od, k.ile]); continue; }
       const Z = dok ? [] : Z0; for (const e of k.L) if (tylko(e.nr)) Z.push(dok ? e.trk : e.trk0); if (dok && Z.length) w += k.s.rysuj(Z);
     } return Z0.length ? w + this.s0.rysuj(zszyj(Z0, this.kolej, wzrost)) : w;
   }
