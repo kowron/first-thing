@@ -26,9 +26,9 @@ class Zbior:
     def nazwij(s, pl, *ids, **kw):
         """nowa struktura na gotowych bryłach; pole pola_ciecia (dodatkowy obraz) już niepotrzebne"""
         q = s.O._nazwa(pl, ids or s.N.get(pl, []), **kw); (getattr(s.O, 'pola_ciecia', {})).pop(slug(pl), None) if not ids or set(ids) >= set(s.N.get(pl, [])) else None; return q
-def zdjecie(O, wid, plik, nz, nazwy={}, px=None, normalna=None, tlo=(), **kw):
-    """powierzchnia cięcia widoku z gotowego zdjęcia bryly/<plik>.npz; nazwy – {pole w pliku: nazwa w atlasie}"""
-    Q = np.load(Path(__file__).parent/f'bryly/{plik}.npz'); g = lambda k: Q[f'{nz}|{k}' if nz else k]; ks = tuple(int(x) for x in g('ks')); N = [str(x) for x in g('nazwy')]; pola = {n: np.unpackbits(g(f'm{i}'))[:ks[0]*ks[1]].reshape(ks).astype(bool) for i, n in enumerate(N)}; plaster(O, wid, g('p0'), g('u') if nz else kw.pop('u'), g('v') if nz else kw.pop('v'), np.asarray(Image.open(io.BytesIO(g('zdj').tobytes())), 'f4')/255, pola, float(g('px')), normalna=normalna, nazwy=nazwy, spod=True, **kw); return N
+def zdjecie(O, wid, plik, nz, nazwy={}, px=None, normalna=None, tlo=(), bez_pol=(), **kw):
+    """powierzchnia cięcia widoku z gotowego zdjęcia bryly/<plik>.npz; nazwy – {pole w pliku: nazwa w atlasie}; bez_pol – pola, których tu nie widać (stoją za bryłami), więc nie mają w tym widoku karty"""
+    Q = np.load(Path(__file__).parent/f'bryly/{plik}.npz'); g = lambda k: Q[f'{nz}|{k}' if nz else k]; ks = tuple(int(x) for x in g('ks')); N = [str(x) for x in g('nazwy')]; pola = {n: np.unpackbits(g(f'm{i}'))[:ks[0]*ks[1]].reshape(ks).astype(bool) for i, n in enumerate(N) if n not in bez_pol}; plaster(O, wid, g('p0'), g('u') if nz else kw.pop('u'), g('v') if nz else kw.pop('v'), np.asarray(Image.open(io.BytesIO(g('zdj').tobytes())), 'f4')/255, pola, float(g('px')), normalna=normalna, nazwy=nazwy, spod=True, **kw); return N
 def ciecie(z): t, _ = rama(z); return dict(n=[round(float(x), 5) for x in t[0]], d=round(float(-t[0]@P(z, 0, 0)), 3), droga=30)
 def napis(tekst, p0, u, v, wys, srodek=True, gr=.06):
     """płaski napis na powierzchni (numery kręgów i segmentów): siatka liter o wysokości wys mm w punkcie p0, wzdłuż u, z górą liter w kierunku v"""
@@ -44,7 +44,6 @@ def zapisz_r(O, dom=1):
     for i, (pl, L) in list(getattr(O, 'pola_ciecia', {}).items()):            # struktury, które należą do tej okolicy, dostają zwykły wpis
         w = rejestry().get(i) or {}
         if w.get('okolica') == O.scena and (not w.get('grupa') or i in POJ) and O._znajdz(i) is None: O._nazwa(pl, L, poziom=w.get('poziom', 3)); O.pola_ciecia.pop(i)
-    for i, kat in getattr(O, 'katy', {}).items(): O._znajdz(i)['widok'] = kat    # z której strony patrzeć na strukturę wybraną ze spisu
     for b, w in O.B.items():
         if not w.get('wid'): w['dom'] = 3                                       # widać je tylko tu i tam, gdzie inna okolica wymieni je po nazwie w tlo
     O.zapisz()

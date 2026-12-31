@@ -198,7 +198,7 @@ export class Atlas {
     const f = 1 - Math.exp(-dt / (this.bez ? 1 : 130)), fw = 1 - Math.exp(-dt / (this.bez ? 1 : 210)), s = this.sN; let r = false; const E = this.D.E;
     const daz = (A, C, n, k, kol) => { const d = C[n] - A[n]; if (d === 0) return; A[n] = Math.abs(d) < .004 ? C[n] : A[n] + d * k; s.ust(n, kol, A[n]); r = true; };
     for (let n = 0; n < E.length; n++) if (E[n]) { daz(this.wz, this.wejF != null ? this.wzW(E[n]) : this.wzC, n, this.wejF != null ? 1 : fw, 0); daz(this.prz, this.przC, n, f, 1); daz(this.wyr, this.wyrC, n, f, 2); daz(this.naj, this.najC, n, f * 1.6 > 1 ? 1 : f * 1.6, 3); }
-    const fb = 1 - Math.exp(-dt / (this.bez ? 1 : this.W.ruch.warstwa / 3.2)), b = this.sB; for (const B of this.bl.values()) { let z = false; for (const [a, c] of [['kp', 'kpC'], ['kd', 'kdC'], ['w', 'wC'], ['p', 'pC']]) { const d = B[c] - B[a]; if (d) { B[a] = Math.abs(d) < .006 ? B[c] : B[a] + d * fb; z = true; } } if (z || B.zmLod) { r = true; B.zmLod = false; const akt = this.lodDla(B); for (const o of B.lod) if (o) { const j = o === akt; b.ust(o.nr, 0, j ? B.kp : 0); b.ust(o.nr, 1, B.w); b.ust(o.nr, 2, B.p); b.ust(o.nr, 3, j ? B.kd : 0); } } }
+    const fb = 1 - Math.exp(-dt / (this.bez ? 1 : this.W.ruch.warstwa / 3.2)), b = this.sB; { const c = this.rozplywTeraz() ? 1 : 0, s = this.pasS || 0; if (s !== c) { this.pasS = this.bez || Math.abs(c - s) < .02 ? c : s + (c - s) * fb; r = true; } } for (const B of this.bl.values()) { let z = false; for (const [a, c] of [['kp', 'kpC'], ['kd', 'kdC'], ['w', 'wC'], ['p', 'pC']]) { const d = B[c] - B[a]; if (d) { B[a] = Math.abs(d) < .006 ? B[c] : B[a] + d * fb; z = true; } } if (z || B.zmLod) { r = true; B.zmLod = false; const akt = this.lodDla(B); for (const o of B.lod) if (o) { const j = o === akt; b.ust(o.nr, 0, j ? B.kp : 0); b.ust(o.nr, 1, B.w); b.ust(o.nr, 2, B.p); b.ust(o.nr, 3, j ? B.kd : 0); } } }
     for (const [a, c] of [['poleS', 'poleC'], ['mapaS', 'mapaC']]) { const d = this[c] - this[a]; if (d) { this[a] = Math.abs(d) < .006 ? this[c] : this[a] + d * fb; r = true; } } const d = this.oknoC - this.oknoS; if (d) { this.oknoS = Math.abs(d) < .01 ? this.oknoC : this.oknoS + d * f; r = true; } if (r) this.napisy.trzeba = true; return r;
   }
   lodDla(B) { return (this.lodWys && B.lod[1]) || B.lod[0] || B.lod[1]; }
@@ -232,6 +232,7 @@ export class Atlas {
     if (this.poleS > .01) this.wywolan += this.pola.rysujPole(uP, { ...this.uPole, kr: this.poleS * ck, wyp: this.poleW ?? mot.pole.wypelnienie, lin: this.uPole.lin * this.dpr }, this.poleStr || [1]);
     if (ck > .02) szklo(this.listaBryl(B => B.kd > .004 && B.war === 'skora'), { ...this.uSkora, uSkoraM: this.uSkora.uSkoraM * ck });
     this.strumien.rysuj(this);                                                // ruch wzdłuż drogi: łzy, dźwięk (strumien.js)
+    if (!bt && this.pasS > .01 && this.pasyE) this.tlo.pasy(this.uTlo, this.dpr, h, this.pasyE.gora, this.pasyE.dol, this.pasS);                    // pole rozplyw=1: preparat rozpływa się przed tytułem i paskiem widoków
     // 5. odnośniki napisów
     if (!bt) { this.linie.czysc(); this.napisy.linie(this.linie, this.dpr); this.linie.rysuj(w, h); } this.trKl = Siatka.trojkaty; this.rozwijanie.klatka();
   }
@@ -240,6 +241,8 @@ export class Atlas {
     const sz = B => (ZARYS[B.gr] ? B.gr : B.tlem ? 'tlem' : B.str === 'P' && B.wl && this.prawaS ? 'prawa' : B.gr || B.id), G = new Map(); for (const B of this.bl.values()) if (B.osobno && B.kd > .004) { const o = this.lodDla(B), b = o && this.kulaBryly(o, B), k = sz(B); if (b) G.set(k, Math.min(G.get(k) ?? 1e9, this.K.glebokosc(b) - b[3])); }
     const na = ([k, v]) => v - (/^(szklo-|rdzen-kregowy)/.test(k) ? 1e6 : 0), L = [...G].sort((a, b) => na(b) - na(a)), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
+  /** pole rozplyw= okolicy albo widoku (rdzeń, kręgosłup): preparat dłuższy niż ekran nie wchodzi pod tytuł ani pod pasek widoków */
+  rozplywTeraz() { const q = this.sk && this.okolicaTeraz(), w = q && this.widokTeraz(); return !!q && !!((w && w.rozplyw) ?? q.rozplyw); }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }
   /** zdjęcie powierzchni cięcia w bieżącym widoku: gotowa tekstura albo null (widok bez zdjęcia ma płaskie pola) */
   zdjTeraz() { const w = this.sk && this.widokTeraz(); return (w && w.zdj && this.zdjecia.get(w.zdj)) || null; }

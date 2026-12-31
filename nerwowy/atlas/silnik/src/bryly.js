@@ -40,7 +40,7 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
-vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==10.)return c*(1.-.05*vA.z);if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));if(mod(vE.w+.01,2.)>=1.){c=mix(c,mix(c,vec3(l)*vec3(1.05,1.,.97),.62)*.80,vA.z);return mix(c,c*1.20+vec3(.035,.012,.008),vA.y);}c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
+vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==10.)return c*(1.-.05*vA.z);if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));if(mod(vE.w+.01,2.)>=1.){c=mix(c,mix(c,vec3(l)*vec3(1.05,1.,.97),.62)*.80,vA.z);return mix(c,c*1.20+vec3(.035,.012,.008),vA.y);}c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*vec3(1.14,.94,.56)+vec3(.06,.03,0.),vA.y);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
 const FPEL = `${WSP}
 void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA

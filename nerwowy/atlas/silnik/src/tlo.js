@@ -2,7 +2,7 @@
 import { Program, Siatka, SRGB_GLSL } from './gl.js';
 const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 const VT = 'in vec2 aP;out vec2 vQ;void main(){vQ=aP;gl_Position=vec4(aP,0.,1.);}';
-const FT = `in vec2 vQ;out vec4 wy;uniform vec3 uA,uB,uC;uniform vec3 uPos;uniform float uSila;void main(){vec2 u=vQ*.5+.5;float d=length((vec2(u.x,1.-u.y)-vec2(.5,uPos.z))/uPos.xy);vec3 c=d<.52?mix(uA,uB,d/.52):mix(uB,uC,clamp((d-.52)/.48,0.,1.));float z=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));wy=vec4(c+(z-.5)/255.,1.);}`;
+const FT = `in vec2 vQ;out vec4 wy;uniform vec3 uA,uB,uC;uniform vec3 uPos;uniform float uSila,uWysE;uniform vec4 uPasy;void main(){vec2 u=vQ*.5+.5;float d=length((vec2(u.x,1.-u.y)-vec2(.5,uPos.z))/uPos.xy);vec3 c=d<.52?mix(uA,uB,d/.52):mix(uB,uC,clamp((d-.52)/.48,0.,1.));float z=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));float a=uWysE>0.?max(1.-smoothstep(uPasy.x,uPasy.y,uWysE-gl_FragCoord.y),1.-smoothstep(uPasy.z,uPasy.w,gl_FragCoord.y)):1.;if(a<.004)discard;wy=vec4(c+(z-.5)/255.,a);}`;
 // cień pod stopami: miękka elipsa na ekranie, trochę wyższa, niż wynikałoby z perspektywy – inaczej z tej wysokości byłaby kreską
 const VC = 'in vec2 aP;uniform vec4 uEl;out vec2 vQ;void main(){vQ=aP;gl_Position=vec4(uEl.xy+aP*uEl.zw,0.,1.);}';
 const FC = 'in vec2 vQ;out vec4 wy;uniform vec3 uB;uniform float uM;void main(){float d=clamp(1.-length(vQ),0.,1.);wy=vec4(uB,uM*d);}';
@@ -14,9 +14,15 @@ export class Tlo {
   constructor(gl) { this.gl = gl; this.t = new Program(gl, 'tło', VT, FT, {}, ['aP']); this.c = new Program(gl, 'cień', VC, FC, {}, ['aP']); this.s = new Siatka(gl, [[new Float32Array([-1, -1, 1, -1, 1, 1, -1, 1]), 2]], new Uint16Array([0, 1, 2, 0, 2, 3])); }
   /** W – barwy motywu (atlas.barwy), cien – siła cienia pod stopami 0–1 (w okolicy go nie ma) */
   rysuj(K, W, dpr, cien) {
-    const { gl } = this; gl.disable(gl.DEPTH_TEST); gl.depthMask(false); gl.disable(gl.CULL_FACE); this.t.uzyj().daj({ uA: W.uA, uB: W.uB, uC: W.uC, uPos: [W.szer, W.wys, W.gora] }); this.s.rysuj([[0, 6]]);
+    const { gl } = this; gl.disable(gl.DEPTH_TEST); gl.depthMask(false); gl.disable(gl.CULL_FACE); this.t.uzyj().daj({ uA: W.uA, uB: W.uB, uC: W.uC, uPos: [W.szer, W.wys, W.gora], uWysE: 0 }); this.s.rysuj([[0, 6]]);
     if (W.cienMoc * cien > .01 && K.F[2] < .208 && K.U[2] > -.01 && Math.abs(K.ro) < 25) { const o = K.rzut(0, -92, -84, []), s = K.f / Math.max(1, o[2]); gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE); this.c.uzyj().daj({ uEl: [o[0] / K.W * 2 - 1, 1 - o[1] / K.H * 2, 340 * s / K.W * 2, 56 * (1 + Math.max(0, K.elw) * .055) * s / K.H * 2], uB: W.cien, uM: W.cienMoc * cien * sm(-12, -2, K.elw) }); this.s.rysuj([[0, 6]]); gl.disable(gl.BLEND); }
     gl.enable(gl.CULL_FACE); gl.enable(gl.DEPTH_TEST); gl.depthMask(true);
+  }
+  /** to samo tło jeszcze raz, już na modelu, ale tylko w pasie tytułu i w pasie przełącznika widoków (g, d – wysokość w px ekranu, 0 = bez pasa): długi preparat rozpływa się przed napisami przy każdym obrocie i powiększeniu */
+  pasy(W, dpr, wys, g, d, moc) {
+    const { gl } = this, m = 54 * dpr; gl.disable(gl.DEPTH_TEST); gl.depthMask(false); gl.disable(gl.CULL_FACE); gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE);
+    const p = (v, r) => (v ? [v * dpr * moc - r * (1 - moc), v * dpr * moc + r * moc + 1] : [-3, -2]); this.t.uzyj().daj({ uA: W.uA, uB: W.uB, uC: W.uC, uPos: [W.szer, W.wys, W.gora], uWysE: wys, uPasy: [...p(g, m), ...p(d, m * .8)] }); this.s.rysuj([[0, 6]]);
+    gl.disable(gl.BLEND); gl.enable(gl.CULL_FACE); gl.enable(gl.DEPTH_TEST); gl.depthMask(true);
   }
   zwolnij() { this.t.zwolnij(); this.c.zwolnij(); this.s.zwolnij(); }
 }

@@ -43,7 +43,7 @@ export class Napisy {
   /** na całej postaci zamiast nazw nerwów mogą stać nazwy okolic: [[nazwa, struktura albo punkt [x,y,z], dokąd prowadzi], …] */
   nazwyOkolic(q) { if (!q || !q.nazwy || this.A.W.napisy.calosc !== 'okolice') return null; return q.nazwy.map(([, z], i) => (Array.isArray(z) ? 'nazwa:' + i : z)); }
   /** gdzie na ekranie może stać kropka: [x0, y0, x1, y1]; na telefonie w okolicach mózgowia nie przy samej dolnej krawędzi (długie drogi schodzą tam poza kadr) */
-  okno() { const K = this.A.K, m = K.marC; const A = this.A, dol = A.urz === 'telefon' && A.sk && !A.wyb && (A.okolicaTeraz() || {}).podstawa ? 34 : 8; return [m.lewy + 8, 18, K.W - (this.podKarta() ? 0 : m.prawy) - 8, K.H - m.dol - dol]; }
+  okno() { const K = this.A.K, m = K.marC; const A = this.A, dol = A.urz === 'telefon' && A.sk && !A.wyb && (A.okolicaTeraz() || {}).podstawa ? 34 : 8, r = A.rozplywTeraz() && A.pasyE, g = r && r.gora ? r.gora + 26 : 18, d = r && r.dol ? Math.max(m.dol + dol, r.dol + 22) : m.dol + dol; return [m.lewy + 8, g, K.W - (this.podKarta() ? 0 : m.prawy) - 8, K.H - d]; }                    // rozplyw=1: kropka nie staje tam, gdzie preparat już się rozpłynął
   /** ekran pionowy: karta z boku nie sięga do dołu, więc napisy mogą stać pod nią */
   podKarta() { return this.zajete.some(r => r.karta); }
   zakryte(x, y) { for (const r of this.zajete) if (x > r.x - 3 && x < r.x + r.w + 3 && y > r.y - 3 && y < r.y + r.h + 3) return true; return false; }
