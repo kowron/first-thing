@@ -57,6 +57,9 @@
 .an-pion.an-ma-widoki:not(.an-tel) > .an-widoki { left: 50%; max-width: calc(100% - 28px); } .an.an-pion:not(.an-tel) .an-widoki button { padding: 0 12px; } .an-pion.an-ma-widoki:not(.an-tel) > .an-gleb { bottom: 76px; } .an-pion.an-ma-widoki:not(.an-tel) > .an-karta { max-height: calc(100% - 170px); }
 /* telefon poziomo: przełącznik stoi w prawym dolnym rogu, a nie na obrazie */
 .an-niski:not(.an-z-karta) > .an-widoki { left: auto; right: max(16px, env(safe-area-inset-right)); transform: none; max-width: 46%; }
+/* telefon poziomo: przyciski i pasek widoków przy samych krawędziach i niższe – między nimi zostaje miejsce na model (powloka.js, PAS_NISKI) */
+.an-niski > .an-gora { top: max(8px, env(safe-area-inset-top)); }
+.an-niski > .an-widoki { bottom: max(6px, env(safe-area-inset-bottom)); } .an-niski > .an-widoki .an-widoki-rz { height: 40px; } .an.an-niski > .an-widoki button { height: 34px; }
 .an > .an-widoki { --wl: 0px; --wp: 0px; -webkit-mask: linear-gradient(90deg, transparent, #000 var(--wl), #000 calc(100% - var(--wp)), transparent); mask: linear-gradient(90deg, transparent, #000 var(--wl), #000 calc(100% - var(--wp)), transparent); }
 .an > .an-widoki.an-wiecej-l { --wl: 56px; } .an > .an-widoki.an-wiecej-p { --wp: 56px; } .an.an-tel > .an-widoki.an-wiecej-l { --wl: 40px; } .an.an-tel > .an-widoki.an-wiecej-p { --wp: 40px; }
 .an-tel > .an-widoki { left: 0; right: 0; top: 62px; bottom: auto; transform: none; max-width: none; border-radius: 0; padding: 0 10px; } .an-tel .an-widoki-rz { height: 44px; background: none !important; box-shadow: none; } .an-tel .an-widoki-rz::before { display: none; } .an.an-tel .an-widoki button { height: 38px; padding: 0 12px; font-size: 15.5px; }
