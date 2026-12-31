@@ -147,6 +147,8 @@ export class Napisy {
       const lic = [T[0].length, T[1].length]; let zm = false; for (const [e, i] of Z.map((e, i) => [e, i]).sort((p, r) => kd.get(r[0]) - kd.get(p[0]))) { if (e.bok || prawo) continue; const k = str[i], d = 1 - k, tu = kd.get(e), tam = ck(e, d, ogr(e.ay, Y0, Y1)) + (lic[d] >= pojemnosc ? 9 : 0); if (tam < tu - .25 || (lic[k] > pojemnosc && tam < 9)) { str[i] = d; lic[k]--; lic[d]++; zm = true; } } if (!zm) break;
     }
     for (const k of [0, 1]) for (const [e, y] of wyn[0][k]) { e.strona = k ? 1 : -1; e.tx = wyn[1][k]; e.ty = y; }
+    // niski ekran (telefon trzymany poziomo): gdy kolumna nie mieści się na wysokość i któryś napis wyszedłby za krawędź, odpada w niej najmniej ważny
+    const ucieta = K.H < 480 && Z.find(e => e.ty + e.h / 2 > K.H - 2); if (ucieta) { const ost = Z.filter(e => e.strona === ucieta.strona).pop(); ost.cel = 0; return this.kolumny(Z.filter(e => e !== ost)); }
     // ciasny ekran: napis, który mimo wszystko stanął na swojej kropce, odsuwa się nad nią albo pod nią, jeśli jest tam wolne
     const pr = (e, y) => [k0(e), y - e.h / 2, k0(e) + e.w, y + e.h / 2], k0 = e => (e.strona > 0 ? e.tx : e.tx - e.w), mam = Z.filter(e => e.cel); for (const e of mam) { const x = k0(e); if (e.ax < x - 6 || e.ax > x + e.w + 6 || Math.abs(e.ay - e.ty) > e.h / 2 + 3) continue; const d = e.h / 2 + 9, wolne = y => y - e.h / 2 >= Y0 && y + e.h / 2 <= Y1 && pole(x, y - e.h / 2, x + e.w, y + e.h / 2) < 5 && mam.every(r => { if (r === e) return true; const a = pr(e, y), b = pr(r, r.ty); return a[2] < b[0] || b[2] < a[0] || a[3] + 3 < b[1] || b[3] + 3 < a[1]; }); const y = [e.ay - d, e.ay + d].sort((p, r) => Math.abs(p - e.ty) - Math.abs(r - e.ty)).find(wolne); if (y != null) e.ty = y; }
   }
