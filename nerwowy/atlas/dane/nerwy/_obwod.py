@@ -40,15 +40,17 @@ def miesnie_nerwow(O, widok, spis, skrot, os_=0., krotko={}):
             i = f'{skrot}-{k}'; b = {x: z[f'{k}|{x}'] for x in 'vtna'}; b = dict(v=b['v'], t=b['t'].astype('u4'), n=b['n']/127., a=b['a']/255.); O.bryla(None, b['v'], b['t'], n=b['n'], a=b['a'], wl=z[f'{k}|wl'], bryla_=i, mat='miesien-tk', strona='L+P', czesc=True, zr='bp3d', grupa=skrot, paczka=skrot, tylko=[widok], nm=nm); O.B[i].update(n=mieszaj(MIESIEN, barwa, .42), nazwa=nm, os=os_, kt=kotwice(b['v'], b['t'], b['n'])); MN.setdefault(n, []).append(i); TL[i] = 'pelny'
     return dict(miesnieN=MN, barwy=BW, tlo={**CICHO, **TL, 'kosc': 'pelny', 'lopatka': 'pelny', 'obojczyk': 'pelny', 'kosci_reki': 'pelny', 'kosci_nogi': 'pelny'}, naturalne=1, przez=.9, nic=[dict(id='m-'+n, n=krotko.get(n) or nazwa(n), barwa=mieszaj(MIESIEN, b[0], .62), wybierz=n) for n, b in spis.items()])
 # ——— nerwy w podstawie czaszki (s. 170–172, 210–215, 222, 227–229, 238–242): odcinek od mózgowia przez kość. Podstawa czaszki (licz_czaszka.py) ma otwory wycięte wzdłuż tych samych punktów ———
-DROGI = {'nerw-twarzowy': [(9.1, -77, 1505.8), (12.7, -78.5, 1506.9), (16.4, -80.3, 1508.2), (19.8, -82.5, 1509.6), (22.7, -85.6, 1511), (25.9, -87.6, 1511.3), (28.1, -85.8, 1510.8), (30, -84.6, 1509.4), (32.4, -81.8, 1507.2), (33.6, -79.5, 1503.5), (33.9, -78.9, 1499), (34.3, -79.6, 1494), (34.8, -80, 1489.5), (36.8, -82.4, 1485.5), (42.5, -86.5, 1482.6)],
+DROGI = {'nerw-twarzowy': [(9.1, -77, 1505.8), (12.7, -78.5, 1506.9), (16.4, -80.3, 1508.2), (19.8, -82.5, 1509.6), (22.7, -85.6, 1511), (25.9, -87.6, 1511.3), (28.1, -85.8, 1510.8), (30, -84.6, 1509.4), (32.4, -81.8, 1507.2), (33.6, -79.5, 1503.5), (33.9, -78.9, 1499), (34.3, -79.6, 1494), (34.8, -80, 1489.5), (36.4, -80.6, 1485.4), (41, -80.8, 1482), (46, -85, 1480.4)],
     'nerw-przedsionkowo-slimakowy': [(8.6, -74.6, 1504), (12.5, -76.6, 1505), (17, -79.4, 1506.5), (21, -82.6, 1508)],
     'nerw-jezykowo-gardlowy': [(11.5, -72.5, 1501.5), (18, -76.5, 1500.5), (23.5, -80, 1498), (26.2, -82.5, 1493.5), (27, -83.2, 1488), (28.5, -82.5, 1484)],
     'nerw-bledny': [(11.5, -69.8, 1498.8), (18, -73, 1500), (24.5, -76.5, 1498.8), (28.3, -79.5, 1494), (28.6, -84, 1488)],
     'nerw-dodatkowy': [(6, -63, 1484), (11, -66, 1492), (17, -69.5, 1498.5), (24, -73.2, 1499.3), (29.5, -77, 1495.5), (32, -79, 1489), (33.5, -79.5, 1482)],
     'nerw-podjezykowy': [(8, -73.2, 1491.6), (12, -74.6, 1490.8), (16, -76.8, 1489), (21, -79.8, 1486.4), (25.5, -81, 1483)]}
-def przeprowadz(q, k, z0):
+def przeprowadz(q, k, z0, kosc=None):
     """początek głównej osi nerwu (do wysokości z0) zastępuje drogą z DROGI – tak nerw trafia w swój otwór, a dalej biegnie jak dotąd"""
-    from nerwy import krzywa; c = q['krzywe'][0]; P = np.array(c['os'], float); i = int(np.flatnonzero(P[:, 2] < z0)[0]); D_ = np.array(DROGI[k], float); r = np.atleast_1d(np.array(c['r'], float)); c['os'] = np.round(krzywa(np.vstack([D_, P[i::3], P[-1:]]) if (len(P)-1-i) % 3 else np.vstack([D_, P[i::3]]), 1.5), 2).tolist(); return q
+    from nerwy import krzywa; c = q['krzywe'][0]; P = np.array(c['os'], float); i = int(np.flatnonzero(P[:, 2] < z0)[0]); D_ = np.array(DROGI[k], float); r = np.atleast_1d(np.array(c['r'], float)); c['os'] = np.round(krzywa(np.vstack([D_, P[i::3], P[-1:]]) if (len(P)-1-i) % 3 else np.vstack([D_, P[i::3]]), 1.5), 2).tolist()
+    if kosc: c['kosc'] = [list(x) for x in kosc]
+    return q
 # ——— ciasne miejsca: otwór, kanał, rozstęp z delikatną obręczą, przez którą przechodzi nerw ———
 OBRECZ, TETNICA, ZYLA = '#9A86F2', '#B4453F', '#5D6EA6'
 def obrecz(p, n, R, r=None, spl=1., gora=(0, 0, 1), boki=48):
@@ -57,10 +59,17 @@ def obrecz(p, n, R, r=None, spl=1., gora=(0, 0, 1), boki=48):
     a = np.linspace(0, 2*np.pi, boki, endpoint=False); b = np.linspace(0, 2*np.pi, 12, endpoint=False); kr = u*np.cos(a)[:, None]+w*np.sin(a)[:, None]*spl; na_zew = u*np.cos(a)[:, None]*spl+w*np.sin(a)[:, None]; na_zew /= np.linalg.norm(na_zew, axis=1)[:, None]
     v = (np.asarray(p, float)+kr*R)[:, None]+r*(na_zew[:, None]*np.cos(b)[None, :, None]+n*np.sin(b)[None, :, None]); nn = na_zew[:, None]*np.cos(b)[None, :, None]+n*np.sin(b)[None, :, None]; i, j = np.meshgrid(np.arange(boki), np.arange(12), indexing='ij'); q = lambda i, j: (i % boki)*12+j % 12
     t = np.concatenate([np.c_[q(i, j).ravel(), q(i+1, j).ravel(), q(i+1, j+1).ravel()], np.c_[q(i, j).ravel(), q(i+1, j+1).ravel(), q(i, j+1).ravel()]]); v, nn = v.reshape(-1, 3), nn.reshape(-1, 3); f = v[t]; zw = np.einsum('ij,ij->i', np.cross(f[:, 1]-f[:, 0], f[:, 2]-f[:, 0]), nn[t[:, 0]]) < 0; t[zw] = t[zw][:, ::-1]; return dict(v=v, n=nn, t=t)
-def naczynie_w(O, widok, skrot, id, nm, zyla=False, a=0., b=1., cz=0, bok='L', r=None):
+def naczynie_w(O, widok, skrot, id, nm, zyla=False, a=0., b=1., cz=0, bok='L', r=None, P=None):
     """naczynie, które przechodzi tędy razem z nerwem: rura wzdłuż osi naczynia ze zbioru wspólnego"""
-    from cialo import os_naczynia; from _bryly_wspolne import rura; P, q = os_naczynia(id, cz, bok); P = np.asarray(P, float); m = slice(int(a*(len(P)-1)), int(b*(len(P)-1))+1); P = P[m]; q = np.broadcast_to(np.asarray(q, float), (len(P_ := os_naczynia(id, cz, bok)[0]),))[m] if r is None else np.full(len(P), r); w = rura(P, q); v, t = w[0], w[1]; i = f'{skrot}-{id}'+(f'-{cz}' if cz else '')
+    from cialo import os_naczynia; from _bryly_wspolne import rura; from nerwy import krzywa
+    if P is None: P, q = os_naczynia(id, cz, bok); P = np.asarray(P, float); m = slice(int(a*(len(P)-1)), int(b*(len(P)-1))+1); q = np.broadcast_to(np.asarray(q, float), (len(P),))[m]; P = P[m]; q = q if r is None else np.full(len(P), r)
+    else: P = krzywa(P, 1.5); q = np.interp(np.linspace(0, 1, len(P)), np.linspace(0, 1, len(np.atleast_1d(r))), np.atleast_1d(r))
+    w = rura(P, q); v, t = w[0], w[1]; i = f'{skrot}-{id}'+(f'-{cz}' if cz else '')
     O.bryla(None, v, t, bryla_=i, mat='tkanka', barwa=ZYLA if zyla else TETNICA, strona='L+P', czesc=True, zr='wlasne', grupa=skrot, paczka=skrot, tylko=[widok], cichy=1); O.B[i].update(n=ZYLA if zyla else TETNICA, nazwa=nm, os=0.); return i
+def tasma(O, widoki, skrot, id, nm, P, r, barwa='#E4DACB', strona='L+P'):
+    """więzadło albo pasmo opony: spłaszczona rura przez punkty P; r – [(połowa grubości, połowa szerokości), …]"""
+    from _bryly_wspolne import rura; from nerwy import krzywa; Q = krzywa(P, 1.5); r = np.asarray(r, float); u = np.linspace(0, 1, len(Q)); R = np.stack([np.interp(u, np.linspace(0, 1, len(r)), r[:, k]) for k in (0, 1)], 1); w = rura(Q, R); i = f'{skrot}-{id}'
+    O.bryla(None, w[0], w[1], bryla_=i, mat='tkanka', barwa=barwa, strona=strona, czesc=True, zr='wlasne', grupa=skrot, paczka=skrot, tylko=list(widoki), cichy=1); O.B[i].update(n=barwa, nazwa=nm, os=0. if strona == 'L+P' else None); return i
 def przejscia(O, widok, skrot, M, naczynia=(), **kw):
     """M: [(węzeł, nazwa w nici, nazwa miejsca, punkt, promień, kierunek nerwu, kadr {cel, szer, wys, az, el}, dodatki: od, spl, gora, wl – miejsce już jest w innej okolicy)]. Zwraca (nić, kadry, pola tła)"""
     NC, KD, N = [], {}, {}

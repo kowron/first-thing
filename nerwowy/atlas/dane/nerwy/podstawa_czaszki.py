@@ -1,11 +1,13 @@
 """Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych (Bochenek, t. V, s. 161–242)."""
 from _wspolne import *
 from nerwy import *
-# części pnia i konary, które wchodzą do spisu okolicy przez widok „mózg od spodu”: tu pień zostaje gładki, jak bez nich
-CZESCI_PNIA = ('odnogi-mozgu', 'most-wlasna', 'polowa-mostu', 'piramida-rdzenia-przedluzonego', 'oliwka', 'konar-dolny-mozdzku', 'mz-konar-dolny', 'mw-konar-dolny',
-               'konar-srodkowy-mozdzku', 'mz-konar-srodkowy', 'mw-konar-srodkowy', 'trojkat-wstegi', 'wzgorki-dolne', 'brzeg-dolny-mostu',
-               'granica-mostu-i-konaru-srodkowego-mozdzku', 'bruzda-przysrodkowa-odnogi-mozgu', 'wedzidelko-zaslony-rdzeniowej-gornej', 'kc-wedzidelko')
-O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58), tlo=dict(czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', obojczyk='brak', lopatka='brak', kosc='brak', **dict.fromkeys(CZESCI_PNIA, 'brak')))
+from _obwod import *
+import json
+from nerwy import GOTOWE
+# mózgowie z prawdziwej tkanki, to samo co w okolicy „podstawa mózgu” (jej spis brył, które się pokazuje); reszta ciała ukryta, żeby nic nie przenikało się z korą
+CZN = ['nerw-wzrokowy', 'nerw-okoruchowy', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-trojdzielny', 'zwoj-troisty', 'nerw-oczny', 'nerw-szczekowy', 'nerw-zuchwowy', 'galaz-oponowa-nerwu-zuchwowego', 'nerw-twarzowy', 'nerw-skalisty-wiekszy', 'nerw-przedsionkowo-slimakowy', 'nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy', 'nerw-podjezykowy', 'nerwy-wechowe', 'zwoj-gorny-*', 'zwoj-dolny-*']
+MOZG = {**CICHO, **{k: v for k, v in json.loads((GOTOWE/'podstawa_mozgowia.json').read_text())['widok']['tlo'].items() if k not in CZN}, **dict.fromkeys([k for k in CZN if '*' not in k and k not in ('galaz-oponowa-nerwu-zuchwowego', 'nerw-skalisty-wiekszy')], 'pelny'), '=nerw-wzrokowy': 'brak', '=mozdzek': 'brak', 'dr-nerw-nos': 'brak', 'dr-nerw-skr': 'brak', 'dr-n-v': 'brak', 'dr-n-v2': 'brak', 'dr-zwoj-v': 'brak', 'nerw-vii': 'brak', 'nerw-viii-slimakowy': 'brak', 'nerw-viii-przedsionkowy': 'brak'}
+O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58, tkanka=True, naturalne=1, gleb=False, nazwa='wyjścia nerwów'), tlo=MOZG)
 M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
@@ -14,7 +16,32 @@ M('nerwy węchowe', ['Left olfactory nerve'], start=(4, -140, 1535), r=(.7, .3),
 O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
 O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
 # ——— widoki (ujęcia z listy w plikach scen) ———
-O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
-O.dodaj_widok('s-otwor-szyjny', 'otwór szyjny', az=0, el=-72, cel=(22, -76, 1497), szer=66, wys=62, tel=dict(cel=(24, -74, 1497), szer=48, wys=80), tlo={'mozg': 'brak', 'czaszka': 'pelny'},
-              podpisy=['otwór szyjny', 'nerw językowo-gardłowy', 'nerw błędny', 'nerw dodatkowy'])
+O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', gleb=False, naturalne=1, az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
+# ——— otwory podstawy czaszki (s. 163–165, 244–246) i otwór szyjny z bliska (s. 222, 227–229, 238). Kości złożone w jedną bryłę z odpiłowanym sklepieniem: _obwod_robocze/licz_czaszka.py ———
+WO, WS = 's-otwory-podstawy-czaszki', 's-otwor-szyjny'
+dodaj(O, None, 'cz-pod-kosc', wczytaj_tk('obw_czaszka')['podstawa'], 'tkanka', '#E2D3BA', [WO, WS], 'cz-pod', '#D8BDA0', grupa='cz-pod', strona='S')
+przejscia(O, WO, 'cz-otw', [
+    (None, None, 'kanał wzrokowy', (12, -115.4, 1531.7), 3.1, (.5, -.82, -.45), None, dict(od=['nerw wzrokowy'], s='168')),
+    (None, None, 'szczelina oczodołowa górna', (19, -114.6, 1526.6), 6.4, (.35, -.93, .05), None, dict(od=['nerw okoruchowy', 'nerw bloczkowy', 'nerw odwodzący', 'nerw oczny'], spl=.45, gora=(.86, -.3, .5), s='175, 183')),
+    (None, None, 'otwór okrągły', (18.7, -106, 1519.2), 2.8, (-.15, -.98, .02), None, dict(od=['nerw szczękowy'], s='190')),
+    (None, None, 'otwór owalny', (24, -100.6, 1508.4), 4.1, (.15, -.2, -1), None, dict(od=['nerw żuchwowy'], spl=.8, gora=(.8, .6, 0), s='198')),
+    (None, None, 'otwór kolcowy', (29.5, -96.4, 1505.5), 1.8, (0, 0, -1), None, dict(jest=1)),
+    (None, None, 'otwór poszarpany', (13, -95.8, 1508.5), 3.3, (-.1, -.1, -1), None, dict(od=['nerw skalisty większy'], s='215')),
+    (None, None, 'przewód słuchowy wewnętrzny', (13.2, -78.6, 1507), 3.6, (.86, -.43, .28), None, dict(od=['nerw twarzowy', 'nerw przedsionkowo-ślimakowy'], s='170, 210')),
+    (None, None, 'otwór szyjny', (25.6, -77.4, 1498.6), 7, (.35, -.45, -.8), None, dict(jest=1, spl=.55, gora=(.82, .52, .05))),
+    (None, None, 'kanał nerwu podjęzykowego', (8.6, -73.3, 1491.6), 2.6, (.9, -.35, -.25), None, dict(od=['nerw podjęzykowy'], s='240')),
+    (None, None, 'otwór rylcowo-sutkowy', (35.6, -81, 1487.6), 2.8, (.5, -.55, -.75), None, dict(od=['nerw twarzowy'], s='215', widok=[20, -70]))])
+przejscia(O, WS, 'cz-szy', [(None, None, 'część przyśrodkowa otworu szyjnego', (22.6, -79.4, 1499.2), 3.3, (.5, -.45, -.72), None, dict(od=['nerw językowo-gardłowy'], s='222', widok=[205, 48])), (None, None, 'część boczna otworu szyjnego', (27.8, -76.8, 1498), 4.9, (.35, -.45, -.8), None, dict(od=['nerw błędny', 'nerw dodatkowy'], s='222, 228, 238', widok=[205, 48]))])
+tasma(O, [WS], 'cz-szy', 'opona', 'pasmo opony twardej', [(19.6, -75.4, 1501.4), (24.4, -78.6, 1498.8), (28.6, -82, 1494.6)], [(.35, 1.9)]*3, barwa='#E9E2D2')
+naczynie_w(O, WS, 'cz-szy', 'z-szyjna-wewnetrzna', 'żyła szyjna wewnętrzna', zyla=True, P=[(29.5, -97, 1400), (30.6, -90, 1440), (31.4, -88, 1462), (31.8, -86.4, 1474), (32, -83.8, 1484), (32, -79.5, 1490), (32.4, -75, 1494), (35.5, -70, 1496.5), (41, -65, 1498), (46.5, -58, 1502), (49, -50, 1508)], r=(3.4, 3.4, 3.4, 3.3, 3.2, 3.2, 3.1, 3, 3))
+MJ = ['kanal-wzrokowy', 'szczelina-oczodolowa-gorna', 'otwor-okragly', 'otwor-owalny', 'otwor-kolcowy', 'otwor-poszarpany', 'otwor-szyjny', 'otwor-wielki', 'otwor-rylcowo-sutkowy', 'przewod-sluchowy-wewnetrzny', 'kanal-nerwu-podjezykowego', 'blaszka-sitowa']
+OBCE = dict.fromkeys(['korzen-nerwu-*', 'korzenie-nerwu-*', 'korzen-nerwu-v', 'korzen-nerwu-iv', 'korzen-nerwu-vii', 'korzen-nerwu-viii', 'korzenie-nerwu-iii', 'korzenie-nerwu-vi', 'korzenie-nerwu-ix', 'korzenie-nerwu-x', 'korzenie-nerwu-podjezykowego', 'nerw-vii', 'nerw-viii-slimakowy', 'nerw-viii-przedsionkowy', 'dr-nerw-nos', 'dr-nerw-skr', 'dr-n-v', 'dr-n-v2', 'dr-zwoj-v', '=nerw-wzrokowy'], 'brak')                    # obrazy tych samych nerwów z innych okolic
+OTW = ['blaszka-sitowa', 'kanal-wzrokowy', 'szczelina-oczodolowa-gorna', 'otwor-okragly', 'otwor-owalny', 'otwor-kolcowy', 'otwor-poszarpany', 'przewod-sluchowy-wewnetrzny', 'otwor-szyjny', 'kanal-nerwu-podjezykowego', 'otwor-wielki', 'otwor-rylcowo-sutkowy']
+PRZEZ = {'blaszka-sitowa': ['nerwy-wechowe'], 'kanal-wzrokowy': ['nerw-wzrokowy'], 'szczelina-oczodolowa-gorna': ['nerw-okoruchowy', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-oczny'], 'otwor-okragly': ['nerw-szczekowy'], 'otwor-owalny': ['nerw-zuchwowy'], 'otwor-kolcowy': ['galaz-oponowa-nerwu-zuchwowego'], 'otwor-poszarpany': ['nerw-skalisty-wiekszy'], 'przewod-sluchowy-wewnetrzny': ['nerw-twarzowy', 'nerw-przedsionkowo-slimakowy'], 'otwor-szyjny': ['nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy'], 'czesc-przysrodkowa-otworu-szyjnego': ['nerw-jezykowo-gardlowy'], 'czesc-boczna-otworu-szyjnego': ['nerw-bledny', 'nerw-dodatkowy'], 'kanal-nerwu-podjezykowego': ['nerw-podjezykowy'], 'otwor-wielki': ['nerw-dodatkowy'], 'otwor-rylcowo-sutkowy': ['nerw-twarzowy']}                    # co przez co przechodzi (s. 163–165, 175, 183, 190, 198, 215, 222, 238, 240, 244–246)
+gora = dict(cel=(-.7, -80, 1512), szer=178, wys=158, az=180, el=74)
+O.dodaj_widok(WO, 'otwory czaszki', az=180, el=74, cel=(-.7, -80, 1512), szer=178, wys=158, strona=0, bok='', miejsca=PRZEZ, naturalne=1, zostan=['cz-pod', 'cz-otw'], nic=[dict(id='calosc', n='całość', start=True), dict(id='przedni', n='dół przedni'), dict(id='srodkowy', n='dół środkowy'), dict(id='tylny', n='dół tylny'), dict(id='spod', n='od spodu')],
+    kadry=dict(calosc=gora, przedni=dict(cel=(0, -138, 1532), szer=78, wys=52, az=180, el=62, pod=['blaszka-sitowa', 'nerwy-wechowe', 'kanal-wzrokowy']), srodkowy=dict(cel=(16, -104, 1514), szer=74, wys=56, az=184, el=58, strona=-1, pod=['kanal-wzrokowy', 'szczelina-oczodolowa-gorna', 'otwor-okragly', 'otwor-owalny', 'otwor-kolcowy', 'otwor-poszarpany', 'nerw-wzrokowy', 'nerw-okoruchowy', 'nerw-odwodzacy', 'nerw-oczny', 'nerw-szczekowy', 'nerw-zuchwowy']), tylny=dict(cel=(16, -76, 1500), szer=66, wys=50, az=206, el=44, strona=-1, pod=['przewod-sluchowy-wewnetrzny', 'otwor-szyjny', 'kanal-nerwu-podjezykowego', 'otwor-wielki', 'nerw-twarzowy', 'nerw-przedsionkowo-slimakowy', 'nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy', 'nerw-podjezykowy']), spod=dict(cel=(22, -84, 1494), szer=104, wys=78, az=10, el=-72, strona=1, pod=['otwor-owalny', 'otwor-kolcowy', 'otwor-poszarpany', 'otwor-szyjny', 'otwor-rylcowo-sutkowy', 'otwor-wielki', 'nerw-zuchwowy', 'nerw-twarzowy', 'nerw-bledny', 'nerw-podjezykowy'])),
+    tlo={**CICHO, **{k: 'pelny' for k in ('cz-pod', 'cz-otw', *CZN, *MJ)}, **OBCE}, napisow=12, podpisy=[rejestry()[x]['pl'] for x in OTW])
+O.dodaj_widok('s-otwor-szyjny', 'otwór szyjny', az=206, el=46, cel=(24, -77, 1497), szer=58, wys=44, strona=1, miejsca=PRZEZ, naturalne=1, zostan=['cz-pod', 'cz-szy'], nic=[dict(id='sz-gora', n='od środka', start=True), dict(id='sz-spod', n='od spodu')], kadry={'sz-gora': dict(cel=(24, -77, 1497), szer=58, wys=44, az=206, el=46, tlo={'zwoj-dolny-nerwu-blednego': 'brak', 'zwoj-dolny-nerwu-jezykowo-gardlowego': 'brak'}), 'sz-spod': dict(cel=(27, -82, 1488), szer=70, wys=54, az=30, el=-52)},
+    tlo={**CICHO, **{k: 'pelny' for k in ('cz-pod', 'cz-szy', 'nerw-jezykowo-gardlowy', 'nerw-bledny', 'nerw-dodatkowy', 'nerw-podjezykowy', 'zwoj-gorny-*', 'zwoj-dolny-*', 'otwor-szyjny', 'czesc-przysrodkowa-otworu-szyjnego', 'czesc-boczna-otworu-szyjnego', 'kanal-nerwu-podjezykowego')}, **OBCE}, podpisy=['część przyśrodkowa otworu szyjnego', 'część boczna otworu szyjnego', 'nerw językowo-gardłowy', 'nerw błędny', 'nerw dodatkowy', 'zwój górny nerwu językowo-gardłowego', 'zwój górny nerwu błędnego', 'nerw podjęzykowy'])
 if __name__ == '__main__': O.zapisz()

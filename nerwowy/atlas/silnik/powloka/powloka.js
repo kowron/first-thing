@@ -83,7 +83,7 @@ export class Powloka {
   /** przełącznik widoków okolicy: same nazwy w jednym rzędzie, bieżąca na jasnym polu. Pokazuje się tylko tam, gdzie widoki są */
   rysWidoki() {
     const A = this.A, W = A.widokiOkolicy(), t = A.widokTeraz(), k = A.okol + '|' + W.map(w => w.id).join(); this.widoki.hidden = W.length < 2; this.el.classList.toggle('an-ma-widoki', W.length > 1); if (W.length < 2) return;
-    if (this.widoki.dataset.k !== k) { this.widoki.dataset.k = k; this.widoki.replaceChildren(h('div', { class: 'an-widoki-rz an-szklo' }, W.map(w => h('button', { type: 'button', role: 'radio', 'data-w': w.id, onclick: () => A.ustWidok(w.id) }, w.n)))); }
+    if (this.widoki.dataset.k !== k) { this.widoki.dataset.k = k; this.widoki.replaceChildren(h('div', { class: 'an-widoki-rz an-szklo' }, W.map(w => h('button', { type: 'button', role: 'radio', 'data-w': w.id, onclick: () => A.ustWidok(w.id, { skad: 'pasek' }) }, w.n)))); }
     if (!this.obW) { this.obW = new ResizeObserver(() => this.wybranyWDostepie()); this.obW.observe(this.widoki); this.widoki.addEventListener('scroll', () => this.brzegiWidokow(), { passive: true }); }
     const rz = this.widoki.firstElementChild; if (this.rzW !== rz) { if (this.rzW) this.obW.unobserve(this.rzW); this.obW.observe(this.rzW = rz); }
     for (const b of this.widoki.querySelectorAll('button')) { const jest = b.dataset.w === t.id; if (b.getAttribute('aria-checked') !== String(jest)) { b.setAttribute('aria-checked', String(jest)); if (jest && this.widoki.scrollWidth > this.widoki.clientWidth + 2) this.widoki.scrollTo({ left: b.offsetLeft - (this.widoki.clientWidth - b.offsetWidth) / 2, behavior: A.bez ? 'auto' : 'smooth' }); } }

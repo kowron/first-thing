@@ -70,7 +70,7 @@ def sprawdz_bryly(plik):
     return B, U
 
 
-POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa', 'tkanka', 'takze', 'strumien', 'zostan', 'kadry', 'podpisy', 'moje', 'ciecie', 'plyta', 'barwy'}; POLA_SPOJRZENIA = {'miesnieN', 'wybInne', 'naturalne', 'nazwyBryl', 'cykl', 'nerwyB', 'przez', 'nic', 'napisow', 'strumien', 'zostan', 'tkanka', 'zdj', 'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok', 'barwy', 'kadry'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
+POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa', 'tkanka', 'takze', 'strumien', 'zostan', 'kadry', 'podpisy', 'moje', 'ciecie', 'plyta', 'barwy', 'naturalne', 'gleb', 'napisow', 'miejsca', 'nic'}; POLA_SPOJRZENIA = {'stoj', 'miejsca', 'miesnieN', 'wybInne', 'naturalne', 'nazwyBryl', 'cykl', 'nerwyB', 'przez', 'nic', 'napisow', 'strumien', 'zostan', 'tkanka', 'zdj', 'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok', 'barwy', 'kadry'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
 def sprawdz_widok(D):
     """literówki w widoku i tle okolicy: silnik nieznaną nazwę po prostu pominie, więc trzeba je złapać tutaj"""
     w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []} | set(nazwy_brył()) | GRUPY
@@ -78,7 +78,7 @@ def sprawdz_widok(D):
     W += [f'widok: nieznane pole „{k}”' for k in set(w)-POLA_WIDOKU]
     for gdzie, tlo in [('tlo', w.get('tlo') or {})]+[(f"glebokosc/{g.get('id')}", g.get('tlo') or {}) for g in w.get('glebokosc') or []]+[(f"widok {g.get('id')}", g.get('tlo') or {}) for g in w.get('widoki') or []]:
         for k, v in tlo.items():
-            if '*' not in k and k not in WARSTWY and k not in bry: W.append(f'{gdzie}: nie ma warstwy, bryły ani struktury „{k}”')
+            if '*' not in k and k not in WARSTWY and k.removeprefix('=') not in bry: W.append(f'{gdzie}: nie ma warstwy, bryły ani struktury „{k}”')
             if '*' in k and k != '*' and w.get('podstawa') and not any(re.match('^'+k.replace('*', '.*')+'$', x) for x in bry): W.append(f'{gdzie}: wzór „{k}” do niczego nie pasuje')
             if not (v in ('pelny', 'duch', 'brak') or isinstance(v, (int, float)) and 0 <= v <= 2): W.append(f'{gdzie}: „{k}”: {v!r} – dozwolone: pelny, liczba 0–1, brak')
     from zbuduj import widoki_scen; WI = widoki_scen(); R = rejestry(); znane = {slug(q['pl']) for q in R.values()} | set(R)

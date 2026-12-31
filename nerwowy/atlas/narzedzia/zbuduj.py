@@ -343,6 +343,7 @@ def nerwy():
     # widoki okolicy: ujęcie z pliku okolicy + struktury i podpisy z listy `widoki` w plikach scen; pierwszy to zwykłe spojrzenie okolicy
     WI = widoki_scen(); jest_ = lambda L: [s_ for s_ in L if s_ in mam or any(g_['id'] == s_ for g_ in gr)]
     for k, q in ok.items():
+        if 'widoki' not in q and q.get('naturalne'): q['widoki'] = []                    # okolica z jednym ujęciem, ale z prawdziwej tkanki albo z cięciem
         if 'widoki' not in q: continue
         W_ = []; pt_ = {b for b, w in opB.items() if w.get('wid') and w['ok'] == k}; zp_ = {i for i, p in enumerate(S) if pt_ & set(p.get('bryly') or [])}-set(q.get('st', [])); q['st'] = sorted({*q.get('st', []), *zp_}); q['gr'] = list(dict.fromkeys([*q.get('gr', []), *(g_['id'] for g_ in gr if pt_ & set(g_.get('bryly') or []))]))          # struktura, która ma pole na przekroju, należy do okolicy
         for w in q.pop('widoki'):
@@ -352,7 +353,7 @@ def nerwy():
         # bryły z cudzych plików i ze wspólnej podstawy: te, których scena nie ma wśród własnych ani w podpisach, są cieniem w tle (tb); te, które mają tu samo pole na przekroju, w bryłach się nie pokazują (tn). Zmienia to wpis w tlo okolicy albo widoku
         obce_ = lambda I: sorted(i for i in I if S[i]['plik'] != k[2:].replace('-', '_') and S[i].get('bryly'))
         if q.get('podstawa'): sc_ = SC.get(k, {}); wsz_ = {i for w in WI.values() if w.get('okolica') == k for s_ in w.get('struktury', []) for i in mam.get(s_, [])}; wl_ = {i for s_ in [*sc_.get('wlasne', []), *sc_.get('podpisy', [])] for i in [*mam.get(s_, []), *next((g_['cz'] for g_ in gr if g_['id'] == s_), [])]}; tn_ = zp_-wsz_-wl_; q.update({x: L for x, L in (('tb', obce_(set(q['st'])-wl_-tn_)), ('tn', obce_(tn_))) if L})
-        if W_: q['widoki'] = [{'id': 'calosc', 'n': q.get('nazwa') or 'całość', 'pod': jest_([slug(x) for x in pp_]) if (pp_ := q.get('podpisy')) else q.get('pod', []), **{x: q.pop(x) for x in ('kadry', 'ciecie', 'plyta', 'barwy') if q.get(x)}}, *W_]; q.pop('podpisy', None)
+        if W_ or q.get('naturalne'): q['widoki'] = [{'id': 'calosc', 'n': q.get('nazwa') or 'całość', 'pod': jest_([slug(x) for x in pp_]) if (pp_ := q.get('podpisy')) else q.get('pod', []), **{x: q.pop(x) for x in ('kadry', 'ciecie', 'plyta', 'barwy', 'naturalne', 'gleb', 'napisow', 'miejsca', 'nic') if q.get(x) not in (None, [], {})}}, *W_]; q.pop('podpisy', None)
         q.pop('nazwa', None)
         for g_ in q.get('glebokosc') or []:
             if g_.get('podpisy'): g_['pod'] = jest_([slug(x) for x in g_.pop('podpisy')])

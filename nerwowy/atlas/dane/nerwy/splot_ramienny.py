@@ -46,4 +46,23 @@ O.nerw('korzeń przyśrodkowy nerwu pośrodkowego', [(133.5, -94, 1297), (143, -
 O.pole('ramie-boczne', [((222, -70, 1290), (226, -72, 1185), 36)], obok=['ramie-tylne', 'ramie-przysrodkowe', 'przedramie-boczne'], s_='46')
 O.karta('nerw pachowy', skad='pęczek tylny splotu ramiennego', porusza='m. naramienny, m. obły mniejszy', czuje='skóra nad m. naramiennym', uszkodzenie='prawie nie da się odwieść ramienia', strony='45–46',
         droga=['przed m. podłopatkowym', 'razem z tętnicą okalającą ramię tylną mija otwór czworoboczny', 'okrąża kość ramienną na szyjce chirurgicznej'])
+# ——— ciasne miejsca, przez które idą nerwy (s. 38, 43, 45, 73, 62, 55–56) ———
+from _obwod import *
+W = 's-przejscia-konczyny-gornej'; N0 = 'naramienny-obojczykowa'
+NC, KD = przejscia(O, W, 'prz-kg', [
+    ('pochyle', 'mięśnie pochyłe', 'szczelina tylna mięśni pochyłych', (37, -86, 1373), 15, (.82, -.35, -.45), dict(cel=(42, -90, 1372), szer=96, wys=74, az=72, el=10, tlo={'obojczyk': 'brak', 'lopatka': 'brak'}, pod=['szczelina-tylna-miesni-pochylych', 'pien-gorny-splotu-ramiennego', 'pien-srodkowy-splotu-ramiennego', 'pien-dolny-splotu-ramiennego']), dict(od=['splot ramienny'], spl=.36, s='38')),
+    ('lopatka', 'wcięcie łopatki', 'wcięcie łopatki', (107, -60.4, 1326.2), 4.6, (.77, .54, -.33), dict(cel=(108, -58, 1325), szer=66, wys=50, az=196, el=50, tlo={'obojczyk': 'brak', 'klatka': 'brak'}, pod=['wciecie-lopatki', 'nerw-nadlopatkowy']), dict(od=['nerw nadłopatkowy'], s='43')),
+    ('czworo', 'otwór czworoboczny', 'otwór czworoboczny', (171, -60, 1291.5), 9, (.95, .3, 0), dict(cel=(170, -56, 1284), szer=112, wys=86, az=158, el=-14, pod=['otwor-czworoboczny', 'nerw-pachowy', 'nerw-promieniowy']), dict(od=['nerw pachowy'], spl=.8, s='45')),
+    ('promieniowy', 'bruzda n. promieniowego', 'bruzda nerwu promieniowego', pkt('bruzda-nerwu-promieniowego'), 6.5, (.45, .18, -.87), dict(cel=(193, -62, 1155), szer=150, wys=135, az=168, el=4, pod=['bruzda-nerwu-promieniowego', 'nerw-promieniowy']), dict(jest=1)),
+    ('lokciowy', 'bruzda n. łokciowego', 'bruzda nerwu łokciowego', pkt('bruzda-nerwu-lokciowego'), 5, (.05, -.22, -.97), dict(cel=(200, -62, 1040), szer=110, wys=84, az=196, el=6, pod=['bruzda-nerwu-lokciowego', 'nerw-lokciowy']), dict(jest=1)),
+    ('nadgarstek', 'kanał nadgarstka', 'kanał nadgarstka', pkt('kanal-nadgarstka'), 11, (.13, -.18, -.97), dict(cel=(254, -132, 788), szer=100, wys=78, az=-14, el=-24, pod=['kanal-nadgarstka', 'nerw-posrodkowy', 'nerw-lokciowy']), dict(jest=1, spl=.5, gora=(1, .25, 0)))],
+    [('t-podobojczykowa', 'tętnica podobojczykowa', dict(b=.8)), ('t-okalajaca-ramie-tylna', 'tętnica okalająca ramię tylna', dict(b=.75)), ('t-gleboka-ramienia', 'tętnica głęboka ramienia', {}),
+     ('t-nadlopatkowa', 'tętnica nadłopatkowa', dict(P=[(63, -100, 1353), (78, -92, 1348), (88, -80, 1343), (99, -68.5, 1337.5), (106.5, -60, 1333.5), (114, -52.5, 1326), (124, -48.5, 1318), (133, -46, 1312)], r=(1.5, 1.3)))])
+tasma(O, [W], 'prz-kg', 'wiezadlo-poprzeczne', 'więzadło poprzeczne łopatki górne', [(100.5, -50.8, 1323.6), (104.6, -56.5, 1330.2), (107.6, -63, 1332.2), (110.5, -70, 1331.6)], [(.5, 2.4), (.45, 1.7), (.45, 1.7), (.5, 2.6)])
+KM = ['pochyly-przedni', 'pochyly-srodkowy', 'pochyly-tylny', 'obly-mniejszy', 'obly-wiekszy', 'trojglowy-ramienia-dluga', 'odwracacz', 'nawrotny-obly-ramienna', 'nawrotny-obly-lokciowa', 'kruczo-ramienny', 'troczek-zginaczy']
+O.widok['nazwa'] = 'splot'
+PRZEZ = {'szczelina-tylna-miesni-pochylych': ['pien-gorny-splotu-ramiennego', 'pien-srodkowy-splotu-ramiennego', 'pien-dolny-splotu-ramiennego'], 'wciecie-lopatki': ['nerw-nadlopatkowy'], 'otwor-czworoboczny': ['nerw-pachowy'], 'bruzda-nerwu-promieniowego': ['nerw-promieniowy'], 'bruzda-nerwu-lokciowego': ['nerw-lokciowy'], 'kanal-nadgarstka': ['nerw-posrodkowy']}
+TE = ['galaz-brzuszna-nerwu-rdzeniowego', 'pien-*-splotu-ramiennego', 'peczek-*-splotu-ramiennego', 'korzen-*-nerwu-posrodkowego', 'nerw-nadlopatkowy', 'nerw-pachowy', 'nerw-miesniowo-skorny', 'nerw-posrodkowy', 'nerw-lokciowy', 'nerw-promieniowy', 'galaz-gleboka-nerwu-promieniowego', *PRZEZ]
+O.dodaj_widok(W, 'ciasne miejsca', az=150, el=4, cel=(150, -85, 1085), szer=330, wys=690, strona=0, bok='L', naturalne=1, miejsca=PRZEZ, zostan=['prz-kg'], nic=[dict(id='calosc', n='całość', start=True), *NC], kadry={'calosc': dict(cel=(150, -85, 1085), szer=330, wys=690, az=150, el=4), **KD},
+    tlo={**CICHO, **{k: 'pelny' for k in (*TE, 'kregoslup', 'klatka', 'lopatka', 'obojczyk', 'kosci_reki', 'kosc-ramienna', 'kosc-promieniowa', 'kosc-lokciowa', 'prz-kg', *KM)}}, napisow=9, podpisy=[rejestry()[x]['pl'] for x in PRZEZ])
 if __name__ == '__main__': O.zapisz()
