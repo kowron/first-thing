@@ -19,7 +19,7 @@ export default polaczenia({
     mozgowie = mózgowie | nerwy-czaszkowe = nerwy czaszkowe
     rdzen-kregowy = rdzeń kręgowy | nerwy-rdzeniowe = nerwy rdzeniowe
     | zwoje = zwoje
-    ~obie = ma część ośrodkową / i obwodową |
+    ~obie = układ autonomiczny ma część / ośrodkową i obwodową |
     mozgowie#osrodki = ośrodki w mózgowiu | pien-wspolczulny = pień współczulny
     rdzen-kregowy#osrodki = ośrodki w rdzeniu | sploty-ukladu-autonomicznego = sploty autonomiczne
   `,

@@ -4,7 +4,7 @@ Paczki: `p-slupy-jader` (39), `p-splot-szyjny` (6), `p-komora-trzecia-polaczenia
 
 ## Nowy wygląd: plansza dróg
 
-Cała rodzina połączeń i obiegu (95 schematów) rysuje się na podkładzie anatomicznym. Zapis bez zmian (`uklad`, `polaczenia`, `karty`), wygląd włącza pole `plansza`; opis wszystkich opcji jest w nagłówku `rdzen/rodziny/plansza.js`, miejsca i tory wspólne w `rdzen/plansze.js`.
+Cała rodzina połączeń i obiegu (97 schematów) rysuje się na podkładzie anatomicznym. Zapis bez zmian (`uklad`, `polaczenia`, `karty`), wygląd włącza pole `plansza`; opis wszystkich opcji jest w nagłówku `rdzen/rodziny/plansza.js`, miejsca i tory wspólne w `rdzen/plansze.js`.
 
 - **Podkłady z wolumenu** (`malarz/drogi.py`, Allen Human Reference Atlas – 3D, CC BY 4.0): `tyl`, `tyl-mozdzek`, `polkula`, `polkula-wzgorze`, `pien`, `mozdzek`, `bok`, `pien-bok`, `limbiczny`, `mozdzek-bok`, `powierzchnia`, `gora`. Miejsca w mm (x od linii pośrodkowej, y do przodu, z w górę od spoidła przedniego).
 - **Podkłady z naszej postaci** (`malarz/wnetrze.py`, BodyParts3D, CC BY 4.0): głowa przecięta pośrodku i nakładka z okiem i gruczołami, szyja z boku, tułów, klatka z sercem, klatka z przełykiem, brzuch z aortą, miednica z boku, ciało z nerwami (nerwy z własnych torów `dane/nerwy/gotowe`), oko z mięśniami. Miejsca liczone ze współrzędnych tej samej postaci.
@@ -42,6 +42,7 @@ Cała rodzina połączeń i obiegu (95 schematów) rysuje się na podkładzie an
 - `s-uklad-siatkowaty-pobudzajacy` – nic nie czytane od nowa. Z wiedzy ogólnej: tor przez niskowzgórze.
 - `s-twor-siatkowaty-polaczenia` – sprawdzone z opisem (t. IV): jądra i pola nakrywki (167). Z wiedzy ogólnej: tory połączeń.
 - `s-droga-korowo-jadrowa` – sprawdzone z opisem (t. IV): włókna skrzyżowane i nieskrzyżowane; do dolnej części jądra VII tylko z przeciwległej półkuli (413–414); bieg przyśrodkowo w odnodze mózgu (240). Z wiedzy ogólnej: poziom odejścia włókien do poszczególnych jąder.
+- `s-slupy-jader` – sprawdzone z opisem (t. IV): dwa słupy jąder ruchowych, tylno-przyśrodkowy w istocie szarej środkowej, przednio-boczny głębiej (171, 173). Z wiedzy ogólnej: położenie jąder w mm; słup pokazany jako jego jądra we wspólnej barwie.
 - `s-peczek-podluzny-przysrodkowy` – sprawdzone z opisem (t. IV): skład i położenie (248–250), ośrodki przy górnym końcu (167, 243–247). Z wiedzy ogólnej: szerokość pęczka.
 - `s-kolano-nerwu-twarzowego` – sprawdzone z opisem (t. IV): włókna idą w górę po przyśrodkowej stronie jądra VI, potem za nim, i tworzą wzgórek (183–184). Z wiedzy ogólnej: tor nerwu pośredniego w tym przekroju.
 - `s-kora-mozdzku-obwod` – sprawdzone z opisem (t. IV): wejścia i połączenia komórek (209–212). Z wiedzy ogólnej: która z narysowanych komórek jest omawiana (jedna z pięciu gruszkowatych).
@@ -74,6 +75,7 @@ Cała rodzina połączeń i obiegu (95 schematów) rysuje się na podkładzie an
 - `s-droga-smakowa` – sprawdzone z opisem (t. IV): do przeciwległego wzgórza (411). Z wiedzy ogólnej: poziom przejścia na drugą stronę; zwoje i kubki poza półkulą są umowne.
 - `s-pien-a-uklad-limbiczny` – sprawdzone z opisem (t. IV): jądro pasma samotnego wysyła włókna do śródmózgowia, podwzgórza i ciała migdałowatego (178) – cel zmieniony z „układu limbicznego” na ciało migdałowate. Z wiedzy ogólnej: „układ limbiczny” jako klamra: przegroda, zakręt obręczy, hipokamp.
 - `s-uklad-pozapiramidowy` – sprawdzone z opisem (t. IV): siatkowo-rdzeniowa boczna skrzyżowana, przyśrodkowa nie (111); przedsionkowo-rdzeniowa przyśrodkowa skrzyżowana, boczna nie (112); czerwienno-rdzeniowa skrzyżowana (110, 247). Z wiedzy ogólnej: ułożenie dróg obok siebie w rdzeniu (rozsunięte, żeby było je widać).
+- `s-jadra-podstawne-podzial` – nic nie czytane od nowa. Z wiedzy ogólnej: jądro półleżące leży naprawdę z przodu, tu jest rzutowane na przekrój przez wzgórze; pozostałe jądra mają obrys z wolumenu.
 - `s-komora-trzecia-polaczenia` – nic nie czytane od nowa. Z wiedzy ogólnej: kształt komór z wolumenu, strzałki umowne.
 - `s-krazenie-plynu` – nic nie czytane od nowa. Z wiedzy ogólnej: zbiorniki i ziarnistości – miejsca przybliżone.
 
@@ -129,7 +131,7 @@ Cała rodzina połączeń i obiegu (95 schematów) rysuje się na podkładzie an
 - `p-splot-szyjny`: **komplet** (6 – szyjny i krzyżowy jako splot z korzeniami; klatka piersiowa, sercowy, trzewny i podbrzuszny dolny jako schematy połączeń, bo to sploty bez korzeni).
 - `p-komora-trzecia-polaczenia`: **komplet** (7).
 - Regresja po zmianach wspólnego kodu (wszystkie 96 ówczesnych schematów): 96 ✓, jedna poprawka (przekrój rdzenia ucięty na telefonie). Schematy połączeń i obiegu sprawdzone ponownie po poprawce grotów.
-- `s-slupy-jader`: pasy jako rysunek `narzad`, nie węzły. `s-uklad-pozapiramidowy`: bez przełącznika „po uszkodzeniu” (kod go nie ma).
+- `s-slupy-jader`: słupy jako jądra na pniu (plansza `pien`). `s-uklad-pozapiramidowy`: bez przełącznika „po uszkodzeniu” (kod go nie ma).
 - „Podział układu nerwowego”: na szerokim ekranie zwarty układ 2 × 2 (ośrodkowy, obwodowy, pas autonomiczny).
 
 ## Zmiany we wspólnym kodzie (opis zapisu: nagłówek `rdzen/rodziny/polaczenia.js`)
@@ -146,7 +148,7 @@ Cała rodzina połączeń i obiegu (95 schematów) rysuje się na podkładzie an
 - Nie ma: przełącznika dwóch stanów albo wariantów (ciepło–zimno, trzy drogi dźwięku, dwie teorie śródchłonki), zamykania przewężenia palcem, stopniowego odsłaniania.
 
 ## Lista „do sprawdzenia” (anatomia)
-1. Słupy jąder: słup przednio-boczny narysowany bledszym pasem obok i pod autonomicznym (w książce: głębiej, w bocznej części nakrywki).
+1. Słupy jąder: słup przednio-boczny w ciemniejszej barwie, w rzucie od tyłu nakłada się na jądra czuciowe (w książce: głębiej, w bocznej części nakrywki).
 2. Jądro czerwienne: drogi czerwienno-siatkowa i czerwienno-oliwkowa poprowadzone od całego jądra (książka nie mówi, z której części); kora, istota czarna itd. tylko w karcie.
 3. Jądra przedsionkowe: rdzeniowa tylko od jądra bocznego (częściowo dolne i przyśrodkowe – w karcie); włókna zwoju do móżdżku tylko w karcie; jeden węzeł dla III, IV i VI; droga do wzgórza przerywana.
 4. Twór siatkowaty: połączenie móżdżek → twór bez nazwy; układ pobudzający przez „wzgórze i niskowzgórze” do kory.
