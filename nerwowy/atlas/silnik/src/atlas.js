@@ -276,7 +276,7 @@ export class Atlas {
   widok(n) { const [az, el] = { przod: [this.W.kamera.az, this.W.kamera.el], tyl: [180, 0], lewy: [90, 0], prawy: [-90, 0], gora: [0, 82], dol: [0, -82] }[n]; return this.K.lec({ az, el }, this.bez ? 0 : 700); }
   /** kadr okolicy z danych (cel, szer, wys, az, el): na tablecie i komputerze temat odsuwa się od kolumny napisów (strona: 1 – napisy po prawej, -1 – po lewej, 0 – po obu); tel i pion – poprawki na wąskie ekrany */
   kadrOkolicy(q, uj = {}) {
-    const [w, h] = this.K.wolne(), waski = this.urz === 'telefon', pion = h > w, z = this.zWidokiem(q), k = { ...z, ...(pion ? z.pion : null), ...(waski ? z.tel : null), ...uj }, st = waski ? 0 : k.strona || 0, uzyt = waski ? 1 : st ? (pion ? .70 : .72) : pion ? .80 : .74, skala = Math.min(w * uzyt / k.szer, h * (waski ? .8 : .94) / (k.wys || k.szer)), a = k.az * Math.PI / 180, dx = st * Math.min(w * .11, 150) / skala;
+    const [w, h] = this.K.wolne(), waski = this.urz === 'telefon', pion = h > w, z = this.zWidokiem(q), k = { ...z, ...(pion ? z.pion : null), ...(waski ? z.tel : this.K.H < 480 ? z.niski : null) /* telefon poziomo */, ...uj }, st = waski ? 0 : k.strona || 0, uzyt = waski ? 1 : st ? (pion ? .70 : .72) : pion ? .80 : .74, skala = Math.min(w * uzyt / k.szer, h * (waski ? .8 : .94) / (k.wys || k.szer)), a = k.az * Math.PI / 180, dx = st * Math.min(w * .11, 150) / skala;
     return { az: k.az, el: k.el, cel: [k.cel[0] + Math.cos(a) * dx, k.cel[1] + Math.sin(a) * dx, k.cel[2]], skala };
   }
   /** lot: 'calosc' | {cel:[x,y,z], szer, wys (mm), az, el} | nazwa okolicy ze spisu; o: czas w ms albo {czas, az, el} – inne ujęcie tej samej okolicy */

@@ -51,7 +51,7 @@ export class Powloka {
   zdarzenie(n, ...a) { const f = this.A.na[n]; return f && f(...a); }
   blad(e, cicho) { if (cicho) console.warn(e); else this.A.blad(e); }
   komunikat(t, ms = 5200) { if (this.kom) this.kom.remove(); const k = this.kom = h('div', { class: 'an-komunikat an-mleko', role: 'status' }, t); this.el.append(k); setTimeout(() => k.remove(), ms); }
-  klasy() { const u = this.A.urz, c = this.el.classList; c.toggle('an-tel', u === 'telefon'); c.toggle('an-tab', u === 'tablet'); c.toggle('an-komp', u === 'komputer'); c.toggle('an-pion', this.el.clientHeight > this.el.clientWidth); }
+  klasy() { const u = this.A.urz, c = this.el.classList; c.toggle('an-tel', u === 'telefon'); c.toggle('an-tab', u === 'tablet'); c.toggle('an-komp', u === 'komputer'); c.toggle('an-pion', this.el.clientHeight > this.el.clientWidth); c.toggle('an-niski', this.el.clientHeight < 480 && u !== 'telefon'); }
   get tel() { return this.A.urz === 'telefon'; }
   get arkusz() { return this.tel || (this.el.clientHeight > this.el.clientWidth && this.el.clientWidth < 700); }              // karta jako arkusz od dołu; na tablecie, także w pionie, stoi z boku
 
@@ -115,7 +115,7 @@ export class Powloka {
   /** ile ekranu zajmują nakładki: środek obrazu przesuwa się do wolnego miejsca. Tablet w pionie: karta stoi u góry, więc obraz idzie pod nią na całą szerokość, a nie na wąski pas obok */
   marginesy(odRazu) { const wd0 = this.A.widokTeraz(), jest = this.karta.classList.contains('an-jest') && !(wd0 && wd0.ciecie && this.el.classList.contains('an-pion') && !this.tel),          // przekrój na tablecie w pionie: karta mieści się nad obrazem, nic się nie przesuwa
       zm = !!this.gora.querySelector('.an-zmysly'),
-      g = this.tel ? (zm ? 122 : this.widoki.hidden ? 58 : 104) : zm && this.el.classList.contains('an-pion') ? 56 : 0, zw = !this.gleb.hidden && this.gleb.classList.contains('an-zwarta') && (this.tel ? Math.ceil(this.gleb.children.length / 2) * 32 + 8 + 56 : this.el.classList.contains('an-pion') ? 78 : 0), wd = (this.tel || this.widoki.hidden ? 0 : 62) + zw,                    // zwarta legenda (do sześciu barw) stoi w rzędach pod obrazem
+      g = this.tel ? (zm ? 122 : this.widoki.hidden ? 58 : 104) : zm && this.el.classList.contains('an-pion') ? 56 : 0, zw = !this.gleb.hidden && this.gleb.classList.contains('an-zwarta') && (this.tel ? Math.ceil(this.gleb.children.length / 2) * 32 + 8 + 56 : this.el.classList.contains('an-pion') ? 78 : 0), wd = (this.tel || this.widoki.hidden || (this.el.classList.contains('an-niski') && !jest) ? 0 : 62) + zw,                    // zwarta legenda (do sześciu barw) stoi w rzędach pod obrazem
       bez = { gora: g, dol: wd, lewy: 0, prawy: 0 }; this.A.pasyE = { gora: this.tel ? (jest && this.arkusz ? 60 : g) : this.el.clientHeight > this.el.clientWidth ? 66 : 0, dol: wd && !(jest && this.arkusz) ? wd + 4 : 0 }; this.A.margines(!jest ? bez : this.arkusz ? { ...bez, dol: Math.min(this.karta.offsetHeight + 8, this.el.clientHeight * .5) } : this.el.classList.contains('an-pion') && this.karta.offsetHeight < this.el.clientHeight * .46 ? { ...bez, gora: Math.max(g, 84 + this.karta.offsetHeight + 8) } : { ...bez, prawy: 316 + 20 }, { odRazu, baz: bez }); }
   /** prostokąty, na których nie wolno postawić napisu ani kropki: przyciski, tytuł, nić głębokości, licznik, a na ekranie pionowym także karta (pod nią jest jeszcze miejsce) */
   prostokaty() {
