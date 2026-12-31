@@ -415,3 +415,21 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Spis: 57 okolic + 1 jako spacer + 2 na ekranie oka = 60/60; widoki 160 + 4 na ekranie oka; schematy 324/324.
 - Pomocnik: trzy drobne poprawki powłoki i spaceru z tury 3 oraz tura 4 arkuszy (nowe widoki obwodowe).
 - Pracują: ucho (jedyny na najwyższym wysiłku), kontrola anatomii, wygląd schematów, odchudzanie ciężkich okolic, rdzeń, pomocnik – 11 punktów.
+
+### 31.12, ok. 15:00 – ucho po obróceniu przyjęte; trzecia wysyłka dnia w toku
+
+- Ucho (jedyny agent na najwyższym wysiłku) skończone, ostatni commit `41b13b4`. Obejrzane przeze mnie: `wizja/ucho-obrot-przed.jpg`,
+  `ucho-obrot-po.jpg`, `ucho-od-tylu.jpg`, `ucho-od-strony-czaszki.jpg`, `ucho-z-gory.jpg`, `spacer-ucho-mapa-obrocona.jpg` – przyjęte.
+  Zamiast płachty tłuszczu i kikuta jest zamknięty wycinek boku głowy: warstwy na brzegu, prawdziwa kość skroniowa z tomografii (ta sama,
+  z której są kosteczki i błędnik), okno w piramidzie, naczynia i nerwy VII/VIII. Trzy nowe widoki, mapka spaceru „z zewnątrz” z ikonką.
+- Waga ucha: 326 tys. trójkątów domyślnie (było 133 tys.), mapa spaceru 130 tys. Testy autora: scalenie 0/0, wybór 85 struktur, obrót na
+  trzech układach, spacer 18/18 i 189/189, arkusze 34 kadry. Nie sprawdzone: prawdziwe urządzenie.
+- Zostało po uchu (drobne): podpisy na tle modelu w pionie i na telefonie; nazwa warstwy pod przyciskiem na telefonie (pomocnik);
+  włosowe szpary na ślimaku przy największym zbliżeniu (`blednik.py`, do autora zmysłów); splot gardłowy widoczny w trąbce słuchowej
+  po zmianach szyi głębokiej (do sprawdzenia przy odchudzaniu).
+- Różnice preparatu wobec opisu podręcznikowego zostają (to prawdziwy preparat): długość przewodu, kąt kanału bocznego, położenie opuszki.
+- Agent ucha zmieniał pliki wspólne silnika i narzędzi (zgodnie wstecz, opis w `STAN.md`). Tego agenta nie wznawiać – dalsze drobiazgi
+  ucha idą do autora zmysłów.
+- Rdzeń: naprawa pustego ekranu (`d4a46bd`) i reszta poprawek (`f79a0bc`) w gałęzi; autor jeszcze rozszerza próbę wyboru.
+- Trzecia wysyłka dnia ruszyła (od HEAD z chwili startu, nie niżej niż `f79a0bc`) z dodatkowymi bramkami: wybór ze szukania/listy,
+  ucho od dołu, schematy w pionie i na telefonie.
