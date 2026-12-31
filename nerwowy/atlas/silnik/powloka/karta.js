@@ -8,6 +8,12 @@ const twarda = t => (typeof t === 'string' ? t.replace(/(^|[\s(])(nn?|gg?|zww?|m
 const lista = L => (L.length < 2 ? L[0] || '' : L.slice(0, -1).join(', ') + ' i ' + L[L.length - 1]);
 /** 'C5–C7, Th1' → ['C5', 'C6', 'C7', 'Th1'] */
 export function segmenty(t) { const W = []; for (const cz of String(t || '').replace(/[()]/g, '').split(/[,;]\s*/)) { const [a, b] = cz.trim().split(/[–-]/), i = KOLEJ.indexOf(a), j = KOLEJ.indexOf(b || a); if (i < 0 || j < i) return []; for (let k = i; k <= j; k++) W.push(KOLEJ[k]); } return W; }
+/** segmenty serii: wszystkich członów razem, od góry, ciągi sklejone w zakresy („Th1–Th11”, „C5–C7, Th1”); gdy któregoś nie da się odczytać – null */
+export function zakres(teksty) {
+  const M = new Set(); for (const t of teksty) { if (!t) continue; const L = segmenty(t); if (!L.length) return null; for (const s of L) M.add(KOLEJ.indexOf(s)); }
+  const C = []; for (const i of [...M].sort((a, b) => a - b)) { const o = C[C.length - 1]; if (o && o[1] === i - 1) o[1] = i; else C.push([i, i]); }
+  return C.map(([a, b]) => (a === b ? KOLEJ[a] : KOLEJ[a] + '–' + KOLEJ[b])).join(', ') || null;
+}
 /** krążki segmentów w barwach korzeni: splot ramienny ma stałe pięć złot (C5 najjaśniejszy … Th1 najciemniejszy), pozostałe od najwyższego do najniższego */
 function krazki(t) {
   const L = Array.isArray(t) ? t : segmenty(t), ram = L.length && L.every(s => ['C5', 'C6', 'C7', 'C8', 'Th1'].includes(s)), pis = s => s.replace(/\d+/, d => [...d].map(x => INDEKS[x]).join('')); if (!L.length || L.length > 6) return t && !Array.isArray(t) ? h('div', { class: 'an-segmenty' }, h('b', {}, /^[IVX]+$/.test(t) ? 'nerw czaszkowy ' + t : t)) : null;
@@ -30,7 +36,7 @@ export function opisStruktury(A, { L, G, klucz }) {
   if (K.droga && K.droga.length) W.push({ znak: 'trasa', tytul: 'Którędy biegnie', zdanie: K.droga[0] + (K.droga.length > 1 ? '…' : ''), lista: K.droga.length > 1 ? K.droga : null }); else if (miej.length) W.push({ znak: 'trasa', tytul: 'Biegnie przez', zdanie: miej.length === 1 ? nz(miej[0]) : lista(miej.slice(0, 2).map(nz)).length < 58 && miej.length === 2 ? lista(miej.map(nz)) : ile(miej.length, 'miejsce', 'miejsca', 'miejsc'), lista: miej.map(odn) });
   if (K.uszkodzenie) W.push({ znak: 'brak', tytul: 'Po uszkodzeniu', zdanie: K.uszkodzenie });
   const zr = rodz.filter(s => !(S.seg && (s.cz != null || s.rodzaj === 'korzen'))), skad = [K.skad || (!S.p && !bryla && zr.length ? lista(zr.slice(0, 4).map(nz)) : null), wl.length && !G ? 'włókna ' + lista(wl) : null].filter(Boolean);
-  return { tytul: Wielka(G ? G.pl : ser ? S.pl : nz(S)), la: ((G || S).la || '').replace(/^~/, ''), segmenty: G ? null : S.segr || S.seg, skad, uwaga: K.uwaga, opis: K.opis, wiersze: W, zrodlo: strony(K.strony || (G || S).s) };
+  return { tytul: Wielka(G ? G.pl : ser ? S.pl : nz(S)), la: ((G || S).la || '').replace(/^~/, ''), segmenty: G ? null : (ser && zakres(L.map(s => s.segr || s.seg))) || S.segr || S.seg, skad, uwaga: K.uwaga, opis: K.opis, wiersze: W, zrodlo: strony(K.strony || (G || S).s) };
 }
 /** opis karty dla struktury, która jest tylko w rejestrze (na schemacie, nie na postaci); R = id → [pl, la, skr, segmenty, włókna, strona, rodzic, inne nazwy] */
 export function opisZRejestru(R, id) {
