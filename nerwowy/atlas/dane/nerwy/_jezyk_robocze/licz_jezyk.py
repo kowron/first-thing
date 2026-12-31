@@ -1,7 +1,7 @@
 """Język z brodawkami (rzeźba własna, wymiary języka postaci): grzbiet z czterema rodzajami brodawek, bruzda graniczna, nasada z grudkami, nagłośnia, nerwy czuciowo-smakowe; osobno wycinek z jedną brodawką okoloną i jego przekrój → ../bryly/jezyk.npz, ../bryly/jezyk_przekroj.npz"""
 import sys, io; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
 from _bryly_wspolne import *; from scipy.spatial import cKDTree; from PIL import Image
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); rng = np.random.default_rng(12); B = {}; edt = nd.distance_transform_edt; SZYBKO = 'szybko' in sys.argv
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(12); B = {}; edt = nd.distance_transform_edt; SZYBKO = 'szybko' in sys.argv
 # ——— kształt: linia środkowa grzbietu (y, z), półszerokość i grubość wzdłuż niej ———
 GRZ = linia([(0, -169.5, 1454.2), (0, -167.0, 1457.0), (0, -160, 1460.6), (0, -150, 1464.6), (0, -140, 1466.8), (0, -130, 1466.2), (0, -121.5, 1462.0), (0, -115, 1454.6), (0, -111.4, 1446.5), (0, -109.6, 1438.5)], .1)[:, 1:]; SK = np.r_[0, np.cumsum(np.linalg.norm(np.diff(GRZ, axis=0), axis=1))]; LS = SK[-1]
 pol = lambda s: np.interp(s, [0, 1, 3, 7, 13, 21, 30, 40, 48, 56, 66, 80], [3.5, 6.2, 9.6, 13.6, 17.0, 19.3, 20.2, 20.4, 19.6, 17.6, 15.0, 13.4])

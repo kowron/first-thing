@@ -1,6 +1,6 @@
 """Druga część okolicy powiek: rzęsy, brew, więzadła, przegroda, dźwigacz z blaszkami, mięśnie tarczkowe, tętnice, przewodziki, łzy, brzeg oczodołu z boczną ścianą nosa → ../bryly/powieki2.npz (ok. minuty, po licz_powieki.py)."""
 from uklad import *; import trimesh, wspolne_siec as WS; from scipy.spatial import cKDTree
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); rng = np.random.default_rng(8); B = {}; W1 = lambda u, v: float(skora_w(np.array([u]), np.array([v]))[0]); PKT = dict(np.load(ROB/'pow_punkty.npz')); jed = lambda a: a/np.linalg.norm(a)
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(8); B = {}; W1 = lambda u, v: float(skora_w(np.array([u]), np.array([v]))[0]); PKT = dict(np.load(ROB/'pow_punkty.npz')); jed = lambda a: a/np.linalg.norm(a)
 def dod(id, q, a=None, w=None): v, t, n = q[:3]; B[id] = dict(v=v, t=t, n=n, a=np.full(len(v), .95) if a is None else a, w=np.zeros(len(v)) if w is None else w)
 def nagale(u, v, r): return np.array([u, v, np.sqrt(max(.01, r*r-u*u-v*v))])                                      # punkt na kuli o promieniu r przed gałką
 # ——— rzęsy i brew ———

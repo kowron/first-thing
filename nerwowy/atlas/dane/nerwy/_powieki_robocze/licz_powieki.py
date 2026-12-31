@@ -1,6 +1,6 @@
 """Powieki lewego oka warstwami: skóra z rzęsami i brwią, mięsień okrężny, tarczki z gruczołami, więzadła, przegroda, spojówka, gałka; narząd łzowy; brzeg oczodołu → ../bryly/powieki.npz. Ok. 3 min."""
 from uklad import *; from scipy.spatial import cKDTree
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); K = .25; S = Siec((-23.5, 30), (-22, 30), (-6, 37), K); P = S.punkty(); ks = S.ks; U, V = np.meshgrid(S.o[0], S.o[1], indexing='ij'); rng = np.random.default_rng(3); B = {}
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); K = .25; S = Siec((-23.5, 30), (-22, 30), (-6, 37), K); P = S.punkty(); ks = S.ks; U, V = np.meshgrid(S.o[0], S.o[1], indexing='ij'); rng = np.random.default_rng(3); B = {}
 W = skora_w(U, V); G = np.gradient(nd.gaussian_filter(W, 1.2), K); g = np.sqrt(1+G[0]**2+G[1]**2)[..., None]; w3 = P[:, 2].reshape(ks); dw = (w3-W[..., None])/g; ro = np.linalg.norm(P, axis=1).reshape(ks); sz = np.broadcast_to(szpara(U, V)[..., None], ks).astype('f4'); pr = np.broadcast_to(wycinek(U, V)[..., None], ks).astype('f4')
 gora = np.broadcast_to((V > np.interp(U.ravel(), [-14.2, 12.7], [-.9, .7]).reshape(U.shape))[..., None], ks); u3, v3 = np.broadcast_to(U[..., None], ks), np.broadcast_to(V[..., None], ks)
 szum = lambda mm, z=1: (lambda q: q/q.std())(nd.zoom(nd.gaussian_filter(rng.normal(size=tuple(n//3+2 for n in ks)), mm/K/3), 3, order=1)[:ks[0], :ks[1], :ks[2]]).astype('f4')

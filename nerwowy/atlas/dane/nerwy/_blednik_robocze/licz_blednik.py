@@ -1,7 +1,7 @@
 """Błędnik błoniasty zbudowany wewnątrz światła błędnika kostnego (te same kształty co w spacerze: ../bryly/ucho.npz): przewody półkoliste z bańkami, łagiewka, woreczek, przewód ślimakowy, przewód i worek śródchłonki, pola zmysłowe i nerwy → ../bryly/blednik.npz. Ok. 2 min."""
 import sys; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(Path(__file__).resolve().parents[1]/'_powieki_robocze')]
 from _bryly_wspolne import *; import trimesh, wspolne_siec as WS; from scipy.spatial import cKDTree
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); rng = np.random.default_rng(12); W = {}; U = {}
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(12); W = {}; U = {}
 for k_, b_ in wczytaj_bryly('ucho', pelne=True).items():
     v_, t_ = np.asarray(b_['v'], float), np.asarray(b_['t'], int); t_ = t_ if np.einsum('ij,ij->i', v_[t_[:, 0]], np.cross(v_[t_[:, 1]], v_[t_[:, 2]])).sum() > 0 else t_[:, ::-1]; U[k_] = dict(v=v_, t=t_, n=normalne(v_, t_))
 S = Siec((18.9, 36), (-89, -73.4), (1503.4, 1518.4), .1); P = S.punkty(); ks = S.ks

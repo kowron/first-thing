@@ -1,6 +1,6 @@
 """Dwa przekroje trąbki słuchowej: wzdłuż (pionowa płaszczyzna przez całą oś, od jamy bębenkowej do gardła) i w poprzek części chrzęstnej – zdjęcia tkanek policzone z pól trąbki → ../bryly/trabka_przekroj.npz"""
 from uklad import *; import io, trimesh; from PIL import Image; from skimage.draw import polygon2mask
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); Q = np.load(ROB/'trabka_pola.npz'); G = Siec((0, 1), (0, 1), (0, 1), float(Q['k'])); G.p0 = Q['p0']; edt = nd.distance_transform_edt; U = wczytaj_tk('ucho_tkanka'); JB = wczytaj_bryly('ucho', pelne=True)['jama-bebenkowa']; W = {}
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); Q = np.load(ROB/'trabka_pola.npz'); G = Siec((0, 1), (0, 1), (0, 1), float(Q['k'])); G.p0 = Q['p0']; edt = nd.distance_transform_edt; U = wczytaj_tk('ucho_tkanka'); JB = wczytaj_bryly('ucho', pelne=True)['jama-bebenkowa']; W = {}
 mies = lambda a, b, t: rgb(a)*(1-np.clip(t, 0, 1)[..., None])+rgb(b)*np.clip(t, 0, 1)[..., None]
 def zdjecie(id, p0, u, v, sz, wy, PX, zakres, wlokna):
     rng = np.random.default_rng(6); ks = (int(sz/PX), int(wy/PX)); I, J = np.meshgrid(np.arange(ks[0])*PX, np.arange(ks[1])*PX, indexing='ij'); X = p0+I.reshape(-1, 1)*u+J.reshape(-1, 1)*v; nn = np.cross(u, v); f = {k: G.nad(nd.gaussian_filter(Q[k], .5), X, 1).reshape(ks) for k in ('swi', 'chrz', 'blo', 'rurk', 'air', 'pod', 'kosc_', 's', 'nad', 'wal')}; z = X[:, 2].reshape(ks); x = X[:, 0].reshape(ks)

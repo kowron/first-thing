@@ -1,7 +1,7 @@
 """Wycinek języka z jedną brodawką okoloną, przecięty przez jej środek, w prawdziwej wielkości: rowek, kubki smakowe w jego ścianach, gruczoły surowicze pod dnem, nerw → ../bryly/jezyk_brodawka.npz, ../bryly/jezyk_przekroj.npz"""
 import sys, io; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
 from _bryly_wspolne import *; from scipy.spatial import cKDTree; from PIL import Image
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); rng = np.random.default_rng(21); Q = np.load(ROB/'jezyk_oko.npz'); OK = Q['oko'][1]; G, SK = Q['GRZ'], Q['SK']; i = int(np.searchsorted(SK, OK[1])); T = G[i+8]-G[i-8]; T /= np.linalg.norm(T)
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(21); Q = np.load(ROB/'jezyk_oko.npz'); OK = Q['oko'][1]; G, SK = Q['GRZ'], Q['SK']; i = int(np.searchsorted(SK, OK[1])); T = G[i+8]-G[i-8]; T /= np.linalg.norm(T)
 EA, EB, EC = np.array([1., 0, 0]), np.array([0, T[0], T[1]]), np.array([0, -T[1], T[0]]); EC = EC*np.sign(EC[2]); C0 = np.array([OK[0], *G[i]])-EC*.35; R0, ROW, GL = 1.28, .20, 1.22                                             # promień brodawki, szerokość i głębokość rowka
 do = lambda a, b, c: C0+np.outer(np.ravel(a), EA)+np.outer(np.ravel(b), EB)+np.outer(np.ravel(c), EC)
 def rozrzut(n, d, r):

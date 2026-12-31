@@ -1,7 +1,7 @@
 """Ślimak przecięty wzdłuż osi wrzecionka (płaszczyzna zawiera oś i pion): zdjęcie z pól błędnika i rysunku tkanek w każdym z pięciu przekrojów kanału → ../bryly/slimak_przekroj.npz"""
 import sys; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
 from _bryly_wspolne import *; import io, trimesh; from PIL import Image; from scipy.spatial import cKDTree as KD
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); Q = np.load(ROB/'blednik_pola.npz'); BAS, OSL = Q['BAS'], Q['OSL']; T = Siec((0, 1), (0, 1), (0, 1), .1); T.p0 = Q['p0']; rng = np.random.default_rng(5); edt = nd.distance_transform_edt
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); Q = np.load(ROB/'blednik_pola.npz'); BAS, OSL = Q['BAS'], Q['OSL']; T = Siec((0, 1), (0, 1), (0, 1), .1); T.p0 = Q['p0']; rng = np.random.default_rng(5); edt = nd.distance_transform_edt
 PX = .0085; e_o = OSL; e_p = np.array([0, 0, 1.])-OSL*OSL[2]; e_p /= np.linalg.norm(e_p); nn = np.cross(e_o, e_p); oo, pp = np.arange(-4.3, 4.1, PX), np.arange(-5.6, 5.4, PX); ks = (len(oo), len(pp)); O_, P_ = np.meshgrid(oo, pp, indexing='ij'); X = BAS+O_.reshape(-1, 1)*e_o+P_.reshape(-1, 1)*e_p; fV, fT = (T.nad(nd.gaussian_filter(Q[k], .6), X, 3).reshape(ks) for k in ('fV', 'fT'))
 sz = [szum2(ks, a, PX, rng) for a in (.012, .045, .14, .45, 1.2)]; mies = lambda a, b, t: rgb(a)*(1-np.clip(t, 0, 1)[..., None])+rgb(b)*np.clip(t, 0, 1)[..., None]; kol = np.zeros((*ks, 3), 'f4'); juz = np.zeros(ks, bool); czyje = {}
 def maluj(nz, m, b, lum=0.):

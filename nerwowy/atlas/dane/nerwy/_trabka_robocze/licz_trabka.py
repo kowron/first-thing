@@ -1,6 +1,6 @@
 """Trąbka słuchowa z chrząstką, ściana części nosowej gardła z wałem trąbkowym, podniebienie, podstawa czaszki rozcięta wzdłuż trąbki, trzy mięśnie z włókien → ../bryly/trabka.npz; pola do przekrojów → katalog roboczy"""
 from uklad import *; import trimesh, wspolne_siec as WS; from scipy.spatial import cKDTree; from scipy.interpolate import CubicSpline
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); rng = np.random.default_rng(3); B, F = {}, {}; edt = nd.distance_transform_edt
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(3); B, F = {}, {}; edt = nd.distance_transform_edt
 K = .32; S = Siec((-1.2, 38), (-146, -84), (1455, 1512), K); P = S.punkty(); ks = S.ks; x, y, z = (P[:, i].reshape(ks) for i in range(3)); r3 = lambda a: np.asarray(a).reshape(ks)
 def szum(mm): a = nd.gaussian_filter(rng.standard_normal(ks).astype('f4'), mm/K/2.2); return a/a.std()
 # ——— trąbka w układzie własnej osi ———

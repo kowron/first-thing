@@ -1,7 +1,7 @@
 """Wspólne dla klocków skóry. Układ własny: 1 jednostka = 0,1 mm; x wzdłuż przedniej ściany, y w głąb klocka (przód −17), z w górę (0 – powierzchnia). Grubości i wielkości ciałek są w prawdziwych stosunkach, skrócona jest tylko tkanka podskórna."""
 import sys; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
 from _bryly_wspolne import *; from scipy.spatial import cKDTree, Voronoi
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); XM, YM = 25., 17.; P0 = np.array([262., -140., 800.])
+ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/nerw/atlas/zm'); ROB.mkdir(parents=True, exist_ok=True); XM, YM = 25., 17.; P0 = np.array([262., -140., 800.])
 def rozrzut(d, rng, x=XM, y=YM, n=99999, prob=40000):
     """punkty na prostokącie nie bliżej siebie niż d"""
     W, S_ = [], {}
