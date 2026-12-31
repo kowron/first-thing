@@ -47,3 +47,5 @@
 .an .an-oko.an-nisko .an-oko-suwak input { width: clamp(90px, calc(100vw - 640px), 220px); }
 .an-oko.an-nisko.an-z-karta .an-oko-suwak { opacity: 0; pointer-events: none; }
 .an-oko.an-nisko .an-oko-w i { display: none; } .an .an-oko.an-nisko .an-oko-w span { font-size: 16.5px; }
+/* oczodół na telefonie: bryła zajmuje całą szerokość, więc nazwy leżą na niej – pod każdą jest miękkie tło */
+.an.an-tel .an-oko[data-dzial=oczodol] .an-oko-c { padding: 3px 5px; border-radius: 10px; background: rgba(247,243,252,.80); text-shadow: none; } .an.an-tel.an-noc .an-oko[data-dzial=oczodol] .an-oko-c { background: rgba(24,13,50,.66); }
