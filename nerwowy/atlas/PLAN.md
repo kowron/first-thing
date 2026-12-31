@@ -575,3 +575,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Zostaje w kolejce: `nerwy-ledzwiowe` na liście sceny splotu krzyżowego (uwaga, nie błąd), gałąź oponowa do opony przedniego dołu czaszki (punkt 9 kontroli), tura 5 część B, recenzenci kodu, wydanie końcowe.
 - Dysk: usunięte katalogi zakończonych prac (kopie są na gałęzi); wolne ok. 6 GB.
 - Punkty: 7/7 (głowa 2, rdzeń 1, tura 5A 1, wysyłka 1, tułów-resztki 1, mózgowie-szyja-spacer 1).
+
+### 31.12, 21:33 czasu warszawskiego – Tura 5 część A oddana (972092f); kolejka wyglądu
+- Przegląd zmysłów i mózgowia w nocy na tablecie, w telefonie poziomo i na komputerze – lista w `PRZEGLAD_ARKUSZE.md`. Obejrzałem dwa arkusze nocne (oko/oczodół, wnętrze pnia/śródmózgowie).
+- Moja ocena: (1) najważniejsze jest zachowanie po wyborze – reszta modelu ginie (w nocy w ciemność), podpisy niewybranych struktur zostają i wskazują smugi, kadr nie zbliża się do małej struktury (np. „Nerw wzrokowy” w oczodole, wstęgi we wnętrzu pnia); (2) telefon poziomo – model pod paskami; (3) wygląd: kość skroniowa jak tektura, skóra kreskówkowa, komora trzecia jako ciemna bryła, komora czwarta (grudka, kłaczek, splot naczyniówkowy), widoki za bliskie (trąbka, brzeg języka, kąt przyśrodkowy oka, międzymózgowie), ucho w pionie za małe.
+- NIE ruszać: szklana, składana gałka oczna na ekranie Oka – ten wygląd użytkownik zatwierdził; uwaga przeglądu o „fioletowym szkle” dotyczy właśnie jej.
+- Zlecone teraz (świeży pomocnik, średni wysiłek): powłoka na telefonie poziomo – model między paskami, nazwa suwaka, karta, karta w spacerze.
+- Kolejka na zwalniane punkty (po 2 naraz, bo to prace dla mocniejszego modelu): silnik – zachowanie po wyborze (średni wysiłek); zmysły – wygląd (wysoki); mózgowie – wygląd komór i międzymózgowia (średni/wysoki). Potem tura 5 część B, recenzenci kodu, wydanie końcowe.
+- Punkty: 7/7 (głowa 2, rdzeń 1, wysyłka 1, tułów-resztki 1, mózgowie-szyja-spacer 1, powłoka 1).
