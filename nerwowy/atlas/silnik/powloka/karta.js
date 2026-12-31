@@ -15,7 +15,7 @@ function krazki(t) {
 }
 /** nazwy mięśni z brył: „mięsień trójgłowy ramienia, głowa długa” → „m. trójgłowy ramienia” (raz) */
 const miesien = n => n.replace(/^mięsień /, 'm. ').replace(/^mięśnie /, 'mm. ').replace(/,\s*(głowa|część|brzusiec|warstwa|pas|odnoga|włókna)\b.*$/, '');
-const strony = s => (s ? 'Bochenek, ' + (/^\s*(t\.|tom)/.test(s) ? s : 't. V, s. ' + String(s).replace(/^s\. /, '')) : null);
+const strony = s => (s ? (/^\s*(t\.|tom)/.test(s) ? s : 't. V, s. ' + String(s).replace(/^s\. /, '')) : null);   // samo miejsce (tom i strona), bez nazwisk
 
 /** opis karty dla struktur L (jedna, seria albo części nazwy zbiorczej G) */
 export function opisStruktury(A, { L, G, klucz }) {
@@ -41,6 +41,6 @@ export function opisZRejestru(R, id) {
 export function rysujKarte(el, d, o) {
   const punkt = x => h('li', {}, typeof x === 'string' ? twarda(x) : x.id ? h('button', { type: 'button', class: 'an-odsylacz', onclick: () => o.dalej(x.id) }, x.t) : x.t), wiersz = w => {
     const L = w.lista && w.lista.length ? w.lista : null, stoi = !L && !w.na, e = h('details', { class: 'an-co' + (L ? '' : ' an-stoi'), open: w.otwarte && L ? true : null }, h('summary', { html: ZNAK[w.znak] || ZNAK.czesci, tabindex: stoi ? -1 : null }, h('h3', {}, w.tytul), w.zdanie && h('p', {}, twarda(w.zdanie)), L && ik('nizej')), L && h('ul', {}, L.map(punkt))); if (stoi || !L) e.addEventListener('click', z => { if (z.target.closest('summary')) z.preventDefault(); }); if (w.na) e.addEventListener('click', z => { if (z.target.closest('summary')) w.na(); }); return e; };
-  const tr = h('div', { class: 'an-tresc', tabindex: -1 }, d.segmenty || (d.skad && d.skad.length) || d.uwaga ? h('div', { class: 'an-skad' }, krazki(d.segmenty), [].concat(d.skad || []).map(t => h('p', {}, twarda(t))), d.uwaga && h('p', { class: 'an-uwaga' }, d.uwaga)) : null, d.opis && h('p', { class: 'an-opis' }, d.opis), (d.wiersze || []).map(wiersz), d.zrodlo && h('p', { class: 'an-zrodlo' }, /^Bochenek/.test(d.zrodlo) ? d.zrodlo : 'Bochenek, ' + d.zrodlo));
+  const tr = h('div', { class: 'an-tresc', tabindex: -1 }, d.segmenty || (d.skad && d.skad.length) || d.uwaga ? h('div', { class: 'an-skad' }, krazki(d.segmenty), [].concat(d.skad || []).map(t => h('p', {}, twarda(t))), d.uwaga && h('p', { class: 'an-uwaga' }, d.uwaga)) : null, d.opis && h('p', { class: 'an-opis' }, d.opis), (d.wiersze || []).map(wiersz), d.zrodlo && h('p', { class: 'an-zrodlo' }, String(d.zrodlo).replace(/^\s*Boch\w*,\s*/, '')));   // jedno miejsce wyświetlania źródła: bez nazwisk, także gdy ktoś je dopisał
   el.replaceChildren(h('button', { type: 'button', class: 'an-zamknij', 'aria-label': 'Zamknij', onclick: o.zamknij }, ik('zamknij')), h('h2', { class: d.tytul.length > 42 ? 'an-dlugi' : null }, d.tytul), ...(d.la ? [h('p', { class: 'an-la', lang: 'la' }, d.la)] : []), tr, ...(o.przyciski && o.przyciski.length ? [h('div', { class: 'an-przejscia' }, o.przyciski)] : []));
 }

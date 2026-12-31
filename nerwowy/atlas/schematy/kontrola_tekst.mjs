@@ -9,7 +9,11 @@ import { fileURLToPath } from 'url';
 
 const TU = path.dirname(fileURLToPath(import.meta.url)), DANE = path.join(TU, '..', 'dane');
 const KSIAZKA = process.env.ATLAS_KSIAZKA || (process.env.ATLAS_SCRATCH || '/tmp/claude-0/s/560123589124/scratchpad') + '/nerw/zrodla/tekst';
-if (!fs.existsSync(KSIAZKA)) { console.log('brak tekstu książki, pominięto'); process.exit(0); }
+// W tym, co widzi czytelnik, nie ma nazwiska autora podręcznika (źródło to samo „t. IV, s. 316”); komentarze w kodzie się nie liczą.
+const NAZWISKO = /bochen(e?k)/i, zNazwiskiem = ['schematy/wyjscie', 'schematy/rdzen', 'schematy/rdzen/rodziny', 'schematy/s', 'schematy/plytki', 'silnik/powloka'].flatMap(k => { const d = path.join(TU, '..', k); return fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.js')).map(f => path.join(d, f)) : []; })
+  .filter(f => NAZWISKO.test(fs.readFileSync(f, 'utf8').replace(/(^|\s)\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '')));
+if (zNazwiskiem.length) { console.log('NAZWISKO autora widoczne w: ' + zNazwiskiem.map(f => path.relative(path.join(TU, '..'), f)).join(', ')); process.exitCode = 1; }
+if (!fs.existsSync(KSIAZKA)) { console.log('brak tekstu książki, pominięto'); process.exit(); }
 
 // same litery i cyfry, bez znaków polskich – rozpoznany tekst książki gubi je nierówno
 const slowa = t => t.toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]+/g) || [];
@@ -114,4 +118,4 @@ for (const [skad, t] of teksty) for (const z of zdania(t)) {
 }
 if (pokazWyliczenia && W.length) console.log('\nSame wyliczenia nazw (nie są naruszeniem):\n' + W.join('\n'));
 console.log(`\nzdań sprawdzonych: ${sprawdzone} · do przepisania: ${ile} · wyliczeń nazw pominiętych: ${W.length}`);
-process.exit(ile ? 1 : 0);
+process.exit(ile || zNazwiskiem.length ? 1 : 0);
