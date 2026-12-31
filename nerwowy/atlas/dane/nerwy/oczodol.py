@@ -1,7 +1,19 @@
 """Oczodół (t. V, s. 167–190, 208)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(28, -128, 1530), szer=110, wys=80, az=48, el=28, poziom=3, bok='L'), tlo=dict(oko='pelny', mozg=.12, twarz=.28, czaszka=.16, kregoslup='brak'))
+import numpy as np
+from _obwod import CICHO, MIESIEN, dodaj
+from _bryly_wspolne import wczytaj_tk, kotwice as kot_
+from pathlib import Path
+# oczodół otwarty od góry i z boku jednym skośnym cięciem: malowany brzeg kości, w środku gałka, mięśnie z włóknami, gruczoł łzowy i nerwy. Bryły liczy _obwod_robocze/licz_oczodol.py
+NO = ['nerw-wzrokowy', 'nerw-okoruchowy', 'galaz-gorna-nerwu-okoruchowego', 'galaz-dolna-nerwu-okoruchowego', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-oczny', 'nerw-czolowy', 'nerw-nadoczodolowy', 'nerw-nadbloczkowy', 'nerw-lzowy', 'nerw-nosowo-rzeskowy']
+O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(25, -131, 1521), szer=122, wys=92, pion=dict(cel=(25, -131, 1521), szer=106, wys=92), az=38, el=52, poziom=3, bok='L', naturalne=1, tkanka=True, gleb=False, moje=2, trwaly=1, stoj=1, zostan=['ocz'], napisow=10,
+    podpisy=['nerw wzrokowy', 'nerw czołowy', 'nerw łzowy', 'nerw nosowo-rzęskowy', 'nerw okoruchowy', 'nerw bloczkowy', 'nerw odwodzący', 'nerw nadoczodołowy', 'nerw nadbloczkowy', 'nerw oczny']), tlo={**CICHO, **dict.fromkeys(NO, 'pelny'), 'ocz': 'pelny', '=nerw-wzrokowy': 'brak'})
+b_ = wczytaj_tk('oczodol'); W1 = ['calosc']; O.obraz((Path(__file__).parent/'bryly/oczodol_obraz.webp').read_bytes(), .2)
+for k, c1, c2, mk in (('kosc', '#E6D9BF', '#D7A795', .22), ('ciecie', '#E6D9BF', None, .4), ('oko', '#EDE5D6', None, 1.7), ('gruczol', '#D9AE8E', None, 1.), ('bloczek', '#D3D8D4', None, .9), ('pierscien', '#E4DACB', None, .8)): dodaj(O, None, 'ocz-'+k, b_[k], 'tkanka', c1, W1, 'oczodol', c2, grupa='ocz', strona='L', mk=mk)
+z_ = np.load(Path(__file__).parent/'bryly/oczodol_miesnie.npz')
+for k in dict.fromkeys(x.split('|')[0] for x in z_.files):
+    v, t, n, a, wl = (z_[f'{k}|{x}'] for x in ('v', 't', 'n', 'a', 'wl')); n = n/127.; O.bryla(None, v, t.astype('u4'), n=n, a=a/255., wl=wl, bryla_='ocz-'+k, mat='miesien-tk', strona='L', czesc=True, zr='bp3d', grupa='ocz', paczka='oczodol', tylko=W1); O.B['ocz-'+k].update(zewn=1, n=MIESIEN, kt=kot_(v, t, n))
 M = O.z_modelu
 def dosun(q, *W):
     """przesuwa główną oś w bok i w górę w pobliżu szczytu oczodołu: W = [(y, dx, dz), …] od tyłu do przodu, między nimi płynnie; początek zostaje na miejscu"""
