@@ -2,6 +2,53 @@
 
 Obejrzane na arkuszach z `narzedzia/testy/arkusze.mjs`: tablet poziomo w nocy (wszystko) i komputer 1440×900 w dzień (okolice 3D, oko, ucho, co dziesiąty schemat). Stan: commit `6c288fd` i schematy z `79952c9`; okolice mózgowia obejrzane drugi raz (noc, tablet) na `0a18044`. Rysowanie bez karty graficznej – o płynności i ostrości te arkusze nic nie mówią. Numer po usterce to arkusz (`noc` = `tablet-noc`, `noc2` = `tablet-noc-nowe`, `komp` = `komputer-dzien`).
 
+## Tura 5 – część A
+
+Okolice trybu zmysłów (powieki, skóra, język, ucho, błędnik, trąbka, kość skroniowa, ekran oka z oczodołem, spacer po uchu) i mózgowia, stan `0382865`; bez rdzenia, głowy obwodowej, tułowia, splotów, kończyn i map skóry całego ciała. Układy: tablet poziomo w nocy (`tura5/tablet-noc`, 307 kadrów), telefon poziomo 844×390 w dzień (`tura5/poziom-dzien`, 274), komputer 1440×900 w dzień (`tura5/komputer-dzien`, 66: widok domyślny i jeden wybór z listy). Rysowanie bez karty graficznej. Numer w nawiasie to arkusz (`noc`, `poz`, `komp`). Nic poniżej nie jest poprawione.
+
+### 15 najważniejszych
+
+1. **Telefon poziomo – model pod paskami i przyciskami** · większość okolic, widoki domyślne i z paska: półkule, płaty, koło tętnicze, pień, przekroje, układ limbiczny, skóra (suwak zakrywa dolne warstwy), język; na ekranie oka oczodół wchodzi pod ikony „Oko / Ucho / Smak / Skóra” (mięśnie, z góry, naczynia, przyczepy). (poz 17–18) → powłoka
+2. **Po wyborze gubi się kontekst i struktura jest maleńka** · tablet noc (dzień: tło prawie białe): reszta modelu znika w ciemnym duchu, kadr zostaje z całego widoku. Najgorzej: tętnica łącząca przednia (kilka pikseli pod kropką), jądro nadwzrokowe, guz popielaty (strzępki), zbiornik międzykonarowy, przegroda przezroczysta, zachyłek nadszyszynkowy, jądro ruchowe n. V, otwór pośrodkowy, jądro zębate (porwany obrys), płacik dwubrzuścowy (pasek). → powłoka
+3. **Oczodół · nerwy · karta „Nerw wzrokowy”** · tablet noc i telefon: złoty jest tylko kikut, pozostałe nerwy to przezroczyste smugi, a ich podpisy zostają i wskazują puste miejsca; z lewej „gałąź górna…”, „nerw bloczkowy”, „nerw odwodzący” stoją ciasno, linie przechodzą przez napisy. (noc 20, poz 18) → zmysły
+4. **Kość skroniowa** · domyślny: kość to beżowa płyta bez faktury, jak z kartonu; wybór „Nerw twarzowy”: ekran wypełniają grube pomarańczowe pętle, kość ucięta przy górnej krawędzi i pod kartą. Tak samo „nerw językowy” w Języku: wielka pomarańczowa pętla i język-duch. (noc 2 i 4, komp 1) → zmysły
+5. **Gałka oczna wygląda jak szkło i plastik** · warstwy, kierunki, karta „Siatkówka”: błyszcząca fioletowa bańka, nie tkanka; w nocy ciemne warstwy zlewają się z tłem. (noc 19–20, poz 17) → zmysły
+6. **Telefon poziomo – nazwa przy suwaku głębokości schowana pod paskiem widoków** · widać „żyły głęb…”, „komo…”, „układ li…”, „włókn…”, „wnętr…”. (poz 5, 10, 16) → powłoka
+7. **Telefon poziomo – karta się nie mieści** · „Należy do” przycięte pod przyciskami (kora wzrokowa, zakręt czołowy środkowy, zakręty poprzeczne, nerw twarzowy, jądra przednie wzgórza, dół międzykonarowy, jądra czuciowe n. V); w spacerze po uchu karta „Młoteczek” zakrywa zakładkę „Ślimak”, dochodzi do „Skoku” i urywa się na „Części”. (poz 12, 15, 19) → powłoka
+8. **Widoki za blisko, ucięte krawędziami** · Trąbka (od boku, od dołu, przekrój wzdłuż), Język (brzeg, brodawki okolone), Międzymózgowie (od góry, od dołu), Komora trzecia (nadwzgórze, strop i splot); Powieki · kąt przyśrodkowy: cały ekran, rzęsy jak czarne patyki, łzy jako niebieskie kulki, „Schemat” na oku. → zmysły / mózgowie
+9. **Splot i grudka jak koraliki** · Komora czwarta (strop od tyłu, splot), Komora trzecia (strop): grudka i kłaczki to prążkowane beczułki, splot naczyniówkowy to czerwone kulki. → mózgowie
+10. **Skóra · klocek i warstwy** · jedno ciałko blaszkowate to gładkie liliowe jajo bez blaszek, drugie płaski krążek; gruba pętla nerwu obejmuje jajo zamiast do niego wchodzić; mięśnie włosów jak czerwone grabie, gruczoły łojowe jak żółte piłeczki, naczynia chłonne jaskrawozielone; „sieć nerwowa podbrodawkowa” wskazuje głęboki pionowy pień, nie siatkę pod brodawkami; w „warstwach rozsuniętych” dół pod suwakiem i paskiem. → zmysły
+11. **Grube, jednolite rury i druty** · zatoki i żyły (granatowe), tętnice międzymózgowia (czerwone, uciekają z ekranu), drogi przez konary, „konary wzgórza” (chaos cienkich kresek), torebka wewnętrzna (wachlarz białych igieł). → mózgowie
+12. **Błędnik · kikut nerwu** · kanciaste sześciokątne rurki ze schodkowym cieniem, na widoku domyślnym jak makaron. → zmysły
+13. **Płaskie, jasne kości** · Podwzgórze · przysadka i siodło (kość na cały ekran, w nocy najjaśniejsza plama), Powieki · tarczki (wycinanka) i droga łez (fioletowe szkło). → mózgowie / zmysły
+14. **Podpisy na tkance** · Komora trzecia · ściana boczna (także komputer: drobne ciemne napisy na brunatnej korze i pniu – prawie nieczytelne), przegroda, węchomózgowie, narządy podwyściółkowe. (komp 4) → mózgowie
+15. **Ucho na tablecie w pionie – model za mały** (noc): od tyłu, od strony czaszki, z góry i w przekroju czołowym zajmuje ok. połowy szerokości i ćwierci wysokości; podpisy są już obok modelu. W „trzech częściach” linie do ucha wewnętrznego i n. VIII przecinają drobne struktury. → powłoka / zmysły
+
+### Sprawdzenia
+
+- Skóra po `bfd8b7e` („warstwy rozsunięte”, „włos i gruczoły”, nerwy, naczynia; dzień i noc): nic rażąco nie przenika; zostają uwagi z punktu 10, pomarańczowa nitka z haczykiem pod ciałkiem Ruffiniego i bardzo gęste naczynia.
+- Ucho, tablet w pionie, noc (po `1fa2eed`): podpisy obok modelu – w porządku; wielkość modelu – punkt 15.
+- Błędnik · „ślimak przecięty”, największe zbliżenie (po `496c599`), dzień i noc: włosowatych szpar nie ma.
+
+### Uwagi okolicami
+
+- **Powieki i łzy**: w przekroju powiek brzeg skóry ziarnisty.
+- **Ucho i spacer**: na tablecie poziomo w nocy czysto („z góry” ucięte krawędzią). W spacerze wnętrze i przyciski zostają w nocy w jasnych barwach dziennych.
+- **Trąbka**: przecięte mięśnie i ściany gładkie jak plastik.
+- **Gałka · naczynia z kartą** (telefon): „tt. rzęskowe przednie” i „koło tętnicze większe” leżą na gałce.
+- **Komory i zbiorniki, Żyły, Zatoki**: po wyborze patrz punkt 2.
+- **Jądra podstawne**: w „warstwach” kawałki jak porwane blade skrawki w rzędzie, długie równoległe linie.
+- **Włókna półkul · spoidła**: płaty jak pióra.
+- **Jądra wzgórza**: na tablecie suwak „jąder” zdjęty w połowie rozsunięcia.
+- **Schematy** (po jednym na okolicę, noc): czytelne i ciemne; drobne napisy w „pniu w plasterkach” i ścianach komory trzeciej; droga wzrokowa ciasno u góry; droga węchowa – pochyłe napisy na liniach.
+- **Dotyk**: „wir” w Skórze ma 30×32 px.
+
+Bez uwag (poza punktami 1–2): Drogi zmysłów, Półkule, Półkula przyśrodkowa, Podstawa mózgowia, Wyspa, Ośrodki korowe, Móżdżek, Wnętrze móżdżku, Pień mózgu, Dół równoległoboczny, Jądra nerwów, Wnętrze pnia, Śródmózgowie.
+
+### Czego nie sprawdzono
+
+Na komputerze: pozostałe widoki z paska, wybór z wyszukiwarki i schematy. Poziomy lewego suwaka (poza skórą). Więcej niż jeden schemat na okolicę, schematy w dzień. Obracanie, gesty, przybliżanie (poza błędnikiem). Nazwy łacińskie jako główne. Prawdziwe urządzenia, płynność i ostrość. Zmiany po `0382865`. Węch i smak nie mają osobnych okolic – oglądane w Języku i Podstawie mózgowia.
+
 ## Tura 4
 
 Nowe widoki obwodowe (`2bf0a5b` … `6207f20`) i ucho po przebudowie, stan `18a22b5`. Obejrzane: tablet poziomo dzień, tablet w pionie dzień, telefon noc (arkusze `tura4-*`, po 50 kadrów: tułów, klatka, brzuch, miednica, kończyny, „Skóra całego ciała”, twarz, szyja, podstawa czaszki, nos, oczodół, karty po wyborze) i wybrane kadry w pełnej wielkości; ucho: pion dzień i telefon noc, po 8 kadrów. Pusty kadr `o-cala-postac/calosc` z uwag narzędzia pominięty – w atlasie nie da się do niego wejść.
