@@ -15,7 +15,7 @@ O = Okolica('jezyk', 'Język – gdzie jest smak', widok=dict(cel=C, szer=96, wy
     tel=dict(cel=C, szer=62, wys=92), pion=dict(cel=C, szer=72, wys=88)), tlo=PUSTO)
 def b(pl, k, c, c2=None, nowa=True, **kw): return tk(O, pl, 'je-'+k, A['je-'+k], c, c2, strona='S' if k not in ('n-jezykowy', 'n-ix') else 'L+P', nowa=nowa, **kw)
 b('brodawki okolone', 'okolone', BLADY, CZERW, poziom=2)
-b('brodawki grzybowate', 'grzybowate', BLADY, CZERW, poziom=3); b('brodawki liściaste', 'lisciaste', BLADY, CZERW, poziom=3); b('brodawki nitkowate', 'nitkowate', BLADY, CZERW, poziom=3)
+b('brodawki grzybowate', 'grzybowate', BLADY, CZERW, poziom=3); b('brodawki liściaste', 'lisciaste', BLADY, CZERW, poziom=3, widok=[104, 16]); b('brodawki nitkowate', 'nitkowate', BLADY, CZERW, poziom=3)
 b(None, 'reszta', BLADY, CZERW); b(None, 'spod', '#C98A7C', MIES); b(None, 'naglosnia', '#E9C6B8', '#C98A7E')
 b('gałęzie językowe nerwu językowego', 'n-jezykowy', NERW, nowa=False); b('gałęzie językowe nerwu językowo-gardłowego', 'n-ix', '#DDA850', nowa=False)
 b('brodawki okolone', 'blok-brodawka', '#E9BCB1', '#B9625A', nowa=False); b(None, 'blok', '#F0D3C8', '#BE6F67')

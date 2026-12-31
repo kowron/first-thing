@@ -21,7 +21,12 @@ export const Widoki = {
   barwaWidoku(o) { const W = this.wBar, B = o.B || this.bl.get(o.id + '|' + o.str); return W[o.id] || (B && (this.nazwyBryly(B).map(S => W[S.id]).find(Boolean) || W[B.gr])) || null; },
   barwyWidoku() { const w = this.sk && this.widokTeraz(), q = this.sk && this.okolicaTeraz(), b = (w && w.barwy) || null, tk = !!((w && w.tkanka) ?? (q && q.tkanka)); if (b === (this.wBar || null) && tk === !!this.wTk) return; this.wBar = b; this.wTk = tk; for (const B of this.bl.values()) for (const o of B.lod) if (o) this.stanBryly(o); this.brud = true; },
   /** czy strukturę widać w bieżącym widoku: ma bryłę trójwymiarową, nerw, miejsce – albo pole na tym przekroju */
-  widacS(S, w = this.widokTeraz()) { const B = S.bryly || [], P = B.filter(b => this.plyty.has(b)); if (w && w.ciecie && w.plyta) return P.some(b => this.plyty.get(b) === w.id); return !P.length || P.length < B.length || S.grupa || S.nry.L.length + S.nry.P.length + S.nry.S.length > 0 || !!S.p; },
+  widacS(S, w = this.widokTeraz()) { if (this.ukryteW(S, w)) return false; const B = S.bryly || [], P = B.filter(b => this.plyty.has(b)); if (w && w.ciecie && w.plyta) return P.some(b => this.plyty.get(b) === w.id); return !P.length || P.length < B.length || S.grupa || S.nry.L.length + S.nry.P.length + S.nry.S.length > 0 || !!S.p; },
+  /** okolica zmysłów miewa kilka preparatów (skóra owłosiona i opuszka palca): struktury, której wszystkie bryły ten widok wprost ukrywa w każdym swoim węźle, trzeba szukać w innym widoku */
+  ukryteW(S, w) {
+    const q = this.sk && this.okolicaTeraz(); if (!q || q.tryb !== 'zmysly' || !w || S.p || S.grupa) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}); if (!B.length || !T.length) return false;
+    return B.every(b => T.every(t => (t[b] ?? (q.tlo || {})[b]) === 'brak'));
+  },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
   widokDla(L) { const W = this.widokiOkolicy(), teraz = this.widokTeraz(); if (!teraz || L.some(S => this.widacS(S, teraz))) return null; return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null; },
 

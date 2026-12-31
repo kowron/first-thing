@@ -6,8 +6,9 @@ A = wczytaj_tk('skora'); C0 = np.array([262., -140., 800.]); m = lambda x, y, z:
 CIALO, RUM = '#EBC9B4', '#CF8E7C'; SKW, SKW2 = '#F0D2C2', '#D0907F'; NERW, CIALKO = '#EBD48E', '#A98BC9'; TETN, ZYLA, CHL = '#BE4A40', '#6B77A8', '#9DB58C'
 NASK, PNASK = G('zrog', 'ziarn', 'kolcz', 'podst'), G('p-zrog', 'p-jasna', 'p-ziarn', 'p-kolcz', 'p-podst'); DER, PDER = G('brodawki', 'podbrodawkowa', 'siateczkowata'), G('p-brodawki', 'p-podbrodawkowa', 'p-siateczkowata'); PODSK, SPOD = G('tluszcz', 'troczki'), G('powiez', 'miesien')
 WLOS = G('mieszek1', 'cebulka1', 'brodawka1', 'mieszki', 'korzenie', 'cebulki', 'brodawki-wl', 'lodygi'); GRUCZ = G('lojowe', 'przywlosowe', 'pot-cialo', 'pot-przewod', 'pot-sruba'); PGR = G('p-pot-cialo', 'p-pot-przewod', 'p-pot-sruba')
-TET, ZYL, LIM = G('tet-powiez', 'tet-skorna', 'tet-podbr', 'petle'), G('zyl-podbr', 'zyl-skorna', 'klebki-nacz'), G('chl-podnask', 'chl-gleb', 'chl-podskorny'); PNACZ = G('p-petle', 'p-tet-podbr', 'p-zyl-podbr')
-RECEP = G('wolne', 'lakotki', 'kolby', 'ruffini', 'bulawkowate', 'klebki-nerw', 'zak-wlosa', 'nici', 'blaszkowate'); NER = G('nerwy'); PREC = G('p-dotykowe', 'p-lakotki', 'p-wolne', 'p-nici', 'p-nerwy', 'blaszkowate-b'); WZORY = G('wzor-petla', 'wzor-wir', 'wzor-luk')
+TET, ZYL, LIM = G('tet-powiez', 'tet-skorna', 'tet-podbr', 'petle'), G('zyl-podbr', 'zyl-skorna', 'klebki-nacz'), G('chl-podnask', 'chl-gleb', 'chl-podskorny'); PNACZ = G('p-petle')
+RECEP = G('wolne', 'lakotki', 'kolby', 'ruffini', 'bulawkowate', 'klebki-nerw', 'zak-wlosa', 'nici', 'blaszkowate'); NER = G('nerwy'); PREC = G('p-dotykowe', 'p-lakotki', 'p-wolne', 'p-nici', 'blaszkowate-b'); WZORY = G('wzor-petla', 'wzor-wir', 'wzor-luk')
+[A.pop('sk-'+k) for k in ('p-tet-podbr', 'p-zyl-podbr', 'p-nerwy')]                              # na opuszce palca niepotrzebne: widać je na klocku owłosionym
 WSZ = [*A]
 PUSTO = dict(kosc='brak', czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', miesien='brak', narzad='brak', naczynie='brak', mozg='brak', oko='brak', skora='brak', **{q: 'brak' for q in ('nerw-*', 'galezie-*', 'galaz-*', 'zwoj-*', 'opona-*', 'lopatka', 'obojczyk', 'kosci-*')})
 def tlo(*pelne, szk={}, **k): return {**PUSTO, **dict.fromkeys(WSZ, 'brak'), **dict.fromkeys(pelne, 'pelny'), **szk, **{a.replace('_', '-'): v for a, v in k.items()}}
@@ -38,16 +39,25 @@ for k, pl in (('pot-cialo', 'ciało gruczołu potowego'), ('pot-przewod', 'przew
 b('przewód potowy', 'pot-sruba', '#E2B9BC', nowa=False); b('przewód potowy', 'p-pot-sruba', '#D99AA2', nowa=False)
 # ——— naczynia ———
 for k, pl, c in (('tet-powiez', 'tętnicza sieć powięziowa', TETN), ('tet-skorna', 'tętnicza sieć skórna', TETN), ('tet-podbr', 'tętnicza sieć podbrodawkowa', TETN), ('petle', 'pętle naczyniowe brodawek', '#CB5E52'), ('zyl-podbr', 'splot żylny podbrodawkowy', ZYLA), ('zyl-skorna', 'żylna sieć skórna', ZYLA), ('klebki-nacz', 'kłębki naczyniowe skóry', '#A8506C'), ('chl-podnask', 'podnaskórkowa sieć naczyń limfatycznych włosowatych', CHL), ('chl-gleb', 'głęboka skórna sieć naczyń limfatycznych włosowatych', CHL), ('chl-podskorny', 'splot limfatyczny podskórny', CHL)): b(pl, k, c, poziom=4)
-b('pętle naczyniowe brodawek', 'p-petle', '#CB5E52', nowa=False); b('tętnicza sieć podbrodawkowa', 'p-tet-podbr', TETN, nowa=False); b('splot żylny podbrodawkowy', 'p-zyl-podbr', ZYLA, nowa=False)
+b('pętle naczyniowe brodawek', 'p-petle', '#CB5E52', nowa=False)
 # ——— nerwy i ciałka końcowe ———
-b('sieć nerwowa podbrodawkowa', 'nerwy', NERW, poziom=4); b('sieć nerwowa podbrodawkowa', 'p-nerwy', NERW, nowa=False); b('wolne zakończenia nerwowe', 'wolne', NERW, poziom=3); b('wolne zakończenia nerwowe', 'p-wolne', NERW, nowa=False); b('łąkotki dotykowe', 'lakotki', CIALKO, poziom=3); b('łąkotki dotykowe', 'p-lakotki', CIALKO, nowa=False); b('ciałka dotykowe', 'p-dotykowe', CIALKO, poziom=3); b('kolby końcowe', 'kolby', CIALKO, poziom=3); b('ciałka Ruffiniego', 'ruffini', '#C3AAD6', poziom=3); b('ciałka buławkowate', 'bulawkowate', CIALKO, poziom=4); b('kłębki nerwowe', 'klebki-nerw', '#D9B25E', poziom=4); b('zakończenia nerwowe włosa', 'zak-wlosa', NERW, poziom=3)
+b('sieć nerwowa podbrodawkowa', 'nerwy', NERW, poziom=4); b('wolne zakończenia nerwowe', 'wolne', NERW, poziom=3); b('wolne zakończenia nerwowe', 'p-wolne', NERW, nowa=False); b('łąkotki dotykowe', 'lakotki', CIALKO, poziom=3); b('łąkotki dotykowe', 'p-lakotki', CIALKO, nowa=False); b('ciałka dotykowe', 'p-dotykowe', CIALKO, poziom=3); b('kolby końcowe', 'kolby', CIALKO, poziom=3); b('ciałka Ruffiniego', 'ruffini', '#C3AAD6', poziom=3); b('ciałka buławkowate', 'bulawkowate', CIALKO, poziom=4); b('kłębki nerwowe', 'klebki-nerw', '#D9B25E', poziom=4); b('zakończenia nerwowe włosa', 'zak-wlosa', NERW, poziom=3)
 b('ciałka blaszkowate', 'blaszkowate', '#EFE7DC', '#B79CC4', poziom=3); b('ciałka blaszkowate', 'blaszkowate-b', '#EFE7DC', '#B79CC4', nowa=False); b(None, 'nici', NERW); b(None, 'p-nici', NERW)
 for k in ('wzor-petla', 'wzor-wir', 'wzor-luk'): b(None, k, CIALO, '#C98570')
+# ——— kropki napisów warstw: w połowie grubości, na przedniej ścianie klocka (zwykłe kotwice zaokrąglają się do milimetra, a warstwy naskórka są cieńsze) ———
+def sciana(k, zn):
+    b_ = O.B['sk-'+k]; v, n = np.asarray(b_['v'], float), np.asarray(O.PL['sk-'+k]['n'], float); w = v-C0; f = (w[:, 1]*zn > 16.6) & (n[:, 1]*zn > .7); K_ = []
+    for x0 in np.linspace(-22, 22, 15):
+        i = np.flatnonzero(f & (np.abs(w[:, 0]-x0) < .9))
+        if len(i): z_ = w[i, 2]; j = i[np.abs(z_-(z_.min()+z_.max())/2).argmin()]; K_.append([*(round(float(q), 2) for q in v[j]), 0, 9*zn, 0])
+    if len(K_) > 4: b_['kt'] = K_+([q for q in b_.get('kt') or [] if q[5] > 7][:5] if 'zrog' in k else [])
+for k in ('zrog', 'ziarn', 'kolcz', 'podst', 'brodawki', 'podbrodawkowa', 'siateczkowata', 'tluszcz', 'powiez'): sciana(k, -1)
+for k in ('p-zrog', 'p-jasna', 'p-ziarn', 'p-kolcz', 'p-podst', 'p-brodawki', 'p-podbrodawkowa', 'p-siateczkowata'): sciana(k, 1)
 # ——— miejsca ———
 for pl, p, r, poz in [('sople naskórkowe', (0, 17, -9.6), 1.4, 4), ('bruzdy międzybrodawkowe', (-2.4, 15, -1.1), 1.2, 4), ('pólka skóry', (6, -10, .4), 3, 4), ('otwór potowy', (5.2, -16.8, .1), .8, 4), ('lejek mieszka włosa', (-7, -16.4, -1.2), 1.4, 4), ('dermatoglify', (0, -3, -20), 5, 4), ('opuszki palców', (22.5, -3, -14), 5, 4)]: O.miejsce(pl, m(*p), prom=r, poziom=poz, strona='L')
 # ——— widoki ———
 O.dodaj_widok('warstwy', 'warstwy rozsunięte', rozsun=1, az=26, el=15, cel=m(0, 0, -21), szer=160, wys=138, gleb=False, tlo=tlo(*KLOCEK, *PRZOD), podpisy=['warstwa zrogowaciała', 'warstwa ziarnista', 'warstwa kolczysta', 'warstwa podstawna', 'brodawki skóry', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'powięź powierzchowna', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -21), szer=76, wys=132))
-PAL = PNASK+PDER+PODSK+SPOD+PGR+PNACZ+PREC+G('tet-skorna', 'zyl-skorna', 'tet-powiez')
+PAL = PNASK+PDER+PODSK+SPOD+PGR+PNACZ+PREC+G('tet-skorna', 'zyl-skorna')
 O.dodaj_widok('s-rzezba-skory', 'opuszka palca', rozsun=0, az=206, el=22, cel=m(0, 0, -27), szer=108, wys=86, gleb=False, tlo=tlo(*PAL), podpisy=['grzebienie skóry', 'warstwa zrogowaciała', 'bruzdy międzybrodawkowe', 'przewód potowy', 'ciałka dotykowe', 'brodawki skóry', 'podściółka tłuszczowa', 'troczki skóry', 'ciałka blaszkowate', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -20), szer=60, wys=90))
 O.dodaj_widok('naskorek', 'naskórek z bliska', rozsun=0, az=188, el=9, cel=m(1.5, 17, -8.2), szer=29, wys=21, gleb=False, tlo=tlo(*PAL), podpisy=['warstwa zrogowaciała', 'warstwa jasna', 'warstwa ziarnista', 'warstwa kolczysta', 'warstwa podstawna', 'ciałka dotykowe', 'pętle naczyniowe brodawek', 'łąkotki dotykowe', 'przewód potowy', 'sople naskórkowe', 'wolne zakończenia nerwowe'], tel=dict(cel=m(1.5, 17, -8), szer=17, wys=26))
 O.dodaj_widok('wzory', 'pętla, wir, łuk', az=0, el=4, cel=m(0, 0, -20), szer=76, wys=40, gleb=False, tlo=tlo(*WZORY), podpisy=['grzebienie skóry', 'dermatoglify', 'opuszki palców'], tel=dict(cel=m(0, 0, -20), szer=70, wys=70))

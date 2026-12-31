@@ -2,7 +2,7 @@
 import sys; from pathlib import Path
 sys.path[:0] = [str(Path(__file__).resolve().parents[2]/'narzedzia'), str(Path(__file__).resolve().parent)]
 import numpy as np, scipy.ndimage as nd
-from nerwy import zapisz_bryly, wczytaj_bryly
+from nerwy import zapisz_bryly, wczytaj_bryly, kotwice
 from _miedzymozgowie import przytnij
 BLEDNIK_KOSTNY = ['blednik-'+q for q in ('slimak', 'osklepek', 'zakret-podstawny', 'przedsionek', 'kanal-przedni', 'kanal-tylny', 'kanal-boczny', 'odnoga-wspolna', 'banka-przednia', 'banka-tylna', 'banka-boczna', 'wodociag')]          # ściana błędnika kostnego (buduje ją blednik.py, stoi też w okolicy ucha)
 OBJ = '/tmp/claude-0/s/560123589124/scratchpad/t3d/baza/isa_BP3D_4.0_obj_99/'           # siatki źródłowe ciała (potrzebne tylko do przeliczenia od nowa)
@@ -77,7 +77,9 @@ def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, g
     barwa2 = barwa2 if 'w' in b else None; d = {k: b[k] for k in 'naw' if k in b and (k != 'w' or barwa2 or mat == 'pasmo')}; id_ = id
     if nowa: O.bryla(pl, b['v'], b['t'], bryla_=id_, mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d, **kw)
     else: O.dolacz(pl, id_, b['v'], b['t'], mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d)
-    O.B[id_].update(n=barwa, **({'nazwa': pl} if pl else {})); return id_
+    O.B[id_].update(n=barwa, **({'nazwa': pl} if pl else {}))
+    if k_ := kotwice(np.asarray(b['v'], float), np.asarray(b['t']), b.get('n'), drobna=True): O.B[id_]['kt'] = k_
+    return id_
 def czysta(b):
     """bez trójkątów zerowych i nieużytych wierzchołków"""
     v, t = np.asarray(b['v'], float), np.asarray(b['t'], int); ok = (t[:, 0] != t[:, 1]) & (t[:, 1] != t[:, 2]) & (t[:, 0] != t[:, 2]) & (np.linalg.norm(np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]), axis=1) > 1e-9); t = t[ok]; uz, i = np.unique(t, return_inverse=True); return {**{k: np.asarray(w)[uz] for k, w in b.items() if k != 't'}, 't': i.reshape(-1, 3)}

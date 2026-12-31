@@ -216,14 +216,15 @@ def bryly_ciala(): return {i for i, _ in C.spis(True)}
 
 class Struktura(dict): pass
 # okolica mózgowia (podstawa=True): co widać, dopóki autor nie powie inaczej. Grupy brył podstawy: kora (zakręty), istota-biala, mozdzek, pien, komory
-def kotwice(v, t, n=None, ile=14):
+def kotwice(v, t, n=None, ile=14, drobna=False):
     """miejsca na kropkę napisu dla płata większej powierzchni (zakręt, część jądra): daleko od brzegu, żeby kropka nie siadła na granicy z sąsiadem. Zwraca [x, y, z, kierunek powierzchni ×9]"""
     from scipy.spatial import cKDTree
     if n is None: n = np.zeros_like(v); f = np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]); [np.add.at(n, t[:, k], f) for k in range(3)]; n = n/np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]
     e = np.sort(t.astype('i8')[:, [0, 1, 1, 2, 2, 0]].reshape(-1, 2), 1); N = len(v)+1; u, ile_ = np.unique(e[:, 0]*N+e[:, 1], return_counts=True); g = u[ile_ == 1]; b = np.unique(np.r_[g//N, g % N])
     if not len(b): return None
     uz = np.unique(t); P = v[uz]; d = cKDTree(v[b]).query(P)[0]; W = []
-    while len(W) < ile and d.max() > 1.: i = int(d.argmax()); W.append([int(round(float(x))) for x in (*P[i], *(np.asarray(n)[uz[i]]*9))]); d = np.minimum(d, .6*np.linalg.norm(P-P[i], axis=1))
+    r = float(np.ptp(P, axis=0).max()); dokl, prog = (2, min(1., .04*r)) if drobna and r < 40 else (None, 1.)              # drobna=True (okolice zmysłów): kropka z dokładnością do setnych, bo zaokrąglenie do milimetra przesuwa ją na sąsiada
+    while len(W) < ile and d.max() > prog: i = int(d.argmax()); W.append([round(float(x), dokl) if k < 3 else int(round(float(x))) for k, x in enumerate((*P[i], *(np.asarray(n)[uz[i]]*9)))]); d = np.minimum(d, .6*np.linalg.norm(P-P[i], axis=1))
     return W or None
 PODSTAWA_WIDOK = {}
 PODSTAWA_TLO = {**dict.fromkeys(('czaszka', 'twarz', 'kregoslup', 'klatka', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'mozg', 'oko', 'skora'), 'brak'), 'kora': .15, 'mozdzek': .2, 'pien': .28}
