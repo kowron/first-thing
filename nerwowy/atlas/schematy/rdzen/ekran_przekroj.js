@@ -51,7 +51,9 @@ function rysujNumery(R, q, p, L, { W, wysP, sk, rz, C, nad = 12, kol = 2, r = 9.
   for (const k of K) for (const [a, b, c, d] of POD) if (k.kx > a - r && k.kx < c + r && k.ky > b - r && k.ky < d + r) k.ky = d + r + 3;      // numer nie leży na podpisie rysunku
   const krazek = (g, x, y, nr, w) => { el('circle', { cx: x, cy: y, r, class: 'numer' + (w ? ' wazny' : '') }, g); const t = el('text', { x, y: y + 4, 'text-anchor': 'middle', class: 't nap-nr' }, g); t.textContent = nr; }, y0 = y00 + wy + 26;
   for (const k of K) { const g = R.cel(k.cel); if (Math.hypot(k.kx - k.px, k.ky - k.py) > 7) { el('path', { d: `M${k.px} ${k.py}L${k.kx} ${k.ky}`, class: 'odnosnik' }, g); el('circle', { cx: k.px, cy: k.py, r: 2, class: 'kropka' }, g); } krazek(g, k.kx, k.ky, k.nr, k.wazne); }
-  K.forEach((k, i) => { const c = Math.floor(i / rz), X = c * W / kol + 4, Y = y0 + (i % rz + .5) * sk, t = wKolumnie(k.n, kol > 2 ? 23 : 19), g = R.cel(k.cel); krazek(g, X + r + 1.5, Y - 4, k.nr, k.wazne); R.napis(X + 2 * r + 7, Y - (t.length - 1) * 7, 'nap-m ciemny', t, { r: g, wys: 14 }); }); znaki(R, p, x, y, skala); ciche(R, C, x, y, skala);
+  // kolumny są równe, chyba że w którejś nazwa jest szersza – wtedy dostaje tyle, ile potrzebuje
+  const TK = K.map(k => wKolumnie(k.n, kol > 2 ? 23 : 19)), SZ = Array.from({ length: kol }, (_, c) => Math.max(0, ...TK.slice(c * rz, c * rz + rz).flatMap(t => t.map(x => x.length * 7.7 + 2 * r + 12)))), suma = SZ.reduce((a, b) => a + b, 0), ciasno = SZ.some(s => s > W / kol) && suma < W, LX = SZ.map((_, c) => (ciasno ? SZ.slice(0, c).reduce((a, b) => a + b, 0) + c * (W - suma) / kol : c * W / kol));
+  K.forEach((k, i) => { const c = Math.floor(i / rz), X = LX[c] + 4, Y = y0 + (i % rz + .5) * sk, t = TK[i], g = R.cel(k.cel); krazek(g, X + r + 1.5, Y - 4, k.nr, k.wazne); R.napis(X + 2 * r + 7, Y - (t.length - 1) * 7, 'nap-m ciemny', t, { r: g, wys: 14 }); }); znaki(R, p, x, y, skala); ciche(R, C, x, y, skala);
 }
 /** szeroki ekran, kilka przekrojów w siatce (opcja numery: 1): duże płytki z numerami, spis obok – nazwy po obu bokach zostawiały rysunek mały */
 function rysujNumeryBok(R, q, p, { L, C, dol }) {

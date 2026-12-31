@@ -63,6 +63,11 @@ Z dwudziestu z pierwszego przeglądu piętnaście przemalowano wcześniej na poz
 - `s-odnoga-mozgu` – pęczki przecięte w poprzek i istota czarna z komórkami (`odnoga-tkanka`); szerokości pasm bez zmian.
 - `s-gruczoly-skory-miejsca` – obok postaci przekrój powieki (gruczoły tarczkowe i rzęskowe) i sutek (gruczoły otoczki).
 
-Nadal słabsze od reszty: `s-skora-bruzdy-szwy-kaletki` (plamki i kreski na postaci; próba zbliżenia okolicy krzyżowej wyszła nieczytelna i odpadła) oraz `s-opona-twarda` (pola unerwienia jako przezroczyste owale na podstawie czaszki).
+Dwa ostatnie słabe narysowane od nowa:
+
+- `s-skora-bruzdy-szwy-kaletki` – trzy rysunki zamiast plamek na postaci: twarz z profilu i dłoń z prawdziwej skóry naszej postaci z wymodelowanymi bruzdami (`malarz/wnetrze.py`: `twarz-profil`, `dlon-bruzdy`; opcja `bruzdy` w `z_modelu.py`) i przekrój okolicy krzyżowej (`plytki/okolica-krzyzowa.js`). Sprawdzone z opisem, t. V, s. 309–310: kaletki, dołek z więzadłem od ostatniego kręgu guzicznego, gładzizna bez włosów, szew. Z wiedzy ogólnej: przebieg bruzd dłoni, odbytnica, zwieracz, grubość tkanki podskórnej.
+- `s-opona-twarda` – podstawa czaszki z polami nerwów zgodnymi z dołami czaszki, po lewej z namiotem móżdżku, po prawej bez (`malarz/opona.py`). Sprawdzone z opisem, t. IV, s. 460; t. V, s. 186, 190, 229, 240: który nerw zaopatruje który dół i namiot. Z wiedzy ogólnej: dokładne granice pól, przebieg gałązek, zatok i tętnicy.
+
+Układ kilku rysunków (`obok`): na wąskim ekranie `ekran_przekroj.js` sam dobiera liczbę w rzędzie i miejsce nazw (`najwiekszy`), na szerokim zmienia `siatka` tylko wtedy, gdy rysunki urosną o co najmniej 20%. Znak „|” w `napis` łamie podpis planszy.
 
 Poprawione po przeglądzie arkuszy: groty nici w tonach pochodnych w barwie linii (`schematy.css`), ramki w `s-podzial-ukladu-nerwowego` bez nakładania, duże płytki ze spisem (opcja `numery: 1` rodziny „przekroj”) w `s-wstegi`, `s-skrzyzowania-pnia`, `s-drogi-rdzeniowe-krotsze`, `s-narzad-spiralny` bez kreski na brzegu. Źródło na karcie to samo „t. …, s. …” (`kontrola_tekst.mjs` pilnuje).

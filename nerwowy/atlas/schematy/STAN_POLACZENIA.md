@@ -10,6 +10,7 @@ Cała rodzina połączeń i obiegu (97 schematów) rysuje się na podkładzie an
 - **Podkłady z naszej postaci** (`malarz/wnetrze.py`, BodyParts3D, CC BY 4.0): głowa przecięta pośrodku i nakładka z okiem i gruczołami, szyja z boku, tułów, klatka z sercem, klatka z przełykiem, brzuch z aortą, miednica z boku, ciało z nerwami (nerwy z własnych torów `dane/nerwy/gotowe`), oko z mięśniami. Miejsca liczone ze współrzędnych tej samej postaci.
 - **Rysunki własne** (`malarz/pojecia.py`): pęcherzyki mózgowia, typy neuronów.
 - **Zwykłe płytki** jako tło: `plansza: { plytka, margines, kadr, wstawki, … }`; wstawka może być powiększeniem z lupą, wycinkiem (`wyc`), nakładką (`nakladka`) i mieć inne miejsce na wąskim ekranie (`wask`).
+- **Dużo jąder na jednej rycinie**: `spis: [margines na telefonie, na tablecie w pionie, przesunięcie na telefonie]` – na wąskim ekranie jądra dostają numery i spis pod ryciną (grupy z `klamra` są w nim nagłówkami), a końce dróg poza ryciną stają przy brzegach, z nazwą nad końcem; `spisSzer: 1` – spis także na szerokim ekranie, po lewej.
 - **Pojęcia bez jednego miejsca** (`klamra`, `klamry`): nazwa z odnośnikami do części albo miękki obrys; nigdy bąbel w jednym punkcie.
 - **Płyny i krew:** groty i strzałki na przewodach pokazują kierunek; „Puść impuls” biegnie po tych samych wstęgach.
 - **Noc:** ciemna kartka, przygaszone ryciny, jasne nazwy – wspólne style na końcu `rdzen/schematy.css` (klasa `sch-noc`), dla wszystkich rodzin.

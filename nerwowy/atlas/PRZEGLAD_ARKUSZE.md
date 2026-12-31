@@ -38,7 +38,7 @@ Obejrzane: tablet poziomo w dzień (`td` = `tura2-tablet-dzien`: wszystko), tabl
 1. Powieki i łzy: gałka to biała kula bez tęczówki i źrenicy, na wszystkich widokach z gałką, dzień i noc (zmysły) – td okolice-11, tn okolice-05.
 2. `s-nerw-twarzowy` w nocy: pień i kość to wielkie białe plamy świecące na ciemnej kartce, napisy w nich nieczytelne (schematy) – tn schematy-02. → **poprawione** (`38c4c7e`)
 3. Cała postać · Zmysły, tablet poziomo: brak kropki i nazwy „trąbka słuchowa…”, więc okolicy nie da się stąd otworzyć; w pionie i na telefonie jest (zmysły, układ nazw w `silnik/src/`) – td powloka-01, tn powloka-01. → **poprawione** (`f0281e3`)
-4. Schematy z kilkoma planszami obok siebie na tablecie w pionie: rysunki maleńkie, a w `s-odplyw-plynu` podpisy plansz wchodzą na siebie (schematy) – pd schematy-08.
+4. Schematy z kilkoma planszami obok siebie na tablecie w pionie: rysunki maleńkie, a w `s-odplyw-plynu` podpisy plansz wchodzą na siebie (schematy) – pd schematy-08. → **poprawione** (`0cf6031`)
 5. Spacer w uchu, tablet pionowo i telefon: przełącznik „w środku / z zewnątrz” leży na nazwach modelu (spacer) – pd ucho-01, tel ucho-01. → **poprawione** (`0a70d03`, `4c9a87e`)
 6. Podstawa mózgu · hak: ciemne poszarpane płaty zasłaniają to, co widok pokazuje (mózgowie) – td okolice-04, pd okolice-04. → **poprawione** (`5933156`)
 7. Jądra podstawne · warstwy: model maleńki na pustym ekranie (mózgowie) – td okolice-05. → **poprawione** (`acb7aab`)
@@ -84,13 +84,14 @@ Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 ### Schematy (`schematy/`)
 
 1. `s-nerw-twarzowy` · tablet noc: białe plamy tła (pień, kość) rażą, a podpisy na nich giną – tn schematy-02. → **poprawione** (`38c4c7e`)
-2. `s-odplyw-plynu` · tablet pionowo: trzy maleńkie plansze, ich podpisy wchodzą na siebie; na telefonie (układ z numerami) jest dobrze – pd schematy-08.
-3. `s-wstegi`, `s-przekroje-konczyny-gornej`, `s-opona-twarda`, `s-z-rdzenia-do-rdzenia-przedluzonego`, `s-zespoly-uszkodzen-pnia`, `s-miedzymozgowie-podzial`, `s-gruczoly-skory-miejsca` i podobne wieloplanszowe · pion: rysunki drobne, większość ekranu pusta – pd schematy-01, -02, -03, -04, -05, -09.
-4. `s-drogi-rdzeniowe-krotsze` · tablet: trzy małe przekroje w wąskim pasie pośrodku – td schematy-11.
-5. `s-wzgorze-wejscia-wyjscia`, `s-wzgorze-specyficzne` · telefon (i w pionie ciasno): długie krzyżujące się odsyłacze, nazwy daleko od dróg – tel schematy-05.
+2. `s-odplyw-plynu` · tablet pionowo: trzy maleńkie plansze, ich podpisy wchodzą na siebie; na telefonie (układ z numerami) jest dobrze – pd schematy-08. → **poprawione** (`0cf6031`): plansze jedna pod drugą, podpisy łamią się w szerokości swojej planszy.
+3. `s-wstegi`, `s-przekroje-konczyny-gornej`, `s-opona-twarda`, `s-z-rdzenia-do-rdzenia-przedluzonego`, `s-zespoly-uszkodzen-pnia`, `s-miedzymozgowie-podzial`, `s-gruczoly-skory-miejsca` i podobne wieloplanszowe · pion: rysunki drobne, większość ekranu pusta – pd schematy-01, -02, -03, -04, -05, -09. → **poprawione** (`0cf6031`) we wspólnym układzie, dla wszystkich 72 schematów z planszami obok siebie: układ sam wybiera, ile plansz stoi w rzędzie i czy nazwy są z boku, czy w spisie pod rysunkiem.
+4. `s-drogi-rdzeniowe-krotsze` · tablet: trzy małe przekroje w wąskim pasie pośrodku – td schematy-11. → **poprawione** (`0cf6031`): dwa w rzędzie i jeden pod nimi, o 29% większe.
+5. `s-wzgorze-wejscia-wyjscia`, `s-wzgorze-specyficzne` · telefon (i w pionie ciasno): długie krzyżujące się odsyłacze, nazwy daleko od dróg – tel schematy-05. → **poprawione** (`0cf6031`): nazwa stoi na końcu swojej drogi, jądra mają numery i spis z grupami pod ryciną.
 6. `s-nerw-twarzowy` · telefon z otwartą kartą: górna nazwa „n. strzemiączkowy” chowa się pod tytułem – zrzut pełnoekranowy `karta-telefon.png`. → **poprawione** (`2bdd759`)
-7. `s-nerw-posrodkowy` · telefon: napis „g. do stawu łokciowego” ma 9 px – tel schematy-01. → **poprawione** (`2bdd759`, teraz 11 px). Zostaje 9 px na telefonie w `s-nerw-jezykowo-gardlowy` (nieruszane).
+7. `s-nerw-posrodkowy` · telefon: napis „g. do stawu łokciowego” ma 9 px – tel schematy-01. → **poprawione** (`2bdd759`, teraz 11 px). Pozostałe napisy poniżej 11 px na telefonie (dziewięć schematów, najmniejszy w `s-nerw-jezykowo-gardlowy`) → **poprawione** (`13e8878`, `bdd9215`): wszystkie 324 zmierzone, także po rozwinięciu gałęzi.
 8. `s-splot-trzewny`, `s-autonomiczny-przeglad` · tablet: górne nazwy tłoczą się pod nagłówkiem (drobne) – td schematy-03, -04. → **poprawione** (`2bdd759`)
+9. Dwa najsłabsze rysunki, `s-opona-twarda` i `s-skora-bruzdy-szwy-kaletki` → **narysowane od nowa** (`40e9ab3`, `bc0ec79`).
 
 ### Obwodowy (widoki w przebudowie)
 
