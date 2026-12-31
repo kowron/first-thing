@@ -33,7 +33,7 @@ export const Wybor = {
     // dotknięcie samego mózgowia na postaci wchodzi w jego okolicę (okolice.json, pole warstwy); nerw ma pierwszeństwo tylko wtedy, gdy palec jest naprawdę na nim
     const wejscia = !this.sk && !this.wyb && this.tryb === 'uklad' && (this.D.spis.okolice['o-cala-postac'] || {}).warstwy; if (wejscia && (!t || t.d > 8)) { const c = this.trafBryle(p[0], p[1]), dz = c && !c.wl && wejscia[c.war]; if (dz) { this.lec(dz); return; } }
     if (t) { this.wybierz(t.e.S.klucz, { str: t.e.str, skad: 'model', p: t.p }); return; }
-    const b = this.trafBryle(p[0], p[1]); if (b && this.brylaStruktura(b)) { const N = this.nazwyBryly(b); if (N.length > 1 && this.sk && (this.widokTeraz() || {}).cykl) { const i = N.findIndex(S => this.wyb && S.klucz === this.wyb.klucz); this.wybierz(N[(i + 1) % N.length].klucz, { str: b.str === 'S' ? undefined : b.str, skad: 'model' }); return; }                    // pas skóry wspólny dla kilku narządów (pola Heada): kolejne dotknięcia przechodzą po nich
+    const b = this.malePole(p, this.trafBryle(p[0], p[1]), typ); if (b && this.brylaStruktura(b)) { const N = this.nazwyBryly(b); if (N.length > 1 && this.sk && (this.widokTeraz() || {}).cykl) { const i = N.findIndex(S => this.wyb && S.klucz === this.wyb.klucz); this.wybierz(N[(i + 1) % N.length].klucz, { str: b.str === 'S' ? undefined : b.str, skad: 'model' }); return; }                    // pas skóry wspólny dla kilku narządów (pola Heada): kolejne dotknięcia przechodzą po nich
       const nap = N.find(S => [...this.napisy.M.values()].some(e => e.cel && e.S.klucz === S.klucz)), k = nap && !(this.wyb && this.wyb.klucz === nap.klucz) ? nap.klucz : this.brylaStruktura(b); this.wybierz(k, { str: b.str === 'S' ? undefined : b.str, skad: 'model' }); return; }
     if (this.wyb && !this.traf(p[0], p[1], 40)) this.wybierz(null, { skad: 'tlo' }); else if (this.na.bryla) this.na.bryla(b ? { id: b.id, n: b.n, la: b.la, str: b.str } : null, p);
   },
@@ -41,6 +41,12 @@ export const Wybor = {
   /** pod palcem nic nie ma: ani nerwu, ani pełnej bryły, a na całej postaci także skóry (w okolicy blade otoczenie to już tło) */
   pusteTlo(p) { return !this.traf(p[0], p[1], 24) && !this.trafBryle(p[0], p[1], !this.sk); },
   przywrocUjecie() { this.lec(this.sk ? this.okol : 'calosc'); },
+  /** mapa skóry: pole, które na ekranie jest mniejsze niż opuszka palca (S4, S5), łapie dotyk także tuż obok siebie; b – bryła dokładnie pod palcem */
+  malePole(p, b, typ) {
+    if (typ !== 'touch' || !b || b.mat !== 'pole') return b; const K = this.K, male = B => B.mat === 'pole' && B.kp > .5 && B.b[3] * K.skala < 27, q = []; if (male(b)) return b;
+    if (![...this.bl.values()].some(B => male(B) && (K.rzut(...B.b.slice(0, 3), q), Math.hypot(q[0] - p[0], q[1] - p[1]) < 27 + 20))) return b;
+    for (const r of [7, 13, 19]) for (let i = 0; i < 8; i++) { const c = this.trafBryle(p[0] + r * Math.cos(i * Math.PI / 4), p[1] + r * Math.sin(i * Math.PI / 4)); if (c && male(c)) return c; } return b;
+  },
   /** bryła pod punktem ekranu (promień przez kule i trójkąty najbliższych brył widocznych w pełni) */
   trafBryle(x, y, zeSkora) {
     const K = this.K, a = K.P, b = K.zEkranu(x, y, 1000), d = b.map((v, i) => v - a[i]), l = Math.hypot(...d); for (let i = 0; i < 3; i++) d[i] /= l; let nb = null, nt = 1e9; const L = []; for (const B of this.bl.values()) { if (B.war === 'skora' ? !zeSkora : B.kp < .5 && B.kd < .35) continue; const o = this.lodDla(B); if (!o) continue; const c = this.kulaBryly(o, B), h = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], t = h[0] * d[0] + h[1] * d[1] + h[2] * d[2], r2 = h[0] ** 2 + h[1] ** 2 + h[2] ** 2 - t * t; if (r2 < c[3] ** 2) L.push([t - c[3], o, B]); }
@@ -144,7 +150,7 @@ export const Wybor = {
     if (!y.b && this.sk && o.skad === 'spis') { const P = y.L.flatMap(S => this.brylyTu(S)).filter(b => this.poleTu(b, wd)).flatMap(b => ['L', 'P', 'S'].map(q => this.bl.get(b + '|' + q))).filter(Boolean); if (o.nowa || (P.length && !P.some(B => K.wKadrze(B.b))) || K.m < .5 * this.okM) { this.ostKadr = { o, t: performance.now() }; K.lec(this.kadrOkolicy(this.okolicaTeraz()), this.W.ruch.lot); } return; }
     if (!y.b || wd && wd.ciecie && o.skad !== 'spis' || o.skad === 'widok') return;                 // na przekroju obraz stoi w miejscu
     y.zGalka = !!o.cele && this.okol === 'o-oczodol';   // „Pokaż na postaci” w oczodole: nerw ma być w kadrze razem z gałką, przy której leży
-    if (!this.ostKadr || this.ostKadr.o !== o) this.ostKadr = { o, t: performance.now() }; const [fw, fh] = K.wolne(), P = this.punktyWyboru(); if (!P.length) return; const S = y.L[0]; let az = K.az, el = K.elw;
+    if (!this.ostKadr || this.ostKadr.o !== o) this.ostKadr = { o, t: performance.now() }; const [fw, fh] = K.wolne(), P0 = this.punktyWyboru(); if (!P0.length) return; const tuK = this.wKadrzeOkolicy(P0, o), P = tuK ? tuK.P : P0; const S = y.L[0]; let az = K.az, el = K.elw;
     // odsyłacz z karty do czegoś, co już w połowie widać, zachowuje się jak dotknięcie: kąt i powiększenie zostają, najwyżej lekko przesunie
     if (o.skad === 'karta') { const [sx, sy] = K.srodekEkranu(), q = [0, 0, 0], w = P.filter(p => { K.rzut(...p, q); return Math.abs(q[0] - sx) < fw * .5 && Math.abs(q[1] - sy) < fh * .5; }).length; if (w >= P.length * .5) o = { ...o, skad: 'napis' }; }
     // długi preparat (moje=2): kość jest zdjęta tylko z jednej strony, więc na strukturę wybraną ze szukania albo z listy patrzymy tak, jak widok – albo pod kątem, który dla niej podaje pole katy={struktura: [az, el]}
@@ -153,13 +159,18 @@ export const Wybor = {
     else if (o.skad !== 'model' && o.skad !== 'napis' && o.skad !== 'lupa' && S.widok) { az = S.widok[0] * (y.str === 'P' ? -1 : 1); el = S.widok[1] || 0; }
     else if (o.nowa) { const q = this.okolicaTeraz(); if (q && q.podstawa && q.el != null) { az = q.az || 0; el = q.el; } }   // wejście z szukania do okolicy mózgowia: patrzymy tak, jak ona (podstawa mózgu – od dołu)
     const a = az * Math.PI / 180, e = el * Math.PI / 180, zModelu = zDotyku, R = zModelu ? K.R : [Math.cos(a), Math.sin(a), 0], U = zModelu ? K.U : [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)];    // dotknięcie z modelu zostawia obrót i przechył
-    const { cel, pas } = this.ramka(P, R, U);
+    const { cel, pas: pas0 } = this.ramka(P, R, U), pas = tuK ? Math.max(pas0, tuK.skala * .9) : pas0;
     // długa droga w okolicy mózgowia (od kory po rdzeń): zamiast oddalać się do całej postaci, zostajemy w kadrze widoku – widać, gdzie droga biegnie, a resztę pokazuje nić głębokości
     if (!zModelu && this.sk && !y.zGalka && (this.okolicaTeraz() || {}).podstawa && this.okolicaTeraz().moje !== 2 && pas < .55 * this.okM * K.calosc() && this.wKadrzeWidoku(y, this.kadrOkolicy(this.okolicaTeraz()), R, U) > .02) { K.lec(this.kadrOkolicy(this.okolicaTeraz()), this.W.ruch.lot); return; }
     // tak samo struktura ciągnąca się przez cały długi preparat (opona, korzenie, tętnica rdzeniowa): zostaje kadr widoku, jeśli ją w nim widać; inaczej oddaliłaby kamerę na cały kręgosłup
     if (!zModelu && dl && pas < .8 * this.okM * K.calosc()) { const k = this.kadrOkolicy(dl), kt = { ...k, az, el }; if (this.wKadrzeWidoku(y, kt, R, U) > .06) { K.lec(kt, this.W.ruch.lot); return; } }
     if (zModelu) { const o2 = K.rzut(...cel, []), [sx, sy] = K.srodekEkranu(), wid = Math.abs(o2[0] - sx) < fw * .28 && Math.abs(o2[1] - sy) < fh * .3; if (wid && K.skala >= pas * .72) return; K.lec({ cel: K.skala > pas * 1.15 ? [0, 1, 2].map(i => K.cel[i] + ((o.p ? o.p[i] : cel[i]) - K.cel[i]) * .6) : cel, skala: Math.max(K.skala, Math.min(pas, K.skala * 1.9)) }, 620); return; }
     K.lec({ az, el, cel, skala: Math.max(K.calosc(), this.malaOkolica() ? this.okM * K.calosc() * .75 : 0, Math.min(pas, Math.max(K.calosc() * 9, this.sk && y.L.some(s => this.sk.has(s.klucz)) ? Math.max(K.skala, this.okM * K.calosc() * 1.15) : 0))) }, this.W.ruch.lot);          // w okolicy drobna struktura nie odsuwa kamery, a w małej okolicy nic nie wyprowadza kadru poza nią
+  },
+  /** okolica z polem wyborTu=1 (ręka, udo, podudzie, splot): nerw, który tylko przez nią przechodzi, dostaje kadr z tej części, która w niej leży – a nie z całego przebiegu od kręgosłupa. {P: punkty, skala: kadr okolicy} albo null */
+  wKadrzeOkolicy(P0, o) {
+    const q = this.sk && this.okolicaTeraz(), y = this.wyb; if (!q || !q.wyborTu || /^(model|napis|lupa)$/.test(o.skad || '')) return null; const k = this.kadrOkolicy(q), z = this.zWidokiem(q), a = k.az * Math.PI / 180, C = z.cel, s = y.str === 'P' ? -1 : 1, w = this.urz === 'telefon' && z.tel ? { ...z, ...z.tel } : z, sz = w.szer * .55, wy = w.wys * .52;
+    const P = this.punktyWyboru(40).filter(p => { const d = [p[0] * s - C[0], p[1] - C[1], p[2] - C[2]]; return Math.abs(d[0] * Math.cos(a) + d[1] * Math.sin(a)) < sz && Math.abs(d[2]) < wy; }); return P.length > 2 && P.length ? { P, skala: k.skala } : null;
   },
   /** okolica z polem dookola= jest zamkniętym preparatem: struktura, która ma w nim własną bryłę, świeci tylko nią – bez nici, gałęzi i mięśni z reszty ciała i bez punktu podanego przez inną okolicę */
   naPreparacie(S) { const q = this.sk && this.okolicaTeraz(); return !!(q && q.dookola && q.zostan) && (S.bryly || []).some(b => q.zostan.includes(b)); },
@@ -169,8 +180,8 @@ export const Wybor = {
     if (this.sk && S.bryly) for (const b of S.bryly) if ((this.cechy[b] || {}).tw && this.wSwoim(b)) { const B = this.bl.get(b + '|' + str) || this.bl.get(b + '|S'); if (B) return [0, 1, 2].map(i => B.b[i] + B.o3[i]); }                    // miejsce z obręczą w tym widoku: kropka staje w środku obręczy
     return str === 'P' && S.strona !== 'S' ? odbijPunkt(S.p) : S.p; },
   /** punkty, które mają się zmieścić w kadrze: bryła z otoczeniem (żeby było widać, gdzie leży), cały nerw z dalszym ciągiem i droga od splotu; drobna gałązka (krótsza niż .4 tej drogi) dostaje kadr dla siebie, a droga wychodzi poza ekran */
-  punktyWyboru() {
-    const y = this.wyb, E = this.D.E, W = [], D = [], ot = this.otoczenie(), dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
+  punktyWyboru(gesto = 8) {
+    const y = this.wyb, E = this.D.E, W = [], D = [], ot = this.otoczenie(), dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / gesto)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
     const wK = new Set(this.brylyKadru(y));
     for (const S of y.L) {
       const tu = this.naPreparacie(S); if (S.p && !tu) { const q = this.punktMiejsca(S, y.str), r = (S.prom || 6) * 5; for (const d of [[r, 0, 0], [-r, 0, 0], [0, 0, r], [0, 0, -r]]) W.push(d.map((v, i) => q[i] + v)); } if (!tu) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) dod(W, n);
