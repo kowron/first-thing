@@ -1,7 +1,7 @@
 """Jama brzuszna – sploty na aorcie i pnie błędne (t. V, s. 236–237, 285–290)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('jama_brzuszna', 'Jama brzuszna – sploty na aorcie i pnie błędne', widok=dict(cel=(4, -110, 1030), szer=220, wys=260, az=10, el=4), tlo=dict(klatka=.16, kosci_reki=.12))
+O = Okolica('jama_brzuszna', 'Jama brzuszna – sploty na aorcie i pnie błędne', widok=dict(cel=(4, -110, 1030), szer=220, wys=260, az=10, el=4, naturalne=1, gleb=False, barwy={'nerka': '#6E2E28', 'nadnercze': '#D8A24E'}), tlo=dict({'*': 'brak', 'jb': 'pelny', **{k_: 'pelny' for k_ in ('pien-bledny-*', 'zwoj-*', 'splot-*', 'nerw-trzewny-*', 'nerwy-trzewne-*', 'pien-wspolczulny', 'nerwy-podbrzuszne')}}, klatka='brak', kosci_reki='brak', kosci_nogi='brak', lopatka='brak', obojczyk='brak', czaszka='brak', twarz='brak', mozg='brak', narzad='brak', miesien='brak', naczynie='brak', skora='brak', nerka='pelny', nadnercze='pelny'))
 O.nerw('pień błędny przedni', [(7.8, -81.4, 1224), (6.2, -84.8, 1209), (6, -89, 1194), (6, -94, 1180), (7.4, -101, 1165), (9.2, -111.5, 1150), (11.6, -115.4, 1140), (14.4, -125.8, 1127), na('zoladek', (20, -142, 1112), 1.), na('zoladek', (17, -152, 1092), 1.)], od=('nerw błędny', 1.), r=(1.25, .6), poziom=2, seg='X', s_='236', wlokna='cp', strona='L', omin=False)
 O.nerw('pień błędny tylny', [(0, -67, 1225), (1, -68.8, 1210), (2.2, -72.6, 1195), (3.6, -77, 1180), (3, -86, 1165), (1.4, -98.5, 1151), (5, -102.6, 1140), (12.6, -107.4, 1127), (14, -109.5, 1112), (9.5, -113, 1098), (8.5, -114, 1089)], od=('nerw błędny', 1.), r=(1.35, .8), poziom=2, seg='X', s_='236', wlokna='cp', strona='P', omin=False, widok=[165, 2])
 K, PN, NM, PW = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego', 'nerwy międzyżebrowe', 'pień współczulny'
@@ -25,4 +25,15 @@ for P in ([(2.2, -133.6, 953), (2, -130, 938), (.6, -117.5, 923), (-.6, -104, 91
 for i, (zc, L_, P_) in {1: (1032, (15.4, -124.4, 1034), (-1.5, -129.2, 1033)), 2: (1000, (14, -128.8, 1002), (-1.5, -131.4, 1002)), 3: (964, (12.5, -131, 966), (-.2, -132.9, 968)), 4: (925, (6.9, -124, 931), (1.2, -123, 929.5))}.items():
     X = na_osi(O.krzywa_(PW)[0], U(ZL[i]-3)); q = O.nerw('nerwy trzewne lędźwiowe', [sr(X, L_, w=(.55, .45))+np.array([2.2, -2, 0]), L_], od=(PW, U(ZL[i]-3)), r=(.75, .6), cz=i, ozn=f'L{i}', seg=f'L{i}', poziom=2, wlokna='w', s_='286', nazwa=f'nerw trzewny lędźwiowy {i}', omin=False)
     Xp = odbicie(X); O.prawa(q, [przesun(Xp, bok=6, przod=10, dol=2), (-3.4, Xp[1]-17, zc+2), P_], od=(PW, U(ZL[i]-3)), omin=False)
+# ——— otoczenie, które mówi, gdzie to jest: aorta z gałęziami, na których leżą sploty, odnogi przepony i nerki z nadnerczami (s. 285–290) ———
+from _obwod import naczynie_w, odetnij
+import cialo as C
+W = 'calosc'; NZ = 'jb'
+for id_, nm, d in (('aorta-brzuszna', 'aorta brzuszna', dict(bok='S')), ('aorta-piersiowa', 'aorta', dict(bok='S', a=.6)), ('pien-trzewny', 'pień trzewny', dict(bok='S')), ('t-zoladkowa-lewa', 'tętnica żołądkowa lewa', dict(bok='S', cz=1, b=.5)), ('t-watrobowa-wspolna', 'tętnica wątrobowa wspólna', dict(bok='S')), ('t-watrobowa-wlasciwa', 'tętnica wątrobowa właściwa', dict(bok='S', b=.75)), ('t-sledzionowa', 'tętnica śledzionowa', dict(bok='S', cz=1, b=.8)), ('t-krezkowa-gorna', 'tętnica krezkowa górna', dict(bok='S', b=.5)), ('t-krezkowa-dolna', 'tętnica krezkowa dolna', dict(bok='S', b=.6)), ('t-nerkowa', 'tętnica nerkowa', dict(cz=1)), ('t-przeponowa-dolna', 'tętnica przeponowa dolna', dict(cz=1, b=.22)), ('t-biodrowa-wspolna', 'tętnica biodrowa wspólna', {})):
+    i_ = naczynie_w(O, W, NZ, id_, nm, **d)
+    if d.get('bok') == 'S': O.B[i_]['strona'] = 'S'
+# przepona przycięta łukiem: zostają odnogi i brzeg rozworu aorty, bez kopuł
+def przy_aorcie(b): x, y, z = b['v'].T; g = z > 1082; return np.minimum(1-np.hypot((x-3)/np.where(g, 40, 40-np.clip(1082-z, 0, 70)*.22), np.where(g, (z-1082)/40, 0)), (y+124)/30)
+v, t, *_ = C._jedna('przepona', 'S'); v, t = map(odetnij(dict(v=v, t=t), przy_aorcie, 2)[0].get, 'vt')
+O.bryla(None, v, t, bryla_='jb-odnogi', mat='tkanka', barwa='#9E554B', strona='S', czesc=True, zr='bp3d', grupa=NZ, paczka=NZ, tylko=[W], cichy=1); O.B['jb-odnogi'].update(n='#9E554B', nazwa='odnogi przepony')
 if __name__ == '__main__': O.zapisz()
