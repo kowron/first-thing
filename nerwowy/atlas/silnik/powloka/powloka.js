@@ -84,7 +84,19 @@ export class Powloka {
   rysWidoki() {
     const A = this.A, W = A.widokiOkolicy(), t = A.widokTeraz(), k = A.okol + '|' + W.map(w => w.id).join(); this.widoki.hidden = W.length < 2; this.el.classList.toggle('an-ma-widoki', W.length > 1); if (W.length < 2) return;
     if (this.widoki.dataset.k !== k) { this.widoki.dataset.k = k; this.widoki.replaceChildren(h('div', { class: 'an-widoki-rz an-szklo' }, W.map(w => h('button', { type: 'button', role: 'radio', 'data-w': w.id, onclick: () => A.ustWidok(w.id) }, w.n)))); }
-    this.widoki.classList.toggle('an-przewija', this.widoki.scrollWidth > this.widoki.clientWidth + 2); for (const b of this.widoki.querySelectorAll('button')) { const jest = b.dataset.w === t.id; if (b.getAttribute('aria-checked') !== String(jest)) { b.setAttribute('aria-checked', String(jest)); if (jest && this.widoki.scrollWidth > this.widoki.clientWidth + 2) this.widoki.scrollTo({ left: b.offsetLeft - (this.widoki.clientWidth - b.offsetWidth) / 2, behavior: A.bez ? 'auto' : 'smooth' }); } }
+    if (!this.obW) { this.obW = new ResizeObserver(() => this.wybranyWDostepie()); this.obW.observe(this.widoki); this.widoki.addEventListener('scroll', () => this.brzegiWidokow(), { passive: true }); }
+    const rz = this.widoki.firstElementChild; if (this.rzW !== rz) { if (this.rzW) this.obW.unobserve(this.rzW); this.obW.observe(this.rzW = rz); }
+    for (const b of this.widoki.querySelectorAll('button')) { const jest = b.dataset.w === t.id; if (b.getAttribute('aria-checked') !== String(jest)) { b.setAttribute('aria-checked', String(jest)); if (jest && this.widoki.scrollWidth > this.widoki.clientWidth + 2) this.widoki.scrollTo({ left: b.offsetLeft - (this.widoki.clientWidth - b.offsetWidth) / 2, behavior: A.bez ? 'auto' : 'smooth' }); } }
+    this.brzegiWidokow();
+  }
+  /** pasek widoków: brzeg gaśnie tylko po tej stronie, w którą da się przewinąć */
+  brzegiWidokow() { const w = this.widoki, z = w.classList, reszta = w.scrollWidth - w.clientWidth; z.toggle('an-wiecej-l', w.scrollLeft > 2); z.toggle('an-wiecej-p', w.scrollLeft < reszta - 2); }
+  /** po zmianie szerokości (karta, obrót ekranu, wczytane kroje) wybrany widok wraca w całości na widok, poza wygaszony brzeg */
+  wybranyWDostepie() {
+    const w = this.widoki, b = w.querySelector('[aria-checked=true]'); if (b && w.clientWidth && w.scrollWidth > w.clientWidth + 2) {
+      const r = b.getBoundingClientRect(), od = r.left - w.getBoundingClientRect().left + w.scrollLeft, m = Math.max(0, Math.min(this.tel ? 40 : 54, (w.clientWidth - r.width) / 2)), x = Math.min(od - m, Math.max(w.scrollLeft, od + r.width + m - w.clientWidth));
+      if (Math.abs(x - w.scrollLeft) > 1) w.scrollLeft = x; }
+    this.brzegiWidokow();
   }
   /** kamee zmysłów, które mają już swoją okolicę: [klucz, nazwa, [okolice]] */
   zmysly() { const A = this.A, sp = A.D.spis; if (A.tryb === 'uklad' || !sp) return []; const W = Object.entries(sp.okolice).filter(([, q]) => q.tryb === 'zmysly' && (q.st || []).length), kt = q => q.zmysl || { oko: 'oko', ucho: 'ucho', 'smak-wech': /smak|język|kub/i.test(q.n) ? 'smak' : 'wech', skora: 'skora' }[q.rej]; return ZMYSLY.map(([k, n]) => [k, n, W.filter(([, q]) => kt(q) === k).map(x => x[0])]).map(x => (x[0] === 'oko' && this.oko.jest ? [x[0], x[1], ['oko', ...x[2]]] : x[0] === 'ucho' && !x[2].length && this.spacer.jest ? [x[0], x[1], ['spacer']] : x)).filter(x => x[2].length); }          // oko: kamea otwiera rozkładaną gałkę; ucho: dopóki nie ma jego okolicy, kamea prowadzi prosto do spaceru
@@ -178,5 +190,5 @@ export class Powloka {
 
   rysLupe(p) { const S = p && p.S, L = this.lupa; L.hidden = !S; if (!S) return; L.replaceChildren(h('b', {}, Wielka(S.nazwa || S.pl)), S.la ? h('i', { lang: 'la' }, S.la.replace(/^~/, '')) : ''); const w = L.offsetWidth, x = Math.max(8, Math.min(this.el.clientWidth - w - 8, p.x - w / 2)), y = p.y - L.offsetHeight - 46; L.style.transform = `translate(${Math.round(x)}px, ${Math.round(y < 8 ? p.y + 46 : y)}px)`; }
   miernik(t) { if (this.m) { this.m.zwolnij(); this.m = null; if (t === true && this.mBylo) { this.mBylo = false; return this.prostokaty(); } } if (t) { this.m = new Miernik(this); this.wyjmij(this.m.el); this.mBylo = true; } this.prostokaty(); }
-  zwolnij() { clearTimeout(this.tSp); clearTimeout(this.tCz); document.removeEventListener('keydown', this.fKl); this.plynnosc?.zwolnij(); if (this.m) this.m.zwolnij(); this.schematy.zwolnij(); this.spacer.zamknij(); this.oko.zamknij(); this.zamknijListe(); for (const e of [this.mgla, this.gora, this.gleb, this.kciuk, this.karta, this.pusto, this.rozsun, this.widoki, this.lupa, this.czekanie, this.szukaj.el]) e.remove(); for (const k of ['an-tel', 'an-tab', 'an-komp', 'an-pion', 'an-w-okolicy', 'an-z-karta', 'an-ma-rozsun', 'an-ma-widoki']) this.el.classList.remove(k); }
+  zwolnij() { clearTimeout(this.tSp); clearTimeout(this.tCz); this.obW?.disconnect(); document.removeEventListener('keydown', this.fKl); this.plynnosc?.zwolnij(); if (this.m) this.m.zwolnij(); this.schematy.zwolnij(); this.spacer.zamknij(); this.oko.zamknij(); this.zamknijListe(); for (const e of [this.mgla, this.gora, this.gleb, this.kciuk, this.karta, this.pusto, this.rozsun, this.widoki, this.lupa, this.czekanie, this.szukaj.el]) e.remove(); for (const k of ['an-tel', 'an-tab', 'an-komp', 'an-pion', 'an-w-okolicy', 'an-z-karta', 'an-ma-rozsun', 'an-ma-widoki']) this.el.classList.remove(k); }
 }
