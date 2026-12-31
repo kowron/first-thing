@@ -518,3 +518,16 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nie weszło: droga słuchowa (`63b0f76`, `1099c4d`), nerw jarzmowy (`2e050e1`), nos i podniebienie (`dc1879f`) i nowsze.
 - Nie sprawdzone przy wysyłce: tryb nocny, telefon poziomo, spacer po uchu po zmianie stylu, wybory w pozostałych okolicach, urządzenia.
 - Pierwsze otwarcie w kontroli budowy: tablet 2,8 s, telefon 3,0 s (poprzednio 5,0 i 5,5 s przy innym obciążeniu maszyny).
+
+### 31.12, 18:05 czasu warszawskiego – autor obwodowego skończył anatomię; do 19:10 nikt nie pracuje
+
+- Commity: `2e050e1` (nerw jarzmowy od nowa z dwiema gałęziami; w szczelinie oczodołowej górnej żyła oczna najbardziej z boku, nerw
+  bloczkowy nad pierścieniem), `dc1879f` (zatoka skalista dolna; nos i podniebienie – dwa widoki, 17 struktur), `4c51328`, `df190dd`.
+- Nowe pole widoku `scisle=1` w silniku (działa tylko w okolicy, która go użyje).
+- Wyniki autora: scalenie 0 w przeglądarce (5 uwag kontroli o niciach węchowych oznaczonych potem jako zamierzone – pełnego scalenia po
+  tym nie powtarzał), wybór w nosie i podstawie czaszki bez uwag, rejestry 0, nazwiska czysto.
+- Nie sprawdzone: nowe widoki nosa w pionie, na telefonie i nocą; wybór w oczodole, twarzy, zatokach i wypustkach po zmianie przebiegów;
+  obrót i kontrola tekstu w tej turze. Zrzuty `wizja/obwod-nerw-jarzmowy-przed-po.jpg`, `obwod-nos-przed-po.jpg`,
+  `obwod-nos-przegroda.jpg`, `obwod-zatoka-skalista-dolna.jpg` – jeszcze przeze mnie nieobejrzane (oszczędzanie limitu).
+- Nadal słabe w nosie: gładkie płaszczyzny cięcia kości, ucięte zęby, część podpisów na kości.
+- Do kolejki po 19:10 wracają: mięśnie wyrazowe, brzeg skóry, dwa pola dermatomów, próby w pionie i na telefonie, uwagi z tury 4.
