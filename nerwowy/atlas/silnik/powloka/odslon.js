@@ -51,8 +51,10 @@ function popraw(A) {
   const W = []; for (const de of [0, 30]) for (const da of [0, ...OBROTY]) if (da || de) W.push({ az: u.az + da, el: Math.min(70, u.el + de), obrot: Math.abs(da) + de * 1.5 });
   for (const w of W) w.ile = widac(A, pkt, bryly, u, w.az, w.el);
   const naj = Math.max(...W.map(w => w.ile)); if (naj < teraz + .2) return;
-  const w = W.filter(w => w.ile >= naj * .85).sort((a, b) => a.obrot - b.obrot)[0];
-  A.K.lec({ az: w.az, el: w.el, cel: u.cel.slice(), skala: u.skala }, A.bez ? 0 : 900);
+  const w = W.filter(w => w.ile >= naj * .85).sort((a, b) => a.obrot - b.obrot)[0], a = w.az * R, e = w.el * R;
+  // pod nowym kątem struktura rzuca się inaczej: środek i powiększenie liczymy od nowa, żeby nie wyszła za krawędź (bliżej niż dotąd nie podjeżdżamy)
+  const r = A.ramka(A.punktyWyboru(), [Math.cos(a), Math.sin(a), 0], [-Math.sin(a) * Math.sin(e), Math.cos(a) * Math.sin(e), Math.cos(e)]);
+  A.K.lec({ az: w.az, el: w.el, cel: r.cel, skala: Math.min(u.skala, Math.max(A.K.calosc(), r.pas)) }, A.bez ? 0 : 900);
 }
 
 let ostatni = 0;
