@@ -10,9 +10,9 @@ Zc = [np.r_[np.linspace(a, b, max(3, int(round((a-b)/2.4))+1))] for a, b in ZAK.
 for (p, _), Z in zip(SEG, Zc):
     X, N, a, UV = powierzchnia(Z, 22, 4); w = smugi_(X, UV, los); v, t = plat_pol(X); n = N.reshape(-1, 3); W['rd-'+p.lower()] = dict(v=v, t=zwrot(v, t, n), n=n, a=a.ravel(), w=w.ravel())
 for p in POZIOMY:
-    g = gr(p); ile = 5 if NR[p] < 9 else 4 if NR[p] < 19 else 4 if NR[p] < 27 else 2; ra = .19+.15*g if NR[p] < 19 else .24+.17*g
+    g = gr(p); ile = 5 if NR[p] < 9 else 4 if NR[p] < 19 else 4 if NR[p] < 27 else 2; ra_ = .19+.15*g if NR[p] < 19 else .24+.17*g
     for co in 'bg':
-        S = sciezki(p, co, ile+(1 if co == 'g' else 0)); L = [(q, (ra*.62, ra*.9, ra*1.05, ra*1.1)) for q in S]
+        ilu = max(5, ile) if co == 'b' else ile+1; ra = ra_*np.sqrt(ile/ilu) if co == 'b' else ra_; S = sciezki(p, co, ilu); L = [(q, (ra*.62, ra*.9, ra*1.05, ra*1.1)) for q in S]          # korzeń brzuszny ma co najmniej pięć nici (t. IV, s. 64); więcej nici, ale cieńszych
         for j, (z_1, q) in enumerate([(None, q) for q in S]):                 # przy rdzeniu każda nić zaczyna się wachlarzykiem drobnych włókien
             if NR[p] > 27: continue
             zg, zd = ZAK[p]; k = (j+.5)/len(S)+(.42/len(S)); z, u, v = start(p, co, min(1., k)); A0 = q[0]; d = P(z, u, v if v is not None else 0) if co == 'g' else None
@@ -22,8 +22,8 @@ for p in POZIOMY:
 W['nic-koncowa'] = dict(zip('vtn', tubki([(krzywa(NIC, 1.5), (.75, .55, .5, .5))], 8, .08))); W['nic-opony'] = dict(zip('vtn', tubki([(krzywa(NIC_O, 1.5), (.75, .6, .62, .8))], 8, .08)))
 PN_ = []
 for p in POZIOMY[:29]:                                                       # krótkie początki korzeni: na planszy z całym rdzeniem
-    for co, ile in (('b', 3), ('g', 4)):
-        for q in sciezki(p, co, ile): d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; PN_.append((q[d < np.interp(NR[p], [1, 19, 24, 29], [6.2, 6.5, 9, 6])], (.30, .34, .26)))
+    for co, ile in (('b', 5), ('g', 5)):
+        for q in sciezki(p, co, ile): d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; PN_.append((q[d < np.interp(NR[p], [1, 19, 24, 29], [6.2, 6.5, 9, 6])], (.25, .29, .22)))
 W['pniaki'] = dict(zip('vtn', tubki(PN_, 4, .3)))
 # dolna część rdzenia przedłużonego: kształt z bryły mózgowia odczytany przekrój po przekroju (sama bryła ma tu szczeliny), na dole łagodnie zwężony do wymiarów rdzenia; pełna, u góry gładko ucięta
 from nerwy import wczytaj_bryly; q = wczytaj_bryly('mozgowie_podstawa', pelne=True)['rdzen-przedluzony']; v, t = np.asarray(q['v'], float), np.asarray(q['t'], int); TR = v[t]

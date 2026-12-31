@@ -54,13 +54,13 @@ def szczelina(z, n=7, sz=.16):
 def obrys(z, ile=40, n=7):
     """połowa obrysu rdzenia: dno szczeliny → warga → bok → bruzda pośrodkowa tylna; (n+ile, 2) mm, stały podział"""
     a, b = ab(z); s = szczelina(z, n)[::-1]; u0 = s[-1, 0]+.12*min(1, a/4); th0 = np.arcsin(np.clip(u0/a, 0, .9)); t = np.linspace(0, 1, ile); th = th0+(np.pi-th0)*t; u, v = brzeg(z, th); return np.r_[s, np.c_[u, v]]
-# ——— jądra: położenie w przekroju zależne od kształtu rogu na tej wysokości (między punktami obrysu), zasięg w segmentach (t. IV, s. 76–80; ryc. 60) ———
+# ——— jądra: położenie w przekroju zależne od kształtu rogu na tej wysokości (między punktami obrysu), zasięg w segmentach (t. IV, s. 76–80; jądra ruchowe na C5, C8, Th6, L4 i S1 zgodnie z ryc. 60, s. 77) ———
 def _miedzy(z, i, j, t, k=None, s=0.): W = szara(z); q = W[i]*(1-t)+W[j]*t; return q if k is None else q*(1-s)+W[k]*s
 RUCH = '#A4685C'; CZUC = '#8E8296'; AUT = '#5E8F76'; PRZ = '#C98A4B'                     # barwa komórek: ruchowe, czuciowe, współczulne, przywspółczulne
 JADRA = {                                                                 # nazwa: (położenie (U, V) na wysokości z, półosie w mm przy a = 6, zasięgi [(od, do)], barwa)
- 'jądro przednio-przyśrodkowe rdzenia kręgowego': (lambda z: _miedzy(z, 3, 4, .30, 7, .16), (.42, .42), [('C1', 'L4'), ('S2', 'S4')], RUCH),
- 'jądro tylno-przyśrodkowe rdzenia kręgowego': (lambda z: _miedzy(z, 2, 3, .15, 7, .20), (.34, .36), [('C1', 'C2'), ('C5', 'L2'), ('L4', 'L4')], RUCH),
- 'jądro przednio-boczne rdzenia kręgowego': (lambda z: _miedzy(z, 5, 6, .18, 2, .18), (.52, .46), [('C5', 'C8'), ('L2', 'S2')], RUCH),
+ 'jądro przednio-przyśrodkowe rdzenia kręgowego': (lambda z: _miedzy(z, 3, 4, .30, 7, .16), (.42, .42), [('C1', 'L3'), ('S2', 'S4')], RUCH),
+ 'jądro tylno-przyśrodkowe rdzenia kręgowego': (lambda z: _miedzy(z, 2, 3, .15, 7, .20), (.34, .36), [('C1', 'C2'), ('Th1', 'L4')], RUCH),
+ 'jądro przednio-boczne rdzenia kręgowego': (lambda z: _miedzy(z, 5, 6, .18, 2, .18), (.52, .46), [('C5', 'C7'), ('L2', 'S2')], RUCH),
  'jądro tylno-boczne rdzenia kręgowego': (lambda z: _miedzy(z, 6, 7, .35, 2, .20), (.50, .46), [('C5', 'Th1'), ('L2', 'S3')], RUCH),
  'jądro zatylno-boczne': (lambda z: _miedzy(z, 7, 8, .45, 14, .22), (.40, .36), [('C8', 'Th1'), ('S1', 'S3')], RUCH),
  'jądro środkowe rogu przedniego': (lambda z: _miedzy(z, 4, 14, .46, 7, .24), (.40, .42), [('C3', 'C5'), ('L3', 'S2')], RUCH),

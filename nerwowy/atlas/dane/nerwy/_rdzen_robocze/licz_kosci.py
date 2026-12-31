@@ -3,7 +3,7 @@
 t-<kreg> okno od tyłu (zdjęte łuki między stawami), p-<kreg> okno od przodu (zdjęte trzony), s-<kreg> prawa połowa (cięcie pośrodkowe). w = 1: gąbczaste wnętrze kości na cięciu."""
 import sys; from pathlib import Path; D = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(D), str(D.parents[1]/'narzedzia')]
 from _bryly_wspolne import *; import trimesh; from scipy.spatial import cKDTree
-import pickle; ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/rdzen/rob'); ROB.mkdir(parents=True, exist_ok=True)
+import pickle; ROB = Path(__import__('os').environ.get('ATLAS_ROB') or __import__('tempfile').gettempdir())/'rdzen'; ROB.mkdir(parents=True, exist_ok=True)
 FJ = dict(c1=3176, c2=3177, c3=3161, c4=3164, c5=3167, c6=3170, c7=3172, th1=3158, th2=3160, th3=3163, th4=3166, th5=3169, th6=3171, th7=3173, th8=3174, th9=3175, th10=3154, th11=3155, th12=3156, l1=3157, l2=3159, l3=3162, l4=3165, l5=3168, sac=3393)
 KR = dict(zip([f'c{i}' for i in range(2, 8)]+[f'th{i}' for i in range(1, 13)]+[f'l{i}' for i in range(1, 6)], (3202, 3213, 3218, 3219, 3220, 3221, 3222, 3223, 3224, 3203, 3204, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3214, 3215, 3216, 3217)))
 H = .5

@@ -34,4 +34,4 @@ luk &= ~mk & ~md & (YY > yk[None]) & (ZZ > 905); zol = luk & (YY < yk[None]+3.4)
 wsz = mk | md | szp | wp | luk; kr = nd.distance_transform_edt(wsz)*PX; im *= (1-.22*np.exp(-kr/.22))[..., None]; im = np.clip(im, 0, 1)
 b = io.BytesIO(); Image.fromarray((im*255+.5).astype('u1')).save(b, 'WEBP', quality=93, method=5); MA = {'kosc': mk, 'krazek': md | szp, 'wiezadlo': wp | luk}
 np.savez_compressed(D/'bryly/rdzen_strzalkowy.npz', zdj=np.frombuffer(b.getvalue(), 'u1'), p0=np.array([-.65+.02, Y[0], Z[0]]), px=PX, ks=ks, nazwy=np.array(list(MA)), **{f'm{i}': np.packbits(m) for i, m in enumerate(MA.values())}); print(len(b.getvalue())//1024, 'KB')
-wz = im.copy(); wz[~wsz] = rgb('#5B4A6B'); Image.fromarray((wz.transpose(1, 0, 2)[::-1]*255).astype('u1')).save('/tmp/claude-0/s/560123589124/scratchpad/rdzen/strz.png')
+wz = im.copy(); wz[~wsz] = rgb('#5B4A6B'); Image.fromarray((wz.transpose(1, 0, 2)[::-1]*255).astype('u1')).save((lambda d: (d.mkdir(parents=True, exist_ok=True), d/'strz.png')[1])(Path(__import__('os').environ.get('ATLAS_ROB') or __import__('tempfile').gettempdir())/'rdzen'))

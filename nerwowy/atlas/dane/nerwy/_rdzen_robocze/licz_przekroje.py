@@ -2,7 +2,7 @@
 """Zdjęcia przekrojów poprzecznych rdzenia i maski pól → ../bryly/rdzen_przekroje.npz. Wszystko liczone z kształtów w _rdzen_przekroj.py i z szumu (pęczki włókien, przegródki, komórki ruchowe, naczynka)."""
 import sys, io; from pathlib import Path; D = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(D)]
 from _rdzen_siatki import *; from _rdzen_malarz import *; from PIL import Image, ImageDraw
-ROB = Path('/tmp/claude-0/s/560123589124/scratchpad/rdzen')
+ROB = Path(__import__('os').environ.get('ATLAS_ROB') or __import__('tempfile').gettempdir())/'rdzen'; ROB.mkdir(parents=True, exist_ok=True)                     # podglądy, poza repozytorium
 def lustro(q): return np.r_[q, (q*[-1, 1])[::-1]]
 def maska(q, lo, px, ks, ss=3):
     im = Image.new('1', (ks[0]*ss, ks[1]*ss)); ImageDraw.Draw(im).polygon([tuple(p) for p in (np.asarray(q)-lo)/px*ss], fill=1); return np.asarray(im).T.reshape(ks[0], ss, ks[1], ss).mean((1, 3)).astype('f4')

@@ -60,11 +60,11 @@ Wersja ze strony (`29c15fa`). Obejrzane: trzy okolice rdzenia, wszystkie widoki 
 ### Rdzeń kręgowy (`dane/nerwy/` rdzenia i `silnik/src/`)
 
 1. Wnętrze rdzenia · wybór ze szukania albo z listy (nie dotknięciem nazwy): **pusty ekran**, sama karta. Istota szara (sprawdzona na 4 urządzeniach), róg przedni, róg tylny, kanał środkowy, jądra ruchowe (tablet); droga grzbietowo-boczna prawie pusto – razem 6 z 14 pozycji okolicy. Dotknięcie nazwy na widoku działa. → **poprawione**: kadr liczy się tylko z brył, które po wyborze widać; struktura znana z samego przekroju prowadzi do kadru widoku. Próba `wybor.mjs --droga obie`: 115 wyborów w tej okolicy, 0 pustych ekranów.
-2. „Opona twarda” ze szukania i „rdzeń kręgowy” z listy w okolicy: kamera patrzy od przodu, wybrana struktura jest schowana za trzonami kręgów.
-3. Długie preparaty wychodzą pod tytuł i pasek widoków. Telefon: opony warstwami, więzadło ząbkowane, tętnica wielka, żyły i sploty, koniec worka, stożek i ogon koński, ośrodki autonomiczne, kanał i komora końcowa. Tablet w pionie: opony warstwami, więzadło, tętnica wielka, żyły (góra i dół), koniec worka i stożek (góra), tętnice od przodu i „w kanale, od tyłu” (dół), kanał i komora. Tablet poziomo (tytułu nie zasłaniają, tylko dół pod paskiem): widoki opon poza przekrojem przez kręg, „w kanale”, „segmenty a kręgi”, „powierzchnia, od przodu”, „stożek”, „drogi w sznurach”, „kanał i komora”.
-4. Kadr po wyborze ze szukania · tablet: „istota biała” zjeżdża na dół pod pasek widoków, „opona miękka” zostaje maleńka i ledwie widoczna.
-5. „Ośrodki autonomiczne” · tablet: opisy odcinków (C8 … Co) są nieczytelnie małe.
-6. Zaznaczona opona twarda (po dotknięciu nazwy): prawie nie odróżnia się od wygaszonej reszty.
+2. „Opona twarda” ze szukania i „rdzeń kręgowy” z listy w okolicy: kamera patrzy od przodu, wybrana struktura jest schowana za trzonami kręgów. → **poprawione**: na strukturę wybraną ze szukania albo z listy patrzymy od strony, od której widok ma zdjęte łuki.
+3. Długie preparaty wychodzą pod tytuł i pasek widoków. Telefon: opony warstwami, więzadło ząbkowane, tętnica wielka, żyły i sploty, koniec worka, stożek i ogon koński, ośrodki autonomiczne, kanał i komora końcowa. Tablet w pionie: opony warstwami, więzadło, tętnica wielka, żyły (góra i dół), koniec worka i stożek (góra), tętnice od przodu i „w kanale, od tyłu” (dół), kanał i komora. Tablet poziomo (tytułu nie zasłaniają, tylko dół pod paskiem): widoki opon poza przekrojem przez kręg, „w kanale”, „segmenty a kręgi”, „powierzchnia, od przodu”, „stożek”, „drogi w sznurach”, „kanał i komora”. → **poprawione**: preparat rozpływa się w tle przed tytułem i paskiem, na każdym urządzeniu i przy każdym obrocie.
+4. Kadr po wyborze ze szukania · tablet: „istota biała” zjeżdża na dół pod pasek widoków, „opona miękka” zostaje maleńka i ledwie widoczna. → **poprawione**: struktura ciągnąca się przez cały preparat zostaje w kadrze widoku (także zwój, korzenie i tętnica rdzeniowa tylna).
+5. „Ośrodki autonomiczne” · tablet: opisy odcinków (C8 … Co) są nieczytelnie małe. → **poprawione**: numery dwa razy większe, lędźwiowe i krzyżowe w dwóch kolumnach.
+6. Zaznaczona opona twarda (po dotknięciu nazwy): prawie nie odróżnia się od wygaszonej reszty. → **poprawione**: wybrana tkanka ma ciepły odcień po obu stronach.
 
 ### Powłoka (`silnik/powloka/`)
 
