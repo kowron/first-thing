@@ -358,3 +358,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Pomocnik skończył proste poprawki z tury 2: trąbka słuchowa w Zmysłach (`f0281e3`), białe plamy schematów w nocy (`38c4c7e`), drobne napisy (`2bdd759`), przełącznik w spacerze (`0a70d03`, `4c9a87e`), style przełącznika oka w `oko.css` (`c67570e`). Zostaje: `s-nerw-jezykowo-gardlowy` 9 px na telefonie; jama bębenkowa na starcie bez nazw (telefon, pion). Niesprawdzone: spacer w nocy, komputer, telefon poziomo.
 - Wznowieni: autor mózgowia (17 punktów z tury 2 + zaległe drobiazgi) i autor zmysłów (gałka w „Powieki i łzy”, nazwy odcisków, odchudzenie klocka skóry, `dom` dla brył powiek, kadry trąbki i oczodołu).
 - Pracują: ucho po obróceniu (max), rdzeń, widoki obwodowe, mózgowie, zmysły, wysyłka = 11 punktów.
+
+## 31.12, ok. 10:10 – rdzeń kręgowy skończony; kontrola anatomii uruchomiona
+
+- Rdzeń: `o-rdzen-kregowy`, `o-wnetrze-rdzenia`, `o-opony-i-naczynia-rdzenia` + `s-ogon-konski` w `o-tulow` (`217455d`, `0dbcf13`, `2f52552`, `71ca1bc`). Obejrzałem przekroje, opony i stożek: tkanka i kość wyglądają jak tkanka i kość – przyjęte. Stany `217455d` i `0dbcf13` miały wadę (bryły rdzenia w 11 cudzych okolicach) – wysyłka nie może schodzić poniżej `71ca1bc` (agent wysyłki uprzedzony).
+- Zmiany rdzenia we wspólnych plikach: `dom=3`, krótszy spis, `moje=2` (opis w `STAN.md`).
+- Słabe w rdzeniu (zostaje): spody plastrów gładkie, krążek wchodzi klinami w trzon, część wyborów w oponach oddala na cały rdzeń, pęczek przegrodowo-brzeżny bez pasma piersiowego.
+- Do rozstrzygnięcia przez kontrolę anatomii: segmenty S1–S3 a trzon kręgu w tabeli `ODCINEK`, zasięg ząbków więzadła, rozbieżności w samej książce.
+- Kontrola anatomii uruchomiona (nowy Opus xhigh): listy „z wiedzy ogólnej”, dokończenie `KONTROLA_ANATOMII.md`, drogi 3D, rdzeń, rodziny z twardymi faktami, pełna kontrola techniczna schematów. Schematy poprawia sam; błędy w 3D spisuje dla autorów.
+- Pracują: ucho (max), widoki obwodowe, mózgowie, zmysły, kontrola anatomii, wysyłka = 11 punktów.
