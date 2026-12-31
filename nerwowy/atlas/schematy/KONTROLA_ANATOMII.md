@@ -4,8 +4,11 @@
 
 Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstrzygnięte`) · strona Bochenka · jedno zdanie. „t. IV” = ośrodkowy układ nerwowy, „t. V” = obwodowy i zmysły.
 
+Wynik: 324 z 324 schematów mają werdykt – 274 zgodne, 44 poprawione, 6 nierozstrzygniętych. Zakres: połączenia, kolejność, unerwienie, naczynia, warstwy i podpisy porównane z tekstem; na rysunkach tkanek i przekrojach mózgowia sprawdzona kolejność i sąsiedztwo struktur, nie kształty ani proporcje.
+
 ## 0. Kontrola regresji (starsze rodziny po zmianach we wspólnym kodzie)
-- w toku
+- Pełny przebieg `node kontrola.mjs wszystko` (bez `--szybko`, czysta kopia stanu `ba40840`): **324 z 324 bez błędów**. Uwagi, które nie są błędami: ciasne pola dotyku 12–24 px (telefon 133 schematy, pion 104, tablet 89), 48 napisów innych niż nazwa w rejestrze (przejrzane – wszystkie wskazują właściwą strukturę).
+- **Po tym przebiegu wspólny kod układu się zmienił** (`0cf6031` i następne) i próba 20 schematów na stanie `c311e9b` pokazała dwa nowe błędy – patrz „Do zrobienia po kontroli”. Reszty schematów na nowym układzie nie sprawdzałem.
 
 ## Połączenia (`STAN_POLACZENIA.md`, 45 pozycji)
 1. `s-slupy-jader` · zgodne · t. IV, s. 135, 171–174 · Kolejność pasów od linii pośrodkowej (tylno-przyśrodkowy, autonomiczny, przednio-boczny, bruzda graniczna, krańcowe) i dopisek „głębiej” odpowiadają tekstowi; ryciny 117–118 nie oglądałem.
@@ -89,7 +92,7 @@ Zapis: lista i numer · schemat · werdykt (`zgodne` / `poprawione` / `nierozstr
 - `s-nerw-oczny` · poprawione · t. V, s. 185–190 · Gałąź górna nerwu łzowego daje czucie gruczołu i kąta oka, a dolna doprowadza włókna wydzielnicze z nerwu jarzmowego – na rysunku obie były czuciowe; dopisana zatoka klinowa przy nerwie sitowym tylnym.
 - `s-nerw-szczekowy` · zgodne · t. V, s. 190–198 · Otwór okrągły, trzy gałęzie, dolna szczelina oczodołowa i splot zębowy górny zgodne.
 - `s-nerw-zuchwowy` · poprawione · t. V, s. 198–208 · Struna bębenkowa niesie smak i włókna wydzielnicze, narysowany był sam smak – dodana nić przywspółczulna; mięśnie i otwory zgodne.
-- `s-opona-twarda` · poprawione · t. IV, s. 460; t. V, s. 190 · **Dół przedni czaszki był przypisany nerwowi ocznemu, a książka daje go gałęzi oponowej nerwu szczękowego (V2)**; V1 unerwia namiot – pole przełożone.
+- `s-opona-twarda` · poprawione · t. IV, s. 460; t. V, s. 190 · **Dół przedni czaszki był przypisany nerwowi ocznemu, a książka daje go gałęzi oponowej nerwu szczękowego (V2)**; V1 unerwia namiot – pole przełożone. Nowa wersja rysunku (inny autor, `40e9ab3`) obejrzana: podział pól nadal zgodny z książką.
 - `s-zeby-dziasla-podniebienie` · zgodne · t. V, s. 192–204, 210 · Podział zębów, dziąseł i podniebienia, z granicą przy kłach, zgodny.
 - `s-nos` · zgodne · t. V, s. 188, 193–196, 209 · Nerwy ściany bocznej i przegrody zgodne; tory umowne.
 - `s-nerw-twarzowy` · zgodne · t. V, s. 212–221 · Kolejność gałęzi, trzy rodzaje włókien i mięśnie wszystkich gałęzi zgodne.
@@ -272,3 +275,7 @@ Sprawdzone i zgodne: dermatomy całego ciała (t. V, s. 155–160, ryc. 77 i 78;
 Żaden schemat nie wymaga przerysowania układu – wszystkie znalezione błędy dały się poprawić w danych. Do uzupełnienia, gdy będzie tom z opisem przysadki i zatok: `s-przysadka-budowa`, `s-zatoki-uklad`, `s-splyw-zatok`.
 
 **Dzień i noc przy otwartym schemacie – nie działa.** Po zmianie na noc obwódka ekranu i tytuł ciemnieją, a kartka schematu zostaje jasna (tytuł staje się nieczytelny); działa dopiero po zamknięciu i ponownym otwarciu. Przyczyna: `silnik/powloka/powloka.js`, wpis `lacz('motyw', …)` powiadamia tylko oko. Naprawa: dodać tam `this.schematy.motyw()`, a w `silnik/powloka/schematy.js` metodę `motyw() { const a = this.akt; if (a && a.x && a.x.motyw) a.x.motyw(this.P.A.mot); }`. Wywołane ręcznie na próbnej stronie przełącza kartkę poprawnie w obie strony. W `UMOWA_SCHEMATY.md` (p. 4 i 5) zapis, że kartka zostaje jasna w nocy, jest nieaktualny.
+
+**Drogi piętrami przestają działać po dojściu kroju pisma (od `0cf6031`).** `rdzen/ekran.js`: po `document.fonts.ready` rysunek jest składany od nowa przez `narysuj(this.uklad)`, a układ dróg piętrami nie ma funkcji `rysuj`; plansza zostaje wyczyszczona i pojawia się błąd w konsoli, dotyk nie wybiera struktur. Dotyczy: `s-droga-korowo-rdzeniowa`, `s-droga-rdzeniowo-wzgorzowa`, `s-droga-czucia-z-twarzy`, `s-droga-sluchowa`, `s-droga-czerwienno-rdzeniowa`, `s-droga-pokrywowo-rdzeniowa`, `s-drogi-rdzeniowo-opuszkowe`, `s-dwa-neurony-ruchowe` (pierwsze cztery uruchomione i zepsute, pozostałe mają ten sam układ). Naprawa sprawdzona w czystej kopii (trzy z tych schematów bez błędów): w warunku na początku tej funkcji dodać `!this.uklad?.rysuj ||`, a potem zbudować paczki od nowa.
+
+**`s-wzgorze-wejscia-wyjscia`** w pionie: cyfra „6” zachodzi 8 px na nić (od `0cf6031`).
