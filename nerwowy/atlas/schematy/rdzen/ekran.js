@@ -17,6 +17,8 @@ export class Ekran {
     this.w = h('div', { class: 'ekran rodzina-' + spec.rodzina + ' dr-' + (spec.ton || spec.przekroj?.ton || 'ruch') + (spec.naczynie ? ' krew-' + spec.naczynie : '') + (this.ruch ? '' : ' bez-ruchu') + (o.motyw === 'noc' ? ' noc' : '') }); this.pl = h('div', { class: 'plansza' }); this.w.append(this.pl); host.append(this.w);
     this.nasluch = { click: e => this.klik(e), keydown: e => this.klawisz(e) }; for (const n in this.nasluch) this.w.addEventListener(n, this.nasluch[n]); this.zbuduj();
     if (o.ekran) this.rozmiar(o.ekran); this.przyciski(); if (o.wybrana) this.wybierz(o.wybrana);
+    // krój pisma może dojść po pierwszym rysunku: nazwy zmierzone zastępczym krojem trzeba wtedy rozstawić jeszcze raz
+    if (document.fonts?.status === 'loading') document.fonts.ready.then(() => { if (!this.R || this.wyb != null || this.tnie || this.ciecie) return; this.narysuj(this.uklad); if (this.ekran) this.rozmiar(this.ekran); });
   }
   zbuduj() { this.narysuj(this.ukladNa(this.o.ekran)); }
   /** który rysunek pasuje do ekranu: zwykły (1280 × 800) albo liczony na wąski ekran (waski(R, { w, h, tel }) – tyle px ma na całość; pion: { pole, rysuj } – narysowany ręcznie) */

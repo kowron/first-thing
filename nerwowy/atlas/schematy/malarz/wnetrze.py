@@ -62,6 +62,25 @@ NOS = dict(az=90, sr=(0, -146, 1496), okno=(126, 88), sk=1.55, dziury=0, zanik=8
 P_['nos-boczna'] = dict(**NOS, warstwy=[dict(bryly=K('tkanka', 'S', 'skora'), ciecie=-2.), dict(bryly=CZASZKA+K('sluz', 'S', 'p-podniebienie-twarde', 'p-podniebienie-miekkie')+K('sluz', 'P', 'o-blona-sluzowa-jamy-nosowej')+K('zeby', 'P', 'zeby-gorne')+K('sluz', 'S', 'p-gardlo'), ciecie=-2.), dict(bryly=K('sluz', 'P', 'o-malzowina-dolna', 'o-malzowina-srodkowa', 'o-malzowina-gorna'), cien=1.4)])
 P_['nos-przegroda'] = dict(**NOS, warstwy=[dict(bryly=K('tkanka', 'S', 'skora'), ciecie=0.), dict(bryly=CZASZKA+K('sluz', 'S', 'p-podniebienie-twarde', 'p-podniebienie-miekkie')+K('zeby', 'P', 'zeby-gorne')+K('sluz', 'S', 'p-gardlo'), ciecie=0.), dict(bryly=K('chrzastka', 'S', 'o-chrzastka-przegrody-nosa')+K('kosc', 'S', 'o-blaszka-pionowa', 'o-lemiesz'), cien=1.2)])
 
+# bruzdy skóry z bliska: dolna część twarzy i szyja z profilu (chrząstka tarczowata prześwieca, przed nią kaletka), dłoń z bruzdami stawowymi
+B_ = lambda sz, gl, sk, *P: ([((x-sk[0])/3.18, (sk[1]-y)/3.18) for x, y in P], sz, gl)
+def kaletka(u, w, a, b, kat):
+    """płaski woreczek z mazią: cienka jasna ściana, w środku przejrzysty płyn"""
+    def po(C, A, px, S, G):
+        H, W = A.shape; yy, xx = np.mgrid[:H, :W]; X, Y = xx/px-S/2-u, G/2-yy/px-w; c, s = np.cos(np.radians(kat)), np.sin(np.radians(kat)); d = np.hypot((X*c+Y*s)/a, (Y*c-X*s)/b); m = np.clip((1-d)*min(a, b)*px+.5, 0, 1); sc = np.exp(-((1-d)*min(a, b)/.55)**2); h = np.sqrt(np.clip(1-d*d, 0, 1)); sw = np.clip(.55+.5*(-(X*c+Y*s)/a*.5+(Y*c-X*s)/b*.6), 0, 1); q = np.array(rgb('#7FA9BE'))*(1-sw[..., None])+np.array(rgb('#E4F2F4'))*sw[..., None]; q = q*(1-.75*sc[..., None])+np.array(rgb('#F3E2C6'))*(.75*sc)[..., None]; q = q+.5*np.exp(-(((X+a*.3)/(a*.28))**2+((Y-b*.35)/(b*.22))**2))[..., None]; ci = np.clip(gauss(m, .9*px), 0, 1)*(1-m)*.5; C = C*(1-ci[..., None])+np.array(rgb('#5A2A22'))*ci[..., None]; k = m*(.86+.14*sc); return C*(1-k[..., None])+np.clip(q, 0, 1)*k[..., None], np.maximum(A, m)
+    return po
+def rzesy(C, px, S, G):
+    """rzęsy zamkniętej powieki: krótkie, cienkie, podwinięte"""
+    from PIL import Image, ImageDraw; H, W = C.shape[:2]; I = Image.new('L', (W*3, H*3)); d = ImageDraw.Draw(I); r = np.random.default_rng(4); f = lambda x, y: ((x-361)/4.9+S/2, G/2-(513-y)/4.9)
+    for t in np.linspace(.04, .8, 17):
+        x, y = 214+112*t, 135+21*np.sin(np.pi*min(1, t*.94+.05)); l = (19-9*t)*r.uniform(.85, 1.15); P = [(x-l*.62*u**.8, y+l*.62*u-l*.22*u*u) for u in np.linspace(0, 1, 8)]
+        for (a, b), w in zip(zip(P, P[1:]), np.linspace(2.6, .9, 7)): p, q = f(*a), f(*b); d.line([(p[0]*px*3, p[1]*px*3), (q[0]*px*3, q[1]*px*3)], fill=255, width=max(1, int(w*px*3*.13)))
+    k = (np.asarray(I.resize((W, H), Image.LANCZOS))/255*.8)[..., None]; return C*(1-k)+np.array(rgb('#4A2E26'))*k
+P_['twarz-profil'] = dict(az=90, sr=(0, -150, 1450), okno=(134, 196), sk=1.35, dziury=0, zanik=9, bok=1300, warstwy=[dict(dziury=1, bryly=K('skora', 'S', 'skora'), tnij=lambda v: v[:, 0] > -20, gladko=[(-22, 74, 24, 5)], bruzdy=[([((x-361)/4.9, (513-y)/4.9) for x, y in P], sz, gl) for sz, gl, *P in ((2.1, 1.7, (204, 322), (226, 352), (250, 392), (266, 440), (268, 500)), (2., 1.7, (192, 551), (222, 545), (250, 556), (270, 590)), (.7, 1.3, (212, 134), (246, 153), (284, 152), (326, 128)), (1.2, .9, (214, 120), (248, 104), (288, 103), (334, 124)), (1.5, .8, (218, 164), (252, 184), (294, 181), (336, 156)))]), dict(bryly=K('chrzastka', 'S', 'chrzastka-tarczowata')+K('kosc', 'S', 'kosc-gnykowa'), krycie=.8, blado=.12, cien=3)], po=lambda C, A, px, S, G: kaletka(25., -40.5, 2.7, 7., -16)(rzesy(C, px, S, G), A, px, S, G))
+P_['dlon-bruzdy'] = dict(az=0, sr=(275, -120, 745), okno=(134, 214), sk=1.25, bok=1300, zanik=9, warstwy=[dict(dziury=1, bryly=SKORA, tnij=lambda v: v[:, 0] > 150, bruzdy=[B_(1.1, 1.3, (1318.5, 350), *P) for P in (
+    ((1383, 331), (1345, 300), (1305, 262), (1275, 220), (1262, 188)), ((1386, 340), (1335, 326), (1275, 318), (1218, 324)), ((1149, 372), (1200, 360), (1250, 358), (1300, 372), (1327, 404)))]+[B_(.8, 1., (1318.5, 350), *P) for P in (
+    ((1143, 414), (1168, 421), (1193, 423)), ((1201, 444), (1232, 452), (1262, 454)), ((1272, 455), (1303, 457), (1334, 448)), ((1344, 450), (1378, 445), (1406, 424)), ((1362, 533), (1395, 524), (1426, 508)), ((1364, 538), (1396, 529), (1427, 513)), ((1390, 590), (1420, 580), (1445, 565)), ((1280, 538), (1312, 537), (1343, 530)), ((1281, 543), (1313, 542), (1343, 535)), ((1290, 596), (1320, 595), (1349, 586)), ((1200, 520), (1232, 523), (1263, 519)), ((1200, 525), (1232, 528), (1263, 524)), ((1207, 571), (1232, 573), (1259, 569)), ((1135, 480), (1162, 487), (1188, 489)), ((1135, 485), (1162, 492), (1187, 494)), ((1131, 526), (1152, 532), (1172, 534)), ((1411, 386), (1446, 374), (1476, 352)), ((1394, 342), (1415, 318), (1437, 286)), ((1159, 176), (1240, 173), (1300, 160), (1344, 142)), ((1158, 152), (1240, 150), (1295, 138), (1337, 120)))])])
+
 def zrob(id_):
     t0 = time.time(); w = P_[id_]; C = A = None
     for q in w['warstwy']:
@@ -70,6 +89,7 @@ def zrob(id_):
         if C is None: C, A = c, a; continue
         if q.get('cien'): s = np.clip(gauss(a, q['cien']*px)*1.1, 0, 1)*(1-a)*.45; C = C*(1-s[..., None])+rgb('#4A2838')*s[..., None]
         n = a+A*(1-a); C = (c*a[..., None]+C*(A*(1-a))[..., None])/np.maximum(n, 1e-3)[..., None]; A = n
+    if w.get('po'): C, A = w['po'](C, A, px, *w['okno'])
     zm.zapisz(id_, w, C, A, px, t0, 'Wnętrze naszej postaci')
 if __name__ == '__main__':
     for x in sys.argv[1:] or print('\n'.join(P_)) or []: zrob(x)
