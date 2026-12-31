@@ -351,7 +351,7 @@ def nerwy():
         # bryły z cudzych plików i ze wspólnej podstawy: te, których scena nie ma wśród własnych ani w podpisach, są cieniem w tle (tb); te, które mają tu samo pole na przekroju, w bryłach się nie pokazują (tn). Zmienia to wpis w tlo okolicy albo widoku
         obce_ = lambda I: sorted(i for i in I if S[i]['plik'] != k[2:].replace('-', '_') and S[i].get('bryly'))
         if q.get('podstawa'): sc_ = SC.get(k, {}); wsz_ = {i for w in WI.values() if w.get('okolica') == k for s_ in w.get('struktury', []) for i in mam.get(s_, [])}; wl_ = {i for s_ in [*sc_.get('wlasne', []), *sc_.get('podpisy', [])] for i in [*mam.get(s_, []), *next((g_['cz'] for g_ in gr if g_['id'] == s_), [])]}; tn_ = zp_-wsz_-wl_; q.update({x: L for x, L in (('tb', obce_(set(q['st'])-wl_-tn_)), ('tn', obce_(tn_))) if L})
-        if W_: q['widoki'] = [{'id': 'calosc', 'n': q.get('nazwa') or 'całość', 'pod': q.get('pod', [])}, *W_]
+        if W_: q['widoki'] = [{'id': 'calosc', 'n': q.get('nazwa') or 'całość', 'pod': jest_([slug(x) for x in pp_]) if (pp_ := q.get('podpisy')) else q.get('pod', []), **({'kadry': q.pop('kadry')} if q.get('kadry') else {})}, *W_]; q.pop('podpisy', None)
         q.pop('nazwa', None)
         for g_ in q.get('glebokosc') or []:
             if g_.get('podpisy'): g_['pod'] = jest_([slug(x) for x in g_.pop('podpisy')])

@@ -1,6 +1,6 @@
 // Odkrywanie przy zbliżaniu: na całej postaci tylko główne pnie, im bliżej, tym więcej gałęzi. Tu też decyzja, co z tła widać i jak mocno, oraz które paczki trzeba dociągnąć.
 import { ogr, sm } from './kamera.js';
-const SZKIELET = { kora: 1, mozdzek: 1, pien: 1 };                             // szklany zarys mózgowia – zawsze po obu stronach
+const SKORUPY = { kora: 'szklo-kora', mozdzek: 'szklo-mozdzek', pien: 'szklo-pien' }, SZKIELET = { kora: 1, mozdzek: 1, pien: 1, 'szklo-kora': 1, 'szklo-mozdzek': 1, 'szklo-pien': 1 };                             // szklany zarys mózgowia – zawsze po obu stronach
 const KOSTNE = ['kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi'], KONCZYNY = { kosci_reki: 1, kosci_nogi: 1 }, jest = v => v != null && v !== 'brak' && v !== 0;
 
 const MALA = 125;
@@ -88,7 +88,12 @@ export const Odkrywanie = {
       const sz = s === 'duch' ? S.domyslne[B.war] ?? .3 : B.war === 'skora' && s === 'pelny' ? 1 : +s || 0, pel = B.war !== 'skora' && (s === 'pelny' || sz >= .995); B.kpC = pel ? 1 : 0; B.kdC = pel || s === 'brak' ? 0 : sz * (B.war === 'skora' && y ? .5 / Math.max(.5, w.skora || 1) : 1); B.wC = y && sam && B.wid && zdj ? 1 : 0; B.pC = pr;
       if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = B.wC; B.p = pr; B.zmLod = true; }
     }
-    this.mapaCel(odRazu);
+    if (y && q && q.podstawa && !q.ciecie) this.lekkieSzklo(odRazu); this.mapaCel(odRazu);
+  },
+  /** po wyborze półkule, móżdżek i pień są tylko bladym tłem: zamiast pełnych brył podstawy rysuje się ich gładka, kilkanaście razy lżejsza skorupa (szklo-kora, szklo-mozdzek, szklo-pien) o tym samym kryciu */
+  lekkieSzklo(odRazu) {
+    const G = new Map(); for (const B of this.bl.values()) if (B.baza && SKORUPY[B.gr]) { const k = SKORUPY[B.gr] + '|' + (B.gr === 'kora' ? B.str : 'S'); let g = G.get(k); if (!g) G.set(k, g = [0, []]); g[0]++; if (!B.kpC && B.kdC > 0 && B.kdC <= .25) g[1].push(B); }
+    for (const [k, [n, L]] of G) { const s = this.bl.get(k); if (!s || L.length < n * .6) continue; s.kdC = Math.max(s.kdC, ...L.map(B => B.kdC)); s.osobno = true; for (const B of L) B.kdC = 0; if (odRazu) for (const B of [s, ...L]) { B.kd = B.kdC; B.zmLod = true; } }
   },
   /** paczki potrzebne przy tym, co teraz widać: dokładniejsze kości, mięśnie, narządy, drobne nerwy okolicy */
   dociagnij(cel, mC) {

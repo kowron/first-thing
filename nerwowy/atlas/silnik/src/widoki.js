@@ -1,5 +1,6 @@
 // WIDOKI OKOLICY: kilka nazwanych spojrzeń na tę samą okolicę (z boku, z góry, przekrój czołowy…), wybieranych jednym dotknięciem.
 // Widok to kilka wierszy danych w pliku okolicy (O.widok, O.przekroj – BRIEF_OKOLICA.md): ustawienie kamery, to, co odsłonięte, własny zestaw podpisów i ewentualnie płaszczyzna cięcia.
+// Pole kadry={węzeł nici głębokości: {cel, szer, wys, az, el, tel, pion, pod, tlo}} – nić prowadzi wtedy kamerę (cały przebieg drogi, samo skrzyżowanie…); widać tylko węzły, które widok wymienia.
 // Wszystko, czego widok nie podaje, bierze się z okolicy. Pierwszy na liście jest widok podstawowy.
 import { ogr } from './kamera.js';
 
@@ -9,11 +10,11 @@ export const Widoki = {
   /** bieżący widok albo null */
   widokTeraz() { const W = this.widokiOkolicy(); return W.find(w => w.id === this.wid) || W[0] || null; },
   /** pole okolicy z nałożonym widokiem: kadr, strona napisów, poziom… (kadr na telefon i na ekran pionowy z okolicy nie obowiązuje, gdy widok ma własny) */
-  zWidokiem(q, w = q && this.okol && q === this.okolicaTeraz() ? this.widokTeraz() : null) { if (!w) return q; const wl = w.cel || w.szer || w.az != null; return { ...q, ...w, tlo: q.tlo, n: q.n, pod: w.pod || q.pod, st: q.st, tel: w.tel || (wl ? null : q.tel), pion: w.pion || (wl ? null : q.pion) }; },
+  zWidokiem(q, w = q && this.okol && q === this.okolicaTeraz() ? this.widokTeraz() : null) { if (!w) return q; const kd = w.kadry && w.kadry[this.gleb]; if (kd) w = kd.cel ? { ...w, tel: null, pion: null, ...kd } : { ...w, ...kd }; const wl = w.cel || w.szer || w.az != null; return { ...q, ...w, tlo: q.tlo, n: q.n, pod: w.pod || q.pod, st: q.st, tel: w.tel || (wl ? null : q.tel), pion: w.pion || (wl ? null : q.pion) }; },
   /** przejście do widoku: kamera leci, warstwy przenikają się, płaszczyzna cięcia wsuwa się w bryły. o: {czas: ms, 0 – od razu; lot: false – bez ruchu kamery} */
   ustWidok(id, o = {}) {
-    const q = this.sk && this.okolicaTeraz(), W = this.widokiOkolicy(), w = W.find(x => x.id === id) || W[0]; if (!q || !w) return Promise.resolve(false); const zmiana = this.wid !== w.id; this.wid = w.id; const k = this.kadrOkolicy(q); this.okM = Math.max(1, k.skala / this.K.calosc());
-    if (w.gleb && this.wezlyGl().some(g => g.id === w.gleb)) this.gleb = w.gleb; else if (zmiana && w.gleb === undefined && this.wlasneGl) this.gleb = this.wezelStart(this.wezlyGl()); if (q.rozsun) { this.rozsuniecie = w.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); }
+    const q = this.sk && this.okolicaTeraz(), W = this.widokiOkolicy(), w = W.find(x => x.id === id) || W[0]; if (!q || !w) return Promise.resolve(false); const zmiana = this.wid !== w.id; this.wid = w.id; if (w.kadry && !this.wezlyGl().some(g => g.id === this.gleb)) this.gleb = this.wezelStart(this.wezlyGl()); const k = this.kadrOkolicy(q); this.okM = Math.max(1, k.skala / this.K.calosc());
+    if (w.gleb && this.wezlyGl().some(g => g.id === w.gleb)) this.gleb = w.gleb; else if (zmiana && w.gleb === undefined && this.wlasneGl && !w.kadry) this.gleb = this.wezelStart(this.wezlyGl()); if (q.rozsun) { this.rozsuniecie = w.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); }
     if (zmiana && this.wyb && ![...this.wyb.L, ...(this.wyb.grupa ? [this.wyb.grupa] : [])].some(S => this.widacS(S))) this.wybierz(null, { skad: 'widok' });
     this.napisy.kolK = null; this.ustCiecie(w.ciecie || null, o.lot === false); this.trzymaj = true; this.dociagnij(k.cel, k.skala / this.K.calosc()); const l = o.lot === false ? (this.przelicz(true), Promise.resolve(true)) : this.K.lec(k, o.czas ?? this.W.ruch.lot); this.przelicz(); this.trzymaj = false; this.glebia.nieaktualna(); this.na.widok && this.na.widok(w); this.zadanie(); return l;
   },
@@ -26,6 +27,11 @@ export const Widoki = {
   ukryteW(S, w) {
     const q = this.sk && this.okolicaTeraz(); if (!q || q.tryb !== 'zmysly' || !w || S.p || S.grupa) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}); if (!B.length || !T.length) return false;
     return B.every(b => T.every(t => (t[b] ?? (q.tlo || {})[b]) === 'brak'));
+  },
+  /** węzeł nici głębokości, w którym strukturę widać, gdy bieżący wprost ją ukrywa (splot żylny w klocku skóry, młoteczek pod skórą ucha); tylko okolice zmysłów. null = zostaje bieżący */
+  wezelDla(L) {
+    const q = this.sk && this.okolicaTeraz(), w = this.widokTeraz(); if (!q || q.tryb !== 'zmysly' || !q.glebokosc || this.bezGl() || (w && w.tlo) || L.some(S => S.p)) return null; const B = L.flatMap(S => this.brylyTu(S)).filter(b => !this.plyty.has(b)), G = this.wezlyGl(), T = this.wezelGl(), jak = (g, b) => (g.tlo || {})[b] ?? (q.tlo || {})[b];
+    if (!B.length || !T || B.some(b => jak(T, b) !== 'brak')) return null; return (G.find(g => B.some(b => jak(g, b) === 'pelny')) || G.find(g => B.some(b => jak(g, b) !== 'brak')) || {}).id ?? null;
   },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
   widokDla(L) { const W = this.widokiOkolicy(), teraz = this.widokTeraz(); if (!teraz || L.some(S => this.widacS(S, teraz))) return null; return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null; },

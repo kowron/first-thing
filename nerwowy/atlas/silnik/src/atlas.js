@@ -29,7 +29,7 @@ export const KOSTNE = ['kosc', ...KOSCI.map(k => k[0])];
 /** do której warstwy należy bryła */
 export const warstwaBryly = (id, g) => { const w = WARSTWA[g] || 'narzad'; if (w !== 'kosc') return w; const k = KOSCI.find(([, r]) => r.test(id)); return k ? k[0] : 'kosc'; };
 // szkło rysuje się grupami od środka ciała na zewnątrz; w każdej widać tylko powierzchnię najbliższą oka. Przed nimi idą bryły własne okolicy i te, którym okolica sama podała krycie – każda osobno (szklane jądro w szklanym mózgowiu, błony oka jedna w drugiej)
-const SZKLO = [['mozg'], ['oko'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad'], ['miesien']], MAKS_OSOBNO = 14, ZARYS = { kora: 1, mozdzek: 1, pien: 1 };
+const SZKLO = [['mozg'], ['oko'], ['kregoslup'], ['klatka'], ['lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi'], ['czaszka', 'twarz'], ['naczynie', 'narzad'], ['miesien']], MAKS_OSOBNO = 14, ZARYS = { kora: 1, mozdzek: 1, pien: 1, 'szklo-kora': 1, 'szklo-mozdzek': 1, 'szklo-pien': 1 };
 const MAKS_NERWOW = 6000, MAKS_BRYL = 4096, MATERIAL = { wlokna: 1, plyn: 2, ciecie: 4, pasmo: 5, tkanka: 6 }, MAKS_ZDJEC = 4;
 /** dwie barwy '#RRGGBB' zmieszane w proporcji k (0 – pierwsza): pola kory i płaty na tkance są zabarwione, a nie zamalowane */
 const zmieszaj = (a, b, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
@@ -130,15 +130,15 @@ export class Atlas {
     if (z) { for (const k of Object.keys(this.warstwy)) if (!(k in z)) { const B = this.bl.get(k + '|L') || this.bl.get(k + '|S'); if (B && B.war in z) delete this.warstwy[k]; } for (const k in z) if (z[k] == null) delete this.warstwy[k]; else this.warstwy[k] = z[k]; this.przelicz(); this.zadanie(); } return { ...this.wT };
   }
   /** węzły nici głębokości: zwykłe (skóra, mięśnie, kości, nerwy) albo własne okolicy, np. kora → jądra → komory */
-  wezlyGl() { const q = this.okolicaTeraz(); return q && this.sk && q.glebokosc && q.glebokosc.length ? q.glebokosc : this.W.glebokosc; }
+  wezlyGl() { const q = this.okolicaTeraz(), G = q && this.sk && q.glebokosc && q.glebokosc.length ? q.glebokosc : null, v = G && this.widokTeraz(); return !G ? this.W.glebokosc : v && v.kadry ? G.filter(g => v.kadry[g.id]) : G; }
   /** okolica z glebokosc=[] nie ma nici głębokości (np. gałka oczna z samym suwakiem) */
   bezGl() { const q = this.okolicaTeraz(), v = this.widokTeraz(); return !!(q && this.sk && ((q.glebokosc && !q.glebokosc.length) || (v && v.gleb === false))); }
   wezelGl() { const W = this.wezlyGl(); return W.find(w => w.id === this.gleb) || W.find(w => w.start) || W[0]; }
   /** ustawia węzeł nici głębokości; bez argumentu – bieżący */
-  glebokosc(id) { const w = id != null && this.wezlyGl().find(q => q.id === id); if (w && w.id !== this.gleb) { this.gleb = id; if (!this.wlasneGl) this.glebOg = id; this.napisy.kolK = null; this.tloCele(); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna(); this.na.glebokosc && this.na.glebokosc(w); this.zadanie(); } return this.gleb; }
+  glebokosc(id) { const w = id != null && this.wezlyGl().find(q => q.id === id); if (w && w.id !== this.gleb) { this.gleb = id; if (!this.wlasneGl) this.glebOg = id; this.napisy.kolK = null; this.tloCele(); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna(); this.na.glebokosc && this.na.glebokosc(w); const v = this.sk && this.widokTeraz(); if (v && v.kadry) { const k = this.kadrOkolicy(this.okolicaTeraz()); this.okM = Math.max(1, k.skala / this.K.calosc()); this.K.lec(k, this.W.ruch.lot); } this.zadanie(); } return this.gleb; }
   /** co widać po złożeniu wszystkiego: cała postać → okolica → jej tlo → nić głębokości → zmiany z zewnątrz */
   zlozWarstwy() {
-    const S = this.W.szklo, q = this.sk && this.okolicaTeraz(), v = q && this.widokTeraz(), g = v && v.gleb === false ? {} : this.wezelGl(), w = { ...S.calosc, ...(q ? { ...S.okolica, ...(q.tlo || {}), ...((v && v.tlo) || {}) } : {}) }, zmiana = g.tlo || {};
+    const S = this.W.szklo, q = this.sk && this.okolicaTeraz(), v0 = q && this.widokTeraz(), kd = v0 && v0.kadry && v0.kadry[this.gleb], v = kd && kd.tlo ? { ...v0, tlo: { ...v0.tlo, ...kd.tlo } } : v0, g = v && v.gleb === false ? {} : this.wezelGl(), w = { ...S.calosc, ...(q ? { ...S.okolica, ...(q.tlo || {}), ...((v && v.tlo) || {}) } : {}) }, zmiana = g.tlo || {};
     for (const k of Object.keys(w)) if (!(k in S.calosc)) { const B = this.bl.get(k + '|L') || this.bl.get(k + '|S'); if (B && B.war in zmiana) delete w[k]; }                              // „nerwy” chowa całą warstwę, więc i wyjątki okolicy
     if (q && !q.glebokosc && zmiana.skora) zmiana.skora !== S.calosc.skora && (w.skora = zmiana.skora); Object.assign(w, zmiana, this.warstwy); this.wT = w; const wz = w => Object.keys(w || {}).filter(k => k.includes('*')).map(k => [new RegExp('^' + k.replace(/\*/g, '.*') + '$'), w[k]]); this.wzory = wz(w).filter(x => x[0].source !== '^.*$');                     // samo „*” (wszystko, czego nie wymieniono) dotyczy tylko własnych brył okolicy, nie szkieletu
      this.pietra = [this.warstwy, zmiana, v && v.tlo, q && q.tlo].filter(Boolean).map(t => [t, wz(t)]); this.mapaPol = !!g.pola && !this.wyb; return w;
@@ -225,7 +225,7 @@ export class Atlas {
   /** szklane bryły podane osobno: każda jest własną grupą, od najdalszej do najbliższej. Części jednej powierzchni (zakręty kory, części torebki) i blady zarys prawej strony to po jednym szkle; gdy i tak jest ich za dużo, wnętrze idzie razem, a kora, móżdżek i pień – zawsze osobno */
   wlasneSzklo() {
     const sz = B => (ZARYS[B.gr] ? B.gr : B.tlem ? 'tlem' : B.str === 'P' && B.wl && this.prawaS ? 'prawa' : B.gr || B.id), G = new Map(); for (const B of this.bl.values()) if (B.osobno && B.kd > .004) { const o = this.lodDla(B), b = o && this.kulaBryly(o, B), k = sz(B); if (b) G.set(k, Math.min(G.get(k) ?? 1e9, this.K.glebokosc(b) - b[3])); }
-    const L = [...G].sort((a, b) => b[1] - a[1]), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
+    const na = ([k, v]) => v - (/^(szklo-|rdzen-kregowy)/.test(k) ? 1e6 : 0), L = [...G].sort((a, b) => na(b) - na(a)), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }
   /** zdjęcie powierzchni cięcia w bieżącym widoku: gotowa tekstura albo null (widok bez zdjęcia ma płaskie pola) */
