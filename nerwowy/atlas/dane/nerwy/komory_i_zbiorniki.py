@@ -23,6 +23,7 @@ Q = np.load(Path(__file__).with_name('bryly')/'zbiorniki.npz'); ZB = []
 for id in ('zbiornik-mozdzkowo-rdzeniowy', 'zbiornik-mostu', 'zbiornik-okalajacy', 'zbiornik-zyly-wielkiej-mozgu', 'zbiornik-ciala-modzelowatego', 'zbiornik-dolu-bocznego-mozgu', 'zbiornik-miedzykonarowy', 'zbiornik-skrzyzowania', 'zbiornik-blaszki-krancowej'):
     n_ = {'zbiornik-mozdzkowo-rdzeniowy': '#B7D9E3', 'zbiornik-mostu': '#BDDDE6'}.get(id, WODA2); O.bryla(pl_(id), Q[id+'|v'], Q[id+'|t'], n=Q[id+'|n'], bryla_='zb-'+id, mat='tkanka', strona='L+P' if 'boczn' in id or 'okalaj' in id else 'S', czesc=True, poziom=3); O.B['zb-'+id].update(n=n_, barwa=n_); ZB.append('zb-'+id)
 O.bryla(pl_('pajeczynowka-mozgowia'), Q['pajeczynowka|v'], Q['pajeczynowka|t'], n=Q['pajeczynowka|n'], bryla_='zb-pajeczynowka', mat='tkanka', strona='S', czesc=True, poziom=3); O.B['zb-pajeczynowka'].update(n='#DCE6EA', barwa='#DCE6EA')
+O.z_podstawy('jama podpajęczynówkowa mózgowia', 'zb-pajeczynowka', *ZB, strona='L+P', poziom=3)
 # ——— droga płynu: strzałki ———
 def strzalka(P_, r=.8, gl=4.6, sz=2.3):
     P_ = krzywa(np.array(P_, float)+[X0, 0, 0], 1.); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P_, axis=0), axis=1))]; k = d <= d[-1]-gl; k[:3] = True; a = M.rury([(P_[k], [r*.7, r, r])], boki=8, krok=1.); p, e = P_[k][-1], P_[-1]; c = M.rury([(np.array([p, p*.66+e*.34, p*.33+e*.67, e]), [sz, sz*.68, sz*.36, .08])], boki=10, krok=1.); return a, c

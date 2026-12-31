@@ -14,5 +14,6 @@
 {"id":"zbiornik-skrzyzowania","pl":"zbiornik skrzyżowania","la":"cisterna chiasmatis","rodzaj":"bryla","poziom":3,"strona":"S","bryly":["zb-zbiornik-skrzyzowania"],"od":[],"krzywe":[],"s":"t. IV, s. 463"},
 {"id":"zbiornik-blaszki-krancowej","pl":"zbiornik blaszki krańcowej","la":"cisterna laminae terminalis","rodzaj":"bryla","poziom":3,"strona":"S","bryly":["zb-zbiornik-blaszki-krancowej"],"od":[],"krzywe":[],"s":"t. IV, s. 463"},
 {"id":"pajeczynowka-mozgowia","pl":"pajęczynówka mózgowia","la":"arachnoidea encephali","rodzaj":"bryla","poziom":3,"strona":"S","bryly":["zb-pajeczynowka"],"od":[],"krzywe":[],"s":"t. IV, s. 461"},
+{"id":"jama-podpajeczynowkowa-mozgowia","pl":"jama podpajęczynówkowa mózgowia","la":null,"rodzaj":"bryla","poziom":3,"strona":"L+P","bryly":["zb-pajeczynowka","zb-zbiornik-mozdzkowo-rdzeniowy","zb-zbiornik-mostu","zb-zbiornik-okalajacy","zb-zbiornik-zyly-wielkiej-mozgu","zb-zbiornik-ciala-modzelowatego","zb-zbiornik-dolu-bocznego-mozgu","zb-zbiornik-miedzykonarowy","zb-zbiornik-skrzyzowania","zb-zbiornik-blaszki-krancowej"],"od":[],"krzywe":[],"s":"t. IV, s. 461"},
 {"id":"plyn-mozgowo-rdzeniowy","pl":"płyn mózgowo-rdzeniowy","la":"liquor cerebrospinalis","rodzaj":"bryla","poziom":2,"strona":"L+P","bryly":["droga-plynu"],"od":[],"krzywe":[],"s":"t. IV, s. 445"}
 ]}
