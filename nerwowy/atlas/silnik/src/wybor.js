@@ -118,6 +118,8 @@ export const Wybor = {
     for (const S of y.L) if (S.p && !this.naPreparacie(S)) { const q = this.punktMiejsca(S, y.str); y.b = y.b ? suma(y.b, [...q, S.prom || 6]) : [...q, S.prom || 6]; }
     this.obszar(y); this.tloCele(); for (const B of this.brylyKadru(y, strony)) y.b = y.b ? suma(y.b, B.b) : B.b.slice(); this.dociagnij();
   },
+  /** czy wybraną strukturę widać w bieżącej okolicy: bryła, którą ten widok pokazuje, pole na jego przekroju, nerw, miejsce albo pole skóry (po tloCele) */
+  widacWybrana() { const y = this.wyb, w = this.sk && this.widokTeraz(); return !!y && ([...y.bryly].some(k => { const B = this.bl.get(k); return B && (B.wid ? this.poleTu(B.id, w) : B.kpC > 0 || B.kdC > 0); }) || y.L.some(S => S.p || [...(S.nry[y.str] || []), ...S.nry.S].some(n => this.wzC[n] >= .35)) || !!(y.pola && y.pola.length && !(w && w.naturalne))); },
   /** bryły, na których paczki czeka wybór: w okolicy, która liczy tylko własne obrazy (pole moje=), wystarczą jej własne – nazwa zbiorcza potrafi mieć obrazy w trzydziestu paczkach innych okolic, a karta czekała na wszystkie. Części, których w tej okolicy nie ma, i tak się tu nie pokażą */
   doWczytania(S, L) { if (this.sk && !this.sk.has(S.klucz) && L.some(x => this.sk.has(x.klucz))) return []; const q = this.sk && this.sk.has(S.klucz) && this.okolicaTeraz(), k = q && q.moje && '-' + this.okol.slice(2), M = k ? (S.bryly || []).filter(b => (this.gdzieBryla.get(b) || []).some(p => p.endsWith(k))) : []; return M.length ? M : S.bryly || []; },
   /** bryły wybranej struktury, z których liczy się kadr i oś obracania: te, które po wyborze naprawdę widać (po tloCele); dopiero gdy nie widać żadnej – wszystkie. Struktura miewa kilka obrazów na różnych planszach, a środek między nimi to puste miejsce */
