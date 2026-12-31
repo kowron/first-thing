@@ -53,11 +53,21 @@ export function petla(o) {
   /** podskok po łuku do punktu cel (przejście do innego pomieszczenia): bez zderzeń, kamera jedzie za maskotką jak zwykle; potem koniec() */
   function skocz(cel, T, koniec) { const a = poz.clone(), b = V(...cel), h = max(.5, .28 * a.distanceTo(b)), kier = atan2(b.x - a.x, a.z - b.z), k0 = g.kier; S.lot = { t: 0, wPow: true, ruch(dt) { const z = S.lot; z.t = min(1, z.t + dt / T); const e = z.t < .5 ? 2 * z.t * z.t : 1 - 2 * (1 - z.t) ** 2; g.s = ZAS - lerp(a.z, b.z, e); g.x = lerp(a.x, b.x, e); g.y = lerp(a.y, b.y, e) + h * 4 * e * (1 - e); g.kier = k0 + kat(kier - k0) * min(1, z.t * 3); g.vs = g.vx = g.vy = 0; g.ziemia = false; if (z.t >= 1) { S.lot = null; g._p = null; koniec(); } } }; }
   // — orbita: oglądanie bez maskotki; palec obraca, dwa palce albo kółko przybliżają
-  function orbita(o) { S.orbita = o && { az: 0, el: .2, r: 20, min: 6, max: 40, ...o, cel: V(...o.cel) }; c.fv = null; }
+  function orbita(o) { S.orbita = o && { az: 0, el: .2, ro: 0, zn: 1, r: 20, min: 6, max: 40, ...o, cel: V(...o.cel) }; const z = S.orbita; if (z) z.dom = { az: z.az, el: z.el, r: z.r, cel: z.cel.clone() }; c.fv = null; }
+  /** z powrotem ujęcie, od którego oglądanie się zaczęło */
+  function prosto() { const d = S.orbita && S.orbita.dom; if (d) obroc(d.az, d.el, d.r); }
   /** łagodny obrót orbity tak, żeby patrzeć z kierunku (az, el); palec go przerywa */
-  function obroc(az, el) { const z = S.orbita; if (z) z.ku = { az: z.az + atan2(sin(az - z.az), cos(az - z.az)), el }; }
-  function okraz(dt) { const z = S.orbita; if (z.ku) { if (we.dx || we.dy) z.ku = null; else { const k = 1 - exp(-dt * 5); z.az = lerp(z.az, z.ku.az, k); z.el = lerp(z.el, z.ku.el, k); if (abs(z.az - z.ku.az) + abs(z.el - z.ku.el) < .004) z.ku = null; } } z.az -= we.dx * KAT; z.el = cl(z.el + we.dy * KAT, -1.35, 1.35); we.dx = we.dy = 0; if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
-    kam.up.copy(U); kam.position.set(sin(z.az) * cos(z.el), sin(z.el), cos(z.az) * cos(z.el)).multiplyScalar(z.r * (kam.aspect < 1 ? cl(.78 / kam.aspect, 1.2, 1.75) : 1)).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
+  function obroc(az, el, r) { const z = S.orbita; if (!z) return; if (cos(z.el) < 0) { z.az += PI; z.el = atan2(sin(PI - z.el), cos(PI - z.el)); z.ro += PI; } z.ro = atan2(sin(z.ro), cos(z.ro)); z.ku = { az: z.az + atan2(sin(az - z.az), cos(az - z.az)), el, ro: 0, cel: z.dom.cel, r }; }   // ujęcie nazwane stawia obraz prosto
+  function okraz(dt) { const z = S.orbita, ciagnie = we.dx || we.dy || we.px || we.py || we.skret || we.przech;
+    if (we.start) { z.zn = cos(z.el) < -1e-6 ? -1 : 1; we.start = false; }                                            // do góry nogami palec w bok kręci w drugą stronę
+    if (z.ku) { if (ciagnie) z.ku = null; else { const k = 1 - exp(-dt * 5), q = z.ku; z.az = lerp(z.az, q.az, k); z.el = lerp(z.el, q.el, k); z.ro = lerp(z.ro, q.ro, k); if (q.cel) z.cel.lerp(q.cel, k); if (q.r) z.r = lerp(z.r, q.r, k); if (abs(z.az - q.az) + abs(z.el - q.el) + abs(z.ro - q.ro) < .004 && (!q.r || abs(z.r - q.r) < .05) && (!q.cel || z.cel.distanceTo(q.cel) < .05)) z.ku = null; } }
+    const cr = cos(z.ro), sr = sin(z.ro), dx = cr * we.dx + sr * we.dy, dy = cr * we.dy - sr * we.dx, el = z.el + dy * KAT; z.az -= dx * KAT * z.zn; z.el = atan2(sin(el), cos(el)); z.ro += we.skret * PI / 180 + we.przech;
+    if (we.zoom) { z.r = cl(z.r * (1 + .08 * we.zoom), z.min, z.max); we.zoom = 0; } if (we.szczyp) { z.r = cl(z.r / we.szczyp, z.min, z.max); we.szczyp = 0; }
+    const sa = sin(z.az), ca = cos(z.az), se = sin(z.el), ce = cos(z.el), c2 = cos(z.ro), s2 = sin(z.ro), gora = V(-sa * se * c2 - ca * s2, ce * c2, -ca * se * c2 + sa * s2), prawo = V(ca * c2 - sa * se * s2, ce * s2, -sa * c2 - ca * se * s2);
+    const dal = z.r * (kam.aspect < 1 ? cl(.78 / kam.aspect, 1.2, 1.75) : 1); if (we.px || we.py) { const m = 2 * dal * Math.tan(17 * PI / 180) / max(1, ren.domElement.clientHeight); z.cel.addScaledVector(prawo, -we.px * m).addScaledVector(gora, we.py * m); }
+    if (we.puszczone && !z.ku && abs(atan2(sin(z.ro), cos(z.ro))) < .105 && abs(z.ro) > .001) { z.ro = atan2(sin(z.ro), cos(z.ro)); z.ku = { az: z.az, el: z.el, ro: 0 }; } we.puszczone = false;
+    we.dx = we.dy = we.px = we.py = we.skret = we.przech = 0;
+    kam.up.copy(gora); kam.position.set(sa * ce, se, ca * ce).multiplyScalar(dal).add(z.cel); kam.lookAt(z.cel); const fv = 34; if (abs(kam.fov - fv) > .02) { kam.fov = fv; kam.updateProjectionMatrix(); } kam.updateMatrixWorld(); kam.matrixWorldInverse.copy(kam.matrixWorld).invert(); KOLO.uKoloZ.value = -1; KOLO.uBl.value.x = -1; }
 
   // — kamera: kierunek zmienia wyłącznie palec albo mysz; miejsce liczy silnik/kamera.js (kulka na sprężynie, która nie wchodzi w ściany)
   const kH = V(), kP = V(), kO = V(), kD = V(), kL = V(), kB = new THREE.Vector2();
@@ -104,6 +114,6 @@ export function petla(o) {
   function klatka(t) { rama = 0; if (!S.zywy || S.pauza || document.hidden) return; const d = t - ost; ost = t; if (d > 0) krok(min(d / 1000, .05)); jakosc(d); rama = requestAnimationFrame(klatka); }
   function budz() { if (!rama && S.zywy && !S.pauza && !o.reczny) { ost = performance.now(); rama = requestAnimationFrame(klatka); } }
   document.addEventListener('visibilitychange', budz); const RO = new ResizeObserver(() => { wymiar(); if (S.zywy && !pierwszy) ren.render(sc, kam); }); RO.observe(plotno); wymiar();
-  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, sale, postaw, skocz, orbita, obroc, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
+  return { S, g, c, ren, sc, kam, FZ, KK, mask, poz, J, ru, sale, postaw, skocz, orbita, obroc, prosto, krok, budz, wymiar, pauza(v) { S.pauza = v; if (!v) budz(); }, diag: () => ({ tr: ren.info.render.triangles, rys: ren.info.render.calls, dpr: J.dpr, ms: J.sr, stopien: J.poziom }),
     zwolnij() { S.zywy = false; cancelAnimationFrame(rama); document.removeEventListener('visibilitychange', budz); RO.disconnect(); mask.zwolnij(); sc.traverse(x => { x.geometry?.dispose?.(); x.material?.dispose?.(); }); ren.dispose(); ren.forceContextLoss?.(); } };
 }

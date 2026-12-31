@@ -60,14 +60,14 @@ const przechylRuch = async (kat, sel) => {
 };
 /** punkt na brzegu sceny, poza przyciskami i kartą */
 const brzeg = sel => p.evaluate(sel => { for (const fx of [.06, .12, .2, .3]) for (const fy of [.5, .4, .6, .3, .7]) { const x = innerWidth * fx, y = innerHeight * fy, e = document.elementFromPoint(x, y); if (e && (e.matches(sel) || e.closest(sel)) && !e.closest('button, input, .an-karta')) return [Math.round(x), Math.round(y)]; } return null; }, sel);
-async function inny(n, ust, { plotno, dom, widokInny }) {
+async function inny(n, ust, { plotno, dom, widokInny, stoi = async () => {} }) {
   const A = await ust();
   let odwrocony = false; for (let i = 0; i < 5 && !odwrocony; i++) { await ciag([cx, Math.round(h * .25)], [cx, Math.round(h * .75)]); odwrocony = (await ust()).gora < -.2; }
   spr(`${n}: w pionie przez biegun (do góry nogami)`, odwrocony, await ust());
   let B = await ust(); await ciag([Math.round(cx - w * .18), cy], [Math.round(cx + w * .18), cy]); let C = await ust(); spr(`${n}: w bok nadal obraca`, Math.abs(C.az - B.az) > 15, B.az, C.az);
   B = await ust(); await przechylRuch(70, plotno); C = await ust(); spr(`${n}: ${mysz ? 'Ctrl i przeciągnięcie' : 'skręt dwoma palcami'} przechyla`, Math.abs(((C.ro - B.ro + 540) % 360) - 180) > 25, B.ro, C.ro);
-  const t = await brzeg(plotno); if (t) { await stuk(t[0], t[1], 2); await czek(2600); const D = await ust(); spr(`${n}: dwa stuknięcia w tło przywracają widok`, dom(D, A), D, A); } else console.log('     (brak pustego tła)', n);
-  await przechylRuch(60, plotno); await widokInny(); await czek(2600); const D = await ust(); spr(`${n}: widok stawia prosto (głowa do góry)`, Math.abs(D.ro) < 1 && D.gora > .15, D);
+  const t = await brzeg(plotno); if (t) { await stuk(t[0], t[1], 2); await czek(2600); await stoi(); const D = await ust(); spr(`${n}: dwa stuknięcia w tło przywracają widok`, dom(D, A), D, A); } else console.log('     (brak pustego tła)', n);
+  await przechylRuch(60, plotno); await widokInny(); await czek(2600); await stoi(); const D = await ust(); spr(`${n}: widok stawia prosto (głowa do góry)`, Math.abs(D.ro) < 1 && D.gora > .15, D);
 }
 const rowne = (x, y, tol) => Math.abs(((x - y + 540) % 360) - 180) < tol;
 async function oko() {
@@ -80,9 +80,16 @@ async function oko() {
 }
 async function ucho() {
   await p.evaluate(() => { a.powloka.oko.otwarty && a.powloka.oko.zamknij(); a.powloka.spacer.otworz(); }); await p.waitForFunction(() => a.powloka.spacer.ekran, null, { timeout: 120000 }); await czek(3500);
-  await p.evaluate(() => a.powloka.spacer.ekran.idz('kanaly')); await p.waitForFunction(() => a.powloka.spacer.ekran.L.S.orbita && !a.powloka.spacer.ekran.S.prz, null, { timeout: 60000 }); await czek(2500);
+  // przy pierwszym wejściu widać przez chwilę całe ucho, potem wlot do środka – czekamy, aż wędrowiec stanie
+  await p.waitForFunction(() => { const S = a.powloka.spacer.ekran.S; return !S.mapa && !S.prz; }, null, { timeout: 180000 }); await czek(1500);
+  await p.evaluate(() => a.powloka.spacer.ekran.idz('kanaly')); await p.waitForFunction(() => a.powloka.spacer.ekran.L.S.orbita && !a.powloka.spacer.ekran.S.prz, null, { timeout: 120000 }); await czek(2500);
   const ust = () => p.evaluate(() => { const e = a.powloka.spacer.ekran, L = e.L, z = L.S.orbita, st = r => +(r * 180 / Math.PI).toFixed(1); return { az: st(z.az), el: st(z.el), ro: st(Math.atan2(Math.sin(z.ro), Math.cos(z.ro))), gora: +L.kam.matrixWorld.elements[5].toFixed(2), r: +z.r.toFixed(1), wyb: e.S.wyb }; });
-  await inny('ucho', ust, { plotno: 'canvas', dom: (D, A) => Math.abs(D.ro) < 1 && rowne(D.az, A.az, 3) && Math.abs(D.el - A.el) < 3, widokInny: async () => { await p.evaluate(() => a.powloka.spacer.ekran.pokaz('kanal-polkolisty-przedni')); } });
+  const stoi = async () => { await p.waitForFunction(() => !a.powloka.spacer.ekran.L.S.orbita.ku, null, { timeout: 90000 }); await czek(300); };      // dolot liczy się klatkami
+  const dom = (D, A) => Math.abs(D.ro) < 1 && rowne(D.az, A.az, 3) && Math.abs(D.el - A.el) < 3;
+  await inny('ucho', ust, { plotno: 'canvas', dom, stoi, widokInny: async () => { await p.evaluate(() => a.powloka.spacer.ekran.pokaz('kanal-polkolisty-przedni')); } });
+  // całe ucho z zewnątrz (przełącznik przy mapce) obraca się tak samo
+  await p.evaluate(() => { a.powloka.spacer.ekran.wybierz(null); a.powloka.spacer.ekran.zZewnatrz(true); }); await czek(2500);
+  if (await p.evaluate(() => !!a.powloka.spacer.ekran.S.mapa)) await inny('ucho z zewnątrz', ust, { plotno: 'canvas', dom, stoi, widokInny: async () => { await p.evaluate(() => a.powloka.spacer.ekran.L.prosto()); } });
 }
 
 if (co.includes('postac')) await postac();
