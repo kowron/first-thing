@@ -74,6 +74,7 @@ Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 
 - W nocy karta struktury, spis schematów, wyszukiwarka i wynik pomiaru są ciemne (`c0260ec`).
 - Telefon: pasek widoków i tytuł czytelne na jasnej tkance, rozsuwak bez łamania podpisów, lista okolic bez wystającego przełącznika (`a66fb88`); przełącznik „gałka / oczodół” nie leży na ikonach zmysłów (`32a474d`).
+- Telefon i tablet pionowo, cała postać · Zmysły: głowa postaci nie chowa się już pod rzędem zmysłów.
 - Tablet pionowo, widoki zmysłów: rząd górny mieści się na ekranie (lupa wychodziła poza), przełącznik „gałka / oczodół” nie leży na „rogówce” ani na karcie (`067f9db`, `f1422b2`).
 
 ---
