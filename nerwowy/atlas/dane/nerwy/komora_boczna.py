@@ -20,7 +20,7 @@ SZ = [W.bulka((X0+20.5+2.6*i, -99.4+1.6*i, 1536.6-.2*i), (1.25, 3.0, 1.3), (.25,
 OS = krzywa(np.array([(3.2, -97, 1566.4), (5.4, -90, 1568), (6.6, -82, 1568.6), (9.6, -74, 1567.4), (14, -67.5, 1563.4), (19.5, -61, 1557), (25, -58, 1551.6), (28.6, -62, 1546), (30.6, -70, 1543), (31, -79, 1541.6), (29.4, -87, 1540.6), (27, -93.5, 1539.4)])+[X0, 0, 0], .6); los = np.random.default_rng(4); K_ = []
 for i, p in enumerate(OS):
     u = i/len(OS); kl = np.exp(-((u-.60)/.075)**2)
-    for _ in range(7 if kl > .3 else 5): K_.append(W.bulka(p+los.normal(0, 1, 3)*[.7+1.3*kl, .5, .55+1.1*kl], tuple((.34+.22*kl)*los.uniform(.6, 1.7, 3)), tuple(los.normal(0, 1, 3)+[0, 0, .01]), nier=.35, rng=int(los.integers(1e6)), poziom=1))
+    for _ in range(7 if kl > .3 else 5): K_.append(W.bulka(p+los.normal(0, 1, 3)*[.7+1.3*kl, .5, .55+1.1*kl], tuple((.34+.22*kl)*los.uniform(.6, 1.7, 3)), tuple(los.normal(0, 1, 3)+[0, 0, .01]), nier=.35, rng=int(los.integers(1e6)), poziom=0))
 kl_ = [abs(np.asarray(q[0]).mean(0)[1]+59) < 5 and np.asarray(q[0]).mean(0)[0] > 20 for q in K_]
 for pl, id, L in (('splot naczyniówkowy komory bocznej', 'splot-kosmaty', [q for q, c in zip(K_, kl_) if not c]), ('kłębek naczyniówkowy', None, [q for q, c in zip(K_, kl_) if c])):
     q = W.zlacz(*L)
