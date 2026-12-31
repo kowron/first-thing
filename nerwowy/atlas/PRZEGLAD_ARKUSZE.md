@@ -2,47 +2,126 @@
 
 Obejrzane na arkuszach z `narzedzia/testy/arkusze.mjs`: tablet poziomo w nocy (wszystko) i komputer 1440×900 w dzień (okolice 3D, oko, ucho, co dziesiąty schemat). Stan: commit `6c288fd` i schematy z `79952c9`; okolice mózgowia obejrzane drugi raz (noc, tablet) na `0a18044`. Rysowanie bez karty graficznej – o płynności i ostrości te arkusze nic nie mówią. Numer po usterce to arkusz (`noc` = `tablet-noc`, `noc2` = `tablet-noc-nowe`, `komp` = `komputer-dzien`).
 
+## Tura 2
+
+Obejrzane: tablet poziomo w dzień (`td` = `tura2-tablet-dzien`: wszystko), tablet pionowo w dzień (`pd` = `tura2-pion-dzien`: powłoka, okolice, oko, ucho; schematy co trzeci oraz drogi i połączenia), telefon w nocy (`tel` = `tura2-telefon-noc`: jak w pionie), tablet w nocy (`tn` = `tura2-tablet-noc`: powłoka, nowe okolice, wszystkie schematy; oko w `tura2-tablet-noc-oko`). Budowa z `2f33373` i poprawek powłoki. Nie oceniane (w toku): rdzeń kręgowy, ucho po obróceniu i mapa w spacerze, mapy skóry, mięśnie według nerwu, „miejsca” (poniżej wyjątki z tury 1).
+
+### 10 najbardziej widocznych
+
+1. Powieki i łzy: gałka to biała kula bez tęczówki i źrenicy, na wszystkich widokach z gałką, dzień i noc (zmysły) – td okolice-11, tn okolice-05.
+2. `s-nerw-twarzowy` w nocy: pień i kość to wielkie białe plamy świecące na ciemnej kartce, napisy w nich nieczytelne (schematy) – tn schematy-02.
+3. Cała postać · Zmysły, tablet poziomo: brak kropki i nazwy „trąbka słuchowa…”, więc okolicy nie da się stąd otworzyć; w pionie i na telefonie jest (zmysły, układ nazw w `silnik/src/`) – td powloka-01, tn powloka-01.
+4. Schematy z kilkoma planszami obok siebie na tablecie w pionie: rysunki maleńkie, a w `s-odplyw-plynu` podpisy plansz wchodzą na siebie (schematy) – pd schematy-08.
+5. Spacer w uchu, tablet pionowo i telefon: przełącznik „w środku / z zewnątrz” leży na nazwach modelu (spacer) – pd ucho-01, tel ucho-01.
+6. Podstawa mózgu · hak: ciemne poszarpane płaty zasłaniają to, co widok pokazuje (mózgowie) – td okolice-04, pd okolice-04.
+7. Jądra podstawne · warstwy: model maleńki na pustym ekranie (mózgowie) – td okolice-05.
+8. Pień mózgu · karta „rdzeń przedłużony”: zaznaczenie to trzy oderwane kawałki daleko od siebie (mózgowie) – td okolice-12, tel okolice-11.
+9. Zbliżenia tak duże, że nie widać, co to za część (koło tętnicze, żyła podstawna, zbiorniki od dołu, przegroda, nerw okoruchowy) (mózgowie) – tn okolice-01…03, td okolice-12.
+10. Podwzgórze · przysadka i siodło: siodło jako błyszcząca fioletowa bryła na pół ekranu (mózgowie) – td okolice-08, pd okolice-08.
+
+### Mózgowie i drogi (`dane/nerwy/`, `silnik/src/`)
+
+Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
+
+1. Tętnice · koło tętnicze; żyły · żyła podstawna; komory i zbiorniki · zbiorniki od dołu · telefon i tablet, noc: kadr tak bliski, że nie wiadomo, gdzie się jest, nazwy na tkance, jasno – tn okolice-01, -02.
+2. Półkula od środka · kresomózgowie środkowe, przegroda, zakręty pod płatem · tablet noc i dzień: to samo – tn okolice-03.
+3. Komora boczna · róg dolny, dno komory · tablet: ucięte z boków – tn okolice-03, td okolice-05.
+4. Komora trzecia · nadwzgórze, ściana boczna, strop · tablet i telefon: za blisko, nie widać ścian komory jako całości – td okolice-08.
+5. Komora trzecia · karta · tablet i telefon: wybrana komora ma dwa kolory (szarogranatowy i niebieski) – td okolice-08, tel okolice-07.
+6. Jądra nerwów · nerw okoruchowy, nerw VIII · tablet, pion, telefon: za blisko, nazwy na tkance – td okolice-12, -13, tel okolice-11.
+7. Pień mózgu · karta · wszystkie: rdzeń przedłużony zaznaczony trzema oderwanymi kawałkami – td okolice-12, tel okolice-11.
+8. Jądra wzgórza · jądra · tablet: blade porwane strzępy w lewym górnym rogu – td okolice-07.
+9. Podwzgórze · całość, jądra, czynności · tablet: ogromne wzgórze ucięte w lewym górnym rogu – td okolice-07.
+10. Podwzgórze · przysadka i siodło · wszystkie: siodło jak fioletowy plastik, wypełnia ekran – td okolice-08, tel okolice-06, pd okolice-08.
+11. Włókna półkul · pęczki z bliska, torebka i wieniec · tablet: mózg ucięty od góry – td okolice-06, tn okolice-04.
+12. Drogi długie · karta · tablet i pion: cała droga maleńka w lewym górnym rogu (w pionie ucięta) – td okolice-06, pd okolice-06, tn okolice-02.
+13. Drogi długie · wzgórzowa, sznury tylne, czerwienna · telefon i tablet: kora ucięta u góry, dolne kropki przy samej krawędzi – tel okolice-02, td okolice-06.
+14. Drogi zmysłów · kolano skroniowe · pion: gałka oczna ucięta lewą krawędzią – pd okolice-07.
+15. Wyspa · otwarta bruzda, z tętnicą środkową · pion: mózg ucięty prawą krawędzią – pd okolice-04.
+16. Ośrodki kory · smak · telefon: płat kory smakowej wygląda jak ciemna dziura – tel okolice-04.
+17. Karty w pionie (np. zakręt obręczy, opuszka węchowa): po wybraniu model zostaje maleńki i wyblakły z boku – pd okolice-04.
+
+### Zmysły, oko, spacer
+
+1. Powieki i łzy · wszystkie widoki z gałką · wszystkie: brak tęczówki i źrenicy; skóra to klocek o zaokrąglonych rogach – td okolice-11, -12, tn okolice-05, pd okolice-11.
+2. Cała postać · Zmysły · tablet poziomo, dzień i noc: nie ma „trąbki słuchowej” (kropki ani nazwy) – td powloka-01.
+3. Skóra · pętla, wir, łuk · wszystkie: trzy odciski bez nazw „pętla”, „wir”, „łuk” (są tylko grzebienie i dermatoglify) – td okolice-14, tn okolice-06.
+4. Skóra · naskórek z bliska · tablet: cały ekran jasny, blade nazwy na różu słabo czytelne – td okolice-14, tn okolice-06.
+5. Trąbka słuchowa · od gardła · tablet: bardzo blisko, ściana ucięta – td okolice-15.
+6. Spacer · przewód, przedsionek, jama sutkowa · pion i telefon: przełącznik „w środku / z zewnątrz” zasłania nazwy („przewód słuchowy zewnętrzny chrzęstny”, „zachyłek eliptyczny”); na telefonie tytuł „Przewód słuchowy zew…” ucięty – pd ucho-01, tel ucho-01.
+7. Spacer · karta młoteczka · pion: karta zachodzi na przełącznik – pd ucho-01.
+8. Spacer · jama bębenkowa · telefon: żadnej nazwy na ekranie – tel ucho-01.
+9. Oko · oczodół · telefon: mały model, dużo pustego – tel oko-01.
+10. Oko: przełącznik „gałka / oczodół” na telefonie i tablecie w pionie ustawia teraz powłoka (koniec `silnik/powloka/powloka.css`) – warto przenieść do `oko/src/oko.css`.
+
+### Schematy (`schematy/`)
+
+1. `s-nerw-twarzowy` · tablet noc: białe plamy tła (pień, kość) rażą, a podpisy na nich giną – tn schematy-02.
+2. `s-odplyw-plynu` · tablet pionowo: trzy maleńkie plansze, ich podpisy wchodzą na siebie; na telefonie (układ z numerami) jest dobrze – pd schematy-08.
+3. `s-wstegi`, `s-przekroje-konczyny-gornej`, `s-opona-twarda`, `s-z-rdzenia-do-rdzenia-przedluzonego`, `s-zespoly-uszkodzen-pnia`, `s-miedzymozgowie-podzial`, `s-gruczoly-skory-miejsca` i podobne wieloplanszowe · pion: rysunki drobne, większość ekranu pusta – pd schematy-01, -02, -03, -04, -05, -09.
+4. `s-drogi-rdzeniowe-krotsze` · tablet: trzy małe przekroje w wąskim pasie pośrodku – td schematy-11.
+5. `s-wzgorze-wejscia-wyjscia`, `s-wzgorze-specyficzne` · telefon (i w pionie ciasno): długie krzyżujące się odsyłacze, nazwy daleko od dróg – tel schematy-05.
+6. `s-nerw-twarzowy` · telefon z otwartą kartą: górna nazwa „n. strzemiączkowy” chowa się pod tytułem – zrzut pełnoekranowy `karta-telefon.png`.
+7. `s-nerw-posrodkowy` · telefon: napis „g. do stawu łokciowego” ma 9 px – tel schematy-01.
+8. `s-splot-trzewny`, `s-autonomiczny-przeglad` · tablet: górne nazwy tłoczą się pod nagłówkiem (drobne) – td schematy-03, -04.
+
+### Obwodowy (widoki w przebudowie)
+
+1. Podstawa czaszki · mózg od spodu, otwór szyjny · wszystkie: fioletowe mózgowie z pomarańczowymi pierścieniami, „otwór szyjny” to nieczytelne zbliżenie – td okolice-09, pd okolice-09, tel okolice-08.
+2. Kość skroniowa · widok · wszystkie: niebieska część ślimakowa wisi oderwana od reszty – td okolice-10, pd okolice-10, tel okolice-09.
+
+### Naprawione w powłoce (tura 2)
+
+- W nocy karta struktury, spis schematów, wyszukiwarka i wynik pomiaru są ciemne (`c0260ec`).
+- Telefon: pasek widoków i tytuł czytelne na jasnej tkance, rozsuwak bez łamania podpisów, lista okolic bez wystającego przełącznika (`a66fb88`); przełącznik „gałka / oczodół” nie leży na ikonach zmysłów (`32a474d`).
+- Tablet pionowo, widoki zmysłów: rząd górny mieści się na ekranie (lupa wychodziła poza), przełącznik „gałka / oczodół” nie leży na „rogówce” ani na karcie (`067f9db`, `f1422b2`).
+
+---
+
+# Tura 1 (z potwierdzeniami z tury 2)
+
 ## Mózgowie (`dane/nerwy/`, `silnik/src/`)
 
-1. `o-polkule-z-zewnatrz` · płat czołowy, ciemieniowy, skroniowy, potyliczny: reszta półkuli (odsłonięta istota biała) to jaskrawe, poszarpane bryły – w nocy najjaśniejsza rzecz na ekranie, odciągają od oglądanego płata (noc2 okolice-10).
-2. `o-polkule-z-zewnatrz` · płat ciemieniowy, komputer: nazwa „szczelina podłużna” wskazuje puste miejsce nad modelem (komp; widziane na `6c288fd`).
-3. `o-podstawa-mozgowia` · hak: poszarpane białe powierzchnie w lewym górnym rogu (noc2 okolice-11).
-4. `o-jadra-podstawne` · warstwy i przekrój poziomy: model mały w kadrze, większość ekranu pusta (noc2 okolice-11, -12).
-5. `o-komora-boczna` · otwarta od góry, dno komory: mózg ucięty górną i dolną krawędzią (noc2 okolice-12).
-6. `o-wzgorze` · przekrój przedni i tylny: nazwy stoją słupkiem na środku przekroju, na tkance, zamiast w kolumnach obok (noc2 okolice-13).
-7. `o-wyspa` · z tętnicą środkową: tętnica to kilka rozłącznych ciemnobordowych prętów (noc2 okolice-11).
-8. `o-miedzymozgowie` · całość, od dołu, od góry: nerw i pasmo wzrokowe jako fioletowe wrzecionowate bryły z ostrymi końcami, obok żółtych nerwów; dzień i noc (noc2 okolice-13).
-9. `o-osrodki-korowe` · wzrok: kadr ucina półkulę; na komputerze długie odsyłacze przez płat potyliczny (noc2 okolice-11, komp).
+1. `o-polkule-z-zewnatrz` · płat czołowy, ciemieniowy, skroniowy, potyliczny: reszta półkuli (odsłonięta istota biała) to jaskrawe, poszarpane bryły – w nocy najjaśniejsza rzecz na ekranie, odciągają od oglądanego płata (noc2 okolice-10). **poprawione, potwierdzone na arkuszu** (tel okolice-03)
+2. `o-polkule-z-zewnatrz` · płat ciemieniowy, komputer: nazwa „szczelina podłużna” wskazuje puste miejsce nad modelem (komp; widziane na `6c288fd`). **nadal jest** (komputer, zrzut z tury 2)
+3. `o-podstawa-mozgowia` · hak: poszarpane białe powierzchnie w lewym górnym rogu (noc2 okolice-11). **nadal jest** – dziś to ciemnobrązowe płaty i porwane strzępy (td okolice-04)
+4. `o-jadra-podstawne` · warstwy i przekrój poziomy: model mały w kadrze, większość ekranu pusta (noc2 okolice-11, -12). **nadal jest w „warstwach”** (td okolice-05); przekrój poziomy wypełnia kadr lepiej
+5. `o-komora-boczna` · otwarta od góry, dno komory: mózg ucięty górną i dolną krawędzią (noc2 okolice-12). **poprawione, potwierdzone na arkuszu** (td okolice-05)
+6. `o-wzgorze` · przekrój przedni i tylny: nazwy stoją słupkiem na środku przekroju, na tkance, zamiast w kolumnach obok (noc2 okolice-13). **nadal jest** (td okolice-07)
+7. `o-wyspa` · z tętnicą środkową: tętnica to kilka rozłącznych ciemnobordowych prętów (noc2 okolice-11). **poprawione, potwierdzone na arkuszu** (td okolice-04)
+8. `o-miedzymozgowie` · całość, od dołu, od góry: nerw i pasmo wzrokowe jako fioletowe wrzecionowate bryły z ostrymi końcami, obok żółtych nerwów; dzień i noc (noc2 okolice-13). **poprawione, potwierdzone na arkuszu** (td okolice-07)
+9. `o-osrodki-korowe` · wzrok: kadr ucina półkulę; na komputerze długie odsyłacze przez płat potyliczny (noc2 okolice-11, komp). **poprawione, potwierdzone na arkuszu** (td okolice-04)
 
 Załatwione w międzyczasie: na `6c288fd` `scal` kończył się dwoma błędami kontroli (`tasma-naczyniowkowa` w dwóch okolicach); na `0a18044` – 0 błędów.
 
 ## Schematy (`schematy/`)
 
-1. `s-droga-smakowa`: czarne groty strzałek na niebieskich liniach.
-2. `s-podzial-ukladu-nerwowego`: ramki grup nachodzą na siebie.
-3. `s-drogi-rdzeniowe-krotsze`, `s-wstegi`, `s-skrzyzowania-pnia`: rysunek bardzo mały, nazwy drobne, dużo pustego.
-4. `s-narzad-spiralny`: na górnej krawędzi ryciny ciemna przerywana kreska, jak po ucięciu.
+1. `s-droga-smakowa`: czarne groty strzałek na niebieskich liniach. **poprawione, potwierdzone na arkuszu** (td schematy-11)
+2. `s-podzial-ukladu-nerwowego`: ramki grup nachodzą na siebie. **poprawione, potwierdzone na arkuszu** (td schematy-05)
+3. `s-drogi-rdzeniowe-krotsze`, `s-wstegi`, `s-skrzyzowania-pnia`: rysunek bardzo mały, nazwy drobne, dużo pustego. **`s-wstegi` i `s-skrzyzowania-pnia` poprawione, potwierdzone na arkuszu (tablet poziomo, td schematy-06); `s-drogi-rdzeniowe-krotsze` nadal jest** (td schematy-11)
+4. `s-narzad-spiralny`: na górnej krawędzi ryciny ciemna przerywana kreska, jak po ucięciu. **poprawione, potwierdzone na arkuszu** (td schematy-15)
 
 (wszystkie: noc, arkusze `schematy-01…13`)
 
 ## Oko (`oko/`)
 
-1. gałka · warstwy · karta: wygaszone warstwy to duże jasne półprzezroczyste krążki wychodzące poza ekran – w nocy rażą (noc oko-01).
-2. Drobne, komputer: przy otwartej karcie (naczynia, nerwy) lewa kolumna nazw jest wąska i łamie je na 3–4 wiersze (komp oko-01).
+1. gałka · warstwy · karta: wygaszone warstwy to duże jasne półprzezroczyste krążki wychodzące poza ekran – w nocy rażą (noc oko-01). **w nocy poprawione, potwierdzone na arkuszu** (krążki przygaszone; `tura2-tablet-noc-oko/oko-01`); **w dzień nadal jest** wielkie blade koło za ekran (td oko-01)
+2. Drobne, komputer: przy otwartej karcie (naczynia, nerwy) lewa kolumna nazw jest wąska i łamie je na 3–4 wiersze (komp oko-01). **poprawione, potwierdzone na arkuszu** (komputer, zrzut z tury 2)
 
 ## Ucho (`spacer/`)
 
-1. jama bębenkowa (i karta młoteczka): maskotka zasłania nazwy – „nerw bębenkowy”, „komórki bębenkowe”, przy karcie „rękojeść młoteczka” i „struna bębenkowa” (noc i komp, ucho-01).
-2. kanały, ślimak: jasne nazwy z obwódką na kremowym modelu słabo czytelne (noc ucho-01).
+1. jama bębenkowa (i karta młoteczka): maskotka zasłania nazwy – „nerw bębenkowy”, „komórki bębenkowe”, przy karcie „rękojeść młoteczka” i „struna bębenkowa” (noc i komp, ucho-01). **poprawione, potwierdzone na arkuszu** (td ucho-01)
+2. kanały, ślimak: jasne nazwy z obwódką na kremowym modelu słabo czytelne (noc ucho-01). **poprawione, potwierdzone na arkuszu** (td ucho-01, tel ucho-01)
 
 ## Obwodowy
 
-1. `o-podstawa-czaszki` · widok: mózgowie w beżowo-fioletowych łatach (dwie przenikające się powierzchnie); dzień i noc.
-2. `o-nos-i-podniebienie`, `o-kosc-skroniowa` · widok: kości, nos i jama bębenkowa prawie niewidoczne – sam nerw na niemal pustym tle.
+1. `o-podstawa-czaszki` · widok: mózgowie w beżowo-fioletowych łatach (dwie przenikające się powierzchnie); dzień i noc. **nadal jest** częściowo (beżowo-pomarańczowe pierścienie przez fioletowe mózgowie, td okolice-09)
+2. `o-nos-i-podniebienie`, `o-kosc-skroniowa` · widok: kości, nos i jama bębenkowa prawie niewidoczne – sam nerw na niemal pustym tle. **nadal jest** (pd okolice-10, tel okolice-08)
 
 ## Do decyzji (zrobione tak celowo, nie błędy autorów)
 
-- Schematy, spis schematów, karty, wyszukiwarka i wynik pomiaru są w nocy jasne (umowa schematów: kartka jasna w obu trybach) – w ciemnym pokoju przejście na schemat to biały ekran.
+- ~~Schematy, spis, karty, wyszukiwarka i wynik pomiaru są w nocy jasne~~ – załatwione: wszystkie są w nocy ciemne (schematy ma ciemne ich autor, resztę powłoka).
+- Nazwy na modelu mają na telefonie ok. 34 px pola dotyku (mniej niż 44) – zostawione, większe pola nachodziłyby na siebie.
 - Wnętrze ucha w nocy wygląda jak w dzień, z dziennymi przyciskami (`spacer.css`: w środku ucha jest jasno).
 - Karty i część tekstów na schematach pokazują źródło z nazwiskiem autora podręcznika – do sprawdzenia z regułą „na stronie żadnych nazwisk”.
 
@@ -52,4 +131,4 @@ W nocy nad jasną tkanką ginęły nazwy, pasek widoków i przyciski w rogach �
 
 ## Nieobejrzane
 
-Tablet pionowo i telefon; tablet w dzień; komputer w nocy; na komputerze schematy poza co dziesiątym i mózgowie po `6c288fd`. W każdej okolicy tylko jedna karta (pierwsza z listy), bez obracania modelu i bez przesuwania warstw w głąb. Schematy zmienione po `79952c9`.
+Po turze 2: komputer (poza dwoma sprawdzeniami); telefon w dzień; tablet pionowo w nocy i telefon poziomo; na pionie i telefonie dwie trzecie schematów spoza dróg i połączeń; w tablet-noc okolice sprzed tury 1. W każdej okolicy tylko jedna karta (pierwsza z listy), bez obracania modelu i bez przesuwania warstw w głąb; wersje łacińskie nazw nie były przełączane.
