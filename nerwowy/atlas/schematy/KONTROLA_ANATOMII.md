@@ -258,6 +258,7 @@ Kontroler nie zmieniał plików okolic. Kolejno: okolica i struktura – co się
 8. **`o-twarz-gleboka` (i `o-oczodol`, jeśli używa tej bryły), `nerw jarzmowy`** (bryła źródłowa „Left zygomatic nerve”, początek 15, −131, 1516): w połowie oczodołu nerw leży na dnie po stronie nosa (ok. x 16, z 1511), a powinien wejść szczeliną oczodołową dolną i biec po ścianie bocznej (t. V, s. 190). Lepiej poprowadzić go od nowa. Przy okazji sprawdzić, czy w szczelinie górnej żyła oczna górna leży najbardziej z boku (t. V, s. 177, 186).
 9. **Opona twarda, dół przedni czaszki** (jeśli jest pokazane czucie): gałąź oponowa nerwu szczękowego, nie nerw oczny (t. IV, s. 460; t. V, s. 190).
 10. **`o-skora`** (sprawdzone na wysokościach brył): `cialka-ruffiniego` leżą w warstwie siateczkowatej, a `cialka-bulawkowate` w tkance podskórnej – książka daje oba do warstwy podbrodawkowej (t. V, s. 364–367). `splot-zylny-podbrodawkowy` jest 1 mm głębiej niż tętnicza sieć podbrodawkowa, a powinien być płycej (s. 326).
+11. **`o-wnetrze-rdzenia`, tabela `JADRA` w `dane/nerwy/_rdzen_przekroj.py`** – ryc. 60 (t. IV, s. 77) jest na obrazie strony czytelna i pokazuje: na C5 jądra przednio-przyśrodkowe, przednio-boczne, tylno-boczne i środkowe; na C8 przednio-przyśrodkowe, tylno-boczne i zatylno-boczne; na Th6 oba przyśrodkowe; na L4 tylno-przyśrodkowe, przednio-boczne, tylno-boczne i środkowe; na S1 przednio-boczne, tylno-boczne, zatylno-boczne i środkowe. Do poprawy zasięgi: przednio-boczne kończy się przed C8 (jest C5–C8), przednio-przyśrodkowe przed L4 (jest do L4), tylno-przyśrodkowego nie ma na C5 i C8 (jest od C5). Pole `na_przekrojach` w rejestrze jest zgodne z ryciną.
 
 Rozbieżności w książce – co przyjąć:
 - nici korzenia brzusznego: 5–10 (t. IV, s. 64, główny opis), nie 3–8 (t. V, s. 13);
@@ -265,7 +266,9 @@ Rozbieżności w książce – co przyjąć:
 - trąbka słuchowa: dla noworodka s. 499, dla starszego dziecka s. 431 (t. V);
 - więzadło ząbkowane: sięga mniej więcej trzeciego **nerwu** lędźwiowego (t. IV, s. 470), a ten odcinek rdzenia leży przy Th12 – ostatni ząbek przy Th12–L1 w modelu jest więc zgodny; ząbków jest 17–23.
 
-Sprawdzone i zgodne: dermatomy całego ciała (t. V, s. 155–160), drogi wzrokowa, smakowa i korowo-rdzeniowa.
+Sprawdzone i zgodne: dermatomy całego ciała (t. V, s. 155–160, ryc. 77 i 78; pas po bocznej stronie goleni jest na jednej rycinie S1, na drugiej S2 – zostaje S1), drogi wzrokowa, smakowa i korowo-rdzeniowa.
 
 ## Do zrobienia po kontroli (nie przez kontrolera)
 Żaden schemat nie wymaga przerysowania układu – wszystkie znalezione błędy dały się poprawić w danych. Do uzupełnienia, gdy będzie tom z opisem przysadki i zatok: `s-przysadka-budowa`, `s-zatoki-uklad`, `s-splyw-zatok`.
+
+**Dzień i noc przy otwartym schemacie – nie działa.** Po zmianie na noc obwódka ekranu i tytuł ciemnieją, a kartka schematu zostaje jasna (tytuł staje się nieczytelny); działa dopiero po zamknięciu i ponownym otwarciu. Przyczyna: `silnik/powloka/powloka.js`, wpis `lacz('motyw', …)` powiadamia tylko oko. Naprawa: dodać tam `this.schematy.motyw()`, a w `silnik/powloka/schematy.js` metodę `motyw() { const a = this.akt; if (a && a.x && a.x.motyw) a.x.motyw(this.P.A.mot); }`. Wywołane ręcznie na próbnej stronie przełącza kartkę poprawnie w obie strony. W `UMOWA_SCHEMATY.md` (p. 4 i 5) zapis, że kartka zostaje jasna w nocy, jest nieaktualny.
