@@ -50,3 +50,4 @@ zatoki_i_wypustki
 zyly_mozgowia
 komory_i_zbiorniki
 mozdzek
+mozdzek_wnetrze
