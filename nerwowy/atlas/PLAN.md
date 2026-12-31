@@ -464,3 +464,18 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Kolejka po 19:10 (średni wysiłek, część dla tańszego modelu): drogi długie i drogi zmysłów; rdzeń – odcinki i jądra; obwodowy – nos
   i podniebienie, mięśnie wyrazowe, brzeg skóry, dermatomy, próby w pionie i na telefonie; skóra – warstwy; ucho – szpary na ślimaku
   i podpisy w pionie; kolejna wysyłka; dwóch recenzentów kodu; wersja końcowa.
+
+### 31.12, 17:00 czasu warszawskiego – pomocnik skończył: poprawki powłoki i tura 4 arkuszy
+
+- Naprawione w powłoce i spacerze: znak wczytywania (`bdddb07`), dzień/noc przy otwartym schemacie (`18a22b5`), tytuł spaceru w nocy
+  (`b566d1e`), pasek miejsc na telefonie poziomo (`3236ed7`), nazwy warstw pod przyciskiem w uchu (`ce0add5`). Tura 4: `1d3b7ed`.
+- Tura 4 (nowe widoki obwodowe + ucho w pionie), do kolejki po 19:10:
+  - powłoka, jedna linijka: karta serii pokazuje segment tylko pierwszego członu (nerwy międzyżebrowe: sam Th1) – tańszy model;
+  - spacer: pasek miejsc w widoku „z zewnątrz” na telefonie nie przewija się do bieżącego miejsca – tańszy model;
+  - obwodowy, wygląd: nos i podniebienie (kości jak z kartonu, nerwów prawie nie widać), tułów „31 par” (nerwów prawie nie ma),
+    splot trzewny bez otoczenia, oczodół i „szczęka i język” (kanciaste kości, mięśnie oka jak plastik), mapy skóry okolic
+    (ziarnisty brzeg, zła plama, zły tytuł), widoki mięśni (zbyt podobne barwy, legenda na tkance w pionie, na telefonie same kropki);
+  - obwodowy, zachowanie: zły kadr po wyborze struktury w sześciu okolicach; pierwszy wybór w „Skórze całego ciała” wyrzuca do barku;
+  - ucho w pionie: podpisy na modelu w pięciu widokach (lista w przeglądzie).
+- Wniosek: część nowych widoków obwodowych wymaga jeszcze przejścia artystycznego – spis liczy je jako zrobione, jakość jeszcze nie.
+- Nie sprawdzone w turze 4: tablet w nocy, komputer, telefon poziomo, prawdziwe urządzenia.
