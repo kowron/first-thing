@@ -36,4 +36,38 @@ O.widok.update(nazwa='nerwy międzyżebrowe', takze=['kregi', 'rdzen-kregowy', '
 O.dodaj_widok('s-ogon-konski', '31 par i ogon koński', az=112, el=4, cel=(8, -46, 1148), szer=560, wys=724, tkanka=True, gleb=False, zostan=[*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]],
     tlo={'*': 'brak', **dict.fromkeys(('mozg', 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', 'rdzen-kregowy-wlasna'), 'brak'), **dict.fromkeys([*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]], 'pelny')},
     barwy={f'{a}-{g}': kol for g, kol in GRP.items() for a in ('kb', 'kg', 'zw', 'pn')}, tel=dict(cel=(8, -46, 1148), szer=240, wys=724), pion=dict(cel=(8, -46, 1148), szer=400, wys=724))
+# ——— gałęzie skórne gałęzi grzbietowych (s. 21–23): przyśrodkowe – C4, C5 i górne piersiowe, wychodzą tuż przy linii pośrodkowej; boczne – dolne piersiowe, schodzą niżej, niż wychodzą z kręgosłupa ———
+GG = 'gałąź grzbietowa nerwu rdzeniowego'
+def skora_tylu(x, z): return na('skora', (x, 40, z), -2.6)
+for p, z0 in (('C4', 1413), ('C5', 1396), ('Th1', 1338), ('Th2', 1317), ('Th3', 1295), ('Th4', 1270), ('Th5', 1244), ('Th6', 1216)):
+    k = np.array(O.krzywa_(GG, NR[p])[0]); a = k[int(len(k)*.7)]; s1 = skora_tylu(11, z0); O.nerw('gałęzie skórne przyśrodkowe gałęzi grzbietowych', [przesun(a, tyl=5, przysr=5), sr(przesun(a, tyl=5, przysr=9), s1), s1, skora_tylu(30, z0-7), skora_tylu(54, z0-15)], od=(GG, .7, NR[p]), r=(.65, .35), cz=NR[p], ozn=p, seg=p, poziom=3, wlokna='c', s_='22', nazwa=f'gałąź skórna przyśrodkowa gałęzi grzbietowej {p}', skr=f'g. skórna przyśrodkowa {p}', widok=[175, 2], omin=False)
+for i in range(7, 13):
+    p = f'Th{i}'; k = np.array(O.krzywa_(GG, NR[p])[0]); a = k[-1]; dz = 30+(i-7)*4; x1 = 62+(i-7)*2.; O.nerw('gałęzie skórne boczne gałęzi grzbietowych', [przesun(a, bok=12, tyl=3, dol=9), (x1-14, a[1]+13, a[2]-dz*.7), skora_tylu(x1, a[2]-dz), skora_tylu(x1+20, a[2]-dz-14), skora_tylu(x1+36, a[2]-dz-30)], od=(GG, .95, NR[p]), r=(.8, .35), cz=NR[p], ozn=p, seg=p, poziom=3, wlokna='c', s_='22', nazwa=f'gałąź skórna boczna gałęzi grzbietowej {p}', skr=f'g. skórna boczna {p}', widok=[165, 2], omin=False)
+# ——— splot krzyżowy tylny i nn. skórne środkowe pośladków (s. 23): na grzbietowej powierzchni kości krzyżowej, przez m. pośladkowy wielki na linii od kolca biodrowego tylnego górnego do końca kości guzicznej ———
+KK = lambda x, z: na('kosc-krzyzowa', (x, 40, z), 1.8); PT = [KK(24, 890), KK(26, 874), KK(23, 858), KK(18, 842), KK(12, 826)]
+O.nerw('splot krzyżowy tylny', PT, od=(GG, 1., NR['L5']) if O._znajdz(slug(GG), NR['L5']) else None, r=(.75, .5), poziom=4, seg='S1–Co', s_='23', wlokna='rc', rodzaj='splot', widok=[172, 5], omin=False)
+for j, (z0, x1, z1) in enumerate(((886, 40, 874), (866, 34, 852), (848, 25, 830)), 1): O.nerw('nerwy skórne środkowe pośladków', [sr(KK(24, z0), skora_tylu(x1, z1)), skora_tylu(x1, z1), skora_tylu(x1+16, z1-9), skora_tylu(x1+34, z1-22)], od=('splot krzyżowy tylny', (.03, .4, .72)[j-1]), r=(.8, .35), cz=NR[f'S{j}'], ozn=f'S{j}', seg=f'S{j}', poziom=3, wlokna='c', s_='23', nazwa=f'nerw skórny środkowy pośladków (S{j})', skr=f'n. skórny środkowy pośladków S{j}', widok=[168, 5], omin=False)
+# ——— widok gałęzi grzbietowych: z lewej skóra z obszarem unerwienia, z prawej głębokie mięśnie grzbietu i nerwy, które dochodzą do skóry (s. 19–23) ———
+from _obwod import *
+GR = wczytaj_tk('obw_grzbiet'); W = 's-galezie-grzbietowe'
+dodaj(O, 'obszar skórny gałęzi grzbietowych', 'grz-obszar', GR['obszar'], 'pole', B1, [W], 'skora-gr', SKORA, grupa='skora-gr', strona='L', nowa=dict(poziom=2, rodzaj='pole', od_=['gałęzie grzbietowe nerwów rdzeniowych'], widok=[170, 3]))
+dodaj(O, None, 'grz-tlo', GR['tlo'], 'tkanka', SKORA, [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L'); dodaj(O, None, 'grz-podszewka', GR['_podszewka'], 'tkanka', '#C98F7C', [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L')
+GMM = ['biodrowo-zebrowy-ledzwi', 'biodrowo-zebrowy-klatki', 'biodrowo-zebrowy-szyi', 'najdluzszy-klatki', 'najdluzszy-szyi', 'najdluzszy-glowy', 'kolcowy-klatki', 'polkolcowy-klatki', 'polkolcowy-szyi', 'prosty-tylny-wiekszy-glowy', 'prosty-tylny-mniejszy-glowy', 'skosny-gorny-glowy', 'skosny-dolny-glowy', 'posladkowy-sredni', 'posladkowy-wielki']
+O.dodaj_widok(W, 'gałęzie grzbietowe', az=172, el=3, cel=(0, -40, 1165), szer=400, wys=830, strona=0, gleb=False, poziom=4, naturalne=1, zostan=['skora-gr'], przez=.5, napisow=9,
+    tlo={**CICHO, **{k: 'pelny' for k in ('kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'kosc', 'skora-gr', *GMM, 'nerw-podpotyliczny', 'nerw-potyliczny-wiekszy', 'nerw-potyliczny-trzeci', 'splot-szyjny-tylny', 'galezie-skorne-*', 'nerwy-skorne-*', 'splot-krzyzowy-tylny', slug(GG))}, 'galezie-skorne-przednie-*': 'brak', 'galezie-skorne-boczne-piersiowe': 'brak', 'galezie-skorne-boczne-brzuszne': 'brak'}, tel=dict(cel=(0, -40, 1165), szer=330, wys=860))
+# ——— pola Heada (s. 297–298): narząd i pasy skóry z tych samych segmentów; skóra lewej połowy tułowia odsunięta w bok na tej samej wysokości ———
+W = 's-pola-heada'; H = wczytaj_tk('obw_heada'); T = wczytaj_tk('obw_trzewia'); DX = 205.; JEDNA = dict(strona='L')
+PASY = [f'Th{i}' for i in range(3, 13)]+['L1']; TN = dict(zip(PASY, (S1, S4, S2, S4, S1, S4, S2, S4, S1, S4, B4)))
+for k, b in H.items():
+    b['v'] = b['v']+[DX, 0, 0]
+    if k in PASY: dodaj(O, None, f'heada-{k.lower()}', b, 'pole', TN[k], [W], 'heada', SKORA, grupa='heada-skora', strona='L', nm=k, ile=30); O.B[f'heada-{k.lower()}']['nazwa'] = 'pola Heada'
+    else: dodaj(O, None, f'heada-{k.strip("_")}', b, 'tkanka', SKORA if k == 'tlo' else '#C98F7C', [W], 'heada', 'zanik', grupa='heada-skora', strona='L')
+BN = dict(serce='#A34B45', przelyk='#C78E80', zoladek='#CB8F80', watroba='#7D3B32', pecherzyk='#6F8450', cienkie='#D69F90', grube='#B98672', pecherz='#D0A797', nerka='#8B463E', jadro='#D8C0B2')
+for k, b in T.items(): dodaj(O, None, f'heada-n-{k}', b, 'tkanka', BN[k], [W], 'heada', grupa='heada-narzady', strona='S'); O.B[f'heada-n-{k}'].update(nazwa='pola Heada', blad=.4)
+zakres = lambda a, b: PASY[PASY.index(a):PASY.index(b)+1]
+for nr, (pl, a, b, N) in enumerate((('serce', 'Th3', 'Th4', ['serce']), ('przełyk', 'Th4', 'Th5', ['przelyk']), ('żołądek', 'Th6', 'Th9', ['zoladek']), ('wątroba i pęcherzyk żółciowy', 'Th8', 'Th11', ['watroba', 'pecherzyk']), ('jelito cienkie', 'Th10', 'Th12', ['cienkie']), ('jelito grube', 'Th11', 'L1', ['grube']), ('pęcherz moczowy', 'Th11', 'L1', ['pecherz']), ('nerka i jądro', 'Th10', 'L1', ['nerka', 'jadro'])), 1):
+    O.S.append(dict(id='pola-heada', cz=nr, ozn=str(nr), pl='pola Heada', nazwa=f'pole Heada – {pl}', skr=pl, rodzaj='pole', poziom=2, strona='S', seg=f'{a}–{b}', s='297', bryly=[f'heada-n-{n}' for n in N]+[f'heada-{p.lower()}' for p in zakres(a, b)], od=[], krzywe=[]))
+NH = [q for q in O.S if q['id'] == 'pola-heada']
+O.dodaj_widok(W, 'pola Heada', az=8, el=3, cel=(98, -110, 1062), szer=520, wys=690, strona=0, nic=[dict(id=f"h-{q['cz']}", n=q['skr'], barwa=BN[q['bryly'][0].rsplit('-', 1)[1]], wybierz=f"pola-heada#{q['cz']}") for q in NH], naturalne=1, zostan=['heada-skora', 'heada-narzady'], cykl=1, nazwyBryl=1, napisow=26, wybInne={f'pola-heada#{i}': dict(inne=.25, gr='heada-narzady') for i in range(1, 9)},
+    tlo={**CICHO, 'kregoslup': 'pelny', 'kosc': 'pelny', 'heada-skora': 'pelny', 'heada-narzady': 'pelny'}, tel=dict(cel=(98, -110, 1040), szer=500, wys=700))
 if __name__ == '__main__': O.zapisz()

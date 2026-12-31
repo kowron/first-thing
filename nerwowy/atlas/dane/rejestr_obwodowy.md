@@ -127,7 +127,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - nerwy piersiowe przednie · s. 44 · p4 · 3D+S · ruchowe · nazwa zbiorcza · `nerwy-piersiowe-przednie`
       - nerw piersiowy przyśrodkowy – *nervus pectoralis medialis* · s. 44 · p2 · 3D+S · ruchowe · C8, Th1 · bryła jest · `nerw-piersiowy-przysrodkowy`
       - nerw piersiowy boczny – *nervus pectoralis lateralis* · s. 44 · p2 · 3D+S · ruchowe · C5–C7 · bryła jest · `nerw-piersiowy-boczny`
-    - nerwy podłopatkowe – *nervi subscapulares* · s. 44 · p2 · 3D+S · ruchowe · C5–C7 · bryła jest · `nerwy-podlopatkowe`
+    - nerwy podłopatkowe – *nervi subscapulares* · s. 44 · p2 · 3D+S · ruchowe · C5–C7 · nazwa zbiorcza · `nerwy-podlopatkowe`
       - nerw podłopatkowy górny – *nervus subscapularis superior* · s. 44 · p3 · 3D+S · ruchowe · bryła jest · `nerw-podlopatkowy-gorny`
       - nerw podłopatkowy dolny – *nervus subscapularis inferior* · s. 44 · p3 · 3D+S · ruchowe · bryła jest · `nerw-podlopatkowy-dolny`
     - nerw piersiowo-grzbietowy – *nervus thoracodorsalis* · s. 44 · p2 · 3D+S · ruchowe · C6–C8 · bryła jest · `nerw-piersiowo-grzbietowy`

@@ -50,4 +50,24 @@ O.pole('udo-przysrodkowe', [((16, -82, 600), (22, -80, 430), 31)], obok=['udo-pr
 O.pole('udo-tylne', [((80, -4, 735), (72, -14, 560), 48), ((72, -14, 560), (74, -18, 360), 40)], obok=['udo-boczne', 'udo-przednie', 'udo-przysrodkowe', 'posladek-dolny', 'lydka', 'golen-boczna', 'golen-przysrodkowa'], s_='120–121')
 O.karta('nerw kulszowy', skad='przedłużenie splotu krzyżowego', porusza='wszystkie zginacze uda', czuje='przez gałęzie końcowe: podudzie i stopa', strony='120–125',
         droga=['opuszcza miednicę otworem podgruszkowym', 'pomiędzy krętarzem większym i guzem kulszowym', 'leży na przywodzicielu wielkim, a od tyłu kryją go zginacze uda', 'nad dołem podkolanowym dzieli się na dwa nerwy końcowe'])
+# ——— dwa składniki n. kulszowego (s. 121–125): w jednej pochewce, piszczelowy przyśrodkowo, strzałkowy bocznie ———
+KP = O.krzywa_('nerw kulszowy')[0][6:-2:10]
+for nz, bok_, mi in (('piszczelowy', -1.7, ['polbloniasty', 'polsciegnisty', 'dwuglowy-uda-dluga', 'przywodziciel-wielki']), ('strzałkowy', 1.9, ['dwuglowy-uda-krotka'])):
+    O.nerw(f'składnik {nz} nerwu kulszowego', [przesun(p, bok=bok_) for p in KP], od=('nerw kulszowy', .03), r=(1.9, 1.7) if nz[0] == 'p' else (1.5, 1.35), poziom=3, seg='L4–S3' if nz[0] == 'p' else 'L4–S2', s_='121–125', wlokna='rc', miesnie=mi, widok=[165, 0], omin=False)
+O.widok['tlo'] = {**(O.widok.get('tlo') or {}), 'skladnik-piszczelowy-nerwu-kulszowego': 'brak', 'skladnik-strzalkowy-nerwu-kulszowego': 'brak'}                    # leżą na samym nerwie, więc widać je dopiero po wskazaniu
+# ——— mięśnie według nerwu: cała kończyna (s. 112, 115, 117–118, 132, 141, 146–148) ———
+from _obwod import *
+O.widok['nazwa'] = 'nerwy'
+MW = miesnie_nerwow(O, 's-miesnie-konczyny-dolnej', {
+    'nerw-udowy': ('#E08A6E', ['ledzwiowy-wiekszy', 'biodrowy', 'krawiecki', 'prosty-uda', 'obszerny-boczny', 'obszerny-posredni', 'obszerny-przysrodkowy'], {'grzebieniowy-boczna': 'm. grzebieniowy – część boczna'}),
+    'nerw-zaslonowy': ('#6E4A86', ['zaslaniacz-zewnetrzny', 'smukly', 'przywodziciel-dlugi', 'przywodziciel-krotki', 'przywodziciel-najmniejszy'], {'grzebieniowy-przysrodkowa': 'm. grzebieniowy – część przyśrodkowa', 'przywodziciel-wielki-zaslonowa': 'm. przywodziciel wielki – większa część'}),
+    'nerw-posladkowy-gorny': ('#EFD2A4', ['posladkowy-sredni', 'posladkowy-maly', 'naprezacz-powiezi-szerokiej']), 'nerw-posladkowy-dolny': ('#A8762E', ['posladkowy-wielki']),
+    'galezie-krotkie-splotu-krzyzowego': ('#8A4A3A', ['gruszkowaty', 'zaslaniacz-wewnetrzny', 'blizniaczy-gorny', 'blizniaczy-dolny', 'czworoboczny-uda']),
+    'skladnik-piszczelowy-nerwu-kulszowego': ('#D0486A', ['polbloniasty', 'polsciegnisty', 'dwuglowy-uda-dluga'], {'przywodziciel-wielki-kulszowa': 'm. przywodziciel wielki – część do nadkłykcia'}), 'skladnik-strzalkowy-nerwu-kulszowego': ('#7E3E54', ['dwuglowy-uda-krotka']),
+    'nerw-piszczelowy': ('#DE8AA0', ['brzuchaty-lydki-boczna', 'brzuchaty-lydki-przysrodkowa', 'plaszczkowaty', 'podeszwowy', 'podkolanowy', 'piszczelowy-tylny', 'zginacz-dlugi-palcow', 'zginacz-dlugi-palucha']),
+    'nerw-podeszwowy-przysrodkowy': ('#C4B07A', ['odwodziciel-palucha', 'zginacz-krotki-palcow'], {'zginacz-krotki-palucha-przysrodkowa': 'm. zginacz krótki palucha – głowa przyśrodkowa', 'glistowate-stopy-1-2': 'mm. glistowate I i II'}),
+    'nerw-podeszwowy-boczny': ('#6A5A70', ['odwodziciel-palca-malego-stopy', 'zginacz-krotki-palca-malego-stopy', 'czworoboczny-podeszwy', 'miedzykostne-podeszwowe', 'miedzykostne-grzbietowe-stopy', 'przywodziciel-palucha'], {'zginacz-krotki-palucha-boczna': 'm. zginacz krótki palucha – głowa boczna', 'glistowate-stopy-3-4': 'mm. glistowate III i IV'}),
+    'nerw-strzalkowy-powierzchowny': ('#8C6A78', ['strzalkowy-dlugi', 'strzalkowy-krotki']), 'nerw-strzalkowy-gleboki': ('#A8762E', ['piszczelowy-przedni', 'prostownik-dlugi-palcow', 'strzalkowy-trzeci', 'prostownik-dlugi-palucha', 'prostownik-krotki-palcow', 'prostownik-krotki-palucha'])}, 'mies-kd',
+    krotko={'galezie-krotkie-splotu-krzyzowego': 'gg. krótkie splotu krzyżowego', 'skladnik-piszczelowy-nerwu-kulszowego': 'n. kulszowy – składnik piszczelowy', 'skladnik-strzalkowy-nerwu-kulszowego': 'n. kulszowy – składnik strzałkowy'})
+O.dodaj_widok('s-miesnie-konczyny-dolnej', 'mięśnie', az=16, el=2, cel=(70, -80, 440), szer=330, wys=1130, strona=0, napisow=9, wybInne={'galezie-krotkie-splotu-krzyzowego': dict(inne=.28), 'nerw-podeszwowy-boczny': dict(inne=.3), 'skladnik-strzalkowy-nerwu-kulszowego': dict(inne=.45)}, **{**MW, 'tlo': {**MW['tlo'], 'kregoslup': 'pelny', 'lopatka': 'brak', 'obojczyk': 'brak', 'kosci_reki': 'brak'}}, tel=dict(cel=(80, -80, 420), szer=300, wys=1180))
 if __name__ == '__main__': O.zapisz()

@@ -54,4 +54,8 @@ O.miejsce('otwór podgruszkowy', pkt('otwor-podgruszkowy'), prom=8, poziom=2, wi
 # ——— widoki (ujęcia z listy w plikach scen) ———
 O.dodaj_widok('s-posladek', 'otwory pośladka', az=158, el=6, cel=(66, -55, 855), szer=165, wys=165, tel=dict(cel=(58, -45, 855), szer=105, wys=160), tlo={'gruszkowaty': 'pelny'},
               podpisy=['otwór nadgruszkowy', 'otwór podgruszkowy', 'nerw kulszowy', 'nerw skórny tylny uda', 'nerw sromowy'])          # krótka lista: nerw przechodzący przez otwór nie zabiera kropki otworowi
+# ——— gałęzie krótkie splotu krzyżowego (s. 117) ———
+O.nerw('gałąź do mięśnia gruszkowatego', [(36, -47, 860), na('gruszkowaty', (42, -40, 859), .2)], od=('gałąź brzuszna nerwu rdzeniowego', .7, NR['S1']), r=(.8, .5), poziom=4, seg='S1–S2', s_='117', wlokna='r', miesnie=['gruszkowaty'], widok=[20, 5])
+O.nerw('gałąź do mięśnia zasłaniacza wewnętrznego i bliźniaczego górnego', [(52, -38, 833), (53, -31, 823), (48, -31, 812), (42, -40, 802), na('zaslaniacz-wewnetrzny', (38, -52, 797), .3)], od=('nerw kulszowy', .02), r=(.85, .5), poziom=4, seg='L5–S2', s_='117', wlokna='r', miesnie=['zaslaniacz-wewnetrzny', 'blizniaczy-gorny'], widok=[165, 5])
+O.nerw('gałąź do mięśnia czworobocznego uda i bliźniaczego dolnego', [(59, -44, 826), (66, -46, 806), (72, -49, 784), na('czworoboczny-uda', (78, -52, 764), .3)], od=('nerw kulszowy', .04), r=(.85, .5), poziom=4, seg='L4–S1', s_='117', wlokna='r', miesnie=['czworoboczny-uda', 'blizniaczy-dolny'], widok=[165, 5])
 if __name__ == '__main__': O.zapisz()

@@ -34,7 +34,7 @@ float impuls(){if(uImpM<=0.||vB.w<0.)return 0.;float d=vB.w+vA.y-uImp;return uIm
 
 const FS = `${WSPOLNE}${KULA_GLSL}uniform float uKuleM,uNoc;
 #ifdef PRZEZ
-uniform float uPrzezA,uPrzezW;
+uniform float uPrzezA,uPrzezW,uPrzezJ;
 #endif
 void main(){tnij(vW);
  vec3 V=normalize(-vP),T=normalize(vT),n0=normalize(vN),N=n0,B=normalize(cross(T,n0)),c,p;float R=max(vA.x,.5),nv=clamp(dot(n0,V),0.,1.),w=wyrozn(),prz=vS.y*(1.-w);
@@ -50,7 +50,7 @@ void main(){tnij(vW);
  }
  p=mix(p,uDuchN,uDuchM);c=mix(c,p,prz);c=mix(c,uNajazd,vS.w*.45);c=mix(c,uImpB,clamp(impuls()*w,0.,1.));
 #ifdef PRZEZ
- wy=vec4(sr(mix(c,uDuchN,.55)),mix(uPrzezA,uPrzezW,w)*(1.-prz*.7));
+ wy=vec4(sr(mix(c,uDuchN,.55*(1.-uPrzezJ))),mix(uPrzezA,uPrzezW,w)*(1.-prz*.7));
 #else
  wy=vec4(sr(c),1.);
 #endif

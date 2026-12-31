@@ -24,17 +24,18 @@ uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float 
 uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
 float okno(){if(uOkno<=0.)return 1.;vec4 m=texture(uMaska,gl_FragCoord.xy/uEkran);if(m.a<.01)return 1.;float z=uZakres.x+(uZakres.y-uZakres.x)*m.g/m.a;return 1.-uOkno*smoothstep(.02,.75,m.r)*smoothstep(-.5,2.,z+vP.z);}
 vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.125);vec3 b=vB.rgb;
- if(mod(q,2.)>=1.){float s=smoothstep(.35,.65,vL.w),f=sin(vL.y*37.+sin(vL.x*9.)*.6)*.5+sin(vL.z*31.+vL.y*11.)*.5;b=mix(b*(1.+.06*f),vec3(.93,.90,.90),s*.8);}       // mięsień: włókna i ścięgno
+ if(mod(q,2.)>=1.){float s=ro>=6.?smoothstep(.22,.78,vL.w):smoothstep(.35,.65,vL.w),f=sin(vL.y*37.+sin(vL.x*9.)*.6)*.5+sin(vL.z*31.+vL.y*11.)*.5;if(ro>=6.){f=f*.75+sin(vL.y*83.+vL.z*57.+sin(vL.x*7.)*1.1)*.35;b=mix(b*(1.+.15*f*(1.-.7*s)),vE.rgb*(1.+.05*f),s*.88);}else b=mix(b*(1.+.06*f),vec3(.93,.90,.90),s*.8);}       // mięsień: włókna i ścięgno
  if(ro==1.||ro==3.){vec2 u=ro==3.?vec2(vW.z*.8+vW.x*.6,vW.y):vW.yx;float w=sin(u.x*3.4+sin(u.y*.35)*.9+sin(u.x*.7)*2.)*.5+sin(u.x*8.1+u.y*.12+1.)*.35;b*=pow(1.+w*.085,2.2);}                                          // pęczek włókien: delikatne prążkowanie złota; 1 – włókna góra–dół i w bok, 3 – przód–tył
  if(ro==5.){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=pow(1.+w*.075,2.2);}                                 // włókna biegną wzdłuż linii równej wartości zapisanej w bryle (np. promieniście)
  float a=smoothstep(.04,.86,vC.x);
  if(ro==7.&&vC.y<.995){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=1.+w*.055;}
  if(ro==8.)b=mix(b,vE.rgb,vC.y);                                                                                                  // tkanka dwubarwna: druga barwa według pola w bryły
+ if(ro==10.){float d=vC.y*20.,h=max(.55,fwidth(d)*.9),k=mix(mix(.40,.58,smoothstep(0.,9.,d))*(1.-.76*vA.z),.86,vA.y),l=(1.-smoothstep(h*.6,h*1.5,d))*(1.-.45*vA.z);b=mix(vE.rgb,vB.rgb,k);b=mix(b,mix(vE.rgb,vec3(1.),.45),l*.8);}         // pole na skórze: odcień nerwu położony na barwie skóry, słabszy przy granicy, a na samej granicy cienka jasna linia (w = odległość od niej, 1 = 20 mm)
  if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro>=8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
-vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
+vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==10.)return c*(1.-.05*vA.z);if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));if(mod(vE.w+.01,2.)>=1.){c=mix(c,mix(c,vec3(l)*vec3(1.05,1.,.97),.62)*.80,vA.z);return mix(c,c*1.20+vec3(.035,.012,.008),vA.y);}c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
 const FPEL = `${WSP}
 void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA

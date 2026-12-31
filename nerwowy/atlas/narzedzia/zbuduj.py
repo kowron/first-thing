@@ -303,7 +303,7 @@ def nerwy():
     st = []; juz = set()
     for i, q in enumerate(S):
         if tryb_struktury(q['id']) == 'zmysly': q.setdefault('tryb', 'zmysly')
-        d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skr_rej(q) or skrot(q.get('nazwa') or q['pl'])
+        d = {k: q[k] for k in ('id', 'cz', 'pl', 'la', 'nazwa', 'ozn', 'poziom', 'okolica', 'rodzaj', 'tryb', 'bryly', 'p', 'prom', 'strN') if q.get(k) not in (None, [])}; d['skr'] = q.get('skr') or skr_rej(q) or skrot(q.get('nazwa') or q['pl'])
         if (q.get('cz') is None or q['id'] not in juz) and (x := inne(q['id'])): d['inne'] = x
         juz.add(q['id'])
         if q.get('p') or q.get('bryly') and not q['odc']: d.update(strona='S' if q['strona'] == 'S' else 'LP', s=q.get('s'), **{k: q[k] for k in ('widok', 'karta', 'wlokna', 'mies') if q.get(k)})
@@ -333,6 +333,7 @@ def nerwy():
     for f in gotowe().values():
         d = json.loads(f.read_text())
         if d.get('widok') and d['okolica'] not in ok: ok[d['okolica']] = d['widok']
+        elif d.get('widok') and d['okolica'] == 'o-cala-postac': ok[d['okolica']].update({k: d['widok'][k] for k in ('widoki', 'takze') if d['widok'].get(k)}, n=d['nazwa'])                # mapy skóry całej postaci: widoki z cala_postac.py, kamera i nazwy z okolice.json
         skora.update(d.get('pola') or {})
     for k, sc in SC.items():
         if k not in ok: continue
@@ -377,8 +378,8 @@ def nerwy():
     zd_ = {(p['ok'], p['wid']): n for n, p in pacz.items() if p.get('typ') == 'zdjecie'}; tk_ = {k for k, q in ok.items() if q.get('podstawa')} | {'o-mozgowie-podstawa'}; import mozgowie_tkanka as MT
     for k, q in ok.items(): [w.update(zdj=zd_[k, w['id']]) for w in q.get('widoki') or [] if (k, w['id']) in zd_]
     barwy = {b: q['barwa'] for q in S if q.get('barwa') for b in q.get('bryly') or [] if b not in opB or not opB[b].get('wid')} | {b: w['barwa'] for b, w in opB.items() if w.get('barwa')}
-    tkanki = {b: MT.barwa_bryly(w.get('n'), w.get('gr'), w['mat'], barwy.get(b)) for b, w in opB.items() if not w.get('wid') and (w['mat'] == 'tkanka' or (w['ok'] in tk_ or str(w.get('n') or '').startswith('#')) and w['mat'] in MT.MATERIALY)}                              # naturalne barwy brył w widokach i okolicach z tkanka=True
-    bw = {b: x for b, w in opB.items() if (x := {**({'gr': w['gr']} if w.get('gr') else {}), **({'cichy': 1} if w.get('cichy') else {}), **({'cale': 1} if w.get('cale') else {}), **({'dom': 1} if w.get('dom') == 3 else {}), **({'wid': [w['ok'], w['wid']], 'pk': w['pk'], 'pow': round(w.get('pole', 0))} if w.get('wid') else {})})}
+    tkanki = {b: MT.barwa_bryly(w.get('n'), w.get('gr'), w['mat'], barwy.get(b)) for b, w in opB.items() if not w.get('wid') and (w['mat'] in ('tkanka', 'pole', 'miesien-tk') or (w['ok'] in tk_ or str(w.get('n') or '').startswith('#')) and w['mat'] in MT.MATERIALY)}                              # naturalne barwy brył w widokach i okolicach z tkanka=True
+    bw = {b: x for b, w in opB.items() if (x := {**({'gr': w['gr']} if w.get('gr') else {}), **({'cichy': 1} if w.get('cichy') else {}), **({'cale': 1} if w.get('cale') else {}), **({'dom': 1} if w.get('dom') == 3 else {}), **({'tw': [w['ok'], w['tylko']]} if w.get('tylko') else {}), **({'nm': w['nm']} if w.get('nm') else {}), **({'wid': [w['ok'], w['wid']], 'pk': w['pk'], 'pow': round(w.get('pole', 0))} if w.get('wid') else {})})}
     zapisz('rejestr', dict(typ='rejestr', r={i: [q['pl'], q.get('la'), q.get('skr') or skrot(q['pl']), q.get('segmenty'), ', '.join(q.get('wlokna') or []) or None, q.get('strona'), q.get('rodzic'), inne(i) or None] for i, q in RJ.items()}))
     w = zapisz('spis', dict(typ='spis', st=st, gr=gr, nazwyB=nb, paczki=pacz, okolice=ok, **({'tkanki': tkanki} if tkanki else {}), **({'tkanki2': x} if (x := {b: w['barwa2'] for b, w in opB.items() if w.get('barwa2')}) else {}), skora={k: {'k': v['k'], 'obok': v['obok'], 'n': czyje(k)} for k, v in skora.items()}, barwy=barwy, **({'prazki': x} if (x := sorted({b for q in S if q.get('prz') for b in q.get('bryly') or []} | {b for b, w in opB.items() if w.get('prz')})) else {}), **({'bw': bw} if bw else {}), rejestr=1, zrodla=zrodla(), wejscie=wej)); print(f'  spis: {len(st)} struktur i {len(gr)} nazw zbiorczych, {len(ok)} okolic, {w/1024:.1f} KB; wejście: {", ".join(wej)}')
     return uw
@@ -437,7 +438,7 @@ def okol_kosci(i):
     return 'tulow'
 MOZG_Z = {'mozdzek', 'most', 'rdzen-przedluzony', 'srodmozgowie', 'plat-potyliczny', 'placik-ciemieniowy-gorny', 'wyspa'}
 KO = ('kosc', 'chrzastka')
-GRUPA_MAT = {'biala': 'mozg', 'tkanka': 'mozg', 'ciecie': 'mozg', 'rdzen': 'rdzen', 'mozg': 'mozg', 'jadro': 'mozg', 'wlokna': 'mozg', 'plyn': 'mozg', 'opona': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}
+GRUPA_MAT = {'pole': 'mozg', 'miesien-tk': 'miesien', 'biala': 'mozg', 'tkanka': 'mozg', 'ciecie': 'mozg', 'rdzen': 'rdzen', 'mozg': 'mozg', 'jadro': 'mozg', 'wlokna': 'mozg', 'plyn': 'mozg', 'opona': 'mozg', 'oko': 'oko', 'narzad': 'narzad', 'kosc': 'kosc', 'chrzastka': 'chrzastka', 'miesien': 'miesien', 'naczynie': 'naczynie', 'zyla': 'zyla'}
 def wlasne():
     """bryły z plików okolic (O.bryla → gotowe/<okolica>.npz): po jednej paczce na zbiór okolic; te z poziomem 1 trafiają do wejścia. W katalogu autora przelicza się tylko paczki, w których są jego bryły – reszta jest kopią wspólnych"""
     f = PACZKI/'bryly.json'; J = json.loads(f.read_text()); P = J['paczki']; RJ = rejestr(); O, gr = [], {}
@@ -455,7 +456,7 @@ def wlasne():
         if g not in licz: continue
         v, t = z[f'{i}|v'].astype('f4'), z[f'{i}|t'].astype('u4'); a, bb, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]; fn = np.cross(bb-a, c-a); n = np.zeros_like(v); [np.add.at(n, t[:, k], fn) for k in range(3)]; n /= np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]; n = z[f'{i}|n'].astype('f4') if f'{i}|n' in z.files else n
         s_, ile = np.zeros_like(v), np.zeros(len(v)); [(np.add.at(s_, t[:, k], v[t[:, (k+1) % 3]]), np.add.at(ile, t[:, k], 1)) for k in range(3)]; de = s_/np.maximum(ile, 1)[:, None]-v; wk = np.einsum('ij,ij->i', de, n)/np.maximum(np.linalg.norm(de, axis=1)+.35*np.median(np.linalg.norm(bb-a, axis=1)), 1e-6); ao = np.clip(1-1.1*np.clip(wk, 0, 1), .25, 1); ao = z[f'{i}|a'] if f'{i}|a' in z.files else np.ones(len(v)) if b.get('wid') else ao; wk = wk*0 if b.get('wid') else wk; A = np.stack([ao*255, z[f'{i}|w'].clip(0, 1)*255 if f'{i}|w' in z.files else np.full(len(v), 255), np.clip(128-wk*110, 0, 255)], 1).astype('u1'); lp = b['strona'] == 'L+P'
-        e = dict(id=i, n=b['n'], la=q.get('la'), g=GRUPA_MAT.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else b['strona'], l=-1.3 if lp else None, v=v, nn=n, t=t, A=A, wl=None, ok=ok, kt=b.get('kt')); gr.setdefault((g, zr, wej), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
+        e = dict(id=i, n=b['n'], la=q.get('la'), g=GRUPA_MAT.get(b['mat'], 'narzad'), mat=b['mat'], gleb=0, str='L' if lp else b['strona'], l=(-1.3 if b.get('os') is None else b['os']) if lp else None, v=v, nn=n, t=t, A=A, wl=z[f'{i}|wl'].astype('u1') if f'{i}|wl' in z.files else None, ok=ok, kt=b.get('kt')); gr.setdefault((g, zr, wej), []).extend(uprosc([e], b['blad']) if b.get('blad') else [e])
     # duża paczka (np. całe kresomózgowie) dzieli się na okolice: najcięższe dostają własny plik, reszta zostaje razem
     for k in [k for k in gr if not k[2] and sum(len(e['t']) for e in gr[k]) > 60000]:
         g, zr, _ = k; wg = {}

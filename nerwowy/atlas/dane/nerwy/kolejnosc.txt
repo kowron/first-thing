@@ -58,3 +58,4 @@ drogi_zmyslow
 rdzen_kregowy
 wnetrze_rdzenia
 opony_i_naczynia_rdzenia
+cala_postac

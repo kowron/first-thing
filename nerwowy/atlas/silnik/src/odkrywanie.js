@@ -47,9 +47,10 @@ export const Odkrywanie = {
   odjazd(q) { if (!q || !this.sk || this.wyb || this.K.leci() || this.trzymaj) return; if (this.K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (this.pozaKadrem(q)) this.ustOkolice(this.W.odkrywanie.samaOkolica ? this.okolicaPod(this.okol) : null); },
   /** po zatrzymaniu kamery: kto sam przybliżył ciało palcami, jest już w jakiejś okolicy – pokazujemy jej nerwy, a resztę wyciszamy */
   spoczynek() { if (this.W.odkrywanie.samaOkolica && !this.okol && !this.wyb && this.K.m > this.W.odkrywanie.progi[2] * 1.1) { const n = this.okolicaPod(); if (n) { this.ustOkolice(n); this.przelicz(); } } },
-  ustOkolice(id) {
-    const q = id && this.D.spis && (this.D.spis.okolice || {})[id], n = q ? id : null; if (n === this.okol) return; this.okol = n; const kl = this.D.spis ? this.D.spis.st : [], klucz = i => (kl[i].cz != null ? kl[i].id + '#' + kl[i].cz : kl[i].id), wlasna = q && q.st && n !== 'o-cala-postac';
-    this.sk = wlasna ? new Set(q.st.map(klucz)) : null; this.wid = wlasna && q.widoki ? q.widoki[0].id : null; if (!wlasna || !q.widoki) this.ustCiecie(null); this.tlS = wlasna && q.tl ? new Set(q.tl.map(klucz)) : null; this.skG = wlasna && q.gr ? new Set(q.gr) : null; this.tbS = new Set(wlasna && q.tb ? q.tb.map(klucz) : []); this.tnS = new Set(wlasna && q.tn ? q.tn.map(klucz) : []); if (q) this.okM = Math.max(1, this.kadrOkolicy(q).skala / this.K.calosc());
+  /** wid – tylko dla całej postaci: jej mapy skóry (widoki z cala_postac.py) działają jak okolica; bez wid cała postać to po prostu brak okolicy */
+  ustOkolice(id, wid) {
+    if (id === 'o-cala-postac' && !wid) { if (this.okol === id) return; id = null; } const q = id && this.D.spis && (this.D.spis.okolice || {})[id], n = q ? id : null; if (n === this.okol) return; this.okol = n; const kl = this.D.spis ? this.D.spis.st : [], klucz = i => (kl[i].cz != null ? kl[i].id + '#' + kl[i].cz : kl[i].id), mapy = n === 'o-cala-postac', wlasna = q && q.st; if (mapy) { this.glPrzed ??= this.gleb === 'skora' ? this.W.glebokoscStart : this.gleb; this.gleb = 'skora'; } else if (this.glPrzed) { this.gleb = this.glPrzed; this.glPrzed = null; }
+    this.sk = wlasna ? new Set(q.st.map(klucz)) : null; this.wid = wlasna && q.widoki ? (mapy ? wid : q.widoki[0].id) : null; if (!wlasna || !q.widoki) this.ustCiecie(null); this.tlS = wlasna && q.tl ? new Set(q.tl.map(klucz)) : null; this.skG = wlasna && q.gr ? new Set(q.gr) : null; this.tbS = new Set(wlasna && q.tb ? q.tb.map(klucz) : []); this.tnS = new Set(wlasna && q.tn ? q.tn.map(klucz) : []); if (q) this.okM = Math.max(1, this.kadrOkolicy(q).skala / this.K.calosc());
     // okolica może mieć własną nić głębokości (np. kora → jądra → komory), rozsuwane warstwy i „okno” wokół nerwu
     this.zastap = wlasna ? new Set([...this.sk].flatMap(k => (this.D.st.get(k).bryly || []).filter(b => b.endsWith('-wlasna')).map(b => b.slice(0, -7)))) : null;
     const wl = !!(wlasna && q.glebokosc && q.glebokosc.length); if (wl || this.wlasneGl) { this.gleb = wl ? this.wezelStart(q.glebokosc) : this.glebOg || this.W.glebokoscStart; this.wlasneGl = wl; } this.oknoOk = !!(wlasna && q.okno); this.rozsuniecie = wlasna && q.rozsun && q.rozsunStart != null ? q.rozsunStart : 1; this.przesunBryly(); this.przygas(); this.napisy.trzeba = true; this.na.okolica && this.na.okolica(n, q || null);
@@ -70,8 +71,8 @@ export const Odkrywanie = {
     // bryła z cudzego pliku, której okolica nie wymienia w tlo: przechodząca tędy – cień (.16), znana tylko z przekroju – ukryta
     const domyslnie = B => { B.tlem = false; if (!q || !q.podstawa || !(this.tbS.size + this.tnS.size)) return 'pelny'; const N = this.nazwyBryly(B).filter(S => !S.grupa && this.sk.has(S.klucz)); if (!N.length || N.some(S => !this.tbS.has(S.klucz) && !this.tnS.has(S.klucz))) return 'pelny'; if (N.every(S => this.tnS.has(S.klucz))) return 'brak'; B.tlem = true; return .16; };
     // pole zostan=: części jednej powierzchni (małżowina, klocek skóry) – po wybraniu takiej części reszta nie robi się szklana, tylko przygasa
-    const wybB = bry && q && q.zostan ? [...bry].map(k => this.bl.get(k)).filter(B => B && !B.wid && wprostWl(B) !== 'brak') : [], zost = wybB.length > 0 && wybB.every(B => q.zostan.includes(B.id) && wprostWl(B) === 'pelny');
-    for (const B of this.bl.values()) {
+    const wybB = bry && q && q.zostan ? [...bry].map(k => this.bl.get(k)).filter(B => B && !B.wid && this.wSwoim(B.id) && wprostWl(B) !== 'brak') : [], wzost = B => q.zostan.includes(B.id) || q.zostan.includes(B.gr), zost = wybB.length > 0 && wybB.every(B => wzost(B) && (this.cechy[B.id]?.tw || wprostWl(B) === 'pelny'));
+    const mv = this.wMies(); for (const B of this.bl.values()) {
       const wl = B.wl ? wprostWl(B) : wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); B.osobno = B.war !== 'skora' && (B.wl || wl != null); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
       if (!B.wl && this.zastap && this.zastap.has(B.id)) s = 'brak'; if (!B.wl && B.war === 'mozg' && q && q.podstawa) s = this.gotowe.has(this.pakPodstawy()) ? 'brak' : .3;      // w okolicy mózgowia dawne mózgowie ustępuje wspólnej podstawie
       // własne bryły okolicy (jądra, drogi, narządy zmysłów) widać tylko w niej i dopiero od swojego poziomu; ustawienie całej warstwy (np. mozg: 'brak') ich nie dotyczy, tylko podane wprost: nazwa bryły, struktury albo wzór
@@ -79,13 +80,14 @@ export const Odkrywanie = {
       if (B.wid) s = rys && B.wid[0] === this.okol && B.wid[1] === this.wid ? 'pelny' : 'brak';                              // pole na przekroju: tylko w swoim widoku, gdy płaszczyzna jest na miejscu
       else if (B.baza) s = !this.sk ? 'brak' : wl ?? (wid ? domyslnie(B) : 'brak');                                             // wspólna podstawa mózgowia: tam, gdzie okolica ją wskaże albo ma tę strukturę na liście
       else if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (!st || st.poziom > 1 || (q && q.podstawa) || (this.cechy[B.id] || {}).dom) s = wid ? wl ?? domyslnie(B) : 'brak'; }
+      const tw = (this.cechy[B.id] || {}).tw, twJest = tw && this.wSwoim(B.id); if (tw) s = twJest ? wl ?? 'pelny' : 'brak';                                            // bryła przypisana do widoku (pole tylko=): poza nim jej nie ma
       if (prawa != null && B.str === 'P' && B.wl && !B.wid && !SZKIELET[B.gr] && s !== 'brak' && !(bry && bry.has(B.k))) s = prawa === 'brak' ? 'brak' : Math.min(s === 'pelny' ? 1 : +s || 0, prawa);     // jądra po prawej tylko w zarysie: obraz nie układa się w maskę
-      if (y && B.wid) pr = sam ? 0 : 1; else if (y && q && q.ciecie && B.wl) pr = .55; else if (zost && B.wl) pr = sam ? 0 : 1; else if (y) {
+      if (y && B.wid) pr = sam ? 0 : 1; else if (y && q && q.ciecie && B.wl) pr = .55; else if (tw && !twJest) pr = 0; else if (zost && B.wl) { pr = sam ? 0 : 1; const wi = !sam && this.wybTlo(q); if (wi && wi.gr === B.gr && s !== 'brak') s = wi.inne; } else if (y && mv && B.war === 'miesien') { pr = sam ? 0 : 1; const wi = this.wybTlo(q); if (!sam && s !== 'brak' && wi && wi.inne != null) s = wi.inne; } else if (y) {
         if (sam) s = 'pelny'; else if (swoj) s = B.war === 'miesien' ? this.wybM ?? this.W.poWyborze.miesnie : 'pelny'; else if (B.war === 'miesien') s = wl != null ? wl : 'brak';
         else if ((bry || (q && q.podstawa)) && s !== 'brak' && (B.wl || B.war === 'mozg')) s = B.wl ? Math.min(s === 'pelny' ? 1 : +s || 0, B.baza && SZKIELET[B.gr] ? .12 : .2) : Math.min(S.domyslne.mozg, s === 'pelny' || s === 'duch' ? 1 : s); else if (B.war === 'mozg' && s === 'pelny' && y.czaszkowy) s = S.domyslne.mozg;
       } else if (B.str === 'P' && this.W.jednaStrona.includes(B.war) && wl == null) s = 'brak';
       if (bokL && B.str === 'P' && B.war !== 'skora' && (B.war !== 'mozg' || B.wl) && !swoj && !sam) s = 'brak'; if (puste) s = B.war === 'skora' ? 1.5 : 'brak';
-      const sz = s === 'duch' ? S.domyslne[B.war] ?? .3 : B.war === 'skora' && s === 'pelny' ? 1 : +s || 0, pel = B.war !== 'skora' && (s === 'pelny' || sz >= .995); B.kpC = pel ? 1 : 0; B.kdC = pel || s === 'brak' ? 0 : sz * (B.war === 'skora' && y ? .5 / Math.max(.5, w.skora || 1) : 1); B.wC = y && sam && B.wid && zdj ? 1 : 0; B.pC = pr;
+      const sz = s === 'duch' ? S.domyslne[B.war] ?? .3 : B.war === 'skora' && s === 'pelny' ? 1 : +s || 0, pel = B.war !== 'skora' && (s === 'pelny' || sz >= .995); B.kpC = pel ? 1 : 0; B.kdC = pel || s === 'brak' ? 0 : sz * (B.war === 'skora' && y ? .5 / Math.max(.5, w.skora || 1) : 1); B.wC = y && sam && (B.wid ? zdj : B.mat === 'pole' || (mv && B.war === 'miesien')) ? 1 : 0; B.pC = pr;
       if (zmLod && B.lod[1]) B.zmLod = true; if (odRazu) { B.kp = B.kpC; B.kd = B.kdC; B.w = B.wC; B.p = pr; B.zmLod = true; }
     }
     if (y && q && q.podstawa && !q.ciecie) this.lekkieSzklo(odRazu); this.mapaCel(odRazu);
@@ -111,10 +113,14 @@ export const Odkrywanie = {
   },
   /** czy bryła ma nazwę, którą na tym powiększeniu już widać: własną albo całości, do której należy (głowa jądra ogoniastego jest na wejściu częścią jądra ogoniastego) */
   widNazwa(B) { const N = this.nazwyBryly(B); return N.some(S => !S.grupa && this.sk.has(S.klucz)) && N.some(S => (S.grupa ? this.skG && this.skG.has(S.klucz) : this.sk.has(S.klucz)) && this.widBryl(S.poziom)); },
+  /** bryła z polem tylko=[widoki] (mapa skóry, mięśnie według nerwów, obręcze przejść) istnieje wyłącznie w tych widokach swojej okolicy: gdzie indziej jej nie ma, nie wczytuje się i nie liczy przy wyborze nerwu */
+  wSwoim(id, w) { const t = (this.cechy[id] || {}).tw; return !t || (!!this.sk && this.okol === t[0] && t[1].includes(w ? w.id : this.wid || (this.widokTeraz() || {}).id)); },
+  /** pole widoku wybInne={nerw: {inne: krycie pozostałych mięśni, tlo: {…}}}: co po wybraniu tego nerwu odsłonić, żeby było widać jego głębokie mięśnie */
+  wybTlo(q) { return (q && q.wybInne && this.wyb && q.wybInne[this.wyb.klucz]) || null; },
   /** krycie nerwu albo drogi podane wprost w tle okolicy, widoku lub węzła głębokości: 'pelny', 'brak' albo nic */
   tloNerwu(S) { for (const [t, wz] of this.pietra || []) { if (t[S.id] != null) return t[S.id]; for (let i = wz.length - 1; i >= 0; i--) if (wz[i][0].test(S.id)) return wz[i][1]; } return null; },
   /** czy własna bryła jest teraz potrzebna: ma pokazywaną strukturę, jest polem przekroju tej okolicy albo ktoś ją wskazał w tle */
-  potrzebna(id) { const c = this.cechy[id] || {}, w = this.wT; if (c.wid) return c.wid[0] === this.okol; const N = this.nazwyBryly({ id }), wl = w[id] ?? N.map(S => w[S.id]).find(x => x != null) ?? w[c.gr]; return wl === 'brak' ? false : wl != null || N.some(S => S.klucz && this.sk.has(S.klucz)); },
+  potrzebna(id) { const c = this.cechy[id] || {}, w = this.wT; if (c.wid) return c.wid[0] === this.okol; if (c.tw) return this.wSwoim(id); const N = this.nazwyBryly({ id }), wl = w[id] ?? N.map(S => w[S.id]).find(x => x != null) ?? w[c.gr]; return wl === 'brak' ? false : wl != null || N.some(S => S.klucz && this.sk.has(S.klucz)); },
   gotoweWejscie() { return this.D.spis.wejscie.every(n => this.gotowe.has(n)); },
 
   // ——— wejście: impuls rozchodzi się od mózgowia i rdzenia, nerwy wyrastają ku obwodowi ———
