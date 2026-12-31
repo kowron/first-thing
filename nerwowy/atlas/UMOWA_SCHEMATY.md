@@ -23,7 +23,7 @@ atlas/
 ```
 
 - Wszystko wczytuje się znacznikiem `<script>` / `<link>`, nie przez `fetch` – atlas ma działać także otwarty z dysku. Żadnych odwołań na zewnątrz.
-- Rysunki łącz w paczki (np. jedna na grupę ze spisu). Cała strona ma limit 512 plików, dla schematów liczymy **najwyżej 70** (paczki kodu do 17, paczki malowanych obrazów do 51 – każda ok. 300 KB, żeby dociągała się szybko).
+- Rysunki łącz w paczki (np. jedna na grupę ze spisu). Cała strona ma limit 512 plików, dla schematów liczymy **najwyżej 90** (paczki kodu i paczki malowanych obrazów – każda do ok. 300 KB, obrazy jednego schematu razem, żeby dociągały się szybko).
 - Dopóki `schematy/wyjscie/` nie istnieje, `zbuduj.py strona` tworzy pusty `spis.js` i w atlasie nie ma ani jednego przycisku „Schemat”.
 - `schematy/wyjscie/` przebudowuje tylko osoba scalająca partię. Autor jednego schematu wypycha same źródła, a buduje i ogląda swój schemat we własnym katalogu.
 
