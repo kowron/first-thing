@@ -56,7 +56,7 @@ export const WYGLAD = {
       tkanka: { otoczenie: .56, swiatlo: .62, wilgoc: 1, zdjecie: '#FFFFFF' },                                                          // materiał „tkanka” i zdjęcia przekrojów: światło rozproszone, światło główne, wilgotny połysk, jasność zdjęcia
       skora: { barwa: '#7E5FBF', moc: .62, blysk: .85, blyskMoc: .22 }, szkloMozgu: { blysk: .7, blyskMoc: .3 },                                                               // cienka błona szkła: brzeg i odbicia, środek prawie pusty
       cienNerwu: { barwa: '#7A5A86', moc: .62 },                                                                                         // miękki cień, dzięki któremu nerw leży na kości, a nie jest na niej namalowany
-      wyroznionaBryla: { barwa: '#EE7F9B', moc: .35 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .55 },
+      wyroznionaBryla: { barwa: '#EE7F9B', moc: .35 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .3, tlo: '#CFC2E4', jasnosc: .9, odbarwienie: .62 },
       pole: { barwa: '#2C6BC9', wypelnienie: .22, obrysPx: 2.6 },                                                                        // skóra, którą czuje wybrany nerw
       mapa: { fuga: '#FFFFFF', fugaPx: 3.4, barwy: ['#2F6FCB', '#7FB2EE', '#4C8ADD', '#A9CCF5', '#2459AE', '#6AA3E8'] },                 // głębokość „skóra”: pola wszystkich nerwów w odcieniach fajansu z białą fugą
       napisy: { barwa: '#2A1A47', podpis: '#57467A', linia: '#7C69A6', liniaW: '#9A640F', tasma: '#F6F2FB', tasmaMoc: .72, kropka: '#B07A18', okolica: '#6A4BA3', pole: '#2459AE', srodek: '#FFFFFF', wybranaSrodek: '#F1BE4C', wybrana: '#7A4E0C', poswiata: '#F4EFFA' },
@@ -74,7 +74,7 @@ export const WYGLAD = {
       tkanka: { otoczenie: .34, swiatlo: .60, wilgoc: .9, zdjecie: '#E2D8DC' },
       skora: { barwa: '#9C7BFF', moc: .55, blysk: .5, blyskMoc: .12 }, szkloMozgu: { blysk: .12, blyskMoc: .1 },
       cienNerwu: { barwa: '#0A0418', moc: .75 },
-      wyroznionaBryla: { barwa: '#E8607F', moc: .45 }, przygaszonaBryla: { barwa: '#3A2F58', moc: .55 },
+      wyroznionaBryla: { barwa: '#E8607F', moc: .45 }, przygaszonaBryla: { barwa: '#4A3D6C', moc: .35, tlo: '#3A2A62', jasnosc: .42, odbarwienie: .55 },
       pole: { barwa: '#5FA0F5', wypelnienie: .26, obrysPx: 2.6 },
       mapa: { fuga: '#1A0F36', fugaPx: 3.4, barwy: ['#3D7BD8', '#8CBBF2', '#5B97E6', '#B4D3F8', '#3064BE', '#78ADEE'] },
       napisy: { barwa: '#F1EAFF', podpis: '#C6B6EC', linia: '#B9A6E6', liniaW: '#FFC861', tasma: '#150B2E', tasmaMoc: .72, kropka: '#FFC24A', okolica: '#C3ABFF', pole: '#7FB2F5', srodek: '#20123F', wybranaSrodek: '#FFC861', wybrana: '#FFE7B0', poswiata: '#150B2E' },

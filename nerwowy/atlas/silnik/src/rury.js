@@ -32,7 +32,7 @@ uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uNajazd,uDuchN,uCienN;uniform flo
 float wyrozn(){float m=vS.z;if(m<=0.)return 0.;float s=vA.y,q=min(3.,.12*(vH.y-vH.x)+.01);return m*smoothstep(vH.x-q,vH.x,s)*(1.-smoothstep(vH.y,vH.y+q,s));}
 float impuls(){if(uImpM<=0.||vB.w<0.)return 0.;float d=vB.w+vA.y-uImp;return uImpM*exp(-d*d/(uImpD*uImpD));}`;
 
-const FS = `${WSPOLNE}${KULA_GLSL}uniform float uKuleM,uNoc;
+const FS = `${WSPOLNE}${KULA_GLSL}uniform float uKuleM,uNoc,uPrzygasN;uniform vec4 uPrzygasT;
 #ifdef PRZEZ
 uniform float uPrzezA,uPrzezW,uPrzezJ;
 #endif
@@ -48,7 +48,7 @@ void main(){tnij(vW);
   vec3 L=normalize(uSwiatlo),H=normalize(L+V);float d=clamp((dot(N,L)+.45)/1.45,0.,1.);c=vB.rgb*(mix(uZiemia,uNiebo,N.y*.5+.5)*.55+d*d*(3.-2.*d)*uJasn+clamp(dot(N,normalize(uSwiatlo2)),0.,1.)*.18);
   c=mix(c,c*uCienN*1.25,(1.-d)*.55);c+=pow(max(dot(N,H),0.),mix(90.,14.,uChrop))*uPolysk*smoothstep(1.2,5.,R)*mix(vec3(1.),vB.rgb,.25);c=mix(c,vB.rgb*.98,smoothstep(3.,1.,R)*.7);p=vec3(.75+.2*d);
  }
- p=mix(p,uDuchN,uDuchM);c=mix(c,p,prz);c=mix(c,uNajazd,vS.w*.45);c=mix(c,uImpB,clamp(impuls()*w,0.,1.));
+ p=mix(p,uDuchN,uDuchM);if(uPrzygasN>0.){float l=dot(c,vec3(.3,.55,.15));p=mix(p,mix(mix(vec3(l)*1.15,c,.42)*uPrzygasT.w,uPrzygasT.rgb,.18),uPrzygasN);}c=mix(c,p,prz);c=mix(c,uNajazd,vS.w*.45);c=mix(c,uImpB,clamp(impuls()*w,0.,1.));
 #ifdef PRZEZ
  wy=vec4(sr(mix(c,uDuchN,.55*(1.-uPrzezJ))),mix(uPrzezA,uPrzezW,w)*(1.-prz*.7));
 #else

@@ -20,7 +20,7 @@ void main(){int nr=int(aS.w*255.+.5)+256*int(aN.w*127.+.5)+int(uNr0+.5);vA=stan(
  if(vA.x<=.002)gl_Position=vec4(2.,2.,2.,1.);}`;
 const WSP = `${SRGB_GLSL}${TNIJ_GLSL}${KULA_GLSL}${CIEN_GLSL}${TKANKA_GLSL}uniform mat4 uV;
 in vec3 vP;in vec3 vN;in vec3 vC;in vec4 vL;in vec3 vW;flat in vec4 vA;flat in vec4 vB;flat in vec4 vD;flat in vec4 vE;flat in float vNT;out vec4 wy;
-uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float uJasnB,uWyroznM,uPrzygasM,uKuleM;
+uniform vec3 uSwiatlo,uSwiatlo2,uNiebo,uZiemia,uWyroznB,uPrzygasB;uniform float uJasnB,uWyroznM,uPrzygasM,uKuleM,uPrzygasO;uniform vec4 uPrzygasT;
 uniform sampler2D uObr;uniform float uObrM;                                                     // malowana powierzchnia: obraz okolicy (barwa, a w kanale alfa rzeźba) kładziony na bryłę według położenia zapisanego w wierzchołkach
 vec3 rzezba(vec3 N,float h,float m){vec3 x=dFdx(vP),y=dFdy(vP),r=cross(y,N),t=cross(N,x);float d=dot(x,r);return normalize(abs(d)*N-sign(d)*(dFdx(h)*r+dFdy(h)*t)*m);}
 uniform sampler2D uMaska;uniform float uOkno;uniform vec2 uZakres,uEkran;
@@ -40,7 +40,9 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
-vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==10.)return c*(1.-.05*vA.z);if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));if(mod(vE.w+.01,2.)>=1.){c=mix(c,mix(c,vec3(l)*vec3(1.05,1.,.97),.62)*.80,vA.z);return mix(c,c*1.20+vec3(.035,.012,.008),vA.y);}c=mix(c,mix(c,vec3(l),.45)*.86,vA.z);return mix(c,c*vec3(1.14,.94,.56)+vec3(.06,.03,0.),vA.y);}c=mix(c,uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
+// przygaszenie po wyborze: barwa schodzi ku szarości zabarwionej tłem, a kształt i cieniowanie zostają (rgb – barwa tła, w – jasność)
+vec3 przygas(vec3 c,float k){float l=dot(c,vec3(.3,.55,.15));vec3 t=uPrzygasT.rgb/max(.02,dot(uPrzygasT.rgb,vec3(.3,.55,.15)));return mix(c,mix(mix(c,l*mix(vec3(1.),t,.55),uPrzygasO)*uPrzygasT.w,uPrzygasT.rgb,.16),k);}
+vec3 stany(vec3 c,float nv){if(floor((vE.w+.01)*.125)==10.)return c*(1.-.05*vA.z);if(floor((vE.w+.01)*.125)>=6.){float l=dot(c,vec3(.3,.55,.15));if(mod(vE.w+.01,2.)>=1.){c=przygas(c,vA.z);return mix(c,c*1.20+vec3(.035,.012,.008),vA.y);}c=przygas(c,vA.z);float w=min(1.,vA.y*2.);float mx=max(c.r,max(c.g,c.b)),bs=1.-smoothstep(.12,.45,(mx-min(c.r,min(c.g,c.b)))/max(mx,.001));c=mix(c,max(mix(vec3(l),c,1.22),0.)*1.13*mix(vec3(1.),vec3(1.10,.88,.46),bs)+.012*(1.-bs),w);return mix(c,c*vec3(1.14,.94,.56)+vec3(.06,.03,0.),vA.y*smoothstep(.5,.75,vA.y));}c=mix(przygas(c,vA.z),uPrzygasB*(.55+.6*nv),vA.z*uPrzygasM);return mix(c,c*.35+uWyroznB*(.62+.5*nv),vA.y*uWyroznM);}`;
 const FPEL = `${WSP}
 void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA

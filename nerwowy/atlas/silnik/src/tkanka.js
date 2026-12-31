@@ -28,10 +28,10 @@ in vec3 aP;in vec4 aN;in vec4 aS;uniform mat4 uPV,uV;uniform sampler2D uStan;uni
 void main(){int nr=int(aS.w*255.+.5)+256*int(aN.w*127.+.5)+int(uNr0+.5);vA=stan(uStan,nr,int(uKol),0);vB=stan(uStan,nr,int(uKol),1).rgb;vec3 p=aP+cross(uZU,uZV)*.05*vA.y;
  vec3 r=p-uZP;vQ=vec2(dot(r,uZU),dot(r,uZV));vP=(uV*vec4(p,1.)).xyz;
  vec4 c=uPV*vec4(p,1.),b=uPV*vec4(p-normalize(vP)*mat3(uV)*.9,1.);c.z=b.z/b.w*c.w;gl_Position=vA.x<=.002?vec4(2.,2.,2.,1.):c;}`;
-const FS = `${SRGB_GLSL}${TKANKA_GLSL}in vec3 vP;in vec2 vQ;flat in vec4 vA;flat in vec3 vB;out vec4 wy;uniform sampler2D uZdj;uniform vec2 uZR;uniform vec3 uZN,uTkB;uniform mat4 uV;uniform vec3 uZU,uZV;uniform float uWyb;
+const FS = `${SRGB_GLSL}${TKANKA_GLSL}in vec3 vP;in vec2 vQ;flat in vec4 vA;flat in vec3 vB;out vec4 wy;uniform sampler2D uZdj;uniform vec2 uZR;uniform vec3 uZN,uTkB;uniform mat4 uV;uniform vec3 uZU,uZV;uniform float uWyb,uPrzygasO;uniform vec4 uPrzygasT;
 void main(){vec3 b=texture(uZdj,vQ/uZR).rgb;
  vec4 s=texture(uSzum,vQ*.034)*2.-1.,t=texture(uSzum,vQ*.16)*2.-1.,d=texture(uSzum,vQ*.62)*2.-1.;b*=1.+.022*s.b+.022*t.a+.035*d.a;
- float l=dot(b,vec3(.30,.55,.15));if(uWyb>.001){b=mix(b,mix(b,vec3(l),.22)*.90,vA.z*uWyb);vec3 q=max(mix(vec3(dot(vB,vec3(.3,.55,.15))),vB,1.35),0.);b=mix(b,q*(.26+1.1*l),vA.y*.66);}
+ float l=dot(b,vec3(.30,.55,.15));if(uWyb>.001){vec3 pt=uPrzygasT.rgb/max(.02,dot(uPrzygasT.rgb,vec3(.3,.55,.15)));b=mix(b,mix(mix(b,l*mix(vec3(1.),pt,.55),uPrzygasO)*mix(1.,uPrzygasT.w,.9),uPrzygasT.rgb,.12),vA.z*uWyb);vec3 q=max(mix(vec3(dot(vB,vec3(.3,.55,.15))),vB,1.35),0.);b=mix(b,q*(.26+1.1*l),vA.y*.66);}
  vec3 N=normalize(mat3(uV)*uZN),V=normalize(-vP),g=mat3(uV)*(uZU*(t.x*.8+d.x*.45+s.x*.35)+uZV*(t.y*.8+d.y*.45+s.y*.35));if(dot(N,V)<0.)N=-N;vec3 Np=normalize(N+g*.13);
  vec3 L=normalize(vec3(-.42,.36,.83)),R=reflect(-V,Np);float r=clamp(dot(R,L),0.,1.),m=smoothstep(.05,.35,l);vec3 k=b*uTkB*(1.+.10*dot(g,vec3(-.42,.70,.0)));k+=(pow(r,7.)*.030+pow(r,36.)*.085)*uTk.z*m*(1.-.55*l)*vec3(1.,.985,.96);
  wy=vec4(sr(k),vA.x);}`;
