@@ -190,6 +190,10 @@
   - Dawna istota biała (paczka `mozg`) ma w silniku znak „~”, bo jej identyfikator powtarzał się z istotą białą wspólnej podstawy.
   - **Pułapka**: nazwa bryły z „brak” w tle całej okolicy blokuje pobranie jej paczki także w widoku, który pokazuje ją przez grupę (pień na przekrojach) – takie wyjątki podawać w węźle nici albo w widoku.
 - 31.12 – **DROGA SŁUCHOWA** po kontroli anatomii (punkt 7): neuron II (ciemniejszy) kończy się w jądrach oliwki górnej, ciała czworobocznego i wstęgi bocznej po obu stronach, tam zaczyna się neuron III (jaśniejszy); część jego włókien omija wzgórek dolny.
+- 31.12 – **TUŁÓW, KOŃCZYNY I MAPY SKÓRY PO PRZEGLĄDZIE** (`078a916` … `3fef137`): „31 par i ogon koński” od tyłu z otwartym kanałem i zbliżeniami odcinków; jama brzuszna z aortą, odnogami przepony i nerkami; sześć grup mięśni w kończynach; mapy skóry ucięte czysto; wybór na mapie całego ciała zostaje na mapie.
+  - Nowe pola (zgodne wstecz): `wyborTu=1` w `widok` okolicy – nerw, który przez nią tylko przechodzi, dostaje kadr z części leżącej w okolicy (`wKadrzeOkolicy` w `wybor.js`); `tyt=` w widoku – własny tytuł na ekranie; `wybierz` w węźle nici może być listą – kolejne dotknięcia legendy przechodzą po nerwach grupy; `grupy=` w `miesnie_nerwow()`.
+  - Legenda do sześciu barw (`an-zwarta`) stoi na telefonie i na tablecie w pionie w rzędach pod obrazem, a `marginesy()` rezerwuje na nią miejsce; dłuższa (Twarz, pola Heada) zostaje po staremu.
+  - `skora_dokola()` w `_obwod.py`: skóra dokoła pól ucięta 20 mm od nich, z krawędzią grubości skóry i spodem. Materiału „zanik” mapy skóry już nie używają. Dermatomy S4 i S5 łapią dotyk także tuż obok siebie (`malePole` w `wybor.js`).
 
 ## Pomiar płynności (wydanie robocze)
 
