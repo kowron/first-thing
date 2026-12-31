@@ -18,7 +18,7 @@ function gotowa(p, I) {
 /** podpisy rysunków stojących obok siebie: łamane, gdy szersze od swojego rysunku; ostatni wiersz tuż nad nim */
 function podpisyRysunkow(R, p, x, y, skala) {
   const Z = [];
-  for (const c of p.czesci || []) if (c.napis) { const g = c.g || granice(c.p), sz = c.sam ? R.pole[2] - 24 : (g.x1 - g.x0) * (c.s || 1) * skala + (p.obok ? 26 * skala - 10 : 60), t = c.napis.length * 7 > sz ? naWiersze(c.napis, Math.max(9, Math.floor(sz / 7))) : [c.napis]; R.napis(x + (c.sr || 0) * skala, y + (c.gora - 9) * skala - (t.length - 1) * 15, 'nap-cz', t, { kot: 'middle', wys: 15 }); const px = x + (c.sr || 0) * skala, py = y + (c.gora - 9) * skala, sr = Math.max(...t.map(q => q.length)) * 3.4; Z.push([px - sr, py - (t.length - 1) * 15 - 11, px + sr, py + 3]); }
+  for (const c of p.czesci || []) if (c.napis) { const g = c.g || granice(c.p), sz = c.sam ? R.pole[2] - 24 : (g.x1 - g.x0) * (c.s || 1) * skala + (p.obok ? 26 * skala - 10 : 60), t = c.napis.includes('|') || c.napis.length * 7 > sz ? naWiersze(c.napis, Math.max(9, Math.floor(sz / 7))) : [c.napis]; R.napis(x + (c.sr || 0) * skala, y + (c.gora - 9) * skala - (t.length - 1) * 15, 'nap-cz', t, { kot: 'middle', wys: 15 }); const px = x + (c.sr || 0) * skala, py = y + (c.gora - 9) * skala, sr = Math.max(...t.map(q => q.length)) * 3.4; Z.push([px - sr, py - (t.length - 1) * 15 - 11, px + sr, py + 3]); }
   return Z;
 }
 const OPCJE = q => ({ strona: q.strona ?? 1, drogi: q.drogi || [], ton: q.ton, bez: q.bez || [] });
