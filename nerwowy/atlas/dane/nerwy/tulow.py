@@ -66,7 +66,7 @@ for k, b in H.items():
     b['v'] = b['v']+[DX, 0, 0]
     if k in PASY: dodaj(O, None, f'heada-{k.lower()}', b, 'pole', TN[k], [W], 'heada', SKORA, grupa='heada-skora', strona='L', nm=k, ile=30); O.B[f'heada-{k.lower()}']['nazwa'] = 'pola Heada'
 skora_dokola(O, W, 'heada-skora', H['tlo'], [H[k] for k in PASY], strona='L')
-BN = dict(serce='#A34B45', przelyk='#C78E80', zoladek='#CB8F80', watroba='#7D3B32', pecherzyk='#6F8450', cienkie='#D69F90', grube='#B98672', pecherz='#D0A797', nerka='#8B463E', jadro='#D8C0B2')
+BN = dict(serce='#A8403C', przelyk='#6F8C96', zoladek='#C4748A', watroba='#6A3324', pecherzyk='#6F8450', cienkie='#EBB49C', grube='#97996A', pecherz='#D6AC52', nerka='#76486C', jadro='#D8C0B2')     # osiem wyraźnie różnych, tkankowych barw: kropki legendy mają się dać odróżnić
 for k, b in T.items(): dodaj(O, None, f'heada-n-{k}', b, 'tkanka', BN[k], [W], 'heada', grupa='heada-narzady', strona='S'); O.B[f'heada-n-{k}'].update(nazwa='pola Heada', blad=.4)
 zakres = lambda a, b: PASY[PASY.index(a):PASY.index(b)+1]
 for nr, (pl, a, b, N) in enumerate((('serce', 'Th3', 'Th4', ['serce']), ('przełyk', 'Th4', 'Th5', ['przelyk']), ('żołądek', 'Th6', 'Th9', ['zoladek']), ('wątroba i pęcherzyk żółciowy', 'Th8', 'Th11', ['watroba', 'pecherzyk']), ('jelito cienkie', 'Th10', 'Th12', ['cienkie']), ('jelito grube', 'Th11', 'L1', ['grube']), ('pęcherz moczowy', 'Th11', 'L1', ['pecherz']), ('nerka i jądro', 'Th10', 'L1', ['nerka', 'jadro'])), 1):
