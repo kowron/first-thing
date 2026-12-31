@@ -98,6 +98,7 @@
 .an-czeka { position: absolute; z-index: 3; left: 50%; top: 50%; width: 104px; height: 44px; margin: -22px 0 0 -52px; border-radius: 22px; display: grid; place-items: center; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, visibility 0s .2s; }
 .an-czeka.an-widac { opacity: 1; visibility: visible; transition: opacity .25s .2s, visibility 0s .2s; }
 .an-czeka svg { width: 72px; height: 18px; overflow: visible; } .an .an-czeka path { fill: none; stroke: #E9A93A; stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: an-nic 1.6s var(--ruch-osi) infinite; }
+.an .an-czeka path.an-tor { stroke-dasharray: none; stroke-dashoffset: 0; animation: none; opacity: .3; }
 .an-z-karta:not(.an-tel) > .an-czeka { left: calc(50% - 168px); }
 .an-noc .an-czeka { background: rgba(24,13,50,.66) !important; box-shadow: inset 0 0 0 1px rgba(200,180,255,.30), 0 12px 18px -10px rgba(5,2,18,.8); }
 /* oko: ten sam znak na czas pobierania ekranu; przy dociąganiu oczodołu scena jest przygaszona, a pod nią miodowa kreska */

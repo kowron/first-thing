@@ -74,8 +74,10 @@ export class Powloka {
   }
   /** nić widać od wejścia do narysowania klatki z bryłami; jeśli od dłuższej chwili nic się nie pobiera (np. brak sieci), gaśnie */
   znakCzekania() {
-    clearTimeout(this.tCz); const A = this.A, z = this.czekanie.classList, t = performance.now();
-    if (this.brakBryl()) { if (A.wToku.size || this.ruchCz == null) this.ruchCz = t; z.toggle('an-widac', t - this.ruchCz < 4000); this.tCz = setTimeout(() => this.znakCzekania(), 150); return; }
+    clearTimeout(this.tCz); const A = this.A, z = this.czekanie.classList, t = performance.now(), brak = this.brakBryl();
+    // wchodzimy gdzie indziej, a bryły dopiero płyną: nazwy z miejsca, z którego wychodzimy, znikają od razu (inaczej bledną pod znakiem, już pod nowym tytułem)
+    const m = [A.tryb, A.okol, A.sk && (A.widokTeraz() || {}).id].join(); if (brak && this.mCz != null && this.mCz !== m && A.napisy) { A.napisy.wyczysc(); A.brud = true; A.zadanie(); } this.mCz = m;
+    if (brak) { if (A.wToku.size || this.ruchCz == null) this.ruchCz = t; z.toggle('an-widac', t - this.ruchCz < 4000); this.tCz = setTimeout(() => this.znakCzekania(), 150); return; }
     this.ruchCz = null; if (z.contains('an-widac')) requestAnimationFrame(() => requestAnimationFrame(() => { if (this.brakBryl()) this.znakCzekania(); else z.remove('an-widac'); }));
   }
   /** kamee zmysłów; tu – zmysł, na którego ekranie jesteśmy */

@@ -22,8 +22,9 @@ export const ZNAK = {
 };
 /** znak przy wyniku szukania */
 export const ZNACZEK = { nerw: Z('<path d="M3 18C9 18 10 8 23 8" fill="none" stroke="#9A640F" stroke-width="5" stroke-linecap="round"/><path d="M3 18C9 18 10 8 23 8" fill="none" stroke="#F1BE4C" stroke-width="3" stroke-linecap="round"/>'), komorki: Z('<circle cx="13" cy="13" r="8" fill="#A98BDD" stroke="#5B3C92" stroke-width="1.400"/><circle cx="10.400" cy="10" r="2.400" fill="#fff" opacity=".75"/>'), miejsce: Z('<ellipse cx="13" cy="13" rx="5.500" ry="8.500" fill="#EFE8F8" stroke="#8E78BC" stroke-width="3.200"/>') };
-/** znak czekania: ta sama nić, co przy otwieraniu atlasu, w małym szkle (pokazuje go klasa an-widac) */
-export const czekanie = () => h('div', { class: 'an-czeka an-szklo', role: 'status', 'aria-label': 'Wczytuję', html: '<svg viewBox="0 0 240 60" aria-hidden="true"><path pathLength="1" d="M4 44C60 44 70 16 120 16S180 44 236 44"/></svg>' });
+/** znak czekania: ta sama nić, co przy otwieraniu atlasu, w małym szkle (pokazuje go klasa an-widac). Pod rysującą się nicią leży jej blady tor,
+ *  więc szkło ma treść od pierwszej klatki – także wtedy, gdy kreska jest właśnie na początku albo na końcu obiegu, albo stoi, bo przeglądarka rozpakowuje bryły */
+export const czekanie = () => h('div', { class: 'an-czeka an-szklo', role: 'status', 'aria-label': 'Wczytuję', html: '<svg viewBox="0 0 240 60" aria-hidden="true"><path class="an-tor" d="M4 44C60 44 70 16 120 16S180 44 236 44"/><path pathLength="1" d="M4 44C60 44 70 16 120 16S180 44 236 44"/></svg>' });
 export const guzik = (ikona, napis, na, a = {}) => { const { class: kl, ...r } = a; return h('button', { type: 'button', class: 'an-guzik an-szklo' + (napis ? '' : ' an-sam') + (kl ? ' ' + kl : ''), onclick: na, 'aria-label': napis || null, ...r }, ik(ikona), napis && h('span', {}, napis)); };
 export const Wielka = t => (t ? t[0].toUpperCase() + t.slice(1) : t), bezOgonkow = t => t.toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 /** polska liczba mnoga: ile(5, 'gałąź', 'gałęzie', 'gałęzi') → „5 gałęzi” */
