@@ -40,4 +40,8 @@ komora_boczna
 uklad_limbiczny
 wyspa
 wlokna_polkul
+tetnice_mozgowia
 ucho
+zatoki_i_wypustki
+zyly_mozgowia
+komory_i_zbiorniki

@@ -9,6 +9,9 @@ O = Okolica('polkula_przysrodkowa', 'Półkula od strony przyśrodkowej', widok=
     tlo={**CIECIE, **bez(*DROBNE)})
 Xs, Ys, Zs = (lambda q: (q[:, 0]-X0, q[:, 1], q[:, 2]))(np.asarray(G['pol-cialo-modzelowate']['v'], float)); c = G['pol-cialo-modzelowate']; w = lambda f: W.przytnij(c['v'], c['t'], f, c['n'], .02)
 def bryla(pl, q, mat='wlokna', strona='L+P', **kw): O.bryla(pl, q[0], q[1], n=q[2], mat=mat, strona=strona, czesc=True, zr=kw.pop('zr', 'wlasne'), **kw)
+# tło w szczelinie za szyszynką: głębiej leży tu przyśrodkowa ściana płata skroniowego, więc zamiast powietrza widać ciemniejącą korę
+u_, w_ = np.meshgrid(np.linspace(0, 1, 9), np.linspace(0, 2*np.pi, 40, endpoint=False), indexing='ij'); y_, z_ = u_*15*np.cos(w_), u_*13*np.sin(w_); vv = np.c_[(X0+15-3.2*u_**2*3).ravel(), (-60+y_).ravel(), (1552+z_).ravel()]; i_ = np.arange(8*40).reshape(8, 40); r_ = np.roll(i_, -1, 1); tt = np.concatenate([np.stack([i_, r_, i_+40], -1).reshape(-1, 3), np.stack([r_, r_+40, i_+40], -1).reshape(-1, 3)]); nn = M.normalne(vv, tt); (tt, nn) = (tt, nn) if nn[:, 0].mean() < 0 else (tt[:, ::-1], -nn)
+O.dolacz('zakręt hipokampa', 'tlo-za-szyszynka', vv, tt, n=nn, a=np.full(len(vv), .42), mat='tkanka', strona='L+P', czesc=True); O.B['tlo-za-szyszynka'].update(n=KORA, barwa=KORA, dom=2, cichy=1); O.widok['tlo']['tlo-za-szyszynka'] = 'pelny'
 # ——— ciało modzelowate w czterech częściach ———
 dz = np.minimum(-112.6-Ys, 1561.4-Zs); ko = np.minimum(-116.5-Ys, np.maximum(Zs-1561.6, -122.5-Ys)); dz = np.minimum(dz, Ys+122.4); pl_ = Ys+60.5
 for pl, f, b in (('dziób ciała modzelowatego', dz, '#D9A27C'), ('kolano ciała modzelowatego', ko, '#E3C08C'), ('płat ciała modzelowatego', pl_, '#D9B48C'), ('pień ciała modzelowatego', np.minimum(-pl_, -np.maximum(dz, ko)), '#EAD9B0')): bryla(pl, w(f), barwa=b, zr='allen')
