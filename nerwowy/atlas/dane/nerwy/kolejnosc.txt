@@ -54,3 +54,4 @@ mozdzek
 mozdzek_wnetrze
 komora_czwarta
 drogi_dlugie
+drogi_zmyslow
