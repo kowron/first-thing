@@ -40,3 +40,4 @@ komora_boczna
 uklad_limbiczny
 wyspa
 wlokna_polkul
+ucho

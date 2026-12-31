@@ -49,6 +49,8 @@ export const Odkrywanie = {
     const wprostWl = B => { const N = this.nazwyBryly(B), tu = B.baza || !(q && q.podstawa) || this.widNazwa(B); for (const [t, wz] of this.pietra) { if (t[B.id] != null) return t[B.id]; for (const S of N) if (t[S.id] != null) return t[S.id]; if (B.gr && t[B.gr] != null) return t[B.gr]; for (let i = wz.length - 1; i >= 0; i--) if ((tu || wz[i][0].source !== '^.*$') && (wz[i][0].test(B.id) || N.some(S => wz[i][0].test(S.id)))) return wz[i][1]; } return null; };
     // bryła z cudzego pliku, której okolica nie wymienia w tlo: przechodząca tędy – cień (.16), znana tylko z przekroju – ukryta
     const domyslnie = B => { B.tlem = false; if (!q || !q.podstawa || !(this.tbS.size + this.tnS.size)) return 'pelny'; const N = this.nazwyBryly(B).filter(S => !S.grupa && this.sk.has(S.klucz)); if (!N.length || N.some(S => !this.tbS.has(S.klucz) && !this.tnS.has(S.klucz))) return 'pelny'; if (N.every(S => this.tnS.has(S.klucz))) return 'brak'; B.tlem = true; return .16; };
+    // pole zostan=: części jednej powierzchni (małżowina, klocek skóry) – po wybraniu takiej części reszta nie robi się szklana, tylko przygasa
+    const zost = !!(bry && q && q.zostan && [...bry].every(k => k.includes('/') || q.zostan.includes(k.slice(0, k.indexOf('|')))));
     for (const B of this.bl.values()) {
       const wl = B.wl ? wprostWl(B) : wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); B.osobno = B.war !== 'skora' && (B.wl || wl != null); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
       if (!B.wl && this.zastap && this.zastap.has(B.id)) s = 'brak'; if (!B.wl && B.war === 'mozg' && q && q.podstawa) s = this.gotowe.has(this.pakPodstawy()) ? 'brak' : .3;      // w okolicy mózgowia dawne mózgowie ustępuje wspólnej podstawie
@@ -58,7 +60,7 @@ export const Odkrywanie = {
       else if (B.baza) s = !this.sk ? 'brak' : wl ?? (wid ? domyslnie(B) : 'brak');                                             // wspólna podstawa mózgowia: tam, gdzie okolica ją wskaże albo ma tę strukturę na liście
       else if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (!st || st.poziom > 1 || (q && q.podstawa)) s = wid ? wl ?? domyslnie(B) : 'brak'; }
       if (prawa != null && B.str === 'P' && B.wl && !B.wid && !SZKIELET[B.gr] && s !== 'brak' && !(bry && bry.has(B.k))) s = prawa === 'brak' ? 'brak' : Math.min(s === 'pelny' ? 1 : +s || 0, prawa);     // jądra po prawej tylko w zarysie: obraz nie układa się w maskę
-      if (y && B.wid) pr = sam ? 0 : 1; else if (y && q && q.ciecie && B.wl) pr = .55; else if (y) {
+      if (y && B.wid) pr = sam ? 0 : 1; else if (y && q && q.ciecie && B.wl) pr = .55; else if (zost && B.wl) pr = sam ? 0 : 1; else if (y) {
         if (sam) s = 'pelny'; else if (swoj) s = B.war === 'miesien' ? this.wybM ?? this.W.poWyborze.miesnie : 'pelny'; else if (B.war === 'miesien') s = wl != null ? wl : 'brak';
         else if ((bry || (q && q.podstawa)) && s !== 'brak' && (B.wl || B.war === 'mozg')) s = B.wl ? Math.min(s === 'pelny' ? 1 : +s || 0, B.baza && SZKIELET[B.gr] ? .12 : .2) : Math.min(S.domyslne.mozg, s === 'pelny' || s === 'duch' ? 1 : s); else if (B.war === 'mozg' && s === 'pelny' && y.czaszkowy) s = S.domyslne.mozg;
       } else if (B.str === 'P' && this.W.jednaStrona.includes(B.war) && wl == null) s = 'brak';

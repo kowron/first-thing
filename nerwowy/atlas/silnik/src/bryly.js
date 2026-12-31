@@ -29,7 +29,8 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  if(ro==5.){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=pow(1.+w*.075,2.2);}                                 // włókna biegną wzdłuż linii równej wartości zapisanej w bryle (np. promieniście)
  float a=smoothstep(.04,.86,vC.x);
  if(ro==7.&&vC.y<.995){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=1.+w*.055;}
- if(ro>=6.)return tkanka(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV));                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
+ if(ro==8.)b=mix(b,vE.rgb,vC.y);                                                                                                  // tkanka dwubarwna: druga barwa według pola w bryły
+ if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro==8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}

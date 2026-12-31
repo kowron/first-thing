@@ -63,14 +63,14 @@ def sprawdz_bryly(plik):
         if obj < 0 and not b.get('cz'): B.append(f'{k}: trójkąty są zwrócone do środka – odwróć kolejność wierzchołków (t[:, ::-1])')
         if b['mat'] not in MATERIALY: B.append(f"{k}: nieznany materiał „{b['mat']}”")
         if len(t) > 25000 and not b.get('blad'): U.append(f'{k}: {len(t)} trójkątów – podaj blad=.1–.4 (mm), żeby siatka się uprościła')
-        if b.get('wid'): continue
+        if b.get('wid') or b.get('zewn'): continue                                    # zewn=1: bryła z założenia leży na zewnątrz skóry postaci (małżowina, klocek skóry)
         zle = poza_skora(w[::max(1, N//400)], Sasiedztwo(('skora',), 2.)(w[::max(1, N//400)])[0])
         if zle.any(): B.append(f'{k}: {zle.mean():.0%} bryły leży poza skórą')
         if b['strona'] == 'L+P' and (w[:, 0]+.65 < -1.5).any(): U.append(f'{k}: część bryły leży po prawej stronie, a prawa i tak powstaje z odbicia')
     return B, U
 
 
-POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa', 'tkanka'}; POLA_SPOJRZENIA = {'tkanka', 'zdj', 'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok', 'barwy'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
+POLA_WIDOKU = {'cel', 'szer', 'wys', 'az', 'el', 'poziom', 'strona', 'tel', 'pion', 'tlo', 'glebokosc', 'rozsun', 'rozsunNazwy', 'rozsunStart', 'okno', 'zmysl', 'kr', 'la', 'bok', 'podstawa', 'prawa', 'widoki', 'nazwa', 'tkanka', 'takze', 'strumien', 'zostan'}; POLA_SPOJRZENIA = {'strumien', 'zostan', 'tkanka', 'zdj', 'id', 'n', 'az', 'el', 'cel', 'szer', 'wys', 'strona', 'tel', 'pion', 'tlo', 'gleb', 'podpisy', 'pod', 'poziom', 'prawa', 'rozsun', 'ciecie', 'plyta', 'bok', 'barwy'}; GRUPY = {'kora', 'mozdzek', 'pien', 'komory', 'istota-biala'}; WARSTWY = {'kosc', 'czaszka', 'twarz', 'klatka', 'kregoslup', 'lopatka', 'obojczyk', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'mozg', 'oko', 'skora'}
 def sprawdz_widok(D):
     """literówki w widoku i tle okolicy: silnik nieznaną nazwę po prostu pominie, więc trzeba je złapać tutaj"""
     w = D.get('widok'); W = []; bry = {i for (i, _) in spis(True)} | {q['id'] for q in D['struktury']} | {b for q in D['struktury'] for b in q.get('bryly') or []} | set(nazwy_brył()) | GRUPY

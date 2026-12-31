@@ -17,9 +17,10 @@ export const TKANKA_GLSL = `uniform sampler2D uSzum;uniform vec4 uTk;
 vec3 swiatloTk(vec3 b,vec3 N,vec3 Np,vec3 V,float a,vec3 c){vec3 L=normalize(vec3(-.42,.70,.60));float nl=dot(N,L),d=clamp((nl+.38)/1.38,0.,1.),nv=clamp(dot(N,V),0.,1.);
  vec3 k=b*(uTk.x*mix(vec3(.80,.72,.74),vec3(1.),N.y*.5+.5)+uTk.y*d*d*(3.-2.*d));k*=mix(c,vec3(1.),a);k+=b*b*vec3(.30,.07,.04)*uTk.y*smoothstep(-.45,.05,nl)*smoothstep(.55,.05,nl)*a;
  vec3 H=normalize(L+V);float s=clamp(dot(Np,H),0.,1.);k+=(pow(s,26.)*.055+pow(s,170.)*.30)*uTk.z*a*a;k+=vec3(.75,.78,.9)*pow(1.-nv,4.)*.07*uTk.z*a;return k;}
-vec3 tkanka(vec3 b,float a,vec3 N,vec3 V,vec3 P,vec3 c,mat3 M){vec3 Nw=abs(N*M);bool jx=Nw.x>Nw.y&&Nw.x>Nw.z,jy=!jx&&Nw.y>Nw.z;vec2 q=jx?P.yz:jy?P.xz:P.xy;                                       // szum rzutowany z najbliższej osi: dwa odczyty zamiast sześciu, a szwu w drobnym ziarnie nie widać
+vec3 tkankaP(vec3 b,float a,vec3 N,vec3 V,vec3 P,vec3 c,mat3 M,float q0){vec3 Nw=abs(N*M);bool jx=Nw.x>Nw.y&&Nw.x>Nw.z,jy=!jx&&Nw.y>Nw.z;vec2 q=jx?P.yz:jy?P.xz:P.xy;                                       // szum rzutowany z najbliższej osi: dwa odczyty zamiast sześciu, a szwu w drobnym ziarnie nie widać
  vec4 s=texture(uSzum,q*.034)*2.-1.,t=texture(uSzum,q*.145)*2.-1.;vec3 g=jx?vec3(0.,t.x,t.y):jy?vec3(t.x,0.,t.y):vec3(t.x,t.y,0.);vec3 Np=normalize(N+M*g*.42);
- b*=1.+.17*s.b+.085*t.b;b*=vec3(1.)+vec3(.05,-.035,-.03)*s.a;return swiatloTk(b,normalize(N+M*g*.10),Np,V,a,c);}
+ b*=1.+(.17*s.b+.085*t.b)*q0;b*=vec3(1.)+vec3(.05,-.035,-.03)*s.a*q0;return swiatloTk(b,normalize(N+M*g*.10),Np,V,a,c);}
+vec3 tkanka(vec3 b,float a,vec3 N,vec3 V,vec3 P,vec3 c,mat3 M){return tkankaP(b,a,N,V,P,c,M,1.);}
 `;
 
 const VS = `${STAN_GLSL}
