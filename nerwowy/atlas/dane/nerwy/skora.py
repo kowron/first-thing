@@ -9,6 +9,21 @@ WLOS = G('mieszek1', 'cebulka1', 'brodawka1', 'mieszki', 'korzenie', 'cebulki', 
 TET, ZYL, LIM = G('tet-powiez', 'tet-skorna', 'tet-podbr', 'petle'), G('zyl-podbr', 'zyl-skorna', 'klebki-nacz'), G('chl-podnask', 'chl-gleb', 'chl-podskorny'); PNACZ = G('p-petle')
 RECEP = G('wolne', 'lakotki', 'kolby', 'ruffini', 'bulawkowate', 'klebki-nerw', 'zak-wlosa', 'nici', 'blaszkowate'); NER = G('nerwy'); PREC = G('p-dotykowe', 'p-lakotki', 'p-wolne', 'p-nici', 'blaszkowate-b'); WZORY = G('wzor-petla', 'wzor-wir', 'wzor-luk')
 [A.pop('sk-'+k) for k in ('p-tet-podbr', 'p-zyl-podbr', 'p-nerwy')]                              # na opuszce palca niepotrzebne: widać je na klocku owłosionym
+# ——— poprawki wysokości: ciałka Ruffiniego i buławkowate w warstwie podbrodawkowej (s. 364–367), splot żylny podbrodawkowy płycej niż tętnicza sieć (s. 326) ———
+def kawalki(b):
+    """numery punktów kolejnych osobnych części bryły"""
+    from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
+    _, inv = np.unique(np.round(b['v'], 2), axis=0, return_inverse=True); inv = inv.ravel(); e = inv[np.asarray(b['t']).reshape(-1, 3)]; k = inv.max()+1
+    l = connected_components(coo_matrix((np.ones(2*len(e)), (np.r_[e[:, 0], e[:, 1]], np.r_[e[:, 1], e[:, 2]])), (k, k)), directed=False)[1][inv]; return [np.flatnonzero(l == i) for i in np.unique(l)]
+PRZESUN = [('ruffini', (-17.5, -16.3, -13), (0, 0, 8.8)), ('ruffini', (13.5, -16.2, -12.5), (0, 0, 8.3)), ('ruffini', (6, 6, -13), (.5, .5, 9)), ('bulawkowate', (-20.5, -16.6, -27.5), (-2.5, 0, 23.5)), ('bulawkowate', (3, 4, -28), (-1.5, 0, 23.7)), ('bulawkowate', (21.5, 3, -30), (0, 0, 25.8))]
+for k in ('ruffini', 'bulawkowate', 'nici'): A['sk-'+k] = {**A['sk-'+k], 'v': A['sk-'+k]['v'].copy()}
+CZ = {k: kawalki(A['sk-'+k]) for k in ('ruffini', 'bulawkowate', 'nici')}; ST = {k: A['sk-'+k]['v']-C0 for k in CZ}      # stare położenia: po nich rozpoznaje się, które części należą do którego ciałka
+for k, c, d in PRZESUN:
+    for q in (k, 'nici'):                                                                                               # razem z ciałkiem idą nitki, które do niego dochodzą
+        for i in CZ[q]:
+            w = ST[q][i]; srodek = (w.min(0)+w.max(0))/2
+            if (np.all(np.abs(srodek-c) < (1, 1, 1.5)) if q == k else np.all((w.min(0)-.6 <= c) & (c <= w.max(0)+.6))): A['sk-'+q]['v'][i] += d
+w_ = A['sk-zyl-podbr']['v']; A['sk-zyl-podbr'] = {**A['sk-zyl-podbr'], 'v': w_+np.c_[np.zeros((len(w_), 2)), 1.7*np.clip((w_[:, 2]-C0[2]+15)/8, 0, 1)]}      # sam splot w górę, gałązki w dół zostają przy głębokiej sieci
 for k, ile in (('zrog', 6000), ('siateczkowata', 6000), ('tluszcz', 12000)): A['sk-szk-'+k] = lekka(A['sk-'+k], ile)      # szklany zarys klocka dla węzłów „włos”, „naczynia”, „nerwy”: przy kryciu ~0,1 pełne warstwy byłyby tylko ciężarem dla tabletu
 OBRYS = lambda s, t: {**szklo(G('szk-zrog'), s*1.6), **szklo(G('szk-siateczkowata'), s*1.3), **szklo(G('szk-tluszcz'), t), **szklo(G('powiez'), .3)}
 # siatki z pola odległości mają równe, drobne trójkąty także tam, gdzie powierzchnia jest gładka: uproszczenie do podanej liczby nie zmienia obrazu, a paczka i rysowanie są lżejsze
