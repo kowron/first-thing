@@ -1,7 +1,7 @@
 """Móżdżek z zewnątrz (t. IV, s. 194–204, 223–224; ryc. 130–135, 147). Rzeźba: własna bryła ciała z nałożonymi szczelinami i zakrętami (_mozdzek_robocze/licz_mozdzek.py)."""
 from _mozdzek import *
 O = Okolica('mozdzek', 'Móżdżek', widok=dict(podstawa=True, tkanka=True, kr='Móżdżek', nazwa='z pniem', cel=(0, -52, 1512), szer=150, wys=99, az=148, el=30, poziom=4,
-    tel=dict(cel=(0, -52, 1512), szer=112, wys=140), pion=dict(cel=(0, -52, 1512), szer=124, wys=130), niski=dict(cel=(0, -52, 1515), szer=150, wys=115),
+    tel=dict(cel=(0, -52, 1512), szer=112, wys=140), pion=dict(cel=(0, -52, 1512), szer=124, wys=130), niski=dict(cel=(24, -66, 1515), szer=150, wys=104),
     glebokosc=[dict(id='mozg', n='pod półkulami', tlo={'kora': .16, 'pien': 'pelny'}), dict(id='pien', n='móżdżek i pień', start=True), dict(id='sam', n='sam móżdżek', tlo={'pien': 'brak'})]), tlo={})
 for k in RID:
     b = MB[k]; O.bryla(pl_(RID[k]), b['v'], b['t'], n=b['n'], a=b['a'], bryla_='mz-'+k, mat='tkanka', strona='L+P', czesc=True, poziom=3 if k not in ('jezyczek', 'przewiazka', 'smukly') else 4); O.B['mz-'+k].update(n=MZ, barwa=MZ)
