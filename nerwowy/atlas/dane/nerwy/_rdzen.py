@@ -44,6 +44,7 @@ def zapisz_r(O, dom=1):
     for i, (pl, L) in list(getattr(O, 'pola_ciecia', {}).items()):            # struktury, które należą do tej okolicy, dostają zwykły wpis
         w = rejestry().get(i) or {}
         if w.get('okolica') == O.scena and (not w.get('grupa') or i in POJ) and O._znajdz(i) is None: O._nazwa(pl, L, poziom=w.get('poziom', 3)); O.pola_ciecia.pop(i)
+    for i, kat in getattr(O, 'katy', {}).items(): O._znajdz(i)['widok'] = kat    # z której strony patrzeć na strukturę wybraną ze spisu
     for b, w in O.B.items():
         if not w.get('wid'): w['dom'] = 3                                       # widać je tylko tu i tam, gdzie inna okolica wymieni je po nazwie w tlo
     O.zapisz()
