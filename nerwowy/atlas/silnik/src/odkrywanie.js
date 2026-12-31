@@ -78,7 +78,7 @@ export const Odkrywanie = {
       const wid = B.wl && this.sk && this.widBryl ? this.widNazwa(B) || !!(q && q.tryb === 'zmysly' && wl != null && !this.nazwyBryly(B).length) : false;          // w okolicach zmysłów także bryła bez nazwy (tło preparatu), gdy okolica poda ją wprost w tlo
       if (B.wid) s = rys && B.wid[0] === this.okol && B.wid[1] === this.wid ? 'pelny' : 'brak';                              // pole na przekroju: tylko w swoim widoku, gdy płaszczyzna jest na miejscu
       else if (B.baza) s = !this.sk ? 'brak' : wl ?? (wid ? domyslnie(B) : 'brak');                                             // wspólna podstawa mózgowia: tam, gdzie okolica ją wskaże albo ma tę strukturę na liście
-      else if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (!st || st.poziom > 1 || (q && q.podstawa)) s = wid ? wl ?? domyslnie(B) : 'brak'; }
+      else if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (!st || st.poziom > 1 || (q && q.podstawa) || (this.cechy[B.id] || {}).dom) s = wid ? wl ?? domyslnie(B) : 'brak'; }
       if (prawa != null && B.str === 'P' && B.wl && !B.wid && !SZKIELET[B.gr] && s !== 'brak' && !(bry && bry.has(B.k))) s = prawa === 'brak' ? 'brak' : Math.min(s === 'pelny' ? 1 : +s || 0, prawa);     // jądra po prawej tylko w zarysie: obraz nie układa się w maskę
       if (y && B.wid) pr = sam ? 0 : 1; else if (y && q && q.ciecie && B.wl) pr = .55; else if (zost && B.wl) pr = sam ? 0 : 1; else if (y) {
         if (sam) s = 'pelny'; else if (swoj) s = B.war === 'miesien' ? this.wybM ?? this.W.poWyborze.miesnie : 'pelny'; else if (B.war === 'miesien') s = wl != null ? wl : 'brak';

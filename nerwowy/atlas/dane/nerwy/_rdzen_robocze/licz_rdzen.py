@@ -25,8 +25,22 @@ for p in POZIOMY[:29]:                                                       # k
     for co, ile in (('b', 3), ('g', 4)):
         for q in sciezki(p, co, ile): d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; PN_.append((q[d < np.interp(NR[p], [1, 19, 24, 29], [6.2, 6.5, 9, 6])], (.30, .34, .26)))
 W['pniaki'] = dict(zip('vtn', tubki(PN_, 4, .3)))
-# dolna część rdzenia przedłużonego: ta sama bryła, co w mózgowiu, na dole łagodnie zwężona do wymiarów rdzenia
-import mozgowie as M; from nerwy import wczytaj_bryly; q = wczytaj_bryly('mozgowie_podstawa', pelne=True)['rdzen-przedluzony']; v, t = np.asarray(q['v'], float), np.asarray(q['t'], int); zz = v[:, 2]; s = np.clip((zz-1476.5)/17, 0, 1); s = s*s*(3-2*s); sr = np.array([-.65, 0]); yc = np.interp(zz, [1464, 1478, 1484, 1494], [-58.9, -61.8, -63.4, -68.6]); cel_x, cel_y = 5.98/8.25, 4.95/7.55; kx, ky = cel_x+(1-cel_x)*s, cel_y+(1-cel_y)*s; yr = np.array([float(ys(min(z, 1482))) for z in zz]); v[:, 0] = -.65+(v[:, 0]+.65)*kx; v[:, 1] = (yr*(1-s)+yc*s)+(v[:, 1]-yc)*ky
-from _bryly_wspolne import przytnij; q = przytnij(v, t, zz-1476.2, None, 0.); v, t = np.asarray(q[0], float), np.asarray(q[1], int); dl = np.linalg.norm(v[t]-np.roll(v[t], 1, 1), axis=2).max(1); t = t[(dl < 3.4) | (v[t][:, :, 2].min(1) > 1500)]; n = normalne(v, t); v, t, n = M.uprosc(v, t, 4600, n)[:3]; W['opuszka'] = dict(v=v, t=t, n=n)
+# dolna część rdzenia przedłużonego: kształt z bryły mózgowia odczytany przekrój po przekroju (sama bryła ma tu szczeliny), na dole łagodnie zwężony do wymiarów rdzenia; pełna, u góry gładko ucięta
+from nerwy import wczytaj_bryly; q = wczytaj_bryly('mozgowie_podstawa', pelne=True)['rdzen-przedluzony']; v, t = np.asarray(q['v'], float), np.asarray(q['t'], int); TR = v[t]
+def profil(z, kat):
+    """promień obrysu w kierunkach kat na wysokości z i środek przekroju"""
+    s = TR[:, :, 2]-z
+    # odcinki przecięcia trójkątów: gęsto próbkowane, z każdego kierunku najdalszy punkt
+    m2 = ((s > 0).sum(1) > 0) & ((s > 0).sum(1) < 3); X = []
+    for T_, w in zip(TR[m2], s[m2]): p_ = [T_[i, :2]+(w[i]/(w[i]-w[j]))*(T_[j, :2]-T_[i, :2]) for i, j in ((0, 1), (1, 2), (2, 0)) if (w[i] > 0) != (w[j] > 0)]; X.append(p_[0]+np.linspace(0, 1, 7)[:, None]*(p_[1]-p_[0]))
+    X = np.concatenate(X); c = np.array([-.65, (X[:, 1].min()+X[:, 1].max())/2]); d = X-c; th = np.arctan2(d[:, 1], d[:, 0]); r = np.hypot(*d.T); n = len(kat); k = np.round((th-kat[0])/(2*np.pi)*n).astype(int) % n; R_ = np.zeros(n); np.maximum.at(R_, k, r); ok = R_ > 0; return np.interp(kat, kat[ok], R_[ok], period=2*np.pi), c
+from scipy.ndimage import gaussian_filter
+KAT = np.linspace(-np.pi, np.pi, 72, endpoint=False); Zo = np.r_[np.linspace(1500.5, 1477, 22), 1476.2]; RC = [profil(min(max(z, 1477), 1500), KAT) for z in Zo]; RR = np.array([r for r, _ in RC]); RR = (RR+RR[:, (36-np.arange(72)) % 72])/2; RR = gaussian_filter(RR, (1.1, 1.0), mode=('nearest', 'wrap')); CC = gaussian_filter(np.array([c for _, c in RC]), (1.1, 0), mode='nearest')
+sg = np.clip((Zo-1476.5)/17, 0, 1); sg = sg*sg*(3-2*sg); X = np.empty((len(Zo), 72, 3))
+for i, z in enumerate(Zo):
+    a, b_ = ab(min(z, 1481.)); el = 1/np.sqrt((np.cos(KAT)/a)**2+(np.sin(KAT)/b_)**2); r = RR[i]*sg[i]+el*(1-sg[i]); y0 = CC[i, 1]*sg[i]+float(ys(min(z, 1482)))*(1-sg[i]); X[i] = np.c_[-.65+r*np.cos(KAT), y0+r*np.sin(KAT), np.full(72, z)]
+v, t = plat_pol(np.concatenate([X, X[:, :1]], 1)); n = normalne(v, t); sr = np.stack([np.full(len(v), -.65), np.repeat(X[:, :, 1].mean(1), 73), v[:, 2]], 1); n = n if ((v-sr)*n).sum(1).mean() > 0 else -n; m_ = 73; n = n.reshape(len(Zo), m_, 3); n[:, 0] = n[:, -1] = (n[:, 0]+n[:, -1])/2; n /= np.linalg.norm(n, axis=2, keepdims=True); n = n.reshape(-1, 3); t = zwrot(v, t, n)
+def dno(i, zn): c = X[i].mean(0); vv = np.r_[[c], X[i]]; nn = np.tile([0., 0, zn], (73, 1)); tt = np.stack([np.zeros(72, int), 1+np.arange(72), 1+(np.arange(72)+1) % 72], 1); return vv, zwrot(vv, tt, nn), nn
+g_, d_ = dno(0, 1), dno(-1, -1); o1, o2 = len(v), len(v)+73; W['opuszka'] = dict(v=np.r_[v, g_[0], d_[0]], t=np.concatenate([t, g_[1]+o1, d_[1]+o2]), n=np.r_[n, g_[2], d_[2]])
 zapisz_tk('rdzen_calosc', W, krok=.005)
 for g_ in ('pniaki', 'rd-', 'kb-', 'kg-', 'zw-', 'pn-'): print(g_, sum(len(b['t']) for k, b in W.items() if k.startswith(g_)))

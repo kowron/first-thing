@@ -294,6 +294,6 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (0)
+## Ostrzeżenia skryptu (1)
 
-Brak.
+- sceny_oko.json: `opis.liczby.widoki` = 7, a na liście jest 8

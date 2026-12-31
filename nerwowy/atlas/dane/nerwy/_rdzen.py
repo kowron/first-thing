@@ -45,6 +45,6 @@ def zapisz_r(O, dom=1):
         w = rejestry().get(i) or {}
         if w.get('okolica') == O.scena and (not w.get('grupa') or i in POJ) and O._znajdz(i) is None: O._nazwa(pl, L, poziom=w.get('poziom', 3)); O.pola_ciecia.pop(i)
     for b, w in O.B.items():
-        if not w.get('wid'): w['dom'] = 2
+        if not w.get('wid'): w['dom'] = 3                                       # widać je tylko tu i tam, gdzie inna okolica wymieni je po nazwie w tlo
     O.zapisz()
 STAN = ['rdzen-kregowy-wlasna', 'nic-koncowa', 'korzen-brzuszny', 'korzen-grzbietowy', 'zwoj-rdzeniowy', 'pien-nerwu-rdzeniowego']                                                       # dawne, uproszczone obrazy z całej postaci

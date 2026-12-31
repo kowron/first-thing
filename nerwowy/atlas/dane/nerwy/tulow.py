@@ -30,4 +30,10 @@ for i in range(1, 12):
 # ——— n. podżebrowy (s. 90, 94): pod XII żebrem, za nerką, przed m. czworobocznym lędźwi ———
 A = os_naczynia('t-podzebrowa', 0, 'L')[0]; k = [przesun(na_osi(A, u), dol=2.6) for u in (.3, .42, .54, .66, .78, .9)]; x, z = KON[12]; bok = prosty(60, z+10, -2.5)
 O.nerw('nerw podżebrowy', [(21, -57, 1060), *k, w_scianie(sr(k[-1], bok)), przesun(bok, tyl=2), przesun(prosty(x, z, .5), tyl=7), prosty(x, z, .5)], od=(PN, 1., NR['Th12']), r=(1.45, .55), seg='Th12', poziom=2, wlokna='rcw', s_='90, 94', miesnie=BRZ, widok=[50, 4])
+# ——— trzydzieści jeden par i ogon koński (t. V, s. 10–14; t. IV, s. 65–66): rdzeń, korzenie i kręgi z okolicy rdzen_kregowy – prawa połowa kręgosłupa, przed nią cały rdzeń z nerwami, każdy odcinek w swoim odcieniu ———
+GRP = {'c': '#DDB184', 'th': '#CDBD8E', 'l': '#D39C8C', 's': '#A99AB8', 'co': '#8C8699'}; RDZ = [f'rd-{p.lower()}' for p in POZIOMY]+['rd-opuszka', 'nk-gora', 'nk-dol']; NRV = [f'{a}-{g}' for a in ('kb', 'kg', 'zw', 'pn') for g in GRP]
+O.widok.update(nazwa='nerwy międzyżebrowe', takze=['kregi', 'rdzen-kregowy', 'rdzen-przedluzony', 'stozek-rdzeniowy', 'nic-koncowa', 'nic-opony-twardej', 'nerw-guziczny', 'pien-nerwu-rdzeniowego'])
+O.dodaj_widok('s-ogon-konski', '31 par i ogon koński', az=112, el=4, cel=(8, -46, 1148), szer=560, wys=724, tkanka=True, gleb=False, zostan=[*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]],
+    tlo={'*': 'brak', **dict.fromkeys(('mozg', 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', 'rdzen-kregowy-wlasna'), 'brak'), **dict.fromkeys([*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]], 'pelny')},
+    barwy={f'{a}-{g}': kol for g, kol in GRP.items() for a in ('kb', 'kg', 'zw', 'pn')}, tel=dict(cel=(8, -46, 1148), szer=240, wys=724), pion=dict(cel=(8, -46, 1148), szer=400, wys=724))
 if __name__ == '__main__': O.zapisz()
