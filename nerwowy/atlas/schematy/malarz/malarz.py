@@ -159,6 +159,13 @@ def komorka(p, kol, jadro='#6A4A74'):
     """pojedyncza komórka: ciało i jedno jądro w najgrubszym miejscu każdego kształtu"""
     d = p.d; e, n = nd.label(d > 0); mx = np.concatenate([[1.], np.atleast_1d(nd.maximum(d, e, np.arange(1, n+1)))]) if n else np.ones(1); R = np.maximum(mx[e], .2); c = np.ones((*p.ks, 3), 'f4')*rgb(kol)*(1+.04*p.szum(1.2)+.02*p.szum(.5))[..., None]; t = d/R; c = mieszaj(c, rgb(kol)*.78, np.exp(-(d/.5)**2)*.7); j = 1/(1+np.exp((.50-t)*18)); jj = mieszaj(rgb(p.o.get('jadro', jadro))*.9, rgb(p.o.get('jadro', jadro))*1.25, np.clip((t-.6)*2, 0, 1)); return mieszaj(c, jj, .85*j), .5*np.minimum(d, 2), .25
 
+def cialo(p, kol):
+    """komórka bez jądra: ciemniejsza błona, jaśniejszy środek, drobne ziarno; jądra rysuje się osobno (m-jadro), więc stoją tam, gdzie trzeba"""
+    d = p.d; c = np.ones((*p.ks, 3), 'f4')*rgb(kol)*(1+.035*p.szum(1.3)+.025*p.szum(.45)+.02*p.szum(6))[..., None]; c = mieszaj(c, rgb(kol)*.80, np.exp(-(d/.42)**2)*.55); return c, .55*np.minimum(d, 2.2), .22
+def jadro_(p, kol):
+    """jądro komórkowe: grudki chromatyny, ciemniejsza otoczka, jaśniejszy środek"""
+    d = p.d; k = rgb(p.o.get('jadro', kol)); g = p.szum(.42); c = np.ones((*p.ks, 3), 'f4')*k*(1.10+.10*g+.05*p.szum(1.1))[..., None]; c = mieszaj(c, k*.72, np.exp(-(d/.30)**2)*.7); return c, .5*np.minimum(d, 1.4), .2
+
 T = {
     # układ nerwowy
     'biala': (nerwowa, dict(kol='#F8EADD', wl=.75)), 'wlokna': (nerwowa, dict(kol='#F8EDE0', wl=1.35, dl=24)), 'peczek': (nerwowa, dict(kol='#F6EADE', wl=.12, kropki=.8)), 'mieszana': (nerwowa, dict(kol='#DBC6B7', wl=.75, plamy=1.5)), 'siatkowata': (nerwowa, dict(kol='#D3BAAB', wl=.6, plamy=2.2, kropki=.35)),
@@ -176,10 +183,11 @@ T = {
     # oko
     'twardowka': (zbilgotna, dict(kol='#EEE8DC', kontr=.55, polysk=.9)), 'rogowka': (szklista, dict(kol='#B7C8CC', jasny='#DCE7E8', warstw=3)), 'soczewka': (szklista, dict(kol='#CFC19B', jasny='#EFE8CF', warstw=6, polysk=1.6)), 'szkliste': (szklista, dict(kol='#AEBFC0', jasny='#E2EAE7', polysk=.25)), 'ciecz': (szklista, dict(kol='#B2C8D0', jasny='#D6E4E8', polysk=.3)), 'naczyniowka': (naczyniowkowa, {}), 'siatkowka': (nerwowa, dict(kol='#DDB596', wl=.2, plamy=1.4)), 'teczowka': (zbilgotna, dict(kol='#7D5233', drugi='#A97A4C', kontr=1.6)), 'barwnik': (nerwowa, dict(kol='#38251F', wl=0, ziarno=3, plamy=2)),
     # preparat mikroskopowy
+    'm-cialo': (cialo, dict(kol='#E6BFC2')), 'm-jadro': (jadro_, dict(kol='#75568A')),
     'm-nablonek': (mikro, dict(kol='#E7B9BC')), 'm-plaski': (mikro, dict(kol='#EBC3BF', wiel=7, splaszcz=2.6, rozm=.2)), 'm-walcowaty': (mikro, dict(kol='#E6B7BC', wiel=9, splaszcz=.42, rozm=.34)), 'm-geste': (mikro, dict(kol='#C9A6BC', wiel=2.6, rozm=.4, blony=.1)), 'm-rzadkie': (mikro, dict(kol='#EBCDCB', wiel=8, gest=.55, rozm=.16, blony=0)), 'm-wlokniste': (zbilgotna, dict(kol='#EAC0C2', drugi='#F4DCDA', kontr=.7, falist=12)), 'm-splotowate': (nerwowa, dict(kol='#EBD0D0', wl=.2, ziarno=1.8)), 'm-komorka': (komorka, dict(kol='#C99BA8')), 'm-duze': (mikro, dict(kol='#E9C8C6', wiel=13, rozm=.26, gest=.8, blony=.35)), 'm-slupki': (mikro, dict(kol='#DDB8C4', wiel=6, splaszcz=.16, gest=0, blony=.9)),
 }
 # domyślna miękkość brzegu (jedn.), cienka granica [barwa, szerokość, krycie] i uniesienie ponad sąsiada
-BRZEG = {**{k: (1.5, ('#8E6355', .6, .24), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (1.5, ('#A98672', .8, .20), .12), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'mozdzek': (.3, None, 0), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
+BRZEG = {'m-cialo': (.25, ('#8F5F70', .42, .42), 0), 'm-jadro': (.22, ('#4B3358', .32, .35), 0), **{k: (1.5, ('#8E6355', .6, .24), 0) for k in ('szara', 'szara-jasna', 'szara-ruch', 'szara-czucie', 'szara-auto', 'czerwienne', 'sinawe')}, 'galaretowata': (1.1, None, 0), 'czarna': (1.6, None, 0), **{k: (1.4, None, .2) for k in ('biala', 'wlokna', 'mieszana', 'siatkowata')}, 'peczek': (1.5, ('#A98672', .8, .20), .12), 'kora': (.9, None, 0), 'splot': (.4, None, 1.6), 'mozdzek': (.3, None, 0), 'jama': (.35, ('#7A5245', .7, .55), -2.5), 'powietrze': (.3, ('#8A5A4B', .6, .45), -2.5), 'krew': (.25, None, -1), 'krew-zylna': (.25, None, -1)}
 
 class Obraz:
     def __init__(s, z):
@@ -188,11 +196,17 @@ class Obraz:
     def podloz(s, z):
         """gotowe zdjęcie (przekrój z wolumenu, bryła) jako spód"""
         a = np.asarray(Image.open(z['podloze']).convert('RGBA').resize((s.W, s.H)), 'f4')/255; s.kol[:] = a[..., :3]; s.a[:] = a[..., 3]
-    def maska(s, K, margin=0, otwarte=False):
+    def maska(s, K, margin=0, zbior=False):
         """obwody → pokrycie 0–1 (nadpróbkowane 3×) i wycinek"""
         P = [np.asarray(k, 'f4') for k in K if len(k) > 2]; A = np.concatenate(P); lo, hi = (A.min(0)-[s.x0, s.y0])*s.px-margin, (A.max(0)-[s.x0, s.y0])*s.px+margin; x0, y0 = np.maximum(np.floor(lo).astype(int), 0); x1, y1 = np.minimum(np.ceil(hi).astype(int)+1, [s.W, s.H])
         if x1 <= x0+1 or y1 <= y0+1: return None, None
         N = 3; m = np.zeros(((y1-y0)*N, (x1-x0)*N), bool)
+        if zbior:                                                               # wiele komórek naraz: każda ma swój numer, na styku zostaje cienka granica, późniejsza zasłania wcześniejszą
+            im = Image.new('I', (m.shape[1], m.shape[0])); dr = ImageDraw.Draw(im)
+            for i, q in enumerate(P): dr.polygon([tuple(v) for v in (((q-[s.x0, s.y0])*s.px-[x0, y0])*N).tolist()], fill=i+1)
+            e = np.asarray(im); g = np.zeros(e.shape, bool)
+            for kr in range(1, max(2, int(round(.16*s.px*N)))+1): g[:, kr:] |= e[:, kr:] != e[:, :-kr]; g[kr:] |= e[kr:] != e[:-kr]
+            return ((e > 0) & ~g).reshape(y1-y0, N, x1-x0, N).mean((1, 3)).astype('f4'), (slice(y0, y1), slice(x0, x1))
         for q in P:
             im = Image.new('1', (m.shape[1], m.shape[0])); ImageDraw.Draw(im).polygon([tuple(v) for v in (((q-[s.x0, s.y0])*s.px-[x0, y0])*N).tolist()], fill=1); m ^= np.asarray(im)
         return m.reshape(y1-y0, N, x1-x0, N).mean((1, 3)).astype('f4'), (slice(y0, y1), slice(x0, x1))
@@ -211,7 +225,7 @@ class Obraz:
                 if 'jasny' in dom: dom['jasny'] = hx(rgb(o['kol'])*.5+.5)
                 if 'ciemny' in dom and f is not peczki_: dom['ciemny'] = hx(rgb(o['kol'])*[.66, .58, .55])
             else: o['odcien'] = [o['kol'], .55]
-        m, sl = s.maska(w['k'], int(3*mk*s.px)+4)
+        m, sl = s.maska(w['k'], int(3*mk*s.px)+4, bool(o.get('zbior')))
         if m is None: return
         m = s.faluj(m, sl, o.get('fala', w.get('fala', .55))); ob = m
         if o.get('grubosc'): s.bok(m, sl, o['grubosc'], o.get('bok', '#CDB4A4'))
