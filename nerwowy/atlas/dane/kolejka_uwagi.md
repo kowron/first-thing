@@ -244,7 +244,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-siatkowka-warstwy` | `s-plamka-w-przekroju` | 11 | 39% | 69% | nie |
 | `s-przekroj-poziomy` | `s-torebka-somatotopia` | 11 | 27% | 69% | nie |
 | `s-przekroj-poziomy` | `s-unaczynienie-jader-i-torebki` | 13 | 31% | 68% | nie |
-| `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | tak |
+| `s-slimak-przekroj` | `s-slimak-rozwiniety` | 10 | 32% | 67% | nie |
 | `s-przekroj-skrzyzowanie-piramid` | `s-z-rdzenia-do-rdzenia-przedluzonego` | 15 | 48% | 65% | nie |
 | `s-przekroj-mostu-srodkowy` | `s-przekroj-mostu-gorny` | 13 | 39% | 65% | nie |
 | `s-wzgorze-blaszki` | `s-wzgorze-trzy-przekroje` | 11 | 37% | 65% | nie |
@@ -291,9 +291,7 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (4)
+## Ostrzeżenia skryptu (2)
 
-- okolica `komora_boczna` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/komora_boczna.json – jej widoki liczone jako niezrobione
-- okolica `uklad_limbiczny` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/uklad_limbiczny.json – jej widoki liczone jako niezrobione
-- okolica `wyspa` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/wyspa.json – jej widoki liczone jako niezrobione
-- okolica `wlokna_polkul` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/wlokna_polkul.json – jej widoki liczone jako niezrobione
+- okolica `tetnice_mozgowia` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/tetnice_mozgowia.json – jej widoki liczone jako niezrobione
+- okolica `ucho` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/ucho.json – jej widoki liczone jako niezrobione
