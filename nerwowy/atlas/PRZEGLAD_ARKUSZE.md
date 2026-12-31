@@ -13,33 +13,33 @@ Obejrzane: tablet poziomo w dzień (`td` = `tura2-tablet-dzien`: wszystko), tabl
 3. Cała postać · Zmysły, tablet poziomo: brak kropki i nazwy „trąbka słuchowa…”, więc okolicy nie da się stąd otworzyć; w pionie i na telefonie jest (zmysły, układ nazw w `silnik/src/`) – td powloka-01, tn powloka-01. → **poprawione** (`f0281e3`)
 4. Schematy z kilkoma planszami obok siebie na tablecie w pionie: rysunki maleńkie, a w `s-odplyw-plynu` podpisy plansz wchodzą na siebie (schematy) – pd schematy-08.
 5. Spacer w uchu, tablet pionowo i telefon: przełącznik „w środku / z zewnątrz” leży na nazwach modelu (spacer) – pd ucho-01, tel ucho-01. → **poprawione** (`0a70d03`, `4c9a87e`)
-6. Podstawa mózgu · hak: ciemne poszarpane płaty zasłaniają to, co widok pokazuje (mózgowie) – td okolice-04, pd okolice-04.
-7. Jądra podstawne · warstwy: model maleńki na pustym ekranie (mózgowie) – td okolice-05.
-8. Pień mózgu · karta „rdzeń przedłużony”: zaznaczenie to trzy oderwane kawałki daleko od siebie (mózgowie) – td okolice-12, tel okolice-11.
-9. Zbliżenia tak duże, że nie widać, co to za część (koło tętnicze, żyła podstawna, zbiorniki od dołu, przegroda, nerw okoruchowy) (mózgowie) – tn okolice-01…03, td okolice-12.
-10. Podwzgórze · przysadka i siodło: siodło jako błyszcząca fioletowa bryła na pół ekranu (mózgowie) – td okolice-08, pd okolice-08.
+6. Podstawa mózgu · hak: ciemne poszarpane płaty zasłaniają to, co widok pokazuje (mózgowie) – td okolice-04, pd okolice-04. → **poprawione** (`5933156`)
+7. Jądra podstawne · warstwy: model maleńki na pustym ekranie (mózgowie) – td okolice-05. → **poprawione** (`acb7aab`)
+8. Pień mózgu · karta „rdzeń przedłużony”: zaznaczenie to trzy oderwane kawałki daleko od siebie (mózgowie) – td okolice-12, tel okolice-11. → **poprawione** (`2284cac`)
+9. Zbliżenia tak duże, że nie widać, co to za część (koło tętnicze, żyła podstawna, zbiorniki od dołu, przegroda, nerw okoruchowy) (mózgowie) – tn okolice-01…03, td okolice-12. → **poprawione** (`acb7aab`)
+10. Podwzgórze · przysadka i siodło: siodło jako błyszcząca fioletowa bryła na pół ekranu (mózgowie) – td okolice-08, pd okolice-08. → **poprawione** (`92ea049`)
 
 ### Mózgowie i drogi (`dane/nerwy/`, `silnik/src/`)
 
 Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 
-1. Tętnice · koło tętnicze; żyły · żyła podstawna; komory i zbiorniki · zbiorniki od dołu · telefon i tablet, noc: kadr tak bliski, że nie wiadomo, gdzie się jest, nazwy na tkance, jasno – tn okolice-01, -02.
-2. Półkula od środka · kresomózgowie środkowe, przegroda, zakręty pod płatem · tablet noc i dzień: to samo – tn okolice-03.
-3. Komora boczna · róg dolny, dno komory · tablet: ucięte z boków – tn okolice-03, td okolice-05.
-4. Komora trzecia · nadwzgórze, ściana boczna, strop · tablet i telefon: za blisko, nie widać ścian komory jako całości – td okolice-08.
-5. Komora trzecia · karta · tablet i telefon: wybrana komora ma dwa kolory (szarogranatowy i niebieski) – td okolice-08, tel okolice-07.
-6. Jądra nerwów · nerw okoruchowy, nerw VIII · tablet, pion, telefon: za blisko, nazwy na tkance – td okolice-12, -13, tel okolice-11.
-7. Pień mózgu · karta · wszystkie: rdzeń przedłużony zaznaczony trzema oderwanymi kawałkami – td okolice-12, tel okolice-11.
-8. Jądra wzgórza · jądra · tablet: blade porwane strzępy w lewym górnym rogu – td okolice-07.
-9. Podwzgórze · całość, jądra, czynności · tablet: ogromne wzgórze ucięte w lewym górnym rogu – td okolice-07.
-10. Podwzgórze · przysadka i siodło · wszystkie: siodło jak fioletowy plastik, wypełnia ekran – td okolice-08, tel okolice-06, pd okolice-08.
-11. Włókna półkul · pęczki z bliska, torebka i wieniec · tablet: mózg ucięty od góry – td okolice-06, tn okolice-04.
-12. Drogi długie · karta · tablet i pion: cała droga maleńka w lewym górnym rogu (w pionie ucięta) – td okolice-06, pd okolice-06, tn okolice-02.
-13. Drogi długie · wzgórzowa, sznury tylne, czerwienna · telefon i tablet: kora ucięta u góry, dolne kropki przy samej krawędzi – tel okolice-02, td okolice-06.
-14. Drogi zmysłów · kolano skroniowe · pion: gałka oczna ucięta lewą krawędzią – pd okolice-07.
-15. Wyspa · otwarta bruzda, z tętnicą środkową · pion: mózg ucięty prawą krawędzią – pd okolice-04.
-16. Ośrodki kory · smak · telefon: płat kory smakowej wygląda jak ciemna dziura – tel okolice-04.
-17. Karty w pionie (np. zakręt obręczy, opuszka węchowa): po wybraniu model zostaje maleńki i wyblakły z boku – pd okolice-04.
+1. Tętnice · koło tętnicze; żyły · żyła podstawna; komory i zbiorniki · zbiorniki od dołu · telefon i tablet, noc: kadr tak bliski, że nie wiadomo, gdzie się jest, nazwy na tkance, jasno – tn okolice-01, -02. → **poprawione** (`acb7aab`): szerzej – widać całą podstawę mózgu; na tablecie w „kole tętniczym” część nazw nadal na tkance.
+2. Półkula od środka · kresomózgowie środkowe, przegroda, zakręty pod płatem · tablet noc i dzień: to samo – tn okolice-03. → **poprawione** (`acb7aab`)
+3. Komora boczna · róg dolny, dno komory · tablet: ucięte z boków – tn okolice-03, td okolice-05. → **poprawione** (`acb7aab`): róg dolny szerzej; dno komory mieściło się już wcześniej.
+4. Komora trzecia · nadwzgórze, ściana boczna, strop · tablet i telefon: za blisko, nie widać ścian komory jako całości – td okolice-08. → **poprawione** (`acb7aab`)
+5. Komora trzecia · karta · tablet i telefon: wybrana komora ma dwa kolory (szarogranatowy i niebieski) – td okolice-08, tel okolice-07. → **poprawione** (`2284cac`): świeci jeden obraz komory.
+6. Jądra nerwów · nerw okoruchowy, nerw VIII · tablet, pion, telefon: za blisko, nazwy na tkance – td okolice-12, -13, tel okolice-11. → **poprawione** (`acb7aab`): widać cały zarys pnia od konarów po rdzeń przedłużony; część nazw na tkance.
+7. Pień mózgu · karta · wszystkie: rdzeń przedłużony zaznaczony trzema oderwanymi kawałkami – td okolice-12, tel okolice-11. → **poprawione** (`2284cac`): świeci cały rdzeń przedłużony, jedna bryła.
+8. Jądra wzgórza · jądra · tablet: blade porwane strzępy w lewym górnym rogu – td okolice-07. → **poprawione** (`acb7aab`): strzępy to rozjaśniona kora z sąsiedniej okolicy; widok otwiera się lekko rozłożony.
+9. Podwzgórze · całość, jądra, czynności · tablet: ogromne wzgórze ucięte w lewym górnym rogu – td okolice-07. → **poprawione** (`92ea049`): całe wzgórze w kadrze.
+10. Podwzgórze · przysadka i siodło · wszystkie: siodło jak fioletowy plastik, wypełnia ekran – td okolice-08, tel okolice-06, pd okolice-08. → **poprawione** (`92ea049`): prawdziwa kość z otoczeniem, naczynia w barwach tkanek.
+11. Włókna półkul · pęczki z bliska, torebka i wieniec · tablet: mózg ucięty od góry – td okolice-06, tn okolice-04. → **poprawione** (`acb7aab`)
+12. Drogi długie · karta · tablet i pion: cała droga maleńka w lewym górnym rogu (w pionie ucięta) – td okolice-06, pd okolice-06, tn okolice-02. → **poprawione** (`2284cac`): po wybraniu długiej drogi zostaje kadr widoku.
+13. Drogi długie · wzgórzowa, sznury tylne, czerwienna · telefon i tablet: kora ucięta u góry, dolne kropki przy samej krawędzi – tel okolice-02, td okolice-06. → **poprawione** (`acb7aab`, `2284cac`): na telefonie kropki trzymają się wyżej nad krawędzią.
+14. Drogi zmysłów · kolano skroniowe · pion: gałka oczna ucięta lewą krawędzią – pd okolice-07. → **poprawione** (`acb7aab`)
+15. Wyspa · otwarta bruzda, z tętnicą środkową · pion: mózg ucięty prawą krawędzią – pd okolice-04. → **poprawione** (`acb7aab`, `1655444`): usunięte też fioletowe widmo dawnego mózgowia w widoku z tętnicą.
+16. Ośrodki kory · smak · telefon: płat kory smakowej wygląda jak ciemna dziura – tel okolice-04. → **poprawione** (`acb7aab`)
+17. Karty w pionie (np. zakręt obręczy, opuszka węchowa): po wybraniu model zostaje maleńki i wyblakły z boku – pd okolice-04. → **poprawione** (`2284cac`): na tablecie w pionie model stoi pod kartą na całą szerokość.
 
 ### Zmysły, oko, spacer
 
@@ -84,11 +84,11 @@ Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 ## Mózgowie (`dane/nerwy/`, `silnik/src/`)
 
 1. `o-polkule-z-zewnatrz` · płat czołowy, ciemieniowy, skroniowy, potyliczny: reszta półkuli (odsłonięta istota biała) to jaskrawe, poszarpane bryły – w nocy najjaśniejsza rzecz na ekranie, odciągają od oglądanego płata (noc2 okolice-10). **poprawione, potwierdzone na arkuszu** (tel okolice-03)
-2. `o-polkule-z-zewnatrz` · płat ciemieniowy, komputer: nazwa „szczelina podłużna” wskazuje puste miejsce nad modelem (komp; widziane na `6c288fd`). **nadal jest** (komputer, zrzut z tury 2)
-3. `o-podstawa-mozgowia` · hak: poszarpane białe powierzchnie w lewym górnym rogu (noc2 okolice-11). **nadal jest** – dziś to ciemnobrązowe płaty i porwane strzępy (td okolice-04)
-4. `o-jadra-podstawne` · warstwy i przekrój poziomy: model mały w kadrze, większość ekranu pusta (noc2 okolice-11, -12). **nadal jest w „warstwach”** (td okolice-05); przekrój poziomy wypełnia kadr lepiej
+2. `o-polkule-z-zewnatrz` · płat ciemieniowy, komputer: nazwa „szczelina podłużna” wskazuje puste miejsce nad modelem (komp; widziane na `6c288fd`). **nadal jest** (komputer, zrzut z tury 2) → **poprawione** (`acb7aab`): komputer, zrzut: nazwy już nie ma.
+3. `o-podstawa-mozgowia` · hak: poszarpane białe powierzchnie w lewym górnym rogu (noc2 okolice-11). **nadal jest** – dziś to ciemnobrązowe płaty i porwane strzępy (td okolice-04) → **poprawione** (`5933156`)
+4. `o-jadra-podstawne` · warstwy i przekrój poziomy: model mały w kadrze, większość ekranu pusta (noc2 okolice-11, -12). **nadal jest w „warstwach”** (td okolice-05); przekrój poziomy wypełnia kadr lepiej → **poprawione** (`acb7aab`, `3024d64`): „warstwy” otwierają się rozłożone także przy wejściu od razu w widok.
 5. `o-komora-boczna` · otwarta od góry, dno komory: mózg ucięty górną i dolną krawędzią (noc2 okolice-12). **poprawione, potwierdzone na arkuszu** (td okolice-05)
-6. `o-wzgorze` · przekrój przedni i tylny: nazwy stoją słupkiem na środku przekroju, na tkance, zamiast w kolumnach obok (noc2 okolice-13). **nadal jest** (td okolice-07)
+6. `o-wzgorze` · przekrój przedni i tylny: nazwy stoją słupkiem na środku przekroju, na tkance, zamiast w kolumnach obok (noc2 okolice-13). **nadal jest** (td okolice-07) → **potwierdzone jako poprawione** (arkusze 31.12 po południu): na tablecie w poziomie i w pionie nazwy stoją w kolumnach po bokach; na telefonie przekrój jest w zbliżeniu, więc prawa kolumna nachodzi na tkankę.
 7. `o-wyspa` · z tętnicą środkową: tętnica to kilka rozłącznych ciemnobordowych prętów (noc2 okolice-11). **poprawione, potwierdzone na arkuszu** (td okolice-04)
 8. `o-miedzymozgowie` · całość, od dołu, od góry: nerw i pasmo wzrokowe jako fioletowe wrzecionowate bryły z ostrymi końcami, obok żółtych nerwów; dzień i noc (noc2 okolice-13). **poprawione, potwierdzone na arkuszu** (td okolice-07)
 9. `o-osrodki-korowe` · wzrok: kadr ucina półkulę; na komputerze długie odsyłacze przez płat potyliczny (noc2 okolice-11, komp). **poprawione, potwierdzone na arkuszu** (td okolice-04)

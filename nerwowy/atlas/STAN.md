@@ -174,6 +174,13 @@
   - Punkt napisu ośrodka jest przypięty do rdzenia pola (`kt` obwódek = `kt` rdzenia); inaczej napis potrafi wskazać sąsiednie pole.
   - Opuszka i pasmo węchowe, skrzyżowanie i pasmo wzrokowe mają w rejestrze okolicę `o-podstawa-czaszki`, więc szukanie z postaci otwiera ją, a nie `o-podstawa-mozgowia`.
   - Nadal nie ma: numerów pól na mapie (nie ma ich w rejestrze jako podpisów), rozsuwania półkul po dotknięciu szczeliny podłużnej, kolejności części ciała na zakrętach przed- i zaśrodkowym.
+- 31.12 – **POPRAWKI OKOLIC MÓZGOWIA I DRÓG** po drugiej turze arkuszy (punkty i numery zmian: `PRZEGLAD_ARKUSZE.md`). Zrzuty: `wizja/mozg-siodlo-po.jpg`, `mozg-hak-po.jpg`, `mozg-kadry-po.jpg`, `mozg-karta-pion-po.jpg`.
+  - **Siodło**: `bryly/siodlo.npz` (`_miedzymozgowie_robocze/licz_siodlo.py`, kilkanaście sekund) – kość klinowa z naszej postaci wygładzona i zagęszczona, a dookoła podstawa z `czaszka_cieta.npz`; materiał `tkanka`, więc kość jest matowa.
+  - **Hak**: w tym widoku zakręty skroniowe górny i środkowy są bez tylnej połowy (y > −92), którą i tak zasłania hak. Bryła z `dolacz` w okolicy mózgowia jest widoczna tylko wtedy, gdy jej struktura należy do okolicy – inaczej trzeba ją dopisać w `takze=`.
+  - **Silnik, zaznaczanie** (`brylyTu` w `wybor.js`, `tloWlasnej` w `odkrywanie.js`): w okolicach z `podstawa` bez pola `moje` świeci ten obraz struktury, którego widok nie chowa; gdy chowa wszystkie – pierwszy z własnej paczki okolicy, a gdy jej nie ma – bryła wspólnej podstawy. Zmysłów, rdzenia i dróg to nie zmienia.
+  - **Silnik, kadr po wyborze** (`kadruj`): długa droga, która wymagałaby dużego oddalenia, zostaje w kadrze widoku (nie dotyczy `moje=2`).
+  - **Silnik, zastępcze mózgowie** (`tloCele`): dawne mózgowie świeci tylko wtedy, gdy widok potrzebuje wspólnej podstawy i jeszcze jej nie ma. Wcześniej w widoku, który jej nie używa, zostawało na stałe.
+  - **Napisy** (`okno`): na telefonie w okolicach mózgowia kropka stoi co najmniej 34 px nad dołem. **Powłoka** (`marginesy`): na tablecie w pionie niska karta zabiera miejsce u góry, a nie z prawej; wysoka (ponad 46% ekranu) jak dawniej.
 
 ## Pomiar płynności (wydanie robocze)
 
