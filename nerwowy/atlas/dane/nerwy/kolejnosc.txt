@@ -43,6 +43,7 @@ wlokna_polkul
 tetnice_mozgowia
 blednik
 skora
+skora
 ucho
 trabka_sluchowa
 jezyk

@@ -24,7 +24,7 @@ O = Okolica('ucho', 'Ucho', widok=dict(**GLOWA, bok='L', takze=TAKZE, prawa='bra
 N = {'obrabek': ('obrąbek', 3), 'odnoga-obrabka': ('odnoga obrąbka', 4), 'grobelka': ('grobelka', 3), 'dol-trojkatny': ('dół trójkątny', 3), 'czolenko': ('czółenko', 3), 'muszla': ('muszla małżowiny', 3), 'skrawek': ('skrawek', 3), 'przeciwskrawek': ('przeciwskrawek', 3), 'platek': ('płatek małżowiny', 3)}
 for k, (pl, p) in N.items(): tk(O, pl, 'malzowina-'+k, M['malzowina-'+k], SKORA, RUM, poziom=p, grupa='malzowina')
 O.z_podstawy('małżowina uszna', *MAL, poziom=2); tk(O, 'małżowina uszna', 'malzowina-tyl', M['malzowina-tyl'], SKORA, RUM, nowa=False, grupa='malzowina')
-tk(O, 'skóra', 'skora-skroniowa', M['skora-skroniowa'], SKORA, RUM, poziom=3); tk(O, 'tkanka podskórna', 'podskorna-skroniowa', M['podskorna-skroniowa'], '#EAD3A0', '#C99A5C', nowa=False)
+tk(O, 'skóra', 'skora-skroniowa', M['skora-skroniowa'], SKORA, RUM, nowa=False); tk(O, 'tkanka podskórna', 'podskorna-skroniowa', M['podskorna-skroniowa'], '#EAD3A0', '#C99A5C', nowa=False)
 tk(O, 'chrząstka małżowiny usznej', 'malzowina-chrzastka', M['malzowina-chrzastka'], CHRZ, CHRZ2, nowa=False); tk(O, 'chrząstka przewodu słuchowego', 'przewod-chrzastka', M['przewod-chrzastka'], CHRZ, CHRZ2, poziom=3)
 # ——— przewód słuchowy zewnętrzny ———
 tk(O, 'przewód słuchowy zewnętrzny chrzęstny', 'przewod-chrzestny', W['przewod-chrzestny'], '#D8A48E', '#B97A68', zr=OE, poziom=3); tk(O, 'przewód słuchowy zewnętrzny chrzęstny', 'przewod-wejscie', M['przewod-chrzestny-skora'], '#D29C87', '#A8705F', nowa=False)
