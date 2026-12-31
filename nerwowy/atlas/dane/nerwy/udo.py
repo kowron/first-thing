@@ -1,7 +1,7 @@
 """Udo (t. V, s. 103–125)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('udo', 'Udo', widok=dict(cel=(92, -85, 655), szer=240, wys=500, az=12, el=2, strona=1, bok='L'), tlo=dict(kosci_reki='brak'))
+O = Okolica('udo', 'Udo', widok=dict(cel=(92, -85, 655), szer=240, wys=500, az=12, el=2, strona=1, bok='L', wyborTu=1), tlo=dict(kosci_reki='brak'))
 K, PN = 'gałąź brzuszna nerwu rdzeniowego', 'pień nerwu rdzeniowego'
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 PSO, BIO, GR = 'ledzwiowy-wiekszy', 'biodrowy', 'gruszkowaty'
@@ -68,6 +68,7 @@ MW = miesnie_nerwow(O, 's-miesnie-konczyny-dolnej', {
     'nerw-podeszwowy-przysrodkowy': (BM['oliwka'], ['odwodziciel-palucha', 'zginacz-krotki-palcow'], {'zginacz-krotki-palucha-przysrodkowa': 'm. zginacz krótki palucha – głowa przyśrodkowa', 'glistowate-stopy-1-2': 'mm. glistowate I i II'}),
     'nerw-podeszwowy-boczny': (BM['lupek'], ['odwodziciel-palca-malego-stopy', 'zginacz-krotki-palca-malego-stopy', 'czworoboczny-podeszwy', 'miedzykostne-podeszwowe', 'miedzykostne-grzbietowe-stopy', 'przywodziciel-palucha'], {'zginacz-krotki-palucha-boczna': 'm. zginacz krótki palucha – głowa boczna', 'glistowate-stopy-3-4': 'mm. glistowate III i IV'}),
     'nerw-strzalkowy-powierzchowny': (BM['krem'], ['strzalkowy-dlugi', 'strzalkowy-krotki']), 'nerw-strzalkowy-gleboki': (BM['bordo'], ['piszczelowy-przedni', 'prostownik-dlugi-palcow', 'strzalkowy-trzeci', 'prostownik-dlugi-palucha', 'prostownik-krotki-palcow', 'prostownik-krotki-palucha'])}, 'mies-kd',
-    krotko={'galezie-krotkie-splotu-krzyzowego': 'gg. krótkie splotu krzyżowego', 'skladnik-piszczelowy-nerwu-kulszowego': 'n. kulszowy – składnik piszczelowy', 'skladnik-strzalkowy-nerwu-kulszowego': 'n. kulszowy – składnik strzałkowy'})
-O.dodaj_widok('s-miesnie-konczyny-dolnej', 'mięśnie', az=16, el=2, cel=(70, -80, 440), szer=330, wys=1130, strona=0, napisow=9, wybInne={'galezie-krotkie-splotu-krzyzowego': dict(inne=.28), 'nerw-podeszwowy-boczny': dict(inne=.3), 'skladnik-strzalkowy-nerwu-kulszowego': dict(inne=.45)}, **{**MW, 'tlo': {**MW['tlo'], 'kregoslup': 'pelny', 'lopatka': 'brak', 'obojczyk': 'brak', 'kosci_reki': 'brak'}}, tel=dict(cel=(80, -80, 420), szer=300, wys=1180))
+    krotko={'galezie-krotkie-splotu-krzyzowego': 'gg. krótkie splotu krzyżowego', 'skladnik-piszczelowy-nerwu-kulszowego': 'n. kulszowy – składnik piszczelowy', 'skladnik-strzalkowy-nerwu-kulszowego': 'n. kulszowy – składnik strzałkowy'},
+    grupy=[('n. udowy', G6[0], ['nerw-udowy']), ('n. zasłonowy', G6[1], ['nerw-zaslonowy']), ('nn. pośladkowe i gg. krótkie', G6[2], ['nerw-posladkowy-gorny', 'nerw-posladkowy-dolny', 'galezie-krotkie-splotu-krzyzowego']), ('n. piszczelowy', G6[3], ['nerw-piszczelowy', 'skladnik-piszczelowy-nerwu-kulszowego']), ('nn. podeszwowe', G6[4], ['nerw-podeszwowy-przysrodkowy', 'nerw-podeszwowy-boczny']), ('n. strzałkowy', G6[5], ['nerw-strzalkowy-gleboki', 'nerw-strzalkowy-powierzchowny', 'skladnik-strzalkowy-nerwu-kulszowego'])])
+O.dodaj_widok('s-miesnie-konczyny-dolnej', 'mięśnie', tyt='Kończyna dolna', az=16, el=2, cel=(70, -80, 440), szer=330, wys=1130, strona=0, napisow=9, wybInne={'galezie-krotkie-splotu-krzyzowego': dict(inne=.28), 'nerw-podeszwowy-boczny': dict(inne=.3), 'skladnik-strzalkowy-nerwu-kulszowego': dict(inne=.45)}, **{**MW, 'tlo': {**MW['tlo'], 'kregoslup': 'pelny', 'lopatka': 'brak', 'obojczyk': 'brak', 'kosci_reki': 'brak'}}, pion=dict(cel=(70, -80, 430), szer=330, wys=1200), tel=dict(cel=(80, -80, 420), szer=300, wys=1180))
 if __name__ == '__main__': O.zapisz()

@@ -1,7 +1,7 @@
 """Podudzie (t. V, s. 126–138)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('podudzie', 'Podudzie', widok=dict(cel=(84, -66, 200), szer=220, wys=510, az=150, el=2, bok='L'))
+O = Okolica('podudzie', 'Podudzie', widok=dict(cel=(84, -66, 200), szer=220, wys=510, az=150, el=2, bok='L', wyborTu=1))
 LE, KR = dict(splot='splot-ledzwiowy'), dict(splot='splot-krzyzowy')
 skora = lambda p, g=3.: na('skora', p, -g)
 US = lambda z: ('nerw udowo-goleniowy', O.u('nerw udowo-goleniowy', z=z))
@@ -38,5 +38,5 @@ from _obwod import *
 O.widok['nazwa'] = 'nerwy'
 mapa_skory(O, 'obw_noga', 's-skora-konczyny-dolnej', {'nerwy-skorne-gorne-posladkow': B1, 'nerwy-skorne-srodkowe-posladkow': S1, 'nerwy-skorne-dolne-posladkow': B2, 'galaz-skorna-boczna-nerwu-biodrowo-podbrzusznego': S4, 'nerw-skorny-boczny-uda': B2, 'nerw-skorny-tylny-uda': S2, 'galaz-udowa-nerwu-plciowo-udowego': B4, 'nerw-biodrowo-pachwinowy': S2, 'galezie-skorne-przednie-nerwu-udowego': S1, 'galaz-skorna-nerwu-zaslonowego': B3,
     'nerw-udowo-goleniowy': B1, 'nerw-skorny-boczny-lydki': S2, 'nerw-skorny-przysrodkowy-lydki': S5, 'nerw-strzalkowy-powierzchowny': S4, 'nerw-strzalkowy-gleboki': B3, 'nerw-lydkowy': B2, 'galezie-pietowe-przysrodkowe': S1, 'nerw-podeszwowy-przysrodkowy': B4, 'nerw-podeszwowy-boczny': S2}, 'skora-kd', os_=0.)
-O.dodaj_widok('s-skora-konczyny-dolnej', 'mapa skóry', az=14, el=2, cel=(86, -80, 425), szer=330, wys=1120, strona=0, gleb=False, tlo={**CICHO, 'skora-kd': 'pelny'}, zostan=['skora-kd'], przez=.92, napisow=12, tel=dict(cel=(92, -80, 400), szer=300, wys=1200))
+O.dodaj_widok('s-skora-konczyny-dolnej', 'mapa skóry', tyt='Kończyna dolna', az=14, el=2, cel=(86, -80, 425), szer=330, wys=1120, strona=0, gleb=False, tlo={**CICHO, 'skora-kd': 'pelny'}, zostan=['skora-kd'], przez=.92, napisow=12, tel=dict(cel=(92, -80, 400), szer=300, wys=1200))
 if __name__ == '__main__': O.zapisz()

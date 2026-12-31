@@ -1,7 +1,7 @@
 """Splot ramienny, jama pachowa i bark (t. V, s. 36–47)."""
 from _wspolne import *
 from nerwy import *
-O = Okolica('splot_ramienny', 'Splot ramienny, jama pachowa i bark', widok=dict(kr='Splot ramienny', cel=(104, -88, 1338), szer=330, wys=330, az=10, el=4, strona=1, tel=dict(cel=(108, -88, 1338), szer=250, wys=330)), tlo=dict(obojczyk=.42, mozg=.16, twarz=.13))
+O = Okolica('splot_ramienny', 'Splot ramienny, jama pachowa i bark', widok=dict(kr='Splot ramienny', cel=(104, -88, 1338), szer=330, wys=330, az=10, el=4, strona=1, wyborTu=1, tel=dict(cel=(108, -88, 1338), szer=250, wys=330)), tlo=dict(obojczyk=.42, mozg=.16, twarz=.13))
 # ——— korzenie: gałęzie brzuszne C5–Th1, między mięśniami pochyłym przednim i środkowym (s. 36–38) ———
 W_G, W_S, W_D = (42, -87.5, 1371), (41, -87, 1364.5), (41, -84.5, 1355.5)             # miejsca, gdzie powstają pnie
 KORZ = {'C5': ([(23, -81, 1406.5), (30, -85, 1393.5), (36.5, -87, 1381), W_G], 1.75), 'C6': ([(23.5, -82, 1392.5), (30.5, -85, 1384.5), (36.5, -86.5, 1377), W_G], 1.95),
