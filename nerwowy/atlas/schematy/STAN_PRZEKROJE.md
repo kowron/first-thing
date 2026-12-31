@@ -14,11 +14,6 @@ Wygląd i klocki gotowe: rysunek ma wyglądać jak preparat (WIZJA.md, p. 20). I
 
 - podkłady (spis: `node podklady.mjs`), wzorce we wszystkich czterech rodzinach, szkice z gotowym podkładem (`zeszyt.mjs`), obraz przed i po: `_robocze/przekroje-przed-po.png`
 
-## Do rozważenia
-
-- Paczek z obrazami może być najwyżej 19 (umowa: 40 plików na schematy); przy ok. 200 schematach jedna paczka urośnie do ok. 0,5 MB. Lepiej podnieść limit plików (stała `NAJWIECEJ_OBRAZOW` w `zbuduj.mjs`).
-- Bez podkładu są jeszcze: zęby i ściana jelita, małżowina ze szczegółami, błona bębenkowa, błędnik błoniasty, kubek smakowy, okolica węchowa, sutek, paznokieć, ciałka czuciowe – rysuje się je z tkanek.
-
 ## Masowa produkcja 198 schematów – przebieg po paczkach
 
 ### Paczka 1 – zrobiona (37 z 37)
@@ -41,44 +36,23 @@ Do sprawdzenia przez kogoś, kto zna anatomię (z wiedzy ogólnej, nie z przeczy
 
 - **Paczka 4** („dużo dorysować” i Mapa skóry, 54 schematy). Czas: ok. 2 godz. Arkusz: `_robocze/arkusz-paczka-4.png`.
 - **Paczka 5** (6 schematów z rodziny „Przekrój” bez podkładu). Czas: ok. 30 min. Arkusz: `_robocze/arkusz-paczka-5.png`.
-- Z 198 wstrzymanych schematów zostało **29 „Przekrojów narządu”** (lista niżej) – decyzją koordynatora robi je autor wyglądu. Żadnego z nich nie zaczęto; nie ma ich też w `s/` jako szkiców.
+- Z 198 wstrzymanych schematów zostało **29 „Przekrojów narządu”** – zrobił je autor wyglądu (niżej).
 - Nowe podkłady własne (w `plytki/`): móżdżek, podwzgórze i wzgórze, szyszynka, kora, oko (ciało rzęskowe, tęczówka, dołek, czopek i pręcik), soczewka, naskórek, łuk zębowy dolny, jama nosowa, ściana jelita, przysadka w przekroju strzałkowym, dolny kanał kręgowy, rdzeń wzdłuż i ściana kanału środkowego, połowa klatki piersiowej i inne. `skora.js` i `slimak-os.js` mają dodatkowo wariant (wycinek, przekrój położony na boku).
 
 Do sprawdzenia przez kogoś, kto zna anatomię (z wiedzy ogólnej albo orientacyjnie): pola unaczynienia i przebiegi naczyń, punkty w torebce wewnętrznej, granice jąder i zbiorników; pola nerwów opony twardej, zębów, przepony, jamy nosowej i przebieg wszystkich nitek na nowych podkładach; linie napięcia skóry; miejsca gruczołów i bruzd na postaci; części płatów przysadki (tom V w dawnym wydaniu nie był czytany); proporcje na nowych podkładach są przybliżone. Nie zrobione stany dodatkowe: wklinowanie móżdżku, suwak tęczówki, przycisk „zimno” przy włosie; linie napięcia tylko u dorosłego (bez dziecka).
 
-#### Dla autora wyglądu: 29 „Przekrojów narządu”
+### 29 „Przekrojów narządu” – zrobione (29 z 29)
 
-Opis sceny ma nazwy i strony; niżej: co ma być na rysunku · z czego to złożyć (tkanki malarza, gotowe płytki).
+Rysunki tkanek od zera: oko i powieki, drogi łzowe, ucho, węch, smak, skóra z wytworami, sutek, czucie głębokie, zatoka szyjna. Arkusze: `_robocze/arkusz-tkanki-1.png`, `-2.png`, `-noc.png`. Co z podręcznikiem sprawdzone, a co nie, mówi nagłówek każdego podkładu w `plytki/`.
 
-- `s-oko-i-powieki` – przekrój strzałkowy oczodołu z gałką i powiekami · płytki `galka-oczna`, `powieka`, `oczodol-bok`; kosc, tluszcz, miesien, sluz, gruczol.
-- `s-opuszka-wechowa` – opuszka nad blaszką sitową: włókna od dołu, kłębuszki, komórki mitralne · kosc + jama (otworki), nerw, zwoj, m-komorka, m-splotowate.
-- `s-kolankowate-warstwy` – przekrój czołowy ciała kolankowatego bocznego, sześć łukowatych warstw na przemian z obu oczu · zwoj / sz na przemian z wlokno.
-- `s-tarcza-nerwu` – przekrój podłużny wyjścia nerwu wzrokowego: tarcza, sito, osłonki, trzy opony · siatkowka, naczyniowka, twardowka, wlokno, opona, plyn, krew.
-- `s-rogowka` – wycinek rogówki w pięciu warstwach i rąbek z początkiem naczyń · m-nablonek, rogowka, szkliste (blaszki graniczne), krew, twardowka.
-- `s-woreczek-lzowy` – drogi łzowe rozcięte wzdłuż: kanaliki, woreczek, więzadło, przewód nosowo-łzowy · sluz, jama, sciegno, kosc, skora.
-- `s-gruczol-lzowy-polozenie` – górno-boczny róg oczodołu: dwie części gruczołu i ścięgno dźwigacza · gruczol, sciegno, kosc, tluszcz, sluz.
-- `s-plamki-i-grzebienie` – dwie plamki z błoną i kamyczkami oraz grzebień z osklepkiem · m-walcowaty, m-wlokniste (włoski), szkliste/plyn (galareta), kosc (kamyczki), nerw.
-- `s-chrzastka-malzowiny` – chrząstka małżowiny i przewodu z dwóch stron · płytki `malzowina-rzezba`, `malzowina`; chrzastka, powiez.
-- `s-miesnie-malzowiny` – trzy mięśnie wokół ucha, sześć na małżowinie, trzy więzadła · płytka `malzowina-rzezba`; miesien (wl wzdłuż), sciegno.
-- `s-blona-bebenkowa-warstwy` – błona z warstwami: skóra, blaszka właściwa (promienie i kręgi), śluzówka · skora, sciegno (pasma), sluz; obok widok błony z `ucho`.
-- `s-trabka-dziecko-i-dorosly` – dwie trąbki w jednej skali · płytka `trabka-wzdluz` w dwóch kątach i długościach; chrzastka, kosc, sluz.
-- `s-blona-bebenkowa-naczynia-i-nerwy` – błona w przekroju z dwoma układami naczyń i nerwów · skora, sciegno, sluz, krew, krewz, nerw.
-- `s-blednik-na-powierzchni-piramidy` – piramida z trzech stron z otworami i wyniosłościami · kosc, jama; kształt z wolumenu (z_modelu.py, kość skroniowa) byłby najlepszy.
-- `s-faldy-i-zachylki-jamy-bebenkowej` – fałdy śluzówki na kosteczkach i strunie, trzy zachyłki · sluz, kosc (kosteczki), nerw, jama.
-- `s-dno-przewodu-sluchowego-wewnetrznego` – dno przewodu z grzebieniem poprzecznym i polami · kosc, jama (otworki), nerw.
-- `s-slimak-rozwiniety` – błona podstawna jako prosta wstęga, coraz szersza ku szczytowi · sciegno (włókna poprzeczne), laczna, plyn.
-- `s-wrzeciono-miesniowe` – wrzeciono w mięśniu i narząd ścięgnisty obok siebie · miesien, sciegno, laczna (torebka), nerw.
-- `s-okolica-wechowa` – jeden słupek od śluzu po opuszkę · plyn (śluz), m-walcowaty, m-komorka, laczna + gruczol, kosc z otworkami, zwoj (kłębuszek).
-- `s-zatoka-i-klebek-szyjny` – rozwidlenie tętnicy szyjnej, zatoka i kłębek z gałązką n. IX · tet (ściana w przekroju), krew, gruczol (kłębek), nerw.
-- `s-cialka-czuciowe-z-bliska` – pięć ciałek we wspólnej skali: torebka, wnętrze, włókno · laczna (blaszki), twardowka, nerw, m-komorka.
-- `s-czucie-glebokie` – staw w przekroju z mięśniem i ścięgnem, pięć miejsc z czuciem · kosc, gabczasta, chrzastka, plyn, powiez, sciegno, miesien, nerw.
-- `s-kubek-smakowy` – jeden kubek w nabłonku · m-nablonek, m-walcowaty (komórki wrzecionowate), jama (otworek), nerw; obok `brodawki-przekroj`.
-- `s-skora-dwa-typy` – słupek z włosami i słupek z listewkami i troczkami · `skora({ id, pole })` i nowy wariant z grubą warstwą rogową, sciegno (troczki).
-- `s-sutek-przekroj` – przekrój strzałkowy sutka: płaty promieniście, przewody, zatoki, powięź, mięsień · skora, tluszcz, gruczol, przewod, powiez, miesien, gabczasta (żebro).
-- `s-wlos-oslonki` – korzeń w poprzek: włos, pochewki, błona szklista, torebka · koncentrycznie wlos, rogowa, m-komorka, szkliste, laczna.
-- `s-cykl-wlosa` – trzy stany mieszka obok siebie · wycinek `skora` albo mieszek, wlos, brodawka (laczna + krew).
-- `s-paznokiec-przekroj` – palec wzdłuż (i w poprzek) z blaszką, zatoką, wałem · rogowa (blaszka), m-nablonek, skora, tluszcz, kosc.
-- `s-paznokiec-z-gory` – blaszka z obłączkiem, wałem, obrąbkiem i dwoma łukami tętniczymi · skora, rogowa (półprzezroczysta), tet.
+- **Pakowanie.** Obrazy schematu leżą razem w jednej paczce do ok. 300 KB (`LIMIT_OBRAZOW`), nowa grupa trafia do najlepiej pasującej z sześciu ostatnich paczek, a paczek jest najwyżej 70 (`NAJWIECEJ_OBRAZOW` w `zbuduj.mjs`). Paczkę wczytuje dopiero otwarcie schematu. Całość po Części 1: 324 schematy, 84 pliki (najwyżej 90), ok. 20 MB, po spakowaniu ok. 14 MB.
+- **Nowe klocki.** `rdzen/komorki.js` (rzędy komórek, nabłonek, jądra, wypustki; `losuj` daje zawsze ten sam rysunek), tkanki `m-cialo` i `m-jadro`, `zbior: 1` (wiele kształtów w jednej warstwie – setki osobnych warstw malują się minutami), `pasma` z listą linii (cienkie włókna). Na podkładzie: `znaki: [[x, y, 'napis']]`, `ramka: [x0, y0, x1, y1]` (wycinek pokazany obok w powiększeniu).
+- **Kilka obrazów obok siebie:** rząd ma wysokość najwyższego, podpis stoi tuż nad swoim obrazem, nazwy lewego idą w lewo, prawego w prawo, niepełny rząd stoi pośrodku.
+- **Gęste cienkie pasma (troczki):** każde wąskie pole ma palec szerokości, więc gdy stoją co kilkanaście jednostek, zasłaniają tkankę pod spodem. Dotykane zostawia się dwa–trzy, resztę daje jako samo malowanie.
+
+Nie zrobione z opisów scen: suwaki i odsłanianie palcem (wypełnianie zachyłków, zdejmowanie blaszki paznokcia, cykl włosa krok po kroku) – zamiast nich drugi rysunek obok.
+
+Do sprawdzenia przez kogoś, kto zna anatomię (z wiedzy ogólnej): kształt ciała kolankowatego bocznego, względna grubość warstw opuszki węchowej, kości na przekroju powiek, kształty kosteczek słuchowych, dokładne miejsce rzutu błędnika na piramidę, budowa kłębka szyjnego i sąsiednie nerwy, naczynia w błonie węchowej, łuki tętnicze paznokcia, warstwy ściany oskrzela, wielkość ciałek buławkowatych i kolb, przebieg nerwów oczodołu sprowadzony do jednej płaszczyzny. **Sprzeczność w podręczniku:** stosunek części kostnej do chrzęstnej trąbki u dziecka (t. V, s. 499 a s. 431); narysowane według s. 499, podpis „noworodek”.
 
 #### Najsłabsze wizualnie – do przejścia artystycznego
 

@@ -217,7 +217,7 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 | `s-drogi-rdzenia-na-przekroju` | `s-drogi-wlasne` | 17 | 37% | 100% | nie |
 | `s-nerw-bledny` | `s-nerwy-krtani` | 18 | 35% | 100% | nie |
 | `s-trabka-sluchowa` | `s-trabka-dziecko-i-dorosly` | 10 | 48% | 91% | nie |
-| `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | tak |
+| `s-paznokiec-przekroj` | `s-paznokiec-z-gory` | 8 | 47% | 89% | nie |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-uszkodzenia` | 13 | 43% | 87% | nie |
 | `s-droga-wzrokowa` | `s-droga-wzrokowa-odwzorowanie` | 11 | 37% | 85% | nie |
 | `s-nerw-szczekowy` | `s-zwoj-skrzydlowo-podniebienny` | 27 | 50% | 84% | nie |
@@ -277,11 +277,11 @@ Zwykle mniejsza scena jest wycinkiem większej. Żeby któraś para szła razem,
 
 Wspólna bryła rdzenia to kolejność, nie `razem_z`: najpierw `o-rdzen-kregowy`, potem `o-tulow`, `o-opony-i-naczynia-rdzenia`, `o-drogi-dlugie`, `o-wnetrze-rdzenia`.
 
-## Paczki, w których coś trzeba uzgodnić z inną paczką (1)
+## Paczki, w których coś trzeba uzgodnić z inną paczką (0)
 
 Sceny z jednym wspólnym rysunkiem, ale z różnych rodzin.
 
-- `p-trabka-sluchowa` (Przekrój narządu): `s-wrzeciono-miesniowe` uzgodnić z `s-petla-gamma` (ten sam rysunek, inna paczka)
+Brak.
 
 ## Formy bez rodziny (0 scen)
 
@@ -291,7 +291,6 @@ Brak.
 
 Brak.
 
-## Ostrzeżenia skryptu (2)
+## Ostrzeżenia skryptu (0)
 
-- okolica `tetnice_mozgowia` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/tetnice_mozgowia.json – jej widoki liczone jako niezrobione
-- okolica `ucho` jest w kolejnosc.txt, ale nie ma dane/nerwy/gotowe/ucho.json – jej widoki liczone jako niezrobione
+Brak.
