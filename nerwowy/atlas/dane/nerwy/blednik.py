@@ -12,7 +12,7 @@ def dziel(k, nowe, f):
 for k, pl in (('przedni', 'przednia'), ('tylny', 'tylna'), ('boczny', 'boczna')): c = B['banka-'+k]['v'].mean(0); dziel('blednik-kanal-'+k, 1, lambda v: {'blednik-banka-'+pl: 1.55-np.linalg.norm(v-c, axis=1)})
 dziel('blednik-slimak', 2, lambda v: {'blednik-osklepek': (v-BAS)@OSS-2.15, 'blednik-zakret-podstawny': .95-(v-BAS)@OSS})
 BLONY = ['bl-'+q for q in B if q.startswith(('przewod-', 'banka-', 'lagiewk', 'woreczek', 'worek', 'srodchlonki'))]; POLA = ['bl-'+q for q in B if q.startswith(('plamka', 'grzebien', 'osklepek', 'narzad'))]; NERWY = ['bl-'+q for q in B if q.startswith(('nerw', 'zwoj', 'wlokna'))]+['nerw-vii', 'nerw-viii-slimakowy', 'nerw-viii-przedsionkowy']; WEWN = ['bl-blaszka-kostna', 'bl-wrzecionko']; WSZ = KOSTNE+BLONY+POLA+NERWY+WEWN+['bl-schody-bebenka', 'bl-schody-przedsionka']
-PUSTO = dict(kosc='brak', czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', miesien='brak', narzad='brak', naczynie='brak', mozg='brak', oko='brak', skora='brak', **{q: 'brak' for q in ('nerw-*', 'galezie-*', 'galaz-*', 'zwoj-*', 'opona-*', 'ucho-kosc', 'tetnica-szyjna')})
+PUSTO = dict(**{'przewod-sluchowy-wewnetrzny': 'brak'}, kosc='brak', czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', miesien='brak', narzad='brak', naczynie='brak', mozg='brak', oko='brak', skora='brak', **{q: 'brak' for q in ('nerw-*', 'galezie-*', 'galaz-*', 'zwoj-*', 'opona-*', 'ucho-kosc', 'tetnica-szyjna')})
 def tlo(*pelne, **k): return {**PUSTO, **dict.fromkeys(WSZ, 'brak'), **dict.fromkeys(pelne, 'pelny'), **{a.replace('__', '|').replace('_', '-').replace('|', '_'): v for a, v in k.items()}}
 def szklo(L, v): return {q: v for q in L}
 C = (27.2, -81.2, 1510)

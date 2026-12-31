@@ -279,7 +279,7 @@ export class Atlas {
     if (typeof c === 'string') {
       const q = (this.D.spis.okolice || {})[c]; if (!q) return Promise.resolve(false); if (this.wyb && c !== this.okol && !this.wyb.L.some(S => (q.st || []).some(i => this.D.spis.st[i].id === S.id))) this.wybierz(null, { cicho: false, skad: 'okolica' });
       this.kadr = c; this.ustOkolice(c, widok); if (widok && this.widokiOkolicy().some(w => w.id === widok)) { this.wid = widok; this.napisy.kolK = null; } this.naprawGl(); const wd = this.widokTeraz(); if (wd && this.wyb && this.pozaWidokiem(wd)) this.wybierz(null, { skad: 'karta' });                    // wybrana struktura należy do innego widoku
-      if (wd) { this.ustCiecie(wd.ciecie || null, T === 0); this.na.widok && this.na.widok(wd); } const k = this.kadrOkolicy(q, uj); this.okM = Math.max(1, k.skala / this.K.calosc()); this.trzymaj = true; this.zlozWarstwy(); this.dociagnij(q.cel, k.skala / this.K.calosc()); const l = this.K.lec(k, T); this.przelicz(); this.trzymaj = false; return l;
+      if (wd) { if (q.rozsun) { this.rozsuniecie = wd.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); } this.ustCiecie(wd.ciecie || null, T === 0); this.na.widok && this.na.widok(wd); } const k = this.kadrOkolicy(q, uj); this.okM = Math.max(1, k.skala / this.K.calosc()); this.trzymaj = true; this.zlozWarstwy(); this.dociagnij(q.cel, k.skala / this.K.calosc()); const l = this.K.lec(k, T); this.przelicz(); this.trzymaj = false; return l;
     }
     const [w, h] = this.K.wolne(), skala = Math.min(w / (c.szer || 300), h / (c.wys || c.szer || 300)); this.dociagnij(c.cel, skala / this.K.calosc()); return this.K.lec({ az: c.az, el: c.el, cel: c.cel, skala }, T);
   }
