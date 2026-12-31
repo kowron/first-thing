@@ -609,3 +609,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Skutek uboczny: wpisy `niski=` (móżdżek, ręka, udo, nos, oczodół) trzeba dobrać na nowo – dopiski wysłane do trzech pracujących pomocników.
 - Zostaje: „splot lędźwiowo-krzyżowy” na całej postaci (844×390) wchodzi na suwak; długie preparaty wystają i rozpływają się przy brzegach; niesprawdzone schematy przy otwartej karcie i spacer na 740×360.
 - Punkty: 6/7 (silnik–wybór 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, głowa–resztki po 1). Wolny punkt czeka na drugi – wygląd zmysłów.
+
+### 01.01 00:19 – zachowanie po wyborze oddane; ruszył wygląd zmysłów i kadry
+- Silnik (pomocnik / średni wysiłek): `e01218b`, `d484dfb`, `efa76ba`. Po wyborze reszta modelu przygasa zamiast szklenia, przejrzyste robi się tylko to, co zasłania wybraną strukturę (`silnik/src/zaslony.js`), kamera podchodzi do drobnych struktur, po krzyżyku kadr wraca; to samo na ekranie oka w dziale oczodół. Próby: 499 wyborów w 28 okolicach – 4 uwagi przed i 4 po (te same), pełne scalenie 0 błędów.
+- Obejrzałem arkusz `wizja/wybor-po-wyborze-przed-po.jpg` – przyjęte, wyraźna poprawa (wnętrze pnia, międzymózgowie, tętnice, skóra, rdzeń). Moje uwagi: na ekranie oka po wyborze nerwu wzrokowego dalej widać tylko kikut przy szczycie; w kości skroniowej nerw twarzowy to nadal grube pętle; we wnętrzu rdzenia zbliżenie ucina klocek u góry i z lewej.
+- Nowi pomocnicy (świeże): (1) grafik zmysłów – kość skroniowa jako prawdziwy preparat, skóra w naturalnych barwach z wiarygodnymi ciałkami, nerw wzrokowy w widoku „nerwy” oczodołu (wysoki wysiłek, 2 pkt); (2) kadry – trąbka słuchowa, brzeg języka, kąt przyśrodkowy oka, ucho w pionie, międzymózgowie, komora trzecia, kontrola zbliżeń po zmianie silnika (średni, 1 pkt).
+- Punkty: 7/7 (zmysły–wygląd 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, głowa–resztki, kadry po 1).
+- Kolejka: wygląd komór (komora czwarta, trzecia) – 2 pkt; piąta wysyłka po zejściu czterech pomocników od resztek; przegląd 5B; dwóch recenzentów kodu.
