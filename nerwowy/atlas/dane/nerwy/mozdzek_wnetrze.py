@@ -17,7 +17,7 @@ for k, pl, kol, c in (('biel', 'ciało rdzenne', BIEL, 0), ('ziarnista-kora', 'k
 for k, (pl, kol, _) in JK.items():
     if f'pj-{k}|v' in WN.files: PZ.append(bryla(pl, 'mw-pj-'+k, up(g_('pj-'+k)), {'zebate': '#A2776A', 'czopowate': '#9A6E60', 'kulkowate': '#9A6E60'}.get(k, '#9A6E60'), nowa=False))
 v, t, n, a = caly(True); q = W.przytnij(np.c_[v, a], t, 1511.2+(v[:, 1]+53)*-.10-v[:, 2], np.c_[n, 0*a], 0.); PZ.append(bryla('móżdżek', 'mw-pod', dict(v=q[0][:, :3], t=q[1], n=q[2][:, :3], a=q[0][:, 3]), MZ, nowa=False)); O.B['mw-pod'].update(cichy=1)
-O.z_podstawy('kora móżdżku', *PL_ID.values(), poziom=2); przekroj_robaka(O); O.pola_ciecia.pop('drzewo-zycia', None); O.z_podstawy('drzewo życia', 'mp-biel', poziom=2, strona='S')
+O.z_podstawy('kora móżdżku', *PL_ID.values(), poziom=2); przekroj_robaka(O); O.pola_ciecia.pop('drzewo-zycia', None); O.z_podstawy('drzewo życia', 'mp-biel', BL, poziom=2)
 # ——— trzy pasy kory ———
 C_ = (np.c_[v, a], t, np.c_[n, 0*a]); PAS = []
 for id, f, kol in (('pas-przysrodkowy-mozdzku', lambda p: 6-np.abs(p[:, 0]-X0), '#C08A88'), ('pas-posredni-mozdzku', lambda p: np.minimum(np.abs(p[:, 0]-X0)-6, 16-np.abs(p[:, 0]-X0)), '#DEB8A6'), ('pas-boczny-mozdzku', lambda p: np.abs(p[:, 0]-X0)-16, '#B49EAA')):
