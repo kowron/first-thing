@@ -1,5 +1,6 @@
 // Swobodny obrót na każdym ekranie 3D prawdziwymi zdarzeniami dotyku i myszy: przez biegun w pionie, skręt dwoma palcami, stuknięcie nadal wybiera,
 // widoki i „dwa stuknięcia w tło” stawiają obraz prosto.   node narzedzia/testy/obrot.mjs tablet|pion|telefon|komputer KATALOG_STRONY [postac,oko,ucho]
+// KATALOG_STRONY: strona próbna (zbuduj.py strona) albo całe wydanie (zbuduj.py wydanie) – uchwyt do atlasu w wydaniu zakłada sama próba (zrzuty.mjs).
 import { otworz } from '../zrzuty.mjs';
 const [,, ekran = 'tablet', strona, co = 'postac,oko,ucho'] = process.argv, mysz = ekran === 'komputer';
 const { b, p, bledy } = await otworz({ ekran, motyw: 'dzien', strona }), s = await p.context().newCDPSession(p), W = [];
