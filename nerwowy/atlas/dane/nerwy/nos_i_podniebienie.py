@@ -1,5 +1,6 @@
 """Jama nosowa i podniebienie (t. V, s. 166, 187–196, 377)."""
 from _wspolne import *
+from pathlib import Path
 from nerwy import *
 from _obwod import *
 from _bryly_wspolne import wczytaj_tk
@@ -8,16 +9,15 @@ from _nos_osie import OSIE, ZWOJ
 # Bryły (kości, błona śluzowa, małżowiny, przegroda, okolica węchowa) liczy _obwod_robocze/licz_nos.py; osie w kanałach są wspólne: _nos_osie.py
 NB = ['zwoj-skrzydlowo-podniebienny', 'nerwy-skrzydlowo-podniebienne', 'nerw-kanalu-skrzydlowego', 'nerw-skalisty-gleboki', 'nerw-skalisty-wiekszy', 'nerw-podniebienny-wiekszy', 'nerwy-podniebienne-mniejsze', 'galezie-nosowe-tylne-gorne-boczne', 'galezie-nosowe-tylne-dolne-boczne', 'galaz-gardlowa-zwoju-skrzydlowo-podniebiennego', 'nerw-szczekowy', 'nerw-sitowy-przedni', 'galezie-nosowe-przednie-boczne', 'galaz-nosowa-zewnetrzna', 'nerwy-wechowe', 'opuszka-wechowa', 'okolica-wechowa-blony-sluzowej-nosa']
 PG = ['zwoj-skrzydlowo-podniebienny', 'nerw-nosowo-podniebienny', 'nerw-przysieczny', 'galezie-nosowe-tylne-gorne-przysrodkowe', 'nerw-sitowy-przedni', 'galezie-nosowe-przednie-przysrodkowe', 'nerwy-wechowe', 'opuszka-wechowa', 'okolica-wechowa-blony-sluzowej-nosa']
-BEZ = {'oko': 'brak', 'kosc-gnykowa': 'brak', 'malzowina-uszna': 'brak', 'kosc-sitowa': 'brak', 'lemiesz': 'brak', 'malzowina-dolna': 'brak', 'chrzastki-nosa': 'brak'}
-TL = lambda ids, *k, **bez: {**CICHO, **dict.fromkeys([x for x in NB+PG if x not in ids], 'brak'), **dict.fromkeys((*k, *ids), 'pelny'), **BEZ, **bez}                    # nerwy drugiego widoku nazwane wprost: po wybraniu zwoju nie wracają (scisle=1)
-O = Okolica('nos_i_podniebienie', 'Jama nosowa i podniebienie', widok=dict(kr='Nos i podniebienie', nazwa='ściana boczna', poziom=4, scisle=1, cel=(6, -146, 1498), szer=126, wys=84, az=-84, el=5, naturalne=1, tkanka=True, bok='L', gleb=False, zostan=['nos-b'], napisow=10, ciecie=dict(n=[-1, 0, 0], d=1.2),
+TL = lambda ids, *k, **bez: {**CICHO, **dict.fromkeys([x for x in NB+PG if x not in ids], 'brak'), **dict.fromkeys((*k, *ids), 'pelny'), **bez}                    # nerwy drugiego widoku nazwane wprost: po wybraniu zwoju nie wracają (scisle=1)
+O = Okolica('nos_i_podniebienie', 'Jama nosowa i podniebienie', widok=dict(kr='Nos i podniebienie', nazwa='ściana boczna', poziom=4, scisle=1, trwaly=1, stoj=1, cel=(6, -147, 1501.5), szer=138, wys=92, pion=dict(cel=(6, -148, 1501), szer=124, wys=92), az=-84, el=5, naturalne=1, tkanka=True, bok='L', gleb=False, zostan=['nos-b'], napisow=10,
     podpisy=['zwój skrzydłowo-podniebienny', 'nerw kanału skrzydłowego', 'nerw podniebienny większy', 'nerwy podniebienne mniejsze', 'gałęzie nosowe tylne górne boczne', 'gałęzie nosowe tylne dolne boczne', 'nerw sitowy przedni', 'gałęzie nosowe przednie boczne', 'nerwy węchowe', 'okolica węchowa błony śluzowej nosa']),
-    tlo=TL(NB, 'czaszka', 'twarz', 'nos-b', **{'kosc-klinowa': 'brak', 'kosc-podniebienna': 'brak', 'szczeka': 'brak', 'kosc-lzowa': 'brak'}))
-b = wczytaj_tk('obw_nos'); KO, KC, SL, SC, WE = '#E2D3BA', '#D8BDA0', '#C98A7E', '#DDB2A2', '#D9AE84'
+    tlo=TL(NB, 'nos-b'))
+b = wczytaj_tk('obw_nos'); O.obraz((Path(__file__).parent/'bryly/obw_nos_obraz.webp').read_bytes(), .2); KO, KC, SL, SC, WE, ZE = '#E6D9BF', '#D7A795', '#C98A7E', '#DDB2A2', '#D9AE84', '#EFE6D2'
 WECH = 'okolica węchowa błony śluzowej nosa'
-for k, w, g, m, c1, c2 in (('kosc', 'calosc', 'nos-b', None, KO, KC), ('sluzowka', 'calosc', 'nos-b', None, SL, SC), ('wechowa', 'calosc', 'nos-b', WECH, WE, SC), ('kosc-p', 'przegroda', 'nos-p', None, KO, KC), ('miekkie-p', 'przegroda', 'nos-p', None, SL, SC), ('przegroda', 'przegroda', 'nos-p', None, SL, SC), ('wechowa-p', 'przegroda', 'nos-p', WECH, WE, SC)):
-    dodaj(O, m, 'nos-'+k, b[k], 'tkanka', c1, [w], 'nos', c2, grupa=g, strona='L', nowa=dict(poziom=3, rodzaj='pole', s_='166, 377') if k == 'wechowa' else None)
-FB = np.concatenate([b[k]['v'][b[k]['t'][b[k]['w'][b[k]['t']].max(1) < .5]] for k in ('sluzowka', 'wechowa')])
+for k, w, g, m, c1, c2, mk in (('kosc', 'calosc', 'nos-b', None, KO, KC, .22), ('sluzowka', 'calosc', 'nos-b', None, SL, SC, 1.3), ('wechowa', 'calosc', 'nos-b', WECH, WE, SC, 1.3), ('ciecie', 'calosc', 'nos-b', None, KO, None, .5), ('zeby', 'calosc', 'nos-b', None, ZE, None, .9), ('zeby-p', 'przegroda', 'nos-p', None, ZE, None, .9), ('kosc-p', 'przegroda', 'nos-p', None, KO, KC, .22), ('miekkie-p', 'przegroda', 'nos-p', None, SL, SC, 1.), ('przegroda', 'przegroda', 'nos-p', None, SL, None, 1.2), ('wechowa-p', 'przegroda', 'nos-p', WECH, WE, None, 1.2), ('ciecie-p', 'przegroda', 'nos-p', None, KO, None, .5)):
+    dodaj(O, m, 'nos-'+k, b[k], 'tkanka', c1, [w], 'nos', c2, grupa=g, strona='L', mk=mk, nowa=dict(poziom=3, rodzaj='pole', s_='166, 377') if k == 'wechowa' else None)          # „ciecie” – malowana powierzchnia cięcia (_obwod_robocze/malarz_ciecia.py)
+FB = np.concatenate([b[k]['v'][b[k]['t']] for k in ('sluzowka', 'wechowa')])
 def glebokosc(y, z):
     """x błony śluzowej w punkcie (y, z), widziany od strony przegrody"""
     A, B, C_ = FB[:, 0], FB[:, 1], FB[:, 2]; d = (B[:, 1]-A[:, 1])*(C_[:, 2]-A[:, 2])-(C_[:, 1]-A[:, 1])*(B[:, 2]-A[:, 2]); d = np.where(np.abs(d) < 1e-9, 1e-9, d); u = ((y-A[:, 1])*(C_[:, 2]-A[:, 2])-(C_[:, 1]-A[:, 1])*(z-A[:, 2]))/d; w = ((B[:, 1]-A[:, 1])*(z-A[:, 2])-(y-A[:, 1])*(B[:, 2]-A[:, 2]))/d; m = (u >= 0) & (w >= 0) & (u+w <= 1); x = A[m, 0]+u[m]*(B[m, 0]-A[m, 0])+w[m]*(C_[m, 0]-A[m, 0])
@@ -51,6 +51,6 @@ O.nerw('nerw sitowy przedni', OSIE['sitowy'], od=('nerw nosowo-rzęskowy', .72),
 q = O.nerw('gałęzie nosowe przednie boczne', sciana([(-164, 1513), (-168.5, 1507), (-172, 1500), (-173, 1493)]), od=('nerw sitowy przedni', 1.), r=(.5, .28), poziom=4, s_='188', **V); O.odnoga(q, sciana([(-160.5, 1509.6), (-161.5, 1504.6)]), od=.12, r=(.42, .28), omin=False)
 q = O.nerw('gałęzie nosowe przednie przyśrodkowe', przegroda([(-164.6, 1513), (-168, 1506), (-170, 1498), (-169, 1491)]), od=('nerw sitowy przedni', 1.), r=(.5, .28), poziom=4, s_='188', **V); O.odnoga(q, przegroda([(-161, 1509), (-162, 1502)]), od=.12, r=(.42, .28), omin=False)
 O.nerw('gałąź nosowa zewnętrzna', [(2.4, -167, 1514.6), (1.1, -173, 1510.4), (1.1, -180, 1504.6), (1.1, -187, 1501), (1.1, -194.5, 1499), (1.1, -201, 1494), (1.1, -204.4, 1487.6)], od=('nerw sitowy przedni', 1.), r=(.55, .3), poziom=3, s_='188', w_kosci=[(.1, 1)], **V)
-O.dodaj_widok('przegroda', 'przegroda', poziom=4, scisle=1, cel=(0, -146, 1498), szer=126, wys=84, az=84, el=5, bok='L', gleb=False, tkanka=True, naturalne=1, zostan=['nos-p'], napisow=9, ciecie=dict(n=[1, 0, 0], d=-2.3), tlo=TL(PG, 'czaszka', 'twarz', 'nos-p', 'kosc-klinowa', 'kosc-podniebienna', 'szczeka', 'kosc-lzowa'),
+O.dodaj_widok('przegroda', 'przegroda', poziom=4, scisle=1, trwaly=1, stoj=1, cel=(0, -147, 1501.5), szer=138, wys=92, pion=dict(cel=(0, -148, 1501), szer=124, wys=92), az=84, el=5, bok='L', gleb=False, tkanka=True, naturalne=1, zostan=['nos-p'], napisow=9, tlo=TL(PG, 'nos-p'),
     podpisy=['nerw nosowo-podniebienny', 'nerw przysieczny', 'gałęzie nosowe tylne górne przyśrodkowe', 'zwój skrzydłowo-podniebienny', 'nerw sitowy przedni', 'gałęzie nosowe przednie przyśrodkowe', 'nerwy węchowe', 'opuszka węchowa', 'okolica węchowa błony śluzowej nosa'])
 if __name__ == '__main__': O.zapisz()

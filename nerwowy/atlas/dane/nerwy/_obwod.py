@@ -9,9 +9,9 @@ CICHO = {'*': 'brak', **dict.fromkeys(('mozg', 'kregoslup', 'klatka', 'czaszka',
 B1, B2, B3, B4, B5 = '#9FAEF6', '#7F88EC', '#6B66C8', '#BCC9FA', '#94A4DE'
 S1, S2, S3, S4, S5 = '#E792A6', '#CC5F80', '#A84C74', '#F2B4B4', '#D486B4'
 def nazwa(k): return rejestry()[k]['pl']
-def dodaj(O, pl, id, b, mat, barwa, widoki, paczka, barwa2=None, grupa=None, os_=None, nm=None, cichy=False, strona='L+P', zr='bp3d', wl=None, nowa=None, ile=14):
+def dodaj(O, pl, id, b, mat, barwa, widoki, paczka, barwa2=None, grupa=None, os_=None, nm=None, cichy=False, strona='L+P', zr='bp3d', wl=None, nowa=None, ile=14, mk=None):
     """bryła z gotowymi normalnymi i zacienieniem, dołączona do struktury pl (None – tło bez nazwy). nowa=dict(…) – struktura, której nigdzie jeszcze nie ma"""
-    d = {k: b[k] for k in 'naw' if k in b}
+    d = {k: b[k] for k in 'nawu' if k in b}; d.update({'mk': mk} if mk else {})
     if nowa is None: O.bryla(None, b['v'], b['t'], bryla_=id, mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, paczka=paczka, tylko=widoki, nm=nm, wl=wl, **d)
     else: O.bryla(pl, b['v'], b['t'], bryla_=id, mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, paczka=paczka, tylko=widoki, nm=nm, wl=wl, **d, **nowa)
     O.B[id].update(n=barwa, **({'nazwa': pl} if pl else {}), **({'os': os_} if os_ is not None else {}), **({'cichy': 1} if cichy else {}), **({'zewn': 1} if mat in ('pole', 'tkanka') else {}))
