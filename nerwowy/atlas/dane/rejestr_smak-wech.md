@@ -31,7 +31,7 @@ Poziom: 1 – na całej postaci, 2 – po wejściu w okolicę, 3 – przy zbliż
     - czuciowe zakończenia nerwowe w tkance łącznej · s. 373 · p4 · S · czuciowe · nazwa zbiorcza · `czuciowe-zakonczenia-nerwowe-w-tkance-lacznej`
     - czuciowe zakończenia nerwowe w torebce stawowej · s. 374 · p4 · S · czuciowe · nazwa zbiorcza · `czuciowe-zakonczenia-nerwowe-w-torebce-stawowej`
     - czuciowe zakończenia nerwowe w trzewach · s. 374 · p4 · S · czuciowe · nazwa zbiorcza · `czuciowe-zakonczenia-nerwowe-w-trzewach`
-    - zakończenia czuciowe w naczyniach i na pniach nerwów · s. 374 · p4 · S · czuciowe · nazwa zbiorcza · `zakonczenia-czuciowe-naczyn-i-nerwow`
+    - zakończenia czuciowe naczyń i nerwów · s. 374 · p4 · S · czuciowe · nazwa zbiorcza · `zakonczenia-czuciowe-naczyn-i-nerwow`
       - zatoka tętnicy szyjnej – *sinus caroticus* · s. 375 · p4 · S · czuciowe · `zatoka-tetnicy-szyjnej`
       - kłębek szyjny – *glomus caroticum* · s. 375 · p4 · S · czuciowe · `klebek-szyjny`
       - ciało przyzwojowe nadsercowe – *paraganglion supracardiale* · s. 375 · p4 · S · czuciowe · `cialo-przyzwojowe-nadsercowe`
