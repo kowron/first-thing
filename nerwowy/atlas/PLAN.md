@@ -290,3 +290,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Usterki z prób: ucho z zewnątrz na płaskim owalnym płacie skóry („deska”) i ikonka wędrowca zasłaniająca kropki stacji na telefonie – zlecone autorowi ucha; `obrot.mjs` nie działa na wydaniu (brak uchwytu) – zlecone porządkom (A6).
 - Wznowione porządki (Sonnet): A2–A4, A6, B (wpisy scen partii 5, 6 i zmysłów), C (10 widoków obwodowych).
 - Punkty: mózgowie 2 + zmysły 2 + schematy 2 + porządki 1 = 7.
+
+### 31.12, ok. 4:45 – partia 7 (móżdżek, komora czwarta) gotowa, partia 8 (drogi) uruchomiona
+- Kontynuacja z 4:15: nic nie stanęło, limit się nie skończył.
+- Partia 7 (autor mózgowia, ok. 210 tys. tokenów Opus; commity `ed33644`, `e4f7044`, `ab3af72`, `8789795`, `ffed3bf`, `ddfa566`): `o-mozdzek`, `o-mozdzek-wnetrze`, `o-komora-czwarta`; drzewo życia także w `o-polkula-przysrodkowa`; móżdżek we wspólnej podstawie ma zakręty. Wygląd przyjęty (cięcie pośrodkowe, móżdżek od góry, jądra i konary – bardzo dobre; strop komory czwartej poprawny, kłaczki „paciorki”). Poprawki: jądra podstawne „warstwy” w barwach tkanki, koło tętnicze uporządkowane, tętnice rdzeniowe i gałęzie tylnej. Zostało: waga (tętnica kręgowa 528 tys., splot 463/556) – przyczyna: szkło całego mózgowia w tle; hak; podpisy.
+- Błędy gita autora mózgowia: `ffed3bf` zabrał cudzy `schematy/s/s-wzgorze-wejscia-wyjscia.js` (autor schematów uprzedzony), katalogi dodawane w całości – od teraz tylko pliki po nazwach.
+- Partia 8 uruchomiona (ten sam autor): lekka szklana skorupa mózgowia jako tło (waga), `o-drogi-dlugie`, `o-drogi-zmyslow` – jedna droga na widok, wierność stron i skrzyżowań z podręcznikiem, lista „z wiedzy ogólnej” w `STAN.md`; drobne poprawki partii 7.
+- Autor zmysłów: gotowe i wypchnięte wszystkie 6 okolic (ucho, powieki i łzy, błędnik, trąbka, język, skóra), ucho na naturalnym boku głowy, ikonka na nóżce, poprawki oka; teraz poprawia `kadruj()` w `silnik/src/wybor.js` (w małych okolicach wybór ze spisu odlatywał za daleko, zamknięcie karty przerzucało do sąsiedniej okolicy) – zgoda dana, reguła od rozmiaru okolicy.
+- Spis: okolice 55/60, widoki 111/135, schematy 324/324 → ok. 71,5%. Zostały: rdzeń (3 okolice – nowy Opus xhigh, gdy autor zmysłów zwolni punkty) i drogi (2, w toku).
+- Punkty: mózgowie 2 + zmysły 2 + schematy 2 + porządki 1 = 7.
