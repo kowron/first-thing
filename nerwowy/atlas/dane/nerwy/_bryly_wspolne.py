@@ -4,6 +4,7 @@ sys.path[:0] = [str(Path(__file__).resolve().parents[2]/'narzedzia'), str(Path(_
 import numpy as np, scipy.ndimage as nd
 from nerwy import zapisz_bryly, wczytaj_bryly
 from _miedzymozgowie import przytnij
+BLEDNIK_KOSTNY = ['blednik-'+q for q in ('slimak', 'osklepek', 'zakret-podstawny', 'przedsionek', 'kanal-przedni', 'kanal-tylny', 'kanal-boczny', 'odnoga-wspolna', 'banka-przednia', 'banka-tylna', 'banka-boczna', 'wodociag')]          # ściana błędnika kostnego (buduje ją blednik.py, stoi też w okolicy ucha)
 OBJ = '/tmp/claude-0/s/560123589124/scratchpad/t3d/baza/isa_BP3D_4.0_obj_99/'           # siatki źródłowe ciała (potrzebne tylko do przeliczenia od nowa)
 def obj(k):
     V, F = [], []
@@ -26,7 +27,8 @@ class Siec:
         """powierzchnia d = poz (d < poz to środek) z normalnymi z pola; ile – do ilu trójkątów uprościć"""
         from skimage.measure import marching_cubes; import fast_simplification as fs
         d = np.pad(d.astype('f4'), 1, constant_values=max(.5, poz+.5))
-        if najw: L, _ = nd.label(d < poz); d = np.where((L > 0) & (L != np.bincount(L.ravel())[1:].argmax()+1), poz+.3, d)
+        if najw == 'duze': L, _ = nd.label(d < poz); q = np.bincount(L.ravel()); d = np.where((L > 0) & (q[L] < .04*q[1:].max()), poz+.3, d)
+        elif najw: L, _ = nd.label(d < poz); d = np.where((L > 0) & (L != np.bincount(L.ravel())[1:].argmax()+1), poz+.3, d)
         v, t, _, _ = marching_cubes(d, poz); t = t[:, ::-1]
         if ile and len(t) > ile: v, t = fs.simplify(v.astype('f4'), t.astype('i4'), target_count=int(ile), agg=6); v = v.astype(float)
         G = np.stack([nd.map_coordinates(g, v.T, order=1) for g in np.gradient(nd.gaussian_filter(d, .8))], 1); n = G/np.maximum(np.linalg.norm(G, axis=1), 1e-9)[:, None]
@@ -69,12 +71,12 @@ def zloz(*L):
     V, T, N, o = [], [], [], 0
     for v, t, n in L: V.append(v); T.append(np.asarray(t)+o); N.append(n); o += len(v)
     return np.concatenate(V), np.concatenate(T), np.concatenate(N)
-def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, grupa=None, **kw):
+def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, grupa=None, mat='tkanka', **kw):
     """bryła z tkanki o podanej barwie; b – dict(v, t, n, a, w) albo (v, t[, n]). nowa=False – kolejny kształt struktury, która już ma nazwę (O.dolacz)"""
     if not isinstance(b, dict): b = dict(zip('vtn', b))
-    barwa2 = barwa2 if 'w' in b else None; d = {k: b[k] for k in 'naw' if k in b and (k != 'w' or barwa2)}; id_ = id
-    if nowa: O.bryla(pl, b['v'], b['t'], bryla_=id_, mat='tkanka', strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d, **kw)
-    else: O.dolacz(pl, id_, b['v'], b['t'], mat='tkanka', strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d)
+    barwa2 = barwa2 if 'w' in b else None; d = {k: b[k] for k in 'naw' if k in b and (k != 'w' or barwa2 or mat == 'pasmo')}; id_ = id
+    if nowa: O.bryla(pl, b['v'], b['t'], bryla_=id_, mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d, **kw)
+    else: O.dolacz(pl, id_, b['v'], b['t'], mat=mat, strona=strona, czesc=True, zr=zr, barwa2=barwa2, grupa=grupa, **d)
     O.B[id_].update(n=barwa, **({'nazwa': pl} if pl else {})); return id_
 def czysta(b):
     """bez trójkątów zerowych i nieużytych wierzchołków"""
@@ -98,13 +100,14 @@ def plaster(O, wid, p0, u, v, zdj, pola, px, normalna=None, jakosc=88, uprosc=.7
     import io, mozgowie as M; from PIL import Image; from nerwy import slug; import shapely as sh
     p0, u, v = (np.asarray(x, float) for x in (p0, u, v)); nn = np.cross(u, v) if normalna is None else np.asarray(normalna, float); rr = lambda x: [round(float(t), 4) for t in x]; b = io.BytesIO(); Image.fromarray((np.clip(zdj, 0, 1).transpose(1, 0, 2)[::-1]*255+.5).astype('u1')).save(b, 'WEBP', quality=jakosc, method=6)
     O.ZDJ[wid] = dict(webp=b.getvalue(), p0=rr(p0), u=rr(u), v=rr(v), szer=round(zdj.shape[0]*px, 3), wys=round(zdj.shape[1]*px, 3)); f = lambda c: p0+((c[:, :1]-1+.5)*px)*u+((c[:, 1:2]-1+.5)*px)*v; ile = {}
-    for nr, (nz, m) in enumerate(pola.items()):
-        cz = M._wielokaty(np.where(m, 1., -1.) if m.dtype == bool else m, px); vv, tt, pk, o, pow_ = [], [], [], 0, 0.
+    for nr, (nz, m) in enumerate(pola.items()):                             # próg wielkości pola liczy się w pikselach (oc), więc drobne pola na dużym powiększeniu nie znikają
+        oc = max(px, .07); cz = M._wielokaty(np.where(m, 1., -1.) if m.dtype == bool else m, oc); vv, tt, pk, o, pow_ = [], [], [], 0, 0.
         for q in sorted(cz, key=lambda q: -q.area):
             q = q.simplify(uprosc).buffer(0); q = max(q.geoms, key=lambda s: s.area) if q.geom_type != 'Polygon' else q
-            if q.is_empty or q.area*px*px < .02: continue
-            pow_ += q.area; pk += M._wnetrze(q, px); A = np.array([np.asarray(x.exterior.coords)[:3] for x in sh.constrained_delaunay_triangles(q).geoms]); x, ix = np.unique(A.reshape(-1, 2).round(4), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x)
+            if q.is_empty or q.area < 40: continue
+            pow_ += q.area; pk += M._wnetrze(q, oc); A = np.array([np.asarray(x.exterior.coords)[:3] for x in sh.constrained_delaunay_triangles(q).geoms]); x, ix = np.unique(A.reshape(-1, 2).round(4), axis=0, return_inverse=True); vv.append(x); tt.append(ix.reshape(-1, 3)+o); o += len(x)
         if not vv: continue
         X = f(np.concatenate(vv)); tt = np.concatenate(tt); zn = np.einsum('ij,j->i', np.cross(X[tt[:, 1]]-X[tt[:, 0]], X[tt[:, 2]]-X[tt[:, 0]]), nn) < 0; tt[zn] = tt[zn][:, ::-1]; h = .02*nr; bi = f"{O.scena[2:]}/{wid}/{slug(nz)}"
-        O.B[bi] = dict(v=(X+nn*h).astype('f4'), t=tt.astype('u4'), mat='ciecie', strona='L+P' if 0 else 'S', blad=0., n=nazwy.get(nz, nz), zr='wlasne', wid=wid, cz=1, pk=[[round(float(t), 1) for t in q_] for q_ in f(np.array(pk))+nn*h] if pk else [], wys=h, pole=float(pow_*px*px)); O.PL[bi] = dict(n=np.tile(nn.astype('f4'), (len(X), 1))); ile.setdefault(nazwy.get(nz, nz), []).append(bi)
+        m_ = m if m.dtype == bool else m > 0; c_ = zdj[m_].mean(0); c_ = np.clip(c_.mean()+(c_-c_.mean())*2.1, 0, 1); ak = '#%02X%02X%02X' % tuple(int(round(255*float(x))) for x in c_)          # akcent po wybraniu: własna barwa tkanki, tylko pełniejsza
+        O.B[bi] = dict(barwa=ak, v=(X+nn*h).astype('f4'), t=tt.astype('u4'), mat='ciecie', strona='L+P' if 0 else 'S', blad=0., n=nazwy.get(nz, nz), zr='wlasne', wid=wid, cz=1, pk=[[round(float(t), 1) for t in q_] for q_ in f(np.array(pk))+nn*h] if pk else [], wys=h, pole=float(pow_*px*px)); O.PL[bi] = dict(n=np.tile(nn.astype('f4'), (len(X), 1))); ile.setdefault(nazwy.get(nz, nz), []).append(bi)
     O.przek = getattr(O, 'przek', {}); [O.przek.setdefault(slug(k), [k, []])[1].extend(L_) for k, L_ in ile.items()]; return b.getbuffer().nbytes

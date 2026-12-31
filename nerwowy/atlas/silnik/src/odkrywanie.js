@@ -50,7 +50,7 @@ export const Odkrywanie = {
     // bryła z cudzego pliku, której okolica nie wymienia w tlo: przechodząca tędy – cień (.16), znana tylko z przekroju – ukryta
     const domyslnie = B => { B.tlem = false; if (!q || !q.podstawa || !(this.tbS.size + this.tnS.size)) return 'pelny'; const N = this.nazwyBryly(B).filter(S => !S.grupa && this.sk.has(S.klucz)); if (!N.length || N.some(S => !this.tbS.has(S.klucz) && !this.tnS.has(S.klucz))) return 'pelny'; if (N.every(S => this.tnS.has(S.klucz))) return 'brak'; B.tlem = true; return .16; };
     // pole zostan=: części jednej powierzchni (małżowina, klocek skóry) – po wybraniu takiej części reszta nie robi się szklana, tylko przygasa
-    const zost = !!(bry && q && q.zostan && [...bry].every(k => k.includes('/') || q.zostan.includes(k.slice(0, k.indexOf('|')))));
+    const wybB = bry && q && q.zostan ? [...bry].map(k => this.bl.get(k)).filter(B => B && !B.wid) : [], zost = wybB.length > 0 && wybB.every(B => q.zostan.includes(B.id) && wprostWl(B) === 'pelny');
     for (const B of this.bl.values()) {
       const wl = B.wl ? wprostWl(B) : wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); B.osobno = B.war !== 'skora' && (B.wl || wl != null); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
       if (!B.wl && this.zastap && this.zastap.has(B.id)) s = 'brak'; if (!B.wl && B.war === 'mozg' && q && q.podstawa) s = this.gotowe.has(this.pakPodstawy()) ? 'brak' : .3;      // w okolicy mózgowia dawne mózgowie ustępuje wspólnej podstawie

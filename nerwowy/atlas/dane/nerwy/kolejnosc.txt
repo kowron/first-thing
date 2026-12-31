@@ -41,7 +41,9 @@ uklad_limbiczny
 wyspa
 wlokna_polkul
 tetnice_mozgowia
+blednik
 ucho
+powieki_i_lzy
 zatoki_i_wypustki
 zyly_mozgowia
 komory_i_zbiorniki
