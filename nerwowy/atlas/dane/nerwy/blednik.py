@@ -42,7 +42,7 @@ for pl, p, r, poz in [('zachyłek kulisty', (26.6, -82.6, 1507.6), .8, 4), ('zac
 # ——— ślimak przecięty wzdłuż osi wrzecionka ———
 import io; from PIL import Image
 Q = np.load(Path(__file__).parent/'bryly/slimak_przekroj.npz'); ks_ = tuple(Q['ks']); nn_ = np.cross(Q['u'], Q['v']); nn_ = nn_ if nn_[0] > 0 else -nn_
-plaster(O, 'slimak', Q['p0'], Q['u'], Q['v'], np.asarray(Image.open(io.BytesIO(Q['zdj'].tobytes())), 'f4')/255, {str(n): np.unpackbits(Q[f'm{i}'])[:ks_[0]*ks_[1]].reshape(ks_).astype(bool) for i, n in enumerate(Q['nazwy'])}, float(Q['px']), normalna=nn_)
+plaster(O, 'slimak', Q['p0'], Q['u'], Q['v'], np.asarray(Image.open(io.BytesIO(Q['zdj'].tobytes())), 'f4')/255, {str(n): np.unpackbits(Q[f'm{i}'])[:ks_[0]*ks_[1]].reshape(ks_).astype(bool) for i, n in enumerate(Q['nazwy'])}, float(Q['px']), normalna=nn_, spod=True)
 tyl_ = {}
 for i, k in enumerate(('blednik-slimak', 'blednik-osklepek', 'blednik-zakret-podstawny')): b_ = W[k]; f_ = -(b_['v']-Q['p0'])@nn_-.02; g_ = przytnij(np.c_[b_['v'], b_['a'], b_['w']], b_['t'], f_, np.c_[b_['n'], 0*b_['a'], 0*b_['w']], 0.); tyl_[k] = dict(v=g_[0][:, :3], a=g_[0][:, 3], w=g_[0][:, 4], n=g_[2][:, :3], t=g_[1])
 o_ = np.cumsum([0]+[len(x['v']) for x in tyl_.values()]); tk(O, 'ślimak', 'bl-slimak-tyl', dict(t=np.concatenate([x['t']+d for x, d in zip(tyl_.values(), o_)]), **{e: np.concatenate([x[e] for x in tyl_.values()]) for e in 'vnaw'}), KOSC, KOSC2, nowa=False, zr=OE); WSZ.append('bl-slimak-tyl')

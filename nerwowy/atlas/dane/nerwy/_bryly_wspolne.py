@@ -95,12 +95,13 @@ def szum2(ks, mm, px, rng):
     """gładki szum na obrazie: plamki wielkości mm, odchylenie 1"""
     k = max(.6, mm/px/2.2); z = max(1, int(k)); a = nd.gaussian_filter(rng.standard_normal([int(np.ceil(s/z))+8 for s in ks]).astype('f4'), k/z); a = nd.zoom(a, z, order=1)[:ks[0], :ks[1]] if z > 1 else a[:ks[0], :ks[1]]; return (a-a.mean())/a.std()
 rgb = lambda h: np.array([int(h[i:i+2], 16) for i in (1, 3, 5)], 'f4')/255
-def plaster(O, wid, p0, u, v, zdj, pola, px, normalna=None, jakosc=88, uprosc=.7, nazwy={}):
+def plaster(O, wid, p0, u, v, zdj, pola, px, normalna=None, jakosc=88, uprosc=.7, nazwy={}, spod=False):
     """powierzchnia cięcia widoku ze zdjęciem policzonym przy budowaniu: zdj – obraz (kolumny wzdłuż u, wiersze wzdłuż v, 3 barwy 0–1), pola – {nazwa: maska}: każda wycina ze zdjęcia swój kawałek i daje się dotknąć; poza maskami nic nie ma (widać, co leży głębiej)"""
     import io, mozgowie as M; from PIL import Image; from nerwy import slug; import shapely as sh
     p0, u, v = (np.asarray(x, float) for x in (p0, u, v)); nn = np.cross(u, v) if normalna is None else np.asarray(normalna, float); rr = lambda x: [round(float(t), 4) for t in x]; b = io.BytesIO(); Image.fromarray((np.clip(zdj, 0, 1).transpose(1, 0, 2)[::-1]*255+.5).astype('u1')).save(b, 'WEBP', quality=jakosc, method=6)
     O.ZDJ[wid] = dict(webp=b.getvalue(), p0=rr(p0), u=rr(u), v=rr(v), szer=round(zdj.shape[0]*px, 3), wys=round(zdj.shape[1]*px, 3)); f = lambda c: p0+((c[:, :1]-1+.5)*px)*u+((c[:, 1:2]-1+.5)*px)*v; ile = {}
-    for nr, (nz, m) in enumerate(pola.items()):                             # próg wielkości pola liczy się w pikselach (oc), więc drobne pola na dużym powiększeniu nie znikają
+    if spod: pola = {'_spod': np.logical_or.reduce([m if m.dtype == bool else m > 0 for m in pola.values()]), **pola}                    # całe zdjęcie pod polami: drobiny mniejsze od progu nie zostawiają dziur
+    for nr, (nz, m) in enumerate(pola.items(), -1 if spod else 0):                             # próg wielkości pola liczy się w pikselach (oc), więc drobne pola na dużym powiększeniu nie znikają
         oc = max(px, .07); cz = M._wielokaty(np.where(m, 1., -1.) if m.dtype == bool else m, oc); vv, tt, pk, o, pow_ = [], [], [], 0, 0.
         for q in sorted(cz, key=lambda q: -q.area):
             q = q.simplify(uprosc).buffer(0); q = max(q.geoms, key=lambda s: s.area) if q.geom_type != 'Polygon' else q

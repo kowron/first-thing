@@ -44,6 +44,7 @@ tetnice_mozgowia
 blednik
 ucho
 trabka_sluchowa
+jezyk
 powieki_i_lzy
 zatoki_i_wypustki
 zyly_mozgowia
