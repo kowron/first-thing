@@ -14,7 +14,6 @@
 "hipokamp-przekroj": {"skrot":"wolumen","g":[-332.4,-42.2,-10.7,248],"kb":43.8},
 "jadra-poziomo": {"skrot":"wolumen","g":[-140.1,-117.2,140.1,115.9],"kb":64.8},
 "jadro-zebate-z-bliska": {"skrot":"5ad208d201e3","g":[-69,-71,69,73],"kb":31.3},
-"jama-nosowa-boczna": {"skrot":"0b3d5827030e","g":[-109,-101,103,75],"kb":58.2},
 "jezyk": {"skrot":"5354f7a6b0fc","g":[-95.8,-112.6,95.8,116.1],"kb":58.4},
 "jezyk-gora": {"skrot":"model","g":[-95.8,-112.6,95.8,116.1],"kb":45.5},
 "kanal-ledzwiowy": {"skrot":"38e9a64255f6","g":[-65,-173,121,185],"kb":77.2},
@@ -161,7 +160,7 @@
 "ucho-czolowo": {"skrot":"f912d1719b5e","g":[-151.4,-119.5,182.4,141],"kb":106},
 "udo-przekroj": {"skrot":"6a3984b59f72","g":[-137.1,-144.2,85.8,113.5],"kb":94.1},
 "wzgorze-jadra-gora": {"skrot":"c5c8c4c3380d","g":[-95,-115,95,131],"kb":51.9},
-"wzgorze-jadra-przod": {"skrot":"a111210bff3b","g":[-95,-81,105,85],"kb":87.4},
+"wzgorze-jadra-przod": {"skrot":"e5f5b294a23c","g":[-95,-81,105,85],"kb":87.4},
 "zakret-bruzda": {"skrot":"ce6a4d244b98","g":[-165,-101,277,113],"kb":56.3},
 "ziarnistosc": {"skrot":"8f8a23359192","g":[-113,-85,113,89],"kb":57.6}
 }

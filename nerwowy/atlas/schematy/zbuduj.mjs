@@ -7,7 +7,7 @@ import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:z
 import { zapewnij, sprzatnij, plytkiSchematu, KAT as PODKLADY } from './podklady.mjs';
 import { TU, ATLAS, rejestry, sceny, trybySceny, daneSchematu, esbuild, przegladarka, rozbij } from './dane.mjs';
 
-const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 17, LIMIT_OBRAZOW = 270 * 1024, NAJWIECEJ_OBRAZOW = 44;                     // strona ma limit plików: na schematy przypada najwyżej 70 (UMOWA, p. 1)
+const LIMIT_PACZKI = 170 * 1024, NAJWIECEJ_PACZEK = 17, LIMIT_OBRAZOW = 285 * 1024, NAJWIECEJ_OBRAZOW = 51;                     // strona ma limit plików: na schematy przypada najwyżej 70 (UMOWA, p. 1)
 const kb = n => (n / 1024).toFixed(1), gz = b => zlib.gzipSync(b, { level: 9 }).length;
 const wspolne = { bundle: true, minify: true, format: 'iife', target: ['es2020', 'safari15'], legalComments: 'none', charset: 'utf8', logLevel: 'silent', loader: { '.webp': 'dataurl', '.png': 'dataurl', '.json': 'json' } };
 /** w paczkach rdzeń nie jest powielany: import z rdzen/klocki.js zamienia się na obiekt AtlasSchematy.klocki */
@@ -44,7 +44,7 @@ export async function zbuduj(lista, wyj, { wszystko = false, podglad = !wszystko
   const nr = {}; for (const q of P) { const ile = P.filter(x => x.swiat === q.swiat).length; q.nazwa = `r-${q.swiat}` + (ile > 1 ? '-' + (nr[q.swiat] = (nr[q.swiat] || 0) + 1) : ''); W[q.nazwa + '.js'] = await paczka(es, q.nazwa, q.L); for (const s of q.L) s.paczka = q.nazwa; }
   // podkłady przekrojów: malują się tylko brakujące; obrazy używane razem trafiają do wspólnych paczek p-*.js, a schemat wczytuje tylko swoje
   if (wszystko) await sprzatnij(S.flatMap(s => s.pl.map(p => p.id))); const GR = zapewnij(S.flatMap(s => s.pl), { log }), OB = new Map(); let lim = LIMIT_OBRAZOW, B = []; for (const s of S) for (const p of s.pl) if (GR[p.id] && !OB.has(p.id)) { const w = 'data:image/webp;base64,' + fs.readFileSync(path.join(PODKLADY, p.id + '.webp')).toString('base64'); OB.set(p.id, { w, waga: w.length }); }
-  if (OB.size) for (;;) { B = []; for (const [id, q] of OB) { const b = B[B.length - 1]; if (b && b.waga + q.waga <= lim) { b.L.push(id); b.waga += q.waga; } else B.push({ waga: q.waga, L: [id] }); } if (B.length <= NAJWIECEJ_OBRAZOW) break; lim *= 1.15; }
+  if (OB.size) for (;;) { B = []; for (const [id, q] of OB) { const b = B[B.length - 1]; if (b && b.waga + q.waga <= lim) { b.L.push(id); b.waga += q.waga; } else B.push({ waga: q.waga, L: [id] }); } if (B.length <= NAJWIECEJ_OBRAZOW) break; lim *= 1.02; }
   B.forEach((b, i) => { b.nazwa = 'p-' + (i + 1); W[b.nazwa + '.js'] = Buffer.from(`self.AtlasSchematy.obrazy({${b.L.map(id => `${JSON.stringify(id)}:{g:${JSON.stringify(GR[id])},url:"${OB.get(id).w}"}`).join(',')}});`); }); const wPaczce = id => B.find(b => b.L.includes(id))?.nazwa;
   for (const f in W) fs.writeFileSync(path.join(wyj, f), W[f]);
   // co da się wybrać na gotowym rysunku – pytamy sam rysunek
