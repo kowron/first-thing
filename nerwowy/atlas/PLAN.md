@@ -494,3 +494,14 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Obwodowy: nerw jarzmowy poprowadzony od nowa (`2e050e1`).
 - Nie sprawdzone po odchudzaniu: telefon (porównanie przed/po), czas do pierwszego obrazu (wyniki sprzeczne na obciążonej maszynie),
   próby wyboru i widoków dla dróg zmysłów. Szyja głęboka ma 114 poleceń rysowania, splot szyjny 93 (cel 90).
+
+### 31.12, 17:35 czasu warszawskiego – na polecenie użytkownika zatrzymane 4 punkty (limit okna na 90%)
+
+- Zatrzymani: autor wyglądu schematów (trwał pełny przebieg próby 324 schematów – do powtórzenia później, to praca mechaniczna dla
+  tańszego modelu) i autor rdzenia (kończył próbę wyboru i zasięgi jąder).
+- Zostawione niedokończone, do podjęcia po 19:10:
+  - rdzeń: w prywatnej kopii autora (`rdzen2/repo` w katalogu roboczym poza repozytorium) są 2 zatwierdzone, niewypchnięte commity
+    (m.in. zasięgi jąder ruchowych) – przejrzeć, przełożyć na bieżącą gałąź, scalić, sprawdzić, wypchnąć;
+  - schematy: w prywatnej kopii autora (`sch/wt`) dwa pliki z niezatwierdzonymi zmianami (`schematy/KONTROLA_ANATOMII.md`,
+    `schematy/rdzen/rodziny/splot.js`) – obejrzeć i dokończyć albo odrzucić; pełny przebieg próby bez skrótów nadal do zrobienia.
+- Wspólny katalog czysty. Pracują dalej: autor obwodowego (sama anatomia) i wysyłka nr 3 – 3 punkty.
