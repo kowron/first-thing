@@ -624,3 +624,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowy pomocnik (średni wysiłek, 1 pkt): przegląd wagi całego atlasu po zmianach i odchudzenie stanów ponad budżet.
 - Punkty: 7/7 (zmysły–wygląd 2; rdzeń, tułów–resztki, głowa–resztki, kadry, waga po 1).
 - Kolejka na 2 wolne punkty: kości obwodowe w naturalnych barwach; potem wygląd komór.
+
+### 01.01 00:33 – rdzeń: odcinki, kadry i próby oddane
+- Ostatni commit `e703bf8`. Odcinki L1–Co rdzenia ustawione zgodnie ze scenami (S1–S3 przy dolnej połowie Th12, `48b624d`), korzenie kończą się w tych samych otworach; wnętrze rdzenia: uwagi prób 19 → 0 na tablecie i 33 → 0 na telefonie; drogi korowo-jądrowa, oliwkowa i rdzeniowo-móżdżkowa (w „całości”) mieszczą się w kadrze. Punkt 1 kontroli anatomii zamknięty.
+- Przyjęte bez zmian: w węźle startowym „mózgowie” drogi sięgające rdzenia wychodzą dołem kadru – to kadr mózgowia, całość pokazuje węzeł „całość”.
+- Nie obejrzałem arkusza `wizja/rdzen-odcinki-przed-po.jpg` (różnica mała). Po `efa76ba` próby wyboru w rdzeniu nie były powtarzane – wejdzie w przegląd 5B.
+- Punkty: 6/7 (zmysły–wygląd 2; tułów–resztki, głowa–resztki, kadry, waga po 1). Wolny punkt czeka na drugi – kości obwodowe w naturalnych barwach.
