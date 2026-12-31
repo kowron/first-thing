@@ -22,6 +22,8 @@ WIDOKI = {
     'cialo-przod': dict(az=0, sr=(0, -80, 780), okno=(700, 1760), sk=.2, gladko=[(0, 740, 105, 13)]), 'cialo-tyl': dict(az=180, sr=(0, -80, 780), okno=(700, 1760), sk=.2),
     'tulow-przod': dict(az=0, sr=(0, -80, 1150), okno=(520, 640), sk=.42), 'tulow-tyl': dict(az=180, sr=(0, -80, 1130), okno=(520, 660), sk=.42),
     'glowa-bok': dict(bryly=GLOWA, az=90, sr=(0, -90, 1530), okno=(290, 300), sk=.9, tnij=lambda v: v[:, 0] > -20, gladko=[(-84, 28, 26, 6)]), 'glowa-tyl': dict(bryly=GLOWA, az=180, sr=(0, -90, 1530), okno=(270, 300), sk=.9, gladko=[(24, 38, 40, 9), (70, 12, 30, 7)]),
+    'piramida-tyl': dict(bryly=[('kosc-skroniowa', 'L', 'kosc')], az=212, el=14, sr=(43, -74, 1523), okno=(100, 84), sk=2.7, zanik=9, dziury=0), 'piramida-gora': dict(bryly=[('kosc-skroniowa', 'L', 'kosc')], az=0, el=76, sr=(43, -84, 1540), okno=(84, 92), sk=2.7, zanik=9, dziury=0),
+    'piramida-dol': dict(bryly=[('kosc-skroniowa', 'L', 'kosc')], az=0, el=-86, sr=(44, -80, 1530), okno=(84, 92), sk=2.7, zanik=9, dziury=0),
     'szyja-przod': dict(az=0, sr=(0, -90, 1380), okno=(420, 230), sk=.7),
 }
 @njit(cache=True)
