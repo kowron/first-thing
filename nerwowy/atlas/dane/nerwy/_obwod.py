@@ -61,10 +61,13 @@ def skora_dokola(O, widok, skrot, tlo, pola, os_=None, strona='L+P', id='tlo', b
     v, t, n, a_, o = [], [], [], [], 0                                          # spód leży dokładnie pod skórą, więc brzeg dochodzi do niego bez szczelin
     for b in (c, *pola): m = np.asarray(b['n'], float); m = m/np.maximum(np.linalg.norm(m, axis=1), 1e-6)[:, None]; v.append(b['v']-m*grubosc); t.append(np.asarray(b['t'])[:, ::-1]+o); n.append(-m); a_.append(np.asarray(b['a'], float)*.85 if 'a' in b else np.full(len(m), .85)); o += len(m)
     dodaj(O, None, f'{skrot}-{id}-spod', dict(v=np.concatenate(v), t=np.concatenate(t), n=np.concatenate(n), a=np.concatenate(a_)), 'tkanka', '#C98F7C', [widok], skrot, **wsp)
-def mapa_skory(O, plik, widok, barwy, skrot, os_=None, nowe={}, inaczej={}, od_z=-1e9):
+def mapa_skory(O, plik, widok, barwy, skrot, os_=None, nowe={}, inaczej={}, od_z=-1e9, jasno=()):
     """płaty skóry z bryly/<plik>.npz: klucz = identyfikator nerwu, który czuje to pole; „tlo” – skóra dokoła, która miękko znika; nowe – {klucz: pola struktury}, gdy pole jest osobną strukturą; inaczej – {klucz: struktura, do której pole należy w tym widoku}"""
     W = wczytaj_tk(plik)
-    if 'tlo' in W: skora_dokola(O, widok, skrot, W['tlo'], [b for k, b in W.items() if k != 'tlo' and k[0] != '_'], os_, od_z=od_z)
+    for k in jasno:                                                             # płat oglądany od spodu (pod pachą): druga strona w tej samej barwie, bez cienia zagłębienia i bez spodu – inaczej wisi jako brunatny pasek
+        q = W[k]; v, m, tr = np.asarray(q['v'], float), np.asarray(q['n'], float), np.asarray(q['t']); m = m/np.maximum(np.linalg.norm(m, axis=1), 1e-6)[:, None]; a_ = np.maximum(np.asarray(q['a'], float), .92)
+        W[k] = dict(q, v=np.concatenate([v, v-m*.6]), n=np.concatenate([m, -m]), a=np.r_[a_, a_], t=np.concatenate([tr, tr[:, ::-1]+len(v)]), **({'w': np.r_[q['w'], q['w']]} if 'w' in q else {}))
+    if 'tlo' in W: skora_dokola(O, widok, skrot, W['tlo'], [b for k, b in W.items() if k != 'tlo' and k[0] != '_' and k not in jasno], os_, od_z=od_z)
     for k, b in W.items():
         if k in ('tlo', '_podszewka'): continue
         if k[0] != '_': dodaj(O, nazwa(inaczej.get(k, k)), f'{skrot}-{k}', b, 'pole', barwy[k], [widok], skrot, SKORA, grupa=skrot, os_=os_, nowa=nowe.get(k))

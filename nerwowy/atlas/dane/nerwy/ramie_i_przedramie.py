@@ -53,8 +53,8 @@ O.karta('nerw mięśniowo-skórny', skad='pęczek boczny splotu ramiennego', por
 # ——— mapa skóry (s. 28–29, 45–46, 68–70, 75, 85–86): pola liczy _obwod_robocze/licz_skora.py reka ———
 from _obwod import *
 O.widok['nazwa'] = 'nerwy'
-mapa_skory(O, 'obw_reka', 's-skora-konczyny-gornej', {'nerwy-nadobojczykowe': B4, 'nerw-skorny-boczny-ramienia': B2, 'nerw-skorny-tylny-ramienia': S2, 'nerw-skorny-przysrodkowy-ramienia': S1, 'nerw-miedzyzebrowo-ramienny': S4, 'nerw-skorny-przysrodkowy-przedramienia': B1, 'nerw-skorny-boczny-przedramienia': S1, 'nerw-skorny-tylny-przedramienia': B3, 'nerw-posrodkowy': B2, 'nerw-lokciowy': S2, 'galaz-powierzchowna-nerwu-promieniowego': S5, 'galaz-grzbietowa-reki': B5}, 'skora-kg', os_=0., od_z=1212.)
-O.dodaj_widok('s-skora-konczyny-gornej', 'mapa skóry', tyt='Kończyna górna', az=8, el=2, cel=(196, -85, 1015), szer=300, wys=770, strona=0, gleb=False, tlo={**CICHO, 'skora-kg': 'pelny'}, zostan=['skora-kg'], przez=.92, napisow=10, tel=dict(cel=(214, -85, 1010), szer=230, wys=760))
+mapa_skory(O, 'obw_reka', 's-skora-konczyny-gornej', {'nerwy-nadobojczykowe': B4, 'nerw-skorny-boczny-ramienia': B2, 'nerw-skorny-tylny-ramienia': S2, 'nerw-skorny-przysrodkowy-ramienia': S1, 'nerw-miedzyzebrowo-ramienny': S4, 'nerw-skorny-przysrodkowy-przedramienia': B1, 'nerw-skorny-boczny-przedramienia': S1, 'nerw-skorny-tylny-przedramienia': B3, 'nerw-posrodkowy': B2, 'nerw-lokciowy': S2, 'galaz-powierzchowna-nerwu-promieniowego': S5, 'galaz-grzbietowa-reki': B5}, 'skora-kg', os_=0., od_z=1212., jasno=('nerw-miedzyzebrowo-ramienny',))
+O.dodaj_widok('s-skora-konczyny-gornej', 'mapa skóry', tyt='Kończyna górna', az=20, el=2, cel=(196, -85, 1015), szer=300, wys=770, strona=0, gleb=False, tlo={**CICHO, 'skora-kg': 'pelny'}, zostan=['skora-kg'], przez=.92, napisow=10, tel=dict(cel=(214, -85, 1010), szer=230, wys=760))
 # ——— mięśnie według nerwu (s. 45–46, 50, 60, 66, 80, 82–85) ———
 MW = miesnie_nerwow(O, 's-miesnie-konczyny-gornej', {
     'nerw-pachowy': (BM['ochra'], ['naramienny-obojczykowa', 'naramienny-barkowa', 'naramienny-grzebieniowa', 'obly-mniejszy']),
