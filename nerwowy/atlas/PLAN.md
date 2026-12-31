@@ -375,3 +375,14 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nie weszło (powstało po zbudowaniu): ucho jako jeden preparat z każdej strony (`51a7ed5`, `5e3416c`), nerwy ręki w nocy, lżejsza podstawa czaszki, pierwsze poprawki po kontroli anatomii.
 - Do wyjaśnienia: pomiar pierwszego otwarcia na tablecie 32 s (poprzednio 3,5 s), telefon 10 s (7,8 s) – możliwe obciążenie maszyny; pomocnik mierzy obie wersje na przemian (tura 3 arkuszy, razem z oglądem rdzenia, znaku wczytywania i spaceru w nocy).
 - Zauważone: długie preparaty rdzenia wychodzą pod tytuł i pasek widoków (dla autora rdzenia); podobne barwy w legendach mięśni (przekazane autorowi widoków obwodowych).
+
+## 31.12, ok. 13:20 – widoki obwodowe skończone (163/163); autor wyglądu schematów przy układzie w pionie
+
+- Widoki obwodowe: 14 nowych, 3 dokończone, 2 poprawki wyglądu (`2bf0a5b` … `6207f20`). Obejrzałem mięśnie według nerwu, dermatomy, mapę skóry ramienia i otwory podstawy czaszki – przyjęte (mięśnie wyglądają jak mięśnie, kość jak kość; mapy skóry w stonowanych barwach). Początki nerwów VII–XII przechodzą teraz przez swoje otwory. Barwy legend mięśni rozsunięte.
+- Słabe (zostaje): nos i podniebienie tylko dwa nerwy; brak zatoki skalistej dolnej w otworze szyjnym; brak mięśni wyrazowych poza policzkowym; postrzępiony zanik brzegu skóry; dermatomy – dwa małe pola krzyżowe mylą się przy dotknięciu.
+- Niesprawdzone przez autora: arkusze, pełny `widoki.mjs` w 6 okolicach, `o-cala-postac`; pion i telefon tylko w 9 widokach.
+- Okolice ponad cel wagi (tys. trójkątów): szyja głęboka 2119, splot ramienny 1932, twarz głęboka 1336, splot szyjny 1323, oczodół 1224, cała postać 1050 – odchudzanie w kolejce (po zwolnieniu punktów).
+- Wypadek ze schowkiem gita: schowek jest wspólny dla wszystkich kopii roboczych; autor widoków trafił przez `git stash pop` na cudzy wpis (`stash@{0}`, zmiany okolic mózgowia i silnika). Nic nie zatwierdzono, wpis został; autor mózgowia uprzedzony. Zasada od teraz: żadnego ręcznego schowka; plan zapisuję z osobnej małej kopii (`scratchpad/plan-wt`), nie ze wspólnego katalogu.
+- Obciążenie maszyny 15–30 – testy idą wolno; pomiary czasu przy takim obciążeniu są niemiarodajne.
+- Wznowiony autor wyglądu schematów: wieloplanszowe w pionie, `s-drogi-rdzeniowe-krotsze`, odsyłacze wzgórza na telefonie, napisy poniżej 11 px, dwa słabe rysunki.
+- Pracują: ucho (max), mózgowie, zmysły, kontrola anatomii, wygląd schematów (Opus), arkusze tura 3 (Sonnet) = 11 punktów.
