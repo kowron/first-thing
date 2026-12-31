@@ -57,8 +57,15 @@ export async function otworz(el, o = {}) {
   // ——— miejsca ———
   const guziki = MIEJSCA.map(m => h('button', { type: 'button', role: 'radio', 'data-m': m.id, onclick: () => { wybierz(null); if (S.mapa) naStacje(m.id); else idz(m.id); } }, m.n)); miejsca.append(h('div', { class: 'su-miejsca-rz an-szklo' }, guziki));
   const porada = m => (m.orb ? (dotyk ? 'Przeciągnij, żeby obrócić. Dwa palce przybliżają.' : 'Przeciągnij, żeby obrócić. Kółko przybliża.') : dotyk ? 'Lewy kciuk chodzi, prawy rozgląda się. Dotknij struktury, żeby zobaczyć jej nazwę.' : 'Chodzenie: WASD albo strzałki, skok: spacja, rozglądanie: przeciąganie myszą. Kliknij strukturę, żeby zobaczyć jej nazwę.');
-  /** pasek, który się nie mieści (telefon), przesuwa się tak, żeby zaznaczone miejsce było na środku; rusza się tylko sam pasek */
-  function przewin(plynnie = true) { const b = guziki.find(q => q.getAttribute('aria-checked') === 'true'); if (!b || miejsca.scrollWidth <= miejsca.clientWidth) return; const q = b.getBoundingClientRect(), r = miejsca.getBoundingClientRect(); miejsca.scrollTo({ left: miejsca.scrollLeft + q.left - r.left - (r.width - q.width) / 2, behavior: plynnie && !bez ? 'smooth' : 'auto' }); }
+  /** pasek, który się nie mieści (telefon), przesuwa się tak, żeby zaznaczone miejsce było na środku; rusza się tylko sam pasek.
+   *  Ruch liczymy sami: płynne przewijanie przeglądarki przy wolnym rysowaniu 3D potrafi w ogóle nie ruszyć i pasek zostaje na poprzednim miejscu. */
+  let ruch = 0;
+  function przewin(plynnie = true) {
+    const b = guziki.find(q => q.getAttribute('aria-checked') === 'true'); cancelAnimationFrame(ruch); if (!b || miejsca.scrollWidth <= miejsca.clientWidth) return;
+    const q = b.getBoundingClientRect(), r = miejsca.getBoundingClientRect(), od = miejsca.scrollLeft, cel = Math.max(0, Math.min(miejsca.scrollWidth - miejsca.clientWidth, od + q.left - r.left - (r.width - q.width) / 2));
+    if (!plynnie || bez) { miejsca.scrollLeft = cel; return; }
+    const t0 = performance.now(), krok = () => { const t = Math.min(1, (performance.now() - t0) / 320); miejsca.scrollLeft = od + (cel - od) * t * (2 - t); if (t < 1) ruch = requestAnimationFrame(krok); }; ruch = requestAnimationFrame(krok);
+  }
   const zaznaczM = id => { for (const b of guziki) b.setAttribute('aria-checked', String(b.dataset.m === id)); przewin(); };
   function ustMiejsce(m) { if (S.m === m && S.byl) return; S.m = m; rada.textContent = porada(m); S.byl = true; root.classList.toggle('su-orbita', !!m.orb); zaznaczM(m.id); rysGore(); }
   let kier = ''; function rysGore() { gora.replaceChildren(guzik('wroc', '', () => cofnij() || na.wyjscie?.(), { 'aria-label': 'Wróć do atlasu' }), h('div', { class: 'an-tytul' }, h('h2', { class: !S.mapa && S.m.t.length > 16 ? 'an-dlugi' : null }, S.mapa ? 'Ucho z zewnątrz' : S.m.t), h('p', { class: 'an-pol' }, S.mapa ? 'jesteś tu: ' + miejsceMapy().n.toLowerCase() : 'ucho prawe', h('span', { class: 'su-kier' }, S.mapa ? '' : kier))), guzik('jezyk', urz() === 'telefon' ? '' : 'Łacina', () => { S.jezyk = S.jezyk === 'la' ? 'pl' : 'la'; rysGore(); N.odswiez(); }, { 'aria-pressed': String(S.jezyk === 'la'), 'aria-label': 'Nazwy łacińskie' })); }
