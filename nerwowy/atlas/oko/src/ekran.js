@@ -12,7 +12,7 @@ export function opisKarty(id) {
   const k = K[id]; if (!k) return null; const od = i => (K[i] ? { t: Wielka(K[i].pl), id: i } : Wielka(KARTY.nazwy[i] || i)), W = [];
   if (k.czyn) W.push({ znak: 'ruch', tytul: 'Czynność', zdanie: k.czyn }); if (k.zaop) W.push({ znak: 'galaz', tytul: 'Zaopatruje', zdanie: k.zaop.join(', ') }); if (k.unerw) W.push({ znak: 'galaz', tytul: 'Unerwienie', lista: k.unerw.map(od), otwarte: k.unerw.length < 4 }); if (k.przy) W.push({ znak: 'trasa', tytul: 'Przyczepy', lista: k.przy, otwarte: true });
   if (k.cz) W.push({ znak: 'czesci', tytul: 'Części', lista: k.cz.map(od), otwarte: k.cz.length < 6 }); if (k.r) W.push({ znak: 'nalezy', tytul: 'Należy do', lista: [od(k.r)], otwarte: true }); if (k.wym) W.push({ znak: 'nalezy', tytul: 'Wymiary', zdanie: k.wym });
-  return { tytul: Wielka(k.pl), la: k.la || '', wiersze: W, zrodlo: 'Bochenek, ' + k.s };
+  return { tytul: Wielka(k.pl), la: k.la || '', wiersze: W, zrodlo: k.s };
 }
 /** o = { motyw, bez, jezyk: () => 'pl' | 'la', struktura, widok, ui: { h, rysujKarte }, przyciski: id => [elementy], dane: nazwa => obietnica danych, na: { wybor, widok, blad } } */
 export async function otworz(el, o) {

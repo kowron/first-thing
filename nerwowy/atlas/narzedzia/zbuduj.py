@@ -177,7 +177,7 @@ def zloz(druk=True):
 
 
 # źródła modeli: każda paczka zawiera dane z jednego źródła i niesie jego podpis i licencję
-ZRODLA = {'wlasne': dict(n='opracowanie własne według Bochenka na bryłach BodyParts3D', lic=None)}
+ZRODLA = {'wlasne': dict(n='opracowanie własne na bryłach BodyParts3D', lic=None)}
 def zrodla(): f = DANE/'zrodla.json'; return {**ZRODLA, **(json.loads(f.read_text()) if f.exists() else {})}
 
 
