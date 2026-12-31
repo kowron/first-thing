@@ -394,3 +394,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Wpis w schowku był autora mózgowia; nic nie przepadło.
 - Ten sam autor odchudza teraz ciężkie okolice: cała postać (1050 tys.), szyja głęboka (2119), splot ramienny (1932), twarz głęboka (1336), splot szyjny (1323), oczodół (1224); cel 450 tys. w widoku domyślnym.
 - Pracują: ucho (max), zmysły, kontrola anatomii, wygląd schematów, odchudzanie (Opus), arkusze tura 3 (Sonnet) = 11 punktów.
+
+## 31.12, ok. 14:00 – poprawki zmysłów przyjęte; tura 3 arkuszy; druga wysyłka dnia w toku
+
+- Zmysły (`55aadd3`, `adce964`, `3024d64`, `547726a`): gałka w „Powieki i łzy” z tęczówką, źrenicą i rogówką (obejrzałem – przyjęte), podpisy pętla/wir/łuk, Skóra 5,06 → 0,98 MB na wejściu (2,14 mln → 356 tys. trójkątów), Błędnik 1,56 → 0,65 MB. Przyczyna dociągania cudzych paczek: błąd silnika (lista paczek liczona ze starego tła), poprawiony w `atlas.js` i `widoki.js` dla wszystkich okolic. Niesprawdzone przez autora: pełne scalenie i `wybor.mjs` na dużych okolicach po tej zmianie – dodane jako bramki wysyłki.
+- Tura 3 arkuszy (`4a5db9e`): czas pierwszego otwarcia `5200913` → `29c15fa` mierzony na przemian: tablet 18,4 → 20,0 s, telefon 17,7 → 19,3 s (maszyna obciążona) – kilka–kilkanaście procent wolniej, nie wielokrotnie; 32 s z wysyłki to obciążenie. Znak wczytywania działa (12/12), bywa pusty na zrzucie.
+- Usterka na stronie: „Wnętrze rdzenia” – wybór ze szukania lub z listy daje pusty ekran (6 z 14 pozycji). Autor rdzenia wznowiony: przyczyna, rozszerzenie `wybor.mjs` o wybór ze szukania i z listy na próbce wszystkich okolic, kadry długich preparatów, drobne opisy.
+- Dla powłoki i spaceru (czeka na wolny punkt pomocnika): pusta pigułka wczytywania i blade nazwy pod nią; poświata tytułu spaceru w nocy na telefonie; pasek miejsc urwany na telefonie poziomo.
+- Wysyłka nr 2 w toku (agent wysyłki, najnowszy stan gałęzi, dodatkowe bramki: `wybor.mjs` na dużych okolicach, 60 okolic, ucho po obróceniu).
+- Pracują: ucho (max), kontrola anatomii, wygląd schematów, odchudzanie, rdzeń (Opus), wysyłka (Sonnet) = 11 punktów.
