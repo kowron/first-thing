@@ -132,7 +132,7 @@ function rysujKore(q, p, d, { duzy, cele }) {
 
 /** podpisy płytki: [{ n, cel, x, y, wazne, poziom }] – pola z nazwą i zaznaczone drogi; punkty w układzie płytki */
 export function podpisyPlytki(p, { strona = 1, drogi = [], bez = [], tylko = null } = {}) {
-  if (p.czesci) { const M = new Map(); for (const c of p.czesci) for (const q of podpisyPlytki(c.p, { strona, drogi, bez, tylko })) { const k = q.cel || q.n, w = { ...q, x: q.x * (c.s || 1) + c.x, y: q.y * (c.s || 1) + c.y, dol: 0 }; if (M.has(k)) (M.get(k).inne ||= []).push([w.x, w.y]); else M.set(k, w); } return [...M.values()].sort((a, b) => a.y - b.y); }
+  if (p.czesci) { const M = new Map(); for (const [cz, c] of p.czesci.entries()) for (const q of podpisyPlytki(c.p, { strona, drogi, bez, tylko })) { const k = q.cel || q.n, w = { ...q, x: q.x * (c.s || 1) + c.x, y: q.y * (c.s || 1) + c.y, dol: 0, cz }; if (M.has(k)) (M.get(k).inne ||= []).push([w.x, w.y]); else M.set(k, w); } return [...M.values()].sort((a, b) => a.y - b.y); }
   const L = p.pola.filter(s => s.n && !s.bezNazwy && !bez.includes(s.cel) && !drogi.includes(s.cel) && (!tylko || tylko.includes(s.cel))).map(s => { const [x, y] = srodekPola(s, p.bezOdbicia); return { n: s.n, cel: s.cel, x, y, poziom: s.poziom, cicho: s.cicho, srodek: s.srodek }; });
   for (const id of drogi) { const s = drogaNaPlytce(p, id); if (!s || !s.n || bez.includes(id)) continue; const [x, y] = srodekPola(s, p.bezOdbicia), z = p.bezOdbicia ? 1 : s.nieskrzyzowana ? -strona : strona; L.push({ n: s.n, cel: id, x: x * z, y, wazne: 1, dol: s.podpis === 'dol' || (z < 0 && !s.nieskrzyzowana), poziom: s.poziom }); }
   return L.sort((a, b) => a.y - b.y);
