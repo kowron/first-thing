@@ -193,6 +193,7 @@
 - 31.12 – **TUŁÓW, KOŃCZYNY I MAPY SKÓRY PO PRZEGLĄDZIE** (`078a916` … `3fef137`): „31 par i ogon koński” od tyłu z otwartym kanałem i zbliżeniami odcinków; jama brzuszna z aortą, odnogami przepony i nerkami; sześć grup mięśni w kończynach; mapy skóry ucięte czysto; wybór na mapie całego ciała zostaje na mapie.
   - Nowe pola (zgodne wstecz): `wyborTu=1` w `widok` okolicy – nerw, który przez nią tylko przechodzi, dostaje kadr z części leżącej w okolicy (`wKadrzeOkolicy` w `wybor.js`); `tyt=` w widoku – własny tytuł na ekranie; `wybierz` w węźle nici może być listą – kolejne dotknięcia legendy przechodzą po nerwach grupy; `grupy=` w `miesnie_nerwow()`.
   - Legenda do sześciu barw (`an-zwarta`) stoi na telefonie i na tablecie w pionie w rzędach pod obrazem, a `marginesy()` rezerwuje na nią miejsce; dłuższa (Twarz, pola Heada) zostaje po staremu.
+  - Telefon poziomo (wysokość ekranu poniżej 480 px, klasa `an-niski`): przełącznik widoków stoi w prawym dolnym rogu, a okolica może mieć własny kadr w polu `niski=` (ma go Udo).
   - `skora_dokola()` w `_obwod.py`: skóra dokoła pól ucięta 20 mm od nich, z krawędzią grubości skóry i spodem. Materiału „zanik” mapy skóry już nie używają. Dermatomy S4 i S5 łapią dotyk także tuż obok siebie (`malePole` w `wybor.js`).
 
 ## Pomiar płynności (wydanie robocze)
