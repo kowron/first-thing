@@ -43,15 +43,15 @@ Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 
 ### Zmysły, oko, spacer
 
-1. Powieki i łzy · wszystkie widoki z gałką · wszystkie: brak tęczówki i źrenicy; skóra to klocek o zaokrąglonych rogach – td okolice-11, -12, tn okolice-05, pd okolice-11.
+1. Powieki i łzy · wszystkie widoki z gałką · wszystkie: brak tęczówki i źrenicy; skóra to klocek o zaokrąglonych rogach – td okolice-11, -12, tn okolice-05, pd okolice-11. → **poprawione** (`55aadd3`): tęczówka, źrenica, przejrzysta rogówka z odblaskiem i rąbkiem; skóra jest owalnym płatem, który zanika ku brzegowi.
 2. Cała postać · Zmysły · tablet poziomo, dzień i noc: nie ma „trąbki słuchowej” (kropki ani nazwy) – td powloka-01. → **poprawione** (`f0281e3`): nazwy okolic nie podlegają limitowi ani odstępowi kropek; sześć okolic otwiera się na czterech urządzeniach.
-3. Skóra · pętla, wir, łuk · wszystkie: trzy odciski bez nazw „pętla”, „wir”, „łuk” (są tylko grzebienie i dermatoglify) – td okolice-14, tn okolice-06.
-4. Skóra · naskórek z bliska · tablet: cały ekran jasny, blade nazwy na różu słabo czytelne – td okolice-14, tn okolice-06.
-5. Trąbka słuchowa · od gardła · tablet: bardzo blisko, ściana ucięta – td okolice-15.
+3. Skóra · pętla, wir, łuk · wszystkie: trzy odciski bez nazw „pętla”, „wir”, „łuk” (są tylko grzebienie i dermatoglify) – td okolice-14, tn okolice-06. → **poprawione** (`55aadd3`): każdy wzór ma własny podpis i kartę.
+4. Skóra · naskórek z bliska · tablet: cały ekran jasny, blade nazwy na różu słabo czytelne – td okolice-14, tn okolice-06. → **poprawione** (`55aadd3`, `3024d64`): płytka bez tkanki podskórnej, nazwy na tle.
+5. Trąbka słuchowa · od gardła · tablet: bardzo blisko, ściana ucięta – td okolice-15. → **poprawione** (`55aadd3`): cała ściana w kadrze; po wyborze chrząstki mięśnie bledną.
 6. Spacer · przewód, przedsionek, jama sutkowa · pion i telefon: przełącznik „w środku / z zewnątrz” zasłania nazwy („przewód słuchowy zewnętrzny chrzęstny”, „zachyłek eliptyczny”); na telefonie tytuł „Przewód słuchowy zew…” ucięty – pd ucho-01, tel ucho-01. → **poprawione** (`0a70d03`, `4c9a87e`): na telefonie i w pionie przełącznik po prawej, nazwy go omijają, tytuł się mieści.
 7. Spacer · karta młoteczka · pion: karta zachodzi na przełącznik – pd ucho-01. → **poprawione** (`0a70d03`): z otwartą kartą przełącznik staje po lewej.
-8. Spacer · jama bębenkowa · telefon: żadnej nazwy na ekranie – tel ucho-01.
-9. Oko · oczodół · telefon: mały model, dużo pustego – tel oko-01.
+8. Spacer · jama bębenkowa · telefon: żadnej nazwy na ekranie – tel ucho-01. → **poprawione** (`adce964`): na ekranie pionowym spacer zaczyna od widoku młoteczka i błony, na starcie 2–4 nazwy.
+9. Oko · oczodół · telefon: mały model, dużo pustego – tel oko-01. → **poprawione** (`adce964`): bryła na całą szerokość, nazwy na miękkim tle.
 10. Oko: przełącznik „gałka / oczodół” na telefonie i tablecie w pionie ustawia teraz powłoka (koniec `silnik/powloka/powloka.css`) – warto przenieść do `oko/src/oko.css`. → **poprawione** (`c67570e`), wygląd bez zmian.
 
 ### Schematy (`schematy/`)
@@ -106,7 +106,7 @@ Załatwione w międzyczasie: na `6c288fd` `scal` kończył się dwoma błędami 
 
 ## Oko (`oko/`)
 
-1. gałka · warstwy · karta: wygaszone warstwy to duże jasne półprzezroczyste krążki wychodzące poza ekran – w nocy rażą (noc oko-01). **w nocy poprawione, potwierdzone na arkuszu** (krążki przygaszone; `tura2-tablet-noc-oko/oko-01`); **w dzień nadal jest** wielkie blade koło za ekran (td oko-01)
+1. gałka · warstwy · karta: wygaszone warstwy to duże jasne półprzezroczyste krążki wychodzące poza ekran – w nocy rażą (noc oko-01). **w nocy poprawione, potwierdzone na arkuszu** (krążki przygaszone; `tura2-tablet-noc-oko/oko-01`); **w dzień nadal jest** wielkie blade koło za ekran (td oko-01) → **w dzień poprawione** (`adce964`): sąsiednie warstwy ledwo widoczne
 2. Drobne, komputer: przy otwartej karcie (naczynia, nerwy) lewa kolumna nazw jest wąska i łamie je na 3–4 wiersze (komp oko-01). **poprawione, potwierdzone na arkuszu** (komputer, zrzut z tury 2)
 
 ## Ucho (`spacer/`)
