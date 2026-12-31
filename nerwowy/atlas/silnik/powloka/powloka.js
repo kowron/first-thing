@@ -70,7 +70,7 @@ export class Powloka {
   brakBryl() {
     const A = this.A, sp = A.D.spis; if (!sp || this.oko.otwarty || this.spacer.otwarty || this.schematy.otwarty) return false; const zdj = A.sk && (A.widokTeraz() || {}).zdj;
     return Object.entries(sp.paczki).some(([n, p]) => !A.gotowe.has(n) && (!p.tryb || p.tryb === A.tryb) && (p.typ === 'zdjecie' ? n === zdj && !(A.zdjZle && A.zdjZle.has(n))
-      : p.typ === 'bryly' && (p.wlasne ? !!A.sk && (p.id || []).some(id => A.potrzebna(id)) : !p.lod && !p.od && A.wToku.has(n))));
+      : p.typ === 'bryly' && (p.wlasne ? !!A.sk && (p.id || []).some(id => A.potrzebna(id, n)) : !p.lod && !p.od && A.wToku.has(n))));
   }
   /** nić widać od wejścia do narysowania klatki z bryłami; jeśli od dłuższej chwili nic się nie pobiera (np. brak sieci), gaśnie */
   znakCzekania() {

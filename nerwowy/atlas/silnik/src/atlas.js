@@ -37,6 +37,7 @@ const MAKS_NERWOW = 6000, MAKS_BRYL = 4096, MATERIAL = { wlokna: 1, plyn: 2, cie
 const zmieszaj = (a, b, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
 const kopia = x => JSON.parse(JSON.stringify(x));
 
+const WSPOLNE_NAZWY = new Set(['istota-biala']);
 export class Atlas {
   constructor(el, o = {}) {
     this.el = el; this.o = o; this.na = o.na || {}; this.W = naloz(kopia(WYGLAD), o.wyglad || {}); this.bez = matchMedia('(prefers-reduced-motion: reduce)').matches; el.classList.add('an'); this.plotno = document.createElement('canvas'); this.plotno.className = 'an-plotno'; el.prepend(this.plotno);
@@ -107,7 +108,8 @@ export class Atlas {
     for (let i = 0; i < 3; i++) s.ust(n, 4 + i, k[i]);
   }
   dodajBryle(o, P) {
-    const k = o.id + '|' + o.str; let B = this.bl.get(k); if (!B) { B = { k, id: o.id, str: o.str, n: o.n, la: o.la, g: o.g, war: warstwaBryly(o.id, o.g), o3: [0, 0, 0], mat: o.mat, wl: P.nazwa.startsWith('bryly-'), baza: P.nazwa.startsWith('bryly-mozgowie'), ...(this.cechy[o.id] || {}), kt: o.kt, b: o.b, kp: 0, kd: 0, w: 0, p: 0, kpC: 0, kdC: 0, wC: 0, pC: 0, lod: [] }; this.bl.set(k, B); } B.lod[P.lod] = o; o.B = B; B.zmLod = true; this.stanBryly(o); if (B.wid || B.cale) this.sB.ust(o.nr, 19, 1);
+    // dawna istota biała (paczka mozg) ma ten sam identyfikator co istota biała wspólnej podstawy, a to dwie różne bryły: dawna dostaje znak „~”
+    if (!P.nazwa.startsWith('bryly-') && WSPOLNE_NAZWY.has(o.id)) o.id = '~' + o.id; const k = o.id + '|' + o.str; let B = this.bl.get(k); if (!B) { B = { k, id: o.id, str: o.str, n: o.n, la: o.la, g: o.g, war: warstwaBryly(o.id, o.g), o3: [0, 0, 0], mat: o.mat, wl: P.nazwa.startsWith('bryly-'), baza: P.nazwa.startsWith('bryly-mozgowie'), wspolna: P.nazwa === 'bryly-pien' || (this.D.spis.wejscie || []).includes(P.nazwa), ...(this.cechy[o.id] || {}), kt: o.kt, b: o.b, kp: 0, kd: 0, w: 0, p: 0, kpC: 0, kdC: 0, wC: 0, pC: 0, lod: [] }; this.bl.set(k, B); } B.lod[P.lod] = o; o.B = B; B.zmLod = true; this.stanBryly(o); if (B.wid || B.cale) this.sB.ust(o.nr, 19, 1);
   }
   stanBryly(o) {
     const wv = this.wBar && this.barwaWidoku(o), s = this.sB, n = o.nr, T = this.W.motywy[this.mot].bryly, nat = this.wNat && !P0(o) && NATURALNE[o.g], mtk = o.mat === 'miesien-tk' || (nat && (o.g === 'miesien' || o.g === 'sciegno')), tkN = nat || (this.wTk || o.mat === 'tkanka' || o.mat === 'pole' || o.mat === 'miesien-tk') && (this.D.spis && this.D.spis.tkanki || {})[o.id], tk = tkN && wv ? zmieszaj(tkN, wv, this.wMies() ? .54 : .42) : tkN, wl = tk || wv || (this.D.spis && this.D.spis.barwy || {})[o.id], wloknista = tk && (o.mat === 'pasmo' || o.mat === 'wlokna'), mat = tk ? 'tkanka' : wv ? 'jadro' : T[o.mat] ? o.mat : T[o.g] ? o.g : 'narzad', m = T[mat], q = this.W.kule, kul = q.wlaczone && this.kuleM, j = Math.pow(m.jasnosc || 1, 2.2);
@@ -201,7 +203,8 @@ export class Atlas {
     const fb = 1 - Math.exp(-dt / (this.bez ? 1 : this.W.ruch.warstwa / 3.2)), b = this.sB; { const c = this.rozplywTeraz() ? 1 : 0, s = this.pasS || 0; if (s !== c) { this.pasS = this.bez || Math.abs(c - s) < .02 ? c : s + (c - s) * fb; r = true; } } for (const B of this.bl.values()) { let z = false; for (const [a, c] of [['kp', 'kpC'], ['kd', 'kdC'], ['w', 'wC'], ['p', 'pC']]) { const d = B[c] - B[a]; if (d) { B[a] = Math.abs(d) < .006 ? B[c] : B[a] + d * fb; z = true; } } if (z || B.zmLod) { r = true; B.zmLod = false; const akt = this.lodDla(B); for (const o of B.lod) if (o) { const j = o === akt; b.ust(o.nr, 0, j ? B.kp : 0); b.ust(o.nr, 1, B.w); b.ust(o.nr, 2, B.p); b.ust(o.nr, 3, j ? B.kd : 0); } } }
     for (const [a, c] of [['poleS', 'poleC'], ['mapaS', 'mapaC']]) { const d = this[c] - this[a]; if (d) { this[a] = Math.abs(d) < .006 ? this[c] : this[a] + d * fb; r = true; } } const d = this.oknoC - this.oknoS; if (d) { this.oknoS = Math.abs(d) < .01 ? this.oknoC : this.oknoS + d * f; r = true; } if (r) this.napisy.trzeba = true; return r;
   }
-  lodDla(B) { return (this.lodWys && B.lod[1]) || B.lod[0] || B.lod[1]; }
+  /** kształt bryły na teraz: dokładny z bliska, zgrubny z daleka i wtedy, gdy bryła jest tylko bladym szkłem w tle (pole lekka, ustawia je tloCele) */
+  lodDla(B) { return (this.lodWys && !(B.lekka && B.lod[0]) && B.lod[1]) || B.lod[0] || B.lod[1]; }
 
   rysuj() {
     const { gl, K, P, uNe, uBr } = this; this.sN.wyslij(); this.sB.wyslij(); const w = this.plotno.width, h = this.plotno.height, px = K.f, prz = this.prze.uni, mot = this.W.motywy[this.mot], sel = this.wyb && this.oknoS > .01 && this.wyb.b, ck = this.cialoK; this.wywolan = 0; Siatka.trojkaty = 0;
