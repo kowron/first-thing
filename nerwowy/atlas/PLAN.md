@@ -386,3 +386,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Obciążenie maszyny 15–30 – testy idą wolno; pomiary czasu przy takim obciążeniu są niemiarodajne.
 - Wznowiony autor wyglądu schematów: wieloplanszowe w pionie, `s-drogi-rdzeniowe-krotsze`, odsyłacze wzgórza na telefonie, napisy poniżej 11 px, dwa słabe rysunki.
 - Pracują: ucho (max), mózgowie, zmysły, kontrola anatomii, wygląd schematów (Opus), arkusze tura 3 (Sonnet) = 11 punktów.
+
+## 31.12, ok. 13:40 – poprawki mózgowia z tury 2 przyjęte; odchudzanie ciężkich okolic ruszyło
+
+- Mózgowie: wszystkie 17 punktów tury 2 i punkty 2–4 z tury 1 (`92ea049` siodło, `5933156` hak, `2284cac` zaznaczenia i karta w pionie, `acb7aab` kadry, `1655444` widmo w wyspie). Obejrzałem siodło i arkusz kadrów: siodło to matowa kość z otoczeniem, kadry pokazują, gdzie się jest – przyjęte.
+- Zostaje: część nazw na tkance (koło tętnicze, nerwy III i VIII, przegroda, przekroje wzgórza na telefonie); wzgórze lekko ucięte w „drogi do przysadki”; przerwa w podświetleniu drogi piramidowej przy skrzyżowaniu; kanciaste szwy siodła z bliska. Niesprawdzone: pion w nocy, komputer.
+- Wpis w schowku był autora mózgowia; nic nie przepadło.
+- Ten sam autor odchudza teraz ciężkie okolice: cała postać (1050 tys.), szyja głęboka (2119), splot ramienny (1932), twarz głęboka (1336), splot szyjny (1323), oczodół (1224); cel 450 tys. w widoku domyślnym.
+- Pracują: ucho (max), zmysły, kontrola anatomii, wygląd schematów, odchudzanie (Opus), arkusze tura 3 (Sonnet) = 11 punktów.
