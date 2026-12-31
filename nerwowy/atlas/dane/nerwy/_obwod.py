@@ -28,6 +28,9 @@ def kreska(O, pl, plik, klucz, widok, skrot, os_=None, barwa='#8A5570', nowa=Non
     dodaj(O, pl, f'{skrot}-{klucz.strip("_")}', wczytaj_tk(plik)[klucz], 'tkanka', barwa, [widok], skrot, grupa=skrot, os_=os_, nowa=nowa)
 # ——— mięśnie według nerwu ———
 MIESIEN = '#9E554B'                                                          # ta sama barwa co NATURALNE.miesien w silnik/src/atlas.js
+# odcienie grup: od jasnej ochry po ciemną śliwkę. Kładzione na barwie mięśnia z siłą MOC_B, więc mięsień zostaje mięśniem, a grupy różnią się i odcieniem, i jasnością (także w nocy). Obok siebie – w legendzie i na ciele – stoją barwy możliwie odległe
+MOC_B = .54                                                                    # ta sama liczba w stanBryly() w silnik/src/atlas.js
+BM = {'ochra': '#F3CE8E', 'karmin': '#BE2B4C', 'sliwka': '#43246A', 'pomarancz': '#DE9148', 'roz': '#FBBACB', 'brunat': '#3A1E10', 'oliwka': '#A8A83E', 'lila': '#B396E0', 'cegla': '#AE4630', 'lupek': '#5C6A8E', 'krem': '#FFF1D6', 'bordo': '#6A0826', 'brzoskwinia': '#F2A884', 'noc': '#231B44', 'malwa': '#A63C86'}
 def mieszaj(a, b, k): x, y = ([int(h[i:i+2], 16) for i in (1, 3, 5)] for h in (a, b)); return '#%02X%02X%02X' % tuple(round(p*(1-k)+q*k) for p, q in zip(x, y))
 def miesnie_nerwow(O, widok, spis, skrot, os_=0., krotko={}):
     """spis: {nerw (identyfikator z rejestru): (barwa, [bryły postaci], {część z obw_miesnie.npz: nazwa})}. Zwraca pola widoku: miesnieN, barwy, tlo – mięsień wygląda jak mięsień, a nerw przesuwa tylko odcień całej grupy; mięśnie dzielone między dwa nerwy mają dwie części"""
@@ -37,8 +40,8 @@ def miesnie_nerwow(O, widok, spis, skrot, os_=0., krotko={}):
             if m not in jest: O.uw.append(f'mięśnie według nerwu: nie ma bryły {m}'); continue
             MN.setdefault(n, []).append(m); BW[m] = barwa; TL[m] = 'pelny'
         for k, nm in (cz[0] if cz else {}).items():
-            i = f'{skrot}-{k}'; b = {x: z[f'{k}|{x}'] for x in 'vtna'}; b = dict(v=b['v'], t=b['t'].astype('u4'), n=b['n']/127., a=b['a']/255.); O.bryla(None, b['v'], b['t'], n=b['n'], a=b['a'], wl=z[f'{k}|wl'], bryla_=i, mat='miesien-tk', strona='L+P', czesc=True, zr='bp3d', grupa=skrot, paczka=skrot, tylko=[widok], nm=nm); O.B[i].update(n=mieszaj(MIESIEN, barwa, .42), nazwa=nm, os=os_, kt=kotwice(b['v'], b['t'], b['n'])); MN.setdefault(n, []).append(i); TL[i] = 'pelny'
-    return dict(miesnieN=MN, barwy=BW, tlo={**CICHO, **TL, 'kosc': 'pelny', 'lopatka': 'pelny', 'obojczyk': 'pelny', 'kosci_reki': 'pelny', 'kosci_nogi': 'pelny'}, naturalne=1, przez=.9, nic=[dict(id='m-'+n, n=krotko.get(n) or nazwa(n), barwa=mieszaj(MIESIEN, b[0], .62), wybierz=n) for n, b in spis.items()])
+            i = f'{skrot}-{k}'; b = {x: z[f'{k}|{x}'] for x in 'vtna'}; b = dict(v=b['v'], t=b['t'].astype('u4'), n=b['n']/127., a=b['a']/255.); O.bryla(None, b['v'], b['t'], n=b['n'], a=b['a'], wl=z[f'{k}|wl'], bryla_=i, mat='miesien-tk', strona='L+P', czesc=True, zr='bp3d', grupa=skrot, paczka=skrot, tylko=[widok], nm=nm); O.B[i].update(n=mieszaj(MIESIEN, barwa, MOC_B), nazwa=nm, os=os_, kt=kotwice(b['v'], b['t'], b['n'])); MN.setdefault(n, []).append(i); TL[i] = 'pelny'
+    return dict(miesnieN=MN, barwy=BW, tlo={**CICHO, **TL, 'kosc': 'pelny', 'lopatka': 'pelny', 'obojczyk': 'pelny', 'kosci_reki': 'pelny', 'kosci_nogi': 'pelny'}, naturalne=1, przez=.9, nic=[dict(id='m-'+n, n=krotko.get(n) or nazwa(n), barwa=mieszaj(MIESIEN, b[0], .66), wybierz=n) for n, b in spis.items()])
 # ——— nerwy w podstawie czaszki (s. 170–172, 210–215, 222, 227–229, 238–242): odcinek od mózgowia przez kość. Podstawa czaszki (licz_czaszka.py) ma otwory wycięte wzdłuż tych samych punktów ———
 DROGI = {'nerw-twarzowy': [(9.1, -77, 1505.8), (12.7, -78.5, 1506.9), (16.4, -80.3, 1508.2), (19.8, -82.5, 1509.6), (22.7, -85.6, 1511), (25.9, -87.6, 1511.3), (28.1, -85.8, 1510.8), (30, -84.6, 1509.4), (32.4, -81.8, 1507.2), (33.6, -79.5, 1503.5), (33.9, -78.9, 1499), (34.3, -79.6, 1494), (34.8, -80, 1489.5), (36.4, -80.6, 1485.4), (41, -80.8, 1482), (46, -85, 1480.4)],
     'nerw-przedsionkowo-slimakowy': [(8.6, -74.6, 1504), (12.5, -76.6, 1505), (17, -79.4, 1506.5), (21, -82.6, 1508)],
