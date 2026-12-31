@@ -1,6 +1,6 @@
 // Tętniczka wchodząca w korę w powiększeniu: pajęczynówka, jama podpajęczynówkowa z beleczkami, opona miękka, błona graniczna gleju,
 // przestrzeń okołonaczyniowa dokoła naczynia, kończąca się przed naczyniami włosowatymi.
-// Układ warstw porównany z opisem w Bochenku (t. IV, s. 447, 461); szerokości przesadzone dla czytelności, ryciny nie przerysowywano.
+// Układ warstw porównany z opisem w podręczniku (t. IV, s. 447, 461); szerokości przesadzone dla czytelności, ryciny nie przerysowywano.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 export default podklad({

@@ -1,5 +1,5 @@
 // Ściana przyśrodkowa jamy bębenkowej (błona zdjęta): wzgórek ze splotem bębenkowym; z boku nerw przedsionkowo-ślimakowy w przewodzie słuchowym
-// wewnętrznym. Własny rysunek, schematyczny; skład splotu według Bochenka (t. V, s. 222–223).
+// wewnętrznym. Własny rysunek, schematyczny; skład splotu według podręcznika (t. V, s. 222–223).
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const n = (p, s) => pas(p, s);

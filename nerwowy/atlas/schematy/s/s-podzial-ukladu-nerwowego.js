@@ -1,4 +1,4 @@
-// Dwie części (ośrodkowa i obwodowa), a przez obie przechodzi warstwa autonomiczna (t. IV, s. 3–4; t. V, s. 248–250)
+// Dwie części (ośrodkowa i obwodowa), a pod nimi autonomiczna, z podpisem, że należy do obu (t. IV, s. 3–4; t. V, s. 248–250)
 import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
@@ -8,6 +8,7 @@ export default polaczenia({
     |
     |
     mozgowie = mózgowie | rdzen-kregowy = rdzeń kręgowy | nerwy-czaszkowe = nerwy czaszkowe | nerwy-rdzeniowe = nerwy rdzeniowe | zwoje = zwoje
+    | | ~obie = należy do obu powyższych | |
     mozgowie#osrodki = ośrodki w mózgowiu | rdzen-kregowy#osrodki = ośrodki w rdzeniu | pien-wspolczulny = pień współczulny | sploty-ukladu-autonomicznego = sploty autonomiczne |
     |
     |
@@ -16,20 +17,22 @@ export default polaczenia({
     mozgowie = mózgowie | nerwy-czaszkowe = nerwy czaszkowe
     rdzen-kregowy = rdzeń kręgowy | nerwy-rdzeniowe = nerwy rdzeniowe
     | zwoje = zwoje
-    | |
+    ~obie = należy do obu |
     mozgowie#osrodki = ośrodki w mózgowiu | pien-wspolczulny = pień współczulny
     rdzen-kregowy#osrodki = ośrodki w rdzeniu | sploty-ukladu-autonomicznego = sploty autonomiczne
   `,
   ramki: {
     'nerwy': ['nerwy-czaszkowe', 'nerwy-rdzeniowe'],
-    'uklad-nerwowy-osrodkowy': ['mozgowie', 'rdzen-kregowy', 'mozgowie#osrodki', 'rdzen-kregowy#osrodki'],
-    'uklad-nerwowy-obwodowy': ['nerwy', 'zwoje', 'pien-wspolczulny', 'sploty-ukladu-autonomicznego'],
+    'uklad-nerwowy-osrodkowy': ['mozgowie', 'rdzen-kregowy'],
+    'uklad-nerwowy-obwodowy': ['nerwy', 'zwoje'],
     'uklad-nerwowy-autonomiczny': ['mozgowie#osrodki', 'rdzen-kregowy#osrodki', 'pien-wspolczulny', 'sploty-ukladu-autonomicznego'],
   },
   polaczenia: ``,
   grupy: {
     'polkule-mozgu': ['mozgowie'], 'pien-mozgu': ['mozgowie'], 'mozdzek': ['mozgowie'], 'zwoj-rdzeniowy': ['zwoje'], 'zwoj-troisty': ['zwoje'], 'zwoje-pnia-wspolczulnego': ['pien-wspolczulny'],
     'zwoje-przywspolczulne-nerwow-czaszkowych': ['zwoje'], 'opony': ['uklad-nerwowy-osrodkowy'],
+    // ośrodki, pień i sploty świecą też z częścią, do której należą
+    'uklad-nerwowy-obwodowy': ['pien-wspolczulny', 'sploty-ukladu-autonomicznego'],
   },
   karty: {
     'uklad-nerwowy-osrodkowy': { opis: 'Mózgowie i rdzeń kręgowy, otoczone oponami.', zrodlo: 't. IV, s. 3' },

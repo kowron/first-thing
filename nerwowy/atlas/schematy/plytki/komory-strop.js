@@ -1,6 +1,6 @@
 // Przekrój czołowy przez część środkową komór bocznych i komorę trzecią, w powiększeniu (obie strony).
 // Kolejność tworów dna (od boku: trzon jądra ogoniastego, prążek krańcowy z żyłą, blaszka przytwierdzona, splot, sklepienie) i ściany
-// porównane z opisem w Bochenku (t. IV, s. 334); strop komory trzeciej według s. 338. Ryciny nie przerysowywano.
+// porównane z opisem w podręczniku (t. IV, s. 334); strop komory trzeciej według s. 338. Ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const L = (p) => p.map(([x, y]) => [-x, y]);                              // odbicie na lewą stronę

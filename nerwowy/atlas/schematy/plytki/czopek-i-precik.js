@@ -1,6 +1,6 @@
 // Czopek i pręcik w powiększeniu, każdy ze swoją drogą dalej: człon zewnętrzny (stos krążków), człon wewnętrzny, jądro, zakończenie,
 // komórka dwubiegunowa i zwojowa; pręciki zbiegają się po kilka na jedną komórkę, czopek w dołku łączy się pojedynczo.
-// Budowa porównana z opisem w Bochenku (t. V, s. 530–534); proporcje poglądowe, ryciny nie przerysowywano.
+// Budowa porównana z opisem w podręczniku (t. V, s. 530–534); proporcje poglądowe, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const kol = { rz: '#C88FA2', cz: '#A86E94' };

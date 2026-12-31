@@ -1,5 +1,5 @@
 // Soczewka przecięta wzdłuż osi (przód po lewej): torebka, nabłonek tylko z przodu i przy równiku, pas jądrzasty, kora i jądro o układzie
-// warstw włókien, szwy w jądrze. Cechy porównane z opisem w Bochenku (t. V, s. 546–550); powierzchnia tylna bardziej wypukła, ryciny nie przerysowywano.
+// warstw włókien, szwy w jądrze. Cechy porównane z opisem w podręczniku (t. V, s. 546–550); powierzchnia tylna bardziej wypukła, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const r = v => Math.round(v * 10) / 10;

@@ -1,5 +1,5 @@
 // Część chrzęstna trąbki słuchowej w przekroju poprzecznym, w spoczynku i przy łykaniu (z boku od trąbki po prawej). Własny rysunek; kształt chrząstki,
-// szczelina i działanie mięśni porównane z opisem w Bochenku (t. V, s. 429–432); ryciny nie przerysowywano.
+// szczelina i działanie mięśni porównane z opisem w podręczniku (t. V, s. 429–432); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const gron = (x, y) => [[0, 0], [4, 3], [-4, 3], [1, 6]].map(([dx, dy]) => elipsa(x + dx, y + dy, 2.7, 2.4));

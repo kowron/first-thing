@@ -1,5 +1,5 @@
 // Naczynia opony miękkiej w powiększeniu: płyn jamy podpajęczynówkowej omywa żyłki i włośniczki biegnące w oponie miękkiej.
-// Droga odpływu porównana z opisem w Bochenku (t. IV, s. 467); rysunek schematyczny z wiedzy ogólnej.
+// Droga odpływu porównana z opisem w podręczniku (t. IV, s. 467); rysunek schematyczny z wiedzy ogólnej.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 export default podklad({

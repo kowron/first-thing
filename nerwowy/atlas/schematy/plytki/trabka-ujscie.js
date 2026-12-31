@@ -1,4 +1,4 @@
-// Ujście gardłowe trąbki widziane od strony gardła: trójkątny otwór pod wałem trąbkowym. Własny rysunek; opis: Bochenek t. V, s. 430–432.
+// Ujście gardłowe trąbki widziane od strony gardła: trójkątny otwór pod wałem trąbkowym. Własny rysunek; opis: t. V, s. 430–432.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default podklad({

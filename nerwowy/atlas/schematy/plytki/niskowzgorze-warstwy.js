@@ -1,6 +1,6 @@
 // Niskowzgórze w powiększeniu (przekrój czołowy, przyśrodek po lewej): od góry wzgórze, pęczek wzgórzowy, warstwa niepewna, pęczek soczewkowy
 // i jądro niskowzgórzowe; z tyłu jego miejsce zajmuje istota czarna, a przyśrodkowo jądro czerwienne.
-// Kolejność warstw porównana z opisem w Bochenku (t. IV, s. 297); kształty z wiedzy ogólnej, ryciny nie przerysowywano.
+// Kolejność warstw porównana z opisem w podręczniku (t. IV, s. 297); kształty z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default tyl => podklad({

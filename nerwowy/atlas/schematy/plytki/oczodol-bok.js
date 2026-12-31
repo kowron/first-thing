@@ -1,5 +1,5 @@
 // Oczodół przecięty z boku (przód po lewej): ściany kostne, okostna, przegroda, pochewka gałki, mięśnie z powięziami i tłuszcz. Własny rysunek;
-// osłony i ich przyczepy porównane z opisem w Bochenku (t. V, s. 571–573); ryciny nie przerysowywano.
+// osłony i ich przyczepy porównane z opisem w podręczniku (t. V, s. 571–573); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const R = Math.PI / 180, na = (r, a, cx = 34) => [cx + r * Math.cos(a * R), r * Math.sin(a * R)], luk = (r, a, b, n = 16) => Array.from({ length: n + 1 }, (_, i) => na(r, a + (b - a) * i / n));

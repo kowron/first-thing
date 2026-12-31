@@ -1,5 +1,5 @@
 // Naskórek w powiększeniu (skóra gruba): od błony podstawnej ku powierzchni – warstwa podstawna z melanocytami, kolczysta, ziarnista, jasna
-// i zrogowaciała (część zbita i oddzielająca się). Kolejność i cechy warstw porównane z opisem w Bochenku (t. V, s. 319–324); ryciny nie przerysowywano.
+// i zrogowaciała (część zbita i oddzielająca się). Kolejność i cechy warstw porównane z opisem w podręczniku (t. V, s. 319–324); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const r = v => Math.round(v * 10) / 10;

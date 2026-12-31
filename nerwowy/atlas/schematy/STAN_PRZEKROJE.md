@@ -25,7 +25,7 @@ Wygląd i klocki gotowe: rysunek ma wyglądać jak preparat (WIZJA.md, p. 20). I
 
 „Drogi”, które są schematami połączeń (bez podkładu). Czas: ok. 25 min. Arkusz: `_robocze/arkusz-paczka-1.png`. Zbudowanych schematów po paczce: 191, pominiętych przy budowie: 0, `kontrola.mjs wszystko` i `kontrola_tekst.mjs` czyste. Jedyna zmiana wspólnego kodu: w `rodziny/polaczenia.js` kreska może kończyć się na węźle-podpisie.
 
-Do sprawdzenia w Bochenku (z wiedzy ogólnej albo z opisu sceny, nie czytane): unerwienie jądra n. podjęzykowego narysowane tylko ze strony przeciwnej (`s-droga-korowo-jadrowa`); układ węzłów w `s-jadro-nerwu-bloczkowego`, `s-petla-gamma`, `s-luk-odruchowy`.
+Do sprawdzenia w podręczniku (z wiedzy ogólnej albo z opisu sceny, nie czytane): unerwienie jądra n. podjęzykowego narysowane tylko ze strony przeciwnej (`s-droga-korowo-jadrowa`); układ węzłów w `s-jadro-nerwu-bloczkowego`, `s-petla-gamma`, `s-luk-odruchowy`.
 
 ### Paczki 2 i 3 – zrobione
 
@@ -88,7 +88,7 @@ Opis sceny ma nazwy i strony; niżej: co ma być na rysunku · z czego to złoż
 - `s-opona-twarda` – pola jako przezroczyste owale, czaszka mała.
 - `s-przysadka-sasiedztwo`, `s-zatoka-jamista`, `s-przedmurze-i-torebki`, `s-torebka-somatotopia` – prostokątne wycinki z twardą krawędzią.
 - `s-oczodol-przekroj-czolowy`, `s-trabka-sluchowa`, `s-trabka-sluchowa-miesnie` – gęste, schematyczne, trudno odczytać bryłę.
-- `s-skrzyzowania-pnia`, `s-wstegi`, `s-drogi-rdzeniowe-krotsze` – wiele maleńkich przekrojów, dużo pustego miejsca.
-- `s-prazki-kory`, `s-narzad-spiralny`, `s-kora-mozdzku-warstwy`, `s-warstwy-kory`, `s-czopki-i-preciki` – blade, płaskie pasy i bloki histologiczne.
+- `s-prazki-kory`, `s-kora-mozdzku-warstwy`, `s-warstwy-kory`, `s-czopki-i-preciki` – blade, płaskie pasy i bloki histologiczne.
 - `s-odnoga-mozgu`, `s-skora-naczynia`, `s-soczewka` – płaskie barwne pola, zygzaki albo pierścienie zamiast tkanki.
 
+Poprawione po przeglądzie arkuszy: groty nici w tonach pochodnych w barwie linii (`schematy.css`), ramki w `s-podzial-ukladu-nerwowego` bez nakładania, duże płytki ze spisem (opcja `numery: 1` rodziny „przekroj”) w `s-wstegi`, `s-skrzyzowania-pnia`, `s-drogi-rdzeniowe-krotsze`, `s-narzad-spiralny` bez kreski na brzegu. Źródło na karcie to samo „t. …, s. …” (`kontrola_tekst.mjs` pilnuje).

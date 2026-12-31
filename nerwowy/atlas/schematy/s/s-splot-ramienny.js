@@ -1,4 +1,4 @@
-// Splot ramienny (lewy, od przodu). Bochenek, t. V, s. 36–46 i 83–84; do porównania ryc. 19–21 (s. 37, 41).
+// Splot ramienny (lewy, od przodu). Źródło: t. V, s. 36–46 i 83–84; do porównania ryc. 19–21 (s. 37, 41).
 // Każda nić = włókna z jednego korzenia do jednego nerwu; odcień złota mówi, z którego korzenia. Koniec nerwu pokazuje na przekroju, z czego się składa.
 import { schemat, waskiSplot } from '../rdzen/klocki.js';
 

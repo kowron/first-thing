@@ -1,5 +1,5 @@
 // Skrawek półkuli w przekroju: kora na zakrętach, w ścianach i na dnie bruzd, włókna śródkorowe, łukowate krótkie i długie;
-// obok widok z góry na zakręt przejściowy. Układ włókien według opisu w Bochenku (t. IV, s. 396), udział kory ukrytej w bruzdach – s. 342.
+// obok widok z góry na zakręt przejściowy. Układ włókien według opisu w podręczniku (t. IV, s. 396), udział kory ukrytej w bruzdach – s. 342.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 const S = [[-150, -46], [-136, -68], [-110, -76], [-88, -66], [-80, -44], [-76, 0], [-75, 30], [-71, 30], [-69, 0], [-64, -46], [-54, -68], [-32, -78], [-10, -68], [-2, -44], [1, 6], [2, 42], [7, 42], [8, 22], [5, 14], [8, 6], [12, -46], [22, -68], [44, -76], [66, -66], [74, -44], [78, -6], [79, 22], [84, 22], [85, -6], [90, -46], [100, -66], [118, -72], [138, -62], [150, -44]];

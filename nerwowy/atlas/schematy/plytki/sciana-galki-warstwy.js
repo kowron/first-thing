@@ -1,5 +1,5 @@
 // Wycinek tylnej ściany gałki w dużym powiększeniu, od zewnątrz (góra) do ciała szklistego. Własny rysunek; kolejność i skład warstw porównane
-// z opisem w Bochenku (t. V, s. 513–515); grubości wyrównane dla czytelności, ryciny nie przerysowywano.
+// z opisem w podręczniku (t. V, s. 513–515); grubości wyrównane dla czytelności, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 let z = 23; const los = () => (z = (z * 16807) % 2147483647) / 2147483647;

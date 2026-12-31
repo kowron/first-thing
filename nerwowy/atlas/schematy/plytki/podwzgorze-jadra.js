@@ -1,5 +1,5 @@
 // Jądra podwzgórza w powiększeniu: połowa przekroju czołowego przez guz popielaty (przyśrodek po lewej, komora trzecia jako szpara).
-// Układ i nazwy jąder porównane z opisem w Bochenku (t. IV, s. 287, 290); wielkość i granice orientacyjne, ryciny nie przerysowywano.
+// Układ i nazwy jąder porównane z opisem w podręczniku (t. IV, s. 287, 290); wielkość i granice orientacyjne, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const B = { brzeg: ['#7A5560', 1, .5] };

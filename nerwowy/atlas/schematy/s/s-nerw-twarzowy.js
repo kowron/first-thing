@@ -1,4 +1,4 @@
-// Nerw twarzowy (VII), prawy, widok z boku. Bochenek, t. V, s. 212–220; do porównania ryc. 107–109 (s. 213–216).
+// Nerw twarzowy (VII), prawy, widok z boku. Źródło: t. V, s. 212–220; do porównania ryc. 107–109 (s. 213–216).
 // Pień to trzy rodzaje nici: ruch (malina), czucie i smak (chaber), przywspółczulne (pomarańcz). Widać, które włókna odchodzą w której gałęzi i co zostaje.
 import { schemat, waskieDrzewko } from '../rdzen/klocki.js';
 

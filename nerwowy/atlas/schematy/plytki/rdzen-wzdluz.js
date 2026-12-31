@@ -1,5 +1,5 @@
 // Kanał środkowy: rdzeń przecięty wzdłuż (płaszczyzna czołowa) oraz okolica kanału z bliska. Opis kanału, wyściółki i komory końcowej
-// porównany z Bochenkiem (t. IV, s. 58, 68, 75); kształty i szerokości przesadzone dla czytelności, ryciny nie przerysowywano.
+// porównany z podręcznikiem (t. IV, s. 58, 68, 75); kształty i szerokości przesadzone dla czytelności, ryciny nie przerysowywano.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 const r = v => Math.round(v * 10) / 10;

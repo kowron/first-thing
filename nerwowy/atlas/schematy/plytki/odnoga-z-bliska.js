@@ -1,5 +1,5 @@
 // Sam półksiężyc odnogi mózgu w powiększeniu: istota biała pasm i istota czarna od strony nakrywki. Lewa strona rysunku – przyśrodkowa.
-// Kształt i kolejność pasm porównane z opisem w Bochenku (t. IV, s. 239–240); ryciny nie przerysowywano.
+// Kształt i kolejność pasm porównane z opisem w podręczniku (t. IV, s. 239–240); ryciny nie przerysowywano.
 import { podklad, pas } from '../rdzen/klocki.js';
 
 const DW = [[-150, -20], [-110, 10], [-55, 40], [0, 50], [55, 40], [110, 10], [150, -20]], ZW = [[-156, -6], [-122, 56], [-64, 98], [0, 110], [64, 98], [122, 58], [156, -8]];

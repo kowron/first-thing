@@ -1,5 +1,5 @@
 // Ściana jelita w bloku warstw, światło u góry: błona śluzowa z kosmkami, podśluzowa, mięśniówka okrężna i podłużna, surowicza.
-// Kolejność warstw i położenie splotów porównane z opisem w Bochenku (t. V, s. 265–266); grubości przybliżone.
+// Kolejność warstw i położenie splotów porównane z opisem w podręczniku (t. V, s. 265–266); grubości przybliżone.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 const r = v => Math.round(v * 10) / 10;

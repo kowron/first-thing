@@ -1,4 +1,4 @@
-// Małżowina uszna od strony bocznej z pełną rzeźbą (przód po lewej). Własny rysunek; części i ich położenie porównane z opisem w Bochenku
+// Małżowina uszna od strony bocznej z pełną rzeźbą (przód po lewej). Własny rysunek; części i ich położenie porównane z opisem w podręczniku
 // (t. V, s. 387–388); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 

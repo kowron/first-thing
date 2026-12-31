@@ -1,5 +1,5 @@
 // Błona bębenkowa od strony przewodu (lewa, przód po lewej) w pierścieniu skóry przewodu. Własny rysunek; bieg rękojeści młoteczka, pępek, część wiotka
-// i stożek świetlny porównane z opisem w Bochenku (t. V, s. 401–402); ryciny nie przerysowywano.
+// i stożek świetlny porównane z opisem w podręczniku (t. V, s. 401–402); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default podklad({

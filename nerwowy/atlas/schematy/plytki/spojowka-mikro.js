@@ -1,4 +1,4 @@
-// Ściana spojówki w dużym powiększeniu: nabłonek z komórkami śluzowymi i blaszka właściwa. Własny rysunek; budowa porównana z opisem w Bochenku (t. V, s. 562–563).
+// Ściana spojówki w dużym powiększeniu: nabłonek z komórkami śluzowymi i blaszka właściwa. Własny rysunek; budowa porównana z opisem w podręczniku (t. V, s. 562–563).
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 let z = 41; const los = () => (z = (z * 16807) % 2147483647) / 2147483647;

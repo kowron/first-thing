@@ -1,6 +1,6 @@
 // Przysadka w przekroju strzałkowym w powiększeniu (przód po lewej): płat przedni z częścią główną, pośrednią i guzową, płat tylny,
 // szypuła z lejkiem, guz popielaty i dno komory trzeciej, siodło tureckie, przepona siodła, skrzyżowanie wzrokowe, ciało suteczkowate.
-// Sąsiedztwo porównane z opisem w Bochenku (t. IV, s. 264–265); budowa płatów z wiedzy ogólnej, wielkości przybliżone.
+// Sąsiedztwo porównane z opisem w podręczniku (t. IV, s. 264–265); budowa płatów z wiedzy ogólnej, wielkości przybliżone.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 export default podklad({

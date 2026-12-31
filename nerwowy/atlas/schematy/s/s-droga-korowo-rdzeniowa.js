@@ -1,4 +1,4 @@
-// Droga korowo-rdzeniowa (piramidowa) – „droga przez piętra”. Bochenek, t. IV, s. 104–108, 239, 391; do porównania ryc. 80–82 i 241–242 (s. 105–107, 390–391).
+// Droga korowo-rdzeniowa (piramidowa) – „droga przez piętra”. Źródło: t. IV, s. 104–108, 239, 391; do porównania ryc. 80–82 i 241–242 (s. 105–107, 390–391).
 // Nici liczą: 20 nici drogi bocznej (kończą się 11 : 4 : 5, czyli 55%, 20% i 25%) i 3 nici drogi przedniej (ok. 13% całości – w granicach 10–20%).
 import { schemat } from '../rdzen/klocki.js';
 import polkule from '../plytki/polkule-suteczkowate.js';

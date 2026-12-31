@@ -1,5 +1,5 @@
 // Błędnik błoniasty w kostnym, widok z boku, schematycznie (przód po lewej). Własny rysunek; części i ich połączenia porównane z opisem
-// w Bochenku (t. V, s. 452–456); ryciny nie przerysowywano.
+// w podręczniku (t. V, s. 452–456); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const gl = (p, n = 8) => p.slice(0, -1).flatMap((_, i) => { const [a, b, c, d] = [p[i - 1] || p[i], p[i], p[i + 1], p[i + 2] || p[i + 1]]; return [...Array(n)].map((__, j) => { const t = j / n, f = k => .5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t ** 3); return [f(0), f(1)]; }); }).concat([p.at(-1)]);

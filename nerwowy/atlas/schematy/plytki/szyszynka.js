@@ -1,6 +1,6 @@
 // Szyszynka i jej okolica w powiększeniu (przekrój pośrodkowy, przód po lewej): spoidło uzdeczek i spoidło tylne, dwie blaszki, dwa zachyłki,
 // blaszka pokrywy z wzgórkiem górnym, płat ciała modzelowatego, tkanka naczyniówkowa, żyła wielka mózgu.
-// Sąsiedztwo porównane z opisem w Bochenku (t. IV, s. 268); kształty z wiedzy ogólnej, ryciny nie przerysowywano.
+// Sąsiedztwo porównane z opisem w podręczniku (t. IV, s. 268); kształty z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default podklad({

@@ -1,5 +1,5 @@
 // Prawa połowa podwzgórza od dołu (przód u góry, płaszczyzna pośrodkowa po lewej): skrzyżowanie i pasmo wzrokowe, guz popielaty z lejkiem,
-// ciało suteczkowate; obok nich część przyśrodkowa i boczna. Układ według opisu w Bochenku (t. IV, s. 287); ryciny nie przerysowywano.
+// ciało suteczkowate; obok nich część przyśrodkowa i boczna. Układ według opisu w podręczniku (t. IV, s. 287); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default podklad({

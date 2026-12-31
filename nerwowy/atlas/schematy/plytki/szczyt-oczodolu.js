@@ -1,5 +1,5 @@
 // Szczyt prawego oczodołu od przodu (przyśrodek po prawej): kanał wzrokowy, szczelina oczodołowa górna i pierścień ścięgnisty. Własny rysunek;
-// co przechodzi przez pierścień, a co obok niego, porównane z opisem w Bochenku (t. V, s. 175, 186–187); ryciny nie przerysowywano.
+// co przechodzi przez pierścień, a co obok niego, porównane z opisem w podręczniku (t. V, s. 175, 186–187); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const nerw = (cel, x, y, r, w) => [cel, 'nerwp', elipsa(x, y, r, r), { w: w || [x, y], miekko: .3 }];

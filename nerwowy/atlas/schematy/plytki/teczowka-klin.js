@@ -1,5 +1,5 @@
 // Ćwiartka tęczówki od przodu (dwa pierścienie, kryzka, zatoki, beleczki) i jej grubość na krawędzi cięcia: blaszka brzeżna przednia, zrąb
-// z kołami tętniczymi, mięsień zwieracz i rozwieracz źrenicy, nabłonek barwnikowy. Układ porównany z opisem w Bochenku (t. V, s. 521–524); ryciny nie przerysowywano.
+// z kołami tętniczymi, mięsień zwieracz i rozwieracz źrenicy, nabłonek barwnikowy. Układ porównany z opisem w podręczniku (t. V, s. 521–524); ryciny nie przerysowywano.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 const P = (r, a) => [Math.round(r * Math.cos(a * Math.PI / 180) * 10) / 10, Math.round(r * Math.sin(a * Math.PI / 180) * 10) / 10];

@@ -1,5 +1,5 @@
 // Ziarnistość pajęczynówki w zatoce strzałkowej górnej, przekrój czołowy w dużym powiększeniu. Własny rysunek; cztery warstwy, rozstęp boczny
-// i dołeczek w kości porównane z opisem w Bochenku (t. IV, s. 465–466); ryciny nie przerysowywano.
+// i dołeczek w kości porównane z opisem w podręczniku (t. IV, s. 465–466); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 let z = 61; const los = () => (z = (z * 16807) % 2147483647) / 2147483647;

@@ -1,5 +1,5 @@
 // Fragment splotu naczyniówkowego w powiększeniu: kosmki z rdzeniem opony miękkiej i naczyniami włosowatymi, pokryte nabłonkiem.
-// Kosmkowata, palczasto rozgałęziona postać porównana z opisem w Bochenku (t. IV, s. 271, 335); układ warstw kosmka z wiedzy ogólnej, ryciny nie przerysowywano.
+// Kosmkowata, palczasto rozgałęziona postać porównana z opisem w podręczniku (t. IV, s. 271, 335); układ warstw kosmka z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, elipsa } from '../rdzen/klocki.js';
 
 // kosmek: zarys falisty wokół linii łamanej (grubość r), ten sam ruch dla nabłonka i rdzenia

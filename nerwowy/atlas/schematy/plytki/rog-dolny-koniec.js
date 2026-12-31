@@ -1,5 +1,5 @@
 // Dno rogu dolnego widziane od góry po zdjęciu stropu (przód u góry): stopa hipokampa ze szponami, guzek migdałowaty, wyniosłość poboczna.
-// Kolejność tworów dna (od boku: wyniosłość poboczna, hipokamp, strzępek) i stopa ze szponami porównane z opisem w Bochenku (t. IV, s. 340–341);
+// Kolejność tworów dna (od boku: wyniosłość poboczna, hipokamp, strzępek) i stopa ze szponami porównane z opisem w podręczniku (t. IV, s. 340–341);
 // sam widok z góry – z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 

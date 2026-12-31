@@ -1,5 +1,5 @@
 // Jądro zębate w powiększeniu (przekrój poziomy, przód u góry, przyśrodek po lewej): pofałdowany woreczek z wnęką, z której wychodzi
-// konar górny; u góry rąbek kory z komórkami gruszkowatymi. Układ porównany z opisem w Bochenku (t. IV, s. 215–216); ryciny nie przerysowywano.
+// konar górny; u góry rąbek kory z komórkami gruszkowatymi. Układ porównany z opisem w podręczniku (t. IV, s. 215–216); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export const OD = -2.2, DO = 3.0;

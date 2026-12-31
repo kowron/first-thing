@@ -1,6 +1,6 @@
 // Siatkówka w okolicy dołka środkowego (pod mikroskopem; naczyniówka u góry, ciało szkliste u dołu): ku środkowi warstwy wewnętrzne
 // rozsuwają się na boki, zostają same wydłużone czopki i ich jądra, a na stokach dołka zwojowych komórek jest najwięcej.
-// Przebieg warstw porównany z opisem w Bochenku (t. V, s. 526–534); proporcje poglądowe, ryciny nie przerysowywano.
+// Przebieg warstw porównany z opisem w podręczniku (t. V, s. 526–534); proporcje poglądowe, ryciny nie przerysowywano.
 import { elipsa, pas, podklad } from '../rdzen/klocki.js';
 
 const X = Array.from({ length: 45 }, (_, i) => -132 + i * 6);

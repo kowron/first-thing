@@ -1,5 +1,5 @@
 // Wzgórze (prawe) w powiększeniu: widok z góry (przód u góry, przyśrodek po lewej) i przekrój czołowy.
-// Układ blaszki rdzennej wewnętrznej w kształcie Y, zewnętrznej i grup jąder porównany z opisem w Bochenku (t. IV, s. 272–275);
+// Układ blaszki rdzennej wewnętrznej w kształcie Y, zewnętrznej i grup jąder porównany z opisem w podręczniku (t. IV, s. 272–275);
 // granice orientacyjne, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 

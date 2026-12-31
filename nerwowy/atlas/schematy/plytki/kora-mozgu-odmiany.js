@@ -1,5 +1,5 @@
 // Dwie krańcowe odmiany kory heterotypowej jako wąskie słupy: bezziarnista (piramidy zamiast warstw ziarnistych) i ziarnista (same ziarna).
-// Różnice porównane z opisem w Bochenku (t. IV, s. 348); rysunek komórek jak na podkładzie sześciu warstw, ryciny nie przerysowywano.
+// Różnice porównane z opisem w podręczniku (t. IV, s. 348); rysunek komórek jak na podkładzie sześciu warstw, ryciny nie przerysowywano.
 import { elipsa, podklad } from '../rdzen/klocki.js';
 
 const P = (y0, y1) => [[-48, y0], [48, y0], [48, y1], [-48, y1]];

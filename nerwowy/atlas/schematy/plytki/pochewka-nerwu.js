@@ -1,5 +1,5 @@
 // Pochewki nerwów węchowych w powiększeniu: jama podpajęczynówkowa schodzi wzdłuż włókien przez blaszkę sitową do błony śluzowej nosa.
-// Przebieg porównany z opisem w Bochenku (t. IV, s. 447, 467); kształt z wiedzy ogólnej, ryciny nie przerysowywano.
+// Przebieg porównany z opisem w podręczniku (t. IV, s. 447, 467); kształt z wiedzy ogólnej, ryciny nie przerysowywano.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 
 const X = [-30, 0, 30];

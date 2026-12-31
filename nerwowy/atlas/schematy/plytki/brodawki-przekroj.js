@@ -1,5 +1,5 @@
 // Cztery brodawki języka w przekroju, we wspólnej podziałce: nitkowate, grzybowate, liściaste, okolona. Własny rysunek; położenie kubków smakowych,
-// gruczołów i nerwów porównane z opisem w Bochenku (t. V, s. 375–376); ryciny nie przerysowywano.
+// gruczołów i nerwów porównane z opisem w podręczniku (t. V, s. 375–376); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const PROFIL = [[-168, 0], [-150, 0], [-145, -28], [-141, -46], [-138, -28], [-133, 0], [-127, 0], [-122, -32], [-118, -50], [-114, -32], [-109, 0], [-101, 0], [-97, -26], [-93, -40], [-89, -26], [-85, 0],

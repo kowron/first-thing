@@ -1,5 +1,5 @@
 // Wycinek pierścienia ciała rzęskowego widziany od tyłu, od strony ciała szklistego: soczewka z obwódką, wieniec wyrostków, gładka obrączka, rąbek zębaty i siatkówka.
-// Kolejność pasów i liczba wyrostków porównane z opisem w Bochenku (t. V, s. 517–518); ryciny nie przerysowywano.
+// Kolejność pasów i liczba wyrostków porównane z opisem w podręczniku (t. V, s. 517–518); ryciny nie przerysowywano.
 import { podklad, pas } from '../rdzen/klocki.js';
 
 const OD = 208, DO = 332, P = (r, a) => [Math.round(r * Math.cos(a * Math.PI / 180) * 10) / 10, Math.round(r * Math.sin(a * Math.PI / 180) * 10) / 10];

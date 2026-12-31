@@ -6,7 +6,7 @@ import szyjny from '../plytki/rdzen-szyjny.js';
 
 export default przekroj({
   id: 's-drogi-rdzeniowe-krotsze', tytul: 'Krótsze drogi w górę', la: null, temat: ['droga-rdzeniowo-pokrywowa'],
-  siatka: 3,
+  siatka: 3, numery: 1,
   obok: [
     { p: gorne, napis: 'śródmózgowie' },
     { p: oliwki, napis: 'rdzeń przedłużony' },

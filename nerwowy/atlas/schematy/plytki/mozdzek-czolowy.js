@@ -1,5 +1,5 @@
 // Móżdżek w przekroju czołowym przez jądra: robak pośrodku, po bokach półkule, drzewiasta istota biała w korze, jądra w ciele rdzennym.
-// Kształt z wiedzy ogólnej; położenie jąder porównane z opisem w Bochenku (t. IV, s. 215), ryciny nie przerysowywano.
+// Kształt z wiedzy ogólnej; położenie jąder porównane z opisem w podręczniku (t. IV, s. 215), ryciny nie przerysowywano.
 import { podklad, elipsa, pas, symetria, drzewkoZycia } from '../rdzen/klocki.js';
 
 const PRAWA = [[0, -34], [14, -42], [36, -52], [66, -54], [92, -44], [114, -26], [124, -2], [120, 24], [104, 44], [78, 56], [48, 56], [26, 48], [12, 34], [0, 36]], OBR = symetria(PRAWA);

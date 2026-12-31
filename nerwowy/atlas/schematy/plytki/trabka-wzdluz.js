@@ -1,5 +1,5 @@
 // Trąbka słuchowa przecięta wzdłuż, od jamy bębenkowej do gardła, z trzema przekrojami poprzecznymi. Własny rysunek; części, proporcje (1/3 kostna,
-// 2/3 chrzęstna) i otoczenie porównane z opisem w Bochenku (t. V, s. 427–431); ryciny nie przerysowywano.
+// 2/3 chrzęstna) i otoczenie porównane z opisem w podręczniku (t. V, s. 427–431); ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 const A = [70, -40], C = [22, -12], D = [-84, 42];                                  // ujście bębenkowe, cieśń, ujście gardłowe

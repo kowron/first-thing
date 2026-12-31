@@ -1,5 +1,5 @@
 // Dolny odcinek kanału kręgowego w przekroju strzałkowym (przód po lewej): trzony i krążki, wyrostki kolczyste z więzadłami, jama
-// nadtwardówkowa, worek opony twardej, płyn, stożek rdzenia, ogon koński i nici. Poziomy porównane z opisem w Bochenku (t. IV, s. 58,
+// nadtwardówkowa, worek opony twardej, płyn, stożek rdzenia, ogon koński i nici. Poziomy porównane z opisem w podręczniku (t. IV, s. 58,
 // 450–451, 461); kształty kręgów uproszczone, ryciny nie przerysowywano.
 import { podklad, pas, elipsa } from '../rdzen/klocki.js';
 

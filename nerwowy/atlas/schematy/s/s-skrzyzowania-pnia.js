@@ -9,7 +9,7 @@ import piramidy from '../plytki/pien-1-piramidy.js';
 
 export default przekroj({
   id: 's-skrzyzowania-pnia', tytul: 'Skrzyżowania w pniu', la: null, temat: ['skrzyzowanie-piramid'],
-  siatka: 3,
+  siatka: 3, numery: 1,
   obok: [
     { p: gorne, napis: '1 · wzgórki górne' },
     { p: dolne, napis: '2 · wzgórki dolne' },

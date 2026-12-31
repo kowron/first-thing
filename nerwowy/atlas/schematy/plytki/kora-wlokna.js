@@ -1,5 +1,5 @@
 // Słup kory mózgu zabarwiony na włókna: poziome prążki w poprzek i promienie rdzenne wchodzące od istoty białej. Własny rysunek; kolejność, głębokość
-// i zasięg prążków oraz promieni porównane z opisem w Bochenku (t. IV, s. 349–350); ryciny nie przerysowywano.
+// i zasięg prążków oraz promieni porównane z opisem w podręczniku (t. IV, s. 349–350); ryciny nie przerysowywano.
 import { podklad, pas } from '../rdzen/klocki.js';
 
 /** typ: 'wiele' (cztery prążki, z opisem), 'wzrok' (okolica bruzdy ostrogowej – prążek w IV tak gruby, że widać go gołym okiem), 'jedno' i 'dwa' (same liczby prążków) */

@@ -1,5 +1,5 @@
 // Ciało migdałowate w powiększeniu (przekrój czołowy, przyśrodek po prawej): dwie grupy jąder, obok róg dolny i głowa hipokampa.
-// Układ jąder porównany z opisem w Bochenku (t. IV, s. 386–387); granice orientacyjne, ryciny nie przerysowywano.
+// Układ jąder porównany z opisem w podręczniku (t. IV, s. 386–387); granice orientacyjne, ryciny nie przerysowywano.
 import { podklad, elipsa, pas } from '../rdzen/klocki.js';
 
 export default podklad({
