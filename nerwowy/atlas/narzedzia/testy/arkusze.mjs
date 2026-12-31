@@ -82,7 +82,7 @@ const SPRAWDZ = urz => {
   if (gora.matches('.an-kartka')) {
     const T = [...gora.querySelectorAll('svg text')].filter(e => !e.closest('.an-mini') && widac(e)).map(e => ({ e, r: e.getBoundingClientRect() })); let naj = 99, kto = '', ile = 0;
     for (const { e, r } of T) { const m = e.getScreenCTM(), px = m ? parseFloat(getComputedStyle(e).fontSize) * Math.hypot(m.a, m.b) : 99; if (px < naj) { naj = px; kto = opis(e); } if (r.left < -3 || r.right > innerWidth + 3) Z.push(`nazwa „${opis(e)}” ucięta bokiem`); }
-    for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const n = nachodza(T[i], T[j], 4); if (n && ++ile <= 2) Z.push(`nazwy „${opis(T[i].e)}” i „${opis(T[j].e)}” na sobie ${n}`); }
+    for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const p = T[i].r, q = T[j].r, dwuwiersz = (Math.abs(p.left - q.left) < 3 || Math.abs(p.right - q.right) < 3 || Math.abs(p.left + p.right - q.left - q.right) < 6) && Math.min(p.bottom, q.bottom) - Math.max(p.top, q.top) < 9; const n = !dwuwiersz && nachodza(T[i], T[j], 4); if (n && ++ile <= 2) Z.push(`nazwy „${opis(T[i].e)}” i „${opis(T[j].e)}” na sobie ${n}`); }
     if (naj < 9.5) Z.push(`drobne nazwy: ${naj.toFixed(1)} px („${kto}”)`);
   }
   const male = urz !== 'telefon' ? [] : [...gora.querySelectorAll('button, [role=button], a[href]')].filter(e => widac(e) && (gora.matches('.an') ? !e.closest('.an-warstwa') : true)).map(e => ({ t: opis(e), r: e.getBoundingClientRect() })).filter(x => Math.min(x.r.width, x.r.height) < 30).map(x => [x.t, Math.round(x.r.width), Math.round(x.r.height)]);
