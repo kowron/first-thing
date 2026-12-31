@@ -43,7 +43,7 @@ export class Atlas {
     this.warstwy = { ...(o.warstwy || {}) }; this.gleb = this.W.glebokoscStart; this.wezly_ = this.W.glebokosc; this.rozsuniecie = 1; this.wT = { ...this.W.szklo.calosc }; this.wyb = null; this.brud = true; this.klatek = 0; this.poleS = this.poleC = this.mapaS = this.mapaC = 0; this.cialoK = 1; this.czasy = []; this.oknoS = 0; this.oknoC = 0; this.imp = null; this.tnie = null; this.wid = null; this.ciecie = null; this.cechy = {}; this.plyty = new Map();
     this.stworzGL();
     this.K = new Kamera(el, {
-      zadanie: () => this.zadanie(), klik: (p, typ, dwa, cel, lot) => this.klik(p, typ, dwa, cel, lot), najazd: (p, e) => this.najazd(p, e), poczatek: () => { this.koniecWejscia(); this.na.gest && this.na.gest(); }, nacisk: p => this.nacisk(p),
+      zadanie: () => this.zadanie(), zbliz: (c, H) => this.zblizenieMax(c, H), klik: (p, typ, dwa, cel, lot) => this.klik(p, typ, dwa, cel, lot), najazd: (p, e) => this.najazd(p, e), poczatek: () => { this.koniecWejscia(); this.na.gest && this.na.gest(); }, nacisk: p => this.nacisk(p),
       oddal: () => this.oddal(), lupa: (p, wyb) => this.lupa(p, wyb), wlasny: () => { this.kadr = this.ostKadr = null; }, punktPod: (x, y) => this.punktPod(x, y), osObrotu: () => this.osObrotu(),
     }); this.K.bezRuchu = this.bez; this.K.el0 = this.W.kamera.el;
     this.napisy = new Napisy(this); this.glebia = new Glebia(this); this.rozwijanie = new Rozwijanie(this); this.motyw(o.motyw || this.W.motyw, true); this.rozmiar();

@@ -61,7 +61,7 @@ export class Kamera {
   wKadrze(b, zapas = 0) { const o = this.rzut(b[0], b[1], b[2], KULA), r = (b[3] + zapas) * this.f / Math.max(1, o[2] - b[3]); return o[2] + b[3] > this.blisko && o[0] + r > 0 && o[0] - r < this.W && o[1] + r > 0 && o[1] - r < this.H; }
   /** ustaw środek tak, żeby punkt świata p był na ekranie w (sx,sy); dl = jego głębokość względem osi obrotu */
   przypnij(p, sx, sy, dl) { this.licz(); const { R, U, F } = this, Z = this.D + dl, X = (sx - this.cx) / this.f * Z, Y = -(sy - this.cy) / this.f * Z; for (let i = 0; i < 3; i++) this.cel[i] = p[i] - R[i] * X - U[i] * Y - F[i] * dl; this.licz(); }
-  granice() { const c = this.calosc(); return [Math.log(Math.min(c, this.calosc(this.marC)) * .82), Math.log(Math.max(c * 14, Math.min(c * this.maxPow, 55)))]; }
+  granice() { const c = this.calosc(), mala = this.hak.zbliz ? this.hak.zbliz(c, this.H) : 0; return [Math.log(Math.min(c, this.calosc(this.marC)) * .82), Math.log(Math.max(c * 14, Math.min(c * this.maxPow, 55), mala))]; }   // małe okolice: więcej (odkrywanie.js, zblizenieMax)
 
   // ——— gesty ———
   poz(e) { const r = this.el.getBoundingClientRect(); return [(e.clientX - r.left) * (this.W / (r.width || 1)), (e.clientY - r.top) * (this.H / (r.height || 1))]; }

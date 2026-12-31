@@ -23,6 +23,19 @@ export const Odkrywanie = {
     this.lodWys = this.lodWys ? K.m > 1.9 : K.m > 2.2; this.tloCele(odRazu); this.dociagnij(); this.napisy.trzeba = true; this.glebia.nieaktualna();
   },
   okolicaTeraz() { return this.okol && this.D.spis && this.D.spis.okolice[this.okol]; },
+  /** największe przybliżenie (px na mm) w małej okolicy: najmniejsza nazwana bryła daje się rozciągnąć na pół wysokości ekranu (błędnik, ucho, oko) – liczy się samo z brył.
+   *  Duże okolice (kadr ponad 125 mm) i cała postać: 0, czyli granica jak dotąd. Wyjątek ręczny: pole okolicy pow = największe powiększenie względem całej postaci. */
+  zblizenieMax(c, H) {
+    const q = this.sk && this.okolicaTeraz(); if (!q) return 0; if (q.pow) return c * q.pow; if (Math.max(q.szer || 0, q.wys || 0) > 125) return 0;
+    const klucz = this.okol + '|' + this.pakiB.length; if (!this.zbl || this.zbl.klucz !== klucz) this.zbl = { klucz, d: this.najmniejszaBryla() };
+    return this.zbl.d ? .5 * H / this.zbl.d : 0;
+  },
+  /** najdłuższy wymiar najmniejszej nazwanej bryły tej okolicy w mm (nie mniej niż 1,5), 0 gdy bryły jeszcze nie przyszły */
+  najmniejszaBryla() {
+    const W = new Map(); for (const P of this.pakiB) for (const o of P.ob) { const B = o.B; if (!o.b || B.war === 'skora') continue; const k = this.brylaStruktura(B); if (!k || !this.sk.has(k)) continue;
+      let w = W.get(B); if (!w) W.set(B, w = [1e9, -1e9, 1e9, -1e9, 1e9, -1e9]); for (let i = 0; i < 3; i++) { w[2 * i] = Math.min(w[2 * i], o.b[i] - o.b[3]); w[2 * i + 1] = Math.max(w[2 * i + 1], o.b[i] + o.b[3]); } }
+    let d = Infinity; for (const w of W.values()) d = Math.min(d, Math.max(w[1] - w[0], w[3] - w[2], w[5] - w[4])); return d < Infinity ? Math.max(1.5, d) : 0;
+  },
   /** kto odjedzie od okolicy (oddali albo przesunie kadr daleko w bok), wraca do całej postaci bez pytania */
   odjazd(q) { if (!q || !this.sk || this.wyb || this.K.leci() || this.trzymaj) return; const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); if (K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (d > r * .8 + 40 || K.m < this.okM * .5) this.ustOkolice(this.W.odkrywanie.samaOkolica ? this.okolicaPod(this.okol) : null); },
   /** po zatrzymaniu kamery: kto sam przybliżył ciało palcami, jest już w jakiejś okolicy – pokazujemy jej nerwy, a resztę wyciszamy */

@@ -199,3 +199,4 @@
   - **Podpis**: bryła z `cichy=1` nie dostaje podpisu, dopóki nikt jej nie wskaże (`napisy.js`). Tak zniknęło „kresomózgowie” z cięć.
   - Okolica z `podstawa=True`, w której nie widać kory, musi pokazywać choć jedną bryłę wspólnej podstawy, inaczej silnik rysuje dawne, szklane mózgowie.
   - **Poprawione**: wyspa (okno o gładkim brzegu, `licz_ciecia.py okno`), róg dolny z hipokampem (`licz_ciecia.py rog`), szczelina za szyszynką, pola słuchu i smaku na czystym cięciu; z `PRZEGLAD_ARKUSZE.md`, Mózgowie: punkty 1–9.
+- 31.12, 02:00 – KAMERA: obrót swobodny na wszystkich ekranach 3D (przez bieguny i skrętem palców, reguły w `silnik/src/obrot.js`, próba `narzedzia/testy/obrot.mjs`); małe okolice (kadr do 125 mm) przybliżają się tak, żeby najmniejsza nazwana bryła wypełniła pół ekranu – liczy się samo, wyjątek ręczny: pole `pow` w `widok` okolicy (wielokrotność widoku całej postaci).
