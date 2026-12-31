@@ -3,7 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-uklad-pozapiramidowy', tytul: 'Układ pozapiramidowy', la: null, temat: ['uklad-pozapiramidowy'],
-  plansza: 'tyl', naWaskim: { 'droga-przedsionkowo-rdzeniowa-przysrodkowa': 'droga-przedsionkowo-rdzeniowa-boczna', 'wlokna-korowo-prazkowiowe': 'prazkowie' },
+  plansza: 'tyl', tory: { 'drogi-korowo-rdzeniowe': [[35, -12, 52], [28, -13, 32], [21, -14, 13], [16.8, -16, 0], [13.4, -18, -11], [7.5, -25, -28], [3.6, -36, -50], [2.2, -39, -58], [-3.4, -44, -66], [-6.8, -49, -76], [-6.6, -50, -92]], 'droga-siatkowo-rdzeniowa-boczna': [[1.6, -44, -57], [-1.8, -45, -63], [-3.4, -48, -71], [-3.4, -50, -86]] }, naWaskim: { 'droga-przedsionkowo-rdzeniowa-przysrodkowa': 'droga-przedsionkowo-rdzeniowa-boczna', 'wlokna-korowo-prazkowiowe': 'prazkowie' },
   uklad: `
     pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-mozgu = kora mózgu |
     | |

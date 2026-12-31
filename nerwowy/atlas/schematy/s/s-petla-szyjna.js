@@ -1,8 +1,10 @@
 // Pętla szyjna – włókna C1–C2 jadą kawałek w nerwie podjęzykowym i z włóknami C2–C3 zamykają pętlę do mięśni podgnykowych (t. V, s. 30–32, 241)
 import { polaczenia } from '../rdzen/klocki.js';
+import SZYJA from '../plytki/szyja-bok.js';
 
 export default polaczenia({
   id: 's-petla-szyjna', tytul: 'Pętla szyjna', la: 'ansa cervicalis', temat: ['petla-szyjna'],
+  plansza: { plytka: SZYJA, margines: 260 }, gdzie: { 'splot-szyjny': [16, -26, [4, 16]], 'galezie-jezykowe-nerwu-podjezykowego': [-62, -26, 0], 'galaz-do-miesnia-tarczowo-gnykowego-i-brodkowo-gnykowego': [-34, 8, 0], 'galezie-miesniowe-petli-szyjnej': [-34, 58, 0] }, tory: { 'nerw-podjezykowy': [[4, -62], [-6, -40], [-14, -22], [-34, -14]], 'galaz-laczaca-nerwu-podjezykowego-ze-splotem-szyjnym': [[8, -44]], 'galaz-gorna-petli-szyjnej': [[-14, -6], [-16, 20]], 'galaz-dolna-petli-szyjnej': [[8, 2], [-2, 26]], 'petla-szyjna': [[-13, 44]], 'galaz-do-miesnia-tarczowo-gnykowego-i-brodkowo-gnykowego': [[-34, 8]], 'galezie-jezykowe-nerwu-podjezykowego': [[-62, -26]], 'galezie-miesniowe-petli-szyjnej': [[-34, 58]] },
   uklad: `
     | | nerw-podjezykowy | galezie-jezykowe-nerwu-podjezykowego = mięśnie języka
     splot-szyjny = splot szyjny (C1–C3) | | | galaz-do-miesnia-tarczowo-gnykowego-i-brodkowo-gnykowego = m. tarczowo- i bródkowo-gnykowy

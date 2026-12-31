@@ -27,8 +27,8 @@ export default polaczenia({
     drogi-rdzeniowo-mozdzkowe -> mozdzek-stary [z2 x3]
     jadra-mostu -> droga-mostowo-mozdzkowa [z4 x4]
     droga-mostowo-mozdzkowa -> mozdzek-nowy [z4 x4]
-    droga-mostowo-mozdzkowa -> mozdzek-stary [z4 x1]
   `,
+  karty: { 'mozdzek-stary': { opis: 'Dochodzą tu też włókna drogi mostowo-móżdżkowej – kończy się ona w całej korze móżdżku oprócz płata grudkowo-kłaczkowego.', zrodlo: 't. IV, s. 221' } },
   grupy: {
     'grudka': ['plat-grudkowo-klaczkowy'], 'klaczek': ['plat-grudkowo-klaczkowy'], 'szczelina-tylno-boczna': ['plat-grudkowo-klaczkowy'], 'zwoj-przedsionkowy': ['jadra-przedsionkowe'],
     'placik-prosty': ['mozdzek-stary'], 'szczelina-pierwsza': ['plat-przedni-mozdzku'], 'szczelina-zapiramidowa': ['plat-tylny-mozdzku'], 'trzon-mozdzku': ['mozdzek-stary', 'mozdzek-nowy'],

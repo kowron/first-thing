@@ -1,8 +1,10 @@
 // Gardło i podniebienie miękkie – trzy źródła splotu gardłowego i mięśnie, które zaopatruje (t. V, s. 196, 199, 226–227, 230, 272)
 import { polaczenia } from '../rdzen/klocki.js';
+import GLOWA from '../plytki/glowa-srodek.js';
 
 export default polaczenia({
   id: 's-gardlo-i-podniebienie', tytul: 'Splot gardłowy', la: 'plexus pharyngeus', temat: ['splot-gardlowy'],
+  plansza: { plytka: GLOWA, margines: 250 }, kadr: [-40, 110, -105, 75], gdzie: { 'splot-gardlowy': [-15, 60, [4, 9]], 'galaz-miesnia-rylcowo-gardlowego': [-8, 46, 0], 'miesien-dzwigacz-podniebienia-miekkiego': [-26, 42, 0], 'nerw-miesnia-napinacza-podniebienia-miekkiego': [-28, 29, 0] }, tory: { 'nerw-jezykowo-gardlowy': [[25, 14], [12, 24], [2, 36]], 'galaz-miesnia-rylcowo-gardlowego': [[-8, 46]], 'galezie-gardlowe-nerwu-jezykowo-gardlowego': [[27, 18], [14, 32], [2, 50]], 'galezie-gardlowe-nerwu-blednego': [[28, 24], [17, 42], [4, 60]], 'galezie-krtaniowo-gardlowe': [[4, 84], [-6, 72]], 'nerw-zuchwowy': [[6, -2], [-5, 4], [-12, 12]], 'nerw-miesnia-napinacza-podniebienia-miekkiego': [[-28, 29]] },
   uklad: `
     nerw-jezykowo-gardlowy = n. językowo-gardłowy (IX) [ruch] | | galaz-miesnia-rylcowo-gardlowego = m. rylcowo-gardłowy
     galezie-gardlowe-nerwu-jezykowo-gardlowego = gg. gardłowe n. IX [czucie] | |

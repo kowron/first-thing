@@ -1,8 +1,10 @@
 // Splot sercowy: gałęzie sercowe nerwu błędnego i nerwy sercowe pnia współczulnego; część powierzchowna i głęboka (t. V, s. 233–235, 272–283)
 import { polaczenia } from '../rdzen/klocki.js';
+import SERCE from '../plytki/klatka-serce.js';
 
 export default polaczenia({
   id: 's-splot-sercowy', tytul: 'Splot sercowy', la: 'plexus cardiacus', temat: ['splot-sercowy'],
+  plansza: { plytka: SERCE, margines: 250 }, klamra: ['nerw-bledny', 'pien-wspolczulny'], obrys: ['splot-sercowy'], gdzie: { 'czesc-powierzchowna-splotu-sercowego': [17.1, 17.1, [6.6, 3.8]], 'zwoje-sercowe': [9.5, 26.6, [2.8, 2.3]], 'czesc-gleboka-splotu-sercowego': [-1.9, 17.1, [6.6, 3.8]], 'zwoj-szyjny-gorny': [36.1, -129.2, [3.8, 8.5]], 'splot-plucny': [-43.7, 41.8, 0], 'splot-wiencowy-serca': [24.7, 70.3, 0], 'splot-aortowy-piersiowy': [57, 17.1, 0] }, tory: { 'galaz-sercowa-nerwu-krtaniowego-gornego': [[-28.5, -133], [-30.4, -76], [-19, -9.5]], 'galezie-sercowe-szyjne-gorne': [[-36.1, -121.6], [-35.1, -62.7], [-21.8, -3.8]], 'galezie-sercowe-szyjne-dolne': [[-40.9, -87.4], [-38.9, -43.7], [-24.7, 0.9]], 'galezie-sercowe-piersiowe': [[-46.5, -47.5], [-42.8, -20.9], [-26.6, 6.6]], 'nerw-sercowy-szyjny-gorny': [[34.2, -112.1], [31.3, -57], [27.5, -4.8]], 'nerw-sercowy-szyjny-srodkowy': [[39.9, -104.5], [38, -51.3], [31.3, -0.9]], 'nerw-sercowy-szyjny-dolny': [[45.6, -76], [43.7, -36.1], [34.2, 3.8]], 'nerwy-sercowe-piersiowe': [[51.3, -41.8], [47.5, -17.1], [36.1, 9.5]] },
   tabela: 1,
   uklad: `
     galaz-sercowa-nerwu-krtaniowego-gornego = g. sercowa n. krtaniowego górnego | | zwoj-szyjny-gorny = zwój szyjny górny

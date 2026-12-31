@@ -44,14 +44,38 @@ def gladz(v, t, n):
     """jeden podział siatki na cztery z wygładzeniem po normalnych (PN) – bez kanciastych krawędzi sylwetki"""
     e = np.sort(np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]), 1); u, i = np.unique(e, axis=0, return_inverse=True); a, b = v[u[:, 0]], v[u[:, 1]]; na, nb = n[u[:, 0]], n[u[:, 1]]; d = b-a; m = (a+b)/2+(np.einsum('ij,ij->i', d, na)[:, None]*-na+np.einsum('ij,ij->i', d, nb)[:, None]*nb)*.125; nm = na+nb; nm /= np.maximum(np.linalg.norm(nm, axis=1), 1e-9)[:, None]; k = len(t); i = i.reshape(3, k)+len(v); A = np.stack
     return np.concatenate([v, m]), np.concatenate([A([t[:, 0], i[0], i[2]], 1), A([t[:, 1], i[1], i[0]], 1), A([t[:, 2], i[2], i[1]], 1), A([i[0], i[1], i[2]], 1)]), np.concatenate([n, nm])
+def rura(id_, s_='L', gr=1., od=0., do=1., bok=14):
+    """naczynie z osi i promieni jako siatka"""
+    c, *_ = id_.split('@'); nr = int(_[0]) if _ else 0; P, r = cialo.os_naczynia(c, nr, s_); u = np.linspace(od, do, max(8, int(cialo.dlugosci(P)[-1]*(do-od)/1.6))); Q = cialo.na_osi(P, u); d = cialo.dlugosci(P); R = np.interp(u*d[-1], d, np.broadcast_to(r, (len(P),)) if np.ndim(r) else np.full(len(P), r))*gr
+    T_ = np.gradient(Q, axis=0); T_ /= np.linalg.norm(T_, axis=1, keepdims=True); a = np.cross(T_, [0, 1, .01]); a /= np.maximum(np.linalg.norm(a, axis=1, keepdims=True), 1e-6); b = np.cross(T_, a); f = np.arange(bok)/bok*2*np.pi; v = (Q[:, None]+R[:, None, None]*(np.cos(f)[None, :, None]*a[:, None]+np.sin(f)[None, :, None]*b[:, None])).reshape(-1, 3)
+    i, j = np.meshgrid(np.arange(len(Q)-1), np.arange(bok), indexing='ij'); q = lambda x, y: (x*bok+y % bok).ravel(); t = np.concatenate([np.stack([q(i, j), q(i+1, j), q(i+1, j+1)], 1), np.stack([q(i, j), q(i+1, j+1), q(i, j+1)], 1)]); v = np.concatenate([v, Q[[0]], Q[[-1]]]); n0, n1 = len(v)-2, len(v)-1; e = (len(Q)-1)*bok; k = np.arange(bok)
+    return v, np.concatenate([t, np.stack([np.full(bok, n0), (k+1) % bok, k], 1)*[1, 1, 1], np.stack([np.full(bok, n1), e+k, e+(k+1) % bok], 1)])
+def z_osi(Q, r, bok=9):
+    """nerw z osi (już gęstej) i promieni rozłożonych równo wzdłuż niej"""
+    Q = np.asarray(Q, float); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]; R = np.interp(d, np.linspace(0, d[-1], len(np.atleast_1d(r))), np.atleast_1d(r)) if len(np.atleast_1d(r)) > 1 else np.full(len(Q), float(np.atleast_1d(r)[0])); T_ = np.gradient(Q, axis=0); T_ /= np.maximum(np.linalg.norm(T_, axis=1, keepdims=True), 1e-9); a = np.cross(T_, [.01, 1, .02]); a /= np.maximum(np.linalg.norm(a, axis=1, keepdims=True), 1e-6); b = np.cross(T_, a); f = np.arange(bok)/bok*2*np.pi
+    v = (Q[:, None]+R[:, None, None]*(np.cos(f)[None, :, None]*a[:, None]+np.sin(f)[None, :, None]*b[:, None])).reshape(-1, 3); i, j = np.meshgrid(np.arange(len(Q)-1), np.arange(bok), indexing='ij'); q = lambda x, y: (x*bok+y % bok).ravel(); return v, np.concatenate([np.stack([q(i, j), q(i+1, j), q(i+1, j+1)], 1), np.stack([q(i, j), q(i+1, j+1), q(i, j+1)], 1)])
+def nerwy(op, s_):
+    """„plik|rodzaj,rodzaj|gr” – osie z dane/nerwy/gotowe (własne tory atlasu); gr – ile razy grubiej, żeby było je widać w małej skali"""
+    pl, rodz, gr = (op.split('|')+['', '1'])[:3]; D = json.loads((TU.parent/'dane/nerwy/gotowe'/f'{pl}.json').read_text())['struktury']; V, T_, o = [], [], 0
+    for q in D:
+        if rodz and q.get('rodzaj') not in rodz.split(','): continue
+        for k in q.get('krzywe') or []:
+            if len(k['os']) < 2: continue
+            O = np.array(k['os'], float)*([-1, 1, 1] if s_ == 'P' else [1, 1, 1]); v, t = z_osi(O, np.maximum(np.atleast_1d(k['r']), .35)*float(gr)); V.append(v); T_.append(t+o); o += len(v)
+    return np.concatenate(V), np.concatenate(T_)
 def zrob(id_):
-    t0 = time.time(); w = WIDOKI[id_]; L_ = [(*cialo.siatka(i, s_), m_) for i, s_, m_ in w.get('bryly', SK)]; od = np.cumsum([0]+[len(a[0]) for a in L_]); v = np.concatenate([a[0] for a in L_]).astype('f8'); t = np.concatenate([a[1]+o for a, o in zip(L_, od)]); MN = list(dict.fromkeys(a[2] for a in L_)); mv = np.concatenate([np.full(len(a[0]), MN.index(a[2])) for a in L_])
+    t0 = time.time(); w = WIDOKI[id_]; zapisz(id_, w, *maluj(w), t0)
+def maluj(w):
+    """jedna warstwa: (barwa, krycie, pikseli na mm). Bryła „~id” to naczynie z osi (rura); w['ciecie'] = x płaszczyzny strzałkowej: wszystko przed nią znika, a przecięte bryły dostają pełny przekrój (w kolejności listy, późniejsze na wierzchu)"""
+    L_ = [(*(rura(i[1:], s_, *(w.get('rury') or {}).get(i, ())) if i[0] == '~' else nerwy(i[1:], s_) if i[0] == '@' else cialo.siatka(i, s_)), m_) for i, s_, m_ in w.get('bryly', SK)]; L_ = [(np.asarray(a), np.asarray(b), c) for a, b, c in L_]; od = np.cumsum([0]+[len(a[0]) for a in L_]); v = np.concatenate([a[0] for a in L_]).astype('f8'); t = np.concatenate([a[1]+o for a, o in zip(L_, od)]); MN = list(dict.fromkeys(a[2] for a in L_)); mv = np.concatenate([np.full(len(a[0]), MN.index(a[2])) for a in L_])
     import trimesh; q4 = np.c_[v.round(2), mv]; _, i1, i2 = np.unique(q4, axis=0, return_index=True, return_inverse=True); v, mv, t = v[i1], mv[i1], i2.reshape(-1)[t]; t = t[(t[:, 0] != t[:, 1]) & (t[:, 1] != t[:, 2]) & (t[:, 0] != t[:, 2])]; n = np.asarray(trimesh.Trimesh(v, t, process=False).vertex_normals)
     if w.get('tnij'): ok = w['tnij'](v); t = t[ok[t].all(1)]
+    if w.get('ciecie') is not None: ok = v[:, 0] <= w['ciecie']; t = t[ok[t].all(1)]
     n3 = np.c_[n, np.zeros(len(n))]; mt = mv[t[:, 0]]; v, t, n = gladz(v, t, n); mt = np.tile(mt, 4)
     if len(t) < 4e5: v, t, n = gladz(v, t, n); mt = np.tile(mt, 4)
     a, h = np.radians(w['az']), np.radians(w.get('el', 0)); k = np.array([np.sin(a)*np.cos(h), -np.cos(a)*np.cos(h), np.sin(h)]); prawo = np.array([np.cos(a), np.sin(a), 0.]); gora = np.cross(k, prawo); gora = gora if gora[2] >= 0 else -gora; r = np.radians(w.get('obrot', 0)); prawo, gora = prawo*np.cos(r)+gora*np.sin(r), gora*np.cos(r)-prawo*np.sin(r)
     S, G = w['okno']; s = np.array(w['sr'], float); bok = w.get('bok', 1080); px = bok/max(S, G); N = 2; W, H = int(S*px)*N, int(G*px)*N; q = v-s; P = np.stack([(q@prawo+S/2)*px*N, (G/2-q@gora)*px*N], 1); dep = np.full((H, W), -1e9); nor = np.zeros((H, W, 3)); mat = np.zeros((H, W), 'i4'); _raster(P, q@k, n, t.astype('i8'), mt, H, W, dep, nor, mat)
+    if w.get('ciecie') is not None: pelne(w, L_, MN, s, k, prawo, gora, S, G, px*N, dep, nor, mat)
     if w.get('bryly') and w['bryly'][0][2] != 'skora': fl = (nor@k) < 0; nor[fl] *= -1
     m0 = dep > -1e8; m = nd.binary_fill_holes(m0) if w.get('dziury', 1) else m0; dz = m & ~m0
     if dz.any(): dep = np.where(dz, -1e9, dep); ix = nd.distance_transform_edt(~m0, return_indices=True)[1]; dep = np.where(dz, dep[tuple(ix)], dep); nor = np.where(dz[..., None], nor[tuple(ix)], nor)
@@ -63,6 +87,19 @@ def zrob(id_):
     sz = lambda mm: (lambda a: (a-a.mean())/a.std())(gauss(np.random.default_rng(int(mm*10)).standard_normal((H, W)), mm*px*N/2.2)); L = np.array([-.45, .60, .66]); L /= np.linalg.norm(L); dif = X*L[0]+Y*L[1]+Z*L[2]; mk = np.clip((dif+.45)/1.45, 0, 1)
     BA = np.array([[rgb(MAT[m_][j]) for j in range(3)] for m_ in MN]); bl, zz = np.array([MAT[m_][3] for m_ in MN])[mat][..., None], np.array([MAT[m_][4] for m_ in MN])[mat][..., None]; ciem, sred, jas = BA[mat, 0], BA[mat, 1], BA[mat, 2]; kol = np.where((mk < .5)[..., None], ciem+(sred-ciem)*(mk*2)[..., None], sred+(jas-sred)*(mk*2-1)[..., None]); kol = kol*(1-.34*np.clip(ao, 0, 1)[..., None])+.05*np.clip(-ao, 0, .5)[..., None]; plam = .5*sz(26 if S > 120 else 9)+.5*sz(9 if S > 120 else 2.4); kol = kol*(1+zz*(.012*sz(1.6 if S > 120 else .5)+.014*plam)[..., None])+plam[..., None]*np.array([.010, -.004, -.004]); H_ = L+[0, 0, 1]; H_ /= np.linalg.norm(H_); sp = np.clip(X*H_[0]+Y*H_[1]+Z*H_[2], 0, 1)**22; kol = kol+bl*sp[..., None]; rim = (1-Z)**3; kol = kol*(1-.30*rim[..., None])+rgb('#8E5644')*(.30*rim)[..., None]
     kol = np.clip(kol, 0, 1); pol = lambda a: a.reshape(H//N, N, W//N, N, -1).mean((1, 3)); M_ = pol(m.astype('f8'))[..., 0]; C = pol(kol*m[..., None])/np.maximum(M_, 1e-3)[..., None]; H, W = M_.shape
+    return C, M_, px
+def pelne(w, L_, MN, s, k, prawo, gora, S, G, q, dep, nor, mat):
+    from skimage.draw import polygon; import trimesh; c = w['ciecie']; H, W = dep.shape
+    for j, (v, t, m_) in enumerate(L_):
+        if v[:, 0].min() > c or v[:, 0].max() < c or m_ in w.get('bezCiecia', ()): continue
+        v = np.asarray(v, float); _, i1, i2 = np.unique(v.round(2), axis=0, return_index=True, return_inverse=True); M = trimesh.Trimesh(v[i1], i2.reshape(-1)[t], process=False); X = M.section([1, 0, 0], [c+.003, 0, 0]); F = np.zeros((H, W), bool)
+        if X is None: continue
+        for P in X.discrete:
+            if len(P) < 4: continue
+            a = np.asarray(P)-s; y, x = polygon((G/2-a@gora)*q, (a@prawo+S/2)*q, (H, W)); F[y, x] ^= True
+        dep[F] = (np.array([c, 0, 0])-s)@k+.01*j; nor[F] = k; mat[F] = MN.index(m_)
+def zapisz(id_, w, C, M_, px, t0, skad='Skóra naszej postaci'):
+    S, G = w['okno']; H, W = M_.shape
     # zanikanie tam, gdzie okno przecina ciało
     yy, xx = np.mgrid[:H, :W]; za = w.get('zanik', 26 if S < 700 else 0); f = np.ones_like(M_)
     if za:
@@ -73,7 +110,7 @@ def zrob(id_):
     from skimage import measure; import shapely as sh; D = []
     for c in measure.find_contours(np.pad(gauss(A, 1), 2), .5):
         if len(c) > 40: c = np.asarray(sh.LineString(c[:, ::-1]-2).simplify(.9).coords); D.append('M'+'L'.join(f'{round((x/px-S/2)*sk, 1):g} {round((y/px-G/2)*sk, 1):g}' for x, y in c)+'Z')
-    (TU/'plytki/wolumen'/f'{id_}.js').write_text(f'// Zrobione przez malarz/z_modelu.py – nie poprawiać ręcznie. Skóra naszej postaci (BodyParts3D, CC BY 4.0).\nexport default {{ id: {json.dumps(id_)}, zdjecie: {{ g: {json.dumps(g)} }}, bezOdbicia: 1, pole: {json.dumps([g[0]+9, g[1]+9, g[2]-9, g[3]-13])}, drogi: {{}}, pola: [], sylwetka: {json.dumps("".join(D))} }};\n')
+    (TU/'plytki/wolumen'/f'{id_}.js').write_text(f'// Zrobione przez malarz/z_modelu.py – nie poprawiać ręcznie. {skad} (BodyParts3D, CC BY 4.0).\nexport default {{ id: {json.dumps(id_)}, zdjecie: {{ g: {json.dumps(g)} }}, bezOdbicia: 1, pole: {json.dumps([g[0]+9, g[1]+9, g[2]-9, g[3]-13])}, drogi: {{}}, pola: [], sylwetka: {json.dumps("".join(D))} }};\n')
     S_ = TU/'podklady/spis.json'; J = json.loads(S_.read_text()); J[id_] = dict(skrot='model', g=g, kb=round(len(b.getvalue())/1024, 1)); S_.write_text('{\n'+',\n'.join(json.dumps(k_)+': '+json.dumps(J[k_], separators=(',', ':'), ensure_ascii=False) for k_ in sorted(J))+'\n}\n'); print(f'  {id_}: {im.size}, {len(b.getvalue())/1024:.0f} KB, sylwetka {len("".join(D))/1024:.0f} KB, {time.time()-t0:.0f} s', flush=True)
 if __name__ == '__main__':
     for x in sys.argv[1:] or print('\n'.join(WIDOKI)) or []: zrob(x)

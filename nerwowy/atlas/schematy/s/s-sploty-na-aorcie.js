@@ -1,8 +1,10 @@
 // Sploty na aorcie – pionowy ciąg od splotu trzewnego do splotu podbrzusznego dolnego, z dopływami i splotami wtórnymi (t. V, s. 286–292)
 import { polaczenia } from '../rdzen/klocki.js';
+import BRZUCH from '../plytki/brzuch-aorta.js';
 
 export default polaczenia({
   id: 's-sploty-na-aorcie', tytul: 'Sploty na aorcie', la: 'plexus autonomici abdominales', temat: ['splot-trzewny'],
+  plansza: { plytka: BRZUCH, margines: 260 }, gdzie: { 'splot-trzewny': [4, -54.8, [5.9, 4.6]], 'splot-krezkowy-gorny': [-19.8, 2, 0], 'splot-nerkowy': [31.7, -27.1, 0], 'splot-miedzykrezkowy': [4, -17.8, [2.9, 9.2]], 'splot-krezkowy-dolny': [22.4, 32.3, 0], 'splot-odbytniczy-gorny': [9.2, 68, 0], 'splot-podbrzuszny-gorny': [1.3, 41.6, [4.6, 5.9]], 'splot-biodrowy': [27.7, 62.7, 0], 'splot-podbrzuszny-dolny': [-22.4, 103.6, [3.3, 5.9]], 'splot-odbytniczy-srodkowy': [-2.6, 123.4, 0] }, tory: { 'nerw-trzewny-wiekszy': [[-14.5, -128.7], [-9.2, -82.5]], 'nerwy-trzewne-ledzwiowe': [[-18.5, -23.1], [-7.9, -19.1]], 'nerwy-podbrzuszne': [[-6.6, 62.7], [-15.8, 85.1]], 'nerwy-trzewne-krzyzowe': [[-9.2, 83.8], [-17.2, 94.4]], 'nerwy-trzewne-miedniczne': [[-9.2, 111.5], [-15.8, 108.9]] },
   uklad: `
     nerw-trzewny-wiekszy = n. trzewny większy [ws] | splot-trzewny = splot trzewny | splot-krezkowy-gorny = splot krezkowy górny
      | | splot-nerkowy = splot nerkowy

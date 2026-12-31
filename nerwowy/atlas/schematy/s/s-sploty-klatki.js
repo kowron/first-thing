@@ -1,8 +1,10 @@
 // Trzy sploty klatki piersiowej: co do nich dochodzi od nerwu błędnego (przywspółczulne) i z pnia współczulnego (t. V, s. 229, 235–236, 278–283)
 import { polaczenia } from '../rdzen/klocki.js';
+import KLATKA from '../plytki/klatka-przelyk.js';
 
 export default polaczenia({
   id: 's-sploty-klatki', tytul: 'Sploty klatki piersiowej', la: 'plexus thoracici', temat: ['splot-przelykowy', 'splot-plucny'],
+  plansza: { plytka: KLATKA, margines: 250 }, klamra: ['nerw-bledny', 'zwoje-piersiowe', 'rozwor-przelykowy-przepony'], gdzie: { 'splot-sercowy': [6.4, -48, [4.8, 4]], 'splot-plucny': [-32, -17.6, [4.8, 7.2]], 'splot-aortowy-piersiowy': [16, 24, [4, 9.6]], 'splot-przelykowy': [1.6, 48, [4.8, 11.2]], 'splot-trzewny': [4.8, 128, [6.4, 4.8]], 'galezie-tchawicze-gorne': [-40, -72, 0], 'galezie-przelykowe-nerwu-blednego': [-16, 72, 0] }, tory: { 'galezie-tchawicze-gorne': [[-24, -105.6], [-24, -56]], 'galezie-oskrzelowe': [[-30.4, -88], [-32, -48]], 'galezie-srodpiersiowe': [[28.8, -72], [27.2, -16]], 'galezie-do-splotu-plucnego': [[-52.8, -48], [-43.2, -32]], 'galezie-do-splotu-aortowego-piersiowego': [[44.8, 3.2], [30.4, 12.8]], 'nerw-trzewny-wiekszy': [[43.2, 40], [30.4, 35.2]], 'galezie-przelykowe-nerwu-blednego': [[-16, 72]], 'pien-bledny-przedni': [[4.8, 80], [8, 104]], 'pien-bledny-tylny': [[-3.2, 80], [-1.6, 107.2]] },
   tabela: 1,
   uklad: `
     galezie-tchawicze-gorne = gg. tchawicze | splot-sercowy = splot sercowy | galezie-do-splotu-plucnego = gg. do splotu płucnego

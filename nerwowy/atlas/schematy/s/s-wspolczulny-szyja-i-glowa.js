@@ -1,8 +1,10 @@
 // Część szyjna pnia współczulnego – cztery zwoje, ich gałęzie i sploty wspinające się po tętnicach; włókna biegną w górę (t. V, s. 266–274)
 import { polaczenia } from '../rdzen/klocki.js';
+import SZYJA from '../plytki/szyja-bok.js';
 
 export default polaczenia({
   id: 's-wspolczulny-szyja-i-glowa', tytul: 'Współczulny: szyja i głowa', la: 'pars cervicalis trunci sympathici', temat: ['czesc-szyjna-pnia-wspolczulnego'],
+  plansza: { plytka: SZYJA, margines: 260 }, gdzie: { 'zwoj-szyjny-gorny': [6, -26, [3.4, 11]], 'zwoj-szyjny-srodkowy': [4, 38, [3, 4]], 'zwoj-kregowy': [6, 54, [2.6, 3]], 'zwoj-szyjno-piersiowy': [12, 76, [4.4, 6]], 'nerw-skalisty-gleboki': [-34, -84, 0], 'splot-szyjno-tetniczy-wewnetrzny': [-6, -66, 0], 'splot-jamisty': [-28, -106, 0], 'nerw-szyjno-zylny': [24, -58, 0], 'splot-szyjno-tetniczy-zewnetrzny': [-20, -36, 0], 'galezie-krtaniowo-gardlowe': [-26, -8, 0], 'nerw-sercowy-szyjny-gorny': [-16, 104, 0], 'nerw-sercowy-szyjny-srodkowy': [-8, 112, 0], 'nerw-sercowy-szyjny-dolny': [2, 120, 0], 'nerwy-szyjno-tetnicze-wspolne': [-12, 22, 0], 'galezie-tarczowe': [-26, 44, 0], 'splot-kregowy': [26, 18, 0], 'splot-podobojczykowy': [-30, 84, 0], 'petla-podobojczykowa': [2, 68, 0] }, tory: { 'nerw-skalisty-gleboki': [[-14, -84], [-34, -84]], 'splot-szyjno-tetniczy-wewnetrzny': [[-4, -56], [-8, -72]], 'splot-jamisty': [[-14, -92], [-28, -106]], 'nerw-szyjno-zylny': [[24, -58]], 'splot-szyjno-tetniczy-zewnetrzny': [[-20, -36]], 'galezie-krtaniowo-gardlowe': [[-26, -8]], 'nerw-sercowy-szyjny-gorny': [[-6, 10], [-14, 60], [-16, 104]], 'nerw-sercowy-szyjny-srodkowy': [[-4, 70], [-8, 112]], 'nerw-sercowy-szyjny-dolny': [[2, 120]], 'nerwy-szyjno-tetnicze-wspolne': [[-12, 22]], 'galezie-tarczowe': [[-26, 44]], 'nerwy-kregowe': [[18, 40]], 'petla-podobojczykowa': [[0, 68]] },
   uklad: `
     nerw-skalisty-gleboki = n. skalisty głęboki [ws] | splot-szyjno-tetniczy-wewnetrzny = splot t. szyjnej wewn. | splot-jamisty = splot jamisty (oko)
     nerw-szyjno-zylny = n. szyjno-żylny [ws] | zwoj-szyjny-gorny = zwój górny [zwoj] | splot-szyjno-tetniczy-zewnetrzny = splot t. szyjnej zewn.
@@ -13,10 +15,10 @@ export default polaczenia({
     splot-podobojczykowy = splot podobojczykowy | zwoj-szyjno-piersiowy = zwój gwiaździsty [zwoj] | nerw-sercowy-szyjny-dolny = n. sercowy dolny [ws]
   `,
   polaczenia: `
-    zwoj-szyjno-piersiowy -> petla-podobojczykowa [x3 wspol]
-    petla-podobojczykowa -> zwoj-kregowy [x3 wspol]
-    zwoj-kregowy -> zwoj-szyjny-srodkowy [x3 wspol]
-    zwoj-szyjny-srodkowy -> zwoj-szyjny-gorny [x3 wspol]
+    zwoj-szyjno-piersiowy -> petla-podobojczykowa [x3 wspol prosto]
+    petla-podobojczykowa -> zwoj-kregowy [x3 wspol prosto]
+    zwoj-kregowy -> zwoj-szyjny-srodkowy [x3 wspol prosto]
+    zwoj-szyjny-srodkowy -> zwoj-szyjny-gorny [x3 wspol prosto]
     zwoj-szyjny-gorny -> splot-szyjno-tetniczy-wewnetrzny [x2 wspol]
     splot-szyjno-tetniczy-wewnetrzny -> nerw-skalisty-gleboki [wspol]
     splot-szyjno-tetniczy-wewnetrzny -> splot-jamisty [x2 wspol]

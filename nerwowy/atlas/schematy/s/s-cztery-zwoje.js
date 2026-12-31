@@ -1,8 +1,11 @@
 // Cztery zwoje głowy – ten sam układ cztery razy: nerw z włóknami przywspółczulnymi, zwój (tu przełączenie), narząd (t. V, s. 176, 189, 195, 202, 205)
 import { polaczenia } from '../rdzen/klocki.js';
+import GLOWA from '../plytki/glowa-srodek.js';
+import NARZADY from '../plytki/glowa-narzady.js';
 
 export default polaczenia({
   id: 's-cztery-zwoje', tytul: 'Cztery zwoje głowy', la: 'ganglia parasympathica capitis', temat: ['zwoje-przywspolczulne-nerwow-czaszkowych'],
+  plansza: { plytka: GLOWA, margines: 250, kadr: [-48, 100, -108, 72], wstawki: [{ p: NARZADY, u: 0, v: 0, sk: 1, nakladka: 1 }] }, gdzie: { 'zwoj-rzeskowy': [-35, -2, [3, 2.4]], 'zwoj-skrzydlowo-podniebienny': [-36, 19, [3, 2.6]], 'zwoj-podzuchwowy': [-40, 56, [3, 2.4]], 'zwoj-uszny': [-16, 24, [2.6, 3]], 'miesien-zwieracz-zrenicy': [-69, -2, 0], 'gruczol-lzowy': [-63, -16, 0], 'galezie-gruczolowe': [-46, 68, 0], 'galezie-przyusznicze': [-8, 40, 0] }, tory: { 'nerw-okoruchowy': [[13, -24], [4, -15], [-14, -9]], 'nerw-skalisty-wiekszy': [[21, 0], [8, 7], [-8, 11], [-22, 15]], 'struna-bebenkowa': [[22, 4], [9, 11], [6, 24], [-6, 31], [-22, 40], [-34, 50]], 'nerw-skalisty-mniejszy': [[27, 13], [14, 22], [5, 16], [-6, 15]], 'galezie-gruczolowe': [[-46, 68]], 'galezie-przyusznicze': [[-8, 40]] },
   uklad: `
     nerw-okoruchowy = n. okoruchowy (III) [pw] | zwoj-rzeskowy [zwoj] | miesien-zwieracz-zrenicy = m. rzęskowy i zwieracz źrenicy
     nerw-skalisty-wiekszy = n. skalisty większy (VII) [pw] | zwoj-skrzydlowo-podniebienny = zwój skrzydłowo- podniebienny [zwoj] | gruczol-lzowy = gruczoł łzowy i gruczoły nosa
