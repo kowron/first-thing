@@ -1,8 +1,10 @@
 // Swobodny obrót na każdym ekranie 3D prawdziwymi zdarzeniami dotyku i myszy: przez biegun w pionie, skręt dwoma palcami, stuknięcie nadal wybiera,
-// widoki i „dwa stuknięcia w tło” stawiają obraz prosto.   node narzedzia/testy/obrot.mjs tablet|pion|telefon|komputer KATALOG_STRONY [postac,oko,ucho]
+// widoki i „dwa stuknięcia w tło” stawiają obraz prosto.   node narzedzia/testy/obrot.mjs tablet|pion|telefon|komputer KATALOG_STRONY [postac,oko,ucho,dotyk]
+// dotyk: każde płótno 3D (silnik, wszystkie stany oka, spacer) na przewijalnej stronie i z wyłączonym touch-action. Tak zachowuje się iPad, gdy nie uzna touch-action z pojemnika: bez zatrzymanego „touchstart” ruch w pionie zabiera
+// przewijanie, a w poziomie wszystko działa – zwykła emulacja tego nie pokazuje.
 // KATALOG_STRONY: strona próbna (zbuduj.py strona) albo całe wydanie (zbuduj.py wydanie) – uchwyt do atlasu w wydaniu zakłada sama próba (zrzuty.mjs).
 import { otworz } from '../zrzuty.mjs';
-const [,, ekran = 'tablet', strona, co = 'postac,oko,ucho'] = process.argv, mysz = ekran === 'komputer';
+const [,, ekran = 'tablet', strona, co = 'postac,oko,ucho,dotyk'] = process.argv, mysz = ekran === 'komputer';
 const { b, p, bledy } = await otworz({ ekran, motyw: 'dzien', strona }), s = await p.context().newCDPSession(p), W = [];
 const { width: w, height: h } = p.viewportSize(), cx = Math.round(w / 2), cy = Math.round(h / 2), czek = ms => p.waitForTimeout(ms);
 const spr = (n, war, ...o) => { console.log((war ? 'ok   ' : 'ŹLE  ') + n, ...o.map(x => JSON.stringify(x))); if (!war) W.push(n); };
@@ -93,7 +95,40 @@ async function ucho() {
   if (await p.evaluate(() => !!a.powloka.spacer.ekran.S.mapa)) await inny('ucho z zewnątrz', ust, { plotno: 'canvas', dom, stoi, widokInny: async () => { await p.evaluate(() => a.powloka.spacer.ekran.L.prosto()); } });
 }
 
+// ——— prawdziwy ekran dotykowy: przewijanie strony nie może zabrać palca ———
+async function dotyk() {
+  if (mysz) return; const oko = () => p.evaluate(() => { const S = a.powloka.oko.ekran.S; return { az: S.k.az, el: S.k.el, gora: S.kam.matrixWorld.elements[5] }; });
+  /** palec musi trafić w scenę: pionowy odcinek długości pół ekranu, którego początek jest na płótnie (nie na nazwie, suwaku ani karcie) */
+  const start = sel => p.evaluate(sel => { for (const fx of [.5, .4, .6, .3, .7, .2, .8]) for (const fy of [.3, .24, .36, .42, .2]) { const x = innerWidth * fx, y = innerHeight * fy, e = document.elementFromPoint(x, y); if (e && e.closest(sel) && !e.closest('button, input, .an-karta')) return [Math.round(x), Math.round(y)]; } return null; }, sel);
+  const style = (n, sel) => p.evaluate(([sel]) => [...document.querySelectorAll(sel)].filter(e => e.offsetWidth).map(e => getComputedStyle(e)).map(c => c.touchAction + '/' + (c.userSelect || c.webkitUserSelect)), [sel]).then(W => spr(`${n}: touch-action na każdym płótnie`, W.length > 0 && W.every(x => x === 'none/none'), W));
+  /** strona dłuższa niż ekran i bez touch-action; zwraca funkcję, która to cofa i mówi, czy coś się przewinęło */
+  const wrogo = async () => { await p.evaluate(() => { const s = document.createElement('style'); s.id = 'wrogo'; s.textContent = '* { touch-action: auto !important; } html, body { overflow: visible !important; height: auto !important; } body::after { content: ""; display: block; height: 3000px; }'; document.head.append(s); scrollTo(0, 700); window.__sy = scrollY; window.__z = 0; document.addEventListener('touchstart', window.__f = e => setTimeout(() => { if (!e.defaultPrevented) window.__z++; }), { capture: true, passive: true }); document.addEventListener('pointercancel', window.__c = () => { window.__pc = (window.__pc || 0) + 1; }, true); }); await czek(400); return p.evaluate(() => scrollY); };
+  const koniec = () => p.evaluate(() => { const w = { przewinelo: Math.round(scrollY - window.__sy), niezatrzymane: window.__z, zabrane: window.__pc || 0, skala: +visualViewport.scale.toFixed(2) }; document.getElementById('wrogo').remove(); document.removeEventListener('touchstart', window.__f, true); document.removeEventListener('pointercancel', window.__c, true); window.__pc = 0; scrollTo(0, 0); return w; });
+  /** pół ekranu w dół: pochylenie zmienia się wyraźnie, a po najwyżej trzech ruchach widok przechodzi przez biegun */
+  const proba = async (n, sel, ust) => {
+    const A0 = await start(sel); if (!A0) return spr(`${n}: jest wolne miejsce na palec`, false); const sy = await wrogo(); let A = await ust(), pierwszy = null, minal = false;
+    for (let i = 0; i < 3 && !minal; i++) { const q = (await start(sel)) || A0; await ciag(q, [q[0], Math.min(h - 6, q[1] + Math.round(h / 2))]); const B = await ust(); if (pierwszy == null) pierwszy = Math.round(Math.abs(((B.el - A.el + 540) % 360) - 180)); minal = B.gora < -.02; }
+    const k = await koniec(); spr(`${n}: palec w pionie obraca (${pierwszy}°) i przechodzi przez biegun`, pierwszy > 25 && minal && !k.przewinelo && !k.zabrane && !k.niezatrzymane && k.skala === 1, sy ? k : 'strona próbna się nie przewija');
+  };
+  // silnik
+  await p.evaluate(() => { a.powloka.oko.otwarty && a.powloka.oko.zamknij(); a.powloka.spacer.otwarty && a.powloka.spacer.zamknij(); a.K.bezRuchu = false; }); await widok('calosc'); await style('postać', '.an-plotno'); await proba('postać', '.an-plotno, .an-napisy', async () => { const u = await p.evaluate(() => ({ az: a.K.az, el: a.K.elw, gora: a.K.U[2] })); return u; });
+  // oko: każdy widok gałki i oczodołu, gałka złożona, otwarta karta, przeciągnięcie zaczęte na nazwie
+  await p.evaluate(() => a.powloka.oko.otworz(null, null)); await p.waitForFunction(() => a.powloka.oko.ekran, null, { timeout: 90000 }); await czek(3000); await style('oko', '.an-oko-scena, .an-oko-scena canvas, .an-oko-napisy, .an-oko-n');
+  await proba('oko, rozłożone', '.an-oko-scena', oko); await p.evaluate(() => { const e = a.powloka.oko.ekran; e.rozloz(0); }); await czek(900); await proba('oko, złożone', '.an-oko-scena', oko);
+  await p.evaluate(() => { a.powloka.oko.ekran.rozloz(1); a.powloka.oko.ekran.wybierz('siatkowka'); }); await czek(2200); await proba('oko, otwarta karta', '.an-oko-scena', oko); await p.evaluate(() => a.powloka.oko.ekran.wybierz(null)); await czek(1500);
+  for (const [w, nz] of await p.evaluate(() => Object.entries(a.powloka.oko.ekran.WIDOKI).filter(([k]) => k !== 'warstwy').map(([k, q]) => [k, q.n]))) { await p.evaluate(w => a.powloka.oko.ekran.widok(w), w); await p.waitForFunction(w => a.powloka.oko.ekran.st.wid === w, w, { timeout: 90000 }); await czek(1500); await proba(`oko, ${nz}`, '.an-oko-scena', oko); }
+  await p.evaluate(() => a.powloka.oko.ekran.widok('dno')); await czek(1500); const d0 = await oko(), sr = await start('.an-oko-scena'); await ciag(sr, [sr[0] + Math.round(w * .2), sr[1] + Math.round(h * .3)]); await stuk(...((await start('.an-oko-scena')) || sr), 2); await czek(2600); const d1 = await oko(); spr('dno oka: dwa stuknięcia wracają do widoku przez źrenicę', rowne(d1.az, d0.az, 2) && rowne(d1.el, d0.el, 2), d1);
+  await p.evaluate(() => { const e = a.powloka.oko.ekran; e.widok('naczynia'); }); await czek(2500); const nap = await p.evaluate(() => { for (const b of document.querySelectorAll('.an-oko-n:not(.an-oko-poza)')) { const r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; if (y > innerHeight * .15 && y < innerHeight * .6 && b.contains(document.elementFromPoint(x, y))) return [Math.round(x), Math.round(y), b.textContent]; } return null; });
+  if (nap) { const A = await oko(); await ciag([nap[0], nap[1]], [nap[0], nap[1] + Math.round(h * .25)]); const B = await oko(), wyb = await p.evaluate(() => a.powloka.oko.ekran.wybrana); spr(`oko: przeciągnięcie zaczęte na nazwie (${nap[2]}) obraca i nie wybiera`, Math.abs(B.el - A.el) > 15 && !wyb, Math.round(B.el - A.el), wyb); } else console.log('     (brak nazwy do przeciągnięcia)');
+  const nz = await p.evaluate(() => { for (const b of document.querySelectorAll('.an-oko-n:not(.an-oko-poza)')) { const r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; if (r.width && b.contains(document.elementFromPoint(x, y))) return [Math.round(x), Math.round(y)]; } return null; }); if (nz) { await stuk(...nz); await czek(1500); spr('oko: dotknięcie nazwy nadal wybiera', await p.evaluate(() => !!a.powloka.oko.ekran.wybrana)); }
+  // spacer: ucho z zewnątrz (obrót) i wnętrze (rozglądanie prawą połową ekranu)
+  await p.evaluate(() => { a.powloka.oko.zamknij(); a.powloka.spacer.otworz(); }); await p.waitForFunction(() => a.powloka.spacer.ekran, null, { timeout: 120000 }); await p.waitForFunction(() => { const S = a.powloka.spacer.ekran.S; return !S.mapa && !S.prz; }, null, { timeout: 180000 }); await czek(1500); await style('spacer', '.su-plotno');
+  { const q = await p.evaluate(() => { for (const fx of [.7, .62, .8]) for (const fy of [.3, .4, .5]) { const x = innerWidth * fx, y = innerHeight * fy, e = document.elementFromPoint(x, y); if (e && e.closest('.su-plotno')) return [Math.round(x), Math.round(y)]; } return null; }), kier = () => p.evaluate(() => { const e = a.powloka.spacer.ekran.L.kam.matrixWorld.elements; return -e[9]; }); if (q) { await wrogo(); const A = await kier(); await ciag(q, [q[0], q[1] + Math.round(h * .3)]); const B = await kier(), k = await koniec(); spr('spacer, w środku: palec w pionie rozgląda się', Math.abs(A - B) > .08 && !k.przewinelo && !k.zabrane && !k.niezatrzymane, +(B - A).toFixed(2), k); } }
+  await p.evaluate(() => { a.powloka.spacer.ekran.zZewnatrz(true); }); await czek(2500); if (await p.evaluate(() => !!a.powloka.spacer.ekran.S.mapa)) await proba('ucho z zewnątrz', '.su-plotno', () => p.evaluate(() => { const L = a.powloka.spacer.ekran.L, z = L.S.orbita; return { az: z.az * 180 / Math.PI, el: z.el * 180 / Math.PI, gora: L.kam.matrixWorld.elements[5] }; }));
+}
+
 if (co.includes('postac')) await postac();
 if (co.includes('oko')) await oko();
 if (co.includes('ucho')) await ucho();
+if (co.includes('dotyk')) await dotyk();
 console.log(W.length ? 'UWAGI: ' + W.join(' · ') : 'obrót: wszystko dobrze'); console.log(bledy.length ? [...new Set(bledy)].join('\n') : 'konsola czysta'); await b.close(); process.exit(W.length ? 1 : 0);

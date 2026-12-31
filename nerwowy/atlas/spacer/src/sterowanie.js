@@ -2,6 +2,7 @@
 // Krótkie dotknięcie obrazu (mniej niż 11 px i pół sekundy) to nie ruch, tylko wskazanie struktury: na.stuk(x, y).
 // Przy oglądaniu bez maskotki (na.orbita) palce robią to samo co w atlasie (silnik/src/obrot.js): obrót, dwa – przybliżanie, przesuwanie i skręt; mysz z Shift albo prawym przesuwa, z Ctrl przechyla.
 import { skret } from '../../silnik/src/obrot.js';
+import { naDotyk } from '../../silnik/src/dotyk.js';
 const KLAW = { KeyW: 'g', ArrowUp: 'g', KeyS: 'd', ArrowDown: 'd', KeyA: 'l', ArrowLeft: 'l', KeyD: 'p', ArrowRight: 'p' }, R = 46;
 export function sterowanie(plotno, galka, skok, na) {
   const we = { x: 0, y: 0, bieg: false, biegG: false, skok: false, skokN: false, dx: 0, dy: 0, zoom: 0, szczyp: 0, px: 0, py: 0, skret: 0, przech: 0, start: false, puszczone: false }, K = {}, st = new Map(); let gal = null, kam = null, d2 = 0, m2 = null, sk = {};
@@ -19,11 +20,11 @@ export function sterowanie(plotno, galka, skok, na) {
       else if (na.orbita?.() && e.pointerType === 'mouse' && (e.ctrlKey || e.altKey)) { const cx = plotno.clientWidth / 2, cy = plotno.clientHeight / 2, k = Math.atan2(p.y - cy, p.x - cx) - Math.atan2(kam.y - cy, kam.x - cx); we.przech += Math.atan2(Math.sin(k), Math.cos(k)); }
       else { we.dx += (p.x - kam.x) * q; we.dy += (p.y - kam.y) * q; } kam.x = p.x; kam.y = p.y; } };
   const gora = e => { const s = st.get(e.pointerId); if (st.delete(e.pointerId) && !st.size) we.puszczone = true; d2 = 0; if (gal && e.pointerId === gal.id) puscG(); if (kam && e.pointerId === kam.id) kam = null; if (s && e.type === 'pointerup' && s.r < 11 && performance.now() - s.t < 500) { we.czasStuku = e.timeStamp; na.stuk?.(s.x, s.y, e.pointerType); } };
-  plotno.addEventListener('pointerdown', dol); plotno.addEventListener('pointermove', ruch); for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) plotno.addEventListener(t, gora);
+  const zdejmij = naDotyk(plotno); plotno.addEventListener('pointerdown', dol); plotno.addEventListener('pointermove', ruch); for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) plotno.addEventListener(t, gora);
   plotno.addEventListener('wheel', e => { we.zoom += Math.sign(e.deltaY); e.preventDefault(); }, { passive: false }); plotno.addEventListener('contextmenu', e => e.preventDefault());
   skok.addEventListener('pointerdown', e => { e.preventDefault(); try { skok.setPointerCapture(e.pointerId); } catch { /* jw. */ } we.skok = we.skokN = true; skok.classList.add('w'); na.dotyk?.(); }); for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) skok.addEventListener(t, () => { we.skok = false; skok.classList.remove('w'); });
   const klaw = v => e => { if (e.ctrlKey || e.metaKey || e.altKey || !na.zywy()) return; const t = e.target; if (t.closest?.('input,textarea,select')) return; if (t !== plotno && t.closest?.('button,a,[tabindex]') && (e.code === 'Space' || e.key === 'Enter')) return;
     if (KLAW[e.code]) { K[KLAW[e.code]] = v; os(); } else if (e.code === 'Space') { we.skok = v; if (v && !e.repeat) we.skokN = true; } else if (e.key === 'Shift') { we.bieg = v; return; } else return; e.preventDefault(); };
   const a = klaw(true), b = klaw(false); addEventListener('keydown', a); addEventListener('keyup', b); addEventListener('blur', zer);
-  return { we, zer, zwolnij() { removeEventListener('keydown', a); removeEventListener('keyup', b); removeEventListener('blur', zer); } };
+  return { we, zer, zwolnij() { zdejmij(); removeEventListener('keydown', a); removeEventListener('keyup', b); removeEventListener('blur', zer); } };
 }

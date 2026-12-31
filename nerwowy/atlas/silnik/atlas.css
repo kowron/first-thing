@@ -1,4 +1,4 @@
 /* Podstawa atlasu: płótno i miejsce na napisy. Przyciski, karta i napisy: powloka/powloka.css; barwy i kroje: powloka/zmienne.css. */
 .an { position: relative; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; contain: strict; }
 .an.ciagnie, .an.ciagnie .an-napisy * { cursor: grabbing; } .an.an-nad { cursor: pointer; } .an > .an-gora, .an > .an-karta, .an > .an-gleb, .an > .an-warstwa, .an > .an-pusto { cursor: auto; }
-.an-plotno { position: absolute; inset: 0; width: 100%; height: 100%; display: block; } .an-napisy { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 3; }
+.an-plotno { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; } .an-napisy { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 3; }
