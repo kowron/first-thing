@@ -30,12 +30,16 @@ for i in range(1, 12):
 # ——— n. podżebrowy (s. 90, 94): pod XII żebrem, za nerką, przed m. czworobocznym lędźwi ———
 A = os_naczynia('t-podzebrowa', 0, 'L')[0]; k = [przesun(na_osi(A, u), dol=2.6) for u in (.3, .42, .54, .66, .78, .9)]; x, z = KON[12]; bok = prosty(60, z+10, -2.5)
 O.nerw('nerw podżebrowy', [(21, -57, 1060), *k, w_scianie(sr(k[-1], bok)), przesun(bok, tyl=2), przesun(prosty(x, z, .5), tyl=7), prosty(x, z, .5)], od=(PN, 1., NR['Th12']), r=(1.45, .55), seg='Th12', poziom=2, wlokna='rcw', s_='90, 94', miesnie=BRZ, widok=[50, 4])
-# ——— trzydzieści jeden par i ogon koński (t. V, s. 10–14; t. IV, s. 65–66): rdzeń, korzenie i kręgi z okolicy rdzen_kregowy – prawa połowa kręgosłupa, przed nią cały rdzeń z nerwami, każdy odcinek w swoim odcieniu ———
-GRP = {'c': '#DDB184', 'th': '#CDBD8E', 'l': '#D39C8C', 's': '#A99AB8', 'co': '#8C8699'}; RDZ = [f'rd-{p.lower()}' for p in POZIOMY]+['rd-opuszka', 'nk-gora', 'nk-dol']; NRV = [f'{a}-{g}' for a in ('kb', 'kg', 'zw', 'pn') for g in GRP]
+# ——— trzydzieści jeden par i ogon koński (t. V, s. 10–14; t. IV, s. 65–66): rdzeń, korzenie i kręgi z okolicy rdzen_kregowy – widok od tyłu do otwartego kanału: prawa połowa kręgosłupa, cały rdzeń, a z każdego otworu obustronnie wychodzi para nerwów, dalej już jako gałęzie i nerwy międzyżebrowe; odcinki różnią się odcieniem ———
+PARY = ['pien-nerwu-rdzeniowego', 'galaz-brzuszna-nerwu-rdzeniowego', 'galaz-grzbietowa-nerwu-rdzeniowego', 'nerwy-miedzyzebrowe', 'nerw-podzebrowy']
+WN = ['nerwy-szyjne', 'nerwy-piersiowe', 'nerwy-ledzwiowe', 'nerwy-krzyzowe', 'nerw-guziczny', 'ogon-konski', 'nic-koncowa', 'stozek-rdzeniowy']
+GRP = {'c': '#F3C45E', 'th': '#EBAE3F', 'l': '#E48E3E', 's': '#CF6F4C', 'co': '#A8563F'}; RDZ = [f'rd-{p.lower()}' for p in POZIOMY]+['rd-opuszka', 'nk-gora', 'nk-dol']; NRV = [f'{a}-{g}' for a in ('kb', 'kg', 'zw', 'pn') for g in GRP]
 O.widok.update(nazwa='nerwy międzyżebrowe', takze=['kregi', 'rdzen-kregowy', 'rdzen-przedluzony', 'stozek-rdzeniowy', 'nic-koncowa', 'nic-opony-twardej', 'nerw-guziczny', 'pien-nerwu-rdzeniowego'])
-O.dodaj_widok('s-ogon-konski', '31 par i ogon koński', az=112, el=4, cel=(8, -46, 1148), szer=560, wys=724, tkanka=True, gleb=False, zostan=[*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]],
-    tlo={'*': 'brak', **dict.fromkeys(('mozg', 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', 'rdzen-kregowy-wlasna'), 'brak'), **dict.fromkeys([*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]], 'pelny')},
-    barwy={f'{a}-{g}': kol for g, kol in GRP.items() for a in ('kb', 'kg', 'zw', 'pn')}, tel=dict(cel=(8, -46, 1148), szer=240, wys=724), pion=dict(cel=(8, -46, 1148), szer=400, wys=724))
+O.dodaj_widok('s-ogon-konski', '31 par i ogon koński', az=172, el=4, cel=(0, -46, 1148), szer=300, wys=724, tkanka=True, napisow=9, nic=[dict(id='calosc', n='31 par', start=True), dict(id='szyja', n='szyjne'), dict(id='piers', n='piersiowe'), dict(id='ledz', n='lędźwiowe'), dict(id='ogon', n='ogon koński')],
+    kadry=dict(calosc=dict(cel=(0, -46, 1148), szer=300, wys=724, az=172, el=4, pod=WN), szyja=dict(cel=(0, -60, 1415), szer=130, wys=150, az=158, el=6, pod=['nerwy-szyjne', 'zwoj-rdzeniowy', *PARY[:3]]), piers=dict(cel=(0, -40, 1225), szer=230, wys=235, az=162, el=6, pod=['nerwy-piersiowe', 'nerwy-miedzyzebrowe', 'zwoj-rdzeniowy', *PARY[1:3]]), ledz=dict(cel=(0, -60, 1005), szer=170, wys=170, az=160, el=4, pod=['nerwy-ledzwiowe', 'stozek-rdzeniowy', 'ogon-konski', 'nerw-podzebrowy', 'zwoj-rdzeniowy']), ogon=dict(cel=(2, -45, 925), szer=170, wys=255, az=166, el=2, pod=['ogon-konski', 'stozek-rdzeniowy', 'nic-koncowa', 'nerwy-ledzwiowe', 'nerwy-krzyzowe', 'nerw-guziczny'])),
+    zostan=[*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]],
+    tlo={'*': 'brak', **dict.fromkeys(('mozg', 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', 'rdzen-kregowy-wlasna'), 'brak'), **dict.fromkeys(PARY, 'pelny'), **dict.fromkeys([*RDZ, *NRV, *[f'{a}-pol-{g}' for a in ('kr', 'kz') for g in ('szyja', 'piers', 'ledz')]], 'pelny')},
+    barwy={f'{a}-{g}': kol for g, kol in GRP.items() for a in ('kb', 'kg', 'zw', 'pn')}, tel=dict(cel=(0, -46, 1148), szer=240, wys=724), pion=dict(cel=(0, -46, 1148), szer=300, wys=724))
 # ——— gałęzie skórne gałęzi grzbietowych (s. 21–23): przyśrodkowe – C4, C5 i górne piersiowe, wychodzą tuż przy linii pośrodkowej; boczne – dolne piersiowe, schodzą niżej, niż wychodzą z kręgosłupa ———
 GG = 'gałąź grzbietowa nerwu rdzeniowego'
 def skora_tylu(x, z): return na('skora', (x, 40, z), -2.6)
@@ -51,7 +55,7 @@ for j, (z0, x1, z1) in enumerate(((886, 40, 874), (866, 34, 852), (848, 25, 830)
 from _obwod import *
 GR = wczytaj_tk('obw_grzbiet'); W = 's-galezie-grzbietowe'
 dodaj(O, 'obszar skórny gałęzi grzbietowych', 'grz-obszar', GR['obszar'], 'pole', B1, [W], 'skora-gr', SKORA, grupa='skora-gr', strona='L', nowa=dict(poziom=2, rodzaj='pole', od_=['gałęzie grzbietowe nerwów rdzeniowych'], widok=[170, 3]))
-dodaj(O, None, 'grz-tlo', GR['tlo'], 'tkanka', SKORA, [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L'); dodaj(O, None, 'grz-podszewka', GR['_podszewka'], 'tkanka', '#C98F7C', [W], 'skora-gr', 'zanik', grupa='skora-gr', strona='L')
+skora_dokola(O, W, 'skora-gr', GR['tlo'], [GR['obszar']], strona='L')
 GMM = ['biodrowo-zebrowy-ledzwi', 'biodrowo-zebrowy-klatki', 'biodrowo-zebrowy-szyi', 'najdluzszy-klatki', 'najdluzszy-szyi', 'najdluzszy-glowy', 'kolcowy-klatki', 'polkolcowy-klatki', 'polkolcowy-szyi', 'prosty-tylny-wiekszy-glowy', 'prosty-tylny-mniejszy-glowy', 'skosny-gorny-glowy', 'skosny-dolny-glowy', 'posladkowy-sredni', 'posladkowy-wielki']
 O.dodaj_widok(W, 'gałęzie grzbietowe', az=172, el=3, cel=(0, -40, 1165), szer=400, wys=830, strona=0, gleb=False, poziom=4, naturalne=1, zostan=['skora-gr'], przez=.5, napisow=8,
     tlo={**CICHO, **{k: 'pelny' for k in ('kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'kosc', 'skora-gr', *GMM, 'nerw-podpotyliczny', 'nerw-potyliczny-wiekszy', 'nerw-potyliczny-trzeci', 'splot-szyjny-tylny', 'galezie-skorne-*', 'nerwy-skorne-*', 'splot-krzyzowy-tylny', slug(GG))}, 'galezie-skorne-przednie-*': 'brak', 'galezie-skorne-boczne-piersiowe': 'brak', 'galezie-skorne-boczne-brzuszne': 'brak'}, tel=dict(cel=(0, -40, 1165), szer=330, wys=860))
@@ -61,7 +65,7 @@ PASY = [f'Th{i}' for i in range(3, 13)]+['L1']; TN = dict(zip(PASY, (S1, S4, S2,
 for k, b in H.items():
     b['v'] = b['v']+[DX, 0, 0]
     if k in PASY: dodaj(O, None, f'heada-{k.lower()}', b, 'pole', TN[k], [W], 'heada', SKORA, grupa='heada-skora', strona='L', nm=k, ile=30); O.B[f'heada-{k.lower()}']['nazwa'] = 'pola Heada'
-    else: dodaj(O, None, f'heada-{k.strip("_")}', b, 'tkanka', SKORA if k == 'tlo' else '#C98F7C', [W], 'heada', 'zanik', grupa='heada-skora', strona='L')
+skora_dokola(O, W, 'heada-skora', H['tlo'], [H[k] for k in PASY], strona='L')
 BN = dict(serce='#A34B45', przelyk='#C78E80', zoladek='#CB8F80', watroba='#7D3B32', pecherzyk='#6F8450', cienkie='#D69F90', grube='#B98672', pecherz='#D0A797', nerka='#8B463E', jadro='#D8C0B2')
 for k, b in T.items(): dodaj(O, None, f'heada-n-{k}', b, 'tkanka', BN[k], [W], 'heada', grupa='heada-narzady', strona='S'); O.B[f'heada-n-{k}'].update(nazwa='pola Heada', blad=.4)
 zakres = lambda a, b: PASY[PASY.index(a):PASY.index(b)+1]
