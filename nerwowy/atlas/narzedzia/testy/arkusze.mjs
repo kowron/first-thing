@@ -1,9 +1,10 @@
 // ARKUSZE PODGLĄDOWE całego atlasu: powłoka, wszystkie okolice 3D z widokami i kartą, ekran oka, spacer po uchu i wszystkie schematy – po ok. 20 podpisanych miniatur na arkuszu.
-//   node narzedzia/testy/arkusze.mjs [--urzadzenie tablet|pion|telefon|komputer] [--tryb dzien|noc] [--tylko powloka,okolice,oko,ucho,schematy] [--od id] [--kadry przedrostek,…] [--ponow przedrostek,…] [--co N] [--zawsze rodzina,…] [--strona KATALOG] [--wyjscie KATALOG] [--limit s] [--od-nowa]
+//   node narzedzia/testy/arkusze.mjs [--urzadzenie tablet|pion|telefon|komputer] [--tryb dzien|noc] [--tylko powloka,okolice,oko,ucho,schematy] [--od id] [--kadry przedrostek,…] [--bez przedrostek,…] [--ponow przedrostek,…] [--co N] [--zawsze rodzina,…] [--strona KATALOG] [--wyjscie KATALOG] [--limit s] [--od-nowa]
 // Domyślnie: tablet poziomo, dzień, wszystko. Arkusze (JPEG ok. 2000 px, do 1,5 MB) i uwagi.txt: S/arkusze/<urzadzenie>-<tryb>/ (S – katalog roboczy, poza repozytorium).
 // Strona: --strona albo zbudowana obok (zbuduj.py strona --do S/arkusze/strona). Rysowanie bez karty graficznej jest wolne (całość to godziny pracy procesora): puszczać w tle.
 // Wznowienie: to samo polecenie jeszcze raz – gotowe miniatury są pomijane (stan.json); pojedyncze zrzuty są kasowane po złożeniu arkusza. --od: zacznij od tej okolicy/schematu/widoku.
 // --kadry: tylko te o kluczu z tym początkiem (np. okolice/o-wyspa,oko/dno) – do obejrzenia jednej rzeczy po poprawce; warto dać osobny --wyjscie.
+// --bez: te pomiń (np. okolica, której autor jeszcze nie skończył: okolice/o-rdzen).
 // --ponow: zrób jeszcze raz kadry o kluczu z tym początkiem (np. powloka, okolice/o-wyspa, schematy/s-rog) – po poprawce; cała grupa nadpisuje swoje arkusze, pojedyncze kadry trafiają na nowy.
 // --co N: co N-ty schemat; --zawsze droga,polaczenia: te rodziny schematów mimo to w komplecie.
 // „Pełny obraz” jak w Pomiarze płynności: nic się nie rysuje ani nie wczytuje, napisy stoją, pełna ostrość. Automatycznie zapisuje też to, co widać w liczbach:
@@ -118,7 +119,7 @@ const uwagi = () => fs.writeFileSync(W + '/uwagi.txt', Object.entries(stan.male 
 
 // ——— przebieg ———
 await nowaStrona(); const L = await lista(); let start = 0; if (o.od) { start = L.findIndex(x => x.id === o.od || x.key === o.od || x.id.startsWith(o.od)); if (start < 0) { console.log('nie ma kadru o id ' + o.od); process.exit(1); } }
-const doZrobienia = L.slice(start).filter(x => !stan.kadry[x.key] && (!o.kadry || o.kadry.split(',').some(k => x.key.startsWith(k)))); console.log(`${urz} · ${tryb}: ${L.length} kadrów, do zrobienia ${doZrobienia.length} → ${W}`);
+const doZrobienia = L.slice(start).filter(x => !stan.kadry[x.key] && (!o.kadry || o.kadry.split(',').some(k => x.key.startsWith(k))) && !(o.bez || '').split(',').some(k => k && x.key.startsWith(k))); console.log(`${urz} · ${tryb}: ${L.length} kadrów, do zrobienia ${doZrobienia.length} → ${W}`);
 const czekajace = g => L.map(x => x.key).filter(k => stan.kadry[k] && !stan.kadry[k].arkusz && k.startsWith(g + '/'));
 let poprzednia = null;
 for (const [i, x] of doZrobienia.entries()) {
