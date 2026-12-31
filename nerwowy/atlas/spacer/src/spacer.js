@@ -55,7 +55,10 @@ export async function otworz(el, o = {}) {
   // ——— miejsca ———
   const guziki = MIEJSCA.map(m => h('button', { type: 'button', role: 'radio', 'data-m': m.id, onclick: () => { wybierz(null); if (S.mapa) naStacje(m.id); else idz(m.id); } }, m.n)); miejsca.append(h('div', { class: 'su-miejsca-rz an-szklo' }, guziki));
   const porada = m => (m.orb ? (dotyk ? 'Przeciągnij, żeby obrócić. Dwa palce przybliżają.' : 'Przeciągnij, żeby obrócić. Kółko przybliża.') : dotyk ? 'Lewy kciuk chodzi, prawy rozgląda się. Dotknij struktury, żeby zobaczyć jej nazwę.' : 'Chodzenie: WASD albo strzałki, skok: spacja, rozglądanie: przeciąganie myszą. Kliknij strukturę, żeby zobaczyć jej nazwę.');
-  function ustMiejsce(m) { if (S.m === m && S.byl) return; S.m = m; rada.textContent = porada(m); S.byl = true; for (const b of guziki) { const j = b.dataset.m === m.id; b.setAttribute('aria-checked', String(j)); if (j && miejsca.scrollWidth > miejsca.clientWidth) miejsca.scrollTo({ left: b.offsetLeft - (miejsca.clientWidth - b.offsetWidth) / 2, behavior: bez ? 'auto' : 'smooth' }); } root.classList.toggle('su-orbita', !!m.orb); rysGore(); }
+  /** pasek, który się nie mieści (telefon), przesuwa się tak, żeby zaznaczone miejsce było na środku; rusza się tylko sam pasek */
+  function przewin(plynnie = true) { const b = guziki.find(q => q.getAttribute('aria-checked') === 'true'); if (!b || miejsca.scrollWidth <= miejsca.clientWidth) return; const q = b.getBoundingClientRect(), r = miejsca.getBoundingClientRect(); miejsca.scrollTo({ left: miejsca.scrollLeft + q.left - r.left - (r.width - q.width) / 2, behavior: plynnie && !bez ? 'smooth' : 'auto' }); }
+  const zaznaczM = id => { for (const b of guziki) b.setAttribute('aria-checked', String(b.dataset.m === id)); przewin(); };
+  function ustMiejsce(m) { if (S.m === m && S.byl) return; S.m = m; rada.textContent = porada(m); S.byl = true; root.classList.toggle('su-orbita', !!m.orb); zaznaczM(m.id); rysGore(); }
   let kier = ''; function rysGore() { gora.replaceChildren(guzik('wroc', '', () => cofnij() || na.wyjscie?.(), { 'aria-label': 'Wróć do atlasu' }), h('div', { class: 'an-tytul' }, h('h2', { class: !S.mapa && S.m.t.length > 16 ? 'an-dlugi' : null }, S.mapa ? 'Ucho z zewnątrz' : S.m.t), h('p', { class: 'an-pol' }, S.mapa ? 'jesteś tu: ' + miejsceMapy().n.toLowerCase() : 'ucho prawe', h('span', { class: 'su-kier' }, S.mapa ? '' : kier))), guzik('jezyk', urz() === 'telefon' ? '' : 'Łacina', () => { S.jezyk = S.jezyk === 'la' ? 'pl' : 'la'; rysGore(); N.odswiez(); }, { 'aria-pressed': String(S.jezyk === 'la'), 'aria-label': 'Nazwy łacińskie' })); }
   /** ustawia pomieszczenie bez przejścia; m.x można podmienić (inne miejsce w tej samej sali) */
   const ciemne = new THREE.Color('#1b1210'), noc = () => !!root.closest('.an-noc'), tla = {}, tlo = n => (tla[n] ||= (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), g = x.createRadialGradient(118, 104, 10, 128, 128, 182); (n ? ['#3A2470', '#21133F', '#110926'] : ['#f4effb', '#e6def3', '#cdbfe3']).forEach((k, i) => g.addColorStop(i / 2, k)); x.fillStyle = g; x.fillRect(0, 0, 256, 256); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })());
@@ -84,16 +87,16 @@ export async function otworz(el, o = {}) {
   /** odsuwa się od miejsca, w którym stoi wędrowiec, aż widać całe ucho; stan spaceru zostaje nietknięty */
   function zZewnatrz(szybko) {
     if (S.mapa || S.prz || L.S.lot || !mp) return; wybierz(null); St.zer(); const t = tuStoi(), K_ = q => q.map(v => v * mp.SK); S.mapa = { orb: L.S.orbita, tlo: L.sc.background, klasa: root.classList.contains('su-orbita') }; S.cel = null; sw.g.visible = false; root.classList.add('su-orbita'); root.classList.toggle('su-noc', noc()); L.sc.background = tlo(noc() ? 1 : 0);
-    mp.pokaz(true, t); L.orbita({ ...KADR, cel: K_(KADR.cel) }); if (!szybko && !bez) { const z = L.S.orbita; z.r = 7; z.cel.set(...K_(t)); S.mapa.lot = { t: 0, T: 1.15, r: [7, KADR.r], a: z.cel.clone(), b: z.cel.clone().set(...K_(KADR.cel)) }; } ustPrzel(); rysGore(); rada.hidden = true; ustAkcje({ n: 'Wejdź tutaj', f: wSrodku });
+    mp.pokaz(true, t); L.orbita({ ...KADR, cel: K_(KADR.cel) }); if (!szybko && !bez) { const z = L.S.orbita; z.r = 7; z.cel.set(...K_(t)); S.mapa.lot = { t: 0, T: 1.15, r: [7, KADR.r], a: z.cel.clone(), b: z.cel.clone().set(...K_(KADR.cel)) }; } ustPrzel(); rysGore(); zaznaczM(S.m.id); rada.hidden = true; ustAkcje({ n: 'Wejdź tutaj', f: wSrodku });
   }
   /** dolot i wlot: kamera jedzie między ikonką a całym uchem; palec go przerywa */
   function lotO(dt) { const q = S.mapa.lot, z = L.S.orbita, w = St.we; if (!q || !z) return; if (!S.prz && (w.dx || w.dy || w.zoom || w.szczyp)) { S.mapa.lot = null; return; } q.t = Math.min(1, q.t + dt / q.T); const e = q.t * q.t * (3 - 2 * q.t); z.r = Math.exp(Math.log(q.r[0]) + (Math.log(q.r[1]) - Math.log(q.r[0])) * e); z.cel.lerpVectors(q.a, q.b, e); if (q.t >= 1) S.mapa.lot = null; }
   /** wędrowiec przenosi się na mapce do wybranej stacji; do środka wchodzi się dopiero przełącznikiem albo przyciskiem */
-  function naStacje(id) { const m = MIEJSCA.find(q => q.id === id); if (!m || !S.mapa) return; S.cel = id === S.m.id ? null : id; mp.przenies(id === S.m.id ? tuStoi() : srodekM(m), bez); for (const b of guziki) b.setAttribute('aria-checked', String(b.dataset.m === id)); rysGore(); }
+  function naStacje(id) { const m = MIEJSCA.find(q => q.id === id); if (!m || !S.mapa) return; S.cel = id === S.m.id ? null : id; mp.przenies(id === S.m.id ? tuStoi() : srodekM(m), bez); zaznaczM(id); rysGore(); }
   /** kamera wlatuje w miejsce ikonki i spacer rusza dokładnie tam, gdzie stanął (albo z wybranej stacji) */
   async function wSrodku() {
     if (!S.mapa || S.prz) return; S.prz = true; ustAkcje(null); const o_ = L.S.orbita; if (!bez && o_) { S.mapa.lot = { t: 0, T: .62, r: [o_.r, 3.4], a: o_.cel.clone(), b: o_.cel.clone().set(...mp.poz.toArray().map(v => v * mp.SK)) }; if (!o.reczny) await spij(640); } if (!S.zywy) return; const q = S.mapa, m = MIEJSCA.find(x => x.id === S.cel); S.prz = false;
-    await zgas((m || S.m).t, () => { S.mapa = null; S.cel = null; mp.pokaz(false); sw.g.visible = true; root.classList.toggle('su-orbita', q.klasa); root.classList.toggle('su-noc', q.klasa && noc()); L.sc.background = q.tlo; L.orbita(null); if (q.orb) L.S.orbita = q.orb; ustPrzel(); if (m) postaw(m); else { for (const b of guziki) b.setAttribute('aria-checked', String(b.dataset.m === S.m.id)); rysGore(); } });
+    await zgas((m || S.m).t, () => { S.mapa = null; S.cel = null; mp.pokaz(false); sw.g.visible = true; root.classList.toggle('su-orbita', q.klasa); root.classList.toggle('su-noc', q.klasa && noc()); L.sc.background = q.tlo; L.orbita(null); if (q.orb) L.S.orbita = q.orb; ustPrzel(); if (m) postaw(m); else { zaznaczM(S.m.id); rysGore(); } });
   }
 
   // ——— wybór i karta ———
@@ -105,7 +108,7 @@ export async function otworz(el, o = {}) {
   /** pokazuje kartę i podświetla strukturę; e – etykieta dotkniętego miejsca (co jeszcze tu jest) */
   function wybierz(id, e) {
     if (id && !K[id]) return; S.etyk = e || null; if (!e) S.nr = 0; if (id && S.wyb && S.wyb !== id) { S.hist.push(S.wyb); if (S.hist.length > 12) S.hist.shift(); } else if (!id) S.hist.length = 0; S.wyb = id; const k = id && K[id], za = k ? [...(k.za || [])] : []; const ukryte = id && dane.etykiety.some(x => x[0] === id) && !za.length ? [id] : [];
-    S.za = za.filter(x => dane.napisy.some(q => q.i === x && 'zlv'.includes(q.p))); sw.zaznacz(id ? [id] : [], [...za, ...ukryte]); if (S.m.orb) sw.duchy.visible = false; root.classList.toggle('an-z-karta', !!id); karta.classList.toggle('an-jest', !!id); if (id) rysKarte(id, e); N.ustPokoj(S.m.p); L.S.t && !L.S.lot && o.reczny && L.krok(.001);
+    S.za = za.filter(x => dane.napisy.some(q => q.i === x && 'zlv'.includes(q.p))); sw.zaznacz(id ? [id] : [], [...za, ...ukryte]); if (S.m.orb) sw.duchy.visible = false; root.classList.toggle('an-z-karta', !!id); karta.classList.toggle('an-jest', !!id); przewin(); /* w niskim oknie karta zwęża pasek */ if (id) rysKarte(id, e); N.ustPokoj(S.m.p); L.S.t && !L.S.lot && o.reczny && L.krok(.001);
   }
   function rysKarte(id, e) {
     const k = K[id], jest = x => K[x] && !K[x].tylko, od = x => jest(x) ? { t: Wielka(K[x].pl), id: x } : Wielka(naz(x)), W = [], wsz = L_ => L_.map(od);
@@ -127,7 +130,7 @@ export async function otworz(el, o = {}) {
   const klatkaNa = dt => (o.reczny ? L.krok(dt) : new Promise(r => requestAnimationFrame(r)));
   function cofnij() { if (S.mapa) { wSrodku(); return true; } if (S.wyb) { const p = S.hist.pop(); if (p) { S.wyb = null; wybierz(p); } else wybierz(null); return true; } return false; }
   const klaw = e => { if (!S.zywy || e.defaultPrevented) return; if (e.key === 'Escape') { if (cofnij()) e.preventDefault(); else if (na.wyjscie) { na.wyjscie(); e.preventDefault(); } } else if ((e.key === 'e' || e.key === 'E' || e.key === 'Enter') && !akcja.hidden && (e.key !== 'Enter' || e.target === plotno)) { akcja.click(); e.preventDefault(); } }; document.addEventListener('keydown', klaw);
-  const RO = new ResizeObserver(() => { uklad(); rysGore(); N.odswiez(); }); RO.observe(root);
+  const RO = new ResizeObserver(() => { uklad(); rysGore(); przewin(false); N.odswiez(); }); RO.observe(root);
 
   if (dane.mapa) { mp = await mapa({ root, L, dane: dane.mapa, noc, stacje: MIEJSCA.map(m => ({ id: m.id, n: m.t, x: srodekM(m) })), wybrano: naStacje }); if (!S.zywy) return null; root.append(przel); }
   ustMiejsce(MIEJSCA[0]); postaw(MIEJSCA[0]); await L.ren.compileAsync(L.sc, L.kam).catch(() => { }); L.krok(.001); L.budz();
