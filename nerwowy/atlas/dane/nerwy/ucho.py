@@ -5,7 +5,7 @@ from _bryly_wspolne import wczytaj_tk, tk, plaster, BLEDNIK_KOSTNY
 M, W, PR = wczytaj_tk('malzowina'), wczytaj_tk('ucho_tkanka'), wczytaj_tk('ucho_preparat'); OE = 'openear'; pr_ = lambda *L: ['tetnica-szyjna' if q == 'tetnica-szyjna' else 'pr-'+q for q in L]          # tętnica nosi dawną nazwę, bo sąsiednie okolice chowają ją u siebie po nazwie
 SKORA, RUM, KOSC, KOSC2, CHRZ, CHRZ2, SLUZ = '#E5BFA9', '#D0907C', '#EADFC8', '#B07F62', '#CFD5D0', '#A3ACAA', '#CF958A'
 MAL = ['malzowina-'+q for q in ('obrabek', 'odnoga-obrabka', 'grobelka', 'dol-trojkatny', 'czolenko', 'muszla', 'skrawek', 'przeciwskrawek', 'platek', 'tyl')]
-SKORNE = MAL+['przewod-wejscie', *pr_('skora-przy', 'pas-skory')]; MIEKKIE = pr_('brzeg', 'spod-dol'); POD = pr_('spod-pod-koscia', 'brzeg-kosc'); KOSTNE = pr_('kosc', 'komorki', 'przewod-wewnetrzny'); BOK = pr_('kosc-bok')
+SKORNE = MAL+['przewod-wejscie', *pr_('skora-przy', 'pas-skory')]; MIEKKIE = pr_('brzeg', 'spod-dol'); POD = pr_('spod-caly', 'brzeg-kosc'); KOSTNE = pr_('kosc', 'komorki', 'przewod-wewnetrzny'); BOK = pr_('kosc-bok')
 OTWARTE = pr_('jama-otwarta', 'jama-sutkowa-otwarta', 'przewod-kostny-otwarty', 'przewod-chrzestny-otwarty'); TRABKA = pr_('trabka-chrzastka', 'trabka-blona', 'trabka-sluzowka'); WIEZ = pr_('wiezadlo-przednie-mloteczka', 'wiezadlo-boczne-mloteczka', 'wiezadlo-tylne-kowadelka')
 NERWY = pr_('nerw-slimakowy', 'nerw-przedsionkowy', 'nerw-twarzowy', 'nerw-posredni', 'nerw-twarzowy-zewn'); NACZ = pr_('tetnica-szyjna', 'zatoka-esowata', 'opuszka', 'zyla-szyjna', 'oponowa'); CHRZASTKI = ['malzowina-chrzastka', 'przewod-chrzastka']; PRZEWOD = ['przewod-kostny', 'przewod-chrzestny']
 KOSTECZKI = ['mloteczek', 'kowadelko', 'strzemiaczko', 'staw-kowadelkowo-mloteczkowy', 'staw-kowadelkowo-strzemiaczkowy']; SRODEK = ['blona-bebenkowa', 'pierscien', *KOSTECZKI, 'miesien-napinacz-ucha', 'miesien-strzemiaczkowy-ucha', 'struna-ucha']; WEWN = BLEDNIK_KOSTNY
@@ -33,7 +33,7 @@ b('skóra', 'skora-przy', SKORA, RUM, mk=.6); b('skóra', 'pas-skory', SKORA, RU
 tk(O, 'chrząstka małżowiny usznej', 'malzowina-chrzastka', M['malzowina-chrzastka'], CHRZ, CHRZ2, nowa=False, strona='L', mk=.8); tk(O, 'chrząstka przewodu słuchowego', 'przewod-chrzastka', M['przewod-chrzastka'], CHRZ, CHRZ2, poziom=3, strona='L', mk=.8)
 # ——— warstwy na brzegu i od środka: malowana powierzchnia cięcia (obraz okolicy), bez nazw ———
 O.obraz((Path(__file__).parent/'bryly/ucho_obraz.webp').read_bytes(), .24)
-b(None, 'brzeg', '#C98F78', mk=.55); b(None, 'spod-dol', '#A9604F', mk=.5); b(None, 'spod-pod-koscia', '#A9604F', mk=.5); b(None, 'brzeg-kosc', '#C98F78', mk=.55)
+b(None, 'brzeg', '#C98F78', mk=.55); b(None, 'spod-dol', '#A9604F', mk=.5); b(None, 'spod-caly', '#A9604F', mk=.5); b(None, 'brzeg-kosc', '#C98F78', mk=.55)
 # ——— kość skroniowa ———
 for k in ('kosc', 'kosc-bok', 'wieko', 'puszka', 'dolek'): b('kość skroniowa', k, KOSC, KOSC2, zr=OE, mk=.22)
 b('kość skroniowa', 'szklo', '#EFE6D6', zr=OE); b('komórki sutkowe', 'komorki', KOSC, KOSC2, zr=OE, mk=.22); b('przewód słuchowy wewnętrzny', 'przewod-wewnetrzny', KOSC, KOSC2, zr=OE, mk=.22)
@@ -83,7 +83,8 @@ O.dodaj_widok('kosteczki', 'kosteczki słuchowe', az=247, el=9, cel=(30.6, -87.6
 # ——— trzy części wzdłuż drogi dźwięku ———
 def bok(dx, L): return dict.fromkeys(L, (dx, 0, 0))
 O.widok.update(rozsun={**bok(24, [*SKORNE, *MIEKKIE, *POD, *PRZEWOD, *CHRZASTKI]), **bok(-24, [*WEWN, *NERWY[:2]])}, rozsunNazwy=['złożone', 'trzy części'], rozsunStart=0)
-O.dodaj_widok('czesci', 'trzy części', az=24, el=8, cel=(47, -84, 1505), szer=136, wys=104, gleb=False, rozsun=1, strumien=[], tlo=tlo(*SKORNE, *MIEKKIE, *POD, *PRZEWOD, *SRODEK, *WIEZ, *TRABKA, *INNE[1:2], *OTWARTE[:2], *WEWN, *NERWY[:2]),
+O.dodaj_widok('czesci', 'trzy części', az=24, el=8, cel=(47, -84, 1505), szer=136, wys=104, gleb=False, rozsun=1, strumien=[], tlo=tlo(*SKORNE, MIEKKIE[0], *POD, *PRZEWOD, *SRODEK, *WIEZ, *TRABKA, *INNE[1:2], *OTWARTE[:2], *WEWN, *NERWY[:2], **dict.fromkeys(['otwor-sluchowy-zewnetrzny', 'wciecie-miedzyskrawkowe', 'zachylek-przewodu-sluchowego-zewnetrznego', 'ciesn-przewodu-sluchowego-zewnetrznego', 'wejscie-do-jamy-sutkowej'], 'brak')),          # punkty bez własnej bryły nie odsuwają się razem z częściami
+   
     podpisy=['ucho zewnętrzne', 'ucho środkowe', 'ucho wewnętrzne', 'małżowina uszna', 'przewód słuchowy zewnętrzny', 'błona bębenkowa', 'kosteczki słuchowe', 'ślimak', 'kanały półkoliste kostne', 'nerw przedsionkowo-ślimakowy'], tel=dict(cel=(49, -84, 1503), szer=148, wys=160), pion=dict(cel=(47, -84, 1503), szer=140, wys=150))
 CALE = {*SRODEK, *WEWN, *NERWY[:4], *WIEZ, 'pr-dolek'}                                 # przekrój ich nie tnie
 if __name__ == '__main__':

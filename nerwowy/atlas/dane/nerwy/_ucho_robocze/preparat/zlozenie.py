@@ -23,7 +23,17 @@ for q in ('przewod-kostny','przewod-chrzestny'):
     B[q+'-otwarty']=b
 K=D['kosc']; D['rim']=brzeg_siatka(); D['spod']=spod_siatka(D['rim'])
 # przewód przechodzi przez tkanki miękkie na wylot: w powierzchni od środka jest dla niego otwór
-import malzowina as Z_; _p=np.load(ROB+'/malz_pola2.npz'); _Sa=Siec((Z_.GX[0],Z_.GX[-1]+1e-6),(Z_.GY[0],Z_.GY[-1]+1e-6),(Z_.GZ[0],Z_.GZ[-1]+1e-6),Z_.K); _ew=_S.bryla(U['przewod-sluchowy-zewnetrzny']['v'],U['przewod-sluchowy-zewnetrzny']['t'],3.); b=D['spod']; g=przytnij(np.c_[b['v'],b['u']],b['t'],np.minimum(_S.nad(_ew,b['v']),_Sa.nad(_p['dk'],Z_.z_ciala(b['v'])))-.06,np.c_[b['n'],0*b['u']],0.); D['spod']=dict(v=np.asarray(g[0])[:,:3],u=np.asarray(g[0])[:,3:],t=np.asarray(g[1]),n=np.asarray(g[2])[:,:3]/np.maximum(np.linalg.norm(np.asarray(g[2])[:,:3],axis=1),1e-9)[:,None])
+import malzowina as Z_; _p=np.load(ROB+'/malz_pola2.npz'); _Sa=Siec((Z_.GX[0],Z_.GX[-1]+1e-6),(Z_.GY[0],Z_.GY[-1]+1e-6),(Z_.GZ[0],Z_.GZ[-1]+1e-6),Z_.K); _ew=_S.bryla(U['przewod-sluchowy-zewnetrzny']['v'],U['przewod-sluchowy-zewnetrzny']['t'],3.); b=D['spod']
+def pod_muszle(b,odst=.45):
+    """dno muszli wchodzi głębiej niż ta powierzchnia: tam powierzchnia cofa się i obejmuje je od środka, zamiast zostawiać dziurę obok przewodu"""
+    v,t=np.array(b['v'],float),np.asarray(b['t'],int); w=v.copy()
+    for _ in range(25): m=(_Sa.nad(_p['dk'],Z_.z_ciala(w))<odst)&(_S.nad(_ew,w)>-.6); w[m,0]-=.12
+    q=v[:,0]-w[:,0]; e=np.concatenate([t[:,[0,1]],t[:,[1,2]],t[:,[2,0]]]); il=np.bincount(e.ravel(),minlength=len(v))
+    for _ in range(8): sr=(np.bincount(e[:,0],q[e[:,1]],len(v))+np.bincount(e[:,1],q[e[:,0]],len(v)))/np.maximum(il,1); q=np.maximum(q,.9*sr)
+    v[:,0]-=q; k=np.clip(q/.3,0,1)[:,None]; n=b['n']*(1-k)+normalne(v,zwrot(v,t,b['n']))*k; return {**b,'v':v,'n':n/np.maximum(np.linalg.norm(n,axis=1),1e-9)[:,None]}
+def z_otworem(b):
+    b=pod_muszle(b); g=przytnij(np.c_[b['v'],b['u']],b['t'],_S.nad(_ew,b['v'])-.06,np.c_[b['n'],0*b['u']],0.); return dict(v=np.asarray(g[0])[:,:3],u=np.asarray(g[0])[:,3:],t=np.asarray(g[1]),n=np.asarray(g[2])[:,:3]/np.maximum(np.linalg.norm(np.asarray(g[2])[:,:3],axis=1),1e-9)[:,None])
+D['spod']=z_otworem(b); D['spod-caly']=z_otworem(spod_siatka(D['rim'],2.4))
 D['pas']=pas_skory(MA); wn=[q for q in W if not q.startswith(('kosc-skroniowa','blednik-dolek','jama','przewod','nerw-v','tetnica','blona-bebenkowa','miesien-napinacz')) or q=='blona-bebenkowa-wtorna']+['miesien-napinacz-blony-bebenkowej']
 sr=[(W[q]['v'],W[q]['t']) for q in wn]; kl_=[(D[q]['v'],D[q]['t']) for q in ('rim','spod','pas')]; R=scena([(K['v'],K['t']),(MA['v'],MA['t']),(BL['siatka']['v'],BL['siatka']['t'])]+kl_+sr+[(b['v'],b['t']) for b in B.values()]+[(b['v'],b['t']) for b in RU.values()]); log('scena')
 B['jama-otwarta']['a']=np.clip(.34+.72*cienie(R,B['jama-otwarta']['v'],B['jama-otwarta']['n'],7.,64),0,1)                       # wyściółka jamy: jaśniejsza w głębi, żeby było widać kształt
@@ -44,9 +54,10 @@ c_=K['v'][K['t']].mean(1); kom=(EK(c_)<-.85)&(okno(*c_.T)<-.2)&(c_[:,0]>33)&(c_[
 OPW=np.load(ROB+'/osie.npz')['pwewn']; d_,i_=cKDTree(OPW).query(c_); fn_=np.cross(K['v'][K['t'][:,1]]-K['v'][K['t'][:,0]],K['v'][K['t'][:,2]]-K['v'][K['t'][:,0]]); fn_/=np.maximum(np.linalg.norm(fn_,axis=1),1e-9)[:,None]; pw=(d_<5.2)&((fn_*(OPW[i_]-c_)).sum(1)/np.maximum(d_,1e-6)>.35); pw=nd_wygladz(K['t'],pw,len(K['v']))&K['wid']&~kom          # ściana przewodu słuchowego wewnętrznego też ma swoją nazwę
 for nz,m in (('kosc',K['wid']&~kom&~pw),('komorki',kom),('przewod-wewnetrzny',pw),('kosc-bok',~K['wid'])): v,t,n,a,w=wez(K['v'],K['t'],m,K['n'],aK,w_); B[nz]=dict(v=v,t=t,n=n,a=a,w=w)
 log('kość',len(B['kosc']['t']),len(B['kosc-bok']['t'])); b=D['rim']; B['brzeg']=dict(v=b['v'],t=b['t'],n=b['n'],u=b['u'],a=cienie(R,b['v'],b['n'],9.,48))
-# powierzchnia od środka dzieli się na część widoczną w całym preparacie i tę, którą zasłania łuska
-b=D['spod']; a=cienie(R,b['v'],b['n'],9.,48); Rb=scena([(MA['v'],MA['t'])]+kl_); a0=cienie(Rb,b['v'],b['n'],9.,48); w1=poszerz(b['t'],widoczne(R,b['v'],b['t'],ile=128,od=.08),len(b['v']),2); w1&=~(EK(b['v'])[b['t']]<-.55).all(1); w1&=~(EK(b['v']+b['n']*1.3)[b['t']]<0).all(1)          # to, co wchodzi w kość, przydaje się tylko tam, gdzie kości nie ma
-for nz,m in (('spod-dol',w1),('spod-pod-koscia',~w1)): v,t,n,u,a_=wez(b['v'],b['t'],m,b['n'],b['u'],a if nz=='spod-dol' else a0); B[nz]=dict(v=v,t=t,n=n,u=u,a=a_)
+# z powierzchni od środka zostaje to, co widać w całym preparacie; resztę zasłania kość
+b=D['spod']; a=cienie(R,b['v'],b['n'],9.,48); Rb=scena([(MA['v'],MA['t'])]+kl_); w1=poszerz(b['t'],widoczne(R,b['v'],b['t'],ile=128,od=.08),len(b['v']),2); w1&=~(EK(b['v'])[b['t']]<-.55).all(1); w1&=~(EK(b['v']+b['n']*1.3)[b['t']]<0).all(1)          # to, co wchodzi w kość, przydaje się tylko tam, gdzie kości nie ma
+v,t,n,u,a_=wez(b['v'],b['t'],w1,b['n'],b['u'],a); B['spod-dol']=dict(v=v,t=t,n=n,u=u,a=a_)
+b=D['spod-caly']; B['spod-caly']=dict(**b,a=cienie(scena([(MA['v'],MA['t']),(b['v'],b['t'])]+[kl_[0],kl_[2]]),b['v'],b['n'],9.,48))          # cała powierzchnia bez uskoków po kościach: „trzy części”
 from klocek_siatki import POD_KOSC; o=0; Lk=[]
 for q in POD_KOSC: Lk.append({**q,'t':q['t']+o}); o+=len(q['v'])
 q={e:np.concatenate([w[e] for w in Lk]) for e in 'vtnu'}; B['brzeg-kosc']=dict(**q,a=cienie(Rb,q['v'],q['n'],9.,40,od=.12))

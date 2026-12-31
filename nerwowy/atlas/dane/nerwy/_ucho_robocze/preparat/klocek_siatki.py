@@ -17,8 +17,11 @@ def brzeg_siatka(ns=440,nt=12):
     for b in W:                                        # odchudzenie: obraz leży według (s, głębokość), więc wystarczy zostawić rzadszą siatkę z dala od kości
         uz,i=np.unique(b['t'],return_inverse=True); b.update({q:b[q][uz] for q in ('v','n','u')}); b['t']=i.reshape(-1,3)
     kon=np.concatenate([w_.pop('koniec')[:-1] for w_ in W]); o=len(W[0]['v']); wy={q:(np.concatenate([W[0]['t'],W[1]['t']+o]) if q=='t' else np.concatenate([W[0][q],W[1][q]])) for q in W[0]}; wy.update(koniec=kon,koniec_n=0*kon); return wy
-def spod_siatka(rim=None):
-    y,z,xm,pb=GEO['gy'],GEO['gz'],GEO['xm'],GEO['pb']; Yy,Zz=np.meshgrid(y,z,indexing='ij'); P=np.stack([xm,Yy,Zz],-1); N=norm(P); N*=-np.sign(N[...,0].mean())                     # ku środkowi głowy
+def spod_siatka(rim=None,gladko=0.):
+    """powierzchnia tkanek miękkich od środka; gladko – o ile oczek siatki rozmyć uskoki po kościach (wersja bez kości, do „trzech części”)"""
+    y,z,xm,pb=GEO['gy'],GEO['gz'],GEO['xm'],GEO['pb']
+    if gladko: m_=(pb<1.3).astype(float); g_=nd.gaussian_filter(xm*m_,gladko)/np.maximum(nd.gaussian_filter(m_,gladko),1e-6); w_=np.clip((-pb-.6)/2.4,0,1); w_=w_*w_*(3-2*w_); xm=xm*(1-w_)+g_*w_
+    Yy,Zz=np.meshgrid(y,z,indexing='ij'); P=np.stack([xm,Yy,Zz],-1); N=norm(P); N*=-np.sign(N[...,0].mean())                     # ku środkowi głowy
     # brzeg siatki dociągnięty do brzegu wycinka: punkty tuż za nim cofają się na linię brzegu
     P2=P.copy(); m=(pb>0)&(pb<1.3); d=np.stack([Yy,Zz],-1)-SRODEK; r=np.linalg.norm(d,axis=-1); P2[...,1:][m]-=(d/r[...,None]*pb[...,None])[m]; b=siatka2(P2,N,maska=pb<1.3); import fast_simplification as fs; from scipy.spatial import cKDTree; v,t=fs.simplify(b['v'].astype('f4'),b['t'].astype('i4'),target_count=11000,agg=2); v=v.astype(float); n=b['n'][cKDTree(b['v']).query(v)[1]]; uz,i=np.unique(t,return_inverse=True); v,n,t=v[uz],n[uz],i.reshape(-1,3)
     if rim is not None: v,t,n=zszyj(v,t,n,rim['koniec'],rim['koniec_n'])
