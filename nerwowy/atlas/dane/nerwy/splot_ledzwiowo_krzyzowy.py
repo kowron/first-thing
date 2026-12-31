@@ -52,6 +52,6 @@ O.odnoga(q, [(64, -14, 828), wl((62, -10, 846), -.4), wl((60, -8, 864), -.8)], o
 O.miejsce('otwór nadgruszkowy', (56, -41.5, 865), prom=6, poziom=2, od='nerw pośladkowy górny', widok=[165, 3])
 O.miejsce('otwór podgruszkowy', pkt('otwor-podgruszkowy'), prom=8, poziom=2, widok=[165, 3])
 # ——— widoki (ujęcia z listy w plikach scen) ———
-O.dodaj_widok('s-posladek', 'otwory pośladka', az=158, el=6, cel=(66, -55, 855), szer=165, wys=165, tlo={'gruszkowaty': 'pelny'},
-              podpisy=['otwór nadgruszkowy', 'otwór podgruszkowy', 'nerw kulszowy', 'nerw skórny tylny uda', 'nerw sromowy', 'nerw pośladkowy dolny', 'nerw pośladkowy górny'])
+O.dodaj_widok('s-posladek', 'otwory pośladka', az=158, el=6, cel=(66, -55, 855), szer=165, wys=165, tel=dict(cel=(58, -45, 855), szer=105, wys=160), tlo={'gruszkowaty': 'pelny'},
+              podpisy=['otwór nadgruszkowy', 'otwór podgruszkowy', 'nerw kulszowy', 'nerw skórny tylny uda', 'nerw sromowy'])          # krótka lista: nerw przechodzący przez otwór nie zabiera kropki otworowi
 if __name__ == '__main__': O.zapisz()
