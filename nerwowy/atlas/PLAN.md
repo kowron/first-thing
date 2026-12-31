@@ -479,3 +479,18 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   - ucho w pionie: podpisy na modelu w pięciu widokach (lista w przeglądzie).
 - Wniosek: część nowych widoków obwodowych wymaga jeszcze przejścia artystycznego – spis liczy je jako zrobione, jakość jeszcze nie.
 - Nie sprawdzone w turze 4: tablet w nocy, komputer, telefon poziomo, prawdziwe urządzenia.
+
+### 31.12, 17:20 czasu warszawskiego – odchudzanie skończone (błąd silnika znaleziony i naprawiony)
+
+- Żadna z 57 okolic nie przekracza 408 tys. trójkątów w widoku domyślnym (było do 2140 tys.). Cała postać 1043 → 220 tys.,
+  szyja głęboka 2140 → 361, splot ramienny 1941 → 267, twarz głęboka 1381 → 380, splot szyjny 1363 → 362, oczodół 1272 → 325.
+  Pobieranie przy wejściu do okolic obwodowych: z 1,5–3,3 MB do ok. 0,34 MB.
+- Przyczyna: raz obejrzane wycinki mózgowia zostawały na całej postaci i w okolicach obwodowych (mózg na postaci robił się
+  brązowo-fioletowy). Naprawa `ed8d12b`; dalsze: `86ab615`, `be985c9`, `622b36a`, `d13b731`. Obejrzane: `wizja/waga-cala-postac-przed-po.jpg`.
+- Trąbka słuchowa: fioletowe rurki to pętle splotu szyjnego po wejściu z trybu układu nerwowego – poprawione w silniku dla okolic zmysłów (`b0daba0`).
+- Droga słuchowa poprawiona wg kontroli (`63b0f76`, `1099c4d`). Poprawki dróg, punkty 2–6: napisane, niewypchnięte, łatki w katalogu
+  roboczym poza repozytorium (`drogi-anatomia`, 0001 i 0003) – po nałożeniu przeliczyć 3 okolice i scalić. Do kolejki po 19:10.
+  Nowe z raportu: ten sam błąd położenia wstęgi trójdzielnej jest też we wnętrzu pnia.
+- Obwodowy: nerw jarzmowy poprowadzony od nowa (`2e050e1`).
+- Nie sprawdzone po odchudzaniu: telefon (porównanie przed/po), czas do pierwszego obrazu (wyniki sprzeczne na obciążonej maszynie),
+  próby wyboru i widoków dla dróg zmysłów. Szyja głęboka ma 114 poleceń rysowania, splot szyjny 93 (cel 90).
