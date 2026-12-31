@@ -616,3 +616,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowi pomocnicy (świeże): (1) grafik zmysłów – kość skroniowa jako prawdziwy preparat, skóra w naturalnych barwach z wiarygodnymi ciałkami, nerw wzrokowy w widoku „nerwy” oczodołu (wysoki wysiłek, 2 pkt); (2) kadry – trąbka słuchowa, brzeg języka, kąt przyśrodkowy oka, ucho w pionie, międzymózgowie, komora trzecia, kontrola zbliżeń po zmianie silnika (średni, 1 pkt).
 - Punkty: 7/7 (zmysły–wygląd 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, głowa–resztki, kadry po 1).
 - Kolejka: wygląd komór (komora czwarta, trzecia) – 2 pkt; piąta wysyłka po zejściu czterech pomocników od resztek; przegląd 5B; dwóch recenzentów kodu.
+
+### 01.01 00:27 – mózgowie, szyja, spacer: resztki oddane
+- Ostatni commit `12bab5c`. Móżdżek na telefonie poziomo ustawiony pod nową powłokę; wstęga trójdzielna bocznie od przyśrodkowej; szyja: polecenia rysowania 121 → 88 i 97 → 70 w widoku domyślnym (zmiana łączenia brył w silniku `b3abc71`, obraz bez zmian); spacer po uchu przechodzi na tablecie i telefonie w pionie, w dzień i w nocy, pasek miejsc poprawiony (`ad7ec46`), start w jamie bębenkowej bez mylącego przycisku (`3452191`). Arkusz obejrzany, przyjęte.
+- Zostaje: warstwa mięśni szyi 537 i 567 tys. trójkątów, 100 i 118 poleceń (ponad budżet); w „moście u góry” wstęg trójdzielnej i rdzeniowej nie da się dotknąć; spacer niesprawdzony na telefonie poziomo i komputerze.
+- Moja uwaga po arkuszu: w szyi (i w tułowiu, kończynach) kościec jest nadal liliowym szkłem – wbrew zasadzie, że realne struktury nie są ze szkła. Do kolejki jako osobne zadanie wyglądu: kości w okolicach obwodowych w naturalnych barwach, jak już jest w głowie.
+- Nowy pomocnik (średni wysiłek, 1 pkt): przegląd wagi całego atlasu po zmianach i odchudzenie stanów ponad budżet.
+- Punkty: 7/7 (zmysły–wygląd 2; rdzeń, tułów–resztki, głowa–resztki, kadry, waga po 1).
+- Kolejka na 2 wolne punkty: kości obwodowe w naturalnych barwach; potem wygląd komór.
