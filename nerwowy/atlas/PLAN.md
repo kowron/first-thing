@@ -403,3 +403,15 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Dla powłoki i spaceru (czeka na wolny punkt pomocnika): pusta pigułka wczytywania i blade nazwy pod nią; poświata tytułu spaceru w nocy na telefonie; pasek miejsc urwany na telefonie poziomo.
 - Wysyłka nr 2 w toku (agent wysyłki, najnowszy stan gałęzi, dodatkowe bramki: `wybor.mjs` na dużych okolicach, 60 okolic, ucho po obróceniu).
 - Pracują: ucho (max), kontrola anatomii, wygląd schematów, odchudzanie, rdzeń (Opus), wysyłka (Sonnet) = 11 punktów.
+
+### 31.12, ok. 14:40 – druga wysyłka dnia na stronie roboczej
+
+- Strona robocza (prywatna): wersja `1798727798-744d` z commitu `4a5db9e`, 293 pliki; sprawdzona (`read: owner`).
+  Bramki: scalenie 0/0, 57 okolic bez błędu na tablecie i telefonie, tekst 0, nazwiska 0, konsola 0, dotyk 22/22 na trzech układach.
+- Weszło: ucho jako jeden preparat z każdej strony i mapka „z zewnątrz”, oko z tęczówką w „Powiekach i łzach”, lżejsza Skóra,
+  poprawki mózgowia i dróg, komplet widoków obwodowych, poprawki po kontroli anatomii.
+- Nie weszło (nowsze niż budowa): naprawa pustego ekranu przy wyborze ze szukania/listy (`d4a46bd`), pnie nerwów pod uchem (`41b13b4`),
+  układ schematów na telefonie i dwa schematy narysowane od nowa (`0cf6031`…`19e6291`). Pójdą trzecią wysyłką po raporcie autora rdzenia.
+- Spis: 57 okolic + 1 jako spacer + 2 na ekranie oka = 60/60; widoki 160 + 4 na ekranie oka; schematy 324/324.
+- Pomocnik: trzy drobne poprawki powłoki i spaceru z tury 3 oraz tura 4 arkuszy (nowe widoki obwodowe).
+- Pracują: ucho (jedyny na najwyższym wysiłku), kontrola anatomii, wygląd schematów, odchudzanie ciężkich okolic, rdzeń, pomocnik – 11 punktów.
