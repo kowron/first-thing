@@ -36,13 +36,14 @@ def napis(tekst, p0, u, v, wys, srodek=True, gr=.06):
     f = ImageFont.truetype(next(q for q in ('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf') if Path(q).exists()), 72); w, h = f.getbbox(tekst)[2:]; im = Image.new('L', (w+12, h+12)); ImageDraw.Draw(im).text((6, 6), tekst, font=f, fill=255); a = np.asarray(im).astype('f4')/255; wh = f.getbbox('H'); hh = wh[3]-wh[1]; k = wys/hh; L = [sh.Polygon(c[:, ::-1]) for c in measure.find_contours(a, .5) if len(c) > 8]; g = None
     for q in sorted(L, key=lambda q: -q.area): g = q if g is None else g.difference(q) if g.contains(q.representative_point()) else g.union(q)
     g = g.simplify(.45); T = np.array([np.asarray(x.exterior.coords)[:3] for x in sh.constrained_delaunay_triangles(g).geoms]).reshape(-1, 2); xy = np.c_[T[:, 0]-(w+12)/2 if srodek else T[:, 0]-6, 6+wh[1]+hh/2-T[:, 1]]*k; u, v = np.asarray(u, float), np.asarray(v, float); n = np.cross(u, v); n /= np.linalg.norm(n); X = np.asarray(p0, float)+xy[:, :1]*u+xy[:, 1:]*v+n*gr; t = np.arange(len(X)).reshape(-1, 3); z_ = np.einsum('ij,j->i', np.cross(X[t[:, 1]]-X[t[:, 0]], X[t[:, 2]]-X[t[:, 0]]), n) < 0; t[z_] = t[z_][:, ::-1]; return dict(v=X, t=t, n=np.tile(n, (len(X), 1)))
+POJ = {'peczek-przegrodowo-brzezny', 'opona-twarda-rdzenia-kregowego'}                 # w rejestrze nazwy zbiorcze, ale ich części są tylko na schematach – w 3D dostają zwykły wpis z kartą
 def zapisz_r(O, dom=1):
     for i, (pl, L) in getattr(O, 'przek', {}).items():                          # struktura, którą tu widać tylko jako pole na przekroju (spoidło białe, przegroda), też dostaje wpis
         w = rejestry().get(i) or {}
-        if w.get('okolica') == O.scena and not w.get('grupa') and i not in getattr(O, 'pola_ciecia', {}) and O._znajdz(i) is None: O._nazwa(pl, [], poziom=w.get('poziom', 3))
+        if w.get('okolica') == O.scena and (not w.get('grupa') or i in POJ) and i not in getattr(O, 'pola_ciecia', {}) and O._znajdz(i) is None: O._nazwa(pl, [], poziom=w.get('poziom', 3))
     for i, (pl, L) in list(getattr(O, 'pola_ciecia', {}).items()):            # struktury, które należą do tej okolicy, dostają zwykły wpis
         w = rejestry().get(i) or {}
-        if w.get('okolica') == O.scena and not w.get('grupa') and O._znajdz(i) is None: O._nazwa(pl, L, poziom=w.get('poziom', 3)); O.pola_ciecia.pop(i)
+        if w.get('okolica') == O.scena and (not w.get('grupa') or i in POJ) and O._znajdz(i) is None: O._nazwa(pl, L, poziom=w.get('poziom', 3)); O.pola_ciecia.pop(i)
     for b, w in O.B.items():
         if not w.get('wid'): w['dom'] = 2
     O.zapisz()

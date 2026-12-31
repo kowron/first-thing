@@ -14,12 +14,11 @@ for p in SEGM:
     i = NR[p]; O._nazwa('neuromery', ['rd-'+p.lower()], poziom=3, cz=i, ozn=p, nazwa=f'neuromer {p}', skr=p, s_='t. IV, s. 66–67')
     O.S[-1]['karta'] = dict(opis='leży na wysokości '+(f'trzonu kręgu {TRZON[p]}' if p in TRZON else 'trzonów Th11 i Th12, w zgrubieniu lędźwiowym' if i < 29 else 'trzonu kręgu L1, w stożku rdzeniowym'))
 # ——— korzenie, zwoje, pnie ———
-GR = {'nerwy szyjne': grupy['C'], 'nerwy piersiowe': grupy['Th'], 'nerwy lędźwiowe': grupy['L'], 'nerwy krzyżowe': grupy['S'][:5], 'nerw guziczny': ['Co']}
-for g, L in {'c': grupy['C'], 'th': grupy['Th'], 'l': grupy['L'], 's': grupy['S']}.items():
-    for co, pl, kol in (('kb', 'korzeń brzuszny', '#EFE3CB'), ('kg', 'korzeń grzbietowy', '#F3EAD6')): Z.bryla(pl, f'{co}-{g}', zlacz(*[R[f'{co}-{p.lower()}'] for p in L if g not in 'ls']) if g not in 'ls' else zlacz(*[R[f'{co}-{p.lower()}'] for p in L]), kol)
+for g, L in {'c': grupy['C'], 'th': grupy['Th'], 'l': grupy['L'], 's': grupy['S'][:5], 'co': ['Co']}.items():
+    for co, pl, kol in (('kb', 'korzeń brzuszny', '#EFE3CB'), ('kg', 'korzeń grzbietowy', '#F3EAD6')): Z.bryla(pl, f'{co}-{g}', zlacz(*[R[f'{co}-{p.lower()}'] for p in L]), kol)
     Z.bryla('zwój rdzeniowy', 'zw-'+g, zlacz(*[R['zw-'+p.lower()] for p in L]), ZWOJ, ZWOJ2); Z.bryla('pień nerwu rdzeniowego', 'pn-'+g, zlacz(*[R['pn-'+p.lower()] for p in L]), KOR)
-ogon = ['kb-l', 'kg-l', 'kb-s', 'kg-s']; O._nazwa('ogon koński', ogon, poziom=2)
-for pl, g in (('nerwy szyjne', 'c'), ('nerwy piersiowe', 'th'), ('nerwy lędźwiowe', 'l'), ('nerwy krzyżowe', 's')): O._nazwa(pl, ['pn-'+g, 'zw-'+g], poziom=2)
+ogon = ['kb-l', 'kg-l', 'kb-s', 'kg-s', 'kb-co', 'kg-co']; O._nazwa('ogon koński', ogon, poziom=2)
+for pl, g in (('nerwy szyjne', 'c'), ('nerwy piersiowe', 'th'), ('nerwy lędźwiowe', 'l'), ('nerwy krzyżowe', 's'), ('nerw guziczny', 'co')): O._nazwa(pl, ['pn-'+g, 'zw-'+g], poziom=2)
 Z.bryla('nić końcowa', 'nk-gora', R['nic-koncowa'], NIC1, strona='S'); Z.bryla('nić opony twardej', 'nk-dol', R['nic-opony'], '#DDD3C6', strona='S')
 Z.bryla('rdzeń przedłużony', 'rd-opuszka', R['opuszka'], '#EBDCCB', strona='S')
 # ——— kręgi: okno od tyłu (z lewej zdjęte całe łuki, z prawej same blaszki) i prawa połowa do widoku z boku ———
@@ -56,7 +55,7 @@ Z.bryla('kręgi', 'nr-kregi', zlacz(*nk), '#3E2C54', strona='S', cicho=True)
 b = zlacz(*num); Z.bryla('neuromery', 'nr-segmenty', b, '#5A4470', strona='S', cicho=True)
 WSZ = [*Z.N['rdzeń kręgowy'], *[b for L in Z.N.values() for b in L], *OKNO, *POL]; P0 = {'*': 'brak', 'mozg': 'brak', **bez(*STAN, 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', *dict.fromkeys(WSZ))}
 PRZ_N = zdjecie(O, 's-rdzen-powierzchnia', 'rdzen_przekroje', 'odc'); zdjecie(O, 'od-przodu', 'rdzen_przekroje', 'odc')
-KORZ = [f'{a}-{g}' for a in ('kb', 'kg', 'zw', 'pn') for g in ('c', 'th', 'l', 's')]; CALY = [*rd(SEGM), 'rd-opuszka', *KORZ, 'nk-gora', 'nk-dol']; O.widok['zostan'] = [*dict.fromkeys(WSZ)]
+KORZ = [f'{a}-{g}' for a in ('kb', 'kg', 'zw', 'pn') for g in ('c', 'th', 'l', 's', 'co')]; CALY = [*rd(SEGM), 'rd-opuszka', *KORZ, 'nk-gora', 'nk-dol']; O.widok['zostan'] = [*dict.fromkeys(WSZ)]
 O.widok['tlo'] = {**P0, **tak(*CALY, *OKNO)}; O.widok['glebokosc'][1]['tlo'] = {**P0, **tak(*CALY), **bez(*OKNO)}
 # ——— cały rdzeń: ten sam rdzeń trzy razy obok siebie – od przodu, od tyłu i z lewej strony w kręgosłupie ———
 KAW = {'c1': SEGM[:3], 'c2': SEGM[3:8], 'c3': SEGM[8:9], 'th': SEGM[9:20], 'l': SEGM[20:25], 's': SEGM[25:28], 'k': SEGM[28:]}; ODC_B = {'c1': '#F3E5D4', 'c2': '#F3E5D4', 'c3': '#F1E9D6', 'th': '#F1E9D6', 'l': '#EFDCCB', 's': '#E9DED6', 'k': '#E9DED6'}; ODC_C = {'c': '#DEC4AE', 't': '#D8CBAE', 'l': '#D5B3A0', 's': '#C7B5AE', 'k': '#C7B5AE'}
@@ -84,4 +83,5 @@ O.dodaj_widok('s-rdzen-powierzchnia', 'powierzchnia, od tyłu', az=198, el=31, c
 O.dodaj_widok('od-przodu', 'powierzchnia, od przodu', az=-16, el=27, cel=(0, -67, 1406), szer=74, wys=47, gleb=False, ciecie=ciecie(1427.4), plyta=1, tlo={**P0, **tak(*ODC)}, podpisy=['szczelina pośrodkowa przednia rdzenia kręgowego', 'sznur przedni', 'pole korzeniowe przednie', 'sznur boczny', 'korzeń brzuszny', 'zwój rdzeniowy', 'korzeń grzbietowy', 'pień nerwu rdzeniowego', 'nici korzeniowe'], tel=dict(cel=(0, -67, 1404), szer=38, wys=54), pion=dict(cel=(0, -67, 1404), szer=48, wys=56))
 O.dodaj_widok('stozek', 'stożek i ogon koński', az=190, el=6, cel=(0, -58, 968), szer=320, wys=212, gleb=False, tlo={**P0, **tak(*CALY, *OKNO)}, podpisy=['stożek rdzeniowy', 'ogon koński', 'nić końcowa', 'nić opony twardej', 'zwój rdzeniowy', 'nerwy lędźwiowe', 'nerwy krzyżowe', 'część krzyżowa rdzenia kręgowego'], tel=dict(cel=(0, -58, 985), szer=120, wys=220), pion=dict(cel=(0, -58, 985), szer=150, wys=220))
 [O.B[i].update(cale=1) for i in (*CALY, 'nr-segmenty', 'nr-kregi')]
+O._znajdz('kregi')['poziom'] = 2                                                    # tło bez podpisu: ma być widać także z daleka (widok 31 par w o-tulow)
 if __name__ == '__main__': zapisz_r(O)
