@@ -186,3 +186,9 @@
   - Cięcia noszą nazwę „kresomózgowie”, a jądra przecięte na ich powierzchni swoją własną, więc dotknięcie wzgórza na cięciu daje wzgórze. **Pole `dom=1` w bryle** (zapis przez `zapisz()` z `_glab.py`): bryła istnieje tylko w swojej okolicy, a `zbuduj.py scal` sam ją chowa wszędzie, gdzie jej nazwa coś zapala. Warto go użyć przy każdym drugim obrazie tej samej struktury.
   - **Wiązki** układa `wiazka()` i `wachlarz()` z `_glab.py` z cienkich pasemek po punktach; przebiegi według opisu i rycin, bez danych traktograficznych.
   - **Poprawione**: cięcie pośrodkowe pnia to jedna powierzchnia bez szwów (także w komorze trzeciej); dziury w pniu pod przekrojami wzgórza brały się stąd, że nowe bryły pnia były otwarte, a silnik domyka przecięte bryły tylko wtedy, gdy są szczelne – `podmien_podstawe.py` je teraz zamyka; widoki smaku i słuchu stoją na czystym cięciu wyspy, `licz_biala.py` i `kora_biala.npz` usunięte.
+
+## Arkusze podglądowe (cały atlas na miniaturach)
+
+- `node narzedzia/testy/arkusze.mjs [--urzadzenie tablet|pion|telefon|komputer] [--tryb dzien|noc] [--tylko powloka,okolice,oko,ucho,schematy]` – otwiera po kolei wszystko, czeka na pełny obraz i składa po ok. 20 podpisanych miniatur na arkusz w `S/arkusze/<urzadzenie>-<tryb>/` (poza repozytorium), z `uwagi.txt` (nie doszło do pełnego obrazu, błędy konsoli, nachodzące napisy, pusty obraz).
+- Całość trwa długo (rysowanie bez karty graficznej): puszczać w tle; to samo polecenie jeszcze raz wznawia. Po poprawce: `--kadry okolice/o-wyspa --wyjscie KATALOG` albo `--ponow okolice/o-wyspa`; `--co 10` – co dziesiąty schemat; `--strona KATALOG` – gotowa strona (bez tego buduje własną).
+- Arkusze rób z czystej kopii commita, gdy w drzewie roboczym coś jest w połowie zbudowane. Usterki z pierwszego przeglądu: `PRZEGLAD_ARKUSZE.md`.
