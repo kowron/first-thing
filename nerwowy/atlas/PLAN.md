@@ -351,3 +351,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Czeka na wolne punkty (autorzy na Opusie): mózgowie – 17 punktów z tury 2 (hak, kadry za bliskie, zaznaczenie rdzenia przedłużonego, siodło, karta dróg długich); zmysły – gałka w „Powieki i łzy”, nazwy odcisków w skórze, kadr trąbki, oczodół na telefonie; schematy – układ wieloplanszowych w pionie (`s-odplyw-plynu` i podobne), `s-drogi-rdzeniowe-krotsze`, odsyłacze wzgórza.
 - Nieobejrzane w arkuszach: komputer (poza dwoma sprawdzeniami), telefon w dzień i poziomo, tablet pionowo w nocy, rzeczy w toku (rdzeń, ucho po obróceniu, mapy skóry).
 - Spis: okolice 60/60, widoki 146/160, schematy 324/324.
+
+## 31.12, ok. 9:40 – limit 10–11 punktów; wysyłka w toku, autorzy mózgowia i zmysłów przy poprawkach z arkuszy
+
+- Użytkownik podniósł limit do 10–11 punktów i zamówił wysyłkę wszystkiego, co gotowe, na stronę roboczą (agent wysyłki pracuje; buduje z czystej kopii gałęzi, bramki jak zawsze).
+- Pomocnik skończył proste poprawki z tury 2: trąbka słuchowa w Zmysłach (`f0281e3`), białe plamy schematów w nocy (`38c4c7e`), drobne napisy (`2bdd759`), przełącznik w spacerze (`0a70d03`, `4c9a87e`), style przełącznika oka w `oko.css` (`c67570e`). Zostaje: `s-nerw-jezykowo-gardlowy` 9 px na telefonie; jama bębenkowa na starcie bez nazw (telefon, pion). Niesprawdzone: spacer w nocy, komputer, telefon poziomo.
+- Wznowieni: autor mózgowia (17 punktów z tury 2 + zaległe drobiazgi) i autor zmysłów (gałka w „Powieki i łzy”, nazwy odcisków, odchudzenie klocka skóry, `dom` dla brył powiek, kadry trąbki i oczodołu).
+- Pracują: ucho po obróceniu (max), rdzeń, widoki obwodowe, mózgowie, zmysły, wysyłka = 11 punktów.
