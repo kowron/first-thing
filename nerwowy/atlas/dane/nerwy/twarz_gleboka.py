@@ -6,7 +6,7 @@ from _bryly_wspolne import wczytaj_tk
 from pathlib import Path
 # lewa połowa głowy bez łuku jarzmowego i gałęzi żuchwy; kanał podoczodołowy i kanał żuchwy otwarte od boku. Bryły liczy _obwod_robocze/licz_szczeka.py
 NG = ['nerw-trojdzielny', 'zwoj-troisty', 'nerw-szczekowy', 'nerw-jarzmowy', 'nerw-podoczodolowy', 'nerw-zuchwowy', 'galaz-oponowa-nerwu-zuchwowego', 'nerw-zebodolowy-dolny', 'nerw-brodkowy', 'nerw-jezykowy', 'nerw-policzkowy', 'nerw-uszno-skroniowy', 'nerw-zwaczowy', 'nerw-zuchwowo-gnykowy', 'zwoj-skrzydlowo-podniebienny']
-O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(kr='Szczęka i język', cel=(26, -128, 1478), szer=136, wys=128, az=78, el=6, bok='L', naturalne=1, tkanka=True, gleb=False, trwaly=1, stoj=1, zostan=['szcz'], poziom=4, napisow=10,
+O = Okolica('twarz_gleboka', 'Szczęka, żuchwa i język – okolice głębokie twarzy', widok=dict(kr='Szczęka i język', cel=(26, -128, 1478), szer=136, wys=128, tel=dict(cel=(26, -128, 1478), szer=165, wys=128), az=78, el=6, bok='L', naturalne=1, tkanka=True, gleb=False, trwaly=1, stoj=1, zostan=['szcz'], poziom=4, napisow=10,
     podpisy=['nerw szczękowy', 'nerw żuchwowy', 'nerw podoczodołowy', 'nerw językowy', 'nerw zębodołowy dolny', 'nerw policzkowy', 'nerw uszno-skroniowy', 'nerw jarzmowy', 'nerw żuchwowo-gnykowy', 'nerw żwaczowy', 'nerw bródkowy']),
     tlo={**CICHO, **dict.fromkeys(NG, 'pelny'), 'szcz': 'pelny', 'skrzydlowy-przysrodkowy': 'pelny', 'jezyk': 'pelny'})
 b_ = wczytaj_tk('szczeka'); O.obraz((Path(__file__).parent/'bryly/szczeka_obraz.webp').read_bytes(), .2)
