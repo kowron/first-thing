@@ -55,3 +55,6 @@ mozdzek_wnetrze
 komora_czwarta
 drogi_dlugie
 drogi_zmyslow
+rdzen_kregowy
+wnetrze_rdzenia
+opony_i_naczynia_rdzenia
