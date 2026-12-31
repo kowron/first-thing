@@ -583,3 +583,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Zlecone teraz (świeży pomocnik, średni wysiłek): powłoka na telefonie poziomo – model między paskami, nazwa suwaka, karta, karta w spacerze.
 - Kolejka na zwalniane punkty (po 2 naraz, bo to prace dla mocniejszego modelu): silnik – zachowanie po wyborze (średni wysiłek); zmysły – wygląd (wysoki); mózgowie – wygląd komór i międzymózgowia (średni/wysoki). Potem tura 5 część B, recenzenci kodu, wydanie końcowe.
 - Punkty: 7/7 (głowa 2, rdzeń 1, wysyłka 1, tułów-resztki 1, mózgowie-szyja-spacer 1, powłoka 1).
+
+### 31.12 22:39 – czwarta wysyłka: bramki przeszły poza jedną, wgranie osobno
+- Pomocnik od czwartej wysyłki zbudował wydanie z `dd7e643` (267 plików) i przeszedł 9 z 10 bramek; nie wysłał, bo próba wyboru zgłosiła dwa „NIE WIDAĆ” w Podudziu (nerw kulszowy, nerw skórny boczny uda).
+- Obejrzałem oba zrzuty: ekran jest dobry – to zamierzony kadr części nerwu leżącej w okolicy (po `078a916`), próba liczy tylko pień poza kadrem. Wydanie przyjęte do wysyłki bez przebudowy.
+- Nowy pomocnik (średni wysiłek) tylko wgrywa gotowe wydanie na stronę roboczą i dopisuje wiersz do `STAN.md`.
+- Dopiski do pracujących: tułów–kończyny – poprawić samą próbę wyboru dla nerwów przechodzących; mózgowie–szyja–spacer – sprawdzić pasek miejsc spaceru na wolnym telefonie.
+- W czwartej wysyłce NIE ma zmian nowszych niż `dd7e643` (m.in. ręka z kartą, późniejsze poprawki spaceru i paczek) – wejdą w piątej.
+- Punkty: 7/7 (głowa 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, powłoka–telefon, wgranie po 1).
