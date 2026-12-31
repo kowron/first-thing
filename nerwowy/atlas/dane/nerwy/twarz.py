@@ -5,6 +5,8 @@ O = Okolica('twarz', 'Twarz i skóra głowy – nerwy powierzchowne', widok=dict
 M = O.z_modelu
 FAC = dict(wlokna='r', seg='VII', poziom=2)
 M('nerw podoczodołowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw szczękowy', 1.), r=(1.25, .85), poziom=2, wlokna='c', s_='191–193', seg='V', obetnij=(45, 0), w_kosci=[(0, 1)])
+O.nerw('gałąź jarzmowo-skroniowa', [(45.6, -147, 1515.2), (47.4, -142.6, 1516.6), (49.4, -138.6, 1519), (53, -136, 1523), (57, -134, 1527.5), (60.5, -132, 1531.5), (62, -126, 1537)], od=('nerw jarzmowy', 1.), r=(.6, .35), poziom=4, wlokna='c', s_='191', seg='V', w_kosci=[(0, .22)], omin=False)                    # przez kość jarzmową do dołu skroniowego, potem ok. 2,5 cm nad łukiem do skóry
+O.nerw('gałąź jarzmowo-twarzowa', [(46, -149.2, 1512), (48, -151.6, 1509), (50, -153.6, 1506.5), (53, -152.5, 1503)], od=('nerw jarzmowy', 1.), r=(.55, .35), poziom=4, wlokna='c', s_='191', seg='V', w_kosci=[(0, .5)], omin=False)
 M('nerw bródkowy', ['Left mental nerve'], start=(23, -160, 1444), od=('nerw zębodołowy dolny', .93), r=(.75, .4), poziom=3, wlokna='c', s_='204', seg='V')
 M('nerw uszno-skroniowy', ['Trunk of left auriculotemporal nerve'], start=(33, -107, 1499), od=('nerw żuchwowy', .55), r=(.9, .45), poziom=3, wlokna='cp', s_='204–205', seg='V', omin=True, w_kosci=[(.46, .54)])
 # ——— VII, VIII (s. 170–172, 210–220) ———

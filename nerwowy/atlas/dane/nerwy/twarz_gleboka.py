@@ -6,7 +6,7 @@ M = O.z_modelu
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
 M('nerw szczękowy', ['Trunk of left maxillary nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.45, 1.25), poziom=2, wlokna='c', s_='190–196', seg='V', skr='n. szczękowy (V2)', obetnij=(7, 44))
-M('nerw jarzmowy', ['Left zygomatic nerve'], start=(15, -131, 1516), od=('nerw szczękowy', .8), r=(.8, .45), poziom=3, wlokna='c', s_='190–191', seg='V')
+O.nerw('nerw jarzmowy', [(18.6, -123, 1517.8), (21, -127, 1515.4), (24.6, -131.5, 1513.8), (29, -136.3, 1513), (33.6, -141.3, 1513.4), (37.6, -145.2, 1514.4), (41, -148.2, 1515), (44, -148.6, 1514.6)], od=('nerw szczękowy', .8), r=(.8, .6), poziom=3, wlokna='c', s_='190–191', seg='V', w_kosci=[(.9, 1)], omin=False)                    # szczelina oczodołowa dolna, ściana boczna oczodołu, otwór jarzmowo-oczodołowy
 M('nerw żuchwowy', ['Left mandibular nerve'], start=(21, -84, 1519), od=('nerw trójdzielny', 1.), r=(1.6, 1.3), poziom=2, wlokna='rc', s_='198–207', seg='V', skr='n. żuchwowy (V3)', obetnij=(7, 22), miesnie=['zwacz', 'skroniowy', 'skrzydlowy-boczny', 'skrzydlowy-przysrodkowy', 'zuchwowo-gnykowy', 'dwubrzuscowy', 'naprezacz-podniebienia'])
 O.nerw('gałąź oponowa nerwu żuchwowego', [(28, -99.5, 1499.5), (29.4, -97.2, 1501), (29.4, -96.5, 1506), (30.5, -96.5, 1511.5), (35, -100, 1513.5), (41, -105, 1518)], od=('nerw żuchwowy', .7), r=(.55, .35), w_kosci=[(.25, .55)], poziom=4, seg='V', s_='198', wlokna='c', omin=False)
 M('nerw zębodołowy dolny', ['Trunk of left inferior alveolar nerve'], start=(38, -113, 1481), od=('nerw żuchwowy', 1.), r=(1.05, .7), poziom=2, wlokna='rc', s_='203–204', seg='V', w_kosci=[(.28, 1)])
