@@ -9,10 +9,10 @@ Obejrzane: tablet poziomo w dzień (`td` = `tura2-tablet-dzien`: wszystko), tabl
 ### 10 najbardziej widocznych
 
 1. Powieki i łzy: gałka to biała kula bez tęczówki i źrenicy, na wszystkich widokach z gałką, dzień i noc (zmysły) – td okolice-11, tn okolice-05.
-2. `s-nerw-twarzowy` w nocy: pień i kość to wielkie białe plamy świecące na ciemnej kartce, napisy w nich nieczytelne (schematy) – tn schematy-02.
-3. Cała postać · Zmysły, tablet poziomo: brak kropki i nazwy „trąbka słuchowa…”, więc okolicy nie da się stąd otworzyć; w pionie i na telefonie jest (zmysły, układ nazw w `silnik/src/`) – td powloka-01, tn powloka-01.
+2. `s-nerw-twarzowy` w nocy: pień i kość to wielkie białe plamy świecące na ciemnej kartce, napisy w nich nieczytelne (schematy) – tn schematy-02. → **poprawione** (`38c4c7e`)
+3. Cała postać · Zmysły, tablet poziomo: brak kropki i nazwy „trąbka słuchowa…”, więc okolicy nie da się stąd otworzyć; w pionie i na telefonie jest (zmysły, układ nazw w `silnik/src/`) – td powloka-01, tn powloka-01. → **poprawione** (`f0281e3`)
 4. Schematy z kilkoma planszami obok siebie na tablecie w pionie: rysunki maleńkie, a w `s-odplyw-plynu` podpisy plansz wchodzą na siebie (schematy) – pd schematy-08.
-5. Spacer w uchu, tablet pionowo i telefon: przełącznik „w środku / z zewnątrz” leży na nazwach modelu (spacer) – pd ucho-01, tel ucho-01.
+5. Spacer w uchu, tablet pionowo i telefon: przełącznik „w środku / z zewnątrz” leży na nazwach modelu (spacer) – pd ucho-01, tel ucho-01. → **poprawione** (`0a70d03`, `4c9a87e`)
 6. Podstawa mózgu · hak: ciemne poszarpane płaty zasłaniają to, co widok pokazuje (mózgowie) – td okolice-04, pd okolice-04.
 7. Jądra podstawne · warstwy: model maleńki na pustym ekranie (mózgowie) – td okolice-05.
 8. Pień mózgu · karta „rdzeń przedłużony”: zaznaczenie to trzy oderwane kawałki daleko od siebie (mózgowie) – td okolice-12, tel okolice-11.
@@ -44,26 +44,26 @@ Poza nadal aktualnymi punktami 2, 3, 4 i 6 z tury 1 (niżej):
 ### Zmysły, oko, spacer
 
 1. Powieki i łzy · wszystkie widoki z gałką · wszystkie: brak tęczówki i źrenicy; skóra to klocek o zaokrąglonych rogach – td okolice-11, -12, tn okolice-05, pd okolice-11.
-2. Cała postać · Zmysły · tablet poziomo, dzień i noc: nie ma „trąbki słuchowej” (kropki ani nazwy) – td powloka-01.
+2. Cała postać · Zmysły · tablet poziomo, dzień i noc: nie ma „trąbki słuchowej” (kropki ani nazwy) – td powloka-01. → **poprawione** (`f0281e3`): nazwy okolic nie podlegają limitowi ani odstępowi kropek; sześć okolic otwiera się na czterech urządzeniach.
 3. Skóra · pętla, wir, łuk · wszystkie: trzy odciski bez nazw „pętla”, „wir”, „łuk” (są tylko grzebienie i dermatoglify) – td okolice-14, tn okolice-06.
 4. Skóra · naskórek z bliska · tablet: cały ekran jasny, blade nazwy na różu słabo czytelne – td okolice-14, tn okolice-06.
 5. Trąbka słuchowa · od gardła · tablet: bardzo blisko, ściana ucięta – td okolice-15.
-6. Spacer · przewód, przedsionek, jama sutkowa · pion i telefon: przełącznik „w środku / z zewnątrz” zasłania nazwy („przewód słuchowy zewnętrzny chrzęstny”, „zachyłek eliptyczny”); na telefonie tytuł „Przewód słuchowy zew…” ucięty – pd ucho-01, tel ucho-01.
-7. Spacer · karta młoteczka · pion: karta zachodzi na przełącznik – pd ucho-01.
+6. Spacer · przewód, przedsionek, jama sutkowa · pion i telefon: przełącznik „w środku / z zewnątrz” zasłania nazwy („przewód słuchowy zewnętrzny chrzęstny”, „zachyłek eliptyczny”); na telefonie tytuł „Przewód słuchowy zew…” ucięty – pd ucho-01, tel ucho-01. → **poprawione** (`0a70d03`, `4c9a87e`): na telefonie i w pionie przełącznik po prawej, nazwy go omijają, tytuł się mieści.
+7. Spacer · karta młoteczka · pion: karta zachodzi na przełącznik – pd ucho-01. → **poprawione** (`0a70d03`): z otwartą kartą przełącznik staje po lewej.
 8. Spacer · jama bębenkowa · telefon: żadnej nazwy na ekranie – tel ucho-01.
 9. Oko · oczodół · telefon: mały model, dużo pustego – tel oko-01.
-10. Oko: przełącznik „gałka / oczodół” na telefonie i tablecie w pionie ustawia teraz powłoka (koniec `silnik/powloka/powloka.css`) – warto przenieść do `oko/src/oko.css`.
+10. Oko: przełącznik „gałka / oczodół” na telefonie i tablecie w pionie ustawia teraz powłoka (koniec `silnik/powloka/powloka.css`) – warto przenieść do `oko/src/oko.css`. → **poprawione** (`c67570e`), wygląd bez zmian.
 
 ### Schematy (`schematy/`)
 
-1. `s-nerw-twarzowy` · tablet noc: białe plamy tła (pień, kość) rażą, a podpisy na nich giną – tn schematy-02.
+1. `s-nerw-twarzowy` · tablet noc: białe plamy tła (pień, kość) rażą, a podpisy na nich giną – tn schematy-02. → **poprawione** (`38c4c7e`)
 2. `s-odplyw-plynu` · tablet pionowo: trzy maleńkie plansze, ich podpisy wchodzą na siebie; na telefonie (układ z numerami) jest dobrze – pd schematy-08.
 3. `s-wstegi`, `s-przekroje-konczyny-gornej`, `s-opona-twarda`, `s-z-rdzenia-do-rdzenia-przedluzonego`, `s-zespoly-uszkodzen-pnia`, `s-miedzymozgowie-podzial`, `s-gruczoly-skory-miejsca` i podobne wieloplanszowe · pion: rysunki drobne, większość ekranu pusta – pd schematy-01, -02, -03, -04, -05, -09.
 4. `s-drogi-rdzeniowe-krotsze` · tablet: trzy małe przekroje w wąskim pasie pośrodku – td schematy-11.
 5. `s-wzgorze-wejscia-wyjscia`, `s-wzgorze-specyficzne` · telefon (i w pionie ciasno): długie krzyżujące się odsyłacze, nazwy daleko od dróg – tel schematy-05.
-6. `s-nerw-twarzowy` · telefon z otwartą kartą: górna nazwa „n. strzemiączkowy” chowa się pod tytułem – zrzut pełnoekranowy `karta-telefon.png`.
-7. `s-nerw-posrodkowy` · telefon: napis „g. do stawu łokciowego” ma 9 px – tel schematy-01.
-8. `s-splot-trzewny`, `s-autonomiczny-przeglad` · tablet: górne nazwy tłoczą się pod nagłówkiem (drobne) – td schematy-03, -04.
+6. `s-nerw-twarzowy` · telefon z otwartą kartą: górna nazwa „n. strzemiączkowy” chowa się pod tytułem – zrzut pełnoekranowy `karta-telefon.png`. → **poprawione** (`2bdd759`)
+7. `s-nerw-posrodkowy` · telefon: napis „g. do stawu łokciowego” ma 9 px – tel schematy-01. → **poprawione** (`2bdd759`, teraz 11 px). Zostaje 9 px na telefonie w `s-nerw-jezykowo-gardlowy` (nieruszane).
+8. `s-splot-trzewny`, `s-autonomiczny-przeglad` · tablet: górne nazwy tłoczą się pod nagłówkiem (drobne) – td schematy-03, -04. → **poprawione** (`2bdd759`)
 
 ### Obwodowy (widoki w przebudowie)
 
