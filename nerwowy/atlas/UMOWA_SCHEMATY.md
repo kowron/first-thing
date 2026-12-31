@@ -65,7 +65,7 @@ self.AtlasSchematy = {
 | `id` | który schemat |
 | `wybrana` | identyfikator struktury z rejestru albo `null` – od razu zaznaczona |
 | `str` | strona ciała, z której przyszedł użytkownik: `'L'` / `'P'` (można pominąć) |
-| `motyw` | `'dzien'` / `'noc'`. Kartka zostaje jasna w obu; to tylko informacja |
+| `motyw` | `'dzien'` / `'noc'` – w chwili otwarcia; w nocy kartka ciemnieje razem z obwódką |
 | `ekran` | `{ urz, w, h, pion, wolne: { x, y, w, h }, karta }` – patrz p. 5 |
 | `ruch` | `false`, gdy w systemie włączone „mniej ruchu”: bez animacji |
 | `baza`, `wersja` | katalog plików schematów i numer wersji (sam numer; do adresu dopisujesz `?v=` + wersja) |
@@ -79,7 +79,7 @@ self.AtlasSchematy = {
 | `rozmiar(ekran)` | zmienił się ekran albo wysunęła się karta |
 | `dodatki(id)` | *(nieobowiązkowe)* to samo, co schemat podaje w `P.wybrano(id, dodatki)` – powłoka pyta o to, gdy sama otwiera kartę (wejście z wybraną strukturą, odsyłacz, „Wróć”) |
 | `cofnij()` | *(nieobowiązkowe)* użytkownik nacisnął „Wróć”. `true` = schemat sam cofnął coś swojego (np. wyłączył „Przetnij”); `false` = powłoka wraca do poprzedniego zaznaczenia na tym schemacie, a gdy go nie było – wychodzi ze schematu |
-| `motyw(m)` | *(nieobowiązkowe)* |
+| `motyw(m)` | *(nieobowiązkowe)* zmiana dnia na noc albo odwrotnie przy otwartym schemacie: przemaluj kartkę |
 | `zwolnij()` | koniec: zatrzymaj animacje, odłącz nasłuchy |
 
 ## 4. Co schemat mówi powłoce: `o.P`

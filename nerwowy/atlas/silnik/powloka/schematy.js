@@ -73,6 +73,11 @@ export class Schematy {
     const q = okol && P.A.D.spis.okolice[okol], el = this.ekranSpisu = h('section', { class: 'an-warstwa an-kartka', role: 'region', 'aria-label': 'Schematy' }, h('div', { class: 'an-spis-kol' }, [...G].map(([g, T]) => [h('h3', {}, g), h('div', { class: 'an-spis-rz' }, T.map(kafel))])), h('header', { class: 'an-gora' }, guzik('wroc', '', () => P.cofnij(), { 'aria-label': 'Wróć' }), h('div', { class: 'an-tytul' }, h('h2', {}, 'Schematy'), q && h('p', { class: 'an-pol' }, q.n.split(' – ')[0])))); P.wyjmij(el); this.klasy(el); P.el.append(el); el.getBoundingClientRect(); el.classList.add('an-jest'); setTimeout(() => this.ekranSpisu === el && P.A.uspij(true), 340);
     let S; try { S = await this.podsystem(); } catch (e) { P.blad(e); return; } if (!S.miniatura) return; const nr = new Map(mini.map(([s, m]) => [m, s.id])), ob = new IntersectionObserver(W => { for (const { target: m, isIntersecting: wid } of W) { if (wid === !!m.dataset.jest) continue; if (!wid) { delete m.dataset.jest; m.replaceChildren(); continue; } m.dataset.jest = '1'; Promise.resolve(S.miniatura(nr.get(m), m, { zdjecie: o => P.A.zdjecie(o) })).then(() => { if (!m.dataset.jest) return m.replaceChildren(); if (P.A.mot === 'noc') { m.classList.add('an-schemat'); m.querySelector('.sch-ekran')?.classList.add('sch-noc'); } }, e => P.blad(e, true)); } }, { root: el.querySelector('.an-spis-kol'), rootMargin: '500px' }); for (const [, m] of mini) ob.observe(m);
   }
+  /** dzień albo noc przy otwartym schemacie i w otwartym spisie: kartka i miniatury przechodzą razem z obwódką, bez zamykania */
+  motyw() {
+    const m = this.P.A.mot, a = this.akt; if (a && a.x && a.x.motyw) a.x.motyw(m);
+    this.ekranSpisu?.querySelectorAll('.sch-ekran').forEach(e => { e.classList.toggle('sch-noc', m === 'noc'); e.closest('[data-jest]')?.classList.toggle('an-schemat', m === 'noc'); });
+  }
   zamknijSpis() { const e = this.ekranSpisu; if (!e) return false; if (this.potem(() => this.zamknijSpis())) return true; if (!this.akt) this.P.A.przerwijZdjecia(); this.ekranSpisu = null; this.P.A.uspij(false); e.classList.remove('an-jest'); setTimeout(() => e.remove(), this.P.A.bez ? 0 : 330); return true; }
   zwolnij() { if (this.akt) this.usun(this.akt); if (this.ekranSpisu) this.ekranSpisu.remove(); }
 }
