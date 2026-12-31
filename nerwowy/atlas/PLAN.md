@@ -596,3 +596,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Strona robocza (prywatna): wersja `1798753245-9d23`, 304 pliki (267 wydania + 37 `atlas-wzor/`), budowa z `dd7e643`; wysłano 51 plików, usunięto 3 stare paczki skóry. Wiersz w `STAN.md`: `191bf94`.
 - Nie sprawdzono: otwarcia strony po wgraniu, prawdziwych urządzeń.
 - Wolny 1 punkt – czeka na drugi, żeby ruszyć pracę nad zachowaniem po wyborze (wysoki priorytet wyglądu).
+
+### 31.12 23:01 – głowa: wygląd oddany; ruszyło zachowanie po wyborze
+- Głowa (pomocnik / wysoki wysiłek) oddana, ostatni commit `a8eba40`. Obejrzałem arkusze nosa, oczodołu i twarzy – przyjęte: nos i podniebienie jako malowany przekrój, oczodół otwarty z prawdziwą kością i gałką, twarz z widokiem „mięśnie wyrazowe” i 6 grupami mięśni, nowe pole `trwaly=1` (preparat przygasa zamiast szklenia).
+- Moje uwagi do późniejszego szlifu: w „mięśniach wyrazowych” mięsień skroniowy jest płaską plamą, chrząstka nosa szaroniebieska; widok „nerwy” twarzy ma nadal szklaną skórę.
+- Nowi pomocnicy (świeże, bez wysokich wysiłków): (1) silnik – zachowanie po wyborze w całym atlasie: reszta przygasa zamiast znikać, podpisy niewybranych chowane, kadr podchodzi do małej struktury (średni wysiłek, 2 pkt); (2) głowa – resztki: podpisy na tkance na telefonie i w pionie, legenda mięśni na telefonie, kadr oczodołu, niesprawdzone układy, pełne scalenie, dwa drobiazgi w schematach (średni, 1 pkt).
+- Punkty: 7/7 (silnik–wybór 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, powłoka–telefon, głowa–resztki po 1).
+- Kolejka na następne 2 wolne punkty: wygląd zmysłów (kość skroniowa, skóra, widoki za blisko, ucho w pionie), potem wygląd komór mózgu.
