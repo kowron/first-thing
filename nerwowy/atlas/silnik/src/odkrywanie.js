@@ -41,8 +41,10 @@ export const Odkrywanie = {
       let w = W.get(B); if (!w) W.set(B, w = [1e9, -1e9, 1e9, -1e9, 1e9, -1e9]); for (let i = 0; i < 3; i++) { w[2 * i] = Math.min(w[2 * i], o.b[i] - o.b[3]); w[2 * i + 1] = Math.max(w[2 * i + 1], o.b[i] + o.b[3]); } }
     let d = Infinity; for (const w of W.values()) d = Math.min(d, Math.max(w[1] - w[0], w[3] - w[2], w[5] - w[4])); return d < Infinity ? Math.max(1.5, d) : 0;
   },
+  /** kamera stoi tak daleko od okolicy, że bez wybranej struktury już by do niej nie należała */
+  pozaKadrem(q = this.zWidokiem(this.okolicaTeraz())) { const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); return d > r * .8 + 40 || K.m < this.okM * .5; },
   /** kto odjedzie od okolicy (oddali albo przesunie kadr daleko w bok), wraca do całej postaci bez pytania */
-  odjazd(q) { if (!q || !this.sk || this.wyb || this.K.leci() || this.trzymaj) return; const K = this.K, d = Math.hypot(K.cel[0] - q.cel[0], K.cel[1] - q.cel[1], K.cel[2] - q.cel[2]), r = Math.max(q.szer, q.wys || q.szer); if (K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (d > r * .8 + 40 || K.m < this.okM * .5) this.ustOkolice(this.W.odkrywanie.samaOkolica ? this.okolicaPod(this.okol) : null); },
+  odjazd(q) { if (!q || !this.sk || this.wyb || this.K.leci() || this.trzymaj) return; if (this.K.m < Math.min(1.3, this.okM * .5)) this.ustOkolice(null); else if (this.pozaKadrem(q)) this.ustOkolice(this.W.odkrywanie.samaOkolica ? this.okolicaPod(this.okol) : null); },
   /** po zatrzymaniu kamery: kto sam przybliżył ciało palcami, jest już w jakiejś okolicy – pokazujemy jej nerwy, a resztę wyciszamy */
   spoczynek() { if (this.W.odkrywanie.samaOkolica && !this.okol && !this.wyb && this.K.m > this.W.odkrywanie.progi[2] * 1.1) { const n = this.okolicaPod(); if (n) { this.ustOkolice(n); this.przelicz(); } } },
   ustOkolice(id) {

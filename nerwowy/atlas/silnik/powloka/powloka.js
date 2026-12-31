@@ -149,12 +149,10 @@ export class Powloka {
      if (this.hist.length) this.hist[this.hist.length - 1] = k; if (w) odslon(A).catch(e => this.blad(e, true)); return w; }
 
   // ——— powrót ———
-  /** jeden krok wstecz; false = nie ma już dokąd. zostan = true: na całej postaci nie zamykaj atlasu, tylko odpowiedz false (systemowe „wstecz” obsługuje strona) */
-  cofnij(zostan) {
-  /** krzyżyk karty: w małej okolicy zostajemy w niej i wracamy do kadru sprzed wyboru; w dużej i na całej postaci kamera stoi tam, gdzie była */
+  /** krzyżyk karty: zostajemy w tej samej okolicy. W małej wracamy do kadru sprzed wyboru, w dużej tylko wtedy, gdy wybór wyprowadził kamerę poza nią; na całej postaci kamera stoi tam, gdzie była */
   zamknijKarte() {
-    const A = this.A, o = A.okol, w = A.sk ? A.wid : null, mala = A.malaOkolica(), p = mala && this.hist.find(x => !x.wyb); A.wybierz(null, { skad: 'karta' }); if (!mala || !A.sk || A.okol !== o) return;
-    if (p && p.okol === o && p.wid === w) this.kamera(p.cam); else if (w) A.ustWidok(w); else A.lec(o, { czas: 900 });
+    const A = this.A, o = A.sk ? A.okol : null, w = o ? A.wid : null, p = this.hist.find(x => !x.wyb); if (!o) return A.wybierz(null, { skad: 'karta' });
+    A.trzymaj = true; A.wybierz(null, { skad: 'karta' }); A.trzymaj = false; if (!A.malaOkolica() && !A.pozaKadrem()) return; if (p && p.okol === o && p.wid === w) this.kamera(p.cam); else if (w) A.ustWidok(w); else A.lec(o, { czas: 900 });
   }
     const A = this.A; if (this.plynnosc && this.plynnosc.cofnij()) return true; if (this.zamknijListe() || this.spacer.cofnij()) return true; if (this.szukaj.otwarte) { this.szukaj.zamknij(); return true; } if (this.schematy.otwarty) return this.schematy.cofnij(); if (this.schematy.zamknijSpis()) { this.rys(); return true; } if (this.oko.cofnij() || this.oko.powrot()) return true;
     if (A.sk && this.skad.length && !this.hist.length) { this.wroc(); return true; }
