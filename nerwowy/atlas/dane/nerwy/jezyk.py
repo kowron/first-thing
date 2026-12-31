@@ -1,22 +1,22 @@
 """Język – gdzie jest smak (t. V, s. 200–225, 375–377). Rzeźba własna (_jezyk_robocze) w miejscu i wielkości języka postaci: cztery rodzaje brodawek, bruzda graniczna, nasada; jedna brodawka okolona wycięta i przecięta w prawdziwej wielkości."""
 from _wspolne import *
 from nerwy import *
-from _bryly_wspolne import wczytaj_tk, tk, plaster
+from _bryly_wspolne import wczytaj_tk, tk, plaster, lekka
 A = {**wczytaj_tk('jezyk'), **wczytaj_tk('jezyk_brodawka')}; Q = np.load(Path(__file__).parent/'bryly/jezyk_przekroj.npz'); C0 = Q['srodek']
 BLADY, CZERW, MIES, NERW = '#F0D6CC', '#B9524B', '#A9564B', '#EBD48E'
 G = lambda *L: ['je-'+q for q in L]
-GRZBIET = G('okolone', 'grzybowate', 'lisciaste', 'nitkowate', 'reszta', 'spod', 'naglosnia'); NERWY = G('n-jezykowy', 'n-ix'); BLOK = G('blok', 'blok-brodawka'); WSZ = GRZBIET+NERWY+BLOK
+GRZBIET = G('okolone', 'grzybowate', 'lisciaste', 'nitkowate', 'reszta', 'spod', 'naglosnia'); NERWY = G('n-jezykowy', 'n-ix'); A.update({'je-szk-nitkowate': lekka(A['je-nitkowate'], 9000), 'je-szk-reszta': lekka(A['je-reszta'], 9000)}); BLOK = G('blok', 'blok-brodawka'); WSZ = GRZBIET+NERWY+BLOK+G('szk-nitkowate', 'szk-reszta')
 PUSTO = dict(kosc='brak', czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', miesien='brak', narzad='brak', naczynie='brak', mozg='brak', oko='brak', skora='brak', **{q: 'brak' for q in ('nerw-*', 'galezie-*', 'galaz-*', 'zwoj-*', 'opona-*', 'jezyk', 'zuchwa', 'lopatka', 'obojczyk')})
 def tlo(*pelne, **k): return {**PUSTO, **dict.fromkeys(WSZ, 'brak'), **dict.fromkeys(pelne, 'pelny'), **{a.replace('_', '-'): v for a, v in k.items()}}
 C = (0, -136, 1455)
 O = Okolica('jezyk', 'Język – gdzie jest smak', widok=dict(cel=C, szer=96, wys=68, az=158, el=46, poziom=4, nazwa='z góry i z tyłu', kr='Język', tkanka=True, zmysl='smak', zostan=GRZBIET,
     glebokosc=[dict(id='brodawki', n='brodawki', start=True, tlo=tlo(*GRZBIET), podpisy=['brodawki okolone', 'brodawki grzybowate', 'brodawki nitkowate', 'brodawki liściaste']),
-        dict(id='nerwy', n='nerwy', tlo=tlo(*NERWY, *G('okolone', 'grzybowate'), je_nitkowate=.24, je_reszta=.24, je_lisciaste=.5, je_spod=.2, je_naglosnia=.2), podpisy=['gałęzie językowe nerwu językowego', 'gałęzie językowe nerwu językowo-gardłowego', 'brodawki okolone', 'brodawki liściaste', 'brodawki grzybowate'])],
+        dict(id='nerwy', n='nerwy', tlo=tlo(*NERWY, *G('okolone', 'grzybowate'), je_szk_nitkowate=.24, je_szk_reszta=.24, je_lisciaste=.5, je_spod=.2, je_naglosnia=.2), podpisy=['gałęzie językowe nerwu językowego', 'gałęzie językowe nerwu językowo-gardłowego', 'brodawki okolone', 'brodawki liściaste', 'brodawki grzybowate'])],
     tel=dict(cel=C, szer=62, wys=92), pion=dict(cel=C, szer=72, wys=88)), tlo=PUSTO)
 def b(pl, k, c, c2=None, nowa=True, **kw): return tk(O, pl, 'je-'+k, A['je-'+k], c, c2, strona='S' if k not in ('n-jezykowy', 'n-ix') else 'L+P', nowa=nowa, **kw)
 b('brodawki okolone', 'okolone', BLADY, CZERW, poziom=2)
 b('brodawki grzybowate', 'grzybowate', BLADY, CZERW, poziom=3); b('brodawki liściaste', 'lisciaste', BLADY, CZERW, poziom=3, widok=[104, 16]); b('brodawki nitkowate', 'nitkowate', BLADY, CZERW, poziom=3)
-b(None, 'reszta', BLADY, CZERW); b(None, 'spod', '#C98A7C', MIES); b(None, 'naglosnia', '#E9C6B8', '#C98A7E')
+b(None, 'reszta', BLADY, CZERW); b(None, 'szk-reszta', BLADY, CZERW); b(None, 'szk-nitkowate', BLADY, CZERW); b(None, 'spod', '#C98A7C', MIES); b(None, 'naglosnia', '#E9C6B8', '#C98A7E')
 b('gałęzie językowe nerwu językowego', 'n-jezykowy', NERW, nowa=False); b('gałęzie językowe nerwu językowo-gardłowego', 'n-ix', '#DDA850', nowa=False)
 b('brodawki okolone', 'blok-brodawka', '#E9BCB1', '#B9625A', nowa=False); b(None, 'blok', '#F0D3C8', '#BE6F67')
 O.z_podstawy('kubki smakowe', poziom=4)                                                # kształt mają tylko na przekroju brodawki

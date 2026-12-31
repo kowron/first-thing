@@ -71,6 +71,10 @@ def zloz(*L):
     V, T, N, o = [], [], [], 0
     for v, t, n in L: V.append(v); T.append(np.asarray(t)+o); N.append(n); o += len(v)
     return np.concatenate(V), np.concatenate(T), np.concatenate(N)
+def lekka(b, ile):
+    """uproszczona kopia gotowej bryły na szklane tło: przy kryciu 0,1–0,25 różnicy nie widać, a szkło rysuje się kilka razy, więc pełna warstwa kosztuje tablet najwięcej"""
+    import fast_simplification as fs; from scipy.spatial import cKDTree; v, t = fs.simplify(np.asarray(b['v'], 'f4'), np.asarray(b['t'], 'i4'), target_count=ile, agg=6); f = np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]); n = np.zeros(v.shape); [np.add.at(n, t[:, i], f) for i in range(3)]
+    return {**b, 'v': v.astype(np.asarray(b['v']).dtype), 't': t.astype(np.asarray(b['t']).dtype), 'n': (n/np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]).astype('f4'), **{x: np.asarray(b[x])[cKDTree(b['v']).query(v)[1]] for x in ('a', 'w') if b.get(x) is not None}}
 def tk(O, pl, id, b, barwa, barwa2=None, strona='L+P', zr='wlasne', nowa=True, grupa=None, mat='tkanka', **kw):
     """bryła z tkanki o podanej barwie; b – dict(v, t, n, a, w) albo (v, t[, n]). nowa=False – kolejny kształt struktury, która już ma nazwę (O.dolacz)"""
     if not isinstance(b, dict): b = dict(zip('vtn', b))

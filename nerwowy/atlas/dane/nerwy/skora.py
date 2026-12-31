@@ -1,7 +1,7 @@
 """Skóra – klocek z rozsuwanymi warstwami (t. V, s. 306–367). Rzeźba własna (_skora_robocze), powiększona dziesięć razy; naskórek, skóra właściwa, przydatki i ciałka nerwowe są w prawdziwych stosunkach, skrócona jest tylko tkanka podskórna. Drugi klocek (opuszka palca) ma wspólną z pierwszym tkankę podskórną, a przodem jest u niego ściana tylna."""
 from _wspolne import *
 from nerwy import *
-from _bryly_wspolne import wczytaj_tk, tk
+from _bryly_wspolne import wczytaj_tk, tk, lekka
 A = wczytaj_tk('skora'); C0 = np.array([262., -140., 800.]); m = lambda x, y, z: (float(C0[0]+x), float(C0[1]+y), float(C0[2]+z)); G = lambda *L: ['sk-'+q for q in L]
 CIALO, RUM = '#EBC9B4', '#CF8E7C'; SKW, SKW2 = '#F0D2C2', '#D0907F'; NERW, CIALKO = '#EBD48E', '#A98BC9'; TETN, ZYLA, CHL = '#BE4A40', '#6B77A8', '#9DB58C'
 NASK, PNASK = G('zrog', 'ziarn', 'kolcz', 'podst'), G('p-zrog', 'p-jasna', 'p-ziarn', 'p-kolcz', 'p-podst'); DER, PDER = G('brodawki', 'podbrodawkowa', 'siateczkowata'), G('p-brodawki', 'p-podbrodawkowa', 'p-siateczkowata'); PODSK, SPOD = G('tluszcz', 'troczki'), G('powiez', 'miesien')
@@ -9,10 +9,7 @@ WLOS = G('mieszek1', 'cebulka1', 'brodawka1', 'mieszki', 'korzenie', 'cebulki', 
 TET, ZYL, LIM = G('tet-powiez', 'tet-skorna', 'tet-podbr', 'petle'), G('zyl-podbr', 'zyl-skorna', 'klebki-nacz'), G('chl-podnask', 'chl-gleb', 'chl-podskorny'); PNACZ = G('p-petle')
 RECEP = G('wolne', 'lakotki', 'kolby', 'ruffini', 'bulawkowate', 'klebki-nerw', 'zak-wlosa', 'nici', 'blaszkowate'); NER = G('nerwy'); PREC = G('p-dotykowe', 'p-lakotki', 'p-wolne', 'p-nici', 'blaszkowate-b'); WZORY = G('wzor-petla', 'wzor-wir', 'wzor-luk')
 [A.pop('sk-'+k) for k in ('p-tet-podbr', 'p-zyl-podbr', 'p-nerwy')]                              # na opuszce palca niepotrzebne: widać je na klocku owłosionym
-def lekka(k, ile):
-    import fast_simplification as fs; from scipy.spatial import cKDTree; q = A['sk-'+k]; v, t = fs.simplify(np.asarray(q['v'], 'f4'), np.asarray(q['t'], 'i4'), target_count=ile, agg=6); f = np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]); n = np.zeros(v.shape); [np.add.at(n, t[:, i], f) for i in range(3)]
-    A['sk-szk-'+k] = {**q, 'v': v.astype(np.asarray(q['v']).dtype), 't': t.astype(np.asarray(q['t']).dtype), 'n': (n/np.maximum(np.linalg.norm(n, axis=1), 1e-9)[:, None]).astype('f4'), **{x: np.asarray(q[x])[cKDTree(q['v']).query(v)[1]] for x in ('a', 'w') if q.get(x) is not None}}
-for k, ile in (('zrog', 6000), ('siateczkowata', 6000), ('tluszcz', 12000)): lekka(k, ile)      # szklany zarys klocka dla węzłów „włos”, „naczynia”, „nerwy”: przy kryciu ~0,1 pełne warstwy byłyby tylko ciężarem dla tabletu
+for k, ile in (('zrog', 6000), ('siateczkowata', 6000), ('tluszcz', 12000)): A['sk-szk-'+k] = lekka(A['sk-'+k], ile)      # szklany zarys klocka dla węzłów „włos”, „naczynia”, „nerwy”: przy kryciu ~0,1 pełne warstwy byłyby tylko ciężarem dla tabletu
 OBRYS = lambda s, t: {**szklo(G('szk-zrog'), s*1.6), **szklo(G('szk-siateczkowata'), s*1.3), **szklo(G('szk-tluszcz'), t), **szklo(G('powiez'), .3)}
 WSZ = [*A]
 PUSTO = dict(kosc='brak', czaszka='brak', twarz='brak', kregoslup='brak', klatka='brak', miesien='brak', narzad='brak', naczynie='brak', mozg='brak', oko='brak', skora='brak', **{q: 'brak' for q in ('nerw-*', 'galezie-*', 'galaz-*', 'zwoj-*', 'opona-*', 'lopatka', 'obojczyk', 'kosci-*')})
