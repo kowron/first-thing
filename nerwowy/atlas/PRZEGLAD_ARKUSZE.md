@@ -2,6 +2,57 @@
 
 Obejrzane na arkuszach z `narzedzia/testy/arkusze.mjs`: tablet poziomo w nocy (wszystko) i komputer 1440×900 w dzień (okolice 3D, oko, ucho, co dziesiąty schemat). Stan: commit `6c288fd` i schematy z `79952c9`; okolice mózgowia obejrzane drugi raz (noc, tablet) na `0a18044`. Rysowanie bez karty graficznej – o płynności i ostrości te arkusze nic nie mówią. Numer po usterce to arkusz (`noc` = `tablet-noc`, `noc2` = `tablet-noc-nowe`, `komp` = `komputer-dzien`).
 
+## Tura 4
+
+Nowe widoki obwodowe (`2bf0a5b` … `6207f20`) i ucho po przebudowie, stan `18a22b5`. Obejrzane: tablet poziomo dzień, tablet w pionie dzień, telefon noc (arkusze `tura4-*`, po 50 kadrów: tułów, klatka, brzuch, miednica, kończyny, „Skóra całego ciała”, twarz, szyja, podstawa czaszki, nos, oczodół, karty po wyborze) i wybrane kadry w pełnej wielkości; ucho: pion dzień i telefon noc, po 8 kadrów. Pusty kadr `o-cala-postac/calosc` z uwag narzędzia pominięty – w atlasie nie da się do niego wejść.
+
+### 10 najważniejszych
+
+1. Karta „Nerwy międzyżebrowe”: segment tylko **Th1**, a to Th1–Th11. Błąd powłoki, nie okolicy (`silnik/powloka/karta.js` bierze segment pierwszego członu serii: `S.segr || S.seg`, `S = L[0]`); naprawa – zebrać segmenty wszystkich członów. Nienaprawione.
+2. Nos i podniebienie: przecięte kości to jednolite beżowe płaty bez faktury (wycinanka z kartonu) na pół ekranu; nerwów prawie nie widać (nn. węchowe – kilka kresek, n. podniebienny większy – blady pasek); zęby ucięte dolną krawędzią (tablet, pion).
+3. Tułów · „31 par i ogon koński”: nerwów rdzeniowych praktycznie nie ma (jasne kikuty, ogon koński ledwo widoczny) – widać kręgosłup, a „nn. szyjne / piersiowe / lędźwiowe” wskazują kość.
+4. Wybór struktury daje zły kadr (karta): Ręka (pion, telefon – cały tułów z mózgiem, dłoń maleńka), Udo i Podudzie (cała dolna połowa ciała, nerw cienką kreską), Splot ramienny („Pień górny” mały przy górnej krawędzi), Podstawa czaszki i Oczodół (n. wzrokowy maleńki na tle wielkiego bladego mózgu; tablet, pion).
+5. Widoki mięśni (Ramię i przedramię, Udo, Twarz): 12–14 barw legendy za bliskich (np. promieniowy / pachowy / piersiowe / mięśniowo-skórny; nadłopatkowy / łokciowy / piersiowo-grzbietowy). Tablet i pion: napisy legendy blade, w pionie leżą na miednicy, żebrach i mięśniach. Telefon: same kropki bez nazw (tak ustawiona powłoka: nazwy tylko w czasie dotyku) – nie wiadomo, który kolor to który nerw.
+6. Mapy skóry okolicy (Podudzie, Twarz, „pola Heada”): brzeg znika przez ziarnisty raster – kropki, brunatna „włochata” plama u góry, kropkowany cień drugiej nogi; pod tytułem „Podudzie” stoi cała noga z brzuchem.
+7. „Skóra całego ciała” · karta: pierwszy wybór wyrzuca z mapy skóry do zbliżenia barku z nerwami całego układu (zakładki „Układ nerwowy / Zmysły”) – użytkownik gubi planszę.
+8. Jama brzuszna · splot trzewny: sam kręgosłup i pomarańczowy węzełek, bez aorty i narządów – nie widać, gdzie to jest.
+9. Oczodół oraz „Szczęka i język”: przezroczyste kości to kanciaste, „zgniecione” bryły, mięśnie oka gładkie jak plastik.
+10. Ucho na tablecie w pionie: podpisy na modelu (niżej).
+
+### Tułów, klatka, brzuch, miednica
+
+- „pola Heada”: 8 prawie jednakowych brunatnoczerwonych kropek legendy, narządy jak z plastiku; tablet poziomo – „nerka i jądro” wchodzą pod pasek widoków (kropka na y≈727, pasek od 737).
+- „gałęzie grzbietowe”: płat skóry jednolicie lawendowy i błyszczący jak tworzywo.
+
+### Kończyny
+
+- Splot ramienny · splot (telefon): splot zepchnięty w prawo i ucięty krawędzią, lewa połowa to same żebra.
+- Ramię i przedramię · nerwy (telefon, pion): ręka mała w górnej części, dół ekranu pusty.
+- Splot lędźwiowo-krzyżowy · otwory pośladka: mięśnie pośladkowe plastikowe, bardzo długie odnośniki.
+
+### „Skóra całego ciała”
+
+- Telefon: pola dotyku podpisów mają 21–24 px wysokości (najciaśniej dermatomy L1–S1, Th5–Th8) – dotyczy też innych okolic.
+
+### Czaszka i twarz
+
+- Podstawa czaszki · otwór szyjny: kość na cały ekran, płaska i gładka, nerwy wychodzą poza ekran, w pionie dół rozmyty rastrem.
+
+Bez uwag: Ręka (nerwy, trzy nerwy), Stopa, Szyja i kark, Szyja głęboka, mapa nerwów skóry i dermatomy całej postaci, mózg od spodu.
+
+### Ucho po przebudowie (podpisy na tle modelu)
+
+Tablet w pionie:
+- „z zewnątrz”: czysto.
+- „od tyłu”: „n. twarzowy (VII)” i „n. przedsionkowo-ślimakowy (VIII)” na kości i pęczku nerwów; „małżowina uszna” końcem zahacza o małżowinę.
+- „od strony czaszki”: tylko „n. przedsionkowo-ślimakowy (VIII)” zahacza o przeciętą tętnicę.
+- „z góry”: wszystkie 7 podpisów na modelu (n. twarzowy, ślimak, kowadełko, struna bębenkowa, młoteczek, błona bębenkowa, tętnica szyjna wewnętrzna) – bryła zajmuje całą szerokość, prawy płat kości dochodzi do krawędzi.
+- „przekrój czołowy”: „n. przedsionkowo-ślimakowy (VIII)” i „przewód słuchowy zewnętrzny” na małżowinie; „kosteczki słuchowe”, „błona bębenkowa”, „jama bębenkowa”, „tętnica szyjna wewnętrzna” zachodzą końcami na kość.
+- „kosteczki słuchowe”: „m. napinacz błony bębenkowej” na mięśniu.
+- „trzy części”: „n. przedsionkowo-ślimakowy (VIII)” na uchu wewnętrznym.
+
+Telefon (noc): praktycznie czysto – podpisy stoją nad i pod modelem; jedynie „strzemiączko” styka się z brzegiem błony („od tyłu” i „trzy części” oceniane z miniatur).
+
 ## Tura 3
 
 Wersja ze strony (`29c15fa`). Obejrzane: trzy okolice rdzenia, wszystkie widoki i karta (tablet poziomo dzień i noc, tablet w pionie dzień, telefon noc – arkusze `tura3-rdzen-*`), znak wczytywania, spacer po uchu w nocy, na komputerze i na telefonie trzymanym poziomo (`tura3-ucho-*`). Wybór struktur i halo tytułu sprawdzone też na nowszym kodzie (`3024d64`, `73620f5`) – bez zmian. Nie oceniane: ucho po obróceniu i mapka „z zewnątrz”, mapy skóry, mięśnie według nerwu, poprawki mózgowia i zmysłów (w toku).
