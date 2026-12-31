@@ -291,6 +291,10 @@ def nerwy():
         if q is None and rejestr().get(i, {}).get('grupa'): pola_gr[i] = L_; continue                                                             # nazwa zbiorcza (np. jądro ogoniaste): pole na przekroju należy do całości
         if q is None: w = rejestr().get(i, {}); q = dict(id=i, pl=pl, la=w.get('la'), rodzaj='bryla', poziom=w.get('poziom', 3), strona='L+P', okolica=w.get('okolica') or '', s=w.get('strona'), odc=[], k=i, od=[], plik='-', krzywe=[], bryly=[]); q = {k: v for k, v in q.items() if v is not None}; S.append(q); ix_[i] = q       # w bryłach jeszcze jej nie ma, ale na przekroju już tak
         q['bryly'] = [*(q.get('bryly') or []), *L_]
+    # główna okolica struktury zmysłów bywa ze scen, ale bez własnej strony (jama bębenkowa jest w spacerze): wtedy szukanie otwiera tę, która ma jej bryłę
+    zm_ = {d['okolica']: d['widok'] for js in gotowe().values() if (d := json.loads(js.read_text())).get('widok')}; ZM_ = {o['id'] for f in sorted(Path(__file__).resolve().parents[1].joinpath('dane').glob('sceny_*.json')) for o in json.loads(f.read_text()).get('okolice3d', []) if o.get('tryb') == 'zmysly'}
+    for q in S:
+        if q.get('okolica') and q['okolica'] not in zm_ and (o := next((opB[b]['ok'] for b in q.get('bryly') or [] if b in opB and not opB[b].get('wid') and opB[b]['ok'] in ZM_ & set(zm_)), None)): q['okolica'] = o
     # całość nazwana na bryłach swoich części (gałka blada = boczna + przyśrodkowa) ma też ich pola na przekrojach
     pl_ = {b for b, w in opB.items() if w.get('wid')}; tr_ = {i: {b for b in q.get('bryly') or [] if b not in pl_} for i, q in enumerate(S)}
     for i, q in enumerate(S):

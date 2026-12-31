@@ -68,7 +68,7 @@ export const Odkrywanie = {
       const wl = B.wl ? wprostWl(B) : wprost(B), swoj = mi && mi.has(B.k), sam = bry && bry.has(B.k); B.osobno = B.war !== 'skora' && (B.wl || wl != null); let s = wl ?? w[B.war] ?? (KONCZYNY[B.war] ? w.kosc : null) ?? 'brak', pr = 0;
       if (!B.wl && this.zastap && this.zastap.has(B.id)) s = 'brak'; if (!B.wl && B.war === 'mozg' && q && q.podstawa) s = this.gotowe.has(this.pakPodstawy()) ? 'brak' : .3;      // w okolicy mózgowia dawne mózgowie ustępuje wspólnej podstawie
       // własne bryły okolicy (jądra, drogi, narządy zmysłów) widać tylko w niej i dopiero od swojego poziomu; ustawienie całej warstwy (np. mozg: 'brak') ich nie dotyczy, tylko podane wprost: nazwa bryły, struktury albo wzór
-      const wid = B.wl && this.sk && this.widBryl ? this.widNazwa(B) : false;
+      const wid = B.wl && this.sk && this.widBryl ? this.widNazwa(B) || !!(q && q.tryb === 'zmysly' && wl != null && !this.nazwyBryly(B).length) : false;          // w okolicach zmysłów także bryła bez nazwy (tło preparatu), gdy okolica poda ją wprost w tlo
       if (B.wid) s = rys && B.wid[0] === this.okol && B.wid[1] === this.wid ? 'pelny' : 'brak';                              // pole na przekroju: tylko w swoim widoku, gdy płaszczyzna jest na miejscu
       else if (B.baza) s = !this.sk ? 'brak' : wl ?? (wid ? domyslnie(B) : 'brak');                                             // wspólna podstawa mózgowia: tam, gdzie okolica ją wskaże albo ma tę strukturę na liście
       else if (B.wl) { const st = this.D.st.get(this.brylaStruktura(B)); if (!st || st.poziom > 1 || (q && q.podstawa)) s = wid ? wl ?? domyslnie(B) : 'brak'; }
