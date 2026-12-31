@@ -505,3 +505,16 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   - schematy: w prywatnej kopii autora (`sch/wt`) dwa pliki z niezatwierdzonymi zmianami (`schematy/KONTROLA_ANATOMII.md`,
     `schematy/rdzen/rodziny/splot.js`) – obejrzeć i dokończyć albo odrzucić; pełny przebieg próby bez skrótów nadal do zrobienia.
 - Wspólny katalog czysty. Pracują dalej: autor obwodowego (sama anatomia) i wysyłka nr 3 – 3 punkty.
+
+### 31.12, 17:50 czasu warszawskiego – trzecia wysyłka dnia na stronie roboczej
+
+- Strona robocza (prywatna): wersja `1798734770-3f81` z commitu `9ad00f9`, 293 pliki; sprawdzona (`read: owner`).
+- Bramki: scalenie 0/0, 57/57 okolic na tablecie i telefonie, tekst 0, nazwiska 0, konsola 0, dotyk 22/22 na trzech układach;
+  „Wnętrze rdzenia” – 115 wyborów ze szukania i z listy bez pustego ekranu; próbka szukania w 5 okolicach; ucho bez pni nerwów pod
+  preparatem; 6 schematów w pionie i na telefonie; 8 schematów piętrami z opóźnionym krojem pisma.
+- Weszło (sprawdzone po commitach): naprawa pustego ekranu (`d4a46bd`, `f79a0bc`), odchudzanie z naprawą silnika (`ed8d12b`, `86ab615`),
+  trąbka (`b0daba0`), ucho (`41b13b4`), znak wczytywania (`bdddb07`), dzień/noc w schemacie (`18a22b5`), suwak ucha (`ce0add5`),
+  układ schematów i naprawa pięter (`9ad00f9`).
+- Nie weszło: droga słuchowa (`63b0f76`, `1099c4d`), nerw jarzmowy (`2e050e1`), nos i podniebienie (`dc1879f`) i nowsze.
+- Nie sprawdzone przy wysyłce: tryb nocny, telefon poziomo, spacer po uchu po zmianie stylu, wybory w pozostałych okolicach, urządzenia.
+- Pierwsze otwarcie w kontroli budowy: tablet 2,8 s, telefon 3,0 s (poprzednio 5,0 i 5,5 s przy innym obciążeniu maszyny).
