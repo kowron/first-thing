@@ -12,7 +12,7 @@
   const RUNDA = 7;          // tyle nazw w jednej rundzie „naucz się”
   const TRYBY = [['fiszki', 'Fiszki'], ['wpisz', 'Wpisywanie'], ['naucz', 'Naucz się']];
   const KIERUNKI = [['pl', 'z polskiego na łacinę', 'PL → łac.'], ['la', 'z łaciny na polski', 'łac. → PL'], ['mix', 'na zmianę', 'na zmianę']];
-  const KOLEJNOSCI = [['los', 'losowa', 'losowo'], ['ksiazka', 'jak w Bochenku', 'jak w Bochenku']];
+  const KOLEJNOSCI = [['los', 'losowa', 'losowo'], ['ksiazka', 'jak w podręczniku', 'jak w podręczniku']];
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const $ = (s, w = document) => w.querySelector(s);
@@ -58,7 +58,7 @@
     for (const it of w.nazwy) if (!NAZWA[it.key]) NAZWA[it.key] = it;
   }
   const TOM = { osr: 'IV', obw: 'V' };
-  const zrodlo = (s, it) => it && it.s ? `Bochenek, ${TOM[it.tom] ? `t. ${TOM[it.tom]}, ` : ''}s. ${it.s}` : !s.src ? 'Bochenek' : /^(Bochenek|bajers)/.test(s.src) ? s.src : 'Bochenek, ' + s.src;
+  const zrodlo = (s, it) => it && it.s ? `${TOM[it.tom] ? `t. ${TOM[it.tom]}, ` : ''}s. ${it.s}` : s.src || 'podręcznik';
 
   /* ---------- zapis w przeglądarce ---------- */
   // k: stan nazwy ('k' umiem, 'm' do powtórki); d: odpowiedzi w kolejnych dniach; z: szufladka; ses: przerwana sesja;
@@ -242,7 +242,7 @@
       <div class="lac-tresc"></div>
       <div class="lac-stopka">
         <p class="lac-dzis"></p>
-        <p>Łacina tak jak w Bochenku. Nazwy w liczbie pojedynczej; „l. mn.” stoi przy tych, które zawsze występują w mnogiej. Postęp zapisuje się w tej przeglądarce.</p>
+        <p>Łacina tak jak w podręczniku. Nazwy w liczbie pojedynczej; „l. mn.” stoi przy tych, które zawsze występują w mnogiej. Postęp zapisuje się w tej przeglądarce.</p>
         <button type="button" data-lac="zeruj">Wyzeruj postęp łaciny</button>
       </div>
       <div class="lac-dok"></div>`;

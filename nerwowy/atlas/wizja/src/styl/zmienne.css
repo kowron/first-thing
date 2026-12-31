@@ -1,6 +1,6 @@
 /* Atlas układu nerwowego i zmysłów – zmienne wyglądu. Jedyne miejsce, w którym są wpisane barwy.
    Zasada nadrzędna:  złoto = włókna (nerwy, drogi)   ametyst = komórki (mózgowie, jądra, zwoje)   porcelana i szkło = reszta ciała (tło)
-   Barwy czynności (jak na rycinach Bochenka: czucie niebieskie, ruch czerwony, współczulne zielone) pojawiają się tylko tam, gdzie mowa o czynności. */
+   Barwy czynności (jak na rycinach podręcznika: czucie niebieskie, ruch czerwony, współczulne zielone) pojawiają się tylko tam, gdzie mowa o czynności. */
 @font-face { font-family: Ysabeau; src: url(../kroje/Ysabeau-latin.woff2) format('woff2'); font-weight: 200 700; font-display: swap; }
 @font-face { font-family: Ysabeau; src: url(../kroje/Ysabeau-latin-ext.woff2) format('woff2'); font-weight: 200 700; font-display: swap; unicode-range: U+0100-024F, U+2C60-2C7F; }
 @font-face { font-family: Ysabeau; font-style: italic; src: url(../kroje/Ysabeau-pochyly.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }

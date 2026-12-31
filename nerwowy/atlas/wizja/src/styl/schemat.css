@@ -16,7 +16,7 @@
 .ton-wspol .ns { stroke: var(--wspol-j); } .ton-wspol .nb { stroke: var(--wspol-b); } .ton-wspol .nj { stroke: #BDEBDB; }
 .ton-przyw .ns { stroke: var(--przyw-j); } .ton-przyw .nb { stroke: var(--przyw-b); } .ton-przyw .nj { stroke: #FFDDB8; }
 .ton-porc .ns { stroke: #E9E2F4; } .ton-porc .nb { stroke: #B4A3D3; } .ton-porc .nj { stroke: #fff; }
-.zazwojowe .ns, .zazwojowe .nj { stroke-dasharray: 9 5; } .zazwojowe .nb { opacity: .28; }     /* linia przerywana = za zwojem (jak u Bochenka) */
+.zazwojowe .ns, .zazwojowe .nj { stroke-dasharray: 9 5; } .zazwojowe .nb { opacity: .28; }     /* linia przerywana = za zwojem (jak w podręczniku) */
 .nic.cicha { opacity: .13; } .nici-cien path.cicha { opacity: .008; }
 /* napisy */
 .nap { font: 600 16px/1.15 var(--tekst); fill: var(--sliwka); }

@@ -363,7 +363,7 @@
         <div class="wym-medal" aria-hidden="true">${ZNAKI.duzy(znakKarty(k))}</div>
         <p class="wym-ilosc" role="img" aria-label="Do wymienienia: ${slownie(k)}"><span><b>${n}</b> ${pozOdm(n)}<span class="sznur">${k.stale.map((p, i) => `<i${otwarta || odkryte.has(i) ? ' class="t"' : ''}></i>`).join('')}</span></span>${nz ? `<span><b>+${nz}</b> ${zmOdm(nz)}</span>` : ''}</p>
         <div class="wym-pod">${otwarta
-          ? `${k.note ? `<p>${sklej(k.note)}</p>` : ''}${k.pg ? `<p>Bochenek, s. ${h(k.pg)}</p>` : ''}`
+          ? `${k.note ? `<p>${sklej(k.note)}</p>` : ''}${k.pg ? `<p>s. ${h(k.pg)}</p>` : ''}`
           : '<p class="wym-rada">Powiedz wszystko na głos, potem pokaż listę. Stuknięcie w numer odsłania jedną pozycję.</p>'}
           ${PRZYKLAD ? '<p>Karta przykładowa z Serduszkarum</p>' : ''}</div>
         <div class="wym-dok">${otwarta

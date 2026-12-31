@@ -2,7 +2,7 @@
 """Robi src/lacina_dane.js z pliku w formacie lacina.json (światy → saszetki → nazwy).
    Każdy świat musi mieć pole "czesc": osrodkowy, obwodowy albo zmysly. Nazwy angielskie i pola robocze są pomijane.
    python3 src/narzedzia/przygotuj_lacine.py <lacina.json>      (potem python3 zbuduj.py)"""
-import json, sys
+import json, re, sys
 from pathlib import Path
 CZESCI = ('osrodkowy', 'obwodowy', 'zmysly')
 POLA = ('pl', 'la', 'sla', 'spl', 'm', 'n', 'ctx', 'tom', 's')       # tyle czyta lacina.js; puste się nie zapisują
@@ -20,7 +20,7 @@ for w in dane['worlds']:
             razem += 1
             if not i.get('pl') or not i.get('la'): bledy.append(f'saszetka {s["id"]}: nazwa bez "pl" albo "la": {i}')
         if not 25 <= len(s['items']) <= 65: uwagi.append(f'saszetka {s["id"]}: {len(s["items"])} nazw (zasada: 25–65)')
-        nowy['sections'].append({'id': s['id'], 'name': s['name'], 'src': s.get('src', ''),
+        nowy['sections'].append({'id': s['id'], 'name': s['name'], 'src': re.sub(r'^Bochenek,\s*', '', s.get('src', '')),
                                  'items': [{p: i[p] for p in POLA if i.get(p)} for i in s['items']]})
     swiaty.append(nowy)
 if bledy: sys.exit('\n'.join(bledy))
