@@ -227,7 +227,10 @@ export class Ekran {
     const e = this.ekran; if (!e || (this.wyb == null && !this.ciecie)) return; if (!this.wst) { if (e.karta === 'bok') this.ulozCaly(e); return; }
     cancelAnimationFrame(this.dw); this.dw = requestAnimationFrame(() => {
       if (!this.R) return; const s = this.wyb != null ? this.rozwin(this.wyb) : new Set(), Q = this.ciecie ? [this.ramkaCiecia()] : this.ramki(this.R).filter(q => s.has(q.id)); if (!Q.length || !Q[0]) return; const r = this.pl.getBoundingClientRect(), T = Q.filter(q => q.e?.tagName === 'text'), L = T.length ? T : Q, y0 = Math.min(...L.map(q => q.y)), y1 = Math.max(...L.map(q => q.b)), x0 = Math.min(...L.map(q => q.x)), x1 = Math.max(...L.map(q => q.r));
-      this.pl.scrollTo({ left: this.pl.scrollLeft + (x1 > r.right - 8 ? x1 - r.right + 12 : 0) - (x0 < r.left ? r.left - x0 : 0), top: this.pl.scrollTop + Math.min(y0 - r.top - 14, (y0 + y1) / 2 - (r.top + r.bottom) / 2), behavior: this.ruch ? 'smooth' : 'auto' });
+      // górna krawędź okna leży tuż pod tytułem: przewinięcie dobiera się tak, żeby nie przecinała żadnej nazwy (w połowie ucięta wyglądałaby na schowaną pod tytułem)
+      const st = this.pl.scrollTop, mx = Math.max(0, this.pl.scrollHeight - this.pl.clientHeight), w = v => Math.max(0, Math.min(mx, v)), N = this.ramki(this.R).filter(q => q.e?.tagName === 'text'); let top = w(st + Math.min(y0 - r.top - 14, (y0 + y1) / 2 - (r.top + r.bottom) / 2));
+      for (let i = 0; i < 4; i++) { const g = r.top + top - st, C = N.filter(q => q.y < g - 1 && q.b > g + 1); if (!C.length) break; const wyzej = st + Math.min(...C.map(q => q.y)) - r.top - 4; top = w(y1 - (wyzej - st) <= r.bottom ? wyzej : st + Math.max(...C.map(q => q.b)) - r.top + 3); }
+      this.pl.scrollTo({ left: this.pl.scrollLeft + (x1 > r.right - 8 ? x1 - r.right + 12 : 0) - (x0 < r.left ? r.left - x0 : 0), top, behavior: this.ruch ? 'smooth' : 'auto' });
     });
   }
 

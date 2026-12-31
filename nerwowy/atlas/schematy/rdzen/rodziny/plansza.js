@@ -2,6 +2,7 @@
 //   Węzły stoją tam, gdzie struktura leży naprawdę, drogi biegną wstęgami przez punkty z TORY (albo łagodnym łukiem), a nazwy same szukają wolnego miejsca obok ryciny.
 //   klamry: { id: ['część', …] } – pojęcie bez jednego miejsca: podświetlone wszystkie części i jedna nazwa z odnośnikami; drogi kończą się przy pierwszej;  odnosnikow: n – najwyżej tyle kresek od jednej nazwy (gdy części i tak mają wspólną barwę)
 //   tory: { droga: [[x, y, z]…] }, przez: { 'a>b': [[x, y, z]…] } – przebieg tylko w tym schemacie; własna płytka zamiast mapy mózgowia: plansza: { plytka, miejsca, tory, wstawki, zwojki, … } w jednostkach płytki; wstawka z „nakladka: 1” leży wprost na płytce, w tych samych jednostkach
+//   odGory: n – na szerokim ekranie rycina i nazwy zaczynają się niżej (domyślnie 92), gdy górne nazwy tłoczą się pod nagłówkiem
 //   kadr: [z dołu, z góry] – sam fragment podkładu (mm; potem opcjonalnie od lewej, do prawej), z zanikającymi brzegami;  gdzie: { id: [x, y, z] } – wyjątek od wspólnej tabeli (mm);  strona: { id: -1 } – struktura po drugiej stronie ciała (także „id#2”);  [obie] przy połączeniu – druga, bledsza wstęga na drugą stronę;  [prosto] – bez łuku;  [ukryte] – związek tylko w karcie i w podświetleniu, bez wstęgi
 import { el, krzywa, styczna, odl, wstega } from '../nici.js';
 import { naWiersze } from '../kartka.js';
@@ -61,7 +62,7 @@ export function rysujPlansze(R, o, pole, { W, uklad, L: L0, ramki }, I) {
   const V = widok(o), mi = miarka(R), waski = !!pole, obieg = o.rodzina === 'obieg', ob = V.p && OBRAZY.get(V.p.id), mm = V.plyt ? 1 : V.p.mm, g = V.pusta ? V.okno : (V.plyt ? ob?.g || V.p.pole : V.p.zdjecie.g).map(x => x / mm), lustro = V.plyt ? !!V.lustro : V.lustro !== false && V.os !== 'y', nr = V.rzut || V.os;
   const tr = id => { const x = V.tory[id] ?? (V.plyt ? null : tor(id)); return !x || x.length === 0 ? null : Array.isArray(x) ? { p: x } : x; }, wPlytce = (P, id) => { const q = P?.pola?.find(q => q.cel === id && q.w); return q || null; };
   // ——— skala i położenie ryciny ———
-  let pw = 1280, ph = 800, k = 1, y0 = 92; if (waski) { k = pole.tel ? .92 : 1.12; pw = pole.w / k; ph = pole.h / k; y0 = 6; }
+  let pw = 1280, ph = 800, k = 1, y0 = V.odGory ?? 92; if (waski) { k = pole.tel ? .92 : 1.12; pw = pole.w / k; ph = pole.h / k; y0 = 6; }
   const K = o.kadr || V.kadr, okno = K ? [K[2] ?? g[0], -K[1], K[3] ?? g[2], -K[0]] : [...g]; if (K && V.plyt) { okno[1] = K[0]; okno[3] = K[1]; }
   if (waski) for (const w of V.wstawki) if (w.wask) Object.assign(w, w.wask);      // wask: { u, v, sk } – inne miejsce wstawki na wąskim ekranie
   for (const w of V.wstawki) { const q = OBRAZY.get(w.p.id)?.g || w.p.pole, fi = (w.obrot || 0) * Math.PI / 180, cf = Math.cos(fi), sf = Math.sin(fi); w.M = p => { const x = p[0] * w.sk, y = p[1] * w.sk * (w.odbij ? -1 : 1); return [w.u + x * cf - y * sf, w.v + x * sf + y * cf]; }; if (!q) continue; w.q = q; const Q = w.wyc || q; w.g = ramkaP([[Q[0], Q[1]], [Q[2], Q[1]], [Q[2], Q[3]], [Q[0], Q[3]]].map(w.M)); if (w.nakladka) { w.g = null; continue; } okno[0] = Math.min(okno[0], w.g[0]); okno[1] = Math.min(okno[1], w.g[1]); okno[2] = Math.max(okno[2], w.g[2]); okno[3] = Math.max(okno[3], w.g[3]); }
