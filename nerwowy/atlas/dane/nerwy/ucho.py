@@ -78,7 +78,7 @@ Q = np.load(Path(__file__).parent/'bryly/ucho_przekroj.npz'); ks_ = tuple(Q['ks'
 O.dodaj_widok('przekroj', 'przekrój czołowy', az=17, el=7, cel=(45, -84, 1506.5), szer=130, wys=108, gleb=False, ciecie=dict(n=[0, -1, 0], d=round(float(Q['p0'][1]), 2)), plyta=1, tkanka=True, strumien=DZWIEK, tlo=tlo(*SKORNE, *MIEKKIE, *KOSTNE, *INNE[:1], *INNE[3:], *PRZEWOD, *NERWY, *NACZ, *SRODEK, *WEWN),
     podpisy=['małżowina uszna', 'przewód słuchowy zewnętrzny', 'błona bębenkowa', 'kosteczki słuchowe', 'jama bębenkowa', 'ślimak', 'kanały półkoliste kostne', 'nerw przedsionkowo-ślimakowy', 'tętnica szyjna wewnętrzna', 'zatoka esowata', 'żyła szyjna wewnętrzna', 'tętnica oponowa środkowa'], tel=dict(cel=(46.5, -84, 1503), szer=108, wys=134), pion=dict(cel=(45, -84, 1503), szer=108, wys=130))
 # ——— kosteczki z bliska, od strony jamy bębenkowej ———
-O.dodaj_widok('kosteczki', 'kosteczki słuchowe', az=247, el=9, cel=(30.6, -87.6, 1506.4), szer=18.5, wys=13.4, gleb=False, strumien=[], tlo=tlo(*SRODEK, *WIEZ),
+O.dodaj_widok('kosteczki', 'kosteczki słuchowe', az=247, el=9, cel=(30.6, -87.6, 1506.2), szer=21.5, wys=15.4, gleb=False, strumien=[], tlo=tlo(*SRODEK, *WIEZ),
     podpisy=['młoteczek', 'kowadełko', 'strzemiączko', 'błona bębenkowa', 'staw kowadełkowo-młoteczkowy', 'staw kowadełkowo-strzemiączkowy', 'mięsień napinacz błony bębenkowej', 'mięsień strzemiączkowy', 'struna bębenkowa', 'pierścień włóknisto-chrząstkowy'], tel=dict(cel=(31.4, -86.4, 1507), szer=13, wys=20))
 # ——— trzy części wzdłuż drogi dźwięku ———
 def bok(dx, L): return dict.fromkeys(L, (dx, 0, 0))
