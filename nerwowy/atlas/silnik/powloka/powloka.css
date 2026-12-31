@@ -137,6 +137,8 @@
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) { gap: 10px; }
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) .an-gl { width: 48px; padding: 0; justify-content: center; }
 .an.an-pion:not(.an-tel) .an-gora:has(.an-zmysly) .an-gl span { display: none; }
+/* telefon poziomo: tak samo – inaczej lupa (a na węższym i „Schemat”) wychodzi za prawy brzeg */
+.an.an-niski .an-gora:has(.an-zmysly) { gap: 8px; } .an.an-niski .an-gora:has(.an-zmysly) .an-gl { width: 48px; padding: 0; justify-content: center; } .an.an-niski .an-gora:has(.an-zmysly) .an-gl span { display: none; } .an.an-niski .an-gora .an-zmysly button { width: 58px; }
 
 /* telefon */
 .an-tel .an-gora { left: 12px; right: 12px; top: max(10px, env(safe-area-inset-top)); gap: 10px; } .an.an-tel .an-tytul h2 { font-size: 25px; } .an.an-tel .an-tytul h2.an-dlugi { font-size: 21.5px; line-height: 1.02; } .an.an-tel .an-tytul p { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .an.an-tel .an-tryby button { padding: 0 13px; font-size: 16.5px; }
