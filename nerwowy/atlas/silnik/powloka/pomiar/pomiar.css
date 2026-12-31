@@ -38,3 +38,5 @@
 .an.an-tel .an-pom-tab th, .an.an-tel .an-pom-tab td { display: block; padding: 2px 0; border: 0; min-width: 0; }
 .an.an-tel .an-pom-tab tbody th, .an.an-tel .an-pom-brak { grid-column: 1 / -1; }
 .an.an-tel .an-pom-wcz .an-pom-zn { margin-left: 4px; }
+.an.an-noc .an-pom-pole { background: #1B1232; }
+.an.an-noc .an-pom-guziki .an-szklo { color: #F1EAFF; background: rgba(190,165,255,.2) !important; box-shadow: inset 0 0 0 1px rgba(200,180,255,.34); } .an.an-noc .an-pom-guziki .an-szklo::before { display: none; }
