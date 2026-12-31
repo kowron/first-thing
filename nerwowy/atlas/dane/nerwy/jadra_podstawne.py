@@ -8,7 +8,7 @@ import mozgowie as M
 # ——— 1. kadr i tło ———
 # podstawa=True daje szklane półkule, móżdżek, pień i komory; tło mówi tylko, co tu jest inaczej. Pierwszy widok na przełączniku to właśnie ten kadr
 O = Okolica('jadra_podstawne', 'Jądra podstawne', widok=dict(
-    podstawa=True, kr='Jądra podstawne', nazwa='całość', cel=(16, -84, 1555), szer=166, wys=150, az=56, el=18, prawa=.10,
+    podstawa=True, tkanka=True, kr='Jądra podstawne', nazwa='całość', cel=(16, -84, 1555), szer=166, wys=150, az=56, el=18, prawa=.10,
     tel=dict(cel=(18, -84, 1547), szer=150, wys=190), pion=dict(cel=(18, -84, 1552), szer=190, wys=150),
     glebokosc=[dict(id='kora', n='kora', tlo={'*': 'brak', 'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny'}, podpisy=['płat czołowy', 'płat ciemieniowy', 'płat skroniowy', 'płat potyliczny', 'móżdżek', 'most', 'rdzeń przedłużony']),          # '*' = wszystko, czego nie wymieniono obok
                dict(id='biala', n='istota biała', tlo={'*': 'brak', 'kora': .10, 'istota-biala': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny'}, podpisy=['istota biała półkul', 'móżdżek', 'most']),

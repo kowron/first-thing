@@ -49,3 +49,4 @@ powieki_i_lzy
 zatoki_i_wypustki
 zyly_mozgowia
 komory_i_zbiorniki
+mozdzek
