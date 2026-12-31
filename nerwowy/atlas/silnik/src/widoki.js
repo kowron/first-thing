@@ -25,7 +25,7 @@ export const Widoki = {
   /** czy wybranej struktury nie ma w tym widoku: pole skóry z innej mapy albo – w widoku z prawdziwej tkanki, który wprost wymienia, co pokazuje – nerw spoza listy */
   pozaWidokiem(w) {
     const L = this.wyb.L, t = w.tlo || {}, wz = Object.keys(t).filter(k => k.includes('*') && k !== '*').map(k => [new RegExp('^' + k.replace(/\*/g, '.*') + '$'), t[k]]), jest = S => { const v = t[S.id] ?? (wz.filter(q => q[0].test(S.id)).pop() || [])[1]; return v != null && v !== 'brak'; };
-    if (!L.some(s => s.p || s.nry.L.length || s.nry.P.length || s.nry.S.length || (s.bryly || []).some(b => this.wSwoim(b, w)))) return true; return !!w.naturalne && t['*'] === 'brak' && !L.some(S => jest(S) || (S.bryly || []).some(b => (this.cechy[b] || {}).tw && this.wSwoim(b, w))) && !(w.miesnieN && L.some(S => w.miesnieN[S.id])) && !(w.miesnieN && this.wyb.grupa && w.miesnieN[this.wyb.grupa.id]);
+    if (!L.some(s => s.p || s.nry.L.length || s.nry.P.length || s.nry.S.length || (s.bryly || []).some(b => this.wSwoim(b, w)))) return true; return !!(w.naturalne || w.przez) && t['*'] === 'brak' && !L.some(S => jest(S) || (S.bryly || []).some(b => (this.cechy[b] || {}).tw && this.wSwoim(b, w))) && !(w.miesnieN && L.some(S => w.miesnieN[S.id])) && !(w.miesnieN && this.wyb.grupa && w.miesnieN[this.wyb.grupa.id]);
   },
   /** barwa nadana bryle przez widok (pole barwy=: pola kory, płaty móżdżku): po nazwie bryły, struktury, nazwy zbiorczej albo grupy */
   barwaWidoku(o) { const W = this.wBar, B = o.B || this.bl.get(o.id + '|' + o.str); return W[o.id] || (B && (this.nazwyBryly(B).map(S => W[S.id]).find(Boolean) || W[B.gr])) || null; },
