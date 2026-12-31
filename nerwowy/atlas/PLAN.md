@@ -367,3 +367,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Do rozstrzygnięcia przez kontrolę anatomii: segmenty S1–S3 a trzon kręgu w tabeli `ODCINEK`, zasięg ząbków więzadła, rozbieżności w samej książce.
 - Kontrola anatomii uruchomiona (nowy Opus xhigh): listy „z wiedzy ogólnej”, dokończenie `KONTROLA_ANATOMII.md`, drogi 3D, rdzeń, rodziny z twardymi faktami, pełna kontrola techniczna schematów. Schematy poprawia sam; błędy w 3D spisuje dla autorów.
 - Pracują: ucho (max), widoki obwodowe, mózgowie, zmysły, kontrola anatomii, wysyłka = 11 punktów.
+
+## 31.12, ok. 10:45 – strona robocza: wersja `1798718685-ef58` (commit `29c15fa`)
+
+- Wysłane na prywatną stronę roboczą; sprawdziłem `get_artifact`: wersja `1798718685-ef58`, dostęp tylko właściciel. 281 plików (244 wydania + 37 `atlas-wzor/`). Bramki: scalenie 0/0, przeglądarka 0 (57 okolic), `kontrola_tekst --dlugie` 0, nazwiska 0, konsola 0, na zewnątrz 0, dotyk 22/22 na tablecie, w pionie i na telefonie.
+- Nowe na stronie: rdzeń kręgowy ×3, Skóra całego ciała (nerwy skóry, dermatomy), widoki tułowia (31 par, gałęzie grzbietowe, pola Heada), mapy skóry i mięśnie kończyn i twarzy, znak wczytywania, poprawki nocne i telefonu, przełącznik w spacerze, trąbka słuchowa w Zmysłach.
+- Nie weszło (powstało po zbudowaniu): ucho jako jeden preparat z każdej strony (`51a7ed5`, `5e3416c`), nerwy ręki w nocy, lżejsza podstawa czaszki, pierwsze poprawki po kontroli anatomii.
+- Do wyjaśnienia: pomiar pierwszego otwarcia na tablecie 32 s (poprzednio 3,5 s), telefon 10 s (7,8 s) – możliwe obciążenie maszyny; pomocnik mierzy obie wersje na przemian (tura 3 arkuszy, razem z oglądem rdzenia, znaku wczytywania i spaceru w nocy).
+- Zauważone: długie preparaty rdzenia wychodzą pod tytuł i pasek widoków (dla autora rdzenia); podobne barwy w legendach mięśni (przekazane autorowi widoków obwodowych).
