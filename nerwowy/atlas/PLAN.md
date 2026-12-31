@@ -591,3 +591,8 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Dopiski do pracujących: tułów–kończyny – poprawić samą próbę wyboru dla nerwów przechodzących; mózgowie–szyja–spacer – sprawdzić pasek miejsc spaceru na wolnym telefonie.
 - W czwartej wysyłce NIE ma zmian nowszych niż `dd7e643` (m.in. ręka z kartą, późniejsze poprawki spaceru i paczek) – wejdą w piątej.
 - Punkty: 7/7 (głowa 2; rdzeń, tułów–resztki, mózgowie–szyja–spacer, powłoka–telefon, wgranie po 1).
+
+### 31.12 22:41 – czwarta wysyłka weszła
+- Strona robocza (prywatna): wersja `1798753245-9d23`, 304 pliki (267 wydania + 37 `atlas-wzor/`), budowa z `dd7e643`; wysłano 51 plików, usunięto 3 stare paczki skóry. Wiersz w `STAN.md`: `191bf94`.
+- Nie sprawdzono: otwarcia strony po wgraniu, prawdziwych urządzeń.
+- Wolny 1 punkt – czeka na drugi, żeby ruszyć pracę nad zachowaniem po wyborze (wysoki priorytet wyglądu).
