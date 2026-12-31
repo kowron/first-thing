@@ -2,6 +2,19 @@
 
 Paczki: `p-slupy-jader` (39), `p-splot-szyjny` (6), `p-komora-trzecia-polaczenia` (7). Stan każdej: `node zeszyt.mjs <paczka> --po 0`.
 
+## Nowy wygląd: plansza dróg (projekt na trzech schematach, czeka na ocenę)
+
+Ten sam zapis (`uklad`, `polaczenia`, `karty`) rysuje się na podkładzie anatomicznym, gdy schemat ma pole `plansza`. Bez niego wygląd zostaje po staremu. Obrazy: `_robocze/polaczenia-przed-po.png`, `polaczenia-noc.png`, `polaczenia-proba.png` (trzy inne schematy próbnie, tylko ze wskazanym podkładem; w `s/` nietknięte).
+
+- **Podkłady** (`malarz/drogi.py`, z wolumenu Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany): `tyl` – półkule przecięte czołowo, przed nimi cały pień od tyłu; `pien` – sam pień od tyłu; `bok` – mózgowie przecięte pośrodku; `pien-bok` – zbliżenie międzymózgowia i pnia. `kadr: [z dołu, z góry]` wycina fragment z zanikającym brzegiem.
+- **Jedna tabela miejsc** (`rdzen/plansze.js`): każda struktura ma punkt w mm (x od linii pośrodkowej, y do przodu, z w górę), a podkład jest tylko rzutem. Struktury z wolumenu mają prawdziwy obrys (`plytki/wolumen/kotwice.js`), jądra pnia są wpisane ręcznie w `RECZNE`, przebiegi dróg w `TORY` (x ujemne = po skrzyżowaniu; `pas: 1` = pęczek, do którego drogi dołączają po drodze). Długie połączenia bez nazwy biegną osią pnia (`OS`).
+- **Rysunek** (`rdzen/rodziny/plansza.js`): wstęgi o grubości z `x1`–`x4`, komórka na początku, zakończenie na końcu, linia pośrodkowa i blada druga strona przy skrzyżowaniu, przekrój rdzenia na dole; węzeł, który sam jest drogą, staje się nazwą na wstędze. Nazwy same szukają miejsca.
+- **Wyjątki w schemacie:** `gdzie: { id: [x, y, z] }`, `strona: { id: 1 }`, `kadr`, `[obie]` przy połączeniu.
+- **Gdy brakuje miejsca struktury,** schemat nie powstaje, a komunikat podaje jej identyfikator.
+- **Czego jeszcze nie ma:** `ramki` (całość z częściami) i `obieg` na planszy; schematy, które ich używają, muszą na razie zostać po staremu. Rdzeń na podkładach z boku nie ma przekroju.
+
+Z opisem sprawdzone: skrzyżowanie brzuszne nakrywki dla drogi czerwienno-rdzeniowej (t. IV, s. 110, 247), skrzyżowanie drogi piramidowej bocznej (s. 107–108), położenie pęczka podłużnego przyśrodkowego względem jąder i obustronne włókna przedsionkowe (s. 248–250), jądro międzykonarowe, pole nakrywkowe brzuszne, jądra szwu i nakrywki (s. 167, 243–247), pęczki podwzgórza (s. 292–293). **Z wiedzy ogólnej:** wszystkie milimetry jąder wpisanych ręcznie, dokładne tory dróg w półkulach i w pniu, miejsce „układu limbicznego” (jeden punkt przy zakręcie obręczy), droga siatkowo-rdzeniowa pokazana tylko po tej samej stronie (książka: przyśrodkowa i boczna, boczna głównie skrzyżowana, s. 111), przedsionkowo-rdzeniowa tylko boczna, nieskrzyżowana (s. 112).
+
 ## Gotowe
 - `p-slupy-jader`: **komplet** (39).
 - `p-splot-szyjny`: **komplet** (6 – szyjny i krzyżowy jako splot z korzeniami; klatka piersiowa, sercowy, trzewny i podbrzuszny dolny jako schematy połączeń, bo to sploty bez korzeni).

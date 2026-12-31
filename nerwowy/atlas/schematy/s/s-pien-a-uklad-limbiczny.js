@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-pien-a-uklad-limbiczny', tytul: 'Pień a układ limbiczny', la: null, temat: ['srodmozgowie'],
+  plansza: 'pien-bok',
   uklad: `
     uklad-limbiczny = układ limbiczny | | jadro-grzbietowe-szwu
     | | jadro-grzbietowe-nakrywki

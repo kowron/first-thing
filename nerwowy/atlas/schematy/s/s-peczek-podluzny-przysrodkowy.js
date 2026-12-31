@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-peczek-podluzny-przysrodkowy', rodzina: 'droga', tytul: 'Pęczek podłużny przyśrodkowy', la: 'fasciculus longitudinalis medialis', temat: ['peczek-podluzny-przysrodkowy'],
+  plansza: 'pien', kadr: [-88, 14],
   uklad: `
     jadro-srodmiazszowe | | jadra-nerwu-okoruchowego [ruch]
     droga-srodmiazszowo-podluzna | | jadro-nerwu-bloczkowego [ruch]
@@ -13,7 +14,7 @@ export default polaczenia({
   `,
   polaczenia: `
     nerw-przedsionkowo-slimakowy -> jadra-przedsionkowe [czucie x3]
-    jadra-przedsionkowe -> droga-przedsionkowo-podluzna [czucie x2]
+    jadra-przedsionkowe -> droga-przedsionkowo-podluzna [czucie x2 obie]
     droga-przedsionkowo-podluzna -> peczek-podluzny-przysrodkowy [czucie x2]
     jadro-srodmiazszowe -> droga-srodmiazszowo-podluzna [am x2]
     droga-srodmiazszowo-podluzna -> peczek-podluzny-przysrodkowy [am x2]

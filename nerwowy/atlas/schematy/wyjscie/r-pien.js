@@ -84,7 +84,7 @@
     piramida-rdzenia-przedluzonego -> skrzyzowanie-piramid [x5 ruch]
     skrzyzowanie-piramid -> droga-korowo-rdzeniowa-boczna [x5 ruch]
     piramida-rdzenia-przedluzonego -> droga-korowo-rdzeniowa-przednia [x1 ruch]
-  `,grupy:{"rdzen-kregowy":["droga-korowo-rdzeniowa-boczna","droga-korowo-rdzeniowa-przednia","peczek-smukly","peczek-klinowaty"],"szczelina-posrodkowa-przednia-rdzenia-przedluzonego":["piramida-rdzenia-przedluzonego"]},karty:{"skrzyzowanie-piramid":{opis:"80–90% włókien korowo-rdzeniowych przechodzi na drugą stronę (droga boczna); reszta biegnie dalej po tej samej stronie (droga przednia).",zrodlo:"t. IV, s. 105, 147"},"skrzyzowanie-wsteg":{opis:"Włókna z jąder smukłego i klinowatego (łukowate wewnętrzne) przechodzą za piramidami na drugą stronę i tworzą wstęgę przyśrodkową.",zrodlo:"t. IV, s. 151–152"}}});var Q=w(n(),1);var Ko=(0,Q.przekroj)({id:"s-skrzyzowania-pnia",tytul:"Skrzyżowania w pniu",la:null,temat:["skrzyzowanie-piramid"],siatka:3,numery:1,obok:[{p:Z,napis:"1 · wzgórki górne"},{p:P,napis:"2 · wzgórki dolne"},{p:T,napis:"3 · most, górny brzeg",pola:[["skrzyzowanie-nerwow-bloczkowych",0,(0,Q.elipsa)(0,-74,14,5),{w:[0,-74]}]]},{p:C,napis:"4 · most, część dolna"},{p:D,napis:"5 · rdzeń przedłużony"},{p:F,napis:"6 · granica z rdzeniem"}]});var Xo=w(n(),1),Jo=(0,Xo.polaczenia)({id:"s-peczek-podluzny-przysrodkowy",rodzina:"droga",tytul:"Pęczek podłużny przyśrodkowy",la:"fasciculus longitudinalis medialis",temat:["peczek-podluzny-przysrodkowy"],uklad:`
+  `,grupy:{"rdzen-kregowy":["droga-korowo-rdzeniowa-boczna","droga-korowo-rdzeniowa-przednia","peczek-smukly","peczek-klinowaty"],"szczelina-posrodkowa-przednia-rdzenia-przedluzonego":["piramida-rdzenia-przedluzonego"]},karty:{"skrzyzowanie-piramid":{opis:"80–90% włókien korowo-rdzeniowych przechodzi na drugą stronę (droga boczna); reszta biegnie dalej po tej samej stronie (droga przednia).",zrodlo:"t. IV, s. 105, 147"},"skrzyzowanie-wsteg":{opis:"Włókna z jąder smukłego i klinowatego (łukowate wewnętrzne) przechodzą za piramidami na drugą stronę i tworzą wstęgę przyśrodkową.",zrodlo:"t. IV, s. 151–152"}}});var Q=w(n(),1);var Ko=(0,Q.przekroj)({id:"s-skrzyzowania-pnia",tytul:"Skrzyżowania w pniu",la:null,temat:["skrzyzowanie-piramid"],siatka:3,numery:1,obok:[{p:Z,napis:"1 · wzgórki górne"},{p:P,napis:"2 · wzgórki dolne"},{p:T,napis:"3 · most, górny brzeg",pola:[["skrzyzowanie-nerwow-bloczkowych",0,(0,Q.elipsa)(0,-74,14,5),{w:[0,-74]}]]},{p:C,napis:"4 · most, część dolna"},{p:D,napis:"5 · rdzeń przedłużony"},{p:F,napis:"6 · granica z rdzeniem"}]});var Xo=w(n(),1),Jo=(0,Xo.polaczenia)({id:"s-peczek-podluzny-przysrodkowy",rodzina:"droga",tytul:"Pęczek podłużny przyśrodkowy",la:"fasciculus longitudinalis medialis",temat:["peczek-podluzny-przysrodkowy"],plansza:"pien",kadr:[-88,14],uklad:`
     jadro-srodmiazszowe | | jadra-nerwu-okoruchowego [ruch]
     droga-srodmiazszowo-podluzna | | jadro-nerwu-bloczkowego [ruch]
     | peczek-podluzny-przysrodkowy | jadro-nerwu-odwodzacego [ruch]
@@ -93,7 +93,7 @@
     nerw-przedsionkowo-slimakowy | |
   `,polaczenia:`
     nerw-przedsionkowo-slimakowy -> jadra-przedsionkowe [czucie x3]
-    jadra-przedsionkowe -> droga-przedsionkowo-podluzna [czucie x2]
+    jadra-przedsionkowe -> droga-przedsionkowo-podluzna [czucie x2 obie]
     droga-przedsionkowo-podluzna -> peczek-podluzny-przysrodkowy [czucie x2]
     jadro-srodmiazszowe -> droga-srodmiazszowo-podluzna [am x2]
     droga-srodmiazszowo-podluzna -> peczek-podluzny-przysrodkowy [am x2]
@@ -241,7 +241,7 @@
     twor-siatkowaty -> uklad-siatkowaty-pobudzajacy [am x3]
     uklad-siatkowaty-pobudzajacy -> jadra-srodblaszkowe [am x3]
     jadra-srodblaszkowe -> kora-mozgu [am przer x3]
-  `,ramki:{wzgorze:["jadro-brzuszne-tylne"]}});var hr=w(n(),1),fr=(0,hr.polaczenia)({id:"s-pien-a-uklad-limbiczny",tytul:"Pień a układ limbiczny",la:null,temat:["srodmozgowie"],uklad:`
+  `,ramki:{wzgorze:["jadro-brzuszne-tylne"]}});var hr=w(n(),1),fr=(0,hr.polaczenia)({id:"s-pien-a-uklad-limbiczny",tytul:"Pień a układ limbiczny",la:null,temat:["srodmozgowie"],plansza:"pien-bok",uklad:`
     uklad-limbiczny = układ limbiczny | | jadro-grzbietowe-szwu
     | | jadro-grzbietowe-nakrywki
     podwzgorze = podwzgórze | | pole-nakrywkowe-brzuszne

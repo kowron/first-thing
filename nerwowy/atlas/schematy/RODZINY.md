@@ -8,7 +8,7 @@ Rodzinę schematu bierze się z kolejki (`dane/kolejka.json`), a gdy schematu ta
 | Przekrój narządu | 73 | przekrój narządu | `narzad` | `narzad({ podklad })` albo własne pola z tkanek | `s-galka-przekroj`, `s-skora-warstwy`, `s-siatkowka-warstwy` |
 | Droga | 51 | droga | `droga` | `droga()`; krótka droga, łuk, krąg: `polaczenia()` | w dół `s-droga-czerwienno-rdzeniowa`, w górę `s-drogi-rdzeniowo-opuszkowe` |
 | Drzewko nerwu | 41 | drzewko nerwu | `drzewko` | `drzewko()` | `s-nerw-udowy` |
-| Schemat połączeń | 40 | schemat połączeń | `polaczenia` | `polaczenia()` | `s-cialo-suteczkowate` |
+| Schemat połączeń | 40 | schemat połączeń | `polaczenia` | `polaczenia()`; na podkładzie anatomicznym: `plansza` (STAN_POLACZENIA.md) | `s-cialo-suteczkowate`; plansza: `s-pien-a-uklad-limbiczny` |
 | Drzewko naczyń | 13 | drzewko naczyń | `naczynia` | `naczynia()` | `s-tetnica-oczna` |
 | Mapa skóry | 9 | mapa skóry, narząd | `mapa-skory` | `narzad({ rodzina: 'mapa-skory', podklad, pola })`, kilka ujęć: `obok` | `s-jezyk`, `s-wlosy-rodzaje` |
 | Splot | 8 | splot | `splot` | `splot()`; splot autonomiczny bez korzeni: `drzewko({ rodzina: 'splot' })` | `s-splot-ledzwiowy` |

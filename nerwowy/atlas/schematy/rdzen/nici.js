@@ -65,6 +65,16 @@ export function doLamanej(P, x, y) {
 /** trzy kreski jednej nici: ciemny brzeg, barwa, jasny refleks */
 const jedwab = (g, d, szer) => { el('path', { class: 'nb', d, 'stroke-width': szer + .5 }, g); el('path', { class: 'ns', d, 'stroke-width': szer - 1.1 }, g); el('path', { class: 'nj', d, 'stroke-width': szer * .26 }, g); };
 
+const przesun = (P, f) => P.map((p, i) => { const t = styczna(P, i), d = f(i / (P.length - 1)); return [f1(p[0] - t[1] * d), f1(p[1] + t[0] * d)]; });
+const lam = P => 'M' + P.map(p => p[0] + ' ' + p[1]).join('L');
+
+/** wstęga: szerokość rośnie od komórki i maleje przed zakończeniem; na niej podłużne włókna */
+export function wstega(g, P, w, { a = .5, b = .72, blada } = {}) {
+  let s = 0; const S = P.map((p, i) => (s += i ? odl(p, P[i - 1]) : 0)), sz = t => { const x = t * s, p = Math.min(1, x / Math.min(46, s * .4)), k = Math.min(1, (s - x) / Math.min(26, s * .3)), g1 = q => q * q * (3 - 2 * q); return w / 2 * (a + (1 - a) * g1(p)) * (b + (1 - b) * g1(k)); }, T = S.map(x => x / s), brzeg = o => { const A = P.map((p, i) => { const t = styczna(P, i), d = sz(T[i]) + o; return [[f1(p[0] - t[1] * d), f1(p[1] + t[0] * d)], [f1(p[0] + t[1] * d), f1(p[1] - t[0] * d)]]; }); return lam([...A.map(q => q[0]), ...A.map(q => q[1]).reverse()]) + 'Z'; };
+  el('path', { class: 'wst-b', d: brzeg(.9) }, g); el('path', { class: 'wst-c', d: brzeg(0) }, g); if (blada) return;
+  const n = Math.max(1, Math.round(w / 2.7)); for (let i = 0; i < n; i++) { const u = (i + .5) / n * 2 - 1; el('path', { class: i % 2 ? 'wst-w' : 'wst-j', d: sciezka(przesun(P.filter((_, j) => j % 2 === 0 || j === P.length - 1), t => u * sz(t) * .86 + .35 * Math.sin(t * 9 + i * 2))) }, g); }
+}
+
 export class Nici {
   constructor(o) { this.o = { szer: 5.2, przerwa: .5, krok: 5, ...o }; this.grupy = {}; this.policz(); }
   get skok() { return this.o.szer + this.o.przerwa; }
@@ -94,6 +104,7 @@ export class Nici {
       const g = this.grupy[w] = el('g', { class: 'nici', 'data-w': w }, r), c = el('g', { class: 'nici-cien' }, g);
       for (const n of wg[w]) n.ec = [el('path', { d: n.d, 'stroke-width': szer + 7 }, c), el('path', { d: n.d, 'stroke-width': szer + 2.5 }, c)];
       if (this.o.styl === 'naczynie') { const spod = el('g', { class: 'naczynie' }, g), wierzch = el('g', { class: 'naczynie' }, g); for (const n of wg[w]) { const a = { class: `nic ton-${n.ton}`, 'data-cel': n.cel }, e1 = el('g', a, spod); n.e = el('g', a, wierzch); el('path', { class: 'nb', d: n.d, 'stroke-width': szer + 3 }, e1); el('path', { class: 'ns', d: n.d, 'stroke-width': szer + 1 }, n.e); n.E = [e1, n.e]; } continue; }      // naczynie: nici zlewają się w jedną rurkę
+      if (this.o.styl === 'wstega') { for (const n of wg[w]) { n.e = el('g', { class: `nic wst ton-${n.ton}` + (n.blada ? ' niepewna' : ''), 'data-cel': n.cel, 'data-id': n.id }, g); wstega(n.e, n.P, szer, { a: n.konce?.[0], b: n.konce?.[1] }); n.E = [n.e]; } continue; }      // droga na planszy: wstęga (rodziny/plansza.js)
       for (const n of wg[w]) { n.e = el('g', { class: `nic ton-${n.ton}` + (n.kl ? ' ' + n.kl : ''), 'data-cel': n.cel, 'data-id': n.id }, g); jedwab(n.e, n.d, szer); n.E = [n.e]; }
     }
     return this;

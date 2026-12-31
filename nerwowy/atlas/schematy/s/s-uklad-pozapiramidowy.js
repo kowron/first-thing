@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-uklad-pozapiramidowy', tytul: 'Układ pozapiramidowy', la: null, temat: ['uklad-pozapiramidowy'],
+  plansza: 'tyl',
   uklad: `
     pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-mozgu = kora mózgu |
     | |
