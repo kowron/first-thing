@@ -13,6 +13,8 @@ Zlecenie: `../BRIEF_SPACER_UCHO.md`. Opis techniczny gotowej całości: `../OPIS
 - **Waga i rysowanie.** 3 pliki, 1,42 MB (0,7 MB po spakowaniu). 22–146 tys. trójkątów na widok, 2–33 polecenia rysowania.
 - **Bryły dla autorów okolic:** `wczytaj_bryly('ucho')`, 41 brył bez dziur, strona lewa.
 
+- **Ucho z zewnątrz (mapka).** Przełącznik „w środku / z zewnątrz” nad mapką miejsc (`src/mapa.js`): to samo ucho co w okolicy `o-ucho` (`model/mapa.py` → `dane/ucho-mapa.json`, 39 tys. trójkątów), na nim ikonka maskotki w miejscu, w którym stoi, sześć stacji i przebyta droga. Skóra jest przejrzysta, wnętrze z tkanki. Obracanie to zwykła orbita pętli; ikonka, stacje i ślad są zawsze na wierzchu. „W środku” wraca dokładnie w to samo miejsce, stuknięcie w stację (na modelu albo w pasku) przenosi maskotkę, a „Wejdź tutaj” wchodzi do niej. Pierwsze wejście w sesji pokazuje ucho z zewnątrz przez ok. 2 s i wlatuje do przewodu. Próba prawdziwym dotykiem: `node proby/mapa.mjs tablet|pion|telefon` – po 18 sprawdzeń, bez uwag.
+
 ## Niesprawdzone
 
 - Prawdziwy tablet i Safari. Tu obraz liczy procesor, więc płynności nie da się zmierzyć.
@@ -32,6 +34,7 @@ node buduj.mjs && python3 proby/strona.py            # składa spacer i próbną
 node proby/kadry.mjs telefon a.png idz:jama pokaz:okienko-slimaka wyb:sciana-blednikowa la:      # arkusz ujęć → S/…/zrzuty/a.png
 python3 model/karty.py                               # nazwy i karty po zmianie rejestrów; model bierze z model/posrednie/
 model/zrob.sh                                        # przeliczenie całego modelu, ok. 3 min; siatki źródłowe są w model/zrodlo/
+python3 model/mapa.py                                # ucho z zewnątrz do mapki, po zmianie brył okolicy o-ucho (20 s)
 model/zrob.sh pak                                    # tylko błędnik z zewnątrz, pakowanie i karty, ok. minuty
 ```
 
