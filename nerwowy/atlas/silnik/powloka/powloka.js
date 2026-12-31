@@ -99,7 +99,9 @@ export class Powloka {
   async opis(id) { const y = await this.A.szczegoly(id); return y ? opisStruktury(this.A, y) : opisZRejestru(await this.wczytajRejestr(), id); }
   wczytajRejestr() { return (this.rejP ||= this.A.D.spis && this.A.D.spis.rejestr ? this.A.paczki.wez('rejestr').then(q => (this.rejestr = q[1].r)).catch(() => (this.rejP = null)) : Promise.resolve(null)); }
   struktura(id) { const S = this.A.D.st.get(id) || this.A.D.grupy.get(id), q = this.rejestr && this.rejestr[id]; return S ? { id, pl: S.nazwa || S.pl, la: S.la || null, skr: S.skr || null, segmenty: S.seg || (q && q[3]) || null, wlokna: (q && q[4]) || null, strona: S.s || (q && q[5]) || null } : q ? { id, pl: q[0], la: q[1], skr: q[2], segmenty: q[3], wlokna: q[4], strona: q[5] } : czlonSerii(id); }
-  jestNaPostaci(id) { return !!id && this.A.jest(id); }
+  jestNaPostaci(id) { return !!id && this.A.jest(id) && !this.tylkoOko(id); }
+  /** główne miejsce tej struktury to rozkładane oko (rogówka, dźwigacz powieki); na postaci jest tylko tłem okolicy powiek, więc szukanie i schematy prowadzą do oka */
+  tylkoOko(id) { const D = this.A.D, S = D.st.get(id) || D.grupy.get(id); return !!S && this.oko.ma(S.id) && !!this.oko.okolica(S.okolica); }
   /** czy tę strukturę (albo cały schemat s, gdy nic nie jest wybrane) pokazuje rozkładane oko, a nie postać */
   wOku(id, s) { return id ? !this.jestNaPostaci(id) && this.oko.ma(id) : !!s && this.oko.jest && (s.okolice || []).some(o => this.oko.okolica(o)) && !(s.okolice || []).some(o => this.maOkolice(o)); }
   maOkolice(id) { const q = this.A.D.spis.okolice[id]; return !!(q && (q.st || []).length); }
