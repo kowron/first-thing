@@ -1,8 +1,11 @@
 // Po lewej jądra specyficzne (każde ze swoim polem kory), po prawej niespecyficzne (szeroko na całą korę) (t. IV, s. 282–284)
 import { polaczenia } from '../rdzen/klocki.js';
+import WZGORZE from '../plytki/wzgorze-jadra.js';
+const WZG = WZGORZE();
 
 export default polaczenia({
   id: 's-wzgorze-specyficzne', tytul: 'Specyficzne i niespecyficzne', la: 'thalamus', temat: ['jadra-specyficzne-wzgorza'],
+  plansza: { na: 'powierzchnia', margines: 60, bezOsi: 1, wstawki: [{ p: WZG, u: -158, v: 6, sk: .6, lupa: [18, -12, 17], miejsca: { 'jadro-brzuszne-tylne': [42, 16, [13, 15]], 'jadro-brzuszne-posrednie': [44, -28, [11, 15]], 'jadro-ciala-kolankowatego-przysrodkowego': [0, 101, [9, 8]], 'jadra-ciala-kolankowatego-bocznego': [34, 90, [9, 8]], 'jadra-poduszki': [-12, 72, [20, 13]], 'jadro-przysrodkowe-wzgorza': [-32, -8, [13, 26]], 'jadra-srodblaszkowe': [-6, -14, [4, 9]], 'jadra-posrodkowe-wzgorza': [-54, -8, [4, 16]], 'jadro-srodkowo-posrodkowe': [-3, 30, [8, 8]], 'jadro-siatkowate-wzgorza': [64, -12, [3, 22]] } }] }, klamra: ['jadra-przekaznikowe-wzgorza', 'jadra-kojarzeniowe-wzgorza', 'jadra-specyficzne-wzgorza', 'jadra-niespecyficzne-wzgorza'],
   tabela: 1,
   ukladSzeroki: `
     kora-czuciowa = kora czuciowa | jadro-brzuszne-tylne = brzuszne tylne | |

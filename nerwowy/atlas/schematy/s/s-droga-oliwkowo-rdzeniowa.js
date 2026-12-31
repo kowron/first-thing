@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-droga-oliwkowo-rdzeniowa', rodzina: 'droga', tytul: 'Droga oliwkowo-rdzeniowa', la: 'tractus olivospinalis', temat: ['droga-oliwkowo-rdzeniowa'],
+  plansza: 'pien', kadr: [-90, -36], klamra: ['sznur-boczny'], gdzie: { '~d': [4.6, -47, -86], '~g': [-4.6, -47, -86] }, tory: { 'droga-rdzeniowo-oliwkowa': [[-4.8, -47, -80], [-5.6, -44, -68], [-3, -41, -61], [2, -39.5, -56]] },
   uklad: `
     | jadro-oliwki |
     droga-oliwkowo-rdzeniowa | | droga-rdzeniowo-oliwkowa

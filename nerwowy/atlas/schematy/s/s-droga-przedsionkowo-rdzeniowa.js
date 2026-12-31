@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-droga-przedsionkowo-rdzeniowa', rodzina: 'droga', tytul: 'Droga przedsionkowo-rdzeniowa', la: 'tractus vestibulospinalis', temat: ['droga-przedsionkowo-rdzeniowa'],
+  plansza: 'pien', kadr: [-90, -30], klamra: ['sznur-przedni'], gdzie: { 'neurony-posredniczace': [3.4, -47, -83, [1.3, 1.3, 2.4]], 'neurony-posredniczace#2': [3.4, -47, -83, [1.3, 1.3, 2.4]], '~e': [16, -47, -84], '~h': [-16, -47, -84] },
   uklad: `
     jadro-przedsionkowe-boczne | jadro-przedsionkowe-dolne | jadro-przedsionkowe-przysrodkowe
     droga-przedsionkowo-rdzeniowa-boczna | | droga-przedsionkowo-rdzeniowa-przysrodkowa

@@ -1,0 +1,2 @@
+// Zrobione przez malarz/drogi.py – nie poprawiać ręcznie (Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany).
+export default { id: "limbiczny-z-boku", zdjecie: { g: [-321.0, -369.0, 405.0, 385.0] }, bezOdbicia: 1, mm: 6, sylw: [[[55,-61],[40,-61],[32,-45],[25,-42],[19,-37],[9,-45],[-2,-46],[-20,-39],[-23,-33],[-25,-25],[-32,-27],[-39,-32],[-43,-32],[-45,-30],[-39,-27],[-52,-24],[-52,50],[-46,58],[-41,60],[65,59],[65,-56],[62,-59]]], pole: [-321.0, -369.0, 405.0, 385.0], drogi: {}, pola: [] };

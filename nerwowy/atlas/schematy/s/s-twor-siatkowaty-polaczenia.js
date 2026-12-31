@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-twor-siatkowaty-polaczenia', tytul: 'Twór siatkowaty', la: 'formatio reticularis', temat: ['twor-siatkowaty'],
+  plansza: 'bok',
   uklad: `
     | kora-mozgu = kora mózgu |
     wzgorze = wzgórze i niskowzgórze | |

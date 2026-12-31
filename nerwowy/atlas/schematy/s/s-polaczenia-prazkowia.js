@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-polaczenia-prazkowia', tytul: 'Połączenia prążkowia', la: 'striatum', temat: ['prazkowie'],
+  plansza: 'polkula', kadr: [-24, 46, -56, 12], gdzie: { 'kora-ruchowa': [29, 0, 45, 0], 'jadro-brzuszne-przednie': [8.6, -11, 18, [3.2, 3, 3.2]] }, tory: { 'wlokna-korowo-prazkowiowe': [[29, 0, 36]] },
   uklad: `
     jadra-srodblaszkowe = jądra śródblaszkowe | kora-ruchowa = kora ruchowa |
     | |

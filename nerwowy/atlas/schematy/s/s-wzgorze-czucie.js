@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-wzgorze-czucie', rodzina: 'droga', tytul: 'Czucie we wzgórzu', la: null, temat: ['jadro-brzuszne-tylne'],
+  plansza: 'polkula-wzgorze', obrys: ['jadro-brzuszne-tylno-przysrodkowe'], gdzie: { 'odnoga-tylna-torebki-wewnetrznej': [24, -22, 20], '~p': [2, -22, 1.6], '~b': [31, -22, 3], 'wstega-trojdzielna': [7.4, -30, -17], 'wstega-przysrodkowa': [11, -30, -17], 'wstega-rdzeniowa': [14.6, -30, -16] },
   uklad: `
     | kora-czuciowa |
     | odnoga-tylna-torebki-wewnetrznej |

@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-mozdzek-trzy-czesci', tytul: 'Dawny, stary, nowy', la: null, temat: ['mozdzek'],
+  plansza: { na: 'mozdzek', margines: 215, dno: -68 }, kadr: [-76, 9], strona: { 'plat-srodkowy-mozdzku': 1, 'jadro-zebate': 1 }, klamra: ['mozdzek-dawny', 'mozdzek-stary', 'mozdzek-nowy'], gdzie: { 'jadra-mostu': [6.6, -27.5, -29, [4.4, 5, 5]] },
   tabela: 1,
   uklad: `
     jadra-przedsionkowe = jądra przedsionkowe | droga-przedsionkowo-mozdzkowa = przedsionkowo-móżdżkowa | plat-grudkowo-klaczkowy = płat grudkowo-kłaczkowy

@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-uklad-siatkowaty-pobudzajacy', rodzina: 'droga', tytul: 'Jak budzi się kora', la: null, temat: ['uklad-siatkowaty-pobudzajacy'],
+  plansza: 'bok', klamra: ['wzgorze'], gdzie: { 'uklad-siatkowaty-pobudzajacy': [4, -31, -12] },
   uklad: `
     | kora-mozgu |
     jadro-brzuszne-tylne | | jadra-srodblaszkowe

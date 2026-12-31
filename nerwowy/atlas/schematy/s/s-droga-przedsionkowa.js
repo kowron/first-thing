@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-droga-przedsionkowa', rodzina: 'droga', tytul: 'Droga przedsionkowa', la: null, temat: ['droga-przedsionkowa'],
+  plansza: 'pien', klamra: ['droga-przedsionkowa'], gdzie: { 'plamka-lagiewki': [47, -36, -36, 1.5], 'plamka-woreczka': [47, -36, -46, 1.5], 'grzebien-bankowy': [47, -36, -27, 1.5], 'zwoj-przedsionkowy': [31, -36, -39, [2.4, 2, 1.7]], 'korowe-zakonczenie-drogi-z-narzadu-rownowagi': [24, -20, 31, 0] },
   uklad: `
     plamka-lagiewki | plamka-woreczka | grzebien-bankowy
     | zwoj-przedsionkowy [zwoj] |

@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-pien-w-plasterkach', rodzina: 'droga', tytul: 'Pień w plasterkach', la: 'truncus encephalicus', temat: ['pien-mozgu'], bezKoncow: 1, umie: [],
+  plansza: 'pien', bezWsteg: 1, obrys: ['srodmozgowie', 'most', 'rdzen-przedluzony'],
   uklad: `
     wzgorki-gorne
     wzgorki-dolne

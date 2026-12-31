@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-promienistosci', rodzina: 'droga', tytul: 'Wzrokowa i słuchowa', la: null, temat: ['promienistosc-wzrokowa', 'promienistosc-sluchowa'],
+  plansza: 'gora', tory: { 'promienistosc-wzrokowa': [], 'promienistosc-sluchowa': [] }, gdzie: { 'rog-dolny-komory-bocznej': [33, -22, -8], 'rog-tylny-komory-bocznej': [26, -70, 8], 'zakrety-skroniowe-poprzeczne': [46, -21, 13, [6, 3.4, 3]] },
   uklad: `
     cialo-kolankowate-boczne | | cialo-kolankowate-przysrodkowe
     | trojkatne-pole-wernickego |

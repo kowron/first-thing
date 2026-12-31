@@ -1,8 +1,10 @@
 // Światło w jednym oku, a zwężają się obie źrenice (t. V, s. 405–408)
 import { polaczenia } from '../rdzen/klocki.js';
+import OKO from '../plytki/galka-oczna.js';
 
 export default polaczenia({
   id: 's-odruch-zrenicy', rodzina: 'droga', tytul: 'Odruch źrenicy na światło', la: null, temat: ['okolica-przedpokrywowa'],
+  plansza: { na: 'gora', wstawki: [{ p: OKO, u: -31, v: -45, sk: .12, obrot: 90, odbij: 1, dla: [] }, { p: OKO, u: 31, v: -45, sk: .12, obrot: 90, dla: [] }], margines: 200 }, kadr: [-44, 62], strona: { '~z2': 1 }, gdzie: { '~swiatlo': [31, 66, 0], 'zwoj-rzeskowy': [36, 26, 0, [1.8, 1.8, 1.8]], 'zwoj-rzeskowy#2': [36, 26, 0, [1.8, 1.8, 1.8]], '~z1': [38, 56, 0], '~z2': [38, 56, 0], 'nerw-wzrokowy': [17, 17, -14] }, tory: { 'nerwy-rzeskowe-krotkie': [[43, 34, 0], [43.4, 47, 0]] },
   uklad: `
     ~swiatlo = światło w jedno oko | |
     nerw-wzrokowy [czucie] | |

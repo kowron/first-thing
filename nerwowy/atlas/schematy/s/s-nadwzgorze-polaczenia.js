@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-nadwzgorze-polaczenia', tytul: 'Jądra uzdeczki', la: 'nuclei habenulae', temat: ['nadwzgorze'],
+  plansza: 'pien-bok', kadr: [-28, 28, -24, 50], obrys: ['jadra-uzdeczki'],
   uklad: `
     istota-dziurkowana-przednia = istota dziurkowana przednia | zakret-przykrancowy = zakręt przykrańcowy | cialo-migdalowate = ciało migdałowate
     podwzgorze = podwzgórze i pole przedwzrokowe | | galka-blada = gałka blada

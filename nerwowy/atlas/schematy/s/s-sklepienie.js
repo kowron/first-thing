@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-sklepienie', rodzina: 'droga', tytul: 'Sklepienie', la: 'fornix', temat: ['sklepienie'],
+  plansza: 'limbiczny', kadr: [-36, 44], obrys: [], klamra: ['slup-sklepienia', 'sklepienie'], gdzie: { 'otwor-miedzykomorowy': [2, -5, 9.6, 0], 'hipokamp#2': [25, -44, -14, [4, 6, 3], 0], 'strzepek-hipokampa#2': [26, -48, 3], 'odnoga-sklepienia#2': [15, -47, 14] },
   uklad: `
     hipokamp | | hipokamp#2 = hipokamp – druga strona
     strzepek-hipokampa | | strzepek-hipokampa#2

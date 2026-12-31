@@ -24,7 +24,7 @@ function czytaj(o) {
   return { W, uklad, L, ramki, idy: [...new Set([...[...W.values()].map(q => q.id).filter(id => id[0] !== '~'), ...L.map(q => q.droga).filter(Boolean)])] };
 }
 /** części ramki należą do niej także przy wybieraniu: wybrana całość świeci razem z częściami */
-const zrob = (o, dom) => { const w = { ...dom, ...o }, grupy = { ...o.grupy }; for (const [id, L] of Object.entries(o.ramki || {})) grupy[id] = [...new Set([...(grupy[id] || []), ...L])]; return schemat({ ...dom, temat: [], ...o, ...(o.plansza ? { podklady: podkladyPlanszy(o.plansza) } : {}), grupy, idy: czytaj(o).idy, rysuj(R) { rysuj(R, w); }, waski(R, pole) { rysuj(R, w, pole); } }); };
+const zrob = (o, dom) => { const w = { ...dom, ...o }, grupy = { ...o.grupy }; for (const [id, L] of Object.entries(o.ramki || {})) grupy[id] = [...new Set([...(grupy[id] || []), ...L])]; return schemat({ ...dom, temat: [], ...o, ...(o.plansza ? { podklady: podkladyPlanszy(o) } : {}), grupy, idy: czytaj(o).idy, rysuj(R) { rysuj(R, w); }, waski(R, pole) { rysuj(R, w, pole); } }); };
 export const polaczenia = o => zrob(o, { rodzina: 'polaczenia', umie: ['impuls'] });
 /** obieg: płyn, krew albo dźwięk przepływa przez zbiorniki. plynie: 'plyn' | 'tet' | 'zyl' */
 export const obieg = o => zrob(o, { rodzina: 'obieg', umie: ['impuls'], impuls: { napis: 'Puść płyn' }, naczynie: o.plynie || 'plyn' });
@@ -64,7 +64,7 @@ function rysuj(R, o, pole = null) {
   // dokąd i skąd biegną kreski – dla karty (czytane z zapisu połączeń, nie z nici: cel nici to jej początek albo droga)
   R.kierunki = new Map(); const K = id => R.kierunki.get(id) || R.kierunki.set(id, { z: new Set(), do: new Set(), r: new Set() }).get(id);
   for (const q of L) { if (o.rodzina === 'obieg' && [...q.fl].some(f => /^(ruch|czucie|przyw|wspol)/.test(f))) continue; const a = W.get(q.a).id, b = W.get(q.b).id, dw = q.jak === '-' || q.jak === '<->'; if (a === b || a[0] === '~' || b[0] === '~') continue; K(a)[dw ? 'r' : 'do'].add(b); K(b)[dw ? 'r' : 'z'].add(a); if (q.droga) { K(q.droga)[dw ? 'r' : 'z'].add(a); K(q.droga)[dw ? 'r' : 'do'].add(b); } }
-  if (o.plansza) return rysujPlansze(R, o, pole, { W, uklad, L }, I);
+  if (o.plansza) return rysujPlansze(R, o, pole, { W, uklad, L, ramki }, I);
   let pw = 1280, ph = 800, gora = 112, k = 1; if (waski) { k = og(pole.w / (kolumn * 118), .78, pole.tel ? .96 : 1.15); pw = pole.w / k; ph = pole.h / k; gora = 10; } const kr = plyn ? 0 : waski ? 6 : 9, tab = !!o.tabela && waski, zn = Math.max(9, Math.floor((pw / kolumn - (tab ? 46 : 40)) / (waski ? 6.6 : 7.6)));
   uklad.forEach(w => w.forEach(q => { if (!q) return; q.t = String(q.n || (I[q.id] || [q.id])[0]).split(' / ').flatMap(s => (tab ? lam : naWiersze)(s, tab ? 14 : Math.min(zn, 20))); q.sz = Math.max(...q.t.map(t => mi.m(t, nap))); q.ukryte = 0; q.w2 = q.sz / 2 + (plyn ? 14 : 12 + kr); q.h2 = Math.max(q.t.length * 8 + 9, plyn ? 0 : kr + 6); q.ik = [...q.fl].find(x => KOMORKI[x]); if (q.ik) { q.h2 += 28; q.w2 = Math.max(q.w2 - kr, 68); } }));
   const wys = (ph - gora - (waski ? 12 : 40)) / rz; R.skalaMin = 0;

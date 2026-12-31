@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-podwzgorze-dochodzace', tytul: 'Co dochodzi do podwzgórza', la: 'hypothalamus', temat: ['podwzgorze'],
+  plansza: 'pien-bok', klamra: ['podwzgorze'], przez: { 'jadro-pasma-samotnego>peczek-podluzny-grzbietowy': [[3, -44, -40], [2.6, -41, -22], [1.8, -36, -7], [1.6, -30, .6]] }, gdzie: { siatkowka: [2, 33, -26, 0], 'droga-siatkowkowo-podwzgorzowa': [3, 14, -18], 'twor-siatkowaty': [5, -33, -12, [2, 2.2, 5], -20], 'nakrywka-srodmozgowia': [5, -27, -9, [2.2, 2.2, 2.6]] },
   tabela: 1,
   uklad: `
     hipokamp = hipokamp | sklepienie = sklepienie | ciala-suteczkowate = ciała suteczkowate

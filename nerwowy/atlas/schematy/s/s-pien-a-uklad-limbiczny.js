@@ -3,10 +3,10 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-pien-a-uklad-limbiczny', tytul: 'Pień a układ limbiczny', la: null, temat: ['srodmozgowie'],
-  plansza: 'pien-bok',
+  plansza: 'limbiczny', kadr: [-60, 57], klamry: { 'uklad-limbiczny': ['przegroda-kresomozgowia', 'zakret-obreczy', 'hipokamp'] },
   uklad: `
     uklad-limbiczny = układ limbiczny | | jadro-grzbietowe-szwu
-    | | jadro-grzbietowe-nakrywki
+    cialo-migdalowate = ciało migdałowate | | jadro-grzbietowe-nakrywki
     podwzgorze = podwzgórze | | pole-nakrywkowe-brzuszne
     | | jadro-pasma-samotnego
     jadra-uzdeczki = jądra uzdeczki | | istota-szara-srodkowa-srodmozgowia = istota szara środkowa
@@ -16,14 +16,14 @@ export default polaczenia({
     pole-nakrywkowe-brzuszne -> uklad-limbiczny [x3]
     jadro-grzbietowe-szwu -> uklad-limbiczny [x2]
     jadro-grzbietowe-nakrywki <-> uklad-limbiczny
-    jadro-pasma-samotnego -> uklad-limbiczny
+    jadro-pasma-samotnego -> cialo-migdalowate
     jadro-pasma-samotnego -> podwzgorze
     podwzgorze - pole-nakrywkowe-brzuszne : peczek-przysrodkowy-przodomozgowia [1]
     podwzgorze -> istota-szara-srodkowa-srodmozgowia : peczek-podluzny-grzbietowy [1]
     jadra-uzdeczki -> jadro-miedzykonarowe : peczek-tylozgiety [x3 1]
     jadra-ciala-suteczkowatego -> jadro-miedzykonarowe : droga-suteczkowo-miedzykonarowa [x3 1]
   `,
-  grupy: { 'cialo-migdalowate': ['uklad-limbiczny'], 'jadro-posrodkowe-szwu': ['jadro-grzbietowe-szwu'], 'peczek-suteczkowo-nakrywkowy': ['jadra-ciala-suteczkowatego'], 'twor-siatkowaty': ['jadro-miedzykonarowe'] },
+  grupy: { 'jadro-posrodkowe-szwu': ['jadro-grzbietowe-szwu'], 'peczek-suteczkowo-nakrywkowy': ['jadra-ciala-suteczkowatego'], 'twor-siatkowaty': ['jadro-miedzykonarowe'] },
   karty: {
     'jadro-miedzykonarowe': { opis: 'Włókna dostaje głównie z międzymózgowia (jądra uzdeczki i ciała suteczkowatego), wysyła je ku tyłowi – do tworu siatkowatego i istoty szarej środkowej.', zrodlo: 't. IV, s. 247' },
     'pole-nakrywkowe-brzuszne': { opis: 'Neurony z dopaminą; aksony do międzymózgowia i półkul, przede wszystkim do układu limbicznego.', zrodlo: 't. IV, s. 244' },

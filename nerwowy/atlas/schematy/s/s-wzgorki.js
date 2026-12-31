@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-wzgorki', tytul: 'Wzgórki górne i dolne', la: 'colliculi superiores et inferiores', temat: ['blaszka-pokrywy'],
+  plansza: { na: 'pien', dno: -60 }, kadr: [-70, 16], obrys: ['wzgorki-gorne', 'wzgorki-dolne'], tory: { 'pasmo-wzrokowe': [[17, -10, -9], [24, -20, -6]], 'ramie-wzgorka-gornego': [[15, -30, 1.6]], 'ramie-wzgorka-dolnego': [[11.6, -34, -3.4]] },
   uklad: `
     cialo-kolankowate-boczne = ciało kolankowate boczne | | cialo-kolankowate-przysrodkowe = ciało kolankowate przyśrodkowe
     | |

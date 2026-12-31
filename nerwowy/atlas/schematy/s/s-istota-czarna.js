@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-istota-czarna', tytul: 'Istota czarna', la: 'substantia nigra', temat: ['istota-czarna'],
+  plansza: 'polkula', kadr: [-28, 44, -56, 10], obrys: ['istota-czarna'], gdzie: { 'kora-mozgu': [23, 0, 43, 0] }, tory: { 'polaczenia-kory-z-istota-czarna': [[22.4, -8, 32], [18, -14, 12], [14, -17, 0]] },
   uklad: `
     | prazkowie = prążkowie |
     | |

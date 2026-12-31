@@ -1,8 +1,10 @@
 // Gdzie na kolejnych stacjach leżą ćwiartki i plamka (t. IV, s. 399–408)
 import { polaczenia } from '../rdzen/klocki.js';
+import OKO from '../plytki/galka-oczna.js';
 
 export default polaczenia({
   id: 's-droga-wzrokowa-odwzorowanie', rodzina: 'droga', tytul: 'Ćwiartki siatkówki w drodze', la: null, temat: ['droga-wzrokowa'],
+  plansza: { na: 'gora', wstawki: [{ p: OKO, u: -31, v: -45, sk: .12, obrot: 90, odbij: 1, dla: [] }] }, gdzie: { 'plamka-zolta': [32, 34.4, 0, [1.4, 1, 1]], 'cwiartki-siatkowki': [39.4, 38, 0, [1.6, 2.4, 1], 0], '~a': [2, 26, 0], '~b': [2, -20, 0], '~c': [34, -98, 0], 'bruzda-ostrogowa': [3, -97, 0, 0] },
   uklad: `
     plamka-zolta | cwiartki-siatkowki |
     | nerw-wzrokowy | ~a = plamka z boku, / dalej w środku

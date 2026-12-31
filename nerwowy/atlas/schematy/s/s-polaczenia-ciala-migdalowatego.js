@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-polaczenia-ciala-migdalowatego', tytul: 'Ciało migdałowate', la: 'corpus amygdaloideum', temat: ['cialo-migdalowate'],
+  plansza: 'limbiczny', gdzie: { 'plat-czolowy': [5, 44, 34, [3, 5, 5]], 'plat-skroniowy': [30, 6, -36, [5, 6, 3.4]], podwzgorze: [3, -7, -4.4, [2, 3.4, 3.4]] },
   uklad: `
     opuszka-wechowa = opuszka węchowa | | plat-czolowy = płat czołowy
     | |

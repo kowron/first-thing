@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-drogi-odmozdzkowe', tytul: 'Co wychodzi z móżdżku', la: null, temat: ['drogi-odprowadzajace-mozdzku'],
+  plansza: { na: 'mozdzek', margines: 215 }, kadr: [-66, 24], strona: { wzgorze: 1, 'jadro-czerwienne': 1 }, gdzie: { 'twor-siatkowaty#gora': [6, -32, -7, [1.8, 2, 3]], 'twor-siatkowaty': [4.6, -42, -43, [1.8, 2, 7], -10] },
   tabela: 1,
   uklad: `
     wzgorze = wzgórze | jadro-czerwienne = jądro czerwienne |
@@ -40,8 +41,8 @@ export default polaczenia({
     droga-mozdzkowo-siatkowa-gorna -> twor-siatkowaty [z4]
     jadro-wierzchu -> cialo-przypowrozkowe [z2]
     jadro-wierzchu#2 -> peczek-haczykowaty-mozdzku [z2 x3]
-    peczki-mozdzkowo-opuszkowe -> droga-mozdzkowo-przedsionkowa [z2 x3]
-    peczki-mozdzkowo-opuszkowe -> droga-mozdzkowo-siatkowa-dolna [z2 x3]
+    cialo-przypowrozkowe -> droga-mozdzkowo-przedsionkowa [z2 x3]
+    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-siatkowa-dolna [z2 x3]
     droga-mozdzkowo-przedsionkowa -> jadra-przedsionkowe [z2 x3]
     droga-mozdzkowo-siatkowa-dolna -> twor-siatkowaty [z2 x3]
   `,

@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-dwa-skrzyzowania', tytul: 'Dwa skrzyżowania rdzenia', la: 'medulla oblongata', temat: ['rdzen-przedluzony'],
+  plansza: 'pien', kadr: [-90, 18], strona: { 'jadro-brzuszne-tylno-boczne': 1 },
   uklad: `
     | | | jadro-brzuszne-tylno-boczne = wzgórze: jądro brzuszne tylno-boczne
     | | skrzyzowanie-wsteg [czucie] |

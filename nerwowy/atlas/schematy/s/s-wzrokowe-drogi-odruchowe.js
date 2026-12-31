@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-wzrokowe-drogi-odruchowe', rodzina: 'droga', tytul: 'Poza korę', la: null, temat: ['wzrokowe-drogi-odruchowe'],
+  plansza: 'gora', gdzie: { 'spoidlo-nadwzrokowe-grzbietowe': [-3, -5, -10], 'spoidlo-nadwzrokowe-brzuszne': [-3, -8, -11], 'nakrywka-srodmozgowia': [5, -27, -8, [2.6, 2.6, 2]] },
   uklad: `
     droga-siatkowkowo-podwzgorzowa = droga siatkówkowo- / podwzgórzowa | skrzyzowanie-wzrokowe | spoidlo-nadwzrokowe-grzbietowe = spoidło nadwzrok. / grzbietowe
     jadro-skrzyzowania | pasmo-wzrokowe | spoidlo-nadwzrokowe-brzuszne = spoidło nadwzrok. / brzuszne

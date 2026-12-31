@@ -1,8 +1,11 @@
 // Od siatkówki do kory – połowa włókien przechodzi na drugą stronę (t. IV, s. 394, 399–408)
 import { polaczenia } from '../rdzen/klocki.js';
+import SIATKOWKA from '../plytki/siatkowka.js';
+import OKO from '../plytki/galka-oczna.js';
 
 export default polaczenia({
   id: 's-droga-wzrokowa', rodzina: 'droga', tytul: 'Droga wzrokowa', la: null, temat: ['droga-wzrokowa'],
+  plansza: { na: 'gora', wstawki: [{ p: OKO, u: -31, v: -45, sk: .12, obrot: 90, odbij: 1, dla: [] }, { p: OKO, u: 31, v: -45, sk: .12, obrot: 90, dla: [] }, { p: SIATKOWKA, u: -92, v: -22, sk: .17, lupa: [-33, -34.6, 2.6] }] }, strona: {}, gdzie: { '~lo': [47, 58, 0], '~po': [-47, 58, 0], 'polowa-boczna-siatkowki': [38, 36.6, 0, [2.4, 1.1, 1], 0], 'polowa-przysrodkowa-siatkowki': [26, 35, 0, [2, 1.1, 1], 0], 'polowa-przysrodkowa-siatkowki#2': [26, 35, 0, [2, 1.1, 1], 0], 'polowa-boczna-siatkowki#2': [38, 36.6, 0, [2.4, 1.1, 1], 0], 'nerw-wzrokowy': [17, 17, -14], 'nerw-wzrokowy#2': [17, 17, -14], 'pasmo-wzrokowe': [14, -9, -9], 'pasmo-wzrokowe#2': [14, -9, -9] },
   uklad: `
     fotoreceptory | komorki-dwubiegunowe-siatkowki | komorki-wzrokowo-zwojowe
     ~lo = lewe oko | | ~po = prawe oko

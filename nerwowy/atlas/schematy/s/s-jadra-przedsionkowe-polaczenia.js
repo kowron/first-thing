@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-jadra-przedsionkowe-polaczenia', tytul: 'Jądra przedsionkowe', la: 'nuclei vestibulares', temat: ['jadra-przedsionkowe'],
+  plansza: { na: 'mozdzek', margines: 215, dno: -72 }, kadr: [-80, 24], obrys: ['jadra-przedsionkowe'], gdzie: { mozdzek: [18, -44, -46, [3.4, 3, 2.4]], 'twor-siatkowaty': [3.4, -43, -57, [1.5, 2, 4]] },
   uklad: `
     | | jadra-nerwu-okoruchowego = jądra III, IV i VI
     mozdzek = móżdżek (najstarsza część) | jadro-brzuszne-posrednie = wzgórze: jądro brzuszne pośrednie |

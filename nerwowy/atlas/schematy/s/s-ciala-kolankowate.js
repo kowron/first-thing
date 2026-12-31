@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-ciala-kolankowate', tytul: 'Ciała kolankowate', la: 'corpora geniculata', temat: ['zawzgorze'],
+  plansza: 'gora', obrys: ['cialo-kolankowate-przysrodkowe'], tory: { 'korzen-boczny-pasma-wzrokowego': [[23.4, -20, -4]], 'korzen-przysrodkowy-pasma-wzrokowego': [[16, -18, -5]] }, gdzie: { 'pasmo-wzrokowe': [15, -9, -9], 'wzgorki-dolne': [5.4, -41, -5.4, [3.6, 2.6, 3]] },
   uklad: `
     kora-wzrokowa = kora wzrokowa | | kora-sluchowa = kora słuchowa
     | |

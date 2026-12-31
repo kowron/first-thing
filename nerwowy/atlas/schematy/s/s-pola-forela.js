@@ -1,8 +1,10 @@
 // Dwie drogi z gałki bladej schodzą się w polu H (t. IV, s. 342–344, 379–381)
 import { polaczenia } from '../rdzen/klocki.js';
+import NISKOWZGORZE from '../plytki/niskowzgorze-warstwy.js';
 
 export default polaczenia({
   id: 's-pola-forela', rodzina: 'droga', tytul: 'Pola Forela', la: null, temat: ['pole-h-forela'],
+  plansza: { plytka: NISKOWZGORZE() }, gdzie: { 'jadro-brzuszne-przednie': [22, -62, [26, 14], 4] }, tory: { 'petla-soczewkowa': [[120, 38], [92, 68], [40, 88], [-20, 78], [-48, 44]], 'torebka-wewnetrzna': [[88, 14]], 'peczek-soczewkowy': [[44, 9], [0, 10]], 'peczek-wzgorzowy': [[-28, -13], [10, -15], [36, -20]] },
   uklad: `
     jadro-brzuszne-przednie | |
     peczek-wzgorzowy | | warstwa-niepewna

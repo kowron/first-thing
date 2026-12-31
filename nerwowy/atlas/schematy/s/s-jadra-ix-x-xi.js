@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-jadra-ix-x-xi', rodzina: 'droga', tytul: 'Jądra nerwów IX, X i XI', la: null, temat: ['jadro-dwuznaczne'],
+  plansza: 'pien', kadr: [-86, -34], klamra: ['bruzda-boczna-tylna'], gdzie: { 'nerw-jezykowo-gardlowy': [17, -41, -44.5], 'nerw-bledny': [18, -41, -52], 'nerw-dodatkowy': [16, -44, -63] },
   uklad: `
     jadro-slinowe-dolne [pw] | | nerw-jezykowo-gardlowy
     jadro-pasma-samotnego [czucie] | |

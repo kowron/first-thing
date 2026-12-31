@@ -3,7 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-uklad-pozapiramidowy', tytul: 'Układ pozapiramidowy', la: null, temat: ['uklad-pozapiramidowy'],
-  plansza: 'tyl',
+  plansza: 'tyl', naWaskim: { 'droga-przedsionkowo-rdzeniowa-przysrodkowa': 'droga-przedsionkowo-rdzeniowa-boczna', 'wlokna-korowo-prazkowiowe': 'prazkowie' },
   uklad: `
     pierwotna-kora-ruchowa = pierwotna kora ruchowa | kora-mozgu = kora mózgu |
     | |
@@ -23,7 +23,7 @@ export default polaczenia({
     rdzen-kregowy = rdzeń kręgowy | |
   `,
   polaczenia: `
-    kora-mozgu -> prazkowie : wlokna-korowo-prazkowiowe
+    kora-mozgu -> prazkowie : wlokna-korowo-prazkowiowe [szer]
     kora-mozgu -> galka-blada : polaczenia-kory-z-galka-blada [1]
     kora-mozgu -> istota-czarna : polaczenia-kory-z-istota-czarna [1]
     kora-mozgu -> jadro-czerwienne : polaczenia-kory-z-jadrem-czerwiennym [1]
@@ -31,8 +31,10 @@ export default polaczenia({
     prazkowie -> galka-blada
     galka-blada <-> jadro-niskowzgorzowe
     jadro-czerwienne -> rdzen-kregowy : droga-czerwienno-rdzeniowa [ruch]
-    twor-siatkowaty -> rdzen-kregowy : drogi-siatkowo-rdzeniowe [ruch 1]
-    jadra-przedsionkowe -> rdzen-kregowy : droga-przedsionkowo-rdzeniowa [ruch]
+    twor-siatkowaty -> rdzen-kregowy : droga-siatkowo-rdzeniowa-przysrodkowa [ruch x1 1]
+    twor-siatkowaty -> rdzen-kregowy : droga-siatkowo-rdzeniowa-boczna [ruch x1 1]
+    jadra-przedsionkowe -> rdzen-kregowy : droga-przedsionkowo-rdzeniowa-boczna [ruch x1]
+    jadra-przedsionkowe -> rdzen-kregowy : droga-przedsionkowo-rdzeniowa-przysrodkowa [ruch x1 szer]
     pierwotna-kora-ruchowa -> rdzen-kregowy : drogi-korowo-rdzeniowe [porc x1]
   `,
   grupy: {
@@ -40,8 +42,8 @@ export default polaczenia({
     'peczek-niskowzgorzowy': ['jadro-niskowzgorzowe'], 'droga-korowo-niskowzgorzowa': ['jadro-niskowzgorzowe'], 'droga-korowo-jadrowa': ['pierwotna-kora-ruchowa'], 'mozdzek': ['jadro-czerwienne'],
     'jadro-oliwki': ['jadro-czerwienne'], 'droga-oliwkowo-rdzeniowa': ['twor-siatkowaty'], 'droga-pokrywowo-rdzeniowa': ['rdzen-kregowy'], 'wspolna-droga-koncowa': ['rdzen-kregowy'],
     'neurony-posredniczace': ['rdzen-kregowy'], 'drogi-pozapiramidowe': ['rdzen-kregowy'], 'jadra-ruchowe': ['rdzen-kregowy'],
-    'droga-siatkowo-rdzeniowa-przysrodkowa': ['drogi-siatkowo-rdzeniowe'], 'droga-siatkowo-rdzeniowa-boczna': ['drogi-siatkowo-rdzeniowe'],
-    'droga-przedsionkowo-rdzeniowa-boczna': ['droga-przedsionkowo-rdzeniowa'], 'droga-przedsionkowo-rdzeniowa-przysrodkowa': ['droga-przedsionkowo-rdzeniowa'],
+    'drogi-siatkowo-rdzeniowe': ['droga-siatkowo-rdzeniowa-przysrodkowa', 'droga-siatkowo-rdzeniowa-boczna'],
+    'droga-przedsionkowo-rdzeniowa': ['droga-przedsionkowo-rdzeniowa-boczna', 'droga-przedsionkowo-rdzeniowa-przysrodkowa'],
   },
   karty: {
     'kora-mozgu': { opis: 'Włókna do prążkowia zaczynają się na znacznych obszarach kory, najwięcej w korze ruchowej; droga korowo-siatkowa wychodzi z płata czołowego. Dla gałki bladej, istoty czarnej i jądra czerwiennego książka podaje tylko korę mózgu (do jądra czerwiennego – przypuszczalnie). Z kory przedruchowej impulsy szerzą się także przez ośrodki układu pozapiramidowego.', zrodlo: 't. IV, s. 242, 247, 356, 382–383, 392' },

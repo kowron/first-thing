@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-polaczenia-hipokampa', tytul: 'Połączenia hipokampa', la: 'hippocampus', temat: ['hipokamp'],
+  plansza: 'limbiczny', kadr: [-46, 58], przez: { 'hipokamp>jadra-przednie-wzgorza': [[26, -34, -6], [19, -42, 6], [9, -42, 17], [3, -30, 22], [2, -14, 23], [2, -5, 18.5]], 'hipokamp>przegroda-kresomozgowia': [[26, -34, -6], [19, -42, 6], [9, -42, 17], [3, -30, 22], [2, -14, 23], [2, -5, 18.5], [2, 0, 15.6], [2.2, 4, 8]] },
   uklad: `
     | zakret-obreczy = zakręt obręczy |
     | |

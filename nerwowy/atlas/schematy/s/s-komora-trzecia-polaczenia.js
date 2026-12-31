@@ -3,6 +3,7 @@ import { obieg } from '../rdzen/klocki.js';
 
 export default obieg({
   id: 's-komora-trzecia-polaczenia', tytul: 'Komora trzecia: skąd i dokąd', la: 'ventriculus tertius', temat: ['komora-trzecia'],
+  plansza: 'tyl', kadr: [-62, 50], gdzie: { 'splot-naczyniowkowy-komory-bocznej': [15.6, -12, 21.4, 0], 'splot-naczyniowkowy-komory-bocznej#2': [15.6, -12, 21.4, 0], 'komora-boczna': [9, -12, 25.4, 0], 'komora-boczna#2': [9, -12, 25.4, 0], 'komora-trzecia': [0, -12, 2, 0], 'splot-naczyniowkowy-komory-trzeciej': [0, -12, 10.4, 0], 'wejscie-do-wodociagu-mozgu': [0, -28, -4.6, 0], 'komora-czwarta': [0, -46, -32, 0] }, tory: { 'otwor-miedzykomorowy': [[4.6, -2, 13]], 'wodociag-mozgu': [[0, -36, -12]] },
   uklad: `
     splot-naczyniowkowy-komory-bocznej = splot naczyniówkowy komory bocznej | | splot-naczyniowkowy-komory-bocznej#2 = splot naczyniówkowy komory bocznej
     |

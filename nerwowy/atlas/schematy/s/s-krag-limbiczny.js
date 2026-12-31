@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-krag-limbiczny', rodzina: 'droga', tytul: 'Krąg limbiczny', la: null, temat: ['krag-limbiczny'],
+  plansza: 'limbiczny', kadr: [-46, 60],
   uklad: `
     | zakret-obreczy |
     jadra-przednie-wzgorza | | zakret-hipokampa

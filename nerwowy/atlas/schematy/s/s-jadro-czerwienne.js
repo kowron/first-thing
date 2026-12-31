@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-jadro-czerwienne', tytul: 'Jądro czerwienne', la: 'nucleus ruber', temat: ['jadro-czerwienne'],
+  plansza: { na: 'mozdzek', dno: -70, margines: 215 }, kadr: [-78, 24], obrys: ['jadro-czerwienne'], strona: { 'jadra-mozdzku': 1 }, gdzie: { 'twor-siatkowaty': [5, -40, -40, [1.8, 2, 8], -12] },
   uklad: `
     jadro-brzuszne-posrednie = wzgórze: jądro brzuszne pośrednie | |
     | czesc-drobnokomorkowa-jadra-czerwiennego = część drobnokomórkowa | twor-siatkowaty

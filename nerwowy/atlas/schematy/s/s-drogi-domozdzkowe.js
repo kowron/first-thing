@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-drogi-domozdzkowe', tytul: 'Co wchodzi do móżdżku', la: null, temat: ['drogi-doprowadzajace-mozdzku'],
+  plansza: { na: 'mozdzek', margines: 215, dno: -68 }, kadr: [-76, 9], strona: { mozdzek: 1, 'polkule-mozdzku': 1 }, legenda: ['drogi-doprowadzajace-mozdzku-filogenetycznie-stare', 'drogi-doprowadzajace-mozdzku-filogenetycznie-nowe'], gdzie: { 'twor-siatkowaty': [5, -42, -44, [1.7, 2, 6], -10], 'jadra-mostu': [6.6, -27.5, -29, [4.4, 5, 5]] },
   tabela: 1,
   uklad: `
     jadra-przedsionkowe = jądra przedsionkowe | droga-przedsionkowo-mozdzkowa = przedsionkowo-móżdżkowa | plat-grudkowo-klaczkowy = płat grudkowo-kłaczkowy

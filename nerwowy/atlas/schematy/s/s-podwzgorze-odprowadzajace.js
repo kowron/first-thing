@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-podwzgorze-odprowadzajace', tytul: 'Dokąd wysyła podwzgórze', la: 'hypothalamus', temat: ['podwzgorze'],
+  plansza: 'pien-bok', klamra: ['podwzgorze'],
   tabela: 1,
   uklad: `
     ciala-suteczkowate = ciała suteczkowate | peczek-suteczkowo-wzgorzowy = pęczek suteczkowo-wzgórzowy | jadra-przednie-wzgorza = jądra przednie wzgórza
@@ -13,9 +14,9 @@ export default polaczenia({
     | polaczenia-podwzgorzowo-rdzeniowe = połączenia podwzgórzowo-rdzeniowe | rdzen-kregowy = rdzeń kręgowy
     | drogi-podwzgorzowo-wzgorzowe = drogi podwzgórzowo-wzgórzowe | wzgorze = wzgórze
     | | cialo-migdalowate = ciało migdałowate
-    jadro-nadwzrokowe = jądro nadwzrokowe | droga-nadwzrokowo-przysadkowa = droga nadwzrokowo-przysadkowa | przysadka = płat tylny przysadki
-    jadro-przykomorowe = jądro przykomorowe | droga-przykomorowo-przysadkowa = droga przykomorowo-przysadkowa |
-    jadro-lejka = jądro lejka | droga-guzowo-przysadkowa = droga guzowo-przysadkowa | lejek = lejek (układ wrotny)
+    jadro-nadwzrokowe = jądro nadwzrokowe | droga-nadwzrokowo-przysadkowa = nadwzrokowo-przysadkowa | przysadka = płat tylny przysadki
+    jadro-przykomorowe = jądro przykomorowe | droga-przykomorowo-przysadkowa = przykomorowo-przysadkowa |
+    jadro-lejka = jądro lejka | droga-guzowo-przysadkowa = guzowo-przysadkowa | lejek = lejek (układ wrotny)
   `,
   ramki: { 'podwzgorze': ['ciala-suteczkowate', 'jadro-nadwzrokowe', 'jadro-przykomorowe', 'jadro-lejka'] },
   polaczenia: `

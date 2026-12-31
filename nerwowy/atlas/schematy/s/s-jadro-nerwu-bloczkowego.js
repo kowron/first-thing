@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-jadro-nerwu-bloczkowego', rodzina: 'droga', tytul: 'Nerw bloczkowy w pniu', la: null, temat: ['nerw-bloczkowy'],
+  plansza: 'pien', kadr: [-34, 12], klamra: ['wedzidelko-zaslony-rdzeniowej-gornej'],
   uklad: `
     | wzgorki-dolne |
     | skrzyzowanie-nerwow-bloczkowych |

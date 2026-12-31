@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-wzgorze-ruch', rodzina: 'droga', tytul: 'Ruch przez wzgórze', la: null, temat: ['jadro-brzuszne-przednie', 'jadro-brzuszne-posrednie'],
+  plansza: 'polkula', strona: { 'jadro-zebate': 1 }, gdzie: { 'jadro-brzuszne-przednie': [8.6, -11, 18, [3.2, 3, 3.2]], 'jadro-brzuszne-posrednie': [14.4, -18, 10.6, [3.4, 3, 3.4]] }, tory: { 'droga-mozdzkowo-wzgorzowa': [[9.4, -50, -23], [6.4, -42, -16], [0, -31, -10.5], [-5, -26, -3]] },
   uklad: `
     kora-przedruchowa | | kora-ruchowa
     jadro-brzuszne-przednie | | jadro-brzuszne-posrednie

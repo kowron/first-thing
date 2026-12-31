@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-konary-mozdzku', tytul: 'Trzy konary móżdżku', la: 'pedunculi cerebellares', temat: ['konary-mozdzku'],
+  plansza: { na: 'mozdzek', margines: 215 }, kadr: [-82, 14], strona: { 'droga-mostowo-mozdzkowa': 1, 'droga-oliwkowo-mozdzkowa': 1, 'droga-rdzeniowo-mozdzkowa-przednia': 1 }, gdzie: { 'droga-siatkowo-mozdzkowa': [4.4, -42, -52], 'droga-przedsionkowo-mozdzkowa': [5, -46, -39.6], 'droga-klinowo-mozdzkowa': [6.6, -49, -55] },
   tabela: 1,
   uklad: `
     droga-rdzeniowo-mozdzkowa-przednia = rdzeniowo-móżdżkowa przednia | konar-gorny-mozdzku = konar górny | droga-mozdzkowo-siatkowa-gorna = móżdżkowo-siatkowa górna

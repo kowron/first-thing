@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-drogi-siatkowo-rdzeniowe', rodzina: 'droga', tytul: 'Drogi siatkowo-rdzeniowe', la: 'tractus reticulospinales', temat: ['drogi-siatkowo-rdzeniowe'],
+  plansza: 'pien', kadr: [-94, -14], obrys: ['twor-siatkowaty'],
   uklad: `
     czesc-torujaca-tworu-siatkowatego = część torująca / (most) | | czesc-hamujaca-tworu-siatkowatego = część hamująca / (rdzeń przedłużony)
     | |
@@ -11,8 +12,8 @@ export default polaczenia({
     | jadra-ruchowe |
   `,
   polaczenia: `
-    czesc-torujaca-tworu-siatkowatego -> sznur-przedni [ruch x3]
-    czesc-hamujaca-tworu-siatkowatego -> sznur-boczny [z4 x3]
+    czesc-torujaca-tworu-siatkowatego -> droga-siatkowo-rdzeniowa-przysrodkowa [ruch x3]
+    czesc-hamujaca-tworu-siatkowatego -> droga-siatkowo-rdzeniowa-boczna [z4 x3]
     droga-siatkowo-rdzeniowa-przysrodkowa -> neurony-posredniczace [ruch x3]
     droga-siatkowo-rdzeniowa-boczna -| neurony-posredniczace [z4 x3]
     neurony-posredniczace -> jadra-ruchowe [ruch x3]

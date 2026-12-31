@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-niskowzgorzowe-polaczenia', tytul: 'Jądro niskowzgórzowe', la: 'subthalamus', temat: ['niskowzgorze'],
+  plansza: { na: 'polkula', bezOsi: 1 }, kadr: [-32, 46, -56, 16], gdzie: { 'plat-czolowy': [20, 0, 45, 0], podwzgorze: [2, -6, -5, [1.6, 3, 4]], 'twor-siatkowaty': [5, -34, -23, [2, 2.4, 5], -10] },
   ukladSzeroki: `
     prazkowie = prążkowie | plat-czolowy = płat czołowy | wzgorze = wzgórze
     | |

@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-cialo-suteczkowate', tytul: 'Ciało suteczkowate', la: 'corpus mamillare', temat: ['ciala-suteczkowate'],
+  plansza: 'limbiczny', kadr: [-46, 40], przez: { 'hipokamp>ciala-suteczkowate': [[26, -34, -6], [19, -42, 6], [9, -42, 17], [3, -30, 22], [2, -14, 23], [2, -5, 18.5], [2, -1, 14], [2.4, -.5, 5], [2.6, -4.6, -4]] }, gdzie: { 'twor-siatkowaty': [5, -31, -9, [2, 2.6, 4], -20], 'nakrywka-srodmozgowia': [5, -27, -14.5, [2, 2, 1.8]] },
   uklad: `
     jadra-przednie-wzgorza | | twor-siatkowaty = twór siatkowaty nakrywki
     | peczek-suteczkowy-glowny |

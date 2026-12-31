@@ -3,6 +3,7 @@ import { polaczenia } from '../rdzen/klocki.js';
 
 export default polaczenia({
   id: 's-droga-smakowa', rodzina: 'droga', tytul: 'Droga smakowa', la: null, temat: ['droga-smakowa'],
+  plansza: 'tyl', kadr: [-96, 62], obrys: ['jadro-brzuszne-tylno-przysrodkowe'], strona: { 'jadro-lukowate-dodatkowe': 1, 'kora-smakowa': 1 }, gdzie: { 'kubki-smakowe': [56, -10, -88, [3, 3, 1.6]], 'struna-bebenkowa': [50, -20, -66], 'nerw-jezykowo-gardlowy': [42, -20, -76], 'nerw-bledny': [34, -20, -86], 'zwoj-kolanka': [31, -30, -44, [2.4, 2, 1.8]], 'zwoj-dolny-nerwu-jezykowo-gardlowego': [28, -30, -57, [2.2, 2, 1.8]], 'zwoj-dolny-nerwu-blednego': [24, -30, -69, [2, 2, 2.6]], 'kora-smakowa': [56, -12, 20, [4, 3, 5]], '~kora': [-84, 0, 26], '~wzg': [-84, 0, 6] },
   uklad: `
     ~kora = zakręt / zaśrodkowy | kora-smakowa |
     | |
