@@ -1,14 +1,16 @@
 // Dwie części (ośrodkowa i obwodowa), a pod nimi autonomiczna, z podpisem, że należy do obu (t. IV, s. 3–4; t. V, s. 248–250)
 import { polaczenia } from '../rdzen/klocki.js';
+import CIALO from '../plytki/cialo-nerwy.js';
 
 export default polaczenia({
   id: 's-podzial-ukladu-nerwowego', tytul: 'Podział układu nerwowego', la: 'systema nervosum', temat: ['uklad-nerwowy-osrodkowy'],
+  plansza: { plytka: CIALO, margines: 250 }, klamra: ['nerwy', 'uklad-nerwowy-osrodkowy', 'uklad-nerwowy-obwodowy', 'uklad-nerwowy-autonomiczny'], gdzie: { mozgowie: [0, -124.1, [20.4, 17.7]], 'rdzen-kregowy': [0, -18, [3.1, 71.4]], 'nerwy-czaszkowe': [-17.7, -90.1, 0], 'nerwy-rdzeniowe': [-51, -28.9, 0], zwoje: [-4.4, -13.9, 0], '~obie': [78.2, 103.7, 0], 'mozgowie#osrodki': [2, -107.1, 0], 'rdzen-kregowy#osrodki': [1.7, 1.7, 0], 'pien-wspolczulny': [7.1, 25.5, 0], 'sploty-ukladu-autonomicznego': [2, 45.9, [5.4, 4.1]] },
   umie: [], tabela: 1,
   ukladSzeroki: `
     |
     |
     mozgowie = mózgowie | rdzen-kregowy = rdzeń kręgowy | nerwy-czaszkowe = nerwy czaszkowe | nerwy-rdzeniowe = nerwy rdzeniowe | zwoje = zwoje
-    | | ~obie = należy do obu powyższych | |
+    | | ~obie = układ autonomiczny ma część / ośrodkową i obwodową | |
     mozgowie#osrodki = ośrodki w mózgowiu | rdzen-kregowy#osrodki = ośrodki w rdzeniu | pien-wspolczulny = pień współczulny | sploty-ukladu-autonomicznego = sploty autonomiczne |
     |
     |
@@ -17,7 +19,7 @@ export default polaczenia({
     mozgowie = mózgowie | nerwy-czaszkowe = nerwy czaszkowe
     rdzen-kregowy = rdzeń kręgowy | nerwy-rdzeniowe = nerwy rdzeniowe
     | zwoje = zwoje
-    ~obie = należy do obu |
+    ~obie = ma część ośrodkową / i obwodową |
     mozgowie#osrodki = ośrodki w mózgowiu | pien-wspolczulny = pień współczulny
     rdzen-kregowy#osrodki = ośrodki w rdzeniu | sploty-ukladu-autonomicznego = sploty autonomiczne
   `,

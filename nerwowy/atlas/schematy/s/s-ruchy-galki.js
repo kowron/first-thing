@@ -1,8 +1,10 @@
 // Gwiazda kierunków dla jednego oka: ramię od bieguna przedniego wskazuje, dokąd mięsień go ciągnie; obrót i nerw w napisie (t. V, s. 569–570)
 import { polaczenia } from '../rdzen/klocki.js';
+import OKO from '../plytki/oko-miesnie.js';
 
 export default polaczenia({
   id: 's-ruchy-galki', tytul: 'Dokąd mięśnie kierują oko', la: 'musculi bulbi', temat: ['miesnie-galki-ocznej'],
+  plansza: { plytka: OKO, margines: 250, lam: 1 }, gdzie: { 'biegun-przedni-galki-ocznej': [-9, 5, 0], 'miesien-prosty-gorny': [-56, -92, 0], 'miesien-skosny-dolny': [62, -84, 0], 'miesien-prosty-przysrodkowy': [-120, 5, 0], 'miesien-prosty-boczny': [104, 5, 0], 'miesien-prosty-dolny': [-56, 102, 0], 'miesien-skosny-gorny': [62, 94, 0], '~med': [-196, -60], '~gora': [0, -160], '~bok': [196, -60], '~dol': [0, 160] },
   tabela: 1, bezKoncow: 1, umie: [],
   uklad: `
     ~med = przyśrodkowo | ~gora = w górę | ~bok = bocznie

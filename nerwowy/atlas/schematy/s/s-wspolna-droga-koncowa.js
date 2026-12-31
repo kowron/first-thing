@@ -1,12 +1,14 @@
 // Wszystkie rozkazy dochodzą do komórki ruchowej rogu przedniego; do mięśnia wychodzi jedna droga (t. IV, s. 78, 90–92, 108–112)
 import { polaczenia } from '../rdzen/klocki.js';
+import SZYJNY from '../plytki/rdzen-szyjny.js';
 
 export default polaczenia({
   id: 's-wspolna-droga-koncowa', tytul: 'Wspólna droga końcowa', la: null, temat: ['wspolna-droga-koncowa'],
+  plansza: { plytka: SZYJNY, margines: 260 }, klamra: ['wspolna-droga-koncowa'], gdzie: { 'drogi-korowo-rdzeniowe': [84, -26, [10, 12]], 'droga-czerwienno-rdzeniowa': [93, 0, [8, 8]], 'drogi-siatkowo-rdzeniowe': [94, 40, [7, 7]], 'droga-oliwkowo-rdzeniowa': [86, 62, [5, 5]], 'droga-przedsionkowo-rdzeniowa': [54, 68, [9, 6]], 'droga-pokrywowo-rdzeniowa': [12, 75, [5, 7]], 'neurony-posredniczace': [40, 10, [9, 7]], 'jadra-ruchowe': [74, 32, [9, 8]] }, tory: { 'korzen-grzbietowy': [[140, -120], [104, -92], [70, -66], [52, -40]], 'korzen-brzuszny': [[92, 68], [106, 94], [136, 124]] },
   ukladSzeroki: `
-    droga-czerwienno-rdzeniowa = droga czerwienno-rdzeniowa | drogi-korowo-rdzeniowe = drogi korowo-rdzeniowe | droga-pokrywowo-rdzeniowa = droga pokrywowo-rdzeniowa
-    drogi-siatkowo-rdzeniowe = drogi siatkowo-rdzeniowe | | droga-przedsionkowo-rdzeniowa = droga przedsionkowo-rdzeniowa
-    droga-oliwkowo-rdzeniowa = droga oliwkowo-rdzeniowa | neurony-posredniczace = neurony pośredniczące | korzen-grzbietowy = korzeń grzbietowy (odruchy) [czucie]
+    droga-czerwienno-rdzeniowa = droga czerwienno-rdzeniowa [ruch jadro] | drogi-korowo-rdzeniowe = drogi korowo-rdzeniowe [ruch jadro] | droga-pokrywowo-rdzeniowa = droga pokrywowo-rdzeniowa [ruch jadro]
+    drogi-siatkowo-rdzeniowe = drogi siatkowo-rdzeniowe [ruch jadro] | | droga-przedsionkowo-rdzeniowa = droga przedsionkowo-rdzeniowa [ruch jadro]
+    droga-oliwkowo-rdzeniowa = droga oliwkowo-rdzeniowa [ruch jadro] | neurony-posredniczace = neurony pośredniczące | korzen-grzbietowy = korzeń grzbietowy (odruchy) [czucie]
     | |
     | |
     | jadra-ruchowe = komórki ruchowe rogu przedniego [ruch] |
@@ -14,12 +16,12 @@ export default polaczenia({
     | korzen-brzuszny = korzeń brzuszny, do mięśnia [ruch] |
   `,
   uklad: `
-    drogi-korowo-rdzeniowe = drogi korowo-rdzeniowe |
-    droga-czerwienno-rdzeniowa = droga czerwienno-rdzeniowa |
-    droga-pokrywowo-rdzeniowa = droga pokrywowo-rdzeniowa |
-    drogi-siatkowo-rdzeniowe = drogi siatkowo-rdzeniowe | neurony-posredniczace = neurony pośredniczące
-    droga-przedsionkowo-rdzeniowa = droga przedsionkowo-rdzeniowa |
-    droga-oliwkowo-rdzeniowa = droga oliwkowo-rdzeniowa |
+    drogi-korowo-rdzeniowe = drogi korowo-rdzeniowe [ruch jadro] |
+    droga-czerwienno-rdzeniowa = droga czerwienno-rdzeniowa [ruch jadro] |
+    droga-pokrywowo-rdzeniowa = droga pokrywowo-rdzeniowa [ruch jadro] |
+    drogi-siatkowo-rdzeniowe = drogi siatkowo-rdzeniowe [ruch jadro] | neurony-posredniczace = neurony pośredniczące
+    droga-przedsionkowo-rdzeniowa = droga przedsionkowo-rdzeniowa [ruch jadro] |
+    droga-oliwkowo-rdzeniowa = droga oliwkowo-rdzeniowa [ruch jadro] |
     | |
     korzen-grzbietowy = korzeń grzbietowy (odruchy) [czucie] | jadra-ruchowe = komórki ruchowe rogu przedniego [ruch]
     | |

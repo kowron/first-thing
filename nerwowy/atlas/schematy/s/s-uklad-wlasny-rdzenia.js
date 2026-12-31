@@ -1,8 +1,10 @@
 // Włókno czuciowe rozgałęzia się w górę i w dół, komórki własne rozprowadzają impuls po piętrach i na drugą stronę (t. IV, s. 89–91)
 import { polaczenia } from '../rdzen/klocki.js';
+import SZYJNY from '../plytki/rdzen-szyjny.js';
 
 export default polaczenia({
   id: 's-uklad-wlasny-rdzenia', tytul: 'Układ własny rdzenia', la: null, temat: ['uklad-wlasny-rdzenia-kregowego'],
+  plansza: { plytka: SZYJNY, margines: 260 }, klamra: ['neurony-posredniczace'], przez: { 'neuron-dosrodkowy>komorki-sznurowe': [[124, -108], [99, -89], [74, -66]], 'neuron-dosrodkowy>komorki-wewnetrzne': [[124, -108], [99, -89], [72, -62], [62, -36]], 'neuron-dosrodkowy>komorki-spoidlowe': [[124, -108], [99, -89], [62, -66], [40, -34]], 'komorki-spoidlowe>neuron-odsrodkowy#druga': [[4, 17], [-26, 24]] }, gdzie: { 'komorki-sznurowe': [52, -40, [6, 5]], 'komorki-wewnetrzne': [46, -4, [5, 4.4]], 'komorki-spoidlowe': [27, 10, [5, 4.4]], 'neuron-odsrodkowy': [76, 36, [8, 7]], 'neuron-odsrodkowy#druga': [-76, 36, [8, 7]], 'neuron-odsrodkowy#pietra': [142, 20, 0], 'peczki-wlasne': [92, -8, 0], 'neuron-dosrodkowy': [150, -128, 0] }, tory: { 'neuron-dosrodkowy': [[150, -128], [122, -108], [99, -89], [74, -70]], 'peczki-wlasne': [[92, -8]] },
   tabela: 1,
   uklad: `
     | komorki-sznurowe = komórka sznurowa | peczki-wlasne = pęczki własne (w górę i w dół)
