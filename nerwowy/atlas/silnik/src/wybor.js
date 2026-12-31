@@ -100,7 +100,7 @@ export const Wybor = {
   seria(k) { const S = [...this.D.st.values()].filter(s => s.id === k), a = S[0]; return a ? { id: k, klucz: k, pl: a.pl, la: a.la, skr: a.pl, okolica: a.okolica, poziom: a.poziom, seria: true, czl: S.map(s => s.klucz) } : { id: k, seria: true }; },
   /** role odcinków: 1 wybrany, 2 droga od korzeni, 3 dalsze gałęzie; reszta przygasa */
   pokazWybor() {
-    const y = this.wyb, E = this.D.E, R = this.rola; R.fill(0); const s = this.sN, wpad = this.D.wpad || [], gal = this.D.gal || []; let b = null; const wlasne = []; for (const S of y.L) if (!this.naPreparacie(S)) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) wlasne.push(n); const seg = odcinki(y.L[0].seg);
+    const y = this.wyb, E = this.D.E, R = this.rola; R.fill(0); const s = this.sN, wpad = this.D.wpad || [], gal = this.D.gal || []; let b = null; const wlasne = []; for (const S of y.L) if (!this.naPreparacie(S)) for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) wlasne.push(n); const seg = odcinki(y.L.map(S => S.seg).filter(Boolean).join(', '));      // seria i nazwa zbiorcza: droga od korzeni wszystkich członów
     const ust = (n, r, a, c) => { if (R[n] === 1) return; if (R[n] === 2 && r === 2) { a = Math.min(a, this.odM[n]); c = Math.max(c, this.doM[n]); } R[n] = r; this.odM[n] = a; this.doM[n] = c; };
     // rodzic: gałąź odchodzi w ułamku odU; przedłużenie bierze go do końca; przy zlaniu kilku korzeni należy do drogi tylko wtedy, gdy ma te same odcinki rdzenia
     const rodzic = (e, gl) => { const Q = e.odN >= 0 && E[e.odN]; if (Q && (!e.zl || wspolne(seg, odcinki(Q.S.seg)))) wGore(e.odN, e.pocz === 1 && e.odU > .5 ? Q.dl : Q.dl * e.odU, gl); };
