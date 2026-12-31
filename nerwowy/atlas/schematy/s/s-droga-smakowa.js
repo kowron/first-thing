@@ -18,19 +18,19 @@ export default polaczenia({
     | kubki-smakowe |
   `,
   polaczenia: `
-    kubki-smakowe -> struna-bebenkowa [przyw]
-    kubki-smakowe -> nerw-jezykowo-gardlowy [przyw]
-    kubki-smakowe -> nerw-bledny [przyw]
-    struna-bebenkowa -> zwoj-kolanka : nerw-twarzowy [przyw]
-    nerw-jezykowo-gardlowy -> zwoj-dolny-nerwu-jezykowo-gardlowego [przyw]
-    nerw-bledny -> zwoj-dolny-nerwu-blednego [przyw]
+    kubki-smakowe -> struna-bebenkowa [czucie]
+    kubki-smakowe -> nerw-jezykowo-gardlowy [czucie]
+    kubki-smakowe -> nerw-bledny [czucie]
+    struna-bebenkowa -> zwoj-kolanka : nerw-twarzowy [czucie]
+    nerw-jezykowo-gardlowy -> zwoj-dolny-nerwu-jezykowo-gardlowego [czucie]
+    nerw-bledny -> zwoj-dolny-nerwu-blednego [czucie]
     zwoj-kolanka -> pasmo-samotne [czucie]
     zwoj-dolny-nerwu-jezykowo-gardlowego -> pasmo-samotne [czucie]
     zwoj-dolny-nerwu-blednego -> pasmo-samotne [czucie]
     pasmo-samotne -> jadro-pasma-samotnego [czucie x3]
     jadro-pasma-samotnego -> wlokna-z-jadra-pasma-samotnego-do-wzgorza [czucie2 x3]
     wlokna-z-jadra-pasma-samotnego-do-wzgorza -> jadro-lukowate-dodatkowe [czucie2 x3]
-    jadro-pasma-samotnego -> podwzgorze : wlokna-z-jadra-pasma-samotnego-do-podwzgorza [ws]
+    jadro-pasma-samotnego -> podwzgorze : wlokna-z-jadra-pasma-samotnego-do-podwzgorza [z2]
     jadro-lukowate-dodatkowe -> kora-smakowa : wlokna-wzgorzowo-korowe [czucie2 x2]
   `,
   ramki: { 'jadro-brzuszne-tylno-przysrodkowe': ['jadro-lukowate-dodatkowe'] },

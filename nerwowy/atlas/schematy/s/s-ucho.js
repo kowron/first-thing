@@ -28,4 +28,8 @@ export default narzad({
     { p: sciana, napis: 'za błoną: wzgórek i splot' },
   ],
   siatka: 2,
+  karty: {
+    'nerw-potyliczny-mniejszy': { opis: 'Górna część małżowiny, głównie od strony głowy.', zrodlo: 't. V, s. 28, 398' },
+    'nerw-uszny-wielki': { opis: 'Płatek i dolna część małżowiny, także od strony głowy.', zrodlo: 't. V, s. 28, 398' },
+  },
 });

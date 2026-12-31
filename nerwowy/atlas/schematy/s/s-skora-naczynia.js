@@ -9,7 +9,7 @@ export default narzad({
   podklad: skora,
   bez: ['warstwa-zrogowaciala', 'warstwa-jasna', 'warstwa-ziarnista', 'warstwa-kolczysta', 'warstwa-podstawna', 'przewod-potowy', 'cialo-gruczolu-potowego', 'gruczoly-potowe', 'otwor-potowy', 'cialka-dotykowe', 'cialka-blaszkowate', 'siec-nerwowa-podbrodawkowa', 'nerwy-skory', 'mieszek-wlosa', 'gruczoly-lojowe', 'miesien-przywlosowy', 'wlosy', 'cebulka-wlosa', 'lodyga-wlosa', 'korzen-wlosa', 'brodawka-wlosa', 'lejek-mieszka-wlosa', 'brodawki-skory', 'sople-naskorkowe', 'skora-wlasciwa'],
   pola: [
-    ['splot-zylny-podbrodawkowy', 'cz', pas([[-30, 100], [12, 97], [52, 99], [99, 98]], 5), { w: [40, 99] }],
+    ['splot-zylny-podbrodawkowy', 'cz', pas([[-30, 87], [12, 84], [52, 86], [99, 85]], 5), { w: [40, 85] }],
     ['zylna-siec-skorna', 'cz', pas([[-54, 186], [-6, 187], [34, 183], [99, 186]], 5), { w: [20, 186] }],
     ['klebki-naczyniowe-skory', 'tet', [pas([[64, 114], [70, 108], [76, 114], [70, 120], [64, 114], [70, 111]], [2, 2, 2, 2, 2, 2]), pas([[64, 114], [58, 104], [56, 90]], [1.8, 1.6, 1.4])], { w: [70, 114], cienkie: 1 }],
     ['podnaskorkowa-siec-naczyn-limfatycznych-wlosowatych', 'ws', siec(72, 4), { w: [-44, 72], cienkie: 1 }],

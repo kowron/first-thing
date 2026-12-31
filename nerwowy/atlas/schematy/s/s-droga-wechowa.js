@@ -1,10 +1,10 @@
-// Od okolicy węchowej nosa przez opuszkę do kory – tylko dwa neurony (t. IV, s. 411–414)
+// Od okolicy węchowej nosa przez opuszkę do kory – tylko dwa neurony (t. IV, s. 361–365, 411–412)
 import { polaczenia } from '../rdzen/klocki.js';
 import OKOLICA from '../plytki/okolica-wechowa.js';
 
 export default polaczenia({
   id: 's-droga-wechowa', rodzina: 'droga', tytul: 'Droga węchowa', la: null, temat: ['droga-wechowa'],
-  plansza: { na: 'limbiczny', margines: 130, wstawki: [{ p: OKOLICA, u: -95, v: -8, sk: .33, lupa: [-40, 30, 6] }] }, kadr: [-46, 40], gdzie: { 'okolica-wechowa-blony-sluzowej-nosa': [0, 79, -51, 0], 'komorki-pedzelkowate': [0, 110, 31, 1.6], 'blaszka-sitowa': [0, 85.8, 13] }, obrys: ['opuszka-wechowa'], klamra: ['droga-wechowa'],
+  plansza: { na: 'limbiczny', margines: 130, wstawki: [{ p: OKOLICA, u: -95, v: -8, sk: .33, lupa: [-40, 30, 6] }] }, kadr: [-46, 40], gdzie: { 'okolica-wechowa-blony-sluzowej-nosa': [0, 79, -51, 0], 'komorki-pedzelkowate': [0, 95.6, 39, 1.6], 'blaszka-sitowa': [0, 85.8, 13] }, obrys: ['opuszka-wechowa'], klamra: ['droga-wechowa'],
   uklad: `
     okolica-wechowa-blony-sluzowej-nosa | | pasmo-wechowe
     komorki-wechowe [kom2] | | trojkat-wechowy
@@ -19,7 +19,8 @@ export default polaczenia({
     blaszka-sitowa -> opuszka-wechowa : nerwy-wechowe [czucie x3 1]
     klebuszki-wechowe -> komorki-mitralne [czucie x3]
     komorki-mitralne -> pasmo-wechowe [czucie x3]
-    komorki-pedzelkowate -> komorki-mitralne [czucie przer x1]
+    klebuszki-wechowe -> komorki-pedzelkowate [czucie x1]
+    komorki-pedzelkowate -> pasmo-wechowe [czucie x1]
     pasmo-wechowe -> trojkat-wechowy [czucie x3]
     trojkat-wechowy -> prazek-wechowy-boczny [czucie x3]
     prazek-wechowy-boczny -> pierwotna-kora-wechowa [czucie x3]

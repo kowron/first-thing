@@ -1,4 +1,4 @@
-// Światło w jednym oku, a zwężają się obie źrenice (t. V, s. 405–408)
+// Światło w jednym oku, a zwężają się obie źrenice (t. IV, s. 408; t. V, s. 176, 275)
 import { polaczenia } from '../rdzen/klocki.js';
 import OKO from '../plytki/galka-oczna.js';
 

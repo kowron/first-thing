@@ -27,7 +27,7 @@ export default obieg({
   polaczenia: `
     zyly-gorne-mozgu -> zatoka-strzalkowa-gorna
     zyla-wielka-mozgu -> zatoka-prosta
-    zyly-mozdzku -> zatoka-prosta
+    zyly-mozdzku -> zatoka-poprzeczna-opony-twardej
     zatoka-strzalkowa-gorna -> splyw-zatok
     zatoka-prosta -> splyw-zatok
     splyw-zatok -> zatoka-poprzeczna-opony-twardej
@@ -44,4 +44,5 @@ export default obieg({
     'zyly-mozgowia': ['zyly-gorne-mozgu', 'zyly-dolne-mozgu', 'zyla-wielka-mozgu', 'zyly-mozdzku'], 'zyly-srodkoscia': ['zyly-wypustowe'],
     'zatoki-opony-twardej': ['zatoki-grupy-gornej', 'zatoki-grupy-dolnej'], 'splot-podstawny': ['zatoka-skalista-dolna'], 'sploty-zylne-kregowe-wewnetrzne': ['zatoka-skalista-dolna'],
   },
+  karty: { 'zyly-mozdzku': { opis: 'Dolne i boczne wpadają głównie do zatoki poprzecznej, część do esowatej, potylicznej i skalistych. Górne przyśrodkowe kierują się do zatok skalistych, rzadziej do prostej.', zrodlo: 't. IV, s. 443–444' } },
 });

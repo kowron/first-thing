@@ -21,8 +21,9 @@ export default polaczenia({
     jadra-przedsionkowe -> peczek-podluzny-przysrodkowy [z3 x2]
     jadra-przedsionkowe -> droga-przedsionkowo-siatkowa [z1 x2]
     jadra-przedsionkowe -> droga-przedsionkowo-rdzeniowa [ruch x2]
-    jadra-przedsionkowe -> droga-przedsionkowo-wzgorzowa [z4 x2]
-    droga-przedsionkowo-wzgorzowa -> korowe-zakonczenie-drogi-z-narzadu-rownowagi [z4 x2]
+    jadra-przedsionkowe -> droga-przedsionkowo-wzgorzowa [z4 x2 przer]
+    droga-przedsionkowo-wzgorzowa -> korowe-zakonczenie-drogi-z-narzadu-rownowagi [z4 x2 przer]
   `,
   ramki: { 'droga-przedsionkowa': ['zwoj-przedsionkowy'] },
+  karty: { 'droga-przedsionkowo-wzgorzowa': { opis: 'Rysowana linią przerywaną, bo nie została dotąd dokładnie stwierdzona.', zrodlo: 't. IV, s. 182' } },
 });

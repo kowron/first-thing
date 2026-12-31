@@ -41,8 +41,10 @@ export default polaczenia({
     droga-mozdzkowo-siatkowa-gorna -> twor-siatkowaty [z4]
     jadro-wierzchu -> cialo-przypowrozkowe [z2]
     jadro-wierzchu#2 -> peczek-haczykowaty-mozdzku [z2 x3]
-    cialo-przypowrozkowe -> droga-mozdzkowo-przedsionkowa [z2 x3]
-    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-siatkowa-dolna [z2 x3]
+    cialo-przypowrozkowe -> droga-mozdzkowo-przedsionkowa [z2 x2]
+    cialo-przypowrozkowe -> droga-mozdzkowo-siatkowa-dolna [z2 x1]
+    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-przedsionkowa [z2 x1]
+    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-siatkowa-dolna [z2 x2]
     droga-mozdzkowo-przedsionkowa -> jadra-przedsionkowe [z2 x3]
     droga-mozdzkowo-siatkowa-dolna -> twor-siatkowaty [z2 x3]
   `,

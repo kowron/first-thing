@@ -16,7 +16,7 @@ export default podklad({
     ['jadro-grzbietowe-szwu', 'sz', [[0, -44], [6, -42], [6, -31], [0, -27]], { srodek: 1, w: [0, -37], neurony: 2, neuron: .6 }], ['jadro-posrodkowe-szwu', 'sz', [[0, -18], [6, -15], [7, -3], [0, 5]], { srodek: 1, w: [0, -7], neurony: 1.5, neuron: .6 }],
     ['peczek-podluzny-przysrodkowy', 'pk', [[3, -26], [10, -27], [17, -24], [12, -19], [3, -19]], { n: 'pęczek podłużny przyśrodkowy', w: [10, -23] }], ['droga-srodkowa-nakrywki', 0, elipsa(30, -14, 7, 6), { w: [30, -14] }],
     ['wstega-boczna', 'pk', [[77, -44], [85, -35], [90, -16], [88, -2], [81, -4], [81, -22]], { n: 'wstęga boczna', w: [85, -22], ak: 'cz' }], ['wstega-przysrodkowa', 'pk', [[8, 18], [34, 19], [60, 16], [80, 9], [84, 16], [64, 27], [36, 30], [10, 28]], { n: 'wstęga przyśrodkowa', w: [46, 23], ak: 'cz' }],
-    ['wstega-rdzeniowa', 'pk', [[84, 2], [94, 0], [95, 11], [86, 15]], { w: [90, 7], ak: 'cz' }], ['wstega-trojdzielna', 0, elipsa(22, 14, 6, 4), { w: [22, 14], ak: 'cz' }],
+    ['wstega-rdzeniowa', 'pk', [[84, 2], [94, 0], [95, 11], [86, 15]], { w: [90, 7], ak: 'cz' }], ['wstega-trojdzielna', 0, elipsa(66, 10.5, 6.5, 3.8), { w: [66, 10.5], ak: 'cz' }],
     ['jadra-mostu', 'sz', [[4, 34], [40, 38], [88, 26], [116, 34], [120, 58], [104, 82], [58, 104], [22, 104], [6, 98]], { w: [84, 80], kryc: .55, miekko: 6, brzeg: null }], ['wlokna-poprzeczne-mostu', 0, [[0, 96], [40, 104], [90, 88], [110, 78], [92, 100], [54, 113], [22, 111], [0, 103]], { srodek: 1, w: [66, 106] }],
     ['peczki-podluzne-mostu', 'pk', [...gniazda(30, 56, 15, 11, 17, 3.6), ...gniazda(66, 58, 17, 13, 19, 3.6), ...gniazda(44, 80, 17, 8, 13, 3.2)], { n: 'pęczki podłużne mostu', w: [62, 60], ak: 'ru' }],
   ],
