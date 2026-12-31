@@ -342,3 +342,4 @@
 - 31.12 – ANATOMIA RDZENIA po kontroli (`schematy/KONTROLA_ANATOMII.md`, okolice 3D, punkt 11; punkt 1 – `ODCINEK` w `_wspolne.py` – odłożony, tabela bez zmian).
   - **`JADRA`** (`_rdzen_przekroj.py`): przednio-boczne C5–C7 i L2–S2, przednio-przyśrodkowe do L3 i S2–S4, tylno-przyśrodkowe Th1–L4 (oraz C1–C2 z wiedzy ogólnej). Przeliczone przekroje, słupy, klocek i przekrój przez kręg.
   - Korzeń brzuszny ma co najmniej pięć nici na każdym odcinku. Skrypty z `_rdzen_robocze/` zapisują podglądy do `ATLAS_ROB/rdzen`.
+- 31.12 – WGRANIE ZALEGŁYCH POPRAWEK: dwa commity rdzenia (szukanie, jądra i nici korzenia) i poprawki dróg po kontroli anatomii nałożone na gałąź, rdzeń i drogi przeliczone, scalone. Zrzuty zmienionych dróg: `wizja/drogi-po-kontroli.jpg`. Nadal bez zmian: tabela `ODCINEK` i wstęga trójdzielna we wnętrzu pnia.
