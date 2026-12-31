@@ -46,13 +46,12 @@ export const Widoki = {
   },
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
   widokDla(L, o = {}) {
-    const W = this.widokiOkolicy(), teraz = this.widokTeraz(), q = this.sk && this.okolicaTeraz(); if (!teraz) return null;
-    if (L.some(S => this.widacS(S, teraz))) {                                 // pole dookola= (preparat, który się obchodzi): wybrana ze spisu struktura jest w tym widoku, ale zasłonięta z tej strony – otwiera się widok, który ma ją w podpisach, a gdy żaden, to ten z dookola=
-      const M = L.filter(S => (!S.p || this.naPreparacie(S)) && !S.grupa); if (!q.dookola || /^(model|napis|lupa)$/.test(o.skad || '') || teraz.ciecie || !M.length || M.some(S => this.odslonieta(S))) return null; const ma = w => w !== teraz && !w.ciecie && L.some(S => this.widacS(S, w));
-      const ile = w => (w.pod || []).filter(i => L.some(S => S.id === i)).length;          // dla nazwy zbiorczej: widok, w którym jest najwięcej jej części
-      return ([...W.slice(1), W[0]].filter(w => ma(w) && ile(w)).sort((x, y) => ile(y) - ile(x))[0] || W.find(w => w.id === q.dookola && ma(w)) || {}).id ?? null;
-    }
-    return (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id ?? null;
+    const W = this.widokiOkolicy(), teraz = this.widokTeraz(), q = (this.sk && this.okolicaTeraz()) || {}; if (!teraz) return null;
+    // pole dookola= (preparat, który się obchodzi): struktura wybrana ze spisu, a zasłonięta z tej strony albo ukryta w tym widoku, otwiera widok, który ma ją w podpisach (dla nazwy zbiorczej: najwięcej jej części), a gdy żaden – ten z dookola=
+    const ma = w => w !== teraz && !w.ciecie && L.some(S => this.widacS(S, w)), ile = w => (w.pod || []).filter(i => L.some(S => S.id === i)).length;
+    const najlepszy = () => ([...W.slice(1), W[0]].filter(w => ma(w) && ile(w)).sort((x, y) => ile(y) - ile(x))[0] || W.find(w => w.id === q.dookola && ma(w)) || {}).id ?? null;
+    if (L.some(S => this.widacS(S, teraz))) { const M = L.filter(S => (!S.p || this.naPreparacie(S)) && !S.grupa); return !q.dookola || /^(model|napis|lupa)$/.test(o.skad || '') || teraz.ciecie || !M.length || M.some(S => this.odslonieta(S)) ? null : najlepszy(); }
+    return (q.dookola && najlepszy()) || (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id || null;
   },
   /** czy z obecnego miejsca kamery widać przynajmniej kawałek struktury (próbka wierzchołków jej brył i mapa głębokości) */
   odslonieta(S) {
