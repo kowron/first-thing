@@ -8,7 +8,7 @@ B = wczytaj_bryly('miedzymozgowie', pelne=True)
 # ——— 1. kadr i tło ———
 WZG = {'blaszka-przytwierdzona': 'brak', 'blaszka-przytwierdzona-z-zewnatrz': 'pelny', 'wzgorze-wlasna': 'brak', 'poduszka-wzgorza': 'brak', 'wzgorze-z-zewnatrz': 'pelny', 'poduszka-z-zewnatrz': 'pelny'}          # tu wzgórze ma szczelinę komory trzeciej pośrodku; bryły podstawy stykają się w linii środkowej
 O = Okolica('miedzymozgowie', 'Międzymózgowie z zewnątrz', widok=dict(
-    podstawa=True, tkanka=True, kr='Międzymózgowie', nazwa='całość', cel=(0, -84, 1545), szer=96, wys=60, az=128, el=20, poziom=4,
+    podstawa=True, tkanka=True, kr='Międzymózgowie', nazwa='całość', cel=(0.2, -79.4, 1536.9), szer=116.8, wys=85.5, niski=dict(cel=(0.5, -79.2, 1535.8), szer=182.4, wys=79.1), rozplyw=1, az=128, el=20, poziom=4,
     tel=dict(cel=(0, -84, 1541), szer=66, wys=100), pion=dict(cel=(0, -84, 1545), szer=92, wys=80),
     glebokosc=[dict(id='kora', n='kora', tlo={'*': 'brak', 'kora': 'pelny', 'mozdzek': 'pelny', 'pien': 'pelny'}, podpisy=['płat czołowy', 'płat ciemieniowy', 'płat potyliczny', 'płat skroniowy', 'móżdżek']),
                dict(id='miedzymozgowie', n='międzymózgowie', start=True)]),
@@ -46,9 +46,9 @@ O.miejsce('jama przegrody przezroczystej', srd(-110, 1566), prom=2, poziom=4, st
 O.karta('zrost międzywzgórzowy', uwaga='bywa różnej wielkości i postaci, a czasem go brak', strony='270')
 
 # ——— 5. widoki ———
-O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=21, el=-42, cel=(1, -92, 1541), szer=74, wys=46, tel=dict(cel=(1, -92, 1538), szer=56, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})
+O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=21, el=-42, cel=(0.6, -82.7, 1531.2), szer=115.2, wys=84.4, niski=dict(cel=(0.4, -82.0, 1530.4), szer=179.9, wys=78.0), rozplyw=1, tel=dict(cel=(1, -92, 1538), szer=56, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})
 O.widok.update(rozsun={'przysadka': (0, 6, -12), 'powierzchnia-gorna-wzgorza': (0, 0, 11), 'powierzchnia-przysrodkowa-wzgorza': (-12, 0, 0), 'powierzchnia-dolna-wzgorza': (0, 0, -11), 'powierzchnia-boczna-wzgorza': (13, 0, 0)}, rozsunNazwy=['na miejscu', 'odsunięte'], rozsunStart=0)
-O.dodaj_widok('s-miedzymozgowie-od-gory', 'od góry', az=172, el=56, cel=(0, -80, 1556), szer=94, wys=58, tel=dict(cel=(0, -80, 1553), szer=62, wys=92), gleb=False, tlo={'kora': .05, 'mozdzek': 'pelny', '*-jadra-ogoniastego': 'pelny'},
+O.dodaj_widok('s-miedzymozgowie-od-gory', 'od góry', az=172, el=56, cel=(-3.5, -79.9, 1556.3), szer=132.8, wys=97.3, niski=dict(cel=(-3.4, -78.8, 1555.5), szer=207.4, wys=89.9), rozplyw=1, tel=dict(cel=(0, -80, 1553), szer=62, wys=92), gleb=False, tlo={'kora': .05, 'mozdzek': 'pelny', '*-jadra-ogoniastego': 'pelny'},
               podpisy=['wzgórze', 'komora trzecia', 'guzek przedni wzgórza', 'poduszka wzgórza', 'prążek rdzenny wzgórza', 'prążek krańcowy', 'szyszynka', 'jądro ogoniaste', 'trójkąt uzdeczki', 'blaszka przytwierdzona', 'zrost międzywzgórzowy', 'spoidło uzdeczek', 'spoidło tylne', 'żyła wzgórzowo-prążkowiowa', 'taśma naczyniówkowa', 'taśma wzgórza', 'wzgórki górne', 'wzgórki dolne', 'głowa jądra ogoniastego', 'trzon jądra ogoniastego', 'ogon jądra ogoniastego'])          # części jądra ogoniastego na końcu listy: bez nich atlas nie pokazałby całości
 O.dodaj_widok('s-wzgorze-powierzchnie', 'powierzchnie wzgórza', az=214, el=20, cel=(12, -80, 1555), szer=92, wys=54, tel=dict(cel=(11, -80, 1553), szer=66, wys=92), prawa='brak', gleb=False, rozsun=1,
               tlo={'*': 'brak', 'kora': .05, 'mozdzek': 'brak', 'pien': 'brak', 'komory': 'brak', **{k: v for k, v in WZG.items() if v == 'pelny' and 'blaszka' not in k}, 'guzek-przedni-wzgorza': 'pelny', 'powierzchnia-*': 'pelny', 'cialo-kolankowate-*': 'pelny'})
