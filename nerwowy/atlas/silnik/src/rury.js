@@ -132,12 +132,24 @@ function odcinek0(e, wy) {
 const siatka = (gl, wy, I) => { const nv = wy.P.length / 3, N = new Int8Array(4 * nv), T = new Int8Array(4 * nv); for (let i = 0; i < nv; i++) for (let k = 0; k < 4; k++) { N[4 * i + k] = Math.round(127 * wy.N[4 * i + k]); if (k < 3) T[4 * i + k] = Math.round(127 * Math.max(-1, Math.min(1, wy.T[3 * i + k]))); } return new Siatka(gl, [[new Float32Array(wy.P), 3], [N, 4, gl.BYTE, true], [T, 4, gl.BYTE, true], [new Float32Array(wy.Q), 3]], nv > 65535 ? new Uint32Array(I) : new Uint16Array(I)); };
 const pusto = () => ({ P: [], N: [], T: [], Q: [], wiersze: 0 });
 
+const MOSTEK = 24000;                                                         // najdłuższa przerwa (w indeksach lekkiej siatki), którą opłaca się narysować razem z sąsiadami zamiast osobnym poleceniem
+/** skleja zakresy lekkiej siatki przez krótkie przerwy, w których żaden odcinek jeszcze nie wyrósł: shader i tak wyrzuca je w całości, więc obraz jest ten sam */
+function zszyj(Z, kolej, wzrost) {
+  const W = []; let i = 0;
+  for (const z of Z) {
+    if (!z[1]) continue; const o = W[W.length - 1]; if (!o) { W.push([z[0], z[1]]); continue; }
+    const kon = o[0] + o[1]; if (z[0] - kon <= MOSTEK) { while (i < kolej.length && kolej[i].trk0[0] < kon) i++; let j = i; while (j < kolej.length && kolej[j].trk0[0] < z[0] && wzrost[kolej[j].nr] <= .0005) j++;
+      if (j >= kolej.length || kolej[j].trk0[0] >= z[0]) { o[1] = z[0] + z[1] - o[0]; continue; } }
+    W.push([z[0], z[1]]);
+  }
+  return W;
+}
 const PROG_DOKL = 3;                                                          // dokładna siatka dopiero wtedy, gdy nerw ma na ekranie taki promień (px); cieńszy wygląda tak samo z pięcioma bokami
 /** Nerwy jednej paczki. L = odcinki do zbudowania (z numerami), E = wszystkie znane odcinki (rodzice mogą być w innej paczce).
     Lekka siatka powstaje od razu. Dokładna – dopiero gdy jest potrzebna, kawałkami (okolica ciała × poziom), po kilka milisekund na klatkę, zaczynając od tego, co widać. */
 export class Rury {
   constructor(gl, L, E) {
-    this.gl = gl; this.L = L; this.E = E; const cien = e => (e.rs > 1.15 ? 0 : 1), kolej = L.slice().sort((a, b) => a.pz - b.pz || a.kom - b.kom || cien(a) - cien(b) || a.nr - b.nr), wy = pusto(), I = []; this.kaw = []; this.nt = 0; let kw = null;
+    this.gl = gl; this.L = L; this.E = E; const cien = e => (e.rs > 1.15 ? 0 : 1), kolej = this.kolej = L.slice().sort((a, b) => a.pz - b.pz || a.kom - b.kom || cien(a) - cien(b) || a.nr - b.nr), wy = pusto(), I = []; this.kaw = []; this.nt = 0; let kw = null;
     for (const e of kolej) {
       const key = e.pz * 1e4 + e.kom * 2 + cien(e), v0 = wy.P.length / 3, n = odcinek0(e, wy), i0 = I.length; for (let j = 0; j < n - 1; j++) for (let q = 0; q < BOKI0; q++) { const a = v0 + j * (BOKI0 + 1) + q, b = a + BOKI0 + 1; I.push(a, a + 1, b, a + 1, b + 1, b); } e.trk0 = [i0, I.length - i0]; e.trk = null;
       if (!kw || kw.key !== key || kw.L.length > 24) { kw = { key, od: i0, ile: 0, L: [], rm: 0, b: null, s: null, wy: null, gdzie: 0 }; this.kaw.push(kw); } kw.ile = I.length - kw.od; kw.L.push(e); kw.rm = Math.max(kw.rm, e.rs); kw.b = kw.b ? suma(kw.b, e.b) : e.b.slice();
@@ -158,7 +170,7 @@ export class Rury {
     const Z0 = []; let w = 0; for (const k of this.kaw) {
       if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005)) continue; if (dok) w += k.s.rysuj([[0, k.nI]]); else Z0.push([k.od, k.ile]); continue; }
       const Z = dok ? [] : Z0; for (const e of k.L) if (tylko(e.nr)) Z.push(dok ? e.trk : e.trk0); if (dok && Z.length) w += k.s.rysuj(Z);
-    } return Z0.length ? w + this.s0.rysuj(Z0) : w;
+    } return Z0.length ? w + this.s0.rysuj(zszyj(Z0, this.kolej, wzrost)) : w;
   }
   zwolnij() { this.s0.zwolnij(); for (const k of this.kaw) if (k.s) k.s.zwolnij(); }
 }

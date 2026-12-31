@@ -76,12 +76,20 @@ void main(){if(vNT<.5)tnij(vW);float z=clamp((-vP.z-uZakres.x)/(uZakres.y-uZakre
 
 export const PROGRAMY_B = { bryly: [VS, FPEL, {}, ATR], brylyOkno: [VS, FPEL, { SIATKA: 1 }, ATR], duch: [VS, FDUCH, { DUCH: 1 }, ATR], szklo: [VS, FDUCH, { SZKLO: 1 }, ATR], szkloPuste: [VS, FPUSTY, { SZKLO: 1 }, ATR], pusty: [VS, FPUSTY, { DUCH: 1 }, ATR], pelnyPusty: [VS, FPUSTY, {}, ATR], glebia: [VS, FNR, {}, ATR] };
 
+/** przekłada trójkąty brył w paczce tak, żeby te, które zwykle pokazują się razem (ta sama warstwa i strona), leżały obok siebie: karta rysuje wtedy jednym poleceniem to, co przedtem kilkoma. Numery brył i ich wygląd się nie zmieniają */
+function obokSiebie(idx, ob, klucz) {
+  const nowe = new idx.constructor(idx.length), L = ob.map(o => [klucz(o), o]).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1].t[0] - b[1].t[0])); let n = 0;
+  for (const [, o] of L) { const [p, k] = o.t; nowe.set(idx.subarray(p, p + k), n); o.t = [n, k]; n += k; }
+  return { idx: nowe, ob: L.map(x => x[1]) };                              // lista w kolejności siatki – z niej powstają zakresy do narysowania
+}
+
 /** Jedna paczka brył: d = wynik rozpakuj() z dekoder.js; nr0 = pierwszy numer w teksturze stanu */
 export class Paczka {
-  constructor(gl, nazwa, d, nr0) {
+  constructor(gl, nazwa, d, nr0, klucz) {
     this.nazwa = nazwa; this.nr0 = nr0; const n = this.n = d.n, N = new Int8Array(4 * n), S = new Uint8Array(4 * n), nr = d.nr;
     for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) N[4 * i + k] = Math.round(127 * d.nor[3 * i + k]); S[4 * i] = d.ao[i]; S[4 * i + 1] = d.go[i]; S[4 * i + 2] = d.kr[i]; S[4 * i + 3] = nr[i] & 255; N[4 * i + 3] = nr[i] >> 8; }
-    this.gl = gl; this.s = new Siatka(gl, [[d.poz, 3], [N, 4, gl.BYTE, true], [S, 4, gl.UNSIGNED_BYTE, true], d.wl ? [d.wl, 4, gl.UNSIGNED_BYTE, true] : null], n > 65535 ? d.idx : new Uint16Array(d.idx)); this.poz = d.poz; this.idx = d.idx; this.nor = d.obiekty.some(o => o.g === 'skora') ? N : null; this.ob = d.obiekty.map((o, i) => ({ ...o, nr: nr0 + i, pak: this })); this.nt = d.idx.length / 3;
+    const U = obokSiebie(d.idx, d.obiekty.map((o, i) => ({ ...o, nr: nr0 + i, pak: this })), klucz);
+    this.gl = gl; this.s = new Siatka(gl, [[d.poz, 3], [N, 4, gl.BYTE, true], [S, 4, gl.UNSIGNED_BYTE, true], d.wl ? [d.wl, 4, gl.UNSIGNED_BYTE, true] : null], n > 65535 ? U.idx : new Uint16Array(U.idx)); this.poz = d.poz; this.idx = U.idx; this.nor = d.obiekty.some(o => o.g === 'skora') ? N : null; this.ob = U.ob; this.nt = d.idx.length / 3;
   }
   zwolnij() { this.s.zwolnij(); }
 }
