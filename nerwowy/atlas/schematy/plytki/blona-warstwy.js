@@ -1,0 +1,25 @@
+// Błona bębenkowa rozsunięta na cztery krążki, od przewodu słuchowego (po lewej) do jamy bębenkowej (po prawej): skóra, włókna promieniste, włókna okrężne, śluzówka. U góry część wiotka – bez włókien; w trójkącie pod nią brak włókien promienistych.
+// Własny rysunek; kolejność warstw, kierunki i zagęszczenie włókien, pierścień i trójkąt sprawdzone z opisem (t. V, s. 400–401, 404). Podręcznik nie ma takiej ryciny.
+import { elipsa, pas, podklad } from '../rdzen/klocki.js';
+import { losuj, r1 } from '../rdzen/komorki.js';
+const l = losuj(63), SR = [[-66, -78], [66, -78], [-66, 82], [66, 82]], RX = 57, RY = 65, G = { brzeg: ['#8E6355', .6, .4] }, U = q => -1.57 + q * 6.283;
+const el = (i, k = 1) => Array.from({ length: 60 }, (_, j) => { const u = U(j / 60), c = Math.cos(u), s = Math.sin(u), gora = s < -.9 ? (-.9 - s) * 75 : 0; return [r1(SR[i][0] + RX * k * c), r1(SR[i][1] + RY * k * s - gora)]; }), at = (i, x, y) => [r1(SR[i][0] + x), r1(SR[i][1] + y)];
+const PEP = [3, 10], WY = [6, -46], cel = y => { const t = Math.max(0, Math.min(1, (14 - y) / 74)) * .6; return [PEP[0] + (WY[0] - PEP[0]) * t, PEP[1] + (WY[1] - PEP[1]) * t]; };
+const PROM = Array.from({ length: 170 }, (_, j) => (j + .5) / 170).filter(q => q > .092 && q < .908).map(q => { const x = RX * .95 * Math.cos(U(q)), y = RY * .95 * Math.sin(U(q)), [a, b] = cel(y); return [at(1, x, y), at(1, (x + a) / 2 + (l() - .5) * 1.4, (y + b) / 2 + (l() - .5) * 1.4), at(1, a, b)]; });
+const OKR = Array.from({ length: 26 }, (_, j) => { const k = .955 - (j / 26) ** 1.35 * .56, f1 = l() * 6; return Array.from({ length: 45 }, (_, q) => { const u = U(.088 + .824 * q / 44), f = 1 + .006 * Math.sin(q * .9 + f1); return at(2, RX * k * f * Math.cos(u) + 3 * (1 - k), 10 * (1 - k) + RY * k * f * Math.sin(u)); }); });
+const pier = i => pas(Array.from({ length: 45 }, (_, q) => { const u = U(.07 + .86 * q / 44); return at(i, RX * .985 * Math.cos(u), RY * .985 * Math.sin(u)); }), 5.6), wiot = i => [[-25, -56], [-17, -68], [0, -73], [17, -68], [25, -56], [8, -45], [-6, -44]].map(([x, y]) => at(i, x, y));
+const mlot = [[8, -47], [7, -26], [4, 2], [3, 12]].map(([x, y]) => at(3, x, y)), zyl = (i, L, g) => L.map(P => pas(P.map(([x, y]) => at(i, x, y)), g)), LEJ = i => [0, i < 3 ? 'skora' : 'sluz', elipsa(...at(i, 3, 10), 24, 26), { kol: i < 3 ? '#C98E76' : '#F4C9BF', kryc: .5, miekko: 12, brzeg: null }];
+export default podklad({
+  id: 'blona-warstwy', nazwa: 'Błona bębenkowa', poziom: 'warstwy rozsunięte, widziane od przewodu słuchowego', la: 'membrana tympani', str: 't. V, s. 400–404', bezOdbicia: 1, pole: [-128, -156, 128, 152], malarz: { naczynka: 0 },
+  znaki: SR.map(([x, y], i) => [x - 50, y + 58, String(i + 1)]),
+  pola: [
+    ['warstwa-skorna-blony-bebenkowej', 'skora', el(0), { ...G, w: at(0, -36, 24), kol: '#E6B39A', wys: 1 }], LEJ(0), ['prazek-mloteczka', 'skora', pas([at(0, 7, -48), at(0, 6, -20), at(0, 3, 12)], [6, 5, 8]), { kol: '#F2CDB6', brzeg: null, miekko: 1.6, w: at(0, 6, -18), wys: 1 }],
+    [0, 'tet', [...zyl(0, [[[10, -72], [11, -44], [9, -10], [6, 10]]], [1.5, 1.4, 1, .5]), ...zyl(0, [[[-52, -20], [-36, -16], [-20, -4]], [[-54, 14], [-38, 14], [-22, 14]], [[-34, 50], [-24, 38], [-12, 26]], [[4, 62], [4, 46], [4, 30]], [[40, 44], [30, 34], [18, 24]], [[54, 8], [40, 8], [24, 10]], [[48, -30], [36, -22], [22, -8]]], [1.1, .8, .3])], { kryc: .7 }],
+    [0, 'm-splotowate', el(1, .97), { ...G, kol: '#D5BCB0' }], ['warstwa-wlokien-promienistych-blony-bebenkowej', 0, el(1, .95), { w: at(1, -38, 26) }], [0, 'm-splotowate', el(2, .97), { ...G, kol: '#D5BCB0' }], ['warstwa-wlokien-okreznych-blony-bebenkowej', 0, el(2, .95), { w: at(2, -40, 24) }],
+    ['pierscien-wloknisto-chrzastkowy', 'chrzastka', [pier(1), pier(2)], { w: at(1, 55, 8), kol: '#D5DDD6', brzeg: ['#7C8C8A', .6, .5], wys: 1.2 }], ['trojkat-miedzypromienisty', 0, [at(1, -24, -54), at(1, 26, -54), at(1, 12, -22), at(1, -2, -22)], { w: at(1, -8, -46) }],
+    ['warstwa-sluzowa-blony-bebenkowej', 'sluz', el(3), { ...G, w: at(3, 36, 26), kol: '#E5A79D', wys: 1 }], LEJ(3), [0, 'tet', zyl(3, [[[50, -28], [36, -20], [22, -6]], [[54, 14], [38, 14], [22, 14]], [[24, 56], [18, 42], [10, 28]], [[-24, 54], [-18, 40], [-8, 26]], [[-54, 10], [-38, 10], [-20, 12]], [[-46, -34], [-34, -24], [-18, -8]]], [1, .7, .3]), { kryc: .6 }],
+    ['rekojesc-mloteczka', 'kosc', pas(mlot, [5.4, 5, 4.4, 7.4]), { w: at(3, 6, -14), wl: 'wzdluz', wys: 2, brzeg: ['#8C7352', .6, .5] }], ['wyrostek-boczny-mloteczka', 'kosc', elipsa(...at(3, 9, -48), 5, 4.2), { w: at(3, 9, -49), wys: 2 }], ['pepek-blony-bebenkowej', 0, SR.map((_, i) => elipsa(...at(i, 3, 11), 6, 6)), { w: at(0, 3, 12) }],
+    ['czesc-wiotka-blony-bebenkowej', 'skora', wiot(0), { w: at(0, -8, -60), kol: '#F0C9B3', miekko: 1.4, brzeg: ['#A06B58', .6, .5] }], [0, 'sluz', wiot(3), { kol: '#EFC3B9', miekko: 1.4, brzeg: ['#A06B58', .6, .5] }], ['blona-bebenkowa', 0, [el(0), el(3)], { w: at(0, 40, 26) }], ['czesc-napieta-blony-bebenkowej', 0, [el(1, .96)], { w: at(1, 34, 32) }],
+  ],
+  wierzch: [['pasma', PROM, { grub: 1.5, zwez: .45, kol: '#F5EAD9', cien: '#A08468' }], ['pasma', OKR, { grub: 1.35, kol: '#F5EAD9', cien: '#A08468' }]],
+});

@@ -248,6 +248,7 @@ class Obraz:
         f = gauss(s.rng.standard_normal(a.shape[1]).astype('f4'), 1.1*s.px); f = f/f.std(); c = rgb(barwa)*(1-.36*gl+.05*f[None])[..., None]; c = mieszaj(c, rgb('#7E5044'), np.exp(-((1-gl)*gr/.7)**2)*.6); kr = do*(do > a); A = s.a; na = kr+A*(1-kr); s.kol[:] = np.where(na[..., None] > 1e-4, (c*kr[..., None]+s.kol*(A*(1-kr))[..., None])/np.maximum(na, 1e-4)[..., None], s.kol); s.a[:] = na; s.h *= 1-kr; s.g *= 1-kr; s.krawedz = a
     def pasma(s, w, o):
         """pasma włókien wzdłuż linii: szer – szerokość pasma [początek, koniec], ile – nitek, kol, sila; wachlarz: szerokość zmienia się po drodze"""
+        if o.get('zbior'): return s.nitki(w, o)
         L = np.asarray(w['k'][0], 'f4'); sz = np.atleast_1d(o.get('szer', 6)).astype('f4'); ile = int(o.get('ile', 14)); kol = rgb(o.get('kol', '#FBF3E6')); cie = rgb(o.get('cien', '#A98672')); si = o.get('sila', .5); gr = o.get('grub', .5); rng = np.random.default_rng(zlib.crc32(json.dumps(w['k'][0][:3]).encode()))
         t = np.gradient(L, axis=0); t /= np.maximum(np.hypot(*t.T), 1e-6)[:, None]; n = np.stack([-t[:, 1], t[:, 0]], 1); u = np.linspace(0, 1, len(L)); W = np.interp(u, np.linspace(0, 1, len(sz)), sz); N = 2; mar = float(sz.max())+4; lo = np.floor((L.min(0)-mar-[s.x0, s.y0])*s.px).astype(int); hi = np.ceil((L.max(0)+mar-[s.x0, s.y0])*s.px).astype(int); lo = np.maximum(lo, 0); hi = np.minimum(hi, [s.W, s.H])
         if (hi-lo).min() < 2: return
@@ -261,6 +262,18 @@ class Obraz:
             m = np.asarray(im, 'f4')/255; m = gauss(m.reshape(m.shape[0]//N, N, m.shape[1]//N, N).mean((1, 3)), .35*s.px*.4); sl = (slice(lo[1], hi[1]), slice(lo[0], hi[0])); kr = m*si*(1 if znak > 0 else .55)*(1 if o.get('poza') else s.a[sl])
             if o.get('poza'): s.a[sl] = np.maximum(s.a[sl], np.clip(kr*1.6, 0, 1)*(s.a[sl] < .99)+s.a[sl]*(s.a[sl] >= .99))
             s.kol[sl] = mieszaj(s.kol[sl], barwa, kr); s.h[sl] += znak*kr*.5
+    def nitki(s, w, o):
+        """wiele osobnych włókien naraz: każda linia raz, z cieniem z prawej u dołu; grub – grubość, zwez – ile zostaje na końcu (1 – bez zwężenia)"""
+        P = [np.asarray(q, 'f4') for q in w['k'] if len(q) > 1]; A = np.concatenate(P); mar = 3; N = 3; gr = o.get('grub', .8); si = o.get('sila', .9); zw = o.get('zwez', 1); rng = np.random.default_rng(len(P)); lo = np.maximum(np.floor((A.min(0)-mar-[s.x0, s.y0])*s.px).astype(int), 0); hi = np.minimum(np.ceil((A.max(0)+mar-[s.x0, s.y0])*s.px).astype(int), [s.W, s.H])
+        if (hi-lo).min() < 2: return
+        U = [(rng.uniform(.75, 1.25), rng.uniform(.62, 1)) for _ in P]; sl = (slice(lo[1], hi[1]), slice(lo[0], hi[0]))
+        for barwa, dx, si_, g_ in ((rgb(o.get('cien', '#8E6E5A')), .32*gr, .6, 1.15), (rgb(o.get('kol', '#F2E6D4')), 0, 1, 1)):
+            im = Image.new('L', tuple(int(v) for v in (hi-lo)*N)); dr = ImageDraw.Draw(im)
+            for q, (g, v) in zip(P, U):
+                q = ((q+dx-[s.x0, s.y0])*s.px-lo)*N; n = len(q)-1
+                for i in range(n): dr.line([tuple(q[i]), tuple(q[i+1])], fill=int(255*v), width=max(1, int(round(gr*g*g_*(1+(zw-1)*(i+.5)/n)*s.px*N))))
+            m = np.asarray(im, 'f4')/255; m = m.reshape(m.shape[0]//N, N, m.shape[1]//N, N).mean((1, 3)); kr = m*si*si_*(1 if o.get('poza') else s.a[sl]); s.kol[sl] = mieszaj(s.kol[sl], barwa, kr); s.h[sl] += (.5 if si_ == 1 else -.35)*m*min(gr, 1.4)
+            if o.get('poza'): s.a[sl] = np.maximum(s.a[sl], kr)
     def gotowe(s, z):
         """światło, drobne naczynia, krawędź preparatu"""
         px = s.px; a = s.a; rng = np.random.default_rng(3); kol = s.kol; naczynka = z.get('naczynka', 1)
