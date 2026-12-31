@@ -47,6 +47,10 @@ export const Wybor = {
     return nb;
   },
   brylaStruktura(B) { const N = this.nazwyBryly(B), S = (this.sk && N.find(S => this.sk.has(S.klucz))) || N[0]; return S && !S.grupa ? S.klucz : null; },
+  /** bryły struktury, które liczą się w tej okolicy zmysłów: gdy ma tu własny kształt (skóra przy uchu i klocek skóry na dłoni), obrazy z innych okolic nie biorą udziału w zaznaczeniu ani w kadrze */
+  brylyTu(S) {
+    const L = S.bryly || [], q = this.sk && this.okolicaTeraz(); if (!q || q.tryb !== 'zmysly' || L.length < 2 || !this.gdzieBryla) return L; const k = '-' + this.okol.slice(2), moje = L.filter(b => !this.plyty.has(b) && (this.gdzieBryla.get(b) || []).some(p => p.startsWith('bryly-') && p.endsWith(k))); return moje.length ? L.filter(b => this.plyty.has(b) || moje.includes(b)) : L;
+  },
   /** wszystkie nazwy bryły, od najwęższej: struktury (np. głowa jądra ogoniastego), potem nazwy zbiorcze (jądro ogoniaste, jądra podstawne) */
   nazwyBryly(B) {
     const m = this.D.brylaSt || (this.D.brylaSt = new Map()); if (m.ile !== this.D.st.size) { m.clear(); m.ile = this.D.st.size; const dod = (b, S) => { const L = m.get(b) || m.set(b, []).get(b); if (!L.includes(S)) L.push(S); }, ile = S => (S.bryly || []).filter(b => !this.plyty.has(b)).length || 1; for (const S of [...this.D.st.values()].sort((a, b) => ile(a) - ile(b))) if (S.bryly) for (const b of S.bryly) dod(b, S); for (const G of [...this.D.grupy.values()].sort((a, b) => a.czl.length - b.czl.length)) { for (const b of G.bryly || []) dod(b, G); for (const k of G.czl) for (const b of (this.D.st.get(k) || {}).bryly || []) dod(b, G); } }
@@ -91,8 +95,8 @@ export const Wybor = {
     for (const e of E) if (e) { const n = e.nr, r = R[n]; this.wyrC[n] = r ? 1 : 0; s.ust(n, 8, r ? this.odM[n] : 0); s.ust(n, 9, r ? this.doM[n] : e.dl); s.ust(n, 10, this.W.grubosc.poziomy[r === 1 || r === 2 ? 1 : e.poziom] || 1); s.ust(n, 7, r ? e.D0 : -1); } this.przygas();
     // unerwiane mięśnie: własne i wszystkich gałęzi
     const mi = new Set(), poz = new Set(), strony = y.str === 'S' ? ['L', 'P', 'S'] : [y.str, 'S']; const zb = S => { for (const m of S.miesnie || []) for (const q of strony) mi.add(m + '|' + q); }; y.L.forEach(zb); for (let n = 0; n < R.length; n++) if (R[n] === 3 && E[n]) zb(E[n].S);
-    if (mi.size / strony.length > this.W.poWyborze.miesniNajwyzej) mi.clear(); y.miesnie = mi; for (const m of mi) for (const p of (this.gdzieBryla && this.gdzieBryla.get(m.split('|')[0])) || []) if (!(this.D.spis.paczki[p].lod > 0)) poz.add(p); y.pakMiesni = poz; y.bryly = new Set([...y.L, ...(y.grupa ? [y.grupa] : [])].flatMap(S => (S.bryly || []).flatMap(b => (this.plyty.has(b) ? ['L', 'P', 'S'] : strony).map(q => b + '|' + q))));        // na przekroju świecą pola po obu stronach
-    for (const S of y.L) for (const b of S.bryly || []) for (const q of strony) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) y.b = y.b ? suma(y.b, B.b) : B.b.slice(); }
+    if (mi.size / strony.length > this.W.poWyborze.miesniNajwyzej) mi.clear(); y.miesnie = mi; for (const m of mi) for (const p of (this.gdzieBryla && this.gdzieBryla.get(m.split('|')[0])) || []) if (!(this.D.spis.paczki[p].lod > 0)) poz.add(p); y.pakMiesni = poz; y.bryly = new Set([...y.L, ...(y.grupa ? [y.grupa] : [])].flatMap(S => this.brylyTu(S).flatMap(b => (this.plyty.has(b) ? ['L', 'P', 'S'] : strony).map(q => b + '|' + q))));        // na przekroju świecą pola po obu stronach
+    for (const S of y.L) for (const b of this.brylyTu(S)) for (const q of strony) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) y.b = y.b ? suma(y.b, B.b) : B.b.slice(); }
     for (const S of y.L) if (S.p) { const q = this.punktMiejsca(S, y.str); y.b = y.b ? suma(y.b, [...q, S.prom || 6]) : [...q, S.prom || 6]; }
     this.obszar(y); this.tloCele(); this.dociagnij();
   },
@@ -136,7 +140,7 @@ export const Wybor = {
     const y = this.wyb, E = this.D.E, W = [], D = [], dod = (T, n, a = 0, b = 1e9) => { const o = os(E[n]), k = Math.max(1, Math.floor(o.n / 8)); for (let i = 0; i < o.n; i += k) if (o.s[i] >= a - 1 && o.s[i] <= b + 1) T.push([o.P[3 * i], o.P[3 * i + 1], o.P[3 * i + 2]]); if (o.dl >= a && o.dl <= b + 1) T.push([o.P[3 * o.n - 3], o.P[3 * o.n - 2], o.P[3 * o.n - 1]]); };
     for (const S of y.L) {
       if (S.p) { const q = this.punktMiejsca(S, y.str), r = (S.prom || 6) * 5; for (const d of [[r, 0, 0], [-r, 0, 0], [0, 0, r], [0, 0, -r]]) W.push(d.map((v, i) => q[i] + v)); } for (const n of [...(S.nry[y.str] || []), ...S.nry.S]) dod(W, n);
-      for (const b of [...(S.bryly || []), ...(y.zGalka ? ['twardowka', 'rogowka'] : [])]) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(8, B.b[3] * 1.5))); }
+      for (const b of [...this.brylyTu(S), ...(y.zGalka ? ['twardowka', 'rogowka'] : [])]) for (const q of [y.str, 'S']) { const B = this.bl.get(b + '|' + q); if (B && !B.wid) for (const d of [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]) W.push(d.map((v, i) => B.b[i] + B.o3[i] + v * Math.max(8, B.b[3] * 1.5))); }
     }
     if (this.W.poWyborze.kadr !== 'przebieg' || y.grupa || y.L[0].p) return W;
     const dalej = n => { const e = E[n]; return !!e && (this.rola[n] === 1 || (this.rola[n] === 3 && (e.poziom <= y.L[0].poziom || (e.odN >= 0 && (e.pocz === 1 || e.odU > .93) && dalej(e.odN))))); };             // gałęzie, na które nerw się dzieli na końcu, są jego dalszym ciągiem (n. promieniowy aż do ręki)

@@ -26,9 +26,9 @@ for k, (pl, p) in N.items(): tk(O, pl, 'malzowina-'+k, M['malzowina-'+k], SKORA,
 O.z_podstawy('małżowina uszna', *MAL, poziom=2); tk(O, 'małżowina uszna', 'malzowina-tyl', M['malzowina-tyl'], SKORA, RUM, nowa=False, grupa='malzowina')
 tk(O, 'skóra', 'skora-skroniowa', M['skora-skroniowa'], SKORA, RUM, nowa=False); tk(O, 'tkanka podskórna', 'podskorna-skroniowa', M['podskorna-skroniowa'], '#EAD3A0', '#C99A5C', nowa=False)
 tk(O, 'chrząstka małżowiny usznej', 'malzowina-chrzastka', M['malzowina-chrzastka'], CHRZ, CHRZ2, nowa=False); tk(O, 'chrząstka przewodu słuchowego', 'przewod-chrzastka', M['przewod-chrzastka'], CHRZ, CHRZ2, poziom=3)
-# bok głowy wokół małżowiny: krzywizna ze skóry postaci, ku brzegowi zanika (barwa2='zanik' – pole w bryły to krycie)
+# bok głowy wokół małżowiny: krzywizna ze skóry postaci, ku brzegowi zanika (barwa2='zanik' – pole w bryły to krycie); bez nazwy, bo to tło małżowiny
 mies_ = lambda a, b, u: '#'+''.join('%02X' % round(255*((1-u)*(int(a[i:i+2], 16)/255)**2.2+u*(int(b[i:i+2], 16)/255)**2.2)**(1/2.2)) for i in (1, 3, 5))
-tk(O, 'skóra', 'skora-otwarta', PL['skora-otwarta'], SKORA, RUM, nowa=False); tk(O, 'tkanka podskórna', 'podskorna-otwarta', PL['podskorna-otwarta'], '#EAD3A0', '#C99A5C', nowa=False); tk(O, 'skóra', 'plat-skora', PL['plat-skora'], mies_(SKORA, RUM, .151), 'zanik', nowa=False); tk(O, 'tkanka podskórna', 'plat-podskorna', PL['plat-podskorna'], '#EEDDB6', 'zanik', nowa=False)
+tk(O, None, 'skora-otwarta', PL['skora-otwarta'], SKORA, RUM); tk(O, None, 'podskorna-otwarta', PL['podskorna-otwarta'], '#EAD3A0', '#C99A5C'); tk(O, None, 'plat-skora', PL['plat-skora'], mies_(SKORA, RUM, .151), 'zanik'); tk(O, None, 'plat-podskorna', PL['plat-podskorna'], '#EEDDB6', 'zanik')
 # ——— przewód słuchowy zewnętrzny ———
 tk(O, 'przewód słuchowy zewnętrzny chrzęstny', 'przewod-chrzestny', W['przewod-chrzestny'], '#D8A48E', '#B97A68', zr=OE, poziom=3); tk(O, 'przewód słuchowy zewnętrzny chrzęstny', 'przewod-wejscie', M['przewod-chrzestny-skora'], '#D29C87', '#A8705F', nowa=False)
 tk(O, 'przewód słuchowy zewnętrzny kostny', 'przewod-kostny', W['przewod-kostny'], '#D8A48E', '#A9695A', zr=OE, poziom=3); tk(O, 'kość skroniowa', 'ucho-kosc', W['kosc-skroniowa'], KOSC, KOSC2, nowa=False)
