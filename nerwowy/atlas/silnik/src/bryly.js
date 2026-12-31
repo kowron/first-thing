@@ -30,7 +30,7 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  float a=smoothstep(.04,.86,vC.x);
  if(ro==7.&&vC.y<.995){float u=vC.y*140.,w=sin(u*6.2832)*.6+sin(u*14.1+vW.z*.2)*.25;b*=1.+w*.055;}
  if(ro==8.)b=mix(b,vE.rgb,vC.y);                                                                                                  // tkanka dwubarwna: druga barwa według pola w bryły
- if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro==8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
+ if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro>=8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}
@@ -39,7 +39,8 @@ const FPEL = `${WSP}
 void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normalize(-vP);float nv=clamp(dot(N,V),0.,1.),a=1.;
 #ifdef SIATKA
  // pojawianie się warstwy: pokrycie próbek (MSAA) z drobnym rozrzutem; okno: gładki, wąski brzeg, a w środku tej powierzchni nie ma (rysuje ją przebieg „szkło”)
- a=vA.x;if(a<.995){float q=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));a=clamp(a+(q-.5)*.22,0.,1.);}a*=smoothstep(.42,.58,okno());if(a<.06)discard;
+ a=vA.x;if(floor((vE.w+.01)*.125)==9.)a*=vC.y;if(a<.995){                                                       // materiał 9: tkanka zanikająca ku brzegowi, pole w bryły = krycie
+  float q=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));a=clamp(a+(q-.5)*.22,0.,1.);}a*=smoothstep(.42,.58,okno());if(a<.06)discard;
 #endif
  wy=vec4(sr(cienNerwu(stany(cieniuj(N,V),nv),-vP.z,gl_FragCoord.xy/uEkran)),a);}`;
 // szkło: uRodz 0 – zwykłe (kość, mięsień), 1 – z odbiciami (mózgowie), 2 – skóra: cienka błona, widać tylko brzeg i odbicia
@@ -53,7 +54,7 @@ void main(){if(vNT<.5)tnij(vW);vec3 N=normalize(gl_FrontFacing?vN:-vN),V=normali
 #ifdef SZKLO
  a=(.18+.5*f)*(1.-smoothstep(.42,.58,okno()));if(a<.004)discard;
 #else
- a*=mix(okno(),1.,.45);
+ a*=mix(okno(),1.,.45);if(floor((vE.w+.01)*.125)==9.)a*=vC.y;
 #endif
  wy=vec4(c,clamp(a,0.,1.));}`;
 const FPUSTY = `${WSP}void main(){if(vNT<.5)tnij(vW);
