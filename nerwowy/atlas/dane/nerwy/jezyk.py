@@ -22,7 +22,7 @@ b('brodawki okolone', 'blok-brodawka', '#E9BCB1', '#B9625A', nowa=False); b(None
 O.z_podstawy('kubki smakowe', poziom=4)                                                # kształt mają tylko na przekroju brodawki
 ro = C0+Q['u']*1.38-Q['v']*.45; O.miejsce('rowek brodawki okolonej', tuple(float(x) for x in ro), prom=.35, poziom=4)
 # ——— widoki ———
-O.dodaj_widok('brzeg', 'brzeg języka', az=104, el=16, cel=(15, -133, 1455), szer=40, wys=28, gleb=False, tlo=tlo(*GRZBIET), podpisy=['brodawki liściaste', 'brodawki okolone', 'brodawki grzybowate', 'brodawki nitkowate'], tel=dict(cel=(15, -133, 1454), szer=27, wys=42))
+O.dodaj_widok('brzeg', 'brzeg języka', az=104, el=16, cel=(13.3, -130.2, 1458.5), szer=77.6, wys=56.9, tel=dict(cel=(17.2, -129.3, 1443.3), szer=76.6, wys=116.3), pion=dict(cel=(12.6, -130.4, 1460.8), szer=63.2, wys=113.1), niski=dict(cel=(13.6, -130.1, 1457.3), szer=90.5, wys=39.2), trwaly=1, gleb=False, tlo=tlo(*GRZBIET), podpisy=['brodawki liściaste', 'brodawki okolone', 'brodawki grzybowate', 'brodawki nitkowate'])
 O.dodaj_widok('okolone', 'brodawki okolone', az=172, el=58, cel=(0, -127, 1463.5), szer=44, wys=31, gleb=False, tlo=tlo(*GRZBIET), podpisy=['brodawki okolone', 'rowek brodawki okolonej', 'brodawki nitkowate', 'brodawki grzybowate'], tel=dict(cel=(0, -127, 1463.5), szer=36, wys=54))
 import io; from PIL import Image
 ks_ = tuple(Q['ks']); nn = np.cross(Q['u'], Q['v']); nn = nn*np.sign(nn[0]); plaster(O, 'brodawka', Q['p0'], Q['u'], Q['v'], np.asarray(Image.open(io.BytesIO(Q['zdj'].tobytes())), 'f4')/255, {str(n): np.unpackbits(Q[f'm{i}'])[:ks_[0]*ks_[1]].reshape(ks_).astype(bool) for i, n in enumerate(Q['nazwy'])}, float(Q['px']), normalna=nn, spod=True)
