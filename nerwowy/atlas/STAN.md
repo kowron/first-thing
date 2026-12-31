@@ -181,6 +181,15 @@
   - **Silnik, kadr po wyborze** (`kadruj`): długa droga, która wymagałaby dużego oddalenia, zostaje w kadrze widoku (nie dotyczy `moje=2`).
   - **Silnik, zastępcze mózgowie** (`tloCele`): dawne mózgowie świeci tylko wtedy, gdy widok potrzebuje wspólnej podstawy i jeszcze jej nie ma. Wcześniej w widoku, który jej nie używa, zostawało na stałe.
   - **Napisy** (`okno`): na telefonie w okolicach mózgowia kropka stoi co najmniej 34 px nad dołem. **Powłoka** (`marginesy`): na tablecie w pionie niska karta zabiera miejsce u góry, a nie z prawej; wysoka (ponad 46% ekranu) jak dawniej.
+- 31.12 – **ODCHUDZANIE OKOLIC** (zmiany w silniku, wygląd bez zmian; zrzuty `wizja/waga-*-przed-po.jpg`). Najcięższa okolica w pomiarze całego atlasu ma teraz 408 tys. trójkątów (było 2140).
+  - **Główna przyczyna**: wycinki mózgowia (wnętrze móżdżku, ścięty pień, połowa pnia), raz wczytane, zostawały na całej postaci i we wszystkich okolicach obwodowych. Teraz poza swoją okolicą bez pytania widać tylko bryły wspólne (pole `wspolna`: paczki wejściowe i `bryly-pien`).
+  - **Szkło w tle** o kryciu do .3 (`LEKKIE` w `odkrywanie.js`) rysuje się ze zgrubnego kształtu, a okolica, w której cała paczka dokładnych kości jest takim szkłem, w ogóle jej nie pobiera.
+  - **Pobieranie** (`potrzebna(id, paczka)`): liczy się to, co naprawdę się pokaże. Wcześniej grupa brył „skora” myliła się z warstwą „skora” i każda okolica szyi i twarzy ściągała klocek skóry, ucho i język.
+  - `dom=2` działa także w okolicach obwodowych (`zbuduj.py`): cudzy obraz struktury pokazuje tylko ten, kto poda jego nazwę wprost.
+  - Okolice zmysłów nie pokazują pni nerwów z całego ciała także po wejściu z trybu „Układ nerwowy”.
+  - Dawna istota biała (paczka `mozg`) ma w silniku znak „~”, bo jej identyfikator powtarzał się z istotą białą wspólnej podstawy.
+  - **Pułapka**: nazwa bryły z „brak” w tle całej okolicy blokuje pobranie jej paczki także w widoku, który pokazuje ją przez grupę (pień na przekrojach) – takie wyjątki podawać w węźle nici albo w widoku.
+- 31.12 – **DROGA SŁUCHOWA** po kontroli anatomii (punkt 7): neuron II (ciemniejszy) kończy się w jądrach oliwki górnej, ciała czworobocznego i wstęgi bocznej po obu stronach, tam zaczyna się neuron III (jaśniejszy); część jego włókien omija wzgórek dolny.
 
 ## Pomiar płynności (wydanie robocze)
 
