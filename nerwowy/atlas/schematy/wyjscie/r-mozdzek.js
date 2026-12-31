@@ -155,8 +155,10 @@
     droga-mozdzkowo-siatkowa-gorna -> twor-siatkowaty [z4]
     jadro-wierzchu -> cialo-przypowrozkowe [z2]
     jadro-wierzchu#2 -> peczek-haczykowaty-mozdzku [z2 x3]
-    cialo-przypowrozkowe -> droga-mozdzkowo-przedsionkowa [z2 x3]
-    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-siatkowa-dolna [z2 x3]
+    cialo-przypowrozkowe -> droga-mozdzkowo-przedsionkowa [z2 x2]
+    cialo-przypowrozkowe -> droga-mozdzkowo-siatkowa-dolna [z2 x1]
+    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-przedsionkowa [z2 x1]
+    peczek-haczykowaty-mozdzku -> droga-mozdzkowo-siatkowa-dolna [z2 x2]
     droga-mozdzkowo-przedsionkowa -> jadra-przedsionkowe [z2 x3]
     droga-mozdzkowo-siatkowa-dolna -> twor-siatkowaty [z2 x3]
   `,grupy:{"jadro-czopowate":["jadro-zebate"],"jadro-kulkowate":["jadro-zebate"],"jadra-mozdzku":["jadro-zebate","jadro-wierzchu"],"cialo-rdzenne":["jadro-zebate"],"konar-dolny-mozdzku":["peczki-mozdzkowo-opuszkowe"],"mozdzek-dawny":["jadro-wierzchu"]}});var eo=d(k(),1),wo=(0,eo.polaczenia)({id:"s-konar-srodkowy-peczki",tytul:"Pęczki konaru środkowego",la:null,temat:["konar-srodkowy-mozdzku"],plansza:{na:"mozdzek",margines:215},kadr:[-68,8],strona:{"powierzchnia-dolna-mozdzku#2":-1,"wlokna-poprzeczne-mostu#2":-1,"wlokna-poprzeczne-mostu#3":-1},klamra:["konar-srodkowy-mozdzku"],gdzie:{"wlokna-poprzeczne-mostu":[-6,-24,-20.5],"wlokna-poprzeczne-mostu#2":[-8,-29,-29],"wlokna-poprzeczne-mostu#3":[-6,-26,-38],"peczek-gorny-konaru-srodkowego-mozdzku":[22,-36,-27],"peczek-gleboki-konaru-srodkowego-mozdzku":[15,-42,-29],"peczek-dolny-konaru-srodkowego-mozdzku":[15,-39,-39],"powierzchnia-gorna-mozdzku":[32,-70,-13.6,[5,5,1.6],20],"powierzchnia-dolna-mozdzku":[38,-70,-48,[5,5,1.6],-30],"powierzchnia-dolna-mozdzku#2":[17,-70,-55,[4,5,1.6],4]},tabela:1,uklad:`
