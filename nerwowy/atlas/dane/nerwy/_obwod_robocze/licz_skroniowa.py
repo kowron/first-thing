@@ -57,8 +57,16 @@ def nerwy():
     N['struna'] = jako(zloz(rura(kanalik(), .27, 9), tuple(W['struna-bebenkowa'][q_] for q_ in 'vtn')))
     N['strzemiaczkowy'] = jako(rura(linia([(33.4, -80.6, 1503.4), (32.9, -81.1, 1504.3), (32.2, -81.4, 1505.2)], .2), .22, 8))
     SLI = pien0(-1.0, -1.15, .8, [(21.0, -82.6, 1509.2), (21.9, -83.6, 1509.1)]); PG = pien(1.05, 1.0, .8, [(24.4, -81.4, 1511.0), (26.4, -81.6, 1510.9)]); PD = pien(1.1, -1.1, .8, [(24.2, -80.9, 1508.5), (26.0, -81.6, 1507.9)]); N['slimakowy'] = wiazka(SLI, rr(SLI, 1.18, 1.1), 9, .13); N['przedsionkowy'] = zlacz(wiazka(PG, rr(PG, .98, .84), 7, .14, .9, od=1.), wiazka(PD, rr(PD, .96, .74), 7, .14, .8, od=2.)); b_ = wczytaj_tk('ucho_preparat')['blona']; g = przytnij(np.c_[b_['v'], b_.get('w', np.zeros(len(b_['v'])))], b_['t'], b_['v'][:, 1]+87.4+.35*(b_['v'][:, 2]-1505), np.c_[b_['n'], np.zeros(len(b_['v']))], 0.); N['blona'] = dict(v=np.asarray(g[0])[:, :3], w=np.asarray(g[0])[:, 3], t=np.asarray(g[1]), n=np.asarray(g[2])[:, :3]/np.maximum(np.linalg.norm(np.asarray(g[2])[:, :3], axis=1), 1e-9)[:, None])          # przednia część błony bębenkowej zdjęta: widać rękojeść młoteczka i strunę
+    # nerw przewodu słuchowego zewnętrznego: gałązka po górnej ścianie, od granicy części chrzęstnej do błony, i gałąź błony bębenkowej na jej powierzchni bocznej
+    V_ = U['przewod-sluchowy-zewnetrzny']['v']; kr = np.array([0, .62, .78]); P = []
+    for x in (50.6, 48, 45, 42, 39, 36.6): m = V_[np.abs(V_[:, 0]-x) < .6]; c = m.mean(0); q = m[int(np.argmax(((m-c)/np.linalg.norm(m-c, axis=1)[:, None])@kr))]; P.append((x, *(q+kr*.28)[1:]))
+    g = linia([(53.4, P[0][1]-1.2, P[0][2]+.5), (52, P[0][1]-.4, P[0][2]+.3), *P], .3); N['przewodu-zewn'] = jako(rura(g, np.linspace(.20, .15, len(g)), 8)); d_ = N['blona']; z_ = lambda y, z: d_['v'][int(np.argmin(np.hypot(d_['v'][:, 1]-y, d_['v'][:, 2]-z)-.0*d_['v'][:, 0]))]+[.16, 0, 0]
+    gal = lambda L, r: rura(linia(L, .2), r, 6); G = [tuple(z_(y, z)) for y, z in ((-85.4, 1507.4), (-85.6, 1506.2), (-85.9, 1504.9), (-86.1, 1503.6))]; N['galaz-blony'] = jako(gal([P[-1], tuple(np.array(P[-1])*.45+np.array(G[0])*.55+[.1, 0, .1]), *G], .14))
     return N
-def maluj():
+def podklad(v, t, n, pola, glebia, ile=.035):
+    """pasek tej samej powierzchni tuż pod granicami nazwanych części: na stykach nie widać włosowatych szpar"""
+    k = np.argmax(np.stack(list(pola.values()), 1), 1); w = poszerz(t, (k[t] != k[t[:, :1]]).any(1), len(v), 2) & (glebia[t] > .3).all(1); return wez(v-n*ile, t, w, n)
+def maluj(zapis=True):
     """etap 2: malowanie cięcia, siatka cięcia, nerwy, części kości, zacienienie → bryly/skroniowa.npz, skroniowa_obraz.webp"""
     U0, V0, U1, V1, PX = OKNO; P = Ciecie(U1-U0, V1-V0, PX, 31); x, z = P.X+U0, P.Y+V0; Q = np.load(f'{ROB}/skroniowa_ciecie.npz'); k, jm, ew, bl = (Q[q] for q in ('k', 'jm', 'ew', 'bl')); m = k < 0
     zb = .62+.35*gst(1512, 1524, z)*gst(50, 56, x)+5.*gst(2.95, 2.0, bl)+1.2*gst(1.6, .6, ew)+.55*gst(37, 41, x)*gst(1502, 1497, z); b, h = P.kosc(m, zb); b = b*.80+np.array([.885, .815, .69], 'f4')*.20; h = .62+(h-.62)*.85; P.kol[:] = (.72, .56, .47); P.h[:] = .4; P.klad(np.ones(P.ks), b, h)
@@ -71,17 +79,20 @@ def maluj():
     e = np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]); u_, i_, il = np.unique(np.sort(e, 1), axis=0, return_index=True, return_counts=True); e = e[i_[il == 1]]; m_ = len(v); br = np.unique(e); na = np.full(m_, -1); na[br] = np.arange(len(br)); d_ = v[e[:, 1]]-v[e[:, 0]]; zw = np.cross(d_, nn[e[:, 0]]); nb = np.zeros((len(br), 3)); [np.add.at(nb, na[e[:, q_]], zw) for q_ in (0, 1)]; nb /= np.maximum(np.linalg.norm(nb, axis=1), 1e-9)[:, None]; L_ = len(br); a_, b_ = na[e[:, 0]], na[e[:, 1]]          # brzeg cięcia zawinięty w głąb: bez szpar między cięciem a ścianami jam
     t = np.concatenate([t, np.c_[m_+a_, m_+L_+a_, m_+b_], np.c_[m_+b_, m_+L_+a_, m_+L_+b_]]); v = np.concatenate([v, v[br], v[br]-nn[br]*.34-nb*.16]); nz = nn[br]*.75+nb*.65; nz /= np.linalg.norm(nz, axis=1)[:, None]; nn = np.concatenate([nn, nz, nz]); CI = dict(v=v, t=t, n=nn, p=np.concatenate([v[:m_], v[br]-nb*.10, v[br]-nb*.16])); log('cięcie', len(t))
     # części kości
-    E = np.load(f'{ROB}/skroniowa_etap.npz'); v, t, n = E['v'], E['t'], E['n']; jmv, ewv, blv = E['fp'].T; d7 = cKDTree(L7[int(np.argmin(np.abs(L7[:, 0]-21.4))):-34]).query(v)[0]; OP = linia(OS[1:], .25); dp, ip = cKDTree(OP).query(v); wn = (n*(OP[ip]-v)).sum(1)/np.maximum(dp, 1e-6)
+    E = np.load(f'{ROB}/skroniowa_etap.npz'); v, t, n = E['v'], E['t'], E['n']; ij = tuple(np.clip(np.rint((v[:, [0, 2]]-[gx[0], gz[0]])/H).astype(int), 0, np.array(FF.shape)-1).T); gn = GN[ij]; glebia = (v[:, 1]-f_(v[:, 0], v[:, 2]))/gn; v = v+np.stack([-GFx[ij]/gn, 1/gn, -GFz[ij]/gn], 1)*(gst(.10, .03, glebia)*.07)[:, None]          # kość pod malowanym cięciem cofnięta o włos, żeby nie przebijała
+    jmv, ewv, blv = E['fp'].T; d7 = cKDTree(L7[int(np.argmin(np.abs(L7[:, 0]-21.4))):-34]).query(v)[0]; OP = linia(OS[1:], .25); dp, ip = cKDTree(OP).query(v); wn = (n*(OP[ip]-v)).sum(1)/np.maximum(dp, 1e-6)
     K_ = nd.map_coordinates(np.load(f'{ROB}/kosc_{H}.npz')['E'], ((v-S.p0)/H).T, order=1); pola = {'kosc': np.full(len(v), 0.), 'jama': .75-np.where(v[:, 0] < 43, jmv, 9.), 'przewod-zewn': .95-np.where((v[:, 0] > 33.5) & (v[:, 0] < 51), ewv, 9.), 'kanal': 1.5-d7, 'slimak': .5-np.where((v[:, 0] < 28.9) & (v[:, 1] < -80), blv, 9.), 'przewod-wewn': np.where((wn > .25) & (v[:, 0] < 24), 4.6-dp, -9.), 'komorki': np.where((K_ < -1.5) & (ewv > 1.6) & (v[:, 0] > 35) & (v[:, 2] < 1515) & (v[:, 2] < 1476+90), np.minimum(-K_-1.1, 2.), -9.)}
     for q in pola: pola[q] = np.clip(pola[q], -3, 3)
-    pola['komorki'] = np.minimum(pola['komorki'], .6); C_ = czesci(v, t, n, pola); [print(q, len(w['t'])) for q, w in C_.items()]
+    pola['komorki'] = np.minimum(pola['komorki'], .6); C_ = czesci(v, t, n, pola); C_['kosc'] = jako(zloz(tuple(C_['kosc'][e] for e in 'vtn'), podklad(v, t, n, pola, glebia))); [print(q, len(w['t'])) for q, w in C_.items()]
     N = nerwy(); W = wczytaj_tk('ucho_tkanka'); kost = [(W[q]['v'], W[q]['t']) for q in ('mloteczek', 'kowadelko', 'strzemiaczko')]; al = [(b_['v'], b_['t']) for b_ in (*C_.values(), CI, *N.values())]+kost; R = scena(al); out = {}
     for q, b_ in {**C_, **N}.items():
         a_ = cienie(R, b_['v'], b_['n'], 9., 64); c = {**{e: b_[e] for e in 'vtn'}, 'a': np.clip(.20+.84*a_, 0, 1) if q in C_ else np.clip(.34+.70*a_, 0, 1)}
         if q in C_: c['w'] = np.clip((.80-a_)*1.1+.06*szum_pow(b_['v'], 3., 4), 0, .9)
         elif 'w' in b_: c['w'] = b_['w']
         out[q] = c
-    R_ = zapisz_obraz(D/'bryly/skroniowa_obraz.webp', [P], 80)[0]; CI['u'] = np.c_[R_[0]+(CI['p'][:, 0]-U0)*R_[2], R_[1]+(CI['p'][:, 2]-V0)*R_[3]]; CI['a'] = np.clip(.42+.60*cienie(scena([(b_['v'], b_['t']) for b_ in N.values()]+kost+[(CI['v'], CI['t'])]), CI['v'], CI['n'], 6., 48), 0, 1); out['ciecie'] = CI; zapisz_tk('skroniowa', out, krok=.005)
+    CI['pl'] = CI['p'][:, [0, 2]]-[U0, V0]; CI['a'] = np.clip(.42+.60*cienie(scena([(b_['v'], b_['t']) for b_ in N.values()]+kost+[(CI['v'], CI['t'])]), CI['v'], CI['n'], 6., 48), 0, 1); out['ciecie'] = CI
+    if not zapis: return out, P          # obraz okolicy jest wspólny: z dalszymi widokami składa go licz_skroniowa2.py
+    R_ = zapisz_obraz(D/'bryly/skroniowa_obraz.webp', [P], 80)[0]; CI['u'] = np.c_[R_[0]+CI['pl'][:, 0]*R_[2], R_[1]+CI['pl'][:, 1]*R_[3]]; zapisz_tk('skroniowa', out, krok=.005)
 OKNO = 2., 1476., 68., 1552., .08
 if __name__ == '__main__':
     if not os.path.exists(f'{ROB}/skroniowa_ciecie.npz') or '--od-nowa' in ARG: bryly()
