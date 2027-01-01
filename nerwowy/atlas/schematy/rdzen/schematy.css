@@ -140,7 +140,7 @@
 /* przekrój: kropka przy strukturze, której nazwa pokazuje się dopiero po dotknięciu */
 .an-schemat .sch-kropka.sch-szcz { fill: #6A4BA3; }
 /* telefon: numer na rysunku narządu i przy nazwie pod nim */
-.an-schemat .sch-numer { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.3; } .an-schemat .sch-nap-nr { font: 700 11px/1 var(--tekst); fill: #4A2E88; } .an-schemat .sch-jest-wybor .sch-wyb .sch-numer { fill: #6A4BA3; stroke: #4A2E88; } .an-schemat .sch-jest-wybor .sch-wyb .sch-nap-nr { fill: #fff; }
+.an-schemat .sch-numer { fill: #FDFBFF; stroke: #8E74C4; stroke-width: 1.3; } .an-schemat .sch-nap-nr { font: 700 11px/1 var(--tekst); fill: #4A2E88; } .an-schemat .sch-tel .sch-nap-nr { font-size: 12px; } .an-schemat .sch-jest-wybor .sch-wyb .sch-numer { fill: #6A4BA3; stroke: #4A2E88; } .an-schemat .sch-jest-wybor .sch-wyb .sch-nap-nr { fill: #fff; }
 
 /* ——— malowane przekroje: obraz tkanki, a na nim niewidoczne pola; barwa wchodzi dopiero na wybraną strukturę (WIZJA.md, p. 20) ——— */
 .an-schemat .sch-tkanka { pointer-events: none; transition: opacity .3s; } .an-schemat .sch-odnosnik { pointer-events: none; } .an-schemat .sch-odnosnik-tlo { pointer-events: none; fill: none; stroke: #fff; stroke-width: 3.2; opacity: .5; }

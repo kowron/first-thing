@@ -56,7 +56,7 @@ function model(R, o, pole) {
 const lamNazwe = (t, n, cias) => { const w = naWiersze(t, n); return !cias || t.includes('|') || Math.max(...w.map(x => x.length)) <= n + 3 ? w : t.split(' ').reduce((L, s) => { const i = L.length - 1; if (i >= 0 && (L[i] + ' ' + s).length <= n + 2) L[i] += ' ' + s; else L.push(s); return L; }, []); };
 /** wszystkie położenia; pole { w, h, tel } – px, w których całość ma się zmieścić (ekran w pionie, telefon) */
 function uklad(M, o, mi, pole) {
-  const { W, P, pien, liscie, T, nacz } = M, waski = !!pole, zn = (waski ? (pole.tel ? 23 : 30) : 32) - (M.wezej || 0), cias = M.ciasno ? 1 : 0, MAKS = nacz ? 1e9 : waski ? (pole.tel ? 8 - 2 * cias : 10) : 10, Tn = Math.min(T, MAKS), szer = nacz ? og((waski ? 44 : 58) / T, 1.4, 3.4) : waski ? og((pole.tel ? 74 - 22 * cias : 110) / Tn, 2, 4.1) : og(150 / Tn, 2.6, 4.1), skok = szer + (nacz ? 0 : szer * .06), wielu = P.length > 1 || (P.length === 1 && !pien.id);
+  const { W, P, pien, liscie, T, nacz } = M, waski = !!pole, zn = (waski ? (pole.pion ? 18 : pole.tel ? 23 : 30) : 32) - (M.wezej || 0), cias = M.ciasno ? 1 : 0, MAKS = nacz ? 1e9 : waski ? (pole.tel ? 8 - 2 * cias : 10) : 10, Tn = Math.min(T, MAKS), szer = nacz ? og((waski ? 44 : 58) / T, 1.4, 3.4) : waski ? og((pole.tel ? 74 - 22 * cias : 110) / Tn, 2, 4.1) : og(150 / Tn, 2.6, 4.1), skok = szer + (nacz ? 0 : szer * .06), wielu = P.length > 1 || (P.length === 1 && !pien.id);
   // naczynie, od którego odchodzi pień: na wąskim ekranie biegnie z góry, żeby jego nazwa miała wolne miejsce nad rysunkiem i stała przy nim
   const zPionu = nacz && waski && P.length === 1 && !wielu, srodek = true;     // nazwa rozwidlenia, która nie mieści się na odcinku, stoi tuż za nim, we własnym wierszu
   let U; for (const gest of [0, 1, 2]) {
@@ -73,12 +73,12 @@ function uklad(M, o, mi, pole) {
     for (const q of L) q.nad0 = q.pod0 = 0; if (nacz && wielu) for (const w of pien.id ? [pien] : pien.gal) { const G = P.filter((_, i) => pienP(M, i) === w); if (G.length < 2) continue; const moje = [], licz = z => (z.gal.length ? z.bloki.forEach(licz) : moje.push(z)); licz(w); const chce = suma(G, q => 16 * naWiersze(q.napis, 17).length + (waski ? 30 : 46)), ma = suma(moje, q => q.tresc + 24); if (chce > ma) moje[0].nad0 = moje.at(-1).pod0 = (chce - ma) / 2; }
     const n = L.length, tr = suma(L, q => q.tresc + q.nad0 + q.pod0), brzeg = waski ? 14 : 48;
     // ——— skala: px na jednostkę (wąski ekran) albo wielkość kartki ———
-    const maly = !waski && tr + n * 14 < 330; let k = 1, pw = maly ? 1120 : 1280, ph = maly ? 700 : 800, gora = waski ? (zPionu ? 46 : 12) : 112, odst; if (waski) { k = og(pole.h / (tr + n * 20 + gora + brzeg), pole.tel ? .822 : .8, pole.tel ? .96 : 1.2); ph = pole.h / k; pw = pole.w / k; } odst = (ph - gora - brzeg - tr) / n; if (odst < 5 && gest < 2) continue; if (odst < 4) { ph += (4 - odst) * n; odst = 4; } const g = Math.min(odst, waski ? 34 : 30), wolne = ph - gora - brzeg - tr - n * g; let y = gora + wolne / 2; for (const q of L) { q.y = y + q.nad0 + (q.tresc + g) / 2; y += q.tresc + g + q.nad0 + q.pod0; }
+    const maly = !waski && tr + n * 14 < 330; let k = 1, pw = maly ? 1120 : 1280, ph = maly ? 700 : 800, gora = waski ? (zPionu ? 46 : 12) : 112, odst; /* małe drzewko na telefonie (z luźnymi odstępami zajmowało mniej niż pół ekranu): większe litery i wiersze rozsunięte na wysokość, zamiast wąskiego paska pośrodku */ const luzne = !!pole?.tel && (!!pole.pion || tr + n * 34 + gora + brzeg < pole.h * .6); if (waski) { k = og(pole.h / (tr + n * 20 + gora + brzeg), pole.tel ? .822 : .8, luzne ? 1.15 : pole.tel ? .96 : 1.2); ph = pole.h / k; pw = pole.w / k; } odst = (ph - gora - brzeg - tr) / n; if (odst < 5 && gest < 2) continue; if (odst < 4) { ph += (4 - odst) * n; odst = 4; } const g = Math.min(odst, luzne ? og((pole.h * .66 - tr) / n, 60, 170) : waski ? 34 : 30), wolne = ph - gora - brzeg - tr - n * g; let y = gora + wolne / 2; for (const q of L) { q.y = y + q.nad0 + (q.tresc + g) / 2; y += q.tresc + g + q.nad0 + q.pod0; }
     // grubość naczyń: tyle, żeby między wierszami został oddech
     const R1 = nacz ? og(.088 * (L.length > 1 ? (L.at(-1).y - L[0].y) / (L.length - 1) : 60), waski ? 2.5 : 2.8, waski ? 3.9 : 4.4) : 0;
     const yPnia = w => { if (!w.gal.length) return w.y; w.gal.forEach(yPnia); if (!w.id) return w.y = w.gal[0].y; if (w.sr) return w.y = w.sr.y; if (srodek && w.glowka) return w.y = w.wiersz.y; const ost = q => { while (q.gal.length) q = q.bloki.at(-1); return q.y; }, pie = q => { while (q.gal.length) q = q.bloki[0]; return q.y; }, a = w.G.length ? ost(w.G.at(-1)) : null, b = w.P.length ? pie(w.P[0]) : null; return w.y = a != null && b != null ? (a + b) / 2 : a != null ? a + 34 : b - 34; }; yPnia(pien);
     // ——— w poziomie: napis pnia, potem miejsca i odejścia po kolei; s – ile luzu ———
-    const szK = 8 + Math.max(...liscie.map(q => Math.max(...q.t1.map(t => mi.m(t, q.kl)), ...[].concat(q.t2 || []).map(t => mi.m(t, 'nap-m')), mi.m(q.t3, 'nap-la'))), ...L.filter(q => q.linie).map(q => Math.max(...q.linie.map(t => mi.m(t, 'nap'))) - 22), ...liscie.filter(q => q.plakietka).map(q => mi.m(q.plakietka, 'nap-m') + 14)), prawy = waski ? 12 - 2 * cias : 40, rurka = P.length === 1 && !wielu && !'jzsk'.includes(P[0].ro), X0 = waski ? (wielu ? (nacz ? og(Math.max(...P.flatMap(q => naWiersze(q.napis, 17).map(t => mi.m(t, 'nap-m ciemny')))) + 40 - 16 * cias, 108 - 16 * cias, 190) : 108 - 23 * cias) : P.length ? (rurka ? 30 : 42) : 14) : wielu ? 218 : rurka ? 78 : P.length ? 122 : 48; let KON = waski ? pw - prawy - szK - 28 + 4 * cias : og(pw - prawy - szK - 32, pw * .6, pw * .79);
+    const szK = pole?.pion ? 46 : 8 + Math.max(...liscie.map(q => Math.max(...q.t1.map(t => mi.m(t, q.kl)), ...[].concat(q.t2 || []).map(t => mi.m(t, 'nap-m')), mi.m(q.t3, 'nap-la'))), ...L.filter(q => q.linie).map(q => Math.max(...q.linie.map(t => mi.m(t, 'nap'))) - 22), ...liscie.filter(q => q.plakietka).map(q => mi.m(q.plakietka, 'nap-m') + 14)), prawy = waski ? 12 - 2 * cias : 40, rurka = P.length === 1 && !wielu && !'jzsk'.includes(P[0].ro), X0 = pole?.pion ? 74 : waski ? (wielu ? (nacz ? og(Math.max(...P.flatMap(q => naWiersze(q.napis, 17).map(t => mi.m(t, 'nap-m ciemny')))) + 40 - 16 * cias, 108 - 16 * cias, 190) : 108 - 23 * cias) : P.length ? (rurka ? 30 : 42) : 14) : wielu ? 218 : rurka ? 78 : P.length ? 122 : 48; let KON = waski ? pw - prawy - szK - 28 + 4 * cias : og(pw - prawy - szK - 32, pw * .6, pw * .79);
     const luk = (dy, s) => (waski ? og(.34 * Math.abs(dy), 34, 110) * (.7 + .3 * Math.min(1, s)) : og(.5 * Math.abs(dy), 58, 215) * (.62 + .38 * Math.min(1, s))), pol = q => Math.max(...naWiersze(q.napis, 18).map(t => mi.m(t, 'nap-m ciemny'))) / 2, m1 = waski ? .5 : 1, R0 = pole?.tel ? 13 - 4 * cias : 20;
     const rozstaw = (w, x, s) => {
       w.x = x; if (!w.id) return Math.max(...w.gal.map(q => rozstaw(q, nacz && wielu && !P.some((_, i) => pienP(M, i) === q) ? (waski ? 14 : 100) : x, s)));   /* pień bez „<” nie potrzebuje miejsca po lewej */ if (!w.gal.length) { let z = x + 16 * m1; for (const q of w.miejsca) { const h = (waski ? 6 : pol(q)) + 8; q.x = z + h; q.str = w.b < 0 ? -1 : 1; z = q.x + h; } return z; }
@@ -92,7 +92,7 @@ function uklad(M, o, mi, pole) {
       return Math.max(maks, p);
     };
     const kon = waski ? 14 : 30; let a = waski ? .1 : .3, b = 2.6; if (rozstaw(pien, X0, a) > KON - kon) { const s0 = waski ? .1 : .45, brak = rozstaw(pien, X0, s0) - (KON - kon); if (brak > 0) { pw += brak; KON += brak; if (waski) ph = Math.max(ph, pw * pole.h / pole.w); } a = s0; } for (let i = 0; i < 22; i++) { const s = (a + b) / 2; if (rozstaw(pien, X0, s) <= KON - kon) a = s; else b = s; } rozstaw(pien, X0, a);
-    U = { pw, ph, KON, X0, L, waski, wielu, rurka, szer, skok, pol, gest, R1, MAKS, szczyt: zPionu ? L[0].y - L[0].tresc / 2 - 24 : null }; break;
+    U = { pion: !!pole?.pion, pw, ph, KON, X0, L, waski, wielu, rurka, szer, skok, pol, gest, R1, MAKS, szczyt: zPionu ? L[0].y - L[0].tresc / 2 - 24 : null }; break;
   }
   // ——— odcinki i nici ———
   const LEWA = waski ? 26 : 100; if (P[0]) P[0].y = pien.y;
@@ -137,7 +137,7 @@ function ustawNapisy(M, U, mi) {
   P.forEach((q, i) => { const id = 'pocz' + i, o = S.o.odcinki[id]; if (!o) return; q.miejsca.forEach((m, k) => { const t = (k + 1) / (q.miejsca.length + .35), x = o.os[0][0] + (o.os[1][0] - o.os[0][0]) * t, gr = U.gr(id), L = naWiersze(m.napis, 14), h = Math.max(...L.map(z => mi.m(z, 'nap-m ciemny'))) / 2, hy = L.length * 15, K = [];
     for (const str of [-1, 1]) for (const d of [0, 12, 26]) for (const dx of [0, 24, -24, 46]) { const y0 = str > 0 ? q.y + gr + 8 + d : q.y - gr - 8 - hy - d; K.push([[x + dx - h, y0, x + dx + h, y0 + hy], d * .2 + Math.abs(dx) * .2, { x: x + dx, y: y0 + 12 }]); } m.et = { ...wybierz(K), L, t, id }; }); });
   const potem = [], miejsca = w => {
-    for (const q of w.miejsca) { const o1 = w.odc.find(z => q.x <= z[2]) || w.odc.at(-1), [id, xa, xb, yy] = o1, gr = U.gr(id) || 8, L = naWiersze(q.napis, 18); let h = U.pol(q), hy = L.length * 15, et = null; const szukaj = (L, h, hy, kara, DY = [0, 14], DX = [0, 14, -14, 30, -30, 48, -48, 70]) => { const K = []; for (const str of [q.str, -q.str]) for (const dx of DX) for (const d of DY) { const y0 = str > 0 ? yy + gr + 14 + d : yy - gr - 12 - hy - d; K.push([[q.x + dx - h, y0, q.x + dx + h, y0 + hy], kara + Math.abs(dx) * .2 + d * .3 + (str === q.str ? 0 : 3), { x: q.x + dx, y: y0 + 12 }]); } return { ...wybierz(K, false), L }; };
+    for (const q of w.miejsca) { const o1 = w.odc.find(z => q.x <= z[2]) || w.odc.at(-1), [id, xa, xb, yy] = o1, gr = U.gr(id) || 8, L = naWiersze(q.napis, U.pion ? 12 : 18); let h = U.pol(q), hy = L.length * 15, et = null; const szukaj = (L, h, hy, kara, DY = [0, 14], DX = [0, 14, -14, 30, -30, 48, -48, 70]) => { const K = []; for (const str of [q.str, -q.str]) for (const dx of DX) for (const d of DY) { const y0 = str > 0 ? yy + gr + 14 + d : yy - gr - 12 - hy - d; K.push([[q.x + dx - h, y0, q.x + dx + h, y0 + hy], kara + Math.abs(dx) * .2 + d * .3 + (str === q.str ? 0 : 3), { x: q.x + dx, y: y0 + 12 }]); } return { ...wybierz(K, false), L }; };
       et = szukaj(L, h, hy, 0); if (et.zle && !nacz) { const L2 = naWiersze(q.napis, 8), e2 = szukaj(L2, Math.max(...L2.map(t => mi.m(t, 'nap-m'))) / 2, L2.length * 15, 3); if (e2.zle < et.zle) et = e2;
         if (et.zle) { const e3 = szukaj(L2, Math.max(...L2.map(t => mi.m(t, 'nap-m'))) / 2 + 6, L2.length * 15 + 6, 9, [28, 44, 66, 90], [0, 20, -20, 40, -40, 70]); if (!e3.zle) et = e3; } }     // nazwa otworu nie mieści się obok: łamie się węziej i może stanąć trochę dalej
       if (et.zle < 60) ZAJ.push(et.box); q.et = { ...et, id, t: (q.x - xa) / Math.max(1, xb - xa), gr, yy }; if (q.et.zle) q.ukryte = true; }
@@ -155,7 +155,24 @@ function ustawNapisy(M, U, mi) {
   return brak;
 }
 
+/** nerw bez rozgałęzień na telefonie: poziomy łańcuch był wąskim paskiem na pustym ekranie – idzie z góry na dół */
+const lancuch = (R, o, pole) => !!pole?.tel && pole.h > pole.w * 1.25 && !o.naczynie && (M => M.liscie.length === 1 && M.P.length <= 1 && !M.widok?.duze)(model(R, o, pole));
+/** zamiana osi gotowego rysunku (x ↔ y): nici, pierścienie i znaki obracają się razem, a napisy stoją prosto – po bokach pnia, nad początkiem i pod końcem */
+function naPion(R, os, X0, KON) {
+  const T = 'matrix(0 1 1 0 0 0)', [, , pw, ph] = R.pole, B = new Map();
+  for (const e of R.svg.querySelectorAll('text')) { let b = e.getBBox(); const t = e.textContent;
+    if (!e.children.length && b.width > os - 36 && t.includes(' ') && b.x + b.width / 2 > X0 - 8 && b.x + b.width / 2 < KON + 6) { e.textContent = ''; naWiersze(t, Math.ceil(t.length / 2) + 1).forEach((w, i) => { R.el('tspan', { x: e.getAttribute('x'), ...(i ? { dy: 15 } : {}) }, e).textContent = w; }); b = e.getBBox(); }   /* długa nazwa z boku pnia łamie się, zamiast na nim leżeć */
+    const x = e.getAttribute('x'), k = e.parentNode; if (!b.width) continue; let M = B.get(k); if (!M) B.set(k, M = []); let q = M.find(z => Math.abs(z.x - +x) < 2); if (!q) M.push(q = { x: +x, T: [] }); q.T.push([e, b]); }
+  const L = [...B.values()].flat().map(q => { const y0 = Math.min(...q.T.map(([, b]) => b.y)), y1 = Math.max(...q.T.map(([, b]) => b.y + b.height)), x0 = Math.min(...q.T.map(([, b]) => b.x)), x1 = Math.max(...q.T.map(([, b]) => b.x + b.width)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, gdzie = cx > KON + 6 ? 'pod' : cx < X0 - 8 ? 'nad' : cy < os ? 'lewo' : 'prawo'; return { ...q, y0, h: y1 - y0, w: x1 - x0, cx, gdzie }; });
+  const dol = {}; for (const q of L.sort((a, b) => a.cx - b.cx)) { const bok = q.gdzie === 'lewo' || q.gdzie === 'prawo';
+    const kot = bok ? (q.gdzie === 'lewo' ? 'end' : 'start') : 'middle'; let X = q.gdzie === 'lewo' ? os - 30 : q.gdzie === 'prawo' ? os + 30 : os, Y = q.gdzie === 'pod' ? KON + 48 : q.gdzie === 'nad' ? Math.max(6, X0 - 30 - q.h) : Math.max(q.cx - q.h / 2, 4);
+    if (bok) X = q.gdzie === 'lewo' ? Math.max(X, q.w + 4) : Math.min(X, ph - q.w - 4); Y = Math.max(Y, dol[q.gdzie] ?? -1e9); dol[q.gdzie] = Y + q.h + 8;
+    for (const [e] of q.T) { const dy = Y - q.y0; e.setAttribute('transform', T); e.style.textAnchor = kot; e.setAttribute('x', X); for (const t of e.querySelectorAll('tspan[x]')) t.setAttribute('x', X); e.setAttribute('y', +e.getAttribute('y') + dy); for (const t of e.querySelectorAll('tspan[y]')) t.setAttribute('y', +t.getAttribute('y') + dy); } }
+  const g = R.el('g', { transform: T, class: 'obrot' }); for (const c of [...R.svg.children]) if (c !== R.defs && c !== g) g.append(c); R.svg.append(g); R.obrot = g;
+  const wys = Math.max(pw, ...Object.values(dol).map(y => y + 6)); R.pole = [0, 0, Math.ceil(ph), Math.ceil(wys)]; R.svg.setAttribute('viewBox', R.pole.join(' '));
+}
 export function rysujDrzewo(R, o, pole = null) {
+  if (pole && !pole.pion && lancuch(R, o, pole)) pole = { ...pole, w: pole.h - 20, h: pole.w, pion: true };
   const M = model(R, o, pole), mi = miarka(R); if (pole) for (const w of M.W) if (w.gal.length && w !== M.pien && !w.sr) w.glowka = 1;     /* pień naczynia, który biegnie dalej, ma nazwę przy sobie */ let U; for (let i = 0; i < 11; i++) {
     U = uklad(M, o, mi, pole);
     // za szeroko, żeby litery były czytelne: nazwy najgłębszych pni idą do kolumny nazw, a na wąskim ekranie nazwy łamią się wcześniej
@@ -183,7 +200,7 @@ export function rysujDrzewo(R, o, pole = null) {
   if (!nacz) { const widok = M.widok, zb = W.filter(q => q.zbior); R.duze = !!widok?.duze; R.schowane = widok?.schowane || new Map(); R.rozwijalne = widok?.rozwijalne || new Map();
     R.widoki = new Map(zb.map(q => [q.id, q.widok])); R.zbiorcze = new Map(zb.map(q => [q.id, q.zbior])); if (R.duze) for (const w of W) if (w.gal.length && w !== M.pien) R.widoki.set('zwin:' + w.id, (n => (n && n !== M.pien && n.id ? { otw: n.id } : null))(widok.nad.get(w.id)));
     R.zakonczenia = liscie.map(q => q.id); R.ileNaraz = ileNaraz(pole); }
-  mi.koniec();
+  mi.koniec(); if (pole?.pion) naPion(R, M.pien.y, U.X0, U.KON);
 }
 /** plakietka przy gałęzi (dotyk: cała, z zapasem) */
 function plakietka(R, g, x, y, t, klasa, szer) {
