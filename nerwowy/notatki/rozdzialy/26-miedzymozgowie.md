@@ -141,8 +141,6 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 | **5. nadszyszynkowy** | *recessus suprapinealis* | nad spoidłem uzdeczek i częściowo nad szyszynką; od góry przykrywa go tkanka naczyniówkowa |
 | ~ woreczkowy – niestały | *recessus saccularis* | w dnie, w obrębie guza popielatego |
 
-Opisy komory trzeciej mówią o ścianach i zachyłkach. Nazwa „część środkowa” dotyczy [komory bocznej](30-komora-boczna#komora).
-
 ### Ściany boczna, przednia, dolna i tylna (s. 268, 270–271) {#sciany-opis}
 **Ściana boczna.** Poziomo, od otworu międzykomorowego do wejścia do wodociągu, biegnie na niej **bruzda podwzgórzowa** (*sulcus hypothalamicus*, inaczej *sulcus Monroi*). Dzieli ona ścianę na część górną – wzgórzową, i dolną – podwzgórzową.
 
@@ -304,7 +302,7 @@ Wydaje się więc, że jest tu wyraźna lokalizacja somatotopowa. **Smak** docho
 
 @rycina wzgorze-kora | Jądra wzgórza (*nuclei thalami*) i okolice kory, z którymi się łączą, w tych samych barwach. Powierzchnia górno-boczna i przyśrodkowa półkuli; numery jak w tabeli jąder.
   rodzaj: obraz
-  nalezy: jadra-kolankowate, specyficzne, konary
+  nalezy: jadra-kolankowate, specyficzne, konary, rola-wzgorza
 
 ### Jądra ciał kolankowatych (s. 280–281) {#jadra-kolankowate}
 **Jądro ciała kolankowatego przyśrodkowego** ma część wielkokomórkową (*pars magnocellularis*) i drobnokomórkową (*pars parvocellularis*). Za ośrodek słuchu uważa się przede wszystkim drobnokomórkową. Impulsy wychodzą z niej przez część podsoczewkową torebki wewnętrznej do kory słuchowej. Można przypuszczać, że ma ona układ **tonotopowy**: drgania o różnej częstotliwości odbierają neurony leżące w różnych miejscach.
@@ -327,10 +325,10 @@ Wydaje się więc, że jest tu wyraźna lokalizacja somatotopowa. **Smak** docho
 **Jądro siatkowate** otacza cienką warstwą pozostałe jądra, od boku i od przodu. Leży między torebką wewnętrzną a blaszką rdzenną zewnętrzną, więc przechodzą przez nie niemal wszystkie włókna łączące wzgórze z korą. ~~(Składa się z nich i z rozproszonej między nimi istoty szarej; inna nazwa to warstwa siatkowata wzgórza, *zona reticularis thalami*. Niektórzy uważają je za odpowiednik tworu siatkowatego śródmózgowia i tyłomózgowia. Dawniej przypuszczano, że wysyła włókna do kory, ale nowsze badania tego nie potwierdziły.)~~
 
 ### Jądra specyficzne i niespecyficzne (s. 284) {#specyficzne}
-@pojecie jądra niespecyficzne | jąder niespecyficznych, jądrami niespecyficznymi, jądra nieswoiste
+@pojecie jądra niespecyficzne | jąder niespecyficznych, jądrami niespecyficznymi
 Jądra wzgórza dzieli się także według tego, jak łączą się z korą mózgu. Granica między obiema grupami nie jest tak wyraźna, jak dawniej sądzono, ale podział ułatwia orientację.
 
-@tabela Jądra specyficzne (swoiste) i niespecyficzne (nieswoiste)
+@tabela Jądra specyficzne i niespecyficzne
 | | Specyficzne | Niespecyficzne |
 | **Połączenia z korą** | ze ściśle określonymi okolicami, przede wszystkim kory nowej | rozsiane w korze nowej albo idące do rodowo starszej kory układu limbicznego |
 | **Które to jądra** | przednie, przyśrodkowe, boczne z brzusznymi i poduszką, ciał kolankowatych | śródblaszkowe, istoty szarej środkowej i siatkowate |
@@ -352,19 +350,32 @@ Włókna wzgórzowo-korowe i korowo-wzgórzowe tworzą razem **promienistość w
 3. **tylny** (*pedunculus thalami posterior*);
 4. **dolny** (*pedunculus thalami inferior*).
 
+## Czynności wzgórza (s. 285) {#rola-wzgorza}
+@baza-tez 08-76 08-15
+Wzgórze bierze udział w wielu różnych czynnościach. Przede wszystkim jest ośrodkiem czuciowym.
+
+@tabela Czynności wzgórza
+| Czynność | Na czym polega |
+| **1. podkorowy ośrodek czuciowy** | dochodzą tu impulsy z większości układów czuciowych; są przekształcane i w bardziej złożonej formie przekazywane dalej, przede wszystkim do kory mózgu i prążkowia |
+| **2. integracja** | wzgórze nie jest tylko „stacją przekaźnikową”; niektóre bodźce zyskują tu znaczenie uczuciowe i mogą być odczuwane jako przykre |
+| **3. udział w ruchu** | jądra brzuszne pośrednie i przednie, dzięki połączeniom z ciałem prążkowanym i korą ruchową |
+| **4. pobudzanie kory** | przez połączenia niespecyficzne może pobudzać całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siatkowaty); przez specyficzne – ściśle określone okolice |
+
+Bardziej pierwotne rodzaje czucia, jak ból, mogą być odczuwane świadomie nawet bez kory mózgu i prążkowia, jeśli zachowane jest wzgórze.
+
 ## Nadwzgórze i szyszynka (s. 267–268, 285–286; t. III, s. 56, 59) {#nadwzgorze}
 @baza 08-27
 @baza-tez 08-76
 **Nadwzgórze** (*epithalamus*) leży na powierzchni grzbietowej międzymózgowia, przyśrodkowo od tylnej części wzgórza. Ma parzystą część boczną i nieparzystą środkową:
 
 @tabela Części nadwzgórza
-| Część | Nazwa łacińska | Co to jest | Czynność |
-| **BOCZNA** | | | |
-| > **1. trójkąt uzdeczki** | *trigonum habenulae* | trójkątne pole; w środku jądra uzdeczki | przypuszczalnie ośrodek czynności wegetatywnych |
-| **ŚRODKOWA** | | | |
-| > **2. spoidło uzdeczek** | *commissura habenularum* | krótkie poprzeczne pasmo istoty białej tuż za komorą trzecią | łączy oba trójkąty uzdeczki |
-| > **3. szyszynka** | *corpus pineale* | mały gruczoł w kształcie stożka | wydzielanie wewnętrzne |
-| > **4. spoidło tylne** | *commissura posterior* | cienka, podkowiasto wygięta blaszka istoty białej w ścianie tylnej komory trzeciej | |
+| Część | Nazwa łacińska | Co to jest |
+| **BOCZNA** | | |
+| > **1. trójkąt uzdeczki** | *trigonum habenulae* | trójkątne pole; w środku jądra uzdeczki |
+| **ŚRODKOWA** | | |
+| > **2. spoidło uzdeczek** | *commissura habenularum* | krótkie poprzeczne pasmo istoty białej tuż za komorą trzecią; łączy oba trójkąty uzdeczki |
+| > **3. szyszynka** | *corpus pineale* | mały gruczoł wydzielania wewnętrznego w kształcie stożka |
+| > **4. spoidło tylne** | *commissura posterior* | cienka, podkowiasto wygięta blaszka istoty białej w ścianie tylnej komory trzeciej |
 
 @rycina nadwzgorze | Nadwzgórze (*epithalamus*) od tyłu i z góry: trójkąt uzdeczki, oba spoidła i szyszynka, która leży między wzgórkami górnymi.
   rodzaj: plansza
@@ -461,8 +472,6 @@ Ku przodowi jądro przednie przechodzi w **pole przedwzrokowe przyśrodkowe** (*
 
 ~ Jądro guzowo-suteczkowe nazywa się też suteczkowo-lejkowym (*nucleus mamilloinfundibularis*), a suteczkowe boczne – jądrem wtrąconym ciała suteczkowatego (*nucleus intercalatus corporis mamillaris*). Górna część jądra przykomorowego leży bardziej z tyłu niż dolna. Przy jądrze lejka pod wyściółką komory nie ma warstwy włókien glejowych. Dzięki temu tkanka nerwowa prawdopodobnie łatwiej wymienia substancje z płynem mózgowo-rdzeniowym.
 
->! [Jądra swoiste i nieswoiste] Ten podział, czyli podział na jądra specyficzne i niespecyficzne, dotyczy [jąder wzgórza](#specyficzne), a nie podwzgórza. Jądra podwzgórza dzieli się na trzy grupy z tabeli.
-
 ## Drogi podwzgórza (s. 292–294) {#podw-drogi}
 @baza-tez 08-3
 Podwzgórze dostaje włókna z różnych części ośrodkowego układu nerwowego. Tu są tylko te połączenia, które mają prawdopodobnie największe znaczenie.
@@ -546,7 +555,7 @@ Do każdego płata prowadzi inna droga. Do tylnego hormony płyną aksonami, do 
 3. z kłębków krew zbierają krótkie **żyły wrotne przysadki** (*vv. portae hypophyseos*);
 4. żyły oddają ją do drugiej sieci – naczyń włosowatych **części głównej płata przedniego**. Hormony podwzgórza pobudzają tu albo hamują uwalnianie hormonów.
 
-@rycina uklad-wrotny | Układ wrotny przysadki: od tętnicy przysadkowej górnej przez sieć naczyń w lejku i żyły wrotne do płata przedniego (*lobus anterior*). Schemat połączeń.
+@rycina uklad-wrotny | Układ wrotny przysadki: od tętnicy przysadkowej górnej przez sieć naczyń w lejku i żyły wrotne do płata przedniego (*lobus anterior*). Przód jest po lewej.
   rodzaj: schemat
   schemat: s-uklad-wrotny-przysadki
   nalezy: przysadka
@@ -570,7 +579,7 @@ Płat przedni wydziela co najmniej sześć hormonów: dwa gonadotropowe, wzrosto
 | **wazopresyna**, czyli hormon antydiuretyczny | podwzgórze, głównie jądro nadwzrokowe | zwiększa zwrotne wchłanianie wody w kanalikach nerki, więc mocz się zagęszcza; kurczy mięśniówkę tętnic i podwyższa ciśnienie krwi | |
 | **oksytocyna** | podwzgórze, głównie jądro przykomorowe | kurczy mięśniówkę macicy i sutka; może to mieć znaczenie w czasie porodu i ssania | |
 
-@rycina przysadka-hormony | Hormony przysadki (*hypophysis*): po lewej jądra podwzgórza, dalej płat tylny i układ wrotny z płatem przednim, po prawej hormony. Schemat połączeń.
+@rycina przysadka-hormony | Hormony przysadki (*hypophysis*): u góry jądra podwzgórza, po lewej hormony płata przedniego, po prawej hormony płata tylnego. Skrót MSH to hormon pobudzający melanocyty.
   rodzaj: schemat
   schemat: s-przysadka-hormony
   nalezy: kontrola
@@ -579,20 +588,9 @@ Płat przedni wydziela co najmniej sześć hormonów: dwa gonadotropowe, wzrosto
 
 >? [Sprzężenie zwrotne] Hormony przysadki i innych gruczołów same wpływają na neurosekrecję podwzgórza, dodatnio albo ujemnie. Gdy któryś gruczoł podległy przysadce wydziela za mało, płat przedni wydziela w nadmiarze pobudzający go hormon. Na przykład przy zahamowaniu tarczycy rośnie wydzielanie hormonu tyreotropowego.
 
-## Czynności wzgórza i podwzgórza (s. 285, 294–296) {#rola}
+## Czynności podwzgórza (s. 294–296) {#rola}
 @baza 08-76
-@baza-tez 08-3 08-15
-### Wzgórze (s. 285) {#rola-wzgorza}
-@tabela Czynności wzgórza
-| Czynność | Na czym polega |
-| **1. podkorowy ośrodek czuciowy** | dochodzą tu impulsy z większości układów czuciowych; są przekształcane i w bardziej złożonej formie przekazywane dalej, przede wszystkim do kory mózgu i prążkowia |
-| **2. integracja** | wzgórze nie jest tylko „stacją przekaźnikową”; niektóre bodźce zyskują tu znaczenie uczuciowe i mogą być odczuwane jako przykre |
-| **3. udział w ruchu** | jądra brzuszne pośrednie i przednie, dzięki połączeniom z ciałem prążkowanym i korą ruchową |
-| **4. pobudzanie kory** | przez połączenia niespecyficzne może pobudzać całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siatkowaty); przez specyficzne – ściśle określone okolice |
-
-Bardziej pierwotne rodzaje czucia, jak ból, mogą być odczuwane świadomie nawet bez kory mózgu i prążkowia, jeśli zachowane jest wzgórze.
-
-### Podwzgórze (s. 294–296) {#rola-podwzgorza}
+@baza-tez 08-3
 Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [układu autonomicznego](72-autonomiczny#zasada). Miejsca poszczególnych czynności nie są ściśle określone.
 
 @tabela Czynności podwzgórza
@@ -614,7 +612,6 @@ Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [
   rodzaj: plansza
   okolica: o-podwzgorze
   widok: s-podwzgorze-czynnosci
-  nalezy: rola, rola-wzgorza
 
 **2. Czynności wegetatywne.** W jednej części podwzgórza przeważają reakcje współczulne, w innej przywspółczulne, ale nie jest to regułą.
 
