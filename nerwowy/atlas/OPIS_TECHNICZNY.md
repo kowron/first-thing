@@ -241,6 +241,14 @@ Niesprawdzone i ograniczenia:
 - „Mózgowie” na całej postaci – nazwa i samo dotknięcie mózgu – prowadzi do `o-jadra-podstawne`. Pierwszą okolicę zmienia się w dwóch miejscach `dane/nerwy/okolice.json`: przy nazwie i w polu `warstwy`. Kolejne okolice mózgowia wchodzą do spisu same.
 - Silnik wymaga WebGL 2 (Android i iPad z ostatnich lat). Bez niego `otworz` zgłasza błąd `brak-webgl` ze zrozumiałym opisem.
 
+### Kość skroniowa: cztery sposoby otwarcia
+
+`licz_skroniowa.py` liczy pierwszy widok, `licz_skroniowa2.py` trzy dalsze i składa wspólny obraz okolicy (`skroniowa_obraz.webp`). Kolejno: `UCHO_ROB=KATALOG python3 _ucho_robocze/preparat/kosc.py --od-nowa`, w `_obwod_robocze` `python3 -c "import licz_skroniowa as L; L.bryly()"`, `python3 licz_skroniowa2.py b v d --od-nowa`, `python3 licz_skroniowa2.py` (razem ok. 7 min, pliki pośrednie ok. 1,4 GB).
+
+- `Preparat` – jedno otwarcie kości: kierunek patrzenia (`az`, `el`), punkty powierzchni cięcia `(s, t, w)` w układzie tego kierunku, wycinek, obrys, kanały do wydrążenia. Nowy widok to jedna funkcja `prep_…`, lista nerwów i podział na nazwane części.
+- Bryły każdego widoku mają `tylko=[widok]`, także te z pierwszego: wybrany nerw świeci wtedy tylko kształtem, na który się patrzy. W `zostan=` okolicy muszą być wszystkie.
+- `podklad()` kładzie pod granicami nazwanych części pasek tej samej powierzchni – bez niego na stykach widać szpary.
+
 ## 12. Spacer po uchu
 
 Tryb Zmysły → **Ucho** otwiera osobny ekran: maskotka chodzi po prawym uchu (przewód słuchowy → błona bębenkowa → jama bębenkowa → jama sutkowa i przedsionek), a kanały półkoliste i ślimak ogląda się z zewnątrz, obracając palcem. Błędnik jest tam z kości, a ślimak jest naprawdę otwarty: od strony patrzącego ściana jest zdjęta i widać wrzecionko, blaszkę spiralną i oboje schodów. Dotknięcie struktury podświetla ją i otwiera kartę; dotknięcie ściany pokazuje też to, co leży za nią. Do struktury ucha prowadzi także szukanie. Gdy powstanie okolica ucha, kamea otworzy okolicę, a do spaceru wejdzie się z niej przyciskiem „Wejdź do ucha” – powłoka robi to sama dla okolic z rejestru `ucho`.
