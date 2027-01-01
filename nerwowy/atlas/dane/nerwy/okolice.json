@@ -2,11 +2,23 @@
  "o-cala-postac": {"warstwy": {"mozg": "o-polkule-z-zewnatrz"}, "cel": [0, -90, 785], "szer": 900, "wys": 1790, "az": 26, "el": 4, "nazwy": [
   ["mózgowie", [29.0, -149.0, 1596.0], "o-polkule-z-zewnatrz", 1],
   ["splot ramienny", "splot-ramienny", "o-splot-ramienny", 1, [84, -88, 1337]],
+  [null, "nerw-kulszowy"],
+  [null, "nerw-posrodkowy"],
+  [null, "nerw-udowy"],
+  [null, "nerw-promieniowy"],
   ["nerwy międzyżebrowe", "nerwy-miedzyzebrowe", "o-klatka-piersiowa", 1, [104, -126, 1173]],
-  ["nerwy kończyny górnej", "nerw-posrodkowy", "o-ramie-i-przedramie", 1, [230, -95, 921]],
-  ["nerw kulszowy", "nerw-kulszowy", ["o-udo", {"az": 158, "el": 3, "strona": -1}], 1, [76, -58, 663]],
-  ["nerwy czaszkowe", "nerw-twarzowy", "o-podstawa-czaszki", -1, [44, -130, 1480]],
-  ["rdzeń kręgowy", "rdzen-kregowy", "o-tulow", -1, [0, -21, 1241]],
   ["pień współczulny", "pien-wspolczulny", "o-uklad-autonomiczny", -1, [-19, -40, 1101]],
-  ["splot lędźwiowo-krzyżowy", "nerw-udowy", "o-splot-ledzwiowo-krzyzowy", -1, [-66, -92, 930]]]}
+  ["splot lędźwiowo-krzyżowy", [-66, -92, 930], "o-splot-ledzwiowo-krzyzowy", -1],
+  [null, "nerw-lokciowy"],
+  [null, "nerw-bledny"],
+  ["nerwy czaszkowe", "nerw-twarzowy", "o-podstawa-czaszki", -1, [44, -130, 1480]],
+  [null, "nerw-strzalkowy-wspolny"],
+  [null, "nerw-piszczelowy"],
+  [null, "nerw-przeponowy"],
+  ["rdzeń kręgowy", "rdzen-kregowy", "o-tulow", -1, [0, -21, 1241]],
+  [null, "nerw-udowo-goleniowy"],
+  [null, "nerw-zaslonowy"],
+  [null, "nerw-miesniowo-skorny"],
+  [null, "nerw-skorny-boczny-uda"],
+  [null, "nerw-pachowy"]]}
 }

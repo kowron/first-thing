@@ -134,7 +134,7 @@ const pusto = () => ({ P: [], N: [], T: [], Q: [], wiersze: 0 });
 
 const MOSTEK = 6000, MOSTEK_D = 6000;                                         // najdłuższa przerwa (w indeksach siatki lekkiej i dokładnej), którą opłaca się narysować razem z sąsiadami zamiast osobnym poleceniem
 /** zakresy odcinków kawałka, które już wyrosły (odcinki leżą w siatce po kolei); pole: 'trk' – dokładna siatka, 'trk0' – lekka. Niewyrosłych shader i tak nie rysuje, więc nie ma po co ich posyłać */
-function wyrosle(k, wzrost, pole, mostek) { const Z = []; for (const e of k.L) { if (wzrost[e.nr] <= .0005) continue; const o = Z[Z.length - 1], [p, n] = e[pole]; if (o && p - o[0] - o[1] <= mostek) o[1] = p + n - o[0]; else Z.push([p, n]); } return Z; }
+function wyrosle(k, wzrost, pole, mostek, K) { const Z = []; for (const e of k.L) { if (wzrost[e.nr] <= .0005 || (K && !K.wKadrze(e.b, 6))) continue; const o = Z[Z.length - 1], [p, n] = e[pole]; if (o && p - o[0] - o[1] <= mostek) o[1] = p + n - o[0]; else Z.push([p, n]); } return Z; }
 /** skleja zakresy lekkiej siatki przez krótkie przerwy, w których żaden odcinek jeszcze nie wyrósł: shader i tak wyrzuca je w całości, więc obraz jest ten sam */
 function zszyj(Z, kolej, wzrost) {
   const W = []; let i = 0;
@@ -170,7 +170,7 @@ export class Rury {
   /** rysuje to, co jest w kadrze i już wyrosło; tylko – warunek na numer odcinka; lekko – lekka siatka; kawalki – tylko te kawałki siatki, w których jest taki odcinek (cały kawałek to jedno polecenie); zwraca liczbę wywołań karty */
   rysuj(K, wzrost, tylko, lekko, pmm, kawalki) {
     const Z0 = []; let w = 0; for (const k of this.kaw) {
-      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005 && (!kawalki || kawalki(e.nr)))) continue; if (dok) w += k.s.rysuj(wyrosle(k, wzrost, 'trk', MOSTEK_D)); else Z0.push(...wyrosle(k, wzrost, 'trk0', 0)); continue; }
+      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005 && (!kawalki || kawalki(e.nr)))) continue; if (dok) w += k.s.rysuj(wyrosle(k, wzrost, 'trk', MOSTEK_D, K)); else Z0.push(...wyrosle(k, wzrost, 'trk0', 0)); continue; }
       const Z = dok ? [] : Z0; for (const e of k.L) if (tylko(e.nr)) Z.push(dok ? e.trk : e.trk0); if (dok && Z.length) w += k.s.rysuj(Z);
     } return Z0.length ? w + this.s0.rysuj(zszyj(Z0, this.kolej, wzrost)) : w;
   }

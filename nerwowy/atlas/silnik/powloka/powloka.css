@@ -143,6 +143,7 @@
 
 /* telefon */
 .an-tel .an-gora { left: 12px; right: 12px; top: max(10px, env(safe-area-inset-top)); gap: 10px; } .an.an-tel .an-tytul h2 { font-size: 25px; } .an.an-tel .an-tytul h2.an-dlugi { font-size: 21.5px; line-height: 1.02; } .an.an-tel .an-tytul p { font-size: 14.5px; line-height: 1.15; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } .an.an-tel .an-tryby button { padding: 0 13px; font-size: 16.5px; }
+.an:not(.an-tel) > .an-pod-kciuk { position: absolute !important; z-index: 6; right: 18px; bottom: max(16px, env(safe-area-inset-bottom)); } .an .an-otworz { max-width: min(340px, calc(100vw - 150px)); } .an .an-otworz span { overflow: hidden; text-overflow: ellipsis; }
 .an-tel .an-pod-kciuk { position: absolute !important; z-index: 6; right: 12px; bottom: max(14px, env(safe-area-inset-bottom)); display: flex; gap: 10px; } .an-tel.an-z-karta > .an-pod-kciuk, .an-tel .an-kartka.an-z-karta > .an-pod-kciuk { display: none; }
 .an-kartka.an-pion:not(.an-tel) > .an-karta { left: 14px; right: 14px; top: auto; bottom: 14px; width: auto; max-height: 42%; transform: translateY(40px); } .an-kartka.an-pion:not(.an-tel) > .an-karta.an-jest { transform: none; }        /* schemat na tablecie w pionie: karta od dołu, żeby nie zasłaniała wybranego końca */
 .an-tel .an-karta { left: 8px; right: 8px; top: auto; bottom: 8px; width: auto; max-height: 47%; transform: translateY(40px); padding: 18px 18px 14px; } .an-tel .an-karta.an-jest { transform: none; } .an-tel .an-okno { left: 8px; right: 8px; top: 8px; width: auto; max-height: calc(100% - 16px); } .an-tel .an-gleb { left: 6px; bottom: max(14px, env(safe-area-inset-bottom)); }
@@ -180,3 +181,6 @@
 .an.an-noc .an-mleko { box-shadow: inset 0 0 0 1px rgba(200,180,255,.24), 0 12px 18px -12px rgba(5,2,15,.8), 0 34px 44px -30px rgba(5,2,15,.9); } .an.an-noc .an-mleko::before { display: none; }
 .an.an-noc :is(.an-karta .an-opis, .an-co :is(li, p)) { color: #DCD0F4; } .an.an-noc :is(.an-co, .an-szukane, .an-opcje) { border-color: #483672; } .an.an-noc .an-szukane input::placeholder { color: #9D8CC8; }
 .an.an-noc :is(.an-wynik:is(:hover, :focus-visible, .an-tu), .an-opcje button:hover, .an-wynik em:not(.an-rodzaj)) { background: #43317A; }
+/* telefon: „Otwórz: …” stoi w osobnym rzędzie nad „Schematy”, więc nazwa okolicy mieści się w całości, a nić głębokości zostaje na swoim miejscu */
+.an-tel .an-pod-kciuk:has(> .an-otworz) { flex-direction: column; align-items: flex-end; gap: 8px; } .an.an-tel .an-otworz { max-width: calc(100vw - 88px); } .an.an-tel .an-otworz.an-guzik { font-size: 14.5px; padding: 0 16px 0 12px; gap: 6px; }
+.an-tel.an-pion:has(> .an-pod-kciuk > .an-otworz) > .an-gleb { bottom: max(14px, env(safe-area-inset-bottom)); }

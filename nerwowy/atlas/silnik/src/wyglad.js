@@ -108,11 +108,13 @@ export const WYGLAD = {
 
   // kiedy pojawia się struktura o danym poziomie (poziomy pochodzą z rejestru struktur): krotność przybliżenia (1 = cała postać), od której zaczyna wyrastać, i ile razy dalej jest w pełni
   // wOkolicy – to samo po wejściu w okolicę, licząc od jej kadru: 0 = od razu
-  odkrywanie: { progi: { 1: 0, 2: 1.5, 3: 2.5, 4: 4.2 }, wOkolicy: { 1: 0, 2: 0, 3: 1.28, 4: 2.1 }, dorasta: 1.38, odSrodka: .9, samaOkolica: true /* przybliżanie palcami samo wchodzi w najbliższą okolicę */, telefon: 1.12, tablet: 1.08 },
+  odkrywanie: { progi: { 1: 0, 2: 1.5, 3: 2.5, 4: 4.2 }, wOkolicy: { 1: 0, 2: 0, 3: 1.28, 4: 2.1 }, dorasta: 1.38, odSrodka: .9, samaOkolica: false /* true: przybliżanie palcami samo wchodzi w najbliższą okolicę (tak było; zabierało z oczu resztę nerwów). false: całą postać ogląda się przy każdym zbliżeniu, a do okolicy prowadzi nazwa albo przycisk „Otwórz: …” */, telefon: 1.12, tablet: 1.08 },
 
   // NAPISY (WIZJA, p. 6): ile naraz i jak
   napisy: {
     ile: { telefon: [7, 8, 8, 6], tablet: [9, 7, 8], komputer: [9, 10, 14] },                                     // cała postać / wejście do okolicy / po zbliżeniu i po wyborze (telefon: osobno po wyborze, bo karta zajmuje pół ekranu). Telefon ma tyle, ile atlas żył: 6–8
+    postac: { telefon: 12, pion: 14, poziom: 16 },                                                                // cała postać przy każdym zbliżeniu: tyle nazw naraz (jak w atlasie żył: 10–18, na telefonie 8–12)
+    obwod: { pion: [11, 12], poziom: [13, 14] },                                                                  // tablet, okolice ciała (poza mózgowiem i zmysłami): wejście / po zbliżeniu
     calosc: 'okolice',                                                                                            // na całej postaci: 'okolice' – nazwy, które prowadzą w głąb (dane/nerwy/okolice.json); 'nerwy' – nazwy głównych nerwów z rejestru
     telefonStrony: { 'nerw-posrodkowy': [-1, [-230, -95, 921]], 'pien-wspolczulny': [1], 'nerw-udowy': [1] },      // cała postać na telefonie (do przybliżenia 1,2): strona nazwy (-1 lewa, 1 prawa) i miejsce kropki
     rozmiar: { telefon: 13, tablet: 15.5, komputer: 15.5 }, okolice: { telefon: 16, tablet: 20, komputer: 20 }, wybrany: { telefon: 17, tablet: 19, komputer: 19 },
@@ -120,7 +122,7 @@ export const WYGLAD = {
     brzeg: { telefon: 10, tablet: 24, komputer: 28 }, odTematu: { telefon: 24, tablet: 46, komputer: 56 },        // px: od krawędzi ekranu i od tego, na co wskazują
     gora: { telefon: 70, tablet: 84, komputer: 84 }, dol: { telefon: 16, tablet: 24, komputer: 24 }, odstep: { telefon: 5, tablet: 9, komputer: 9 },
     linia: 1.1, tasma: 3.4, kropka: 4, pierscien: 2,                                                              // px: linia, jasna taśma pod nią, promień kropki, grubość jej obwódki
-    wRuchu: { telefon: .6, tablet: .2, komputer: .2 }, przejscie: 220,                                                                                   // w ruchu napisy bledną i stoją w miejscu; po zatrzymaniu układają się od nowa
+    wRuchu: { telefon: 1, tablet: 1, komputer: 1 }, przejscie: 220,                                              // krycie napisów w ruchu (1 – nie bledną). Nazwy idą za swoimi punktami i co chwilę układają się od nowa
   },
 
   // co się dzieje po wybraniu nerwu: jego mięśnie (krycie szkła; powyżej podanej liczby nie pokazują się wcale, np. dla całego splotu), pozostałe nerwy ('glowne' – tylko główne pnie jako porcelanowe nici; 'wszystkie'; 'brak'),
