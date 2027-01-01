@@ -201,7 +201,7 @@ Z resztą mózgowia łączą móżdżek trzy pary pasm istoty białej – **kona
 | **środkowy** | *pedunculus cerebellaris medius* | most | droga mostowo-móżdżkowa; część siatkowo-móżdżkowej | prawdopodobnie droga móżdżkowo-siatkowa środkowa |
 | **górny** | *pedunculus cerebellaris superior* | śródmózgowie | droga rdzeniowo-móżdżkowa przednia; część siatkowo-móżdżkowej | drogi: móżdżkowo-czerwienna, móżdżkowo-wzgórzowa, móżdżkowo-siatkowa górna; włókna do jąder oliwki |
 
-Przez konar dolny i środkowy wchodzą do móżdżku najważniejsze drogi doprowadzające. Konar górny zawiera głównie włókna odprowadzające.
+Przez konar dolny i środkowy wchodzi do móżdżku większość dróg doprowadzających. Konar górny zawiera głównie włókna odprowadzające.
 
 @rycina konary-co-biegnie | Trzy konary móżdżku (*pedunculi cerebellares*): które drogi wchodzą, które wychodzą, skąd i dokąd. Kolejność jak w tabeli.
   rodzaj: obraz

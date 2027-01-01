@@ -389,7 +389,7 @@ Bardziej z tyłu biegnie pasmo rdzeniowe nerwu trójdzielnego, tuż przy swoim j
 
 **Jądro klinowate dodatkowe** (*nucleus cuneatus accessorius*) pojawia się na poziomie skrzyżowania wstęg lub nieco wyżej, zwykle z boku od jądra klinowatego. Największe jest w połowie odcinka oliwkowego, czyli tam, gdzie kończą się jądra smukłe i klinowate. Jego włókna biegną konarem dolnym do móżdżku.
 
-~ Leży bocznie od jądra przedsionkowego przyśrodkowego i ku tyłowi od jądra pasma rdzeniowego nerwu trójdzielnego. Kończy się tam, gdzie dolny brzeg zachyłka bocznego komory czwartej; przechodzi w jądro przedsionkowe dolne.
+~ Leży bocznie od jądra przedsionkowego przyśrodkowego i ku tyłowi od jądra pasma rdzeniowego nerwu trójdzielnego. Kończy się na wysokości dolnego brzegu zachyłka bocznego komory czwartej i przechodzi w jądro przedsionkowe dolne.
 
 Przy konarze dolnym leżą też [jądra nerwu przedsionkowo-ślimakowego](20-jadra-pnia#jadra-viii). Cztery **jądra przedsionkowe** (*nuclei vestibulares*) są po jego stronie przyśrodkowej i przedłużają ku górze jądra sznura tylnego. Dwa **jądra ślimakowe** (*nuclei cochleares*) są po jego stronie zewnętrznej.
 

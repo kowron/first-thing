@@ -180,7 +180,7 @@ Jądra ruchowe układają się w dwa podłużne słupy. **Słup tylno-przyśrodk
 | **10. ślinowe górne** | *nucleus salivatorius superior* | VII (pośredni) | prawdopodobnie dolny odcinek mostu | ślinianka podżuchwowa i podjęzykowa, gruczoły nosowe, podniebienne i gruczoł łzowy |
 | **11. dodatkowe nerwu okoruchowego** | *nucleus accessorius s. autonomicus n. oculomotorii* | III | śródmózgowie, po stronie grzbietowej jądra środkowego | uważa się, że mięsień zwieracz źrenicy i mięsień rzęskowy; wielu badaczy to kwestionuje |
 | **CZUCIOWE (KRAŃCOWE)** | | | | |
-| **12. [czuciowe nerwu trójdzielnego](#jadra-v)**: główne, pasma rdzeniowego i pasma śródmózgowiowego | *nuclei sensorii n. trigemini* | V; do jądra pasma rdzeniowego także nieliczne włókna VII, IX i X | od szyjnych segmentów rdzenia kręgowego po śródmózgowie | czucie w zakresie nerwu V |
+| **12. [czuciowe nerwu trójdzielnego](#jadra-v)**: główne, pasma rdzeniowego i pasma śródmózgowiowego | *nuclei sensorii n. trigemini* | V; do jądra pasma rdzeniowego także mniej liczne włókna VII, IX i X | od szyjnych segmentów rdzenia kręgowego po śródmózgowie | czucie w zakresie nerwu V |
 | **13. pasma samotnego** | *nucleus tractus solitarii* | VII (pośredni), IX, X, XI i niewiele włókien V | rdzeń przedłużony | gardło, krtań, trzewa klatki piersiowej i jamy brzusznej; smak |
 | **14. [ślimakowe](#jadra-slimakowe)**: brzuszne i grzbietowe | *nuclei cochleares* | VIII | przy konarze dolnym móżdżku | ślimak (słuch) |
 | **15. [przedsionkowe](#jadra-przeds)**: przyśrodkowe, dolne, boczne i górne | *nuclei vestibulares* | VIII | rdzeń przedłużony i most, w okolicy pola przedsionkowego | przedsionek i kanały półkoliste (równowaga) |
