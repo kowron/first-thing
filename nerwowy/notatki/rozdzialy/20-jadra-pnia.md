@@ -144,7 +144,7 @@ Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowe
   rodzaj: plansza
   okolica: o-wnetrze-pnia
   widok: s-osrodki-tworu-siatkowatego
-  nazwy: czesc-hamujaca-tworu-siatkowatego, osrodki-krazenia, osrodek-wdechu, osrodek-wydechu, osrodki-przewodu-pokarmowego-i-ukladu-moczowego, osrodki-snu-i-czuwania
+  nazwy: czesc-hamujaca-tworu-siatkowatego, czesc-torujaca-tworu-siatkowatego, osrodki-krazenia, osrodek-wdechu, osrodek-wydechu, osrodki-przewodu-pokarmowego-i-ukladu-moczowego, osrodki-snu-i-czuwania
   nalezy: siat-polaczenia, siat-pobudzajacy
 
 ### Układ siatkowaty pobudzający (s. 245) {#siat-pobudzajacy}
@@ -173,7 +173,9 @@ Jądra początkowe są więc dwojakie. Te, które wysyłają włókna do mięśn
 | jądra przywspółczulne | komórki układu autonomicznego w segmentach krzyżowych |
 
 ### Jak są ułożone (s. 171–174) {#jadra-uklad}
-**Jądra ruchowe** układają się w dwa podłużne słupy. Słup tylno-przyśrodkowy unerwia mięśnie powstałe z miotomów, a słup przednio-boczny – mięśnie, które rozwinęły się w łukach skrzelowych.
+@pojecie miotom | miotomy, miotomu, miotomów, miotomem, miotomach
+@pojecie łuk skrzelowy | łuki skrzelowe, łuku skrzelowego, łuków skrzelowych, łukach skrzelowych, łukiem skrzelowym
+**Jądra ruchowe** układają się w dwa podłużne słupy. Słup tylno-przyśrodkowy unerwia mięśnie powstałe z miotomów, a słup przednio-boczny – mięśnie, które rozwinęły się w łukach skrzelowych. ~~(**Miotom** to grupa mięśni, którą zaopatruje jeden korzeń brzuszny nerwu rdzeniowego. **Łuki skrzelowe** to zawiązki obecne u zarodka. Każdy ma własny nerw, który unerwia wszystko, co z tego łuku powstanie.)~~
 
 **Słup tylno-przyśrodkowy** to bezpośrednie przedłużenie jąder ruchowych rdzenia kręgowego. Jego jądra leżą w istocie szarej środkowej albo na jej pograniczu. Należą do niego **jądro nerwu podjęzykowego** (*nucleus n. hypoglossi*), **jądro nerwu odwodzącego** (*nucleus n. abducentis*), **jądro nerwu bloczkowego** (*nucleus n. trochlearis*) oraz główne i środkowe **jądra nerwu okoruchowego** (*nuclei n. oculomotorii*). Jądro nerwu podjęzykowego leży w rdzeniu przedłużonym, a jądro nerwu odwodzącego w dolnym odcinku mostu, we wzgórku nerwu twarzowego. Pozostałe leżą w śródmózgowiu.
 

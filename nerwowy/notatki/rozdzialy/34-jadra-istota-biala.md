@@ -313,18 +313,27 @@ Na przekroju poziomym torebka jest pasmem wydłużonym od przodu ku tyłowi. Ma 
 
 **Droga korowo-jądrowa** (*tractus corticonuclearis*) łączy korę z jądrami ruchowymi nerwów czaszkowych. Jej początek to dolna 1/3 zakrętu przedśrodkowego. Przez wieniec promienisty włókna dochodzą do kolana torebki wewnętrznej. Potem kieruje się do odnogi mózgu, gdzie zbiera się w dwa pęczki, boczny i przyśrodkowy. Stopniowo odłączają się od nich włókna do poszczególnych jąder. Szerzej: [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa).
 
-@male
-Włókna obu dróg układają się w torebce według części ciała. W kolanie, od przodu ku tyłowi, leżą włókna korowo-jądrowe do mięśni:
+Włókna obu dróg układają się w torebce według części ciała, od przodu ku tyłowi. W kolanie leżą włókna korowo-jądrowe, za nimi, w odnodze tylnej, korowo-rdzeniowe.
 
-1. gałki ocznej – nerwy III, IV i VI;
-2. krtani, gardła i podniebienia – nerwy IX i X;
-3. żwaczowych – nerw V;
-4. języka – nerw XII;
-5. mimicznych twarzy – nerw VII;
-6. szyi – nerwy VII i XI.
-
-Dalej, w odnodze tylnej, także od przodu ku tyłowi, leżą włókna korowo-rdzeniowe do mięśni szyi, ręki, przedramienia, ramienia i barku, potem klatki piersiowej i brzucha, wreszcie uda, podudzia i stopy, a na końcu do pęcherza i odbytnicy.
-@/male
+@tabela Włókna ruchowe w torebce wewnętrznej według części ciała, od przodu ku tyłowi
+| Część torebki i droga | Mięśnie, do których biegną włókna | Nerwy czaszkowe |
+| **KOLANO** – droga korowo-jądrowa | 1. gałki ocznej | III, IV i VI |
+| | 2. krtani, gardła i podniebienia | IX i X |
+| | 3. żwaczowe | V |
+| | 4. języka | XII |
+| | 5. mimiczne twarzy | VII |
+| | 6. szyi | VII i XI |
+| **ODNOGA TYLNA** – droga korowo-rdzeniowa | 1. szyi | |
+| | 2. ręki | |
+| | 3. przedramienia | |
+| | 4. ramienia | |
+| | 5. barku | |
+| | 6. klatki piersiowej | |
+| | 7. brzucha | |
+| | 8. uda | |
+| | 9. podudzia | |
+| | 10. stopy | |
+| | 11. pęcherza i odbytnicy | |
 
 @rycina torebka-somatotopia | Układ włókien ruchowych w torebce wewnętrznej (*capsula interna*) na przekroju poziomym, przód u góry: w kolanie droga korowo-jądrowa, za nią w odnodze tylnej korowo-rdzeniowa.
   rodzaj: schemat
