@@ -110,7 +110,7 @@ Worek oponowy porusza się przy każdym ruchu głowy i szyjnej części kręgos�
 | **u góry** | zrost dookoła otworu wielkiego kości potylicznej |
 | **u dołu** | nić opony twardej, zrośnięta z okostną kości guzicznej |
 | **po bokach** | pochewki korzeniowe |
-| ~ stawy szczytowo-obrotowe i szczytowo-potyliczny | więzadło od opony do łuku kręgu szczytowego i do torebek stawowych |
+| ~ stawy szczytowo-obrotowe i szczytowo-potyliczny | więzadło łączące oponę z łukiem kręgu szczytowego oraz z torebkami stawowymi |
 | ~ część szyjna i lędźwiowa | pasma więzadłowe między oponą a kanałem kręgowym; w lędźwiowej biegną pośrodkowo, skośnie w dół od więzadła podłużnego tylnego |
 
 Włókna opony twardej rdzenia biegną przeważnie podłużnie, bo w tym kierunku opona jest napinana.
@@ -127,7 +127,7 @@ Między obiema pierwotnymi blaszkami zawiązuje się obfity układ żylny. Gdy b
 
 ~ Blaszki pozostają rozdzielone nie tylko przy zatokach. Leżą między nimi również zwój półksiężycowaty nerwu trójdzielnego, na przedniej powierzchni części skalistej kości skroniowej, i **worek śródchłonki** (*saccus endolymphaticus*), na jej powierzchni tylnej.
 
-~ U noworodka opona wszędzie ściśle łączy się z kością. Później, najdalej od dziesiątego roku życia, daje się od niej dość łatwo oddzielić. Mocne połączenie zostaje między innymi w środkowych częściach podstawy czaszki oraz w przyczepie sierpa mózgu i namiotu móżdżku do bruzdy zatoki strzałkowej górnej i poprzecznej. Najmocniejsze jest na grzebieniu kogucim i wyrostkach pochyłych.
+~ U noworodka opona wszędzie ściśle łączy się z kością. Później, najdalej od dziesiątego roku życia, daje się od niej dość łatwo oddzielić. Silne zespolenie utrzymuje się między innymi w środkowych częściach podstawy czaszki, a także tam, gdzie sierp mózgu i namiot móżdżku przyczepiają się do bruzdy zatoki strzałkowej górnej i poprzecznej. Najmocniejsze jest na grzebieniu kogucim i wyrostkach pochyłych.
 
 ### Różnice między oponą twardą rdzenia i mózgowia (s. 448–460) {#roznice}
 @tabela Opona twarda rdzenia i mózgowia – porównanie
@@ -292,7 +292,7 @@ Krew w zatokach płynie na ogół od przodu i góry ku tyłowi i dołowi. Tylko 
 | **GRUPA GÓRNA** | | | |
 | **1. strzałkowa górna** (*sinus sagittalis superior*), nieparzysta | w przyczepie sierpa mózgu, od otworu ślepego do guzowatości potylicznej wewnętrznej | żyły górne mózgu, kilka żył opony twardej, żyły śródkościa | spływ zatok |
 | **2. strzałkowa dolna** (*sinus sagittalis inferior*), nieparzysta | w dolnym, wolnym brzegu sierpa mózgu | żyły sierpa; drobne żyły górnej powierzchni ciała modzelowatego i sąsiednich zakrętów | zatoka prosta |
-| **3. prosta** (*sinus rectus*) | w linii połączenia sierpa mózgu z namiotem móżdżku | żyła wielka mózgu i zatoka strzałkowa dolna (początek), żyły górne móżdżku | spływ zatok |
+| **3. prosta** (*sinus rectus*) | wzdłuż linii, w której sierp mózgu spotyka się z namiotem móżdżku | żyła wielka mózgu i zatoka strzałkowa dolna (początek), żyły górne móżdżku | spływ zatok |
 | **4. poprzeczna** (*sinus transversus*), parzysta | w umocowanym brzegu namiotu, w bruździe na łusce potylicznej, do kąta sutkowego kości ciemieniowej | spływ zatok; kilka żył móżdżku, żyły kości czaszki | zatoka esowata |
 | **5. esowata** (*sinus sigmoideus*), parzysta | w głębokiej bruździe na kości skroniowej | zatoka poprzeczna; zwykle skalista górna | opuszka górna żyły szyjnej wewnętrznej |
 | **6. potyliczna** (*sinus occipitalis*), nieparzysta lub parzysta | w przyczepie sierpa móżdżku, od spływu zatok w dół | żyły kości czaszki, opony twardej i móżdżku | przez zatoki brzeżne |
@@ -370,7 +370,7 @@ Zatoka prosta leży w linii, w której sierp mózgu łączy się z namiotem mó�
 
 ### Zatoka jamista (t. III, s. 471–472) {#jamista}
 @baza 08-78
-**Zatoka jamista** (*sinus cavernosus*) jest parzysta: prawa i lewa leżą po bokach siodła tureckiego, na podstawie skrzydła większego kości klinowej. Ciągnie się od szczeliny oczodołowej górnej do szczytu części skalistej kości skroniowej.
+**Zatoka jamista** (*sinus cavernosus*) występuje parzyście, po prawej i po lewej stronie siodła tureckiego, a oparciem dla niej jest podstawa skrzydła większego kości klinowej. Ciągnie się od szczeliny oczodołowej górnej do szczytu części skalistej kości skroniowej.
 
 Jest dość obszerna. Przenikają ją liczne grubsze i cieńsze beleczki z tkanki łącznej, dlatego na przekroju bardzo często wygląda jak gąbka – stąd jej nazwa. Kiedyś były to oddzielne żyły, większe i mniejsze. Zlały się, ich ściany zanikły, a beleczki są tych ścian resztkami.
 
@@ -378,7 +378,7 @@ Na przekroju czołowym zatoka ma kształt zbliżony do trójkąta. Ściana przy�
 
 @tabela Ściany zatoki jamistej
 | Ściana | Z czego jest zbudowana | Z czym sąsiaduje |
-| **górna** | tylko opona twarda – przepona siodła, rozpięta między wyrostkami pochyłymi przednimi a tylnymi | przebija ją, wychodząc z zatoki, tętnica szyjna wewnętrzna |
+| **górna** | sama opona twarda w postaci przepony siodła, która rozciąga się od wyrostków pochyłych przednich do tylnych | przebija ją, wychodząc z zatoki, tętnica szyjna wewnętrzna |
 | **przyśrodkowa** | | w części górnej oddziela zatokę od komory przysadki, w dolnej przylega do bocznej powierzchni trzonu kości klinowej |
 | **boczna** | tylko opona twarda; ustawiona pionowo | w części przedniej dół środkowy czaszki z płatem skroniowym, w tylnej przestrzeń oponowa dla zwoju półksiężycowatego nerwu trójdzielnego |
 
@@ -545,12 +545,12 @@ Znaczenie ziarnistości nie jest całkiem ustalone. Większość autorów przyjm
 
 ## Opona miękka (s. 467–471) {#miekka}
 @baza-tez 08-40
-**Opona miękka** (*pia mater*) jest cienka, ale mocna i silnie unaczyniona; stąd jej określenie *membrana vasculosa*. Przylega wprost do rdzenia kręgowego i mózgowia i ściśle łączy się z **zewnętrzną błoną graniczną gleju** (*membrana limitans externa*). Wyściela wszystkie bruzdy i wgłębienia aż do dna.
+**Opona miękka** (*pia mater*) jest cienka, ale mocna i silnie unaczyniona; stąd jej określenie *membrana vasculosa*. Leży bezpośrednio na rdzeniu kręgowym i mózgowiu, a **zewnętrzna błona graniczna gleju** (*membrana limitans externa*) jest z nią ściśle zespolona. Wyściela wszystkie bruzdy i wgłębienia aż do dna.
 
 Ma dwa zadania. Odżywia ośrodkowy układ nerwowy, a zarazem jest jego łącznotkankowym zrębem: mózgowie i rdzeń są miękkie i plastyczne, a ona utrzymuje je we właściwym kształcie.
 
 ### Opona miękka rdzenia kręgowego (s. 468, 470) {#miekka-rdzenia}
-**Opona miękka rdzenia** (*pia mater spinalis*) wchodzi do szczeliny pośrodkowej przedniej aż do spoidła białego. Przechodzi z niego na naczynia, a także na korzenie i pnie nerwów rdzeniowych. Obejmuje też nić końcową, lecz nie kończy się razem z nią, tylko sięga niżej. W pewnej odległości poniżej stożka rdzeniowego tylko ona tworzy **nić końcową** (*filum terminale*), całkiem pozbawioną tam tkanki nerwowej.
+**Opona miękka rdzenia** (*pia mater spinalis*) w szczelinie pośrodkowej przedniej sięga w głąb aż po spoidło białe. Przechodzi z niego na naczynia, a także na korzenie i pnie nerwów rdzeniowych. Obejmuje też nić końcową, lecz nie kończy się razem z nią, tylko sięga niżej. W pewnej odległości poniżej stożka rdzeniowego tylko ona tworzy **nić końcową** (*filum terminale*), całkiem pozbawioną tam tkanki nerwowej.
 
 Z powierzchni rdzenia w głąb wnikają promieniście, razem z naczyniami, wypustki opony – delikatne przegrody z tkanki łącznej. Dlatego bardzo trudno ją z rdzenia zdjąć.
 
@@ -559,7 +559,7 @@ Włókna opony biegną przeważnie podłużnie i nadają jej połysk ścięgna, 
 ### Więzadło ząbkowane i przegroda tylna (s. 470) {#umocowanie-rdzenia}
 Z oponą miękką łączy się aparat wieszadłowy. Umocowuje on rdzeń, utrzymuje go w zawieszeniu w płynie i odciąża rdzeń przedłużony. Tworzą go **więzadło ząbkowane** i **przegroda tylna**.
 
-**Więzadło ząbkowane** (*ligamentum denticulatum*) jest parzyste. To ustawiona czołowo łącznotkankowa płyta, rozpięta między oponą miękką a pajęczynówką i oponą twardą. Ciągnie się od wysokości pierwszego nerwu szyjnego mniej więcej do trzeciego nerwu lędźwiowego.
+**Więzadło ząbkowane** (*ligamentum denticulatum*) jest parzyste. Ma postać płyty z tkanki łącznej, ustawionej czołowo i biegnącej od opony miękkiej ku pajęczynówce oraz oponie twardej. Ciągnie się od wysokości pierwszego nerwu szyjnego mniej więcej do trzeciego nerwu lędźwiowego.
 
 - **Przyczep przyśrodkowy** jest ciągły: nieprzerwaną linią biegnie po bocznym obwodzie rdzenia, na oponie miękkiej.
 - **Przyczep boczny** jest przerywany, bo brzeg boczny tworzy trójkątne ząbki. Tylko one dochodzą do pajęczynówki i jak pinezki przypinają ją do opony twardej. Przyczepiają się w zasadzie między miejscami przejścia dwóch sąsiednich nerwów rdzeniowych. Brzegi między ząbkami tworzą arkady, swobodnie rozpięte w jamie podpajęczynówkowej.
@@ -640,7 +640,7 @@ Drogi krążenia płynu nie są ustalone jednomyślnie, a samo wytwarzanie i kr�
 6. **trzy otwory komory czwartej**: nieparzysty **otwór pośrodkowy** (*apertura mediana ventriculi quarti*) w stropie i dwa **otwory boczne** (*aperturae laterales ventriculi quarti*) na końcach zachyłków bocznych;
 7. **zbiornik móżdżkowo-rdzeniowy** jamy podpajęczynówkowej;
 8. stąd dwie drogi:
-  - ku dołowi, przez otwór wielki, do jamy podpajęczynówkowej rdzenia,
+  - w dół – otworem wielkim do jamy podpajęczynówkowej rdzenia,
   - przez przestrzenie na podstawie mózgowia, a z nich promieniście na powierzchnię mózgu i móżdżku.
 
 @rycina krazenie-plynu | Krążenie płynu mózgowo-rdzeniowego (*liquor cerebrospinalis*) na przekroju pośrodkowym, przód po lewej: od splotów przez komory i otwory do zbiornika, a dalej do zatoki strzałkowej górnej.
