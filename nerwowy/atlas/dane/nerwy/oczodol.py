@@ -7,7 +7,7 @@ from _bryly_wspolne import wczytaj_tk, kotwice as kot_
 from pathlib import Path
 # oczodół otwarty od góry i z boku jednym skośnym cięciem: malowany brzeg kości, w środku gałka, mięśnie z włóknami, gruczoł łzowy i nerwy. Bryły liczy _obwod_robocze/licz_oczodol.py
 NO = ['nerw-wzrokowy', 'nerw-okoruchowy', 'galaz-gorna-nerwu-okoruchowego', 'galaz-dolna-nerwu-okoruchowego', 'nerw-bloczkowy', 'nerw-odwodzacy', 'nerw-oczny', 'nerw-czolowy', 'nerw-nadoczodolowy', 'nerw-nadbloczkowy', 'nerw-lzowy', 'nerw-nosowo-rzeskowy']
-O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(25, -131, 1528), szer=122, wys=112, pion=dict(cel=(25, -131, 1521), szer=106, wys=92), niski=dict(cel=(25, -131, 1524), szer=122, wys=102), az=38, el=52, poziom=3, bok='L', naturalne=1, tkanka=True, gleb=False, moje=2, trwaly=1, stoj=1, zostan=['ocz'], napisow=10,
+O = Okolica('oczodol', 'Oczodół', widok=dict(cel=(25, -131, 1528), szer=122, wys=112, pion=dict(cel=(25, -131, 1521), szer=106, wys=92), niski=dict(cel=(25, -131, 1524), szer=122, wys=102), az=38, el=52, poziom=3, bok='L', naturalne=1, tkanka=True, gleb=False, moje=1, trwaly=1, stoj=1, zostan=['ocz'], napisow=10,
     podpisy=['nerw wzrokowy', 'nerw czołowy', 'nerw łzowy', 'nerw nosowo-rzęskowy', 'nerw okoruchowy', 'nerw bloczkowy', 'nerw odwodzący', 'nerw nadoczodołowy', 'nerw nadbloczkowy', 'nerw oczny']), tlo={**CICHO, **dict.fromkeys(NO, 'pelny'), 'ocz': 'pelny', '=nerw-wzrokowy': 'brak'})
 b_ = wczytaj_tk('oczodol'); W1 = ['calosc']; O.obraz((Path(__file__).parent/'bryly/oczodol_obraz.webp').read_bytes(), .2)
 for k, c1, c2, mk in (('kosc', '#E6D9BF', '#D7A795', .22), ('ciecie', '#E6D9BF', None, .4), ('oko', '#EDE5D6', None, 1.7), ('gruczol', '#D9AE8E', None, 1.), ('bloczek', '#D3D8D4', None, .9), ('pierscien', '#E4DACB', None, .8)): dodaj(O, None, 'ocz-'+k, b_[k], 'tkanka', c1, W1, 'oczodol', c2, grupa='ocz', strona='L', mk=mk)
@@ -23,6 +23,7 @@ def dosun(q, *W):
 # W szczelinie oczodołowej górnej (s. 177–178, 186) od boku leżą: żyła oczna górna, n. łzowy, n. czołowy, n. bloczkowy – powyżej pierścienia ścięgnistego; przez pierścień idą n. okoruchowy, nosowo-rzęskowy i odwodzący, a nerw wzrokowy przyśrodkowo od nich
 M('nerw wzrokowy', ['Left optic nerve'], start=(6, -110, 1536), r=(2.3, 1.9), poziom=2, wlokna='c', s_='167–169', seg='II', skr='n. wzrokowy (II)', w_kosci=[(.15, .45)])
 dosun(O.S[-1], (-119, -.7, .6), (-122.5, -1.2, .9))
+c = O.S[-1]['krzywe'][0]; P = np.array(c['os']); v = P[0]-P[1]; v /= np.linalg.norm(v); c['os'] = np.round(np.vstack([P[0]+2.4*v, P[0]+1.2*v, P]), 2).tolist()      # pień sięga kawałek za włókna drogi wzrokowej: po wyborze nic nie sterczy z jego końca
 # ——— III, IV, VI (s. 173–179, 208) ———
 M('nerw okoruchowy', ['Trunk of left oculomotor nerve'], start=(1, -93, 1534), r=(1.15, .95), poziom=2, wlokna='rp', s_='173–176', seg='III', skr='n. okoruchowy (III)')
 dosun(O.S[-1], (-119, .4, -.4), (-124, 1.4, .1))
