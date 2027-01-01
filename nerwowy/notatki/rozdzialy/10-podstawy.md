@@ -6,11 +6,7 @@
 Układ nerwowy dzieli się na ośrodkowy i obwodowy. Zwykle wydziela się jeszcze trzeci, autonomiczny, choć w istocie jest on częścią dwóch poprzednich. Omawia się go osobno, bo wyraźnie różni się od nich budową i czynnością.
 
 @pojecie pień mózgu | pnia mózgu, pniu mózgu, pniem mózgu
-**Układ nerwowy ośrodkowy** (*systema nervosum centrale*) ma najbardziej złożoną budowę. Jego dolną, mniejszą częścią jest **rdzeń kręgowy** (*medulla spinalis*), który leży w kanale kręgowym. Górna część, znacznie większa, to **mózgowie** (*encephalon*) w jamie czaszki. Już na pierwszy rzut oka widać w nim:
-
-- parzyste **półkule mózgu** (*hemispheria cerebri*) o pofałdowanej powierzchni;
-- **móżdżek** (*cerebellum*), przykryty przez półkule;
-- twory leżące na podstawie czaszki, które mają wspólną nazwę: **pień mózgu** (*truncus cerebri*).
+**Układ nerwowy ośrodkowy** (*systema nervosum centrale*) ma najbardziej złożoną budowę. Jego dolną, mniejszą częścią jest **rdzeń kręgowy** (*medulla spinalis*), który leży w kanale kręgowym. Górna część, znacznie większa, to **mózgowie** (*encephalon*) w jamie czaszki. Już na pierwszy rzut oka widać w nim parzyste **półkule mózgu** (*hemispheria cerebri*) o pofałdowanej powierzchni i przykryty przez nie **móżdżek** (*cerebellum*). Twory leżące na podstawie czaszki mają wspólną nazwę: **pień mózgu** (*truncus cerebri*).
 
 Cały układ ośrodkowy okrywają błony z tkanki łącznej – **opony** (*meninges*). Oddzielają one mózgowie od ścian jamy czaszki, a rdzeń od ścian kanału kręgowego.
 
@@ -23,6 +19,22 @@ Cały układ ośrodkowy okrywają błony z tkanki łącznej – **opony** (*meni
 **Układ nerwowy autonomiczny** (*systema nervosum autonomicum*) zaopatruje gruczoły, mięśnie gładkie i mięsień sercowy. Działa więc w narządach, których czynność zasadniczo nie zależy od woli: w narządach wewnętrznych, naczyniach krwionośnych i skórze. Inaczej nazywa się go **wegetatywnym** albo **wegetacyjnym**, ponieważ reguluje środowisko wewnętrzne organizmu i w ten sposób utrzymuje go przy życiu. Całą resztę układu nerwowego nazywa się **układem somatycznym** albo **animalnym**. Odbiera on bodźce głównie ze świata zewnętrznego i unerwia ruchowo mięśnie poprzecznie prążkowane, dzięki czemu umożliwia czynne życie w środowisku.
 
 Dwa twory są dla układu autonomicznego najbardziej charakterystyczne: **pień współczulny** (*truncus sympathicus*), który leży po obu stronach kręgosłupa, i **sploty nerwowe autonomiczne** (*plexus nervosi autonomici*), najobfitsze wokół naczyń krwionośnych.
+
+@tabela Części układu nerwowego
+| Część | Nazwa łacińska | Co to jest |
+| **1. układ nerwowy ośrodkowy** | *systema nervosum centrale* | mózgowie i rdzeń kręgowy |
+| > rdzeń kręgowy | *medulla spinalis* | dolna, mniejsza część; leży w kanale kręgowym |
+| > mózgowie | *encephalon* | górna, znacznie większa część; leży w jamie czaszki |
+| >> półkule mózgu | *hemispheria cerebri* | parzyste, o pofałdowanej powierzchni |
+| >> móżdżek | *cerebellum* | przykryty przez półkule |
+| >> pień mózgu | *truncus cerebri* | twory leżące na podstawie czaszki |
+| **2. układ nerwowy obwodowy** | *systema nervosum periphericum* | nerwy i związane z nimi zwoje |
+| > nerwy rdzeniowe | *nervi spinales* | 31 par; łączą się z rdzeniem kręgowym |
+| > nerwy czaszkowe | *nervi craniales* | 12 par; łączą się z mózgowiem |
+| > zwoje | *ganglia* | związane z nerwami |
+| **3. układ nerwowy autonomiczny** | *systema nervosum autonomicum* | w istocie część obu poprzednich; zaopatruje gruczoły, mięśnie gładkie i mięsień sercowy |
+| > pień współczulny | *truncus sympathicus* | po obu stronach kręgosłupa |
+| > sploty nerwowe autonomiczne | *plexus nervosi autonomici* | najobfitsze wokół naczyń krwionośnych |
 
 >? [Dlaczego podział na trzy części nie jest ścisły] Włókna i komórki autonomiczne tworzą nie tylko własne nerwy i sploty. Biegną też w nerwach czaszkowych i rdzeniowych, a ośrodki tego układu leżą w mózgowiu i w rdzeniu kręgowym. Układu autonomicznego nie da się więc ostro oddzielić ani od obwodowego, ani od ośrodkowego. Trzy części wyróżnia się głównie po to, żeby łatwiej było się uczyć.
 
@@ -47,6 +59,15 @@ Liczba wypustek bywa różna. Na tej podstawie wyróżnia się komórki jedno-, 
 
 - **z długim aksonem**, czyli typ I (*neurocytus multipolaris longiaxonicus*) – na przykład komórka ruchowa [rogu przedniego](12-rdzen#istota-szara) rdzenia. Jej dendryty rozgałęziają się niedaleko ciała, a neuryt jest od nich znacznie dłuższy. Blisko swojego początku oddaje on nieliczne, cienkie **bocznice**, czyli **kolaterale**. Dopiero przy końcu rozpada się na wiele drobnych gałązek – **zakończenia drzewkowate**;
 - **z krótkim aksonem**, czyli typ II (*neurocytus multipolaris breviaxonicus*) – na przykład w [rogu tylnym](12-rdzen#istota-szara) rdzenia. Neuryt jest krótki i rozgałęzia się zaraz po wyjściu z ciała komórki.
+
+@tabela Typy neuronów, od jednej wypustki do wielu
+| Typ | Nazwa łacińska | Wypustki | Gdzie występuje |
+| **1. jednobiegunowy** | *neurocytus unipolaris* | jedna – neuryt | jądro śródmózgowiowe nerwu trójdzielnego |
+| **2. dwubiegunowy** | *neurocytus bipolaris* | dwie, często obie o cechach neurytów | siatkówka, zwój przedsionkowy i zwój ślimakowy |
+| **3. pozornie jednobiegunowy** | *neurocytus pseudounipolaris* | jedna, która w pewnej odległości od ciała dzieli się na neuryt dośrodkowy i obwodowy | zwoje rdzeniowe i mózgowiowe |
+| **4. wielobiegunowy** | *neurocytus multipolaris* | jeden neuryt i więcej dendrytów | najliczniejszy w układzie ośrodkowym |
+| > z długim aksonem (typ I) | *neurocytus multipolaris longiaxonicus* | neuryt długi, rozpada się na gałązki dopiero przy końcu | np. komórka ruchowa rogu przedniego rdzenia |
+| > z krótkim aksonem (typ II) | *neurocytus multipolaris breviaxonicus* | neuryt krótki, rozgałęzia się zaraz po wyjściu z ciała | np. róg tylny rdzenia |
 
 @rycina typy-neuronow | Typy neuronów (*neurocyti*) według liczby wypustek, z przykładami miejsc, w których występują.
   rodzaj: schemat
@@ -106,6 +127,13 @@ Komórki i włókna nerwowe nie są w mózgowiu i rdzeniu rozłożone równo. Ta
 @pojecie jądro | jądra, jąder, jądrem, jądrze, jądrami, jądrach
 Komórki istoty szarej są rozproszone albo zebrane w grupy, nieraz niezbyt wyraźnie odgraniczone. Taką grupę nazywa się **ośrodkiem nerwowym** (*centrum nervosum*). Nazwy tej używa się najczęściej wtedy, gdy chodzi o czynność: mówi się na przykład o ośrodkach oddychania i krążenia, ruchowych i czuciowych. Gdy chodzi o budowę, grupę podobnych do siebie komórek, którą da się oddzielić od sąsiednich, nazywa się **jądrem** (*nucleus*). Jeżeli wyraźnych granic brakuje, mówi się raczej o **polu** (*area*) lub **okolicy** (*regio*). Czasem komórki układają się w cienkie **blaszki** (*laminae*), czyli **warstwy** (*strata*), na przykład w korze mózgu.
 
+@tabela Jak nazywa się skupienia komórek nerwowych
+| Nazwa | Łacina | Kiedy się jej używa |
+| **ośrodek nerwowy** | *centrum nervosum* | najczęściej gdy chodzi o czynność, np. ośrodki oddychania, krążenia, ruchowe i czuciowe |
+| **jądro** | *nucleus* | gdy chodzi o budowę: grupa podobnych komórek, którą da się oddzielić od sąsiednich |
+| **pole** lub **okolica** | *area, regio* | gdy brakuje wyraźnych granic |
+| **blaszka**, czyli **warstwa** | *lamina, stratum* | gdy komórki układają się cienko, np. w korze mózgu |
+
 Znaczna część komórek to neurony o krótkich aksonach. Kończą się one zwykle w tym samym ośrodku, w którym leży ciało komórki, i przez liczne synapsy pobudzają albo hamują komórki w pobliżu. Tak w większości ośrodków powstają złożone sieci neuronów; pobudzają je albo hamują także impulsy, które dochodzą długimi aksonami z dalszych okolic. Neurony o długich aksonach przenoszą informacje daleko i łączą pracę różnych ośrodków.
 
 ### Drogi nerwowe (s. 21–22) {#drogi}
@@ -121,6 +149,14 @@ Drogi wstępujące i zstępujące mają wspólną nazwę: **drogi rzutowe** (pro
 
 - **drogi kojarzeniowe** (asocjacyjne) – łącznik między wstępującymi a zstępującymi. Zaczynają się i kończą na tym samym piętrze układu ośrodkowego i nie przekraczają płaszczyzny pośrodkowej. Przykładem są pęczki, które łączą części jednej półkuli mózgu;
 - **drogi spoidłowe** (komisuralne) – łączą jednoimienne ośrodki prawej i lewej połowy mózgowia albo rdzenia. U człowieka do najsilniej rozwiniętych należy ciało modzelowate, czyli spoidło wielkie, między półkulami mózgu.
+
+@tabela Rodzaje dróg nerwowych
+| Rodzaj | Co łączy | Przykład |
+| **1. rzutowe** (projekcyjne) | różne, nieraz odległe piętra układu nerwowego | |
+| > wstępujące | piętra niższe z wyższymi | z rdzenia kręgowego do mózgowia |
+| > zstępujące | piętra wyższe z niższymi | korowo-rdzeniowe, czyli piramidowe |
+| **2. kojarzeniowe** (asocjacyjne) | części tego samego piętra, bez przekraczania płaszczyzny pośrodkowej | pęczki między częściami jednej półkuli mózgu |
+| **3. spoidłowe** (komisuralne) | jednoimienne ośrodki prawej i lewej połowy mózgowia albo rdzenia | ciało modzelowate |
 
 @rycina slownik-drog | Rodzaje włókien na uproszczonym przekroju czołowym mózgowia z rdzeniem: rzutowe wstępujące i zstępujące, kojarzeniowe, spoidłowe oraz skrzyżowanie (*decussatio*).
   rodzaj: obraz
@@ -139,6 +175,12 @@ Podział ontogenetyczny mówi, **z którego pęcherzyka zarodkowego** pochodzi k
 @pojecie międzymózgowie | międzymózgowia, międzymózgowiu, międzymózgowiem
 @pojecie kresomózgowie | kresomózgowia, kresomózgowiu, kresomózgowiem
 Tak powstają najpierw trzy **pęcherzyki pierwotne**: **przodomózgowie** (*prosencephalon*), **śródmózgowie** (*mesencephalon*) i **tyłomózgowie** (*rhombencephalon*). Z nich powstaje pięć **wtórnych**. Przodomózgowie dzieli się na kresomózgowie i międzymózgowie. Śródmózgowie pozostaje niepodzielone. Tyłomózgowie dzieli się na tyłomózgowie wtórne i rdzeniomózgowie.
+
+@tabela Od trzech pęcherzyków do pięciu, od przodu ku tyłowi
+| Pęcherzyk pierwotny | Co się z nim dzieje | Pęcherzyki wtórne |
+| **1. przodomózgowie** (*prosencephalon*) | dzieli się | kresomózgowie, międzymózgowie |
+| **2. śródmózgowie** (*mesencephalon*) | pozostaje niepodzielone | śródmózgowie |
+| **3. tyłomózgowie** (*rhombencephalon*) | dzieli się | tyłomózgowie wtórne, rdzeniomózgowie |
 
 Pięć pęcherzyków wtórnych także rozwija się nierównomiernie i każdy daje inne twory. W środku cewy biegnie kanał wypełniony płynem. Z niego powstają jamy mózgowia: komory i wodociąg.
 
