@@ -411,7 +411,7 @@ Zwoje te leżą w pniu współczulnym, w splotach nerwowych albo w tkankach narz
 - **Ośrodek rzęskowo-rdzeniowy** (*centrum ciliospinale*) leży w segmentach C8–Th2. Unerwia mięśnie gładkie oczodołu: m. rozwieracz źrenicy (*m. dilatator pupillae*), mm. tarczkowe (*mm. tarsales*) i m. oczodołowy (*m. orbitalis*). Po jego pobudzeniu źrenica i szpara powiek rozszerzają się, a gałka oczna wysuwa się do przodu – po tej samej stronie.
 - **Ośrodki narządów wewnętrznych** są rozmieszczone na całej długości jądra: dla serca w Th1–Th4, dla tchawicy i oskrzeli w Th2–Th5, dla brzusznej części przewodu pokarmowego w Th6–L2, a dla narządów moczowo-płciowych niżej, w Th9–L3. ~~Ich położenie nie jest dokładnie znane, a dane różnych badaczy się różnią.~~
 
-**Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Do zaopatrywanych przez nie narządów należą: pęcherz moczowy, cewka moczowa, narządy płciowe i końcowa część przewodu pokarmowego.
+**Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Do zaopatrywanych przez nie narządów należą: końcowa część przewodu pokarmowego, dalej pęcherz i cewka moczowa, a także narządy płciowe.
 
 **Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży w istocie szarej pośredniej, między komórkami rogu przedniego a tylnego. Od strony przyśrodkowej przylega do kanału środkowego. W górnym odcinku przesuwa się do rogu przedniego, obok jego ściany przyśrodkowej. Aksony wychodzą przez korzenie brzuszne nerwów krzyżowych i przez nerwy trzewne miedniczne dochodzą do splotów autonomicznych miednicy.
 
