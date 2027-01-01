@@ -511,7 +511,7 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 
 **Droga pokrywowo-rdzeniowa** okrąża łukiem istotę szarą środkową. Dalej mija jądro czerwienne i pęczek podłużny przyśrodkowy, przeciskając się między nimi, a w płaszczyźnie pośrodkowej powstaje z niej [skrzyżowanie grzbietowe nakrywki](#skrzyzowania). Po drugiej stronie schodzi obok pęczka podłużnego przyśrodkowego i razem z nim wchodzi do rdzenia kręgowego.
 
-~ Wzgórek górny wysyła prawdopodobnie włókna także w inne miejsca: do móżdżku, istoty czarnej, jądra czerwiennego, jąder uzdeczki oraz wzgórza.
+~ Wzgórek górny wysyła prawdopodobnie włókna także w inne miejsca: do wzgórza, do jąder uzdeczki, do jądra czerwiennego, do istoty czarnej i do móżdżku.
 
 **Czynność.** Wzgórek górny integruje niektóre odruchy, głównie te, które wywołują bodźce świetlne lub czuciowe.
 
