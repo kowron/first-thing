@@ -29,59 +29,46 @@ Granice zewnętrzne są wyraźne u płodu. Z wiekiem trochę się zacierają i s
 Śródmózgowie ma dwie powierzchnie, tak samo jak most i rdzeń przedłużony: brzuszną i grzbietową. Brzuszną tworzą konary mózgu. Grzbietową tworzy pokrywa, a z boku i u dołu także fragment konarów – trójkąt wstęgi.
 
 ### Powierzchnia brzuszna (s. 233–235) {#brzuszna}
-@tabela Powierzchnia brzuszna śródmózgowia, od linii środkowej na boki
-| Twór | Nazwa łacińska | Co trzeba wiedzieć |
-| **dół międzykonarowy** | *fossa interpeduncularis* | głęboki; między odnogami mózgu |
-| > zachyłek przedni | *recessus anterior* | wnika od tyłu między oba ciała suteczkowate |
-| > zachyłek tylny | *recessus posterior* | przykryty wypukłym górnym brzegiem mostu |
-| > istota dziurkowana tylna | *substantia perforata posterior* | pole w głębi dołu, z otworkami dla naczyń krwionośnych |
-| **bruzda przyśrodkowa odnogi mózgu** | *sulcus medialis cruris cerebri* | parzysta; wychodzi z niej nerw okoruchowy (III) |
-| **odnoga mózgu** | *crus cerebri* | parzyste, grube pasmo istoty białej |
-| **bruzda boczna odnogi mózgu** | *sulcus lateralis cruris cerebri* | ogranicza odnogę z boku i od tyłu |
-| ~ taśma mostu | *tenia pontis* | poprzeczna wiązka włókien w dolnej części powierzchni; niestała |
-| ~ droga konarowa poprzeczna | *tractus peduncularis transversus* | poprzeczna wiązka wyżej od taśmy mostu; niestała |
+**Odnogi mózgu** (*crura cerebri*) to parzyste, grube pasma istoty białej, które uwypuklają powierzchnię brzuszną. Zaczynają się przy górnym brzegu mostu i biegną rozbieżnie do półkul mózgu, a wnikają do nich nad pasmami wzrokowymi. U dołu dzieli je tylko wąska szczelina. U góry, przy pasmach wzrokowych, są od siebie znacznie bardziej oddalone. ~~(Na ich powierzchni widać podłużne, płytkie bruzdy, mniej więcej równoległe do siebie. Ograniczają one pasma włókien, miejscami przykryte nielicznymi wiązkami poprzecznymi.)~~
 
-**Odnogi mózgu** uwypuklają powierzchnię brzuszną. Zaczynają się przy górnym brzegu mostu i biegną rozbieżnie do półkul mózgu, a wnikają do nich nad pasmami wzrokowymi. U dołu dzieli je tylko wąska szczelina. U góry, przy pasmach wzrokowych, są od siebie znacznie bardziej oddalone. ~~(Na ich powierzchni widać podłużne, płytkie bruzdy, mniej więcej równoległe do siebie. Ograniczają one pasma włókien, miejscami przykryte nielicznymi wiązkami poprzecznymi.)~~
+**Dół międzykonarowy** (*fossa interpeduncularis*) to głębokie miejsce między odnogami mózgu. Ograniczają go z przodu ciała suteczkowate, a od strony tylno-dolnej górny brzeg mostu. Dół ma z przodu i z tyłu po jednym niewielkim zachyłku. **Zachyłek przedni** (*recessus anterior*) wnika od tyłu między oba ciała suteczkowate. **Zachyłek tylny** (*recessus posterior*) chowa się pod wypukłym górnym brzegiem mostu.
 
-**Dół międzykonarowy** ograniczają z przodu ciała suteczkowate, a od strony tylno-dolnej górny brzeg mostu. W jego głębi leży czworoboczne lub trójkątne pole – **istota dziurkowana tylna**. Płytka bruzda w płaszczyźnie pośrodkowej dzieli ją na prawą i lewą połowę.
+W głębi dołu leży czworoboczne lub trójkątne pole – **istota dziurkowana tylna** (*substantia perforata posterior*). Nazwa bierze się od otworków dla naczyń krwionośnych. Płytka bruzda w płaszczyźnie pośrodkowej dzieli ją na prawą i lewą połowę.
 
-**Bruzda przyśrodkowa odnogi mózgu** biegnie w dole międzykonarowym i oddziela istotę dziurkowaną tylną od odnogi. Niedaleko górnego brzegu mostu wychodzą z niej nici korzeniowe **nerwu okoruchowego** (*n. oculomotorius*, III). Zwykle układają się w dwie grupy, przyśrodkową i boczną, które łączą się jeszcze w obrębie dołu międzykonarowego.
+**Bruzda przyśrodkowa odnogi mózgu** (*sulcus medialis cruris cerebri*) jest parzysta. Biegnie w dole międzykonarowym i oddziela istotę dziurkowaną tylną od odnogi. Niedaleko górnego brzegu mostu wychodzą z niej nici korzeniowe **nerwu okoruchowego** (*n. oculomotorius*, III). Zwykle układają się w dwie grupy, przyśrodkową i boczną, które łączą się jeszcze w obrębie dołu międzykonarowego.
 
-**Bruzda boczna odnogi mózgu** to śródmózgowiowy odcinek dłuższej bruzdy. Zaczyna się ona u góry przy ciele kolankowatym przyśrodkowym, a sięga aż do móżdżku.
+**Bruzda boczna odnogi mózgu** (*sulcus lateralis cruris cerebri*) ogranicza odnogę z boku i od tyłu. To śródmózgowiowy odcinek dłuższej bruzdy. Zaczyna się ona u góry przy ciele kolankowatym przyśrodkowym, a sięga aż do móżdżku.
 
-~ **Wiązki poprzeczne.** Taśma mostu zaczyna się w dole międzykonarowym, blisko górnego brzegu mostu, i krzyżuje odnogę mózgu. W bruździe bocznej zagina się ku dołowi i wchodzi między konar górny a środkowy móżdżku; część włókien biegnie być może dalej, aż do zasłony rdzeniowej górnej. Inna jej nazwa to pęczek Spitzki. Droga konarowa poprzeczna biegnie od ciała kolankowatego przyśrodkowego do dołu międzykonarowego i krzyżuje górną część odnogi. Zalicza się ją zwykle do połączeń odruchowych drogi wzrokowej jako korzeń dodatkowy pasma wzrokowego.
+~ **Wiązki poprzeczne.** Niekiedy powierzchnię brzuszną krzyżują dwie niestałe wiązki włókien. Taśma mostu (*tenia pontis*) zaczyna się w dole międzykonarowym, blisko górnego brzegu mostu, i krzyżuje odnogę mózgu. W bruździe bocznej zagina się ku dołowi i wchodzi między konar górny a środkowy móżdżku; część włókien biegnie być może dalej, aż do zasłony rdzeniowej górnej. Inna jej nazwa to pęczek Spitzki. Droga konarowa poprzeczna (*tractus peduncularis transversus*) leży wyżej od taśmy mostu. Biegnie od ciała kolankowatego przyśrodkowego do dołu międzykonarowego i krzyżuje górną część odnogi. Zalicza się ją zwykle do połączeń odruchowych drogi wzrokowej jako korzeń dodatkowy pasma wzrokowego.
 
 ### Powierzchnia grzbietowa (s. 235–237) {#grzbietowa}
-@tabela Powierzchnia grzbietowa śródmózgowia
-| Twór | Nazwa łacińska | Co trzeba wiedzieć |
-| **1. blaszka pokrywy** | *lamina tecti* | cztery wzgórki; inaczej blaszka czworacza (*lamina quadrigemina*) |
-| > wzgórki górne | *colliculi superiores* | większe, nieco owalne |
-| > wzgórki dolne | *colliculi inferiores* | mniejsze, bardziej wypukłe |
-| **2. ramiona wzgórków** | *brachia colliculorum* | od każdego wzgórka biegnie w bok jedno ramię |
-| > ramię wzgórka górnego | *brachium colliculi superioris* | do pasma wzrokowego i ciała kolankowatego bocznego |
-| > ramię wzgórka dolnego | *brachium colliculi inferioris* | do ciała kolankowatego przyśrodkowego |
-| **3. trójkąt wstęgi** | *trigonum lemnisci* | poniżej ramienia wzgórka dolnego; należy do konarów mózgu |
+Na powierzchnię grzbietową składają się trzy twory. Dwa pierwsze należą do pokrywy, trzeci do konarów mózgu:
+
+1. **blaszka pokrywy** (*lamina tecti*);
+2. **ramiona wzgórków** (*brachia colliculorum*);
+3. **trójkąt wstęgi** (*trigonum lemnisci*).
 
 @rycina srodmozgowie-tyl | Śródmózgowie (*mesencephalon*) od tyłu: wzgórki blaszki pokrywy i ich ramiona.
   rodzaj: plansza
   okolica: o-srodmozgowie
   widok: od-tylu
-  nazwy: wzgorki-gorne, wzgorki-dolne, ramie-wzgorka-gornego, ramie-wzgorka-dolnego, trojkat-wstegi, nerw-iv, konar-gorny-mozdzku
   nalezy: powierzchnie, granice
 
-**Wzgórki** leżą parami po obu stronach płaszczyzny pośrodkowej. Długa oś wzgórków górnych biegnie skośnie, w bok i ku górze. Wzgórki dolne kształtem przypominają wycinek kuli.
+**Blaszka pokrywy**, inaczej blaszka czworacza (*lamina quadrigemina*), ma cztery charakterystyczne uwypuklenia – wzgórki. Leżą one parami po obu stronach płaszczyzny pośrodkowej. **Wzgórki górne** (*colliculi superiores*) są nieco owalne, a ich długa oś biegnie skośnie, w bok i ku górze. **Wzgórki dolne** (*colliculi inferiores*) są mniejsze i bardziej wypukłe. Kształtem przypominają wycinek kuli.
 
 Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej rozszerzony dolny koniec wchodzi wędzidełko [zasłony rdzeniowej górnej](22-mozdzek#komora4). Między wzgórkami górnymi a dolnymi biegnie bruzda poprzeczna. ~~(Miejsce, gdzie obie bruzdy się krzyżują, to pole kwadratowe blaszki pokrywy.)~~
 
 ~ Górny koniec bruzdy podłużnej rozszerza się w trójkątne pole. Po bokach ograniczają je wzgórki górne, a z przodu spoidło tylne, które należy już do międzymózgowia. Środkową część tego pola nazywa się trójkątem podszyszynkowym (*trigonum subpineale*), bo spoczywa na niej szyszynka.
 
-**Ramię wzgórka górnego** ma nad sobą poduszkę wzgórza, a pod sobą ciało kolankowate przyśrodkowe. Zwęża się stopniowo ku bokowi. Przyśrodkowo łączy się ze wzgórkiem górnym, a bocznie przechodzi w pasmo wzrokowe i w **ciało kolankowate boczne**.
+**Ramiona wzgórków** to pasma istoty białej. Od każdego wzgórka biegnie w bok jedno.
 
-**Ramię wzgórka dolnego** jest krótsze i znacznie grubsze. Zaczyna się po bocznej stronie wzgórka dolnego, biegnie skośnie w bok i ku górze i kończy się w **ciele kolankowatym przyśrodkowym**. ~~(Od strony górno-przyśrodkowej graniczy ze wzgórkiem górnym, od dolno-bocznej z trójkątem wstęgi.)~~
+**Ramię wzgórka górnego** (*brachium colliculi superioris*) ma nad sobą poduszkę wzgórza, a pod sobą ciało kolankowate przyśrodkowe. Zwęża się stopniowo ku bokowi. Przyśrodkowo łączy się ze wzgórkiem górnym, a bocznie przechodzi w pasmo wzrokowe i w **ciało kolankowate boczne**.
+
+**Ramię wzgórka dolnego** (*brachium colliculi inferioris*) jest krótsze i znacznie grubsze. Zaczyna się po bocznej stronie wzgórka dolnego, biegnie skośnie w bok i ku górze i kończy się w **ciele kolankowatym przyśrodkowym**. ~~(Od strony górno-przyśrodkowej graniczy ze wzgórkiem górnym, od dolno-bocznej z trójkątem wstęgi.)~~
 
 ~ Inne nazwy ramion to ramię czworacze górne (*brachium quadrigeminum superius*) i dolne (*brachium quadrigeminum inferius*).
 
-**Trójkąt wstęgi** ma trzy boki:
+**Trójkąt wstęgi** to pole poniżej ramienia wzgórka dolnego. Ma trzy boki:
 
 - **przedni** – bruzda boczna odnogi mózgu i jej przedłużenie ku dołowi, które oddziela trójkąt od konaru środkowego móżdżku;
 - **górny** – graniczy ze wzgórkiem dolnym i jego ramieniem;
@@ -226,23 +213,22 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 3. **droga korowo-mostowa** (*tractus corticopontinus*) – w jądrach mostu;
 4. **droga korowo-siatkowa** (*tractus corticoreticularis*) – w tworze siatkowatym pnia mózgu.
 
-@tabela Ułożenie dróg w odnodze mózgu, od strony przyśrodkowej do bocznej
-| Miejsce | Droga | Co trzeba wiedzieć |
-| **przyśrodkowa 1/5** | korowo-mostowa: **czołowo-mostowa** (*tractus frontopontinus*) | z płata czołowego |
-| **środkowe 3/5** | **korowo-rdzeniowa** (*tractus corticospinalis*) | najliczniejsze włókna; do mięśni tułowia i kończyn |
-| **boczna 1/5** | korowo-mostowa: **ciemieniowo-potyliczno-skroniowo-mostowa** (*tractus parietooccipitotemporopontinus*) | z pozostałych płatów półkuli |
-| **przeważnie część przyśrodkowa** | **korowo-jądrowa** (*tractus corticonuclearis*) | wyróżnia się w niej drogę przyśrodkową i boczną; znaczna liczba włókien miesza się z korowo-rdzeniowymi i korowo-mostowymi |
-| **rozproszone** | **korowo-siatkowa** (*tractus corticoreticularis*) | i w odnodze, i w nakrywce |
-
 @rycina odnoga-drogi | Odnoga mózgu (*crus cerebri*) w przekroju poprzecznym: drogi korowo-mostowe na obu końcach, korowo-rdzeniowa w środku. Przód jest na dole, strona przyśrodkowa po lewej.
   rodzaj: schemat
   schemat: s-odnoga-mozgu
 
-~ Spotyka się też sformułowanie, że droga korowo-rdzeniowa zajmuje przyśrodkowe 3/5 odnogi. Nie znaczy to, że sięga do jej przyśrodkowego brzegu: włókna korowo-mostowe biegną po obu jej stronach, a przyśrodkową 1/5 zajmuje droga czołowo-mostowa.
+**Włókna korowo-rdzeniowe** są najliczniejsze i zaopatrują mięśnie tułowia i kończyn. Zajmują środkowe 3/5 odnogi. Na ogół uważa się, że włókna dla kończyny dolnej leżą bardziej z boku niż te dla tułowia i kończyny górnej. Cały przebieg tej drogi opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#piramidowa).
 
-**Włókna korowo-rdzeniowe** też mają w odnodze swój porządek. Na ogół uważa się, że te dla kończyny dolnej leżą bardziej z boku niż te dla tułowia i kończyny górnej. Cały przebieg tej drogi opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#piramidowa).
+**Włókna korowo-mostowe** otaczają drogę korowo-rdzeniową z dwóch stron, przy przyśrodkowym i bocznym końcu odnogi:
 
-**Włókna korowo-jądrowe** tworzą dwa skupienia: **drogę korowo-jądrową przyśrodkową** (*tractus corticonuclearis medialis*) i **boczną** (*tractus corticonuclearis lateralis*). ~~(Przyśrodkowa leży na samym przyśrodkowym końcu odnogi, a boczna z tyłu, przy istocie czarnej, w sąsiedztwie drogi ciemieniowo-potyliczno-skroniowo-mostowej.)~~ Dalszy przebieg: [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa).
+- **przyśrodkową 1/5** zajmują włókna z płata czołowego, czyli **droga czołowo-mostowa** (*tractus frontopontinus*);
+- **boczną 1/5** zajmują włókna z pozostałych płatów półkuli, czyli **droga ciemieniowo-potyliczno-skroniowo-mostowa** (*tractus parietooccipitotemporopontinus*).
+
+~ Spotyka się też sformułowanie, że droga korowo-rdzeniowa zajmuje „przyśrodkowe 3/5” odnogi. Nie sięga ona jednak do przyśrodkowego brzegu, bo leży tam droga czołowo-mostowa.
+
+**Włókna korowo-jądrowe** zajmują przeważnie przyśrodkową część odnogi. Znaczna ich liczba miesza się z włóknami korowo-rdzeniowymi i korowo-mostowymi. Tworzą dwa skupienia: **drogę korowo-jądrową przyśrodkową** (*tractus corticonuclearis medialis*) i **boczną** (*tractus corticonuclearis lateralis*). ~~(Przyśrodkowa leży na samym przyśrodkowym końcu odnogi, a boczna z tyłu, przy istocie czarnej, w sąsiedztwie drogi ciemieniowo-potyliczno-skroniowo-mostowej.)~~ Dalszy przebieg: [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa).
+
+**Włókna korowo-siatkowe** schodzą ku dołowi rozproszone i w odnodze, i w nakrywce.
 
 ## Istota czarna i istota szara środkowa (s. 240–243) {#istota-czarna}
 @baza-tez 08-2
@@ -250,21 +236,16 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 
 ~ Bywa uważana za jeden z ośrodków nakrywki albo za twór związany raczej z odnogą mózgu. Inne nazwy: istota czarna Soemeringa (*substantia nigra Soemeringi*), jądro czarne (*nucleus niger*) i jądro istoty czarnej (*nucleus substantiae nigrae*).
 
-@tabela Dwie warstwy istoty czarnej
-| | Warstwa zbita, czyli czarna | Warstwa siatkowata, czyli czerwona |
-| **Nazwa łacińska** | *zona compacta seu nigra* | *zona reticularis seu rubra* |
-| **Położenie** | z tyłu, od strony nakrywki | z przodu, wpukla się w odnogę mózgu |
-| **Komórki** | gęsto ułożone, w oddzielnych grupach | rozproszone wśród włókien, na ogół nieco mniejsze |
-| **Barwa** | ciemna, od melaniny | żółtawoczerwona, podobna do jądra czerwiennego |
-| **Dopamina** | stosunkowo dużo | brak większych ilości |
-| **Żelazo** | dużo | dużo |
+Składa się z dwóch warstw, które różnią się barwą i budową. Z tyłu, od strony nakrywki, leży **warstwa zbita**. Jej nazwa bierze się od gęsto ułożonych komórek. Przed nią leży **warstwa siatkowata**, o luźnym układzie komórek. Wpukla się ona w odnogę mózgu.
 
-**Warstwa zbita** na przekroju poprzecznym wygląda jak ciemne, nieregularnie przerywane pasmo. Ciemny barwnik, melanina, nie jest w komórkach rozmieszczony równomiernie, a w niektórych nie ma go wcale. Dopamina jest tu prawdopodobnie jedną z substancji przekaźnikowych.
+**Warstwa zbita**, czyli **czarna** (*zona compacta seu nigra*), na przekroju poprzecznym wygląda jak ciemne, nieregularnie przerywane pasmo. Jej komórki skupiają się w oddzielne grupy i zawierają dużo ciemnego barwnika – **melaniny**. Barwnik nie jest w nich rozmieszczony równomiernie, a w niektórych nie ma go wcale. Komórki mają też stosunkowo dużo **dopaminy**, która jest tu prawdopodobnie jedną z substancji przekaźnikowych.
 
-**Warstwa siatkowata** wysyła w stronę odnogi zębate wypustki, dlatego granica między nimi nie jest wyraźna. W górnym odcinku jest grubsza od zbitej. Sięga też dalej w stronę międzymózgowia i łączy się tam z [gałką bladą](34-jadra-istota-biala#podzial-jader). ~~(U osób starszych ma odcień różowobrunatny.)~~
+**Warstwa siatkowata**, czyli **czerwona** (*zona reticularis seu rubra*), jest żółtawoczerwona, podobnie jak jądro czerwienne. ~~(U osób starszych ma odcień różowobrunatny.)~~ Wysyła w stronę odnogi zębate wypustki, dlatego granica między nimi nie jest wyraźna. W górnym odcinku jest grubsza od zbitej. Sięga też dalej w stronę międzymózgowia i łączy się tam z [gałką bladą](34-jadra-istota-biala#podzial-jader).
+
+Komórki warstwy siatkowatej są rozproszone wśród włókien i na ogół nieco mniejsze niż w warstwie zbitej. Nie mają większych ilości dopaminy ani melaniny. W obu warstwach jest natomiast dużo **żelaza**.
 
 ### Połączenia istoty czarnej (s. 241–243) {#czarna-polaczenia}
-Przez istotę czarną przechodzi wiele włókien. Część tylko ją przebija, a część jest z nią bezpośrednio połączona. W tabeli są połączenia, które wymienia się najczęściej.
+Przez istotę czarną przechodzi wiele włókien. Część tylko ją przebija, a część jest z nią bezpośrednio połączona. Najlepiej poznano drogi z prążkowia i gałki bladej. Większość aksonów, które wychodzą z istoty czarnej, biegnie do prążkowia. Inne połączenia podaje tabela:
 
 @tabela Połączenia istoty czarnej
 | Skąd – dokąd | Co trzeba wiedzieć |
@@ -309,13 +290,7 @@ Wzdłuż wodociągu biegnie w istocie szarej środkowej **pęczek podłużny grz
 @baza-tez 08-2
 **Jądro czerwienne** (*nucleus ruber*) leży w górnym odcinku śródmózgowia i w tylnym międzymózgowia. Jego dolny koniec łączy się z konarem górnym móżdżku i jest jakby jego przedłużeniem. Koniec przednio-górny leży w [niskowzgórzu](26-miedzymozgowie#niskowzgorze). Na przekroju poprzecznym śródmózgowia jądro jest okrągławe i bladoczerwone.
 
-@tabela Dwie części jądra czerwiennego
-| | Część wielkokomórkowa | Część drobnokomórkowa |
-| **Nazwa łacińska** | *pars magnocellularis* | *pars parvocellularis* |
-| **Inna nazwa** | *paleorubrum* – rodowo stara | *neorubrum* – rodowo nowa |
-| **Wielkość u człowieka** | tylko mały, dolny odcinek jądra | niemal całe jądro |
-| **Komórki** | nieliczne, duże, podobne do ruchowych | przeważnie średniej wielkości |
-| **Jakie drogi z niej wychodzą** | czerwienno-rdzeniowa | wstępujące, głównie do wzgórza |
+Składa się z dwóch części, które różnią się komórkami. **Część wielkokomórkowa** (*pars magnocellularis*) jest rodowo stara i nosi też nazwę *paleorubrum*. U człowieka zajmuje tylko mały, dolny odcinek jądra. Jej nieliczne, duże komórki przypominają ruchowe. **Część drobnokomórkowa** (*pars parvocellularis*), rodowo nowa, czyli *neorubrum*, zajmuje u człowieka niemal całe jądro. Jej komórki są przeważnie średniej wielkości.
 
 @male
 **Sąsiedztwo jądra czerwiennego na przekroju:**
@@ -327,6 +302,8 @@ Wzdłuż wodociągu biegnie w istocie szarej środkowej **pęczek podłużny grz
 
 Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, grzbietowo-przyśrodkową i przednią. Dolna jest największa i leży w śródmózgowiu, dwie pozostałe w niskowzgórzu.
 @/male
+
+**Połączenia.** Najwięcej włókien jądro czerwienne dostaje z móżdżku. Z jego części wielkokomórkowej zaczyna się droga do rdzenia kręgowego, z drobnokomórkowej drogi wstępujące.
 
 @tabela Połączenia jądra czerwiennego
 | Droga | Skąd | Dokąd i którędy |
@@ -382,6 +359,22 @@ Przez nakrywkę przebiegają, przeważnie podłużnie, drogi nerwowe. Należą d
 ### Cztery wstęgi (s. 151, 163, 186, 248) {#wstegi}
 **Wstęgi** to drogi czuciowe, które biegną przez pień mózgu ku górze. Są cztery. Trzy pierwsze leżą obok siebie i dochodzą do wzgórza, czwarta należy do drogi słuchowej.
 
+@rycina wstegi | Cztery wstęgi (*lemnisci*) na kolejnych przekrojach: od skrzyżowania wstęg w rdzeniu przedłużonym, przez most i śródmózgowie, do wzgórza.
+  rodzaj: schemat
+  schemat: s-wstegi
+  nalezy: peczki, skrzyzowania
+
+**Wstęga przyśrodkowa** (*lemniscus medialis*) składa się przede wszystkim z włókien, które zaczynają się w jądrze smukłym i klinowatym. W śródmózgowiu zmienia położenie:
+
+- **na wysokości wzgórków dolnych** leży w przednio-bocznej części nakrywki. Ma tu część przednią, tuż za istotą czarną, i tylną, która dochodzi do powierzchni w trójkącie wstęgi;
+- **na wysokości wzgórków górnych** przesuwa się ku tyłowi i trochę grubieje w wymiarze strzałkowym. Od strony przyśrodkowej ma jądro czerwienne, a od boku ramię wzgórka dolnego.
+
+Obok niej biegną włókna **wstęgi rdzeniowej**, czyli drogi rdzeniowo-wzgórzowej, i **wstęgi trójdzielnej**, czyli drogi jądrowo-wzgórzowej. Trójdzielna w moście jest jeszcze odrębnym pęczkiem i dopiero w śródmózgowiu zbliża się do przyśrodkowej.
+
+**Wstęga boczna** zawiera głównie włókna drogi słuchowej. Już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Część biegnie dalej, przez ramię wzgórka dolnego, do ciała kolankowatego przyśrodkowego.
+
+~ W śródmózgowiu dołącza do niej droga rdzeniowo-pokrywowa. Niżej jej włókna biegną razem z drogą rdzeniowo-wzgórzową.
+
 @tabela Cztery wstęgi
 | Wstęga | Skąd są włókna | Skrzyżowanie | Dokąd biegną | Co przewodzą |
 | **przyśrodkowa** (*lemniscus medialis*) – droga opuszkowo-wzgórzowa | przede wszystkim jądro smukłe i klinowate | przeważnie tak, w rdzeniu przedłużonym | wzgórze | czucie głębokie, złożone formy dotyku i ucisku |
@@ -389,43 +382,19 @@ Przez nakrywkę przebiegają, przeważnie podłużnie, drogi nerwowe. Należą d
 | **trójdzielna** (*lemniscus trigeminalis*) – droga jądrowo-wzgórzowa | [jądra czuciowe nerwu trójdzielnego](20-jadra-pnia#jadra-v) | przeważnie tak | wzgórze | głównie ból, ciepło i zimno z przeciwległej połowy twarzy i z błon śluzowych jamy nosowej, ustnej i spojówki |
 | **boczna** (*lemniscus lateralis*) – część drogi słuchowej | jądra ciała czworobocznego, oliwki górnej i wstęgi bocznej | część tak, część nie | część do jądra wzgórka dolnego, część do ciała kolankowatego przyśrodkowego | głównie słuch |
 
-@rycina wstegi | Cztery wstęgi (*lemnisci*) na kolejnych przekrojach: od skrzyżowania wstęg w rdzeniu przedłużonym, przez most i śródmózgowie, do wzgórza.
-  rodzaj: schemat
-  schemat: s-wstegi
-  nalezy: peczki, skrzyzowania
-
-**Wstęga przyśrodkowa** zmienia w śródmózgowiu położenie:
-
-- **na wysokości wzgórków dolnych** leży w przednio-bocznej części nakrywki. Ma tu część przednią, tuż za istotą czarną, i tylną, która dochodzi do powierzchni w trójkącie wstęgi;
-- **na wysokości wzgórków górnych** przesuwa się ku tyłowi i trochę grubieje w wymiarze strzałkowym. Od strony przyśrodkowej ma jądro czerwienne, a od boku ramię wzgórka dolnego.
-
-Obok niej biegną włókna **wstęgi rdzeniowej** i **wstęgi trójdzielnej**. Trójdzielna w moście jest jeszcze odrębnym pęczkiem i dopiero w śródmózgowiu zbliża się do przyśrodkowej.
-
-**Wstęga boczna** już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Część biegnie dalej, przez ramię wzgórka dolnego, do ciała kolankowatego przyśrodkowego.
-
-~ W śródmózgowiu dołącza do niej droga rdzeniowo-pokrywowa. Niżej jej włókna biegną razem z drogą rdzeniowo-wzgórzową.
-
 ### Pęczek podłużny przyśrodkowy (s. 248–250) {#podluzny}
-**Pęczek podłużny przyśrodkowy** (*fasciculus longitudinalis medialis*) zaczyna się w górnym odcinku śródmózgowia, w [jądrze śródmiąższowym](20-jadra-pnia#siatkowaty), i ciągnie się aż do części szyjnej rdzenia kręgowego. W całym pniu mózgu leży tuż przed istotą szarą środkową. Stale sąsiaduje z jądrami ruchowymi nerwów czaszkowych:
+**Pęczek podłużny przyśrodkowy** (*fasciculus longitudinalis medialis*) zaczyna się w górnym odcinku śródmózgowia, w [jądrze śródmiąższowym](20-jadra-pnia#siatkowaty), i ciągnie się aż do części szyjnej rdzenia kręgowego. W całym pniu mózgu leży tuż przed istotą szarą środkową i sąsiaduje z jądrami ruchowymi nerwów czaszkowych. Od góry do dołu:
 
-@tabela Położenie pęczka podłużnego przyśrodkowego, od góry do dołu
-| Wysokość | Jądro w sąsiedztwie | Położenie |
-| **wzgórki górne** | jądra nerwu okoruchowego (III) | leżą między prawym a lewym pęczkiem; pęczki stykają się w kształcie litery V, szczytem ku przodowi |
-| **wzgórki dolne** | jądro nerwu bloczkowego (IV) | tuż za pęczkiem |
-| **most** | jądro nerwu odwodzącego (VI) | tylno-bocznie od pęczka |
-| **rdzeń przedłużony** | jądro nerwu podjęzykowego (XII) | z tyłu od pęczka |
-| **dolny odcinek rdzenia przedłużonego** | | krzyżujące się włókna wstęg i piramid przesuwają pęczek do przodu |
-| **rdzeń kręgowy, część szyjna** | | w sznurze przednim |
+- **na wysokości wzgórków górnych** pęczek jest skośnie ustawioną blaszką istoty białej. Blaszki obu stron stykają się w kształcie litery V, szczytem ku przodowi, a między nimi leżą jądra nerwu okoruchowego (III);
+- **na wysokości wzgórków dolnych** leży tuż przed jądrem nerwu bloczkowego (IV);
+- **w moście** ma po stronie tylno-bocznej jądro nerwu odwodzącego (VI). Tu i w rdzeniu przedłużonym jego granice są nieco mniej wyraźne;
+- **w rdzeniu przedłużonym** ma za sobą jądro nerwu podjęzykowego (XII). W dolnym odcinku krzyżujące się włókna wstęg i piramid przesuwają go do przodu;
+- **niżej** wchodzi do sznura przedniego rdzenia kręgowego.
 
 Pęczek składa się z włókien różnego pochodzenia. Najlepiej poznane są dwie drogi:
 
-@tabela Główne drogi pęczka podłużnego przyśrodkowego
-| | Przedsionkowo-podłużna | Śródmiąższowo-podłużna |
-| **Nazwa łacińska** | *tractus vestibulolongitudinalis* | *tractus interstitiolongitudinalis* |
-| **Początek** | jądra przedsionkowe | jądro śródmiąższowe |
-| **Kierunek** | włókna wstępujące i zstępujące, do pęczka swojej i przeciwnej strony | włókna zstępujące |
-| **Koniec włókien wstępujących** | jądra nerwów VI, IV i III | |
-| **Koniec włókien zstępujących** | jądro nerwu dodatkowego i komórki ruchowe rogu przedniego rdzenia kręgowego | jądra ruchowe nerwów czaszkowych, twór siatkowaty, a zdaniem niektórych także część szyjna rdzenia kręgowego |
+1. **droga przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) zaczyna się w jądrach przedsionkowych. Jej włókna wchodzą przez twór siatkowaty do pęczka swojej i przeciwnej strony. Wstępujące dochodzą do jąder nerwów VI, IV i III. Zstępujące biegną do jądra nerwu dodatkowego i do komórek ruchowych rogu przedniego w części szyjnej rdzenia;
+2. **droga śródmiąższowo-podłużna** (*tractus interstitiolongitudinalis*) zaczyna się w jądrze śródmiąższowym i ma tylko włókna zstępujące. Kończą się one w jądrach ruchowych nerwów czaszkowych i w tworze siatkowatym, a zdaniem niektórych także w części szyjnej rdzenia kręgowego.
 
 ~ Część włókien drogi przedsionkowo-podłużnej dzieli się na gałąź wstępującą i zstępującą, większość biegnie niepodzielona w górę albo w dół. W pęczku są też włókna, które łączą jądra ruchowe nerwów czaszkowych między sobą, oraz takie, które tylko przez niego przechodzą.
 
@@ -439,16 +408,7 @@ Pęczek składa się z włókien różnego pochodzenia. Najlepiej poznane są dw
 **Droga środkowa nakrywki** (*tractus tegmentalis centralis*) leży w moście tuż za wstęgą przyśrodkową. W śródmózgowiu konar górny móżdżku i jądro czerwienne odsuwają ją ku tyłowi. Leży tu bocznie od pęczka podłużnego przyśrodkowego i przed istotą szarą środkową.
 
 ## Pokrywa: wzgórki górne i dolne (s. 250–254) {#pokrywa}
-Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest **blaszka pokrywy** (*lamina tecti*) z jej wzgórkami. Wzgórki górne i dolne różnią się budową wewnętrzną i czynnością. Istotę szarą wzgórka górnego oddziela od wzgórka dolnego **jądro międzywzgórkowe**. Przed nią leży jeszcze okolica przedpokrywowa.
-
-@tabela Wzgórki górne i dolne
-| | Wzgórek górny | Wzgórek dolny |
-| **Nazwa łacińska** | *colliculus superior* | *colliculus inferior* |
-| **Jaki to ośrodek** | podkorowy ośrodek **wzroku** | podkorowy ośrodek **słuchu** |
-| **Istota szara** | warstwy istoty szarej (*substantia grisea colliculi superioris*) | jedno jądro (*nucleus colliculi inferioris*) |
-| **Główne drogi doprowadzające** | pasmo wzrokowe, kora mózgu, droga rdzeniowo-pokrywowa i bocznice wstęgi przyśrodkowej | wstęga boczna |
-| **Drogi odprowadzające** | do rdzenia kręgowego, jąder ruchowych nerwów czaszkowych i tworu siatkowatego | głównie do ciała kolankowatego przyśrodkowego |
-| **Czynność** | integracja niektórych odruchów, głównie na bodźce świetlne lub czuciowe | przekazywanie impulsów słuchowych do kory; prawdopodobnie integracja niektórych odruchów słuchowych |
+Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest **blaszka pokrywy** (*lamina tecti*) z jej wzgórkami. Wzgórki górne i dolne różnią się budową wewnętrzną i czynnością. We wzgórku dolnym leży jedno jądro – podkorowy ośrodek **słuchu**. Wzgórek górny jest podkorowym ośrodkiem **wzroku** i ma szereg warstw istoty szarej (*substantia grisea colliculi superioris*). Istotę szarą wzgórka górnego oddziela od wzgórka dolnego **jądro międzywzgórkowe**. Przed nią leży jeszcze okolica przedpokrywowa.
 
 @rycina wzgorki | Wzgórki górne i dolne (*colliculi superiores et inferiores*): co do nich dochodzi i co z nich wychodzi. Widok od tyłu: po lewej pasmo wzrokowe i wstęga boczna, po prawej drogi pokrywowo-rdzeniowa i pokrywowo-jądrowa.
   rodzaj: schemat
@@ -480,6 +440,8 @@ Obie blaszki stykają się na brzegach jądra. Przy brzegu bocznym łączą się
 2. dalej, aż do **kory słuchowej** – część włókien nie kończy się w ciele kolankowatym;
 3. do **wzgórka górnego**;
 4. we wstędze bocznej ku dołowi, do **niżej położonych ośrodków słuchowych** – w kierunku przeciwnym niż droga słuchowa.
+
+**Czynność.** Jądro wzgórka dolnego jest stacją pośrednią: impulsy ze wstęgi bocznej idą przez nie do kory mózgu. Prawdopodobnie integruje też niektóre odruchy wywołane bodźcami słuchowymi.
 
 ### Wzgórek górny (s. 251–254) {#wzgorek-gorny}
 Wzgórek górny, inaczej niż dolny, ma budowę warstwową i przypomina tym korę móżdżku i korę mózgu. U człowieka warstwy są jednak mniej wyraźne niż u innych kręgowców. Przy dokładnym badaniu widać ich siedem. Układają się mniej więcej równolegle do powierzchni, a warstwy białe leżą na przemian z szarymi.
@@ -517,7 +479,9 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 
 ~ Ze wzgórka górnego prawdopodobnie wychodzą też włókna do wzgórza, jąder uzdeczki, jądra czerwiennego, istoty czarnej i móżdżku.
 
->? [Dlaczego wzgórek górny nie jest głównym ośrodkiem wzroku] U niższych kręgowców w tej części mózgowia kończą się niemal wszystkie włókna pasma wzrokowego. U ssaków dochodzą tu tylko niektóre, a większość kończy się w ciele kolankowatym bocznym. Znaczną część czynności pokrywy przejęło więc międzymózgowie, a wzgórki górne służą głównie integracji niektórych odruchów.
+**Czynność.** Wzgórek górny integruje niektóre odruchy, głównie te, które wywołują bodźce świetlne lub czuciowe.
+
+>? [Dlaczego wzgórek górny nie jest głównym ośrodkiem wzroku] U niższych kręgowców w tej części mózgowia kończą się niemal wszystkie włókna pasma wzrokowego. U ssaków dochodzą tu tylko niektóre, a większość kończy się w ciele kolankowatym bocznym. Znaczną część czynności pokrywy przejęło więc międzymózgowie.
 
 ### Okolica przedpokrywowa (s. 250, 254) {#przedpokrywowa}
 **Okolica przedpokrywowa** (*regio pretectalis*) przedłuża istotę szarą wzgórka górnego w stronę międzymózgowia. Inne nazwy to pole przedpokrywowe (*area pretectalis*) i okolica przedczworacza. Zawiera szereg drobnych jąder (*nuclei pretectales*), część z nich w pobliżu międzymózgowia. Prawdopodobnie przechodzi przez nią łuk **odruchu źrenicy na światło**.
@@ -526,19 +490,13 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 
 ## Jądra nerwów okoruchowego, bloczkowego i trójdzielnego w śródmózgowiu (s. 254–258) {#jadra-iii-iv}
 @baza-tez 09-33 09-22
-W śródmózgowiu leżą jądra trzech nerwów czaszkowych:
-
-@tabela Jądra nerwów czaszkowych śródmózgowia
-| Jądro | Nazwa łacińska | Gdzie leży | Co zaopatruje |
-| **pasma śródmózgowiowego nerwu trójdzielnego (V)** | *nucleus tractus mesencephalici n. trigemini* | wzdłuż bocznej powierzchni istoty szarej środkowej | |
-| **nerwu bloczkowego (IV)** | *nucleus n. trochlearis* | na wysokości wzgórków dolnych, za pęczkiem podłużnym przyśrodkowym | mięsień skośny górny oka strony przeciwległej |
-| **nerwu okoruchowego (III)** | *nuclei n. oculomotorii* | na wysokości wzgórków górnych, w przedniej części istoty szarej środkowej | pozostałe mięśnie zewnętrzne oka oprócz prostego bocznego, dźwigacz powieki górnej, a przypuszczalnie także mięśnie wewnętrzne gałki ocznej |
+W śródmózgowiu leżą jądra trzech nerwów czaszkowych: jądro pasma śródmózgowiowego nerwu trójdzielnego (V), jądro nerwu bloczkowego (IV) i jądra nerwu okoruchowego (III).
 
 ### Jądro pasma śródmózgowiowego nerwu trójdzielnego (s. 254) {#srodmozgowiowe-v}
-Jądro to zaczyna się w górnym odcinku mostu. Obok niego leży **pasmo śródmózgowiowe nerwu trójdzielnego** (*tractus mesencephalicus n. trigemini*). Jedno i drugie stopniowo maleje ku międzymózgowiu. Na wysokości wzgórków górnych widać już tylko pojedyncze komórki. Czynność tego jądra opisano razem z [innymi jądrami nerwu trójdzielnego](20-jadra-pnia#jadra-v).
+**Jądro pasma śródmózgowiowego nerwu trójdzielnego** (*nucleus tractus mesencephalici n. trigemini*) zaczyna się w górnym odcinku mostu. W śródmózgowiu ciągnie się wzdłuż bocznej powierzchni istoty szarej środkowej. Obok niego leży **pasmo śródmózgowiowe nerwu trójdzielnego** (*tractus mesencephalicus n. trigemini*). Jedno i drugie stopniowo maleje ku międzymózgowiu. Na wysokości wzgórków górnych widać już tylko pojedyncze komórki. Czynność tego jądra opisano razem z [innymi jądrami nerwu trójdzielnego](20-jadra-pnia#jadra-v).
 
 ### Jądro nerwu bloczkowego (s. 254–255) {#jadro-iv}
-**Jądro nerwu bloczkowego** leży na tylnej powierzchni pęczka podłużnego przyśrodkowego, wyżłobionej jak rynienka, na pograniczu z istotą szarą środkową. ~~(Jego komórki, podobne do komórek ruchowych rdzenia kręgowego, najczęściej dzielą się na 2–3 grupy.)~~
+**Jądro nerwu bloczkowego** (*nucleus n. trochlearis*) leży na wysokości wzgórków dolnych, na tylnej powierzchni pęczka podłużnego przyśrodkowego, wyżłobionej jak rynienka, na pograniczu z istotą szarą środkową. ~~(Jego komórki, podobne do komórek ruchowych rdzenia kręgowego, najczęściej dzielą się na 2–3 grupy.)~~
 
 **Włókna korzeniowe** krzyżują się i wychodzą z mózgowia po przeciwnej stronie. Biegną tak:
 
@@ -557,14 +515,12 @@ Jądro to zaczyna się w górnym odcinku mostu. Obok niego leży **pasmo śródm
 **Czynność.** Jądro zaopatruje **mięsień skośny górny** oka strony przeciwległej. Mięsień ten porusza gałkę oczną w bok i ku dołowi.
 
 ### Jądra nerwu okoruchowego (s. 255–258) {#jadra-iii}
-Jądra te leżą w przedniej części istoty szarej środkowej. U dołu sięgają czasem aż do jądra nerwu bloczkowego, a ich koniec górny i przedni leży tam, gdzie kończy się istota szara środkowa. Jest ich kilka:
+**Jądra nerwu okoruchowego** (*nuclei n. oculomotorii*) leżą na wysokości wzgórków górnych, w przedniej części istoty szarej środkowej. U dołu sięgają czasem aż do jądra nerwu bloczkowego, a ich koniec górny i przedni leży tam, gdzie kończy się istota szara środkowa. Jest ich kilka:
 
-@tabela Jądra nerwu okoruchowego
-| Jądro | Nazwa łacińska | Położenie | Czynność |
-| **1. główne**, czyli wielkokomórkowe | *nucleus principalis n. oculomotorii* | parzyste; po obu stronach jąder środkowych | mięśnie zewnętrzne oka (bez skośnego górnego i prostego bocznego) i dźwigacz powieki górnej |
-| **2. środkowe** | *nucleus centralis n. oculomotorii* | nieparzyste; w płaszczyźnie pośrodkowej między jądrami głównymi | nieznana |
-| **3. ogonowe środkowe** | *nucleus caudalis centralis n. oculomotorii* | poniżej środkowego, między dolnymi odcinkami jąder głównych | |
-| **4. dodatkowe**, czyli autonomiczne | *nucleus accessorius s. autonomicus n. oculomotorii* | grzbietowo od środkowego; przyśrodkowo lub grzbietowo od głównego | uważane za ośrodek mięśni wewnętrznych gałki ocznej: zwieracza źrenicy i mięśnia rzęskowego |
+1. **jądro główne**, czyli wielkokomórkowe (*nucleus principalis n. oculomotorii*);
+2. **jądro środkowe** (*nucleus centralis n. oculomotorii*), inaczej jądro Perlii;
+3. **jądro ogonowe środkowe** (*nucleus caudalis centralis n. oculomotorii*), inaczej jądro Tschidy;
+4. **jądro dodatkowe**, czyli autonomiczne (*nucleus accessorius s. autonomicus n. oculomotorii*), inaczej jądro Westphala-Edingera.
 
 @rycina jadra-okoruchowego | Jądra nerwu okoruchowego (*nuclei n. oculomotorii*) w pniu mózgu, od tyłu: grupy jądra głównego, jądro dodatkowe, ogonowe środkowe i pośrodkowe przednie. Niżej jądro nerwu bloczkowego.
   rodzaj: plansza
@@ -573,19 +529,19 @@ Jądra te leżą w przedniej części istoty szarej środkowej. U dołu sięgaj�
   nazwy: grupy-komorek-jadra-glownego-nerwu-okoruchowego, jadro-dodatkowe-nerwu-okoruchowego, jadro-ogonowe-srodkowe-nerwu-okoruchowego, jadro-posrodkowe-przednie, jadro-nerwu-bloczkowego, wlokna-korzeniowe-nerwu-okoruchowego
   nalezy: jadra-iii-iv
 
-~ **Inne nazwy:** jądro środkowe to jądro Perlii, ogonowe środkowe – jądro Tschidy, a dodatkowe – jądro Westphala-Edingera.
-
 **1. Jądro główne** jest pasem istoty szarej. W dolnej części prawe i lewe biegną równolegle do siebie, a między nimi leży jądro ogonowe środkowe. Wyżej rozdzielają je jądro środkowe i jądra autonomiczne. W górnej części jądro środkowe zanika i oba jądra główne się do siebie zbliżają. ~~(Czasem jądro główne dzieli się na grzbietowo-boczne, *nucleus dorsolateralis*, i brzuszno-przyśrodkowe, *nucleus ventromedialis*.)~~
 
-Rozmieszczenie komórek dla poszczególnych mięśni nie jest całkowicie ustalone. Mają one leżeć, od góry i przodu ku dołowi, w takiej kolejności:
+Jądro główne wysyła włókna do **mięśni zewnętrznych oka** i do **dźwigacza powieki górnej**. Wyjątkiem są dwa mięśnie: skośny górny, który unerwia nerw bloczkowy, i prosty boczny, który unerwia nerw odwodzący. Rozmieszczenie komórek dla poszczególnych mięśni nie jest całkowicie ustalone. Mają one leżeć, od góry i przodu ku dołowi, w takiej kolejności:
 
 1. mięsień prosty dolny;
 2. mięsień skośny dolny;
 3. mięsień prosty przyśrodkowy;
 4. mięsień prosty górny i dźwigacz powieki górnej – najniżej, w pobliżu jądra nerwu bloczkowego.
 
-~ **2. Jądro środkowe.** Wielu badaczy uważa je za ośrodek zbieżnego ruchu gałek ocznych, ale wydaje się to mało prawdopodobne.
+**2. Jądro środkowe** jest nieparzyste i leży w płaszczyźnie pośrodkowej, między jądrami głównymi. Jego czynność nie jest znana. Wielu badaczy uważa je za ośrodek zbieżnego ruchu gałek ocznych, ale wydaje się to mało prawdopodobne.
 
-**4. Jądro dodatkowe** uważa się za ośrodek, z którego impulsy dochodzą przez komórki [zwoju rzęskowego](66-nerw-trojdzielny#zwoj-rzeskowy) do mięśnia zwieracza źrenicy i mięśnia rzęskowego. Według tego poglądu zwęża ono źrenicę i powoduje akomodację oka. Wielu badaczy to jednak kwestionuje. ~~(W pobliżu międzymózgowia prawe i lewe jądro dodatkowe łączą się w nieparzyste jądro pośrodkowe przednie, *nucleus medianus anterior*, które otacza pozostałe jądra, a częściowo przechodzi i na brzuszną powierzchnię jądra głównego.)~~
+**3. Jądro ogonowe środkowe** leży poniżej środkowego, między dolnymi odcinkami jąder głównych.
+
+**4. Jądro dodatkowe** leży grzbietowo od środkowego oraz przyśrodkowo lub grzbietowo od głównego. Uważa się je za ośrodek, z którego impulsy dochodzą przez komórki [zwoju rzęskowego](66-nerw-trojdzielny#zwoj-rzeskowy) do mięśni wewnętrznych gałki ocznej: zwieracza źrenicy i mięśnia rzęskowego. Według tego poglądu zwęża ono źrenicę i powoduje akomodację oka. Wielu badaczy to jednak kwestionuje. ~~(W pobliżu międzymózgowia prawe i lewe jądro dodatkowe łączą się w nieparzyste jądro pośrodkowe przednie, *nucleus medianus anterior*, które otacza pozostałe jądra, a częściowo przechodzi i na brzuszną powierzchnię jądra głównego.)~~
 
 **Włókna korzeniowe** nerwu okoruchowego biegną wiązkami przez nakrywkę do bruzdy przyśrodkowej odnogi mózgu i tam wychodzą na zewnątrz. Większość z nich przechodzi po drodze przez pęczek podłużny przyśrodkowy i jądro czerwienne.

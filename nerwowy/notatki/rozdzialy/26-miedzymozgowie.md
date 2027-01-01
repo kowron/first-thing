@@ -41,14 +41,11 @@ Granice na obu powierzchniach są przeważnie ostre:
 Międzymózgowie ma dwie powierzchnie zewnętrzne. Brzuszną tworzy podwzgórze, a grzbietową wzgórza i leżące między ich tylnymi częściami nadwzgórze.
 
 ### Powierzchnia brzuszna (s. 264–265) {#brzuszna}
-@tabela Powierzchnia brzuszna międzymózgowia, od tyłu ku przodowi
-| Twór | Nazwa łacińska | Co trzeba wiedzieć |
-| **1. ciała suteczkowate** | *corpora mamillaria* | dwie białe wyniosłości między odnogami mózgu |
-| **2. guz popielaty** | *tuber cinereum* | trójkątne, wypukłe pole przed ciałami suteczkowatymi |
-| > lejek | *infundibulum* | wyrasta z przedniej części guza, zwęża się ku dołowi |
-| > przysadka | *hypophysis seu glandula pituitaria* | gruczoł połączony z guzem za pomocą lejka |
-| **3. skrzyżowanie wzrokowe** | *chiasma opticum* | listewka istoty białej przed guzem popielatym |
-| > pasma wzrokowe | *tractus optici* | przedłużenie skrzyżowania ku tyłowi, po obu stronach |
+Tworzy ją podwzgórze. Od tyłu ku przodowi leżą na niej kolejno:
+
+1. **ciała suteczkowate** (*corpora mamillaria*);
+2. **guz popielaty** (*tuber cinereum*) z lejkiem i przysadką;
+3. **skrzyżowanie wzrokowe** (*chiasma opticum*), które przechodzi w pasma wzrokowe.
 
 @rycina miedzymozgowie-dol | Powierzchnia brzuszna międzymózgowia (*diencephalon*) od dołu; przód jest u góry. Przysadka jest odsunięta, żeby było widać lejek i guz popielaty.
   rodzaj: plansza
@@ -57,13 +54,15 @@ Międzymózgowie ma dwie powierzchnie zewnętrzne. Brzuszną tworzy podwzgórze,
   nazwy: ciala-suteczkowate, guz-popielaty, lejek, przysadka, skrzyzowanie-wzrokowe, pasmo-wzrokowe
   nalezy: powierzchnie
 
-**1. Ciała suteczkowate** są półkoliste lub lekko owalne. Mają za sobą dół międzykonarowy, a między sobą wąską bruzdę w płaszczyźnie pośrodkowej.
+**1. Ciała suteczkowate** to dwie białe wyniosłości między odnogami mózgu, półkoliste lub lekko owalne. Mają za sobą dół międzykonarowy, a między sobą wąską bruzdę w płaszczyźnie pośrodkowej.
 
 ~ Na ich powierzchni wyodrębnia się czasami cienka wiązka włókien – prążek biały guza (*stria alba tuberis*). Zaczyna się z tyłu ciała suteczkowatego, schodzi na jego bok i biegnie w kierunku pasma wzrokowego. Tworzą ją prawdopodobnie włókna sklepienia, które wydostały się na powierzchnię.
 
-**2. Guz popielaty** ograniczają z przodu i z boku skrzyżowanie wzrokowe i pasma wzrokowe. W jego częściach bocznych jest wiele otworków, przez które przechodzą naczynia krwionośne. **Lejek** odgranicza od guza okrężna **bruzda guzowo-lejkowa** (*sulcus tuberoinfundibularis*), nie zawsze wyraźna. U dołu lejek łączy się z [przysadką](#przysadka). ~~(W tylnej części guza, tuż przed ciałami suteczkowatymi, bywa małe uwypuklenie – wyniosłość woreczkowa, *eminentia saccularis*.)~~
+**2. Guz popielaty** to trójkątne, wypukłe pole przed ciałami suteczkowatymi. Ograniczają go z przodu i z boku skrzyżowanie wzrokowe i pasma wzrokowe. W jego częściach bocznych jest wiele otworków, przez które przechodzą naczynia krwionośne.
 
-**3. Skrzyżowanie wzrokowe** to spłaszczona listewka, która biegnie poprzecznie. Tylnym brzegiem zrasta się z guzem popielatym. Do przedniego brzegu wnikają od przodu i z boku **nerwy wzrokowe** (*nn. optici*). W skrzyżowaniu ich włókna przechodzą częściowo na drugą stronę i biegną dalej ku tyłowi jako pasma wzrokowe. ~~(Z zewnątrz widać tylko jego powierzchnię tylno-dolną. Przednio-górna zrasta się częściowo z istotą szarą dna komory trzeciej.)~~
+Z przedniej części guza wyrasta **lejek** (*infundibulum*), który zwęża się ku dołowi. Odgranicza go od guza okrężna **bruzda guzowo-lejkowa** (*sulcus tuberoinfundibularis*), nie zawsze wyraźna. U dołu lejek łączy guz z gruczołem wydzielania wewnętrznego – [przysadką](#przysadka) (*hypophysis seu glandula pituitaria*). ~~(W tylnej części guza, tuż przed ciałami suteczkowatymi, bywa małe uwypuklenie – wyniosłość woreczkowa, *eminentia saccularis*.)~~
+
+**3. Skrzyżowanie wzrokowe** to spłaszczona listewka istoty białej, która biegnie poprzecznie przed guzem popielatym. Tylnym brzegiem zrasta się z guzem popielatym. Do przedniego brzegu wnikają od przodu i z boku **nerwy wzrokowe** (*nn. optici*). W skrzyżowaniu ich włókna przechodzą częściowo na drugą stronę i biegną dalej ku tyłowi jako pasma wzrokowe. ~~(Z zewnątrz widać tylko jego powierzchnię tylno-dolną. Przednio-górna zrasta się częściowo z istotą szarą dna komory trzeciej.)~~
 
 **Pasmo wzrokowe** (*tractus opticus*) odchodzi od skrzyżowania na boki i do tyłu, między guzem popielatym a istotą dziurkowaną przednią (*substantia perforata anterior*), która należy już do kresomózgowia. Dalej krzyżuje górny brzeg odnogi mózgu. Na końcu dzieli się na dwie wiązki:
 
@@ -73,17 +72,7 @@ Międzymózgowie ma dwie powierzchnie zewnętrzne. Brzuszną tworzy podwzgórze,
 ~ Tam, gdzie pasmo krzyżuje odnogę mózgu, przykrywa je od zewnątrz płat skroniowy. Powierzchnia górna pasma jest niemal wszędzie zrośnięta z guzem popielatym i odnogą mózgu. Dolna jest na ogół wolna, ale może łączyć się wąskim rąbkiem z zakrętem hipokampa w płacie skroniowym.
 
 ### Powierzchnia grzbietowa (s. 265–268) {#grzbietowa}
-@pojecie ciała kolankowate | ciał kolankowatych, ciało kolankowate, ciała kolankowatego, ciele kolankowatym, ciałami kolankowatymi
-@tabela Powierzchnia grzbietowa międzymózgowia
-| Twór | Nazwa łacińska | Co trzeba wiedzieć |
-| **1. wzgórze** | *thalamus* | duży jajowaty twór po obu stronach komory trzeciej |
-| > guzek przedni | *tuberculum anterius thalami* | owalna wyniosłość blisko przedniego bieguna |
-| > poduszka | *pulvinar* | zaokrąglona, z tyłu; zwisa nad niżej leżącymi tworami |
-| > prążek rdzenny wzgórza | *stria medullaris thalami* | wzdłuż brzegu przyśrodkowego |
-| > prążek krańcowy | *stria terminalis* | wzdłuż brzegu bocznego |
-| **2. ciało kolankowate przyśrodkowe** | *corpus geniculatum mediale* | poniżej poduszki; łączy się z ramieniem wzgórka dolnego |
-| **3. ciało kolankowate boczne** | *corpus geniculatum laterale* | poniżej poduszki; łączy się z ramieniem wzgórka górnego |
-| **4. twory nadwzgórza** | *epithalamus* | przyśrodkowo od tylnej części wzgórza; opis w podrozdziale [Nadwzgórze](#nadwzgorze) |
+Po obu stronach komory trzeciej leży wzgórze, a poniżej jego tylnej części ciała kolankowate. Przyśrodkowo od tylnej części wzgórza znajdują się twory nadwzgórza.
 
 @rycina miedzymozgowie-gora | Powierzchnia grzbietowa międzymózgowia (*diencephalon*) od góry: wzgórza z komorą trzecią między nimi i szyszynką z tyłu. Przód jest u góry.
   rodzaj: plansza
@@ -92,22 +81,22 @@ Międzymózgowie ma dwie powierzchnie zewnętrzne. Brzuszną tworzy podwzgórze,
   nazwy: wzgorze, poduszka-wzgorza, prazek-rdzenny-wzgorza, prazek-krancowy, komora-trzecia, szyszynka, jadro-ogoniaste
   nalezy: wzgorze
 
-**1. Wzgórze** ma dwa bieguny: przedni, bardziej zaostrzony, i tylny, zaokrąglony. Jego powierzchnia grzbietowa jest silnie wypukła w kierunku strzałkowym. Ma białawy odcień, bo pokrywa ją istota biała, czyli warstwa obwodowa.
+**Wzgórze** (*thalamus*) to duży, jajowaty twór. Ma dwa bieguny: przedni, bardziej zaostrzony, i tylny, zaokrąglony. Jego powierzchnia grzbietowa jest silnie wypukła w kierunku strzałkowym. Blisko bieguna przedniego wznosi się na niej owalna wyniosłość – **guzek przedni** (*tuberculum anterius thalami*). Z tyłu leży zaokrąglona **poduszka** (*pulvinar*), która zwisa nad niżej położonymi tworami międzymózgowia i śródmózgowia. Cała powierzchnia ma białawy odcień, bo pokrywa ją istota biała, czyli warstwa obwodowa.
 
-**Brzeg przyśrodkowy** przechodzi w górną ścianę komory trzeciej. W tym przejściu leży **prążek rdzenny wzgórza**. To wiązka włókien, która zaczyna się z przodu w pobliżu otworu międzykomorowego i biegnie ku tyłowi aż do trójkąta uzdeczki. Ostry brzeg prążka to **taśma wzgórza** (*tenia thalami*). Przyczepia się do niej tkanka naczyniówkowa komory trzeciej. Samą taśmę widać jako białą smugę dopiero po oderwaniu stropu komory.
+**Brzeg przyśrodkowy** przechodzi w górną ścianę komory trzeciej. W tym przejściu leży **prążek rdzenny wzgórza** (*stria medullaris thalami*). To wiązka włókien, która zaczyna się z przodu w pobliżu otworu międzykomorowego i biegnie ku tyłowi aż do trójkąta uzdeczki. Ostry brzeg prążka to **taśma wzgórza** (*tenia thalami*). Przyczepia się do niej tkanka naczyniówkowa komory trzeciej. Samą taśmę widać jako białą smugę dopiero po oderwaniu stropu komory.
 
-**Brzeg boczny** graniczy z [jądrem ogoniastym](34-jadra-istota-biala#podzial-jader), które należy do kresomózgowia. W bruździe między nimi biegnie **prążek krańcowy**, pasmo istoty białej. Towarzyszy mu **żyła wzgórzowo-prążkowiowa** (*v. thalamostriata*).
+**Brzeg boczny** graniczy z [jądrem ogoniastym](34-jadra-istota-biala#podzial-jader), które należy do kresomózgowia. W bruździe między nimi biegnie **prążek krańcowy** (*stria terminalis*), pasmo istoty białej. Towarzyszy mu **żyła wzgórzowo-prążkowiowa** (*v. thalamostriata*).
 
 ~ Do prążka krańcowego przyczepia się wąska, cienka **blaszka przytwierdzona** (*lamina affixa*), która częściowo przykrywa od góry wzgórze. To ścieńczała część ściany komory bocznej. Z przodu sięga do otworu międzykomorowego i zachodzi na guzek przedni, a ku tyłowi się zwęża i przechodzi w prążek krańcowy. Jej brzeg przyśrodkowy, widoczny po oderwaniu splotu naczyniówkowego komory bocznej, to **taśma naczyniówkowa** (*tenia choroidea*).
 
-@tabela Ciała kolankowate na powierzchni
-| | Przyśrodkowe | Boczne |
-| **Kształt** | owalna wyniosłość | podobne wielkością i kształtem, ale mniej uwypuklone |
-| **Odgraniczenie** | wyraźna bruzda | niewyraźne, od poduszki i odnogi mózgu |
-| **Ramię wzgórka blaszki pokrywy** | dolnego, od dołu i od strony przyśrodkowej | górnego, od strony przyśrodkowej |
-| **Korzeń pasma wzrokowego** | przyśrodkowy, z boku | boczny, z boku |
+@pojecie ciała kolankowate | ciał kolankowatych, ciało kolankowate, ciała kolankowatego, ciele kolankowatym, ciałami kolankowatymi
+**Ciała kolankowate**, przyśrodkowe i boczne, leżą w tylnej części wzgórza, poniżej silnie uwypuklonej poduszki.
 
-~ Przyśrodkowa część ciała kolankowatego przyśrodkowego wsuwa się między ramiona wzgórka dolnego i górnego. Boczna ma nad sobą ramię wzgórka górnego lub poduszkę, a pod sobą odnogę mózgu.
+**Ciało kolankowate przyśrodkowe** (*corpus geniculatum mediale*) to owalna wyniosłość, którą odgranicza od otoczenia wyraźna bruzda. Od dołu i od strony przyśrodkowej łączy się z nim ramię wzgórka dolnego, a z boku korzeń przyśrodkowy pasma wzrokowego. ~~(Jego przyśrodkowa część wsuwa się między ramiona wzgórka dolnego i górnego. Boczna ma nad sobą ramię wzgórka górnego lub poduszkę, a pod sobą odnogę mózgu.)~~
+
+**Ciało kolankowate boczne** (*corpus geniculatum laterale*) jest podobnej wielkości i kształtu. Mniej się jednak uwypukla i niewyraźnie odgranicza od poduszki i odnogi mózgu. Od strony przyśrodkowej łączy się z nim ramię wzgórka górnego, a z boku wnika do niego korzeń boczny pasma wzrokowego.
+
+**Nadwzgórze** opisuje [osobny podrozdział](#nadwzgorze).
 
 ## Komora trzecia (s. 268–272) {#komora3}
 @baza 08-8
@@ -128,18 +117,9 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 | **5. tylna** | spoidło tylne, spoidło uzdeczek i szyszynka | zachyłek szyszynkowy i nadszyszynkowy; niżej wejście do wodociągu |
 | **6. górna, czyli strop** | tkanka naczyniówkowa komory trzeciej | splot naczyniówkowy |
 
-@rycina komora3-numery | Komora trzecia (*ventriculus tertius*) od strony przyśrodkowej: ściany w barwnych obwódkach, zachyłki oznaczone numerami. Kolejność jak w obu tabelach.
+@rycina komora3-numery | Komora trzecia (*ventriculus tertius*) od strony przyśrodkowej: ściany w barwnych obwódkach, zachyłki oznaczone numerami. Kolejność jak w tabelach.
   rodzaj: obraz
-  nalezy: sciany-opis, strop, narzady
-
-@tabela Zachyłki komory trzeciej, od ściany przedniej przez dno do tylnej
-| Zachyłek | Nazwa łacińska | Gdzie leży |
-| **1. trójkątny** | *recessus triangularis* | w ścianie przedniej, między górnym brzegiem spoidła przedniego a słupami sklepienia |
-| **2. wzrokowy** | *recessus opticus* | na granicy ściany przedniej i dolnej; z przodu blaszka krańcowa, z tyłu istota szara nad skrzyżowaniem wzrokowym |
-| **3. lejka** | *recessus infundibuli* | w dnie, za skrzyżowaniem wzrokowym |
-| **4. szyszynkowy** | *recessus pinealis* | w ścianie tylnej, między spoidłem tylnym a spoidłem uzdeczek |
-| **5. nadszyszynkowy** | *recessus suprapinealis* | nad spoidłem uzdeczek i częściowo nad szyszynką; od góry przykrywa go tkanka naczyniówkowa |
-| ~ woreczkowy – niestały | *recessus saccularis* | w dnie, w obrębie guza popielatego |
+  nalezy: sciany-opis, strop, zachylki, narzady
 
 ### Ściany boczna, przednia, dolna i tylna (s. 268, 270–271) {#sciany-opis}
 **Ściana boczna.** Poziomo, od otworu międzykomorowego do wejścia do wodociągu, biegnie na niej **bruzda podwzgórzowa** (*sulcus hypothalamicus*, inaczej *sulcus Monroi*). Dzieli ona ścianę na część górną – wzgórzową, i dolną – podwzgórzową.
@@ -151,9 +131,9 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 
 1. **blaszka krańcowa** (*lamina terminalis*) – bardzo cienki trójkąt równoramienny. Podstawą łączy się ze skrzyżowaniem wzrokowym, a ku górze zwęża się i przechodzi na powierzchnię spoidła przedniego;
 2. **słupy sklepienia** (*columnae fornicis*), prawy i lewy – zaokrąglone listewki, które biegną rozbieżnie od dolnej powierzchni ciała modzelowatego. Odcinek, który wpukla się do światła komory i ogranicza od góry i od przodu otwór międzykomorowy, to **część wolna** (*pars libera*). Niżej słupy zagłębiają się w podwzgórze i dążą do ciał suteczkowatych jako **część ukryta** (*pars tecta*);
-3. **spoidło przednie** (*commissura anterior*) – pasmo włókien łączące obie półkule mózgu. Na przekroju pośrodkowym wygląda jak owalne pole, przed którym leży górna część blaszki krańcowej. Tylna powierzchnia spoidła wpukla się do komory i ogranicza od dołu zachyłek trójkątny.
+3. **spoidło przednie** (*commissura anterior*) – pasmo włókien łączące obie półkule mózgu. Na przekroju pośrodkowym wygląda jak owalne pole, przed którym leży górna część blaszki krańcowej. Tylna powierzchnia spoidła wpukla się do komory i ogranicza od dołu **zachyłek trójkątny**, który leży między górnym brzegiem spoidła a słupami sklepienia.
 
-**Ściana dolna** opada skośnie od tyłu ku przodowi, dlatego z przodu komora jest znacznie wyższa niż z tyłu. Dno jest najgrubsze nad skrzyżowaniem wzrokowym i tam silnie wznosi się ku górze. W obrębie guza popielatego jest stosunkowo cienkie. **Zachyłek wzrokowy** uwypukla się na boki i jest najszerszym miejscem komory. Za skrzyżowaniem dno trochę się obniża i tworzy **zachyłek lejka**.
+**Ściana dolna** opada skośnie od tyłu ku przodowi, dlatego z przodu komora jest znacznie wyższa niż z tyłu. Dno jest najgrubsze nad skrzyżowaniem wzrokowym i tam silnie wznosi się ku górze. W obrębie guza popielatego jest stosunkowo cienkie. Na granicy ściany przedniej i dolnej leży **zachyłek wzrokowy**. Uwypukla się na boki i jest najszerszym miejscem komory. Za skrzyżowaniem dno trochę się obniża i tworzy **zachyłek lejka**.
 
 **Ściana tylna** jest krótka. Niektórzy w ogóle jej nie uwzględniają i określają kształt komory jako trójkątny. Od dołu ku górze leżą kolejno:
 
@@ -161,7 +141,7 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 2. spoidło tylne, które wpukla się do komory;
 3. **zachyłek szyszynkowy** – skierowany ku tyłowi; jego koniec wchodzi między górną a dolną blaszkę szyszynki;
 4. spoidło uzdeczek;
-5. **zachyłek nadszyszynkowy**.
+5. **zachyłek nadszyszynkowy** – nad spoidłem uzdeczek i częściowo nad szyszynką; od góry przykrywa go tkanka naczyniówkowa.
 
 ### Ściana górna, czyli strop (s. 268, 271) {#strop}
 Ściana górna jest ustawiona zasadniczo poziomo. Tworzą ją dwie zrośnięte warstwy: pojedyncza warstwa komórek nabłonkowych i fałd opony miękkiej, wpuklony między kresomózgowie a międzymózgowie. Razem to **tkanka naczyniówkowa komory trzeciej** (*tela choroidea ventriculi tertii*).
@@ -169,6 +149,16 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 Blaszka nabłonkowa rozciąga się nad komorą od otworów międzykomorowych aż do szyszynki i spoidła uzdeczek. Z boku, po obu stronach, przyczepia się do prążka rdzennego wzgórza, wzdłuż **taśmy wzgórza** (*tenia thalami*).
 
 Z tkanki naczyniówkowej zwisają do komory dwa równoległe szeregi drobnych, palczasto rozgałęzionych kosmków z licznymi naczyniami krwionośnymi. Leżą po obu stronach płaszczyzny pośrodkowej i tworzą parzysty **splot naczyniówkowy komory trzeciej** (*plexus choroideus ventriculi tertii*). Z przodu, przy otworze międzykomorowym, łączy się on ze splotem komory bocznej, a z tyłu zwisa do zachyłka nadszyszynkowego.
+
+### Zachyłki – zestawienie (s. 270–271) {#zachylki}
+@tabela Zachyłki komory trzeciej, od ściany przedniej przez dno do tylnej
+| Zachyłek | Nazwa łacińska | Gdzie leży |
+| **1. trójkątny** | *recessus triangularis* | w ścianie przedniej, między górnym brzegiem spoidła przedniego a słupami sklepienia |
+| **2. wzrokowy** | *recessus opticus* | na granicy ściany przedniej i dolnej; z przodu blaszka krańcowa, z tyłu istota szara nad skrzyżowaniem wzrokowym |
+| **3. lejka** | *recessus infundibuli* | w dnie, za skrzyżowaniem wzrokowym |
+| **4. szyszynkowy** | *recessus pinealis* | w ścianie tylnej, między spoidłem tylnym a spoidłem uzdeczek |
+| **5. nadszyszynkowy** | *recessus suprapinealis* | nad spoidłem uzdeczek i częściowo nad szyszynką; od góry przykrywa go tkanka naczyniówkowa |
+| ~ woreczkowy – niestały | *recessus saccularis* | w dnie, w obrębie guza popielatego |
 
 ### ~ Wyściółka i narządy w ścianach komory (s. 271–272) {#narzady}
 Ściany komory trzeciej pokrywa wyściółka, tak jak w innych komorach, w wodociągu i w kanale środkowym. Miejscami leżą w nich drobne twory o innej budowie. Dzieli się je na dwie grupy:
@@ -183,14 +173,9 @@ Z tkanki naczyniówkowej zwisają do komory dwa równoległe szeregi drobnych, p
 
 ## Wzgórze – budowa (s. 272–275) {#wzgorze}
 @baza 08-15
-**Wzgórze** (*thalamus*) to największe skupisko istoty szarej w międzymózgowiu. Na przekroju czołowym ma cztery powierzchnie:
+**Wzgórze** (*thalamus*) to największe skupisko istoty szarej w międzymózgowiu. Na przekroju czołowym ma cztery powierzchnie: górną, przyśrodkową, dolną i boczną.
 
-@tabela Powierzchnie wzgórza
-| Powierzchnia | Jak wygląda, co ją pokrywa | Z czym sąsiaduje |
-| **1. górna**, czyli grzbietowa | warstwa obwodowa (*stratum zonale*) z włókien rdzennych | [widoczna z zewnątrz](#grzbietowa) |
-| **2. boczna** | blaszka rdzenna zewnętrzna (*lamina medullaris externa*), a na niej cienkie jądro siatkowate | odnoga tylna torebki wewnętrznej |
-| **3. dolna**, czyli brzuszna | szeroka z tyłu, bardzo wąska z przodu | zrasta się z podwzgórzem i niskowzgórzem |
-| **4. przyśrodkowa** | istota szara środkowa, czyli okołokomorowa | jest zarazem ścianą boczną komory trzeciej |
+**Powierzchnię górną**, czyli grzbietową, widać [z zewnątrz](#grzbietowa). Pokrywa ją **warstwa obwodowa** (*stratum zonale*) z włókien rdzennych. **Powierzchnię boczną** pokrywa **blaszka rdzenna zewnętrzna** (*lamina medullaris externa*). Na niej leży jeszcze cienka warstwa – **jądro siatkowate wzgórza**, a dalej odnoga tylna torebki wewnętrznej. **Powierzchnia dolna**, czyli brzuszna, jest szeroka z tyłu i bardzo wąska z przodu. Zrasta się z podwzgórzem i niskowzgórzem. **Powierzchnia przyśrodkowa** jest zarazem ścianą boczną komory trzeciej. Tworzy ją warstwa istoty szarej środkowej, czyli okołokomorowej.
 
 @pojecie blaszka rdzenna wewnętrzna | blaszki rdzennej wewnętrznej, blaszką rdzenną wewnętrzną, blaszce rdzennej wewnętrznej, blaszkę rdzenną wewnętrzną
 Wnętrze wzgórza dzieli istota biała. Najważniejsza jest **blaszka rdzenna wewnętrzna** (*lamina medullaris interna*), ustawiona w przybliżeniu strzałkowo. Oddziela ona jądra boczne od jądra przyśrodkowego i ma różny kształt w kolejnych odcinkach:
@@ -218,7 +203,85 @@ Według przebiegu blaszek istoty białej rozróżnia się we wzgórzu siedem gru
 ## Jądra wzgórza (s. 275–284, 299) {#jadra-wzgorza}
 @baza 08-56
 @baza-tez 08-15
-Według budowy komórkowej można wyodrębnić we wzgórzu ponad sto jąder. Te, które mają nazwy i opisane połączenia, należą do siedmiu grup. Większość łączy się z korą mózgu w obie strony.
+Według budowy komórkowej można wyodrębnić we wzgórzu ponad sto jąder. Opisane niżej należą do siedmiu grup. Wszystkie jądra razem z połączeniami zbiera [tabela](#jadra-tabela) na końcu opisu.
+
+@rycina wzgorze-suwak | Jądra wzgórza (*nuclei thalami*): te same bryły złożone i rozsunięte. Suwak pokazuje, co leży w głębi.
+  rodzaj: plansza
+  okolica: o-wzgorze
+  widok: s-wzgorze-jadra
+  nazwy: jadra-przednie-wzgorza, jadro-przysrodkowe-wzgorza, jadro-brzuszne-przednie, jadro-brzuszne-posrednie, jadro-brzuszne-tylno-boczne, jadro-brzuszne-tylno-przysrodkowe, jadro-boczne-grzbietowe, jadra-poduszki
+  suwak: rozsun
+  nalezy: wzgorze, jadra-przednie-opis, jadra-srodek
+
+### Jądra przednie i jądro przyśrodkowe (s. 275–277) {#jadra-przednie-opis}
+**Jądra przednie** (*nuclei anteriores thalami*) zajmują obszar w kształcie maczugi. Jej gruby przedni koniec widać na powierzchni jako guzek przedni. Od powierzchni grzbietowej oddziela je tylko warstwa obwodowa, a z pozostałych stron odnogi blaszki rdzennej wewnętrznej. Są trzy: przednio-brzuszne, które jest główne, przednio-grzbietowe i przednio-przyśrodkowe. ~~(Jądro przednio-grzbietowe to cienka blaszka po przyśrodkowo-górnej stronie przednio-brzusznego. Przednio-przyśrodkowe u człowieka składa się tylko z drobnych grup komórek, które rozprasza pęczek suteczkowo-wzgórzowy, wnikający tu od dołu.)~~
+
+Dochodzi do nich przede wszystkim pęczek suteczkowo-wzgórzowy z ciała suteczkowatego, a poza tym włókna z hipokampa. Z korą [zakrętu obręczy](28-polkule#przysrodkowa) łączą się licznymi włóknami w obie strony. Uważa się, że jądra przednie zespalają czynność hipokampa, zakrętu obręczy i niektórych ośrodków wzgórza i podwzgórza. Zespół tych ośrodków jest prawdopodobnie ważny dla złożonych czynności, do których należą też odpowiedzi narządów wewnętrznych. Zdaniem niektórych jądra przednie mają też nadawać impulsom czuciowym zabarwienie uczuciowe.
+
+**Jądro przyśrodkowe** (*nucleus medialis thalami*), inaczej przyśrodkowe grzbietowe (*nucleus medialis dorsalis*), leży między istotą szarą środkową a blaszką rdzenną wewnętrzną. Ma dwie części: wielkokomórkową (*pars magnocellularis*) po stronie przyśrodkowej i drobnokomórkową (*pars parvocellularis*). Najlepiej poznane są trzy jego połączenia:
+
+- **z korą czołową** przed korą ruchową i przedruchową – w obie strony;
+- **z układem limbicznym** – między innymi z korą gruszkowatą i [ciałem migdałowatym](34-jadra-istota-biala#migdalowate);
+- **z podwzgórzem** – w obie strony, głównie przez istotę szarą dookoła komory trzeciej. ~~(Inne włókna wzgórzowo-podwzgórzowe dochodzą do bocznej części podwzgórza i do [pola przedwzrokowego](#podwzgorze).)~~
+
+### Jądra boczne i poduszka (s. 277–280) {#jadra-boczne-opis}
+Jądra boczne mają **segment dolny**, czyli jądra brzuszne, i **segment górny**, czyli jądra boczne w węższym znaczeniu. Segment górny przechodzi ku tyłowi w jądra poduszki. ~~(Nazwy i podziały tych jąder są złożone i różnie rozumiane przez różnych autorów.)~~
+
+**Jądro brzuszne przednie** (*nucleus ventralis anterior*), inaczej przednio-boczne (*nucleus ventralis anterolateralis*), dostaje włókna z ciała prążkowanego, tworu siatkowatego śródmózgowia i [jąder niespecyficznych](#specyficzne) wzgórza, a w mniejszym stopniu z móżdżku. Swoje włókna wysyła w znacznym stopniu do prążkowia i kory przedruchowej. Kora przedruchowa odsyła włókna z powrotem. Jądro jest związane z ruchem. Jego drażnienie wzmaga napięcie mięśni i wywołuje drżenie. Niektórzy wiążą je też z układem pobudzającym mózgowia.
+
+**Jądro brzuszne pośrednie** (*nucleus ventralis intermedius*), inaczej brzuszne boczne (*nucleus ventralis lateralis*), jest ogniwem obwodu, w którym móżdżek i kora mózgu wpływają na siebie nawzajem. Dochodzą do niego aksony z jądra zębatego móżdżku strony przeciwległej, z jądra czerwiennego swojej strony i z gałki bladej. Większość włókien wychodzących biegnie do kory ruchowej i przedruchowej, a kora odsyła włókna z powrotem.
+
+Znaczna część włókien z móżdżku dochodzi do wzgórza przez konar górny jako **droga móżdżkowo-wzgórzowa** (*tractus cerebellothalamicus*). Kończy się ona w jądrze brzusznym pośrednim, a częściowo prawdopodobnie też w brzusznym przednim. ~~(W śródmózgowiu biegnie po przyśrodkowej stronie wstęgi przyśrodkowej, a wyżej przesuwa się przed nią. Według jednego z badań razem z konarem górnym dochodzą tu jeszcze włókna z jąder przedsionkowych, czyli wstęga przedsionkowa, *lemniscus vestibularis*. Jądro odbierałoby wtedy impulsy i z móżdżku, i z przedsionka oraz kanałów półkolistych.)~~
+
+**Jądro brzuszne tylne** (*nucleus ventralis posterior*), inaczej podstawne (*nucleus ventralis basalis*), to **główny ośrodek czuciowy wzgórza**. Dzieli się na kilka części. Największe są dwie: tylno-przyśrodkowa i tylno-boczna. Dochodzą do nich długie drogi czuciowe:
+
+- do **jądra brzusznego tylno-bocznego** (*nucleus ventralis posterolateralis*) – **wstęga przyśrodkowa** i **wstęga rdzeniowa**, czyli drogi rdzeniowo-wzgórzowe. Przewodzą impulsy z zakresu nerwów rdzeniowych;
+- do **jądra brzusznego tylno-przyśrodkowego** (*nucleus ventralis posteromedialis*) – **wstęga trójdzielna**, która zaczyna się głównie w jądrach krańcowych nerwu trójdzielnego, oraz włókna smakowe z jądra pasma samotnego.
+
+Z obu jąder impulsy idą przez odnogę tylną torebki wewnętrznej do kory czuciowej. Te same okolice kory wysyłają włókna z powrotem.
+
+Wydaje się, że jest tu wyraźna **lokalizacja somatotopowa**. Do jądra tylno-przyśrodkowego dochodzą impulsy z twarzy. W tylno-bocznym są reprezentowane kolejno: kończyna górna, tułów i kończyna dolna. **Smak** dochodzi do bardziej przyśrodkowej części jądra tylno-przyśrodkowego, zwanej jądrem brzusznym tylno-przyśrodkowym drobnokomórkowym lub łukowatym dodatkowym. Zakończenia wstęgi przyśrodkowej są dość ściśle określone. Inaczej jest ze wstęgą rdzeniową: znaczna część jej włókien, na przykład bólowych, kończy się prawdopodobnie w innych jądrach wzgórza.
+
+~ Jądro tylno-przyśrodkowe ma też nazwy: jądro półksiężycowate (*nucleus semilunaris*) i łukowate (*nucleus arcuatus*). Nad nim leży jądro środkowo-pośrodkowe, a pod nim niskowzgórze. Tylno-boczne też przylega do niskowzgórza.
+
+**Jądra boczne w węższym znaczeniu** to jądro boczne grzbietowe i boczne tylne. Leżą grzbietowo od brzusznych, dlatego proponowano dla nich nazwę „jądra grzbietowe” (*nuclei dorsales*). ~~(Boczne grzbietowe jest przedłużeniem przedniej części wzgórza i ku tyłowi przechodzi w boczne tylne. Boczne tylne leży powyżej brzusznego tylnego i łączy się z poduszką.)~~ Jądro boczne grzbietowe ma połączenia z korą tylnej części zakrętu obręczy i płacika ciemieniowego dolnego. Jądro boczne tylne wysyła włókna do płata ciemieniowego, za korę czuciową.
+
+**Jądra poduszki** (*nuclei pulvinaris*) zajmują tylny odcinek wzgórza. Są cztery: dolne, przyśrodkowe, boczne i przednie. Na pograniczu poduszki i ciała kolankowatego przyśrodkowego leży odrębne **jądro nadkolankowe** (*nucleus suprageniculatus*). W rozwoju rodowym poduszka powstała z jąder bocznych i dopiero u naczelnych stała się duża. Dochodzą do niej włókna z różnych jąder wzgórza. Jej jądra łączą się z rodowo nową korą kojarzeniową płata ciemieniowego, potylicznego i skroniowego.
+
+@rycina wzgorze-kora | Jądra wzgórza (*nuclei thalami*) i okolice kory, z którymi się łączą, w tych samych barwach. Powierzchnia górno-boczna i przyśrodkowa półkuli; numery jak w tabeli jąder.
+  rodzaj: obraz
+  nalezy: jadra-kolankowate, konary, jadra-tabela, specyficzne, rola-wzgorza
+
+### Jądra ciał kolankowatych (s. 280–281) {#jadra-kolankowate}
+**Jądro ciała kolankowatego przyśrodkowego** (*nucleus corporis geniculati medialis*) jest podkorowym ośrodkiem **słuchu**. Ma część wielkokomórkową (*pars magnocellularis*) i drobnokomórkową (*pars parvocellularis*). Za ośrodek słuchu uważa się przede wszystkim drobnokomórkową. Przez ramię wzgórka dolnego dochodzą do niej włókna wstęgi bocznej i jądra wzgórka dolnego. Impulsy wychodzą z niej przez część podsoczewkową torebki wewnętrznej do kory słuchowej. Można przypuszczać, że ma ona układ **tonotopowy**: drgania o różnej częstotliwości odbierają neurony leżące w różnych miejscach.
+
+~ Jądro to graniczy z boku z jądrem ciała kolankowatego bocznego, od strony przyśrodkowej z ramieniem wzgórka dolnego i nakrywką, z boku i od góry z jądrami poduszki. Od góry ma jeszcze jądro nadkolankowe i częściowo jądro brzuszne wzgórza.
+
+**Ciało kolankowate boczne** jest podkorowym ośrodkiem **wzroku**. Jego **jądro główne** składa się z warstw istoty szarej, ułożonych na przemian z białymi. U człowieka jest **sześć warstw szarych**: dwie dolne przebiegają poziomo, a na nich spoczywają cztery ułożone koncentrycznie. Liczy się je od dołu: warstwa 1 leży najniżej, a 6 najbardziej grzbietowo.
+
+- **Warstwy 1 i 2** to warstwy wielkokomórkowe, a **3–6** drobnokomórkowe.
+- **Włókna z oka** dochodzą korzeniem bocznym pasma wzrokowego, skrzyżowane i nieskrzyżowane. Każda warstwa dostaje je tylko z jednej gałki ocznej: warstwy 2, 3 i 5 ze swojej strony, a 1, 4 i 6 z przeciwległej.
+- **Do kory wzrokowej** impulsy idą dalej przez torebkę wewnętrzną. To ostatni odcinek drogi wzrokowej. Kora odsyła do tego jądra dużo włókien zwrotnych.
+
+~ Jądro główne leży z boku od poduszki i od jądra ciała kolankowatego przyśrodkowego. Nad jego przednią częścią znajduje się blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
+
+### Jądra pośrodkowe, śródblaszkowe i siatkowate (s. 282) {#jadra-srodek}
+**Jądra pośrodkowe** (*nuclei mediani*) leżą w istocie szarej środkowej, która wyściela boczną ścianę komory trzeciej. Jądro przytaśmowe znajduje się poniżej prążka rdzennego wzgórza, a jądro łączące tworzy zrost międzywzgórzowy. U człowieka są stosunkowo niewielkie. Łączą się z tworem siatkowatym, jądrami podwzgórza i niektórymi ośrodkami układu limbicznego: ciałem migdałowatym i korą płata gruszkowatego.
+
+**Jądra śródblaszkowe** (*nuclei intralaminares*) są u człowieka małe. Wyjątkiem jest **jądro środkowo-pośrodkowe** (*nucleus centromedianus thalami*), które zajmuje znaczną część wzgórza. Ma dużo włókien mielinowych i dlatego jest jaśniejsze od sąsiednich jąder. ~~(Inne nazwy: jądro przyśrodkowe środkowe, *nucleus medialis centralis thalami*, jądro środkowe, *nucleus centralis thalami*, *centrum medianum seu Luysi*.)~~ Większość jąder śródblaszkowych wysyła włókna do prążkowia i do znacznych obszarów kory mózgu. Jądro środkowo-pośrodkowe prawdopodobnie nie ma licznych włókien do kory.
+
+**Jądro siatkowate** (*nucleus reticularis thalami*) otacza cienką warstwą pozostałe jądra, od boku i od przodu. Leży między torebką wewnętrzną a blaszką rdzenną zewnętrzną, więc przechodzą przez nie niemal wszystkie włókna łączące wzgórze z korą. Dostaje dużo włókien ze znacznych obszarów kory. Swoje wysyła w dół, do ośrodków międzymózgowia i śródmózgowia. ~~(Składa się z włókien i z rozproszonej między nimi istoty szarej; inna nazwa to warstwa siatkowata wzgórza, *zona reticularis thalami*. Niektórzy uważają je za odpowiednik tworu siatkowatego śródmózgowia i tyłomózgowia. Dawniej przypuszczano, że wysyła włókna do kory, ale nowsze badania tego nie potwierdziły.)~~
+
+### Promienistość i konary wzgórza (s. 282–283) {#konary}
+Większość jąder wzgórza łączy się z korą mózgu. Włókna wzgórzowo-korowe i korowo-wzgórzowe tworzą razem **promienistość wzgórza** (*radiatio thalami*). Biegną przeważnie przez [torebkę wewnętrzną](34-jadra-istota-biala#torebka) i otaczają [jądro soczewkowate](34-jadra-istota-biala#podzial-jader). Zależnie od tego, po której jego stronie przechodzą, wyróżnia się cztery konary wzgórza:
+
+1. **przedni** (*pedunculus thalami anterior*);
+2. **górny** (*pedunculus thalami superior*);
+3. **tylny** (*pedunculus thalami posterior*);
+4. **dolny** (*pedunculus thalami inferior*).
+
+### Jądra wzgórza i ich połączenia – zestawienie (s. 275–284) {#jadra-tabela}
+Poszczególne jądra mają w korze swoje okolice, z którymi są dość ściśle związane.
 
 @tabela Jądra wzgórza i ich połączenia
 | Jądro i nazwa łacińska | Skąd dostaje włókna | Dokąd wysyła włókna | Zadanie, inne połączenia |
@@ -255,127 +318,37 @@ Według budowy komórkowej można wyodrębnić we wzgórzu ponad sto jąder. Te,
 | > ~ *nucleus centralis lateralis* | | | |
 | **7. SIATKOWATE** (*nucleus reticularis thalami*) | znaczne obszary kory mózgu | w dół, do ośrodków międzymózgowia i śródmózgowia | |
 
-~ Połączenia z korą podano tu schematycznie. Nowsze badania pokazują, że ten schemat nie jest zupełnie ścisły, ale w ogólnych zarysach dobrze tłumaczy stosunek części wzgórza do kory. Opisy [zakrętu obręczy](28-polkule#przysrodkowa), [prążkowia, ciała prążkowanego i gałki bladej](34-jadra-istota-biala#podzial-jader), [układu limbicznego](32-kora-limbiczny#plat-limbiczny) i [okolic kory](32-kora-limbiczny#osrodki) są w dalszych rozdziałach.
-
-@rycina wzgorze-suwak | Jądra wzgórza (*nuclei thalami*): te same bryły złożone i rozsunięte. Suwak pokazuje, co leży w głębi.
-  rodzaj: plansza
-  okolica: o-wzgorze
-  widok: s-wzgorze-jadra
-  nazwy: jadra-przednie-wzgorza, jadro-przysrodkowe-wzgorza, jadro-brzuszne-przednie, jadro-brzuszne-posrednie, jadro-brzuszne-tylno-boczne, jadro-brzuszne-tylno-przysrodkowe, jadro-boczne-grzbietowe, jadra-poduszki
-  suwak: rozsun
-  nalezy: wzgorze, jadra-przednie-opis, jadra-srodek
-
-### Jądra przednie i jądro przyśrodkowe (s. 275–277) {#jadra-przednie-opis}
-**Jądra przednie** zajmują obszar w kształcie maczugi. Jej gruby przedni koniec widać na powierzchni jako guzek przedni. Od powierzchni grzbietowej oddziela je tylko warstwa obwodowa, a z pozostałych stron odnogi blaszki rdzennej wewnętrznej. ~~(Jądro przednio-grzbietowe to cienka blaszka po przyśrodkowo-górnej stronie przednio-brzusznego. Przednio-przyśrodkowe u człowieka składa się tylko z drobnych grup komórek, które rozprasza pęczek suteczkowo-wzgórzowy, wnikający tu od dołu.)~~
-
-Zespół ośrodków, których czynność łączą jądra przednie, jest prawdopodobnie ważny dla złożonych czynności, do których należą też odpowiedzi narządów wewnętrznych. Zdaniem niektórych jądra przednie mają też nadawać impulsom czuciowym zabarwienie uczuciowe.
-
-**Jądro przyśrodkowe**, inaczej przyśrodkowe grzbietowe (*nucleus medialis dorsalis*), leży między istotą szarą środkową a blaszką rdzenną wewnętrzną. Ma dwie części: wielkokomórkową (*pars magnocellularis*) po stronie przyśrodkowej i drobnokomórkową (*pars parvocellularis*). Najlepiej poznane są trzy jego połączenia:
-
-- **z korą czołową** – w obie strony;
-- **z układem limbicznym** – między innymi z korą gruszkowatą i [ciałem migdałowatym](34-jadra-istota-biala#migdalowate);
-- **z podwzgórzem** – w obie strony, głównie przez istotę szarą dookoła komory trzeciej. ~~(Inne włókna wzgórzowo-podwzgórzowe dochodzą do bocznej części podwzgórza i do [pola przedwzrokowego](#podwzgorze).)~~
-
-### Jądra boczne i poduszka (s. 277–280) {#jadra-boczne-opis}
-Jądra boczne mają **segment dolny**, czyli jądra brzuszne, i **segment górny**, czyli jądra boczne w węższym znaczeniu. Segment górny przechodzi ku tyłowi w jądra poduszki. ~~(Nazwy i podziały tych jąder są złożone i różnie rozumiane przez różnych autorów.)~~
-
-**Jądro brzuszne przednie**, inaczej przednio-boczne (*nucleus ventralis anterolateralis*), jest związane z ruchem. Jego drażnienie wzmaga napięcie mięśni i wywołuje drżenie. Niektórzy wiążą je też z układem pobudzającym mózgowia.
-
-**Jądro brzuszne pośrednie**, inaczej brzuszne boczne (*nucleus ventralis lateralis*), jest ogniwem obwodu, w którym móżdżek i kora mózgu wpływają na siebie nawzajem. Znaczna część włókien z móżdżku dochodzi do wzgórza przez konar górny jako **droga móżdżkowo-wzgórzowa** (*tractus cerebellothalamicus*). Kończy się ona w jądrze brzusznym pośrednim, a częściowo prawdopodobnie też w brzusznym przednim. ~~(W śródmózgowiu biegnie po przyśrodkowej stronie wstęgi przyśrodkowej, a wyżej przesuwa się przed nią. Według jednego z badań razem z konarem górnym dochodzą tu jeszcze włókna z jąder przedsionkowych, czyli wstęga przedsionkowa, *lemniscus vestibularis*. Jądro odbierałoby wtedy impulsy i z móżdżku, i z przedsionka oraz kanałów półkolistych.)~~
-
-**Jądro brzuszne tylne** (*nucleus ventralis posterior*), inaczej podstawne (*nucleus ventralis basalis*), to **główny ośrodek czuciowy wzgórza**. Dzieli się na kilka części. Największe są dwie: tylno-przyśrodkowa i tylno-boczna. Dochodzą do nich długie drogi czuciowe, a stąd impulsy idą przez odnogę tylną torebki wewnętrznej do kory czuciowej.
-
-@tabela Jądro brzuszne tylne – co dokąd dochodzi
-| | Tylno-przyśrodkowe | Tylno-boczne |
-| **Droga** | wstęga trójdzielna, głównie z jąder krańcowych nerwu trójdzielnego | wstęga przyśrodkowa i wstęga rdzeniowa, czyli drogi rdzeniowo-wzgórzowe |
-| **Z zakresu** | nerwu trójdzielnego | nerwów rdzeniowych |
-| **Część ciała** | twarz | kolejno: kończyna górna, tułów, kończyna dolna |
-| **Dodatkowo** | włókna smakowe z jądra pasma samotnego | |
-
-Wydaje się więc, że jest tu wyraźna lokalizacja somatotopowa. **Smak** dochodzi do bardziej przyśrodkowej części jądra tylno-przyśrodkowego, zwanej jądrem brzusznym tylno-przyśrodkowym drobnokomórkowym lub łukowatym dodatkowym. Zakończenia wstęgi przyśrodkowej są dość ściśle określone. Inaczej jest ze wstęgą rdzeniową: znaczna część jej włókien, na przykład bólowych, kończy się prawdopodobnie w innych jądrach wzgórza.
-
-~ Jądro tylno-przyśrodkowe ma też nazwy: jądro półksiężycowate (*nucleus semilunaris*) i łukowate (*nucleus arcuatus*). Nad nim leży jądro środkowo-pośrodkowe, a pod nim niskowzgórze. Tylno-boczne też przylega do niskowzgórza.
-
-**Jądra boczne w węższym znaczeniu** leżą grzbietowo od brzusznych, dlatego proponowano dla nich nazwę „jądra grzbietowe” (*nuclei dorsales*). ~~(Boczne grzbietowe jest przedłużeniem przedniej części wzgórza i ku tyłowi przechodzi w boczne tylne. Boczne tylne leży powyżej brzusznego tylnego i łączy się z poduszką.)~~
-
-**Jądra poduszki** zajmują tylny odcinek wzgórza. W rozwoju rodowym poduszka powstała z jąder bocznych i dopiero u naczelnych stała się duża. Jej jądra łączą się z rodowo nowymi obszarami kory.
-
-@rycina wzgorze-kora | Jądra wzgórza (*nuclei thalami*) i okolice kory, z którymi się łączą, w tych samych barwach. Powierzchnia górno-boczna i przyśrodkowa półkuli; numery jak w tabeli jąder.
-  rodzaj: obraz
-  nalezy: jadra-kolankowate, specyficzne, konary, rola-wzgorza
-
-### Jądra ciał kolankowatych (s. 280–281) {#jadra-kolankowate}
-**Jądro ciała kolankowatego przyśrodkowego** ma część wielkokomórkową (*pars magnocellularis*) i drobnokomórkową (*pars parvocellularis*). Za ośrodek słuchu uważa się przede wszystkim drobnokomórkową. Impulsy wychodzą z niej przez część podsoczewkową torebki wewnętrznej do kory słuchowej. Można przypuszczać, że ma ona układ **tonotopowy**: drgania o różnej częstotliwości odbierają neurony leżące w różnych miejscach.
-
-~ Jądro to graniczy z boku z jądrem ciała kolankowatego bocznego, od strony przyśrodkowej z ramieniem wzgórka dolnego i nakrywką, z boku i od góry z jądrami poduszki. Od góry ma jeszcze jądro nadkolankowe i częściowo jądro brzuszne wzgórza.
-
-**Jądro główne ciała kolankowatego bocznego** składa się z warstw istoty szarej, ułożonych na przemian z białymi. U człowieka jest **sześć warstw szarych**: dwie dolne przebiegają poziomo, a na nich spoczywają cztery ułożone koncentrycznie. Liczy się je od dołu: warstwa 1 leży najniżej, a 6 najbardziej grzbietowo.
-
-- **Warstwy 1 i 2** to warstwy wielkokomórkowe, a **3–6** drobnokomórkowe.
-- **Włókna z oka** dochodzą korzeniem bocznym pasma wzrokowego, skrzyżowane i nieskrzyżowane. Każda warstwa dostaje je tylko z jednej gałki ocznej: warstwy 2, 3 i 5 ze swojej strony, a 1, 4 i 6 z przeciwległej.
-- **Do kory wzrokowej** impulsy idą dalej przez torebkę wewnętrzną. To ostatni odcinek drogi wzrokowej. Kora odsyła do tego jądra dużo włókien zwrotnych.
-
-~ Jądro główne leży z boku od poduszki i od jądra ciała kolankowatego przyśrodkowego. Nad jego przednią częścią znajduje się blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
-
-### Jądra pośrodkowe, śródblaszkowe i siatkowate (s. 282) {#jadra-srodek}
-**Jądra pośrodkowe** leżą w istocie szarej, która wyściela boczną ścianę komory trzeciej. Jądro przytaśmowe znajduje się poniżej prążka rdzennego wzgórza, a jądro łączące tworzy zrost międzywzgórzowy. U człowieka są stosunkowo niewielkie.
-
-**Jądra śródblaszkowe** są u człowieka małe. Wyjątkiem jest **jądro środkowo-pośrodkowe**, które zajmuje znaczną część wzgórza. Ma dużo włókien mielinowych i dlatego jest jaśniejsze od sąsiednich jąder. ~~(Inne nazwy: jądro przyśrodkowe środkowe, *nucleus medialis centralis thalami*, jądro środkowe, *nucleus centralis thalami*, *centrum medianum seu Luysi*.)~~
-
-**Jądro siatkowate** otacza cienką warstwą pozostałe jądra, od boku i od przodu. Leży między torebką wewnętrzną a blaszką rdzenną zewnętrzną, więc przechodzą przez nie niemal wszystkie włókna łączące wzgórze z korą. ~~(Składa się z nich i z rozproszonej między nimi istoty szarej; inna nazwa to warstwa siatkowata wzgórza, *zona reticularis thalami*. Niektórzy uważają je za odpowiednik tworu siatkowatego śródmózgowia i tyłomózgowia. Dawniej przypuszczano, że wysyła włókna do kory, ale nowsze badania tego nie potwierdziły.)~~
+~ Połączenia z korą podano w tabeli schematycznie. Nowsze badania pokazują, że ten schemat nie jest zupełnie ścisły, ale w ogólnych zarysach dobrze tłumaczy stosunek części wzgórza do kory. Opisy [zakrętu obręczy](28-polkule#przysrodkowa), [prążkowia, ciała prążkowanego i gałki bladej](34-jadra-istota-biala#podzial-jader), [układu limbicznego](32-kora-limbiczny#plat-limbiczny) i [okolic kory](32-kora-limbiczny#osrodki) są w dalszych rozdziałach.
 
 ### Jądra specyficzne i niespecyficzne (s. 284) {#specyficzne}
 @pojecie jądra niespecyficzne | jąder niespecyficznych, jądrami niespecyficznymi
 Jądra wzgórza dzieli się także według tego, jak łączą się z korą mózgu. Granica między obiema grupami nie jest tak wyraźna, jak dawniej sądzono, ale podział ułatwia orientację.
 
-@tabela Jądra specyficzne i niespecyficzne
-| | Specyficzne | Niespecyficzne |
-| **Połączenia z korą** | ze ściśle określonymi okolicami, przede wszystkim kory nowej | rozsiane w korze nowej albo idące do rodowo starszej kory układu limbicznego |
-| **Które to jądra** | przednie, przyśrodkowe, boczne z brzusznymi i poduszką, ciał kolankowatych | śródblaszkowe, istoty szarej środkowej i siatkowate |
-| **Odpowiedź na drażnienie** | szybsza, głównie w obszarze danego jądra | bardziej uogólniona, w obu półkulach |
-| **Wyjątki** | | uważa się, że jądro środkowo-pośrodkowe i siatkowate nie wysyłają włókien do kory |
-
-Wśród jąder specyficznych wyróżnia się dwie grupy:
+**Jądra specyficzne** łączą się ze ściśle określonymi okolicami kory, przede wszystkim kory nowej. Są to jądra przednie, przyśrodkowe, boczne razem z brzusznymi i poduszką oraz jądra ciał kolankowatych. Wyróżnia się wśród nich dwie grupy:
 
 1. **jądra przekaźnikowe** – niektóre należą do dróg czuciowych: jądra brzuszne tylne i jądra ciał kolankowatych. To podkorowe ośrodki czuciowe. Przetwarzają impulsy z receptorów i przekazują je do określonych okolic kory. Inne, jak jądro brzuszne pośrednie, też przekazują informacje z określonych ośrodków do kory, ale nie są związane z żadną drogą czuciową;
 2. **jądra kojarzeniowe** – na przykład jądra poduszki. Dostają włókna z bardziej różnorodnych źródeł, a swoje wysyłają do pól kojarzeniowych kory.
 
+**Jądra niespecyficzne** to jądra śródblaszkowe, jądra istoty szarej środkowej i jądro siatkowate. Uważa się, że niemal wszystkie wysyłają włókna do kory mózgu. Wyjątkiem są jądro środkowo-pośrodkowe i siatkowate. Włókna te są albo rozsiane w rozległych obszarach kory nowej, albo idą do rodowo starszej kory układu limbicznego.
+
+Obie grupy inaczej odpowiadają na drażnienie. Po drażnieniu jąder specyficznych odpowiedź jest szybsza i dotyczy głównie obszaru danego jądra. Po drażnieniu niespecyficznych jest bardziej uogólniona i pojawia się w obu półkulach.
+
 >? [Wrota do kory] Niemal wszystkie drogi czuciowe mają w obrębie wzgórza synapsę. Dlatego czuciowe jądra przekaźnikowe są jakby wrotami, przez które do kory mózgu dostają się informacje o bodźcach ze środowiska zewnętrznego i wewnętrznego.
-
-### Promienistość i konary wzgórza (s. 282–283) {#konary}
-Włókna wzgórzowo-korowe i korowo-wzgórzowe tworzą razem **promienistość wzgórza** (*radiatio thalami*). Biegną przeważnie przez [torebkę wewnętrzną](34-jadra-istota-biala#torebka) i otaczają [jądro soczewkowate](34-jadra-istota-biala#podzial-jader). Zależnie od tego, po której jego stronie przechodzą, wyróżnia się cztery konary wzgórza:
-
-1. **przedni** (*pedunculus thalami anterior*);
-2. **górny** (*pedunculus thalami superior*);
-3. **tylny** (*pedunculus thalami posterior*);
-4. **dolny** (*pedunculus thalami inferior*).
 
 ## Czynności wzgórza (s. 285) {#rola-wzgorza}
 @baza-tez 08-76 08-15
-Wzgórze bierze udział w wielu różnych czynnościach. Przede wszystkim jest ośrodkiem czuciowym.
+Wzgórze ma bardzo złożoną budowę i bierze udział w różnych czynnościach. Jest przede wszystkim **podkorowym ośrodkiem czuciowym**. Dochodzą do niego impulsy z większości układów czuciowych. Tu są przekształcane i w bardziej złożonej formie przekazywane dalej, przede wszystkim do kory mózgu i prążkowia.
 
-@tabela Czynności wzgórza
-| Czynność | Na czym polega |
-| **1. podkorowy ośrodek czuciowy** | dochodzą tu impulsy z większości układów czuciowych; są przekształcane i w bardziej złożonej formie przekazywane dalej, przede wszystkim do kory mózgu i prążkowia |
-| **2. integracja** | wzgórze nie jest tylko „stacją przekaźnikową”; niektóre bodźce zyskują tu znaczenie uczuciowe i mogą być odczuwane jako przykre |
-| **3. udział w ruchu** | jądra brzuszne pośrednie i przednie, dzięki połączeniom z ciałem prążkowanym i korą ruchową |
-| **4. pobudzanie kory** | przez połączenia niespecyficzne może pobudzać całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siatkowaty); przez specyficzne – ściśle określone okolice |
+Wzgórze nie jest jednak tylko „stacją przekaźnikową”. Ma też ważne czynności **integracyjne**. Niektóre bodźce czuciowe zyskują tu znaczenie uczuciowe i mogą być odczuwane jako przykre. Bardziej pierwotne rodzaje czucia, jak ból, mogą być odczuwane świadomie nawet bez kory mózgu i prążkowia, jeśli zachowane jest wzgórze.
 
-Bardziej pierwotne rodzaje czucia, jak ból, mogą być odczuwane świadomie nawet bez kory mózgu i prążkowia, jeśli zachowane jest wzgórze.
+Jądra brzuszne pośrednie i przednie, dzięki połączeniom z ciałem prążkowanym i korą ruchową, są ważne dla **ruchu**.
+
+Przez połączenia niespecyficzne wzgórze może **pobudzać** całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siatkowaty). Przez specyficzne pobudza ściśle określone okolice.
 
 ## Nadwzgórze i szyszynka (s. 267–268, 285–286; t. III, s. 56, 59) {#nadwzgorze}
 @baza 08-27
 @baza-tez 08-76
-**Nadwzgórze** (*epithalamus*) leży na powierzchni grzbietowej międzymózgowia, przyśrodkowo od tylnej części wzgórza. Ma parzystą część boczną i nieparzystą środkową:
-
-@tabela Części nadwzgórza
-| Część | Nazwa łacińska | Co to jest |
-| **BOCZNA** | | |
-| > **1. trójkąt uzdeczki** | *trigonum habenulae* | trójkątne pole; w środku jądra uzdeczki |
-| **ŚRODKOWA** | | |
-| > **2. spoidło uzdeczek** | *commissura habenularum* | krótkie poprzeczne pasmo istoty białej tuż za komorą trzecią; łączy oba trójkąty uzdeczki |
-| > **3. szyszynka** | *corpus pineale* | mały gruczoł wydzielania wewnętrznego w kształcie stożka |
-| > **4. spoidło tylne** | *commissura posterior* | cienka, podkowiasto wygięta blaszka istoty białej w ścianie tylnej komory trzeciej |
+**Nadwzgórze** (*epithalamus*) leży na powierzchni grzbietowej międzymózgowia, przyśrodkowo od tylnej części wzgórza. Składa się z parzystej części bocznej i z części środkowej. Część boczna to **trójkąt uzdeczki** (*trigonum habenulae*). Do części środkowej należą: **spoidło uzdeczek** (*commissura habenularum*), **szyszynka** (*corpus pineale*) i **spoidło tylne** (*commissura posterior*).
 
 @rycina nadwzgorze | Nadwzgórze (*epithalamus*) od tyłu i z góry: trójkąt uzdeczki, oba spoidła i szyszynka, która leży między wzgórkami górnymi.
   rodzaj: plansza
@@ -385,23 +358,21 @@ Bardziej pierwotne rodzaje czucia, jak ból, mogą być odczuwane świadomie naw
   nalezy: uzdeczka, szyszynka
 
 ### Trójkąt uzdeczki i spoidła (s. 267–268, 285–286) {#uzdeczka}
-**Trójkąt uzdeczki** ogranicza z tyłu boczna część bruzdy podszyszynkowej (*sulcus subpinealis*), a z boku bruzda uzdeczki (*sulcus habenulae*), która oddziela go od wzgórza. Wzdłuż brzegu przyśrodkowego biegnie prążek rdzenny wzgórza. Z tyłu prążek grubieje i zagina się przyśrodkowo, w stronę szyszynki.
+**Trójkąt uzdeczki** to trójkątne pole. Ogranicza je z tyłu boczna część bruzdy podszyszynkowej (*sulcus subpinealis*), a z boku bruzda uzdeczki (*sulcus habenulae*), która oddziela je od wzgórza. Wzdłuż brzegu przyśrodkowego biegnie prążek rdzenny wzgórza. Z tyłu prążek grubieje i zagina się przyśrodkowo, w stronę szyszynki.
 
 Wewnątrz trójkąta leżą **jądra uzdeczki**, przyśrodkowe i boczne (*nuclei habenulae medialis et lateralis*). Uwypuklają one na powierzchni mały guzek uzdeczki (*tuberculum habenulae*), u człowieka tylko szczątkowy.
 
-@tabela Połączenia jąder uzdeczki
-| Kierunek | Droga | Skąd – dokąd |
-| **doprowadza** | przede wszystkim **prążek rdzenny wzgórza** (*stria medullaris thalami*) | z istoty dziurkowanej przedniej, [zakrętu przykrańcowego](32-kora-limbiczny#przegroda) (przegrody), [pola przedwzrokowego](#podwzgorze), przedniej części podwzgórza i ciała migdałowatego |
-| | włókna z gałki bladej | do jąder uzdeczki |
-| **odprowadza** | **pęczek tyłozgięty** (*fasciculus retroflexus*) | większość do [jądra międzykonarowego](24-srodmozgowie#miedzykonarowe), niektóre do wzgórków górnych pokrywy i tworu siatkowatego |
+**Połączenia.** Włókna doprowadza do jąder uzdeczki przede wszystkim **prążek rdzenny wzgórza** (*stria medullaris thalami*). Zaczynają się one w istocie dziurkowanej przedniej, [zakręcie przykrańcowym](32-kora-limbiczny#przegroda) (przegrodzie), [polu przedwzrokowym](#podwzgorze), przedniej części podwzgórza i ciele migdałowatym. Poza tym dochodzą tu włókna z gałki bladej.
+
+Włókna odprowadzające biegną w większości ku dołowi, do śródmózgowia, jako **pęczek tyłozgięty** (*fasciculus retroflexus*). Większość kończy się w [jądrze międzykonarowym](24-srodmozgowie#miedzykonarowe), a niektóre dochodzą do wzgórków górnych pokrywy i do tworu siatkowatego.
 
 ~ Pęczek tyłozgięty ma część wewnętrzną, z cienkich włókien głównie jądra przyśrodkowego, i zewnętrzną, z grubszych włókien jądra bocznego. W śródmózgowiu biegnie po przyśrodkowej stronie jądra czerwiennego, a częściowo między jego komórkami.
 
 **Znaczenie** jąder uzdeczki nie jest wyjaśnione. Sądząc po połączeniach, mogą być ośrodkiem czynności wegetatywnych, związanym z układem limbicznym i podwzgórzem. U zwierząt po ich usunięciu zmieniała się regulacja gruczołów dokrewnych i temperatury ciała.
 
-**Spoidło uzdeczek** zawiera głównie włókna prążków rdzennych wzgórza i trochę włókien jąder przyśrodkowych uzdeczki. Są w nim też włókna spoidłowe, które łączą bardziej odległe części mózgowia.
+**Spoidło uzdeczek** to krótkie, poprzeczne pasmo istoty białej tuż za komorą trzecią. Łączy oba trójkąty uzdeczki. Zawiera głównie włókna prążków rdzennych wzgórza i trochę włókien jąder przyśrodkowych uzdeczki. Są w nim też włókna spoidłowe, które łączą bardziej odległe części mózgowia.
 
-**Spoidło tylne** leży poniżej spoidła uzdeczek. Górnym brzegiem łączy się z dolną blaszką szyszynki, a dolnym z blaszką pokrywy. Jego część dolna ma włókna grubsze, a górna cieńsze. Po bokach pęczki włókien wnikają do [okolicy przedpokrywowej](24-srodmozgowie#przedpokrywowa).
+**Spoidło tylne** to cienka, podkowiasto wygięta blaszka istoty białej w tylnej ścianie komory trzeciej, poniżej spoidła uzdeczek. Górnym brzegiem łączy się z dolną blaszką szyszynki, a dolnym z blaszką pokrywy. Jego część dolna ma włókna grubsze, a górna cieńsze. Po bokach pęczki włókien wnikają do [okolicy przedpokrywowej](24-srodmozgowie#przedpokrywowa).
 
 ~ Pochodzenie włókien spoidła tylnego nie jest całkiem wyjaśnione. Część zaczyna się w jądrze spoidła tylnego (*nucleus commissurae posterioris*), którego komórki są rozrzucone między włóknami. Inne pochodzą z jąder przedpokrywowych, istoty szarej wzgórka górnego, jąder uzdeczki i tylnej części wzgórza. Przypuszcza się, że przechodzą tu na drugą stronę także niektóre włókna pęczka podłużnego przyśrodkowego.
 
@@ -423,14 +394,7 @@ Szczelina między blaszkami to [zachyłek szyszynkowy](#komora3).
 **Podwzgórze** (*hypothalamus*) to twory widoczne na [powierzchni brzusznej](#brzuszna) międzymózgowia oraz istota szara, która pokrywa dno i ściany boczne komory trzeciej poniżej bruzdy podwzgórzowej.
 
 @pojecie pole przedwzrokowe | pola przedwzrokowego, polem przedwzrokowym, polu przedwzrokowym, okolica przedwzrokowa, okolicą przedwzrokową, okolicy przedwzrokowej
-@tabela Z czym graniczy podwzgórze
-| Strona | Sąsiad |
-| **od góry** | wzgórze |
-| **z boku** | niskowzgórze, torebka wewnętrzna i pasmo wzrokowe |
-| **z przodu** | **pole przedwzrokowe** (*area preoptica*) – bez wyraźnej granicy |
-| **z tyłu** | nakrywka śródmózgowia; łączy się z nią razem z niskowzgórzem |
-
-Pole przedwzrokowe należy już do kresomózgowia, ale czynnościowo tworzy z podwzgórzem jedną całość.
+Od góry podwzgórze graniczy ze wzgórzem. Z boku ma niskowzgórze, torebkę wewnętrzną i pasmo wzrokowe. Z tyłu, razem z niskowzgórzem, łączy się z nakrywką śródmózgowia. Z przodu przechodzi bez wyraźnej granicy w **pole przedwzrokowe** (*area preoptica*). Należy ono już do kresomózgowia, ale czynnościowo tworzy z podwzgórzem jedną całość.
 
 Nie ma jednego, powszechnie przyjętego podziału podwzgórza. Gołym okiem wyodrębnia się tylko ciała suteczkowate, bo mają torebkę z istoty białej. Stosuje się dwa podziały, które na siebie zachodzą:
 
@@ -438,6 +402,8 @@ Nie ma jednego, powszechnie przyjętego podziału podwzgórza. Gołym okiem wyod
 - **od przodu ku tyłowi** – **część wzrokowa** (nadwzrokowa), powyżej skrzyżowania wzrokowego; **część guzowa**, głównie guz popielaty; **część suteczkowa**, czyli ciała suteczkowate i okolice z boku i grzbietowo od nich.
 
 W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wyraźnie odgraniczone.
+
+**Grupa przednia** leży w części wzrokowej. Wyróżniają się w niej dwa jądra o bardzo charakterystycznej budowie: nadwzrokowe i przykomorowe. **Grupa środkowa** leży w guzie popielatym. W jego części przyśrodkowej są kolejno od dołu ku górze jądro lejka, brzuszno-przyśrodkowe i grzbietowo-przyśrodkowe, a w bocznej pole boczne z jądrem guzowo-suteczkowym i jądrami bocznymi guza. **Grupę tylną** tworzą jądra ciała suteczkowatego, leżące w części przyśrodkowej jądra przedsuteczkowe i pole tylne oraz leżące w części bocznej pole boczne z tylną częścią jądra guzowo-suteczkowego.
 
 @pojecie jądra neurosekrecyjne | jąder neurosekrecyjnych, jądrem neurosekrecyjnym, jądro neurosekrecyjne, jądrach neurosekrecyjnych
 **Jądra neurosekrecyjne** to takie, w których komórki nerwowe wydzielają hormony. Samo zjawisko nazywa się **neurosekrecją**.
@@ -474,37 +440,41 @@ Ku przodowi jądro przednie przechodzi w **pole przedwzrokowe przyśrodkowe** (*
 
 ## Drogi podwzgórza (s. 292–294) {#podw-drogi}
 @baza-tez 08-3
-Podwzgórze dostaje włókna z różnych części ośrodkowego układu nerwowego. Tu są tylko te połączenia, które mają prawdopodobnie największe znaczenie.
+**Drogi doprowadzające.** Podwzgórze dostaje włókna z różnych części ośrodkowego układu nerwowego. Opisano tu tylko te połączenia, które mają prawdopodobnie największe znaczenie.
 
-@tabela Drogi podwzgórza
-| Droga | Skąd – dokąd | Co trzeba wiedzieć |
-| **DOPROWADZAJĄCE** | | |
-| **1. wstępujące** | z nakrywki śródmózgowia; znaczna część z ośrodków tworu siatkowatego | informacje z narządów wewnętrznych, z ośrodka smaku (jądra pasma samotnego) i z układu somatycznego |
-| > konar ciała suteczkowatego (*pedunculus corporis mamillaris*) | do ciała suteczkowatego | część włókien |
-| > pęczek przyśrodkowy przodomózgowia (*fasciculus medialis prosencephali*) | do części bocznej podwzgórza | większość włókien wstępujących; biegną w nim razem ze zstępującymi |
-| > pęczek podłużny grzbietowy (*fasciculus longitudinalis dorsalis*) | do podwzgórza | część włókien |
-| > włókna wzrokowe | z siatkówki do jądra skrzyżowania | nerwami wzrokowymi |
-| **2. ze wzgórza** | do podwzgórza | dość liczne; w strefie przykomorowej i w pęczku suteczkowo-wzgórzowym |
-| **3. z układu limbicznego** | z kory węchomózgowia, przegrody i zakrętu przykrańcowego, ciała migdałowatego i hipokampa | największa grupa; przez układ limbiczny dochodzą też impulsy węchowe |
-| > sklepienie (*fornix*) | głównie z [hipokampa](32-kora-limbiczny#plat-limbiczny) do ciała suteczkowatego, częściowo do innych jąder podwzgórza i okolicy przedwzrokowej | |
-| > prążek krańcowy (*stria terminalis*) | z ciała migdałowatego do pola przedwzrokowego i podwzgórza | |
-| > pęczek przyśrodkowy przodomózgowia | przeważnie z ośrodków układu limbicznego, kory węchowej i przegrody, głównie do części bocznej podwzgórza | włókna zstępujące; dołączają do nich włókna z ciała migdałowatego i hipokampa |
-| **ODPROWADZAJĄCE** | | |
-| **1. zstępujące** | do niżej położonych ośrodków wegetatywnych i somatycznych | tymi samymi trzema pęczkami co wstępujące |
-| > pęczek suteczkowo-nakrywkowy (*fasciculus mamillotegmentalis*) | z ciała suteczkowatego, głównie do tworu siatkowatego nakrywki | |
-| **2. do lejka i przysadki** | z [jąder neurosekrecyjnych](#kontrola) | sterują przysadką |
-| **3. podwzgórzowo-wzgórzowe** (*tractus hypothalamothalamici*) | do wzgórza | liczne rozsiane włókna i jeden wyraźny pęczek |
-| > pęczek suteczkowo-wzgórzowy (*fasciculus mamillothalamicus*) | z ciała suteczkowatego do jąder przednich wzgórza | widoczny gołym okiem |
-| **4. do układu limbicznego** | przede wszystkim do ciała migdałowatego; także do przegrody (zakrętu przykrańcowego) i niektórych obszarów kory limbicznej | biegną w kierunku przeciwnym niż drogi doprowadzające z grupy 3 |
+1. **Połączenia wstępujące** wchodzą do podwzgórza z nakrywki śródmózgowia. Znaczna ich część zaczyna się w ośrodkach tworu siatkowatego. Przynoszą informacje z narządów wewnętrznych, z ośrodka smaku, czyli jądra pasma samotnego, i z układu somatycznego. Biegną trzema drogami:
+  - **konar ciała suteczkowatego** (*pedunculus corporis mamillaris*) – część włókien, do ciała suteczkowatego;
+  - **pęczek przyśrodkowy przodomózgowia** (*fasciculus medialis prosencephali*) – większość włókien, do części bocznej podwzgórza; biegną w nim razem ze zstępującymi;
+  - **pęczek podłużny grzbietowy** (*fasciculus longitudinalis dorsalis*) – część włókien.
+2. **Połączenia ze wzgórza** też są dość liczne. Biegną w strefie przykomorowej i w pęczku suteczkowo-wzgórzowym.
+3. **Połączenia z układu limbicznego** to największa grupa. Zaczynają się w korze węchomózgowia, przegrodzie, zakręcie przykrańcowym, ciele migdałowatym i hipokampie. Najważniejsze są trzy drogi:
+  - **sklepienie** (*fornix*) – głównie z [hipokampa](32-kora-limbiczny#plat-limbiczny) do ciała suteczkowatego, częściowo do innych jąder podwzgórza i okolicy przedwzrokowej;
+  - **prążek krańcowy** (*stria terminalis*) – między innymi z ciała migdałowatego do pola przedwzrokowego i podwzgórza;
+  - **pęczek przyśrodkowy przodomózgowia** – jego włókna zstępujące zaczynają się przeważnie w ośrodkach układu limbicznego, korze węchowej i przegrodzie. Przez sklepienie i prążek krańcowy dołączają do nich włókna z hipokampa i ciała migdałowatego. Kończą się głównie w części bocznej podwzgórza, niektóre w przyśrodkowej.
 
-@rycina podwzgorze-drogi | Drogi podwzgórza (*hypothalamus*) na jednym zarysie: z jednej strony doprowadzające, z drugiej odprowadzające. Numery jak w tabeli.
-  rodzaj: obraz
-
-**Dokąd docierają impulsy drogami zstępującymi.** Wprost albo pośrednio dochodzą do przywspółczulnych i ruchowych jąder nerwów czaszkowych. Niektóre idą do ośrodków tworu siatkowatego, które koordynują krążenie, oddychanie i połykanie. Przez drogi podwzgórzowo-siatkowe i siatkowo-rdzeniowe podwzgórze wpływa też na neurony współczulne i ruchowe rdzenia kręgowego. Przypuszcza się, że są również połączenia bezpośrednie, podwzgórzowo-rdzeniowe.
-
-**Pęczek suteczkowo-wzgórzowy** wychodzi z ciała suteczkowatego razem z suteczkowo-nakrywkowym. Ich wspólny początkowy odcinek, który biegnie ku górze, to **pęczek suteczkowy główny** (*fasciculus mamillaris princeps*). Potem suteczkowo-nakrywkowy odchodzi ku tyłowi do śródmózgowia, a suteczkowo-wzgórzowy biegnie dalej ku górze przez tylną część podwzgórza i wnika do wzgórza.
+Poza tym nerwami wzrokowymi docierają z siatkówki informacje wzrokowe do części przedniej, do jądra skrzyżowania. Impulsy węchowe dochodzą do podwzgórza przez układ limbiczny.
 
 ~ **Sklepienie** przed wejściem do podwzgórza dzieli się na mniejszą część przedspoidłową, która biegnie przed spoidłem przednim, i główną, zaspoidłową. Główna to część ukryta słupa sklepienia (*pars tecta columnae fornicis*). Przechodzi skośnie przez podwzgórze, ku dołowi i do tyłu, a przy ciele suteczkowatym rozdziela się na pasmo górne, środkowe i dolne. Pasma wnikają do niego od strony przednio-bocznej. Część włókien z ciała migdałowatego omija prążek krańcowy i biegnie osobno, poniżej ciała prążkowanego.
+
+@rycina podwzgorze-drogi | Drogi podwzgórza (*hypothalamus*) na jednym zarysie: z jednej strony doprowadzające, z drugiej odprowadzające. Numery jak w tekście.
+  rodzaj: obraz
+
+**Drogi odprowadzające.** Na pierwszy plan wysuwają się cztery grupy:
+
+1. **połączenia zstępujące** – do niżej położonych ośrodków wegetatywnych i somatycznych;
+2. **połączenia z lejkiem i przysadką**;
+3. **drogi podwzgórzowo-wzgórzowe** (*tractus hypothalamothalamici*);
+4. **połączenia z układem limbicznym**.
+
+**1. Połączenia zstępujące** biegną tymi samymi trzema pęczkami co wstępujące. Z ciała suteczkowatego wychodzi poza tym **pęczek suteczkowo-nakrywkowy** (*fasciculus mamillotegmentalis*), który kończy się głównie w tworze siatkowatym nakrywki.
+
+Impulsy dochodzą wprost albo pośrednio do przywspółczulnych i ruchowych jąder nerwów czaszkowych. Niektóre idą do ośrodków tworu siatkowatego, które koordynują krążenie, oddychanie i połykanie. Przez drogi podwzgórzowo-siatkowe i siatkowo-rdzeniowe podwzgórze wpływa też na neurony współczulne i ruchowe rdzenia kręgowego. Przypuszcza się, że są również połączenia bezpośrednie, podwzgórzowo-rdzeniowe.
+
+**2. Połączenia z lejkiem i przysadką** zaczynają się w jądrach neurosekrecyjnych. Opisuje je podrozdział o [przysadce](#kontrola).
+
+**3. Drogi podwzgórzowo-wzgórzowe** to liczne rozsiane włókna i jeden pęczek widoczny gołym okiem – **pęczek suteczkowo-wzgórzowy** (*fasciculus mamillothalamicus*). Wychodzi on z ciała suteczkowatego razem z suteczkowo-nakrywkowym. Ich wspólny początkowy odcinek, który biegnie ku górze, to **pęczek suteczkowy główny** (*fasciculus mamillaris princeps*). Potem suteczkowo-nakrywkowy odchodzi ku tyłowi do śródmózgowia. Suteczkowo-wzgórzowy biegnie dalej ku górze przez tylną część podwzgórza i kończy się w jądrach przednich wzgórza.
+
+**4. Połączenia z układem limbicznym** biegną w kierunku przeciwnym niż drogi, które z tego układu dochodzą do podwzgórza. Docierają przede wszystkim do ciała migdałowatego, z którym podwzgórze jest ściśle związane czynnościowo. Dochodzą też do przegrody (zakrętu przykrańcowego) i niektórych obszarów kory limbicznej.
 
 ## Przysadka i jej związek z podwzgórzem (s. 265, 293–294; t. III, s. 59–62, 66–71) {#przysadka}
 @baza 08-31
@@ -512,13 +482,15 @@ Podwzgórze dostaje włókna z różnych części ośrodkowego układu nerwowego
 
 Zajmuje ośrodkowe miejsce wśród gruczołów dokrewnych: kieruje czynnością innych, choć sama podlega ich wpływom. Łączy też układ wewnątrzwydzielniczy z autonomicznym układem nerwowym. To w niej bodźce nerwowe przełączają się na hormonalne, a jej hormony działają z kolei na ośrodki nerwowe. Część jej hormonów działa na ustrój wprost, a część pośrednio, przez inne gruczoły.
 
-@tabela Płaty i części przysadki
-| Płat i część | Nazwa łacińska | Co trzeba wiedzieć |
-| **1. PŁAT PRZEDNI**, czyli przysadka gruczołowa | *lobus anterior, adenohypophysis* | znacznie większy, różowawy; powstaje z nabłonka sklepienia pierwotnej jamy ustnej |
-| > część główna | *pars principalis* | największa, z przodu |
-| > część pośrednia | *pars intermedia* | mała, z tyłu; przylega do płata tylnego; u człowieka zanikająca |
-| > część guzowa | *pars tuberalis* | niewielka; pokrywa szypułę od góry i przodu, sięga aż do lejka |
-| **2. PŁAT TYLNY**, czyli przysadka nerwowa | *lobus posterior, neurohypophysis* | mniejszy, szarożółtawy; powstaje z dna komory trzeciej; tylko w niego przechodzi szypuła |
+Przysadka składa się z dwóch płatów różnego pochodzenia.
+
+**Płat przedni** (*lobus anterior*), czyli **przysadka gruczołowa** (*adenohypophysis*), jest znacznie większy i różowawy. Powstaje z nabłonka sklepienia pierwotnej jamy ustnej. Ma trzy części:
+
+- **część główna** (*pars principalis*) – największa, leży z przodu;
+- **część pośrednia** (*pars intermedia*) – mała, z tyłu, przylega do płata tylnego; u człowieka zanikająca;
+- **część guzowa** (*pars tuberalis*) – niewielka; pokrywa szypułę od góry i przodu i sięga aż do lejka.
+
+**Płat tylny** (*lobus posterior*), czyli **przysadka nerwowa** (*neurohypophysis*), jest mniejszy i szarożółtawy. Powstaje z dna komory trzeciej. Tylko w niego przechodzi szypuła.
 
 Płat przedni obejmuje tylny od przodu i z boków. Na przekroju granica między nimi jest ostra, a na powierzchni zwykle niewidoczna.
 
@@ -535,20 +507,14 @@ Okrywa ją torebka z tkanki łącznej (*capsula hypophysis*). Na zewnątrz od to
 @/male
 
 ### Jak podwzgórze steruje przysadką (s. 293–294; t. III, s. 68–70) {#kontrola}
-Do każdego płata prowadzi inna droga. Do tylnego hormony płyną aksonami, do przedniego podwzgórze wysyła hormony sterujące przez krew.
+Podwzgórze wpływa na przysadkę przez włókna, które zaczynają się w jądrach neurosekrecyjnych i dochodzą do płata tylnego albo do lejka. Jądra te są dwojakie: **wielkokomórkowe** (nadwzrokowe i większa część przykomorowego) oraz **drobnokomórkowe** (jądro lejka, część brzuszno-przyśrodkowego i prawdopodobnie inne).
 
-@tabela Dwie drogi z podwzgórza do przysadki
-| | Do płata tylnego | Do płata przedniego |
-| **Jądra neurosekrecyjne** | **wielkokomórkowe**: nadwzrokowe i większa część przykomorowego | **drobnokomórkowe**: jądro lejka, część brzuszno-przyśrodkowego i prawdopodobnie inne |
-| **Droga nerwowa** | nadwzrokowo-przysadkowa (*tractus supraopticohypophysialis*) i przykomorowo-przysadkowa (*tractus paraventriculohypophysialis*) | guzowo-lejkowa (*tractus tuberoinfundibularis*), czyli guzowo-przysadkowa (*tractus tuberohypophysialis*) |
-| **Gdzie kończą się aksony** | w płacie tylnym, przy naczyniach włosowatych | większość w lejku, przy naczyniach włosowatych i kłębuszkach |
-| **Co przenoszą** | hormony: wazopresynę i oksytocynę | hormony uwalniające i hormony hamujące uwalnianie |
-| **Co dalej** | hormony przechodzą do krwi | żyłami układu wrotnego do płata przedniego |
-
-**Płat tylny.** Hormony powstają w ciałach komórek podwzgórza. Aksonami płyną w formie nieaktywnej, połączone z nośnikiem – neurofizyną. Gromadzą się w płacie tylnym i dopiero z niego dostają się do naczyń. Komórki samego płata tylnego nie wydzielają hormonów. ~~(Część tych hormonów przenika też do światła komory trzeciej.)~~
+**Płat tylny.** Aksony jąder wielkokomórkowych tworzą dwa wyraźne pęczki: **drogę nadwzrokowo-przysadkową** (*tractus supraopticohypophysialis*) i **przykomorowo-przysadkową** (*tractus paraventriculohypophysialis*). Prowadzą one do płata tylnego dwa hormony: wazopresynę i oksytocynę. Hormony powstają w ciałach komórek podwzgórza. Aksonami płyną w formie nieaktywnej, połączone z nośnikiem – neurofizyną. Gromadzą się w płacie tylnym i dopiero z niego dostają się do naczyń. Komórki samego płata tylnego nie wydzielają hormonów. ~~(Część tych hormonów przenika też do światła komory trzeciej.)~~
 
 @pojecie układ wrotny przysadki | układu wrotnego przysadki, układem wrotnym przysadki
-**Płat przedni i układ wrotny przysadki.** Układ wrotny zaczyna się i kończy siecią naczyń włosowatych. W przysadce wygląda to tak:
+**Płat przedni.** Aksony jąder drobnokomórkowych tworzą **drogę guzowo-lejkową** (*tractus tuberoinfundibularis*), czyli guzowo-przysadkową (*tractus tuberohypophysialis*). Pierwsza nazwa jest ściślejsza, bo większość aksonów kończy się w lejku. Uważa się ją za główną drogę dla **hormonów uwalniających** i **hormonów hamujących uwalnianie**. Powstają one w podwzgórzu, a do płata przedniego niesie je krew układu wrotnego.
+
+**Układ wrotny przysadki** zaczyna się i kończy siecią naczyń włosowatych. W przysadce wygląda to tak:
 
 1. **tętnice przysadkowe górne** (*aa. hypophyseos superiores*), para przednia i tylna, tworzą dookoła szypuły splot płaszczowy;
 2. część jego naczyń wnika do szypuły i tworzy w niej **kłębki**, czyli kłębuszki (*glomeruli*). To pierwsza sieć. Hormony podwzgórza dostają się do krwi w naczyniach włosowatych lejka, przede wszystkim w kłębuszkach;
@@ -591,54 +557,46 @@ Płat przedni wydziela co najmniej sześć hormonów: dwa gonadotropowe, wzrosto
 ## Czynności podwzgórza (s. 294–296) {#rola}
 @baza 08-76
 @baza-tez 08-3
-Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [układu autonomicznego](72-autonomiczny#zasada). Miejsca poszczególnych czynności nie są ściśle określone.
+Podwzgórze jest małe, ale ma zasadnicze znaczenie. Miejsca poszczególnych czynności nie są w nim ściśle określone. Wyróżnia się siedem czynności:
 
-@tabela Czynności podwzgórza
-| Czynność | Gdzie | Na czym polega |
-| **1. neurosekrecja i kontrola przysadki** | jądra neurosekrecyjne | wytwarzanie hormonów płata tylnego i [sterowanie płatem przednim](#kontrola) |
-| **2. integracja czynności wegetatywnych** | część przednia – uważana za ośrodek przywspółczulny | po zadrażnieniu: wolniejsza akcja serca, skurcz pęcherza moczowego, silniejsza perystaltyka jelit |
-| | część środkowa i tylna – reakcje współczulne | po zadrażnieniu: szybsza akcja serca, wzrost ciśnienia krwi, rozszerzenie źrenic |
-| **3. termoregulacja** | część przednia z okolicą przedwzrokową | chroni przed przegrzaniem |
-| | część tylna | zapobiega nadmiernemu oziębieniu |
-| **4. pobieranie pokarmu i wody** | część boczna – ośrodek głodu (łaknienia) | po zadrażnieniu u zwierząt nadmierne pobieranie pokarmu |
-| | część przyśrodkowa – ośrodek nasycenia | prawdopodobnie jądro brzuszno-przyśrodkowe lub okolice bardziej z tyłu |
-| | część boczna – ośrodek pragnienia | po zadrażnieniu u zwierząt gwałtowne picie |
-| **5. czynności płciowe** | głównie guz popielaty i część przednia | wytwarzanie substancji, które uwalniają hormony gonadotropowe płata przedniego przysadki |
-| | pole przedwzrokowe – „ośrodek płciowy” | wpływa na zachowanie płciowe |
-| **6. emocje** | razem z układem limbicznym | drażnienie określonych części wywołuje zachowania takie jak w lęku i gniewie |
-| **7. sen i czuwanie** | niektóre okolice podwzgórza | należą do okolic hipnogennych: ich drażnienie powoduje zmiany charakterystyczne dla snu |
+1. neurosekrecja i kontrola czynności przysadki;
+2. integracja czynności wegetatywnych;
+3. termoregulacja;
+4. regulacja pobierania pokarmu i wody;
+5. regulacja czynności płciowych;
+6. udział w emocjach;
+7. udział w regulacji snu i czuwania.
 
 @rycina podwzgorze-czynnosci | Ośrodki czynności w podwzgórzu (*hypothalamus*) widziane z boku; przód jest po prawej stronie.
   rodzaj: plansza
   okolica: o-podwzgorze
   widok: s-podwzgorze-czynnosci
 
-**2. Czynności wegetatywne.** W jednej części podwzgórza przeważają reakcje współczulne, w innej przywspółczulne, ale nie jest to regułą.
+**1. Neurosekrecję** i [sterowanie przysadką](#kontrola) opisano wyżej. Działa tu też sprzężenie zwrotne: hormony przysadki i innych gruczołów zmieniają neurosekrecję podwzgórza.
 
-**3. Termoregulacja** to utrzymywanie równowagi między produkcją a utratą ciepła. Ośrodki podwzgórza reagują na informacje z termodetektorów, które leżą i poza ośrodkowym układem nerwowym, i w samym podwzgórzu. Są tu także chemoreceptory wrażliwe na substancje gorączkotwórcze.
+**2. Integracja czynności wegetatywnych.** Podwzgórze kieruje czynnościami wegetatywnymi jako główny ośrodek [układu autonomicznego](72-autonomiczny#zasada). **Część przednią** uważa się za ośrodek przywspółczulny. Jej drażnienie zwalnia akcję serca, kurczy pęcherz moczowy i nasila perystaltykę jelit. Drażnienie **części środkowej i tylnej** wywołuje reakcje współczulne: szybszą akcję serca, wzrost ciśnienia krwi i rozszerzenie źrenic. W jednej części przeważają więc reakcje współczulne, w innej przywspółczulne, ale nie jest to regułą.
 
-**5. Ośrodki płciowe** reagują na poziom estrogenów i testosteronu. Sterują podstawowymi elementami napędu płciowego. Bardziej złożone mechanizmy, jak szukanie partnera, są związane raczej z układem limbicznym.
+**3. Termoregulacja** to utrzymywanie równowagi między produkcją a utratą ciepła. Główne jej ośrodki leżą w podwzgórzu. Reagują na informacje z termodetektorów, które są i poza ośrodkowym układem nerwowym, i w samym podwzgórzu. Są tu także chemoreceptory wrażliwe na substancje gorączkotwórcze. **Część przednia** razem z okolicą przedwzrokową chroni przed przegrzaniem. **Część tylna** zapobiega nadmiernemu oziębieniu.
 
-~ **6. Emocje.** Trudno przypisać konkretną czynność emocjonalną pojedynczej strukturze. Zwierzęta pozbawione kory mózgu, ale z zachowanym podwzgórzem, mają pod wpływem minimalnych bodźców napady takie jak w gwałtownych emocjach – „pozorną wściekłość”. Bez podwzgórza napady znikają. Kiedyś sądzono, że nie towarzyszy im odczuwanie gniewu. Nowsze badania zdają się wskazywać, że prawdopodobnie łączą się one z przeżyciem przykrości.
+**4. Pobieranie pokarmu i wody.** W **części bocznej** leży **ośrodek głodu** (łaknienia). Zwierzęta, którym się go drażni, pobierają za dużo pokarmu. W **części przyśrodkowej** leży **ośrodek nasycenia**. Jest nim prawdopodobnie jądro brzuszno-przyśrodkowe albo okolice położone bardziej z tyłu. W części bocznej jest też **ośrodek pragnienia**. Jego drażnienie wywołuje u zwierząt gwałtowne picie.
 
-**7. Sen i czuwanie** zależą od różnych ośrodków pnia mózgu i międzymózgowia. Z jednej strony działa układ pobudzający mózg, z drugiej okolice hipnogenne. Oprócz podwzgórza są nimi niektóre okolice rdzenia przedłużonego, mostu i nakrywki, głównie jądra szwu. Zniszczenie przedniej części podwzgórza po obu stronach wyraźnie zaburza u zwierząt rytm dobowy.
+**5. Czynności płciowe.** Podwzgórze wydziela substancje, które uwalniają hormony gonadotropowe płata przedniego przysadki. Powstają one głównie w guzie popielatym i w części przedniej. Na zachowanie płciowe wpływa też **„ośrodek płciowy”**, położony bardziej z przodu, w polu przedwzrokowym. Ośrodki te są wrażliwe na poziom estrogenów i testosteronu. Sterują podstawowymi elementami napędu płciowego. Bardziej złożone mechanizmy, jak szukanie partnera, są związane raczej z układem limbicznym.
+
+**6. Emocje** w dużym stopniu zależą od podwzgórza i układu limbicznego. Drażnienie określonych części podwzgórza wywołuje zachowania takie jak w lęku i gniewie. Trudno jednak przypisać konkretną czynność emocjonalną pojedynczej strukturze.
+
+~ Zwierzęta pozbawione kory mózgu, ale z zachowanym podwzgórzem, mają pod wpływem minimalnych bodźców napady takie jak w gwałtownych emocjach – „pozorną wściekłość”. Bez podwzgórza napady znikają. Kiedyś sądzono, że nie towarzyszy im odczuwanie gniewu. Nowsze badania zdają się wskazywać, że prawdopodobnie łączą się one z przeżyciem przykrości.
+
+**7. Sen i czuwanie** zależą od różnych ośrodków pnia mózgu i międzymózgowia. Z jednej strony działa układ pobudzający mózg. Z drugiej są **okolice hipnogenne**, których drażnienie wywołuje zmiany charakterystyczne dla snu. Należą do nich niektóre okolice podwzgórza, rdzenia przedłużonego, mostu i nakrywki, głównie jądra szwu. Zniszczenie przedniej części podwzgórza po obu stronach wyraźnie zaburza u zwierząt rytm dobowy.
 
 ## Niskowzgórze (s. 296–298) {#niskowzgorze}
 @baza-tez 08-2
-**Niskowzgórze** (*subthalamus*) leży w przedłużeniu nakrywki śródmózgowia. Składa się ze skupień istoty szarej i z pęczków istoty białej, czyli pól Forela. Jego jądra w większości należą do [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy) – są ośrodkami ruchowymi międzymózgowia.
+**Niskowzgórze** (*subthalamus*) leży w przedłużeniu nakrywki śródmózgowia. Składa się z pęczków istoty białej, czyli **pól Forela** (H, H₁ i H₂), i ze skupień istoty szarej. Te skupienia to:
 
-@tabela Składniki niskowzgórza
-| Składnik | Nazwa łacińska | Co trzeba wiedzieć |
-| **ISTOTA SZARA** | | |
-| > **1. jądro niskowzgórzowe** | *nucleus subthalamicus* | spłaszczone wrzeciono; na przekroju czołowym dwuwypukła soczewka |
-| > **2. warstwa niepewna** | *zona incerta* | cienka blaszka między polem H₁ a H₂ |
-| > **3. jądro pola Forela** | *nucleus campi Foreli* | w polu H, między podwzgórzem a warstwą niepewną |
-| > przednia część jądra czerwiennego | *nucleus ruber* | reszta w śródmózgowiu; zajmuje najgrubszą, przyśrodkową część niskowzgórza |
-| > przednia część istoty czarnej | *substantia nigra* | reszta w śródmózgowiu; bardziej z boku i ku dołowi; z przodu jej miejsce zajmuje jądro niskowzgórzowe |
-| **ISTOTA BIAŁA – POLA FORELA** | | |
-| > pole H | | przedłużenie istoty białej nakrywki |
-| > pole H₁, górne | | między wzgórzem a warstwą niepewną; głównie **pęczek wzgórzowy** (*fasciculus thalamicus*), do jąder wzgórza |
-| > pole H₂, dolne | | między warstwą niepewną a jądrem niskowzgórzowym; głównie **pęczek soczewkowy** (*fasciculus lenticularis*), z [jądra soczewkowatego](34-jadra-istota-biala#podzial-jader) |
+1. **jądro niskowzgórzowe** (*nucleus subthalamicus*);
+2. **warstwa niepewna** (*zona incerta*);
+3. **jądro pola Forela** (*nucleus campi Foreli*).
+
+Sięgają tu także przednie części dwóch jąder, które leżą zasadniczo w śródmózgowiu. **Jądro czerwienne** zajmuje najgrubszą, przyśrodkową część niskowzgórza. **Istota czarna** jest położona niżej i bardziej z boku, a z przodu jej miejsce zajmuje jądro niskowzgórzowe. Jądra niskowzgórza w większości należą do [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy) – są ośrodkami ruchowymi międzymózgowia.
 
 @rycina niskowzgorze | Niskowzgórze (*subthalamus*) warstwami na dwóch przekrojach, z przodu i z tyłu: między wzgórzem a torebką wewnętrzną leżą kolejno pole H₁, warstwa niepewna, pole H₂ i jądro niskowzgórzowe.
   rodzaj: schemat
@@ -646,7 +604,7 @@ Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [
 
 ~ **Granice.** Przyśrodkowo i z przodu leży podwzgórze, od góry istota szara wzgórza, a od strony dolno-bocznej torebka wewnętrzna. Ze względu na wspólne pochodzenie i czynność zalicza się tu także [gałkę bladą](34-jadra-istota-biala#podzial-jader), oddzieloną od reszty torebką wewnętrzną, oraz pętlę soczewkową i konarową.
 
-**1. Jądro niskowzgórzowe**, inaczej jądro podwzgórzowe (*nucleus hypothalamicus*) albo ciało Luysa (*corpus subthalamicum seu Luysi*), zalicza się zwykle do układu pozapiramidowego. Ma barwę czerwonawą lub jasnobrunatną, bo jest gęsto unaczynione, a jego komórki zawierają barwnik. Połączenia nie są jeszcze dokładnie zbadane. Na pewno istnieją włókna, które łączą je:
+**1. Jądro niskowzgórzowe**, inaczej jądro podwzgórzowe (*nucleus hypothalamicus*) albo ciało Luysa (*corpus subthalamicum seu Luysi*), ma kształt spłaszczonego wrzeciona. Na przekroju czołowym wygląda jak dwuwypukła soczewka. Zalicza się je zwykle do układu pozapiramidowego. Ma barwę czerwonawą lub jasnobrunatną, bo jest gęsto unaczynione, a jego komórki zawierają barwnik. Połączenia nie są jeszcze dokładnie zbadane. Na pewno istnieją włókna, które łączą je:
 
 - ze skorupą i jądrem ogoniastym;
 - z jądrem czerwiennym i tworem siatkowatym śródmózgowia;
@@ -656,8 +614,12 @@ Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [
 
 ~ Powierzchnia dolno-boczna jądra spoczywa na torebce wewnętrznej, a z tyłu także na istocie czarnej. Tylny koniec leży na granicy z nakrywką, przedni w pobliżu ciała suteczkowatego.
 
-**2. Warstwa niepewna** dostaje włókna z gałki bladej, prążkowia i kory mózgu. Wysyła je głównie w stronę śródmózgowia: do okolicy przedpokrywowej, nakrywki i tworu siatkowatego tyłomózgowia. Biegną głównie przez pole H₂. ~~(Z boku i z przodu łączy się z jądrem siatkowatym wzgórza.)~~
+**2. Warstwa niepewna** to cienka blaszka istoty szarej między wzgórzem a jądrem niskowzgórzowym. Od wzgórza oddziela ją pole H₁, a od jądra niskowzgórzowego pole H₂. Dostaje włókna z gałki bladej, prążkowia i kory mózgu. Wysyła je głównie w stronę śródmózgowia: do okolicy przedpokrywowej, nakrywki i tworu siatkowatego tyłomózgowia. Biegną głównie przez pole H₂. ~~(Z boku i z przodu łączy się z jądrem siatkowatym wzgórza.)~~
 
-**3. Jądro pola Forela** dostaje prawdopodobnie włókna z kory mózgu, gałki bladej i jądra niskowzgórzowego, a wysyła je przypuszczalnie do nakrywki śródmózgowia.
+**3. Jądro pola Forela** leży w polu H, między podwzgórzem a warstwą niepewną. Dostaje prawdopodobnie włókna z kory mózgu, gałki bladej i jądra niskowzgórzowego, a wysyła je przypuszczalnie do nakrywki śródmózgowia.
 
-~ **Pola.** Z tyłu pole H zajmuje przestrzeń między wzgórzem, jądrem niskowzgórzowym a jądrem czerwiennym. Ku przodowi rozszerza się aż do podwzgórza, a potem zanika i na jego miejsce przesuwają się pola H₁ i H₂. Pole H₁ przechodzi z boku w blaszkę rdzenną zewnętrzną wzgórza, a H₂ łączy się z torebką wewnętrzną.
+**Pola Forela** to blaszki istoty białej.
+
+- **Pole H** jest przedłużeniem istoty białej nakrywki. ~~(Z tyłu zajmuje przestrzeń między wzgórzem, jądrem niskowzgórzowym a jądrem czerwiennym. Ku przodowi rozszerza się aż do podwzgórza i pęczka suteczkowo-wzgórzowego, a potem zanika i na jego miejsce przesuwają się pola H₁ i H₂.)~~
+- **Pole H₁**, górne, leży między wzgórzem a warstwą niepewną. Biegnie w nim głównie **pęczek wzgórzowy** (*fasciculus thalamicus*), do jąder wzgórza. ~~(Z boku przechodzi w blaszkę rdzenną zewnętrzną wzgórza.)~~
+- **Pole H₂**, dolne, leży między warstwą niepewną a jądrem niskowzgórzowym. Biegnie w nim głównie **pęczek soczewkowy** (*fasciculus lenticularis*), z [jądra soczewkowatego](34-jadra-istota-biala#podzial-jader). ~~(Z boku łączy się z torebką wewnętrzną.)~~
