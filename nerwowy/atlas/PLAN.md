@@ -741,3 +741,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Liczby: na 324 schematy niższych niż 300 px jest 13 (było 22), z literami poniżej 12 px 34 (było 188). `scal` 57 okolic 0 błędów; `obrot` telefon i tablet dobrze; tekst i nazwiska czysto.
 - Zostaje: litery 10–12 px w trzech dużych drzewach (językowo-gardłowy, podjęzykowy, dodatkowy), niskie rysunki ograniczone szerokością, symbole segmentów na kręgach w Rdzeniu (część modelu, poświata ich nie obejmuje). Prawdziwego telefonu nikt nie sprawdzał.
 - Pracują jeszcze: silnik wyboru (ciąg dalszy), ostatnie resztki wyglądu, barwy mózgowia – 6 punktów.
+
+### Silnik wyboru, ciąg dalszy – oddany (1 stycznia, rano)
+- Pomocnik (średni wysiłek) zrobił pełny przegląd wszystkich struktur we wszystkich okolicach nową próbą `narzedzia/testy/widac.mjs`. Nieudane wybory: telefon 491 → 124 na 3356, tablet 568 → 182 na 3356 (w tym „nie widać”: 216 → 38 i 174 → 30). Siedem znanych przypadków z przeglądu 5B i dwa dopiski naprawione. Commity `926797f`, `e9c6073`; arkusz `wizja/wybor-ciag-dalszy-przed-po.jpg` (obejrzany – przyjęte).
+- Zmiany tylko w silniku: zbliżenie zostawia otoczenie; gdy widok nie ma czym pokazać struktury, otwiera się właściwy widok albo okolica; nerw bez pola nie rysuje się na mapie skóry; preparat obraca się do struktury po drugiej stronie; podpis dostaje też struktura schowana.
+- Zostaje: pola na Skórze całego ciała małe (28 i 8), Komora trzecia (19 i 9) i czwarta (7 i 7) po przebudowie, Wnętrze móżdżku (9 i 8), Drogi długie (12 i 7); brak podpisu „neuromery” na tablecie i jądra części rdzeniowej nerwu dodatkowego; kilka stanów lekko ponad budżet wagi (Ucho na telefonie do 497 tys., Ośrodki korowe ok. 455 tys. i do 108 poleceń). Nie sprawdzono: prawdziwych urządzeń, nocy po wyborze, tabletu w pionie.
+- Komory trzecia i czwarta po wyborze: osobny pomocnik (średni wysiłek) z limitem czasu do ok. 9:45, arkusz `wizja/komory-wybor-przed-po.jpg`.
+- Pracują: ostatnie resztki wyglądu, barwy mózgowia, wybór w komorach – 6 punktów. Potem wydanie przedkońcowe.
