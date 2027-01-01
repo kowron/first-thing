@@ -107,7 +107,7 @@ Na przekroju przez środek półkuli wszystkie te warstwy leżą jedna za drugą
 
 ## Połączenia prążkowia i gałki bladej (s. 382–384, 393) {#polaczenia}
 @baza-tez 08-2
-Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Większość własnych włókien wysyła do gałki bladej, skąd impulsy idą dalej, przede wszystkim do trzech miejsc: do wzgórza, do jądra niskowzgórzowego i do istoty czarnej.
+Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Większość własnych włókien wysyła do gałki bladej, skąd impulsy idą dalej, przede wszystkim do wzgórza, do jądra niskowzgórzowego i do istoty czarnej.
 
 ### Połączenia prążkowia (s. 382–383) {#pol-prazkowie}
 **Drogi doprowadzające** dochodzą do jądra ogoniastego i skorupy głównie z trzech miejsc:
@@ -279,11 +279,11 @@ Na przekroju poziomym torebka jest pasmem wydłużonym od przodu ku tyłowi. Ma 
 
 **Odnoga przednia** (*crus anterius*) leży między dwoma jądrami. Od strony przyśrodkowej i z przodu ma jądro ogoniaste, a z boku i z tyłu soczewkowate. Dlatego nazywa się ją też **częścią przedsoczewkową** (*pars prelentiformis*). Na przekrojach poziomych widać ją tylko tam, gdzie sięga wzgórze. Niżej zanika, bo w jej miejscu głowa jądra ogoniastego łączy się ze skorupą.
 
-**Kolano torebki wewnętrznej** (*genu capsulae internae*) to miejsce, w którym odnoga przednia łączy się z tylną. Swoją wypukłość zwraca przyśrodkowo, wciskając się pomiędzy głowę jądra ogoniastego a biegun przedni wzgórza.
+**Kolano torebki wewnętrznej** (*genu capsulae internae*) to miejsce, w którym odnoga przednia łączy się z tylną. Swoją wypukłość zwraca przyśrodkowo, wciskając się pomiędzy biegun przedni wzgórza a głowę jądra ogoniastego.
 
 **Odnoga tylna** (*crus posterius*) jest znacznie dłuższa od przedniej. Leży między wzgórzem, a na niższych przekrojach niskowzgórzem, i jądrem soczewkowatym. U góry jej włókna przechodzą nad jądrem soczewkowatym i tworzą **część nadsoczewkową** (*pars supralentiformis*).
 
-**Część zasoczewkowa** (*pars retrolentiformis*) leży za odnogą tylną. Leży między ogonem jądra ogoniastego a tylną krawędzią jądra soczewkowatego i rozdziela je.
+**Część zasoczewkowa** (*pars retrolentiformis*) leży za odnogą tylną. Rozdziela tylną krawędź jądra soczewkowatego i ogon jądra ogoniastego.
 
 **Część podsoczewkowa** (*pars sublentiformis*) jest przedłużeniem zasoczewkowej ku dołowi, węższym od niej. Od góry ma tylny biegun jądra soczewkowatego, a od dołu końcowy odcinek jądra ogoniastego.
 
@@ -309,7 +309,7 @@ Na przekroju poziomym torebka jest pasmem wydłużonym od przodu ku tyłowi. Ma 
 2. **drogi korowo-podkorowe** – przeważnie należą do układu pozapiramidowego;
 3. **promienistość wzgórza** – włókna wzgórzowo-korowe i korowo-wzgórzowe. Zwykle osobno wyróżnia się w niej promienistość wzrokową, do płata potylicznego, i słuchową, do płata skroniowego.
 
-**Droga korowo-rdzeniowa** (*tractus corticospinalis*) biegnie z kory ruchowej przez wieniec promienisty do torebki wewnętrznej. Zajmuje tam przednią część odnogi tylnej. Następnie zstępuje do odnogi mózgu, mija kolejno most i rdzeń przedłużony, aż osiąga rdzeń kręgowy. Cały jej przebieg opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#piramidowa).
+**Droga korowo-rdzeniowa** (*tractus corticospinalis*) biegnie z kory ruchowej przez wieniec promienisty do torebki wewnętrznej. Zajmuje tam przednią część odnogi tylnej. Następnie zstępuje do odnogi mózgu, przechodzi kolejno przez most i rdzeń przedłużony i osiąga rdzeń kręgowy. Cały jej przebieg opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#piramidowa).
 
 **Droga korowo-jądrowa** (*tractus corticonuclearis*) łączy korę z jądrami ruchowymi nerwów czaszkowych. Jej początek to dolna 1/3 zakrętu przedśrodkowego. Przez wieniec promienisty włókna dochodzą do kolana torebki wewnętrznej. Potem kieruje się do odnogi mózgu, gdzie zbiera się w dwa pęczki, boczny i przyśrodkowy. Stopniowo odłączają się od nich włókna do poszczególnych jąder. Szerzej: [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa).
 
@@ -492,7 +492,7 @@ Jego włókna łączą istotę szarą [hipokampa](32-kora-limbiczny#hipokamp) pr
 
 **Pęczek podłużny dolny** oddzielają od komory bocznej promienistość wzrokowa i włókna obicia.
 
-**Pęczek podspoidłowy** przebiega bocznie w stosunku do komory bocznej – do jej części środkowej i do rogu przedniego. Co łączy, nie jest pewne. Według niektórych to włókna kojarzeniowe z płata czołowego do potylicznego, czyli **pęczek czołowo-potyliczny**. Inni widzą w nim połączenia jądra ogoniastego ze skorupą albo włókna z kory do jądra ogoniastego. ~~(Na przekroju czołowym ma kształt półksiężyca lub owalu.)~~
+**Pęczek podspoidłowy** przebiega bocznie w stosunku do komory bocznej – do jej rogu przedniego i do części środkowej. Co łączy, nie jest pewne. Według niektórych to włókna kojarzeniowe z płata czołowego do potylicznego, czyli **pęczek czołowo-potyliczny**. Inni widzą w nim połączenia jądra ogoniastego ze skorupą albo włókna z kory do jądra ogoniastego. ~~(Na przekroju czołowym ma kształt półksiężyca lub owalu.)~~
 
 ~ Dawniej przypuszczano, że pęczki te składają się prawie wyłącznie z długich włókien kojarzeniowych. Później znaleziono w nich także dużo włókien krótkich i rzutowych.
 

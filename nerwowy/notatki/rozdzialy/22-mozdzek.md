@@ -123,7 +123,7 @@ Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozw
 
 **Płat środkowy** jest największy. Na powierzchni górnej graniczy z płatem przednim wzdłuż szczeliny pierwszej. Na powierzchni dolnej należą do niego półkule z wyjątkiem kłaczka i kłaczka dodatkowego. Z robaka obejmuje tylko twory w sąsiedztwie wcięcia tylnego: spadzistość, liść i guz. Składa się z dwóch części, płacika prostego i złożonego. **Płacik prosty** (*lobulus simplex*) obejmuje w tym podziale także spadzistość robaka. **Płacik złożony** (*lobulus complicatus*) ma małą część robakową, czyli liść i guz, oraz dwie części półkulowe.
 
-**Płat tylny** jest słabo rozwinięty. Tworzą go piramida i czopek, czyli twory dolnej części robaka. Od płata środkowego oddzielają go po bokach bruzdy przypośrodkowe, a z tyłu szczelina zapiramidowa.
+**Płat tylny** jest słabo rozwinięty. Tworzą go piramida i czopek, czyli twory dolnej części robaka. Od płata środkowego dzielą go: z tyłu szczelina zapiramidowa, z boków zaś bruzdy przypośrodkowe.
 
 **Płat grudkowo-kłaczkowy** zajmuje tylko małą, przednią część powierzchni dolnej. Od płata tylnego i środkowego oddziela go szczelina tylno-boczna. Należą do niego grudka i parzysty kłaczek.
 
@@ -297,7 +297,7 @@ Drogi odprowadzające zaczynają się przeważnie w jądrach móżdżku. Tworzą
 
 **Pęczki móżdżkowo-opuszkowe** (*fasciculi cerebellobulbares*) to połączenia stare. Zaczynają się w jądrze wierzchu i w korze móżdżku dawnego. Mniejsza część włókien jest nieskrzyżowana i biegnie w ciele przypowrózkowym, przemieszana z drogą przedsionkowo-móżdżkową. Większość włókien pochodzi głównie z jądra wierzchu strony przeciwnej. To **pęczek haczykowaty** (*fasciculus uncinatus*). Owija się łukiem dookoła konaru górnego, a potem biegnie główną częścią konaru dolnego.
 
-Obie grupy włókien dochodzą do tych samych miejsc. Do jąder przedsionkowych biegną jako **droga móżdżkowo-przedsionkowa** (*tractus cerebellovestibularis*), natomiast te, które zdążają do tworu siatkowatego w rdzeniu przedłużonym, tworzą to, co nazywa się **droga móżdżkowo-siatkowa dolna** (*tractus cerebelloreticularis inferior*).
+Obie grupy włókien dochodzą do tych samych miejsc. Do jąder przedsionkowych biegną jako **droga móżdżkowo-przedsionkowa** (*tractus cerebellovestibularis*), natomiast ich droga do tworu siatkowatego rdzenia przedłużonego to **droga móżdżkowo-siatkowa dolna** (*tractus cerebelloreticularis inferior*).
 
 **Konar górny móżdżku** (*pedunculus cerebellaris superior*) tworzą włókna, które zaczynają się w jądrze zębatym, czopowatym i kulkowatym. Większość to włókna wstępujące skrzyżowane. Na drugą stronę przechodzą w śródmózgowiu; to miejsce nazywa się **skrzyżowaniem konarów górnych móżdżku** (*decussatio pedunculorum cerebellarium superiorum*). Dalej biegną do jądra czerwiennego jako **droga móżdżkowo-czerwienna** (*tractus cerebellorubralis*) i do wzgórza, głównie do jego jądra brzusznego pośredniego, jako **droga móżdżkowo-wzgórzowa** (*tractus cerebellothalamicus*).
 
@@ -408,7 +408,7 @@ Komora czwarta ma kilka zachyłków. Największe to parzysty zachyłek boczny i 
 
 **Zachyłek boczny** (*recessus lateralis ventriculi quarti*) to długie, wąskie uwypuklenie, które owija się dookoła konaru dolnego móżdżku. Część splotu naczyniówkowego, która wydostaje się z niego przez otwór boczny, nazywa się koszyczkiem Bochdaleka. ~~(Koniec zachyłka widać na podstawie mózgowia między kłaczkiem, migdałkiem, konarem środkowym móżdżku i rdzeniem przedłużonym. Częściowo przykrywają go włókna nerwów językowo-gardłowego i błędnego.)~~
 
-**Zachyłek wierzchu** (*recessus fastigii*) powstaje tam, gdzie komora wcina się ostro w istotę białą móżdżku. Jest wąski, ale dość długi w wymiarze poprzecznym. Środek tego tworu mieści się pomiędzy grudką a zasłoną rdzeniową górną. Części boczne, prawa i lewa, leżą między konarem górnym móżdżku a zasłoną rdzeniową dolną.
+**Zachyłek wierzchu** (*recessus fastigii*) powstaje tam, gdzie komora wcina się ostro w istotę białą móżdżku. Jest wąski, ale dość długi w wymiarze poprzecznym. Środkowy odcinek zachyłka mieści się pomiędzy zasłoną rdzeniową górną a grudką. Części boczne, prawa i lewa, leżą między konarem górnym móżdżku a zasłoną rdzeniową dolną.
 
 ~ U dołu komory mogą być jeszcze dwa drobne zachyłki, które dzieli [zasuwka](18-rdzen-przedluzony-most#dol-pola). Przedni, przy ujściu kanału środkowego, to komora Arancjusza. Tylny, niestały, to zachyłek pozazasuwkowy.
 

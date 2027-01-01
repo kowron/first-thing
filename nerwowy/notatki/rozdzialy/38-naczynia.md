@@ -423,7 +423,7 @@ Do kresomózgowia dochodzą gałęzie czterech tętnic: przedniej, środkowej i 
 @rycina obszary-srodkowe | Obszary tętnic mózgu na przekroju poziomym przez półkulę: przednia, środkowa i tylna mózgu (*aa. cerebri*) oraz naczyniówkowa przednia (*a. choroidea anterior*).
   rodzaj: obraz
 
-~ Obszary gałęzi środkowych i korowych nie są ostro rozgraniczone. Od kory, a szczególnie od kory wyspy, biegną dość długie tętnice do istoty białej i jąder podkorowych. Sporo z nich, przebiwszy przedmurze i torebkę zewnętrzną, rozgałęzia się w jądrze soczewkowatym lub w obrębie torebki wewnętrznej. Niektóre dochodzą aż do wyściółki komory bocznej.
+~ Obszary gałęzi środkowych i korowych nie są ostro rozgraniczone. Od kory, a szczególnie od kory wyspy, biegną dość długie tętnice do istoty białej i jąder podkorowych. Znaczna część z nich, przebiwszy przedmurze i torebkę zewnętrzną, rozgałęzia się w jądrze soczewkowatym lub w obrębie torebki wewnętrznej. Niektóre dochodzą aż do wyściółki komory bocznej.
 
 Gałęzie korowe wysyłają gałązki, które wnikają do półkuli przez korę. Jedne kończą się w korze, inne przechodzą do istoty białej. Zakres poszczególnych tętnic na powierzchni półkuli jest w przybliżeniu dość stały.
 

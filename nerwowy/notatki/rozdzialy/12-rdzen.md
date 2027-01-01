@@ -73,7 +73,7 @@ Nieco z boku od szczeliny wychodzą z rdzenia pęczki włókien – nici korzeni
 
 Między bruzdą pośrodkową tylną a boczną tylną leży **sznur tylny** (*funiculus posterior*). W części szyjnej i górnych [segmentach](#segmenty) piersiowych biegnie po nim **bruzda pośrednia tylna** (*sulcus intermedius posterior*) i dzieli go na dwie części. Przyśrodkowo od niej leży **pęczek smukły** (*fasciculus gracilis*), a bocznie **pęczek klinowaty** (*fasciculus cuneatus*).
 
-**Sznur boczny** (*funiculus lateralis*) leży bocznie; jego granicami są pole korzeniowe przednie i bruzda boczna tylna.
+**Sznur boczny** (*funiculus lateralis*) leży bocznie; jego granicami są bruzda boczna tylna i pole korzeniowe przednie.
 
 @tabela Powierzchnia jednej połowy rdzenia, od przodu ku tyłowi
 | Co | Nazwa łacińska | Położenie i wygląd |
@@ -169,7 +169,7 @@ Na przekroju poprzecznym widać, że w środku rdzenia leży matowa istota szara
 @pojecie róg tylny | rogu tylnego, rogi tylne, rogów tylnych, rogiem tylnym, rogu tylnym
 Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery H. Krótkie ramię poziome łączy obie połowy rdzenia; tworzą je dwa spoidła szare, które obejmują kanał środkowy. Ramiona pionowe wyginają się na końcach do boku, więc w każdej połowie powstaje pole podobne do przecinka. Jego szerszy przód to **róg przedni** (*cornu anterius*), a smuklejszy tył – **róg tylny** (*cornu posterius*).
 
-Między rogami leży **istota szara pośrednia** (*substantia grisea intermedia*). Jej część przyśrodkowa to **istota pośrednia środkowa** (*substantia intermedia centralis*), a boczna – **istota pośrednia boczna** (*substantia intermedia lateralis*). W niektórych odcinkach rdzenia, zwłaszcza w piersiowym, istota pośrednia boczna rozrasta się na tyle mocno, że powstaje z niej uwypuklenie – **róg boczny** (*cornu laterale*).
+Między rogami leży **istota szara pośrednia** (*substantia grisea intermedia*). Jej część przyśrodkowa to **istota pośrednia środkowa** (*substantia intermedia centralis*), a boczna – **istota pośrednia boczna** (*substantia intermedia lateralis*). W niektórych odcinkach rdzenia, zwłaszcza w piersiowym, istota pośrednia boczna osiąga silny rozwój i uwypukla się jako **róg boczny** (*cornu laterale*).
 
 @pojecie słup | słupa, słupy, słupów, słupami, słupem
 >? [Róg a słup] Rogi widać tylko na przekroju. W rzeczywistości są to długie, pionowe listwy istoty szarej, które ciągną się wzdłuż rdzenia i nazywają się **słupami** (*columnae*). Rogowi przedniemu odpowiada słup przedni (*columna anterior*), tylnemu – tylny (*columna posterior*), a bocznemu – boczny (*columna lateralis*).
@@ -215,7 +215,7 @@ Między rogami leży **istota szara pośrednia** (*substantia grisea intermedia*
 ### Róg tylny (s. 70–71) {#rog-tylny}
 **Róg tylny**, zwany czuciowym, jest cieńszy od przedniego. Od istoty pośredniej biegnie skośnie ku tyłowi, w stronę bruzdy bocznej tylnej. Zaczyna się szerszą **podstawą** (*basis cornus posterioris*), zwęża w **szyjkę** (*cervix cornus posterioris*), rozszerza w **głowę** (*caput cornus posterioris*) i kończy zaostrzonym **szczytem** (*apex cornus posterioris*). Ma więc kształt wrzeciona. Najlepiej widać to w części szyjnej i piersiowej, gdzie szyjka jest wyraźnie węższa od głowy.
 
-Szyjka i większa część głowy wyglądają jak zwykła istota szara. Natomiast szczyt głowy, a częściowo także oba jej boki, zajmuje masa jednolita i połyskliwa – **istota galaretowata** (*substantia gelatinosa*). Na przekroju przypomina półksiężyc albo odwróconą literę V i swoimi ramionami obejmuje głowę rogu. W zgrubieniach jest silnie rozwinięta i zajmuje znaczną część rogu tylnego. W części piersiowej to tylko wąskie pasmo, które otacza róg od tyłu i z boków.
+Szyjka i większa część głowy wyglądają jak zwykła istota szara. Natomiast szczyt rogu, a częściowo także obie strony głowy, zajmuje masa jednolita i połyskliwa – **istota galaretowata** (*substantia gelatinosa*). Na przekroju przypomina półksiężyc albo odwróconą literę V i swoimi ramionami obejmuje głowę rogu. W zgrubieniach jest silnie rozwinięta i zajmuje znaczną część rogu tylnego. W części piersiowej to tylko wąskie pasmo, które otacza róg od tyłu i z boków.
 
 @pojecie droga grzbietowo-boczna | drogi grzbietowo-bocznej, drogę grzbietowo-boczną, drogą grzbietowo-boczną, drodze grzbietowo-bocznej
 @pojecie twór siatkowaty | tworu siatkowatego, tworze siatkowatym
@@ -337,7 +337,7 @@ W rogu tylnym leżą komórki sznurowe i wewnętrzne, ułożone w znacznej mierz
 2. **istota galaretowata** (*substantia gelatinosa*) – dużo drobnych, gęsto ułożonych komórek. Ich aksony kończą się w niej samej i w warstwie brzeżnej, a znaczna część przechodzi do drogi grzbietowo-bocznej; niektóre dochodzą do głowy rogu;
 3. **jądro własne rogu tylnego** (*nucleus proprius cornus posterioris*) – w głowie. Występuje w całym rdzeniu, a najsilniejsze jest w części krzyżowej i lędźwiowej. Znaczna część aksonów zdąża do sznurów istoty białej; część przechodzi na drugą stronę i biegnie w górę jako drogi rdzeniowo-wzgórzowe;
 4. **komórki szyjki** – leżą rzadziej niż w głowie, bo przechodzą tędy liczne włókna w różnych kierunkach; z boku przechodzą w komórki tworu siatkowatego;
-5. **jądro piersiowe** (*nucleus thoracicus*), czyli grzbietowe (*nucleus dorsalis*) – u podstawy, na granicy z istotą pośrednią środkową. Ciągnie się od C8 do L2 lub L3 i ma kształt różańca: największe rozmiary osiąga w dwóch górnych segmentach lędźwiowych oraz w dolnych piersiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład drogi rdzeniowo-móżdżkowej tylnej.
+5. **jądro piersiowe** (*nucleus thoracicus*), czyli grzbietowe (*nucleus dorsalis*) – u podstawy, na granicy z istotą pośrednią środkową. Ciągnie się od C8 do L2 lub L3 i ma kształt różańca: największe rozmiary osiąga w dolnych segmentach piersiowych oraz w dwóch górnych lędźwiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład drogi rdzeniowo-móżdżkowej tylnej.
 
 Istota galaretowata i warstwa brzeżna mają ważny udział w mechanizmach czucia bólu.
 
@@ -411,7 +411,7 @@ Zwoje te leżą w pniu współczulnym, w splotach nerwowych albo w tkankach narz
 - **Ośrodek rzęskowo-rdzeniowy** (*centrum ciliospinale*) leży w segmentach C8–Th2. Unerwia mięśnie gładkie oczodołu: m. rozwieracz źrenicy (*m. dilatator pupillae*), mm. tarczkowe (*mm. tarsales*) i m. oczodołowy (*m. orbitalis*). Po jego pobudzeniu źrenica i szpara powiek rozszerzają się, a gałka oczna wysuwa się do przodu – po tej samej stronie.
 - **Ośrodki narządów wewnętrznych** są rozmieszczone na całej długości jądra: dla serca w Th1–Th4, dla tchawicy i oskrzeli w Th2–Th5, dla brzusznej części przewodu pokarmowego w Th6–L2, a dla narządów moczowo-płciowych niżej, w Th9–L3. ~~Ich położenie nie jest dokładnie znane, a dane różnych badaczy się różnią.~~
 
-**Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Do zaopatrywanych przez nie narządów należą: końcowa część przewodu pokarmowego, dalej pęcherz i cewka moczowa, a także narządy płciowe.
+**Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Zaopatrują końcową część przewodu pokarmowego, pęcherz moczowy i cewkę moczową oraz narządy płciowe.
 
 **Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży w istocie szarej pośredniej, między komórkami rogu przedniego a tylnego. Od strony przyśrodkowej przylega do kanału środkowego. W górnym odcinku przesuwa się do rogu przedniego, obok jego ściany przyśrodkowej. Aksony wychodzą przez korzenie brzuszne nerwów krzyżowych i przez nerwy trzewne miedniczne dochodzą do splotów autonomicznych miednicy.
 

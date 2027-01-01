@@ -389,7 +389,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 **3. Trójkąt węchowy** (*trigonum olfactorium*) ma za sobą istotę dziurkowaną przednią. Oddziela go od niej płytka poprzeczna bruzda. Wzdłuż dwóch pozostałych boków trójkąta biegną białe pasma, czyli **prążki węchowe**, boczny i przyśrodkowy:
 
 - **prążek węchowy boczny** (*stria olfactoria lateralis*) ma dwa ramiona. Ramię przednie odchodzi od pasma węchowego i zmierza skośnie na bok i do tyłu, do **progu wyspy** (*limen insulae*). Tam zaczyna się ramię tylne. Kieruje się ono do tyłu i przyśrodkowo, aż do przedniej powierzchni haka [zakrętu hipokampa](28-polkule#dolna). Łączy się tam z **zakrętem półksiężycowatym i okalającym**;
-- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Biorąc początek w paśmie węchowym, kieruje się na przyśrodkową powierzchnię półkuli, gdzie uzyskuje połączenie z [zakrętem przykrańcowym](#przykrancowy);
+- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Z pasma węchowego kieruje się na przyśrodkową powierzchnię półkuli i uzyskuje połączenie z [zakrętem przykrańcowym](#przykrancowy);
 - **prążek węchowy pośredni** (*stria olfactoria intermedia*) – widoczny tylko niekiedy. To mała wiązka włókien między dwoma poprzednimi, która biegnie z trójkąta ku tyłowi, do **istoty dziurkowanej przedniej**.
 
 ~ Przyśrodkowo od prążka bocznego, między jego ramionami, mieści się istota dziurkowana przednia. Rozdziela je dość wyraźna bruzda. Od strony bocznej prążek przechodzi stopniowo w korę płata czołowego, skroniowego i wyspy.
@@ -469,7 +469,7 @@ U naczelnych, zwłaszcza u człowieka, rozwój kory nowej i ciała modzelowatego
   nalezy: przezroczysta, przykrancowy, przegroda-jadra
 
 ### Przegroda przezroczysta (s. 130, 367–368) {#przezroczysta}
-**Przegroda przezroczysta** (*septum pellucidum*) to cienka ścianka, która oddziela od siebie rogi przednie komór bocznych. Na przekroju pośrodkowym mózgowia ma ona postać błony o zarysie w przybliżeniu trójkątnym, która rozciąga się od przedniej części ciała modzelowatego do przedniej części sklepienia. Ma trzy brzegi:
+**Przegroda przezroczysta** (*septum pellucidum*) to cienka ścianka, która oddziela od siebie rogi przednie komór bocznych. Na przekroju pośrodkowym mózgowia ma ona postać błony o zarysie w przybliżeniu trójkątnym, która rozciąga się od przedniej części sklepienia do przedniej części ciała modzelowatego. Ma trzy brzegi:
 
 - **brzeg górny** jest najdłuższy. Przyczepia się do **pnia ciała modzelowatego**, a w jego **kolanie** przechodzi w brzeg przednio-dolny;
 - **brzeg przednio-dolny** schodzi wzdłuż **dzioba ciała modzelowatego** i blaszki dziobowej do **spoidła przedniego**;
@@ -481,7 +481,7 @@ Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pelluc
 **Zakręt przykrańcowy** (*gyrus paraterminalis*), zwany też zakrętem podspoidłowym (*gyrus subcallosus*), leży na powierzchni przyśrodkowej półkuli, poniżej dzioba ciała modzelowatego i przed blaszką krańcową. Z przodu **bruzda przywęchowa tylna** (*sulcus parolfactorius posterior*) oddziela go od pola podspoidłowego. Ku dołowi przechodzi w zakręt przekątny istoty dziurkowanej przedniej.
 
 ### Jądra i połączenia przegrody (s. 368) {#przegroda-jadra}
-Przegroda jest ważnym ośrodkiem układu limbicznego. Ma kilka grup komórek. Dwie największe to **jądro przyśrodkowe** (*nucleus medialis septi*) oraz **jądro boczne** (*nucleus lateralis septi*). Oba leżą u człowieka w zakręcie przykrańcowym. ~~(Jądro ramienia pionowego pasma przekątnego to w dużej mierze odpowiednik jądra przyśrodkowego, natomiast w zakręcie przekątnym znajduje się jądro ramienia poziomego. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
+Przegroda jest ważnym ośrodkiem układu limbicznego. Ma kilka grup komórek. Dwie największe to **jądro przyśrodkowe** (*nucleus medialis septi*) oraz **jądro boczne** (*nucleus lateralis septi*). Oba leżą u człowieka w zakręcie przykrańcowym. ~~(Jądro przyśrodkowe to w dużej mierze odpowiednik jądra ramienia pionowego pasma przekątnego, natomiast w zakręcie przekątnym znajduje się jądro ramienia poziomego. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
 
 Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają włókna odprowadzające z przegrody, a najczęściej także doprowadzające:
 
@@ -491,7 +491,7 @@ Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają 
 
 ## Płat limbiczny (s. 326–327, 368–375) {#plat-limbiczny}
 @baza 08-22
-**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy ~~(także: część środkowa węchomózgowia, *pars centralis rhinencephali*)~~, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Sierp ma dwa końce: przednio-dolny sięga pod dziób ciała modzelowatego, tylno-dolny znajduje się w płacie skroniowym.
+**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy ~~(także: część środkowa węchomózgowia, *pars centralis rhinencephali*)~~, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Sierp ma dwa końce: przednio-dolny znajduje się niżej niż dziób ciała modzelowatego, tylno-dolny w płacie skroniowym.
 
 Na całej długości płat dzieli się na dwa pasy nierównej szerokości. **Pas obwodowy**, czyli zewnętrzny, jest szerszy i tworzą go zakręty widoczne na [powierzchni przyśrodkowej i dolnej półkuli](28-polkule#przysrodkowa). **Pas dośrodkowy**, czyli wewnętrzny, jest prawie całkowicie ukryty w bruzdach.
 

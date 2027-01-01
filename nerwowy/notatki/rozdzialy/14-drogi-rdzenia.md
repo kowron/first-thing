@@ -60,7 +60,7 @@ Do rdzenia włókna wchodzą dwiema wiązkami. Większa, **przyśrodkowa**, wnik
 
 Niektóre włókna tej wiązki wnikają ze sznura tylnego do istoty szarej. Kończą się w rogu tylnym, w istocie szarej pośredniej, w jądrze piersiowym albo przy komórkach ruchowych rogu przedniego. Te, które dochodzą do jądra piersiowego, to początek drogi do móżdżku. Te, które dochodzą do komórek ruchowych, służą odruchom: przekazują impuls z neuronu czuciowego wprost na ruchowy.
 
-**Wiązka boczna** składa się z cienkich włókien, z osłonką mielinową lub bez niej. Przekazuje głównie impulsy bólu, ciepła i zimna. W drodze grzbietowo-bocznej każde z jej włókien rozdwaja się: jedna gałąź zstępuje i jest krótka, druga wstępuje i jest nieco dłuższa. Są to włókna krótkie – nie przekraczają dwóch lub trzech segmentów. Ich zakończenia leżą w rogu tylnym: przy komórkach warstwy brzeżnej, przy komórkach istoty galaretowatej i w głowie rogu. ~~(W drodze grzbietowo-bocznej biegną też aksony komórek samego rogu tylnego, dlatego jest ona złożonym układem połączeń z różnych ośrodków.)~~
+**Wiązka boczna** składa się z cienkich włókien, z osłonką mielinową lub bez niej. Przekazuje głównie impulsy bólu, ciepła i zimna. W drodze grzbietowo-bocznej jej włókna rozgałęziają się: gałęzie zstępujące są krótkie, a wstępujące nieco dłuższe. Są to włókna krótkie – nie przekraczają dwóch lub trzech segmentów. Ich zakończenia leżą w rogu tylnym: przy komórkach warstwy brzeżnej, przy komórkach istoty galaretowatej i w głowie rogu. ~~(W drodze grzbietowo-bocznej biegną też aksony komórek samego rogu tylnego, dlatego jest ona złożonym układem połączeń z różnych ośrodków.)~~
 
 ## Podział dróg nerwowych rdzenia (s. 81, 89, 92, 104, 109, 112, 121–122) {#podzial-drog}
 @baza 08-21
@@ -69,7 +69,7 @@ Włókna istoty białej rdzenia pochodzą z trzech źródeł: z komórek samego 
 
 Drogi nerwowe rdzenia dzielą się na dwie duże grupy. Jedna to drogi krótkie, które mają w rdzeniu i początek, i koniec. Druga to drogi długie, łączące rdzeń z mózgowiem. Długie biegną albo w górę, albo w dół, więc razem wychodzą trzy rodzaje dróg.
 
-**Drogi własne** łączą ze sobą części rdzenia. **Drogi rdzeniowo-mózgowe** są wstępujące. Ich zadaniem jest przenoszenie do mózgowia tego, co powstaje w receptorach, dlatego zalicza się je do dróg czuciowych. Mają trzy zasadnicze grupy: drogi rdzeniowo-wzgórzowe, drogi wstępujące sznura tylnego i drogi rdzeniowo-móżdżkowe. **Drogi mózgowo-rdzeniowe** są zstępujące i wychodzą z różnych części mózgowia. Drogi korowo-rdzeniowe, czyli piramidowe, zaczynają się w korze mózgu, a pozapiramidowe w ośrodkach pnia mózgu.
+**Drogi własne** łączą ze sobą części rdzenia. **Drogi rdzeniowo-mózgowe** są wstępujące. Ich zadaniem jest przenoszenie impulsów od receptorów do mózgowia, dlatego zalicza się je do dróg czuciowych. Mają trzy zasadnicze grupy: drogi rdzeniowo-wzgórzowe, drogi wstępujące sznura tylnego i drogi rdzeniowo-móżdżkowe. **Drogi mózgowo-rdzeniowe** są zstępujące i wychodzą z różnych części mózgowia. Drogi korowo-rdzeniowe, czyli piramidowe, zaczynają się w korze mózgu, a pozapiramidowe w ośrodkach pnia mózgu.
 
 @pojecie drogi piramidowe | dróg piramidowych, drogami piramidowymi, droga piramidowa, drogi piramidowej, drogę piramidową, drogą piramidową
 @pojecie drogi pozapiramidowe | dróg pozapiramidowych, drogami pozapiramidowymi, drogach pozapiramidowych
@@ -289,7 +289,7 @@ Nie jest to jedyna droga dotyku i ucisku. W rdzeniu są dla nich dwa układy: je
 **Drogi rdzeniowo-opuszkowe** (*tractus spinobulbares*), czyli drogi wstępujące sznura tylnego, prowadzą z rdzenia kręgowego do rdzenia przedłużonego. Od pozostałych dróg czuciowych różnią się tym, że nie zaczynają się w istocie szarej rdzenia. Ich włókna to wypustki komórek zwojów rdzeniowych: długie gałęzie, które weszły do rdzenia korzeniami grzbietowymi.
 
 ### Pęczek smukły i klinowaty (s. 98) {#dwa-peczki}
-Drogi te tworzą w sznurze tylnym dwa pęczki. **Pęczek smukły** (*fasciculus gracilis*) leży przyśrodkowo i występuje na całej długości rdzenia. **Pęczek klinowaty** (*fasciculus cuneatus*) leży bocznie, przy rogu tylnym. Spotyka się go jedynie w segmentach piersiowych położonych najwyżej oraz w części szyjnej.
+Drogi te tworzą w sznurze tylnym dwa pęczki. **Pęczek smukły** (*fasciculus gracilis*) leży przyśrodkowo i występuje na całej długości rdzenia. **Pęczek klinowaty** (*fasciculus cuneatus*) leży bocznie, przy rogu tylnym. Spotyka się go jedynie w części szyjnej oraz w tych segmentach piersiowych, które leżą najwyżej.
 
 Włókna każdego segmentu układają się w sznurze tylnym w cienką blaszkę. Blaszki z wyższych segmentów dokładają się przy istocie szarej i odsuwają blaszki z segmentów niższych w stronę przyśrodkową. Dlatego pęczek smukły, położony bliżej środka, ma włókna z dolnych odcinków ciała: z segmentów krzyżowych, lędźwiowych i większości piersiowych. Pęczek klinowaty ma włókna z górnych segmentów piersiowych i z szyjnych.
 
@@ -502,7 +502,7 @@ Drogi dzieli się na te, które zaczynają się w śródmózgowiu, i te, które 
 
 ~ W jednym pęczku z nią biegną włókna, które zaczynają się w dużych komórkach tworu siatkowatego nakrywki, poza jądrem czerwiennym.
 
-**2. Droga pokrywowo-rdzeniowa** wychodzi ze wzgórków górnych blaszki pokrywy, a prawdopodobnie częściowo także z dolnych. Jeszcze w śródmózgowiu przechodzi na drugą stronę jako **skrzyżowanie grzbietowe nakrywki** (*decussatio tegmenti dorsalis*). Potem mija most, następnie rdzeń przedłużony i dochodzi do sznura przedniego. Według większości badaczy sięga tylko do segmentów szyjnych. Jest słabo rozwinięta.
+**2. Droga pokrywowo-rdzeniowa** wychodzi ze wzgórków górnych blaszki pokrywy, a prawdopodobnie częściowo także z dolnych. Jeszcze w śródmózgowiu przechodzi na drugą stronę jako **skrzyżowanie grzbietowe nakrywki** (*decussatio tegmenti dorsalis*). Potem przechodzi przez most, następnie przez rdzeń przedłużony i dochodzi do sznura przedniego. Według większości badaczy sięga tylko do segmentów szyjnych. Jest słabo rozwinięta.
 
 ~ W części szyjnej leży w tylnej trzeciej części sznura przedniego, przy szczelinie pośrodkowej przedniej. Niżej przesuwa się do przodu i miesza z włóknami drogi korowo-rdzeniowej przedniej.
 

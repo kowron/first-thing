@@ -31,7 +31,7 @@ Rdzeń przedłużony (*medulla oblongata*), inaczej opuszka rdzenia kręgowego (
 Podłużne bruzdy i sznury rdzenia kręgowego mają swój dalszy ciąg w rdzeniu przedłużonym, zarówno po jego stronie brzusznej, jak i grzbietowej. Są tu więc te same bruzdy co w rdzeniu – szczelina pośrodkowa przednia, bruzda pośrodkowa tylna, boczna przednia, boczna tylna i pośrednia tylna – oraz twory, które odpowiadają jego sznurom.
 
 ### Powierzchnia brzuszna (s. 138–140) {#rp-brzuszna}
-W linii pośrodkowej biegnie nieparzysta **szczelina pośrodkowa przednia** (*fissura mediana anterior*). U dołu wypełniają ją, całkowicie albo w znacznej mierze, krzyżujące się wiązki włókien. Wychodzą z rdzenia przedłużonego i kierują się do tych sznurów rdzenia kręgowego, które są boczne; tak powstaje **skrzyżowanie piramid** (*decussatio pyramidum*). Powyżej skrzyżowania szczelina robi się głębsza. U góry, tuż pod mostem, rozszerza się w trójkątny **otwór ślepy** (*foramen cecum*).
+W linii pośrodkowej biegnie nieparzysta **szczelina pośrodkowa przednia** (*fissura mediana anterior*). U dołu wypełniają ją, całkowicie albo w znacznej mierze, krzyżujące się wiązki włókien. Wychodzą z rdzenia przedłużonego i kierują się do sznurów bocznych rdzenia kręgowego; tak powstaje **skrzyżowanie piramid** (*decussatio pyramidum*). Powyżej skrzyżowania szczelina robi się głębsza. U góry, tuż pod mostem, rozszerza się w trójkątny **otwór ślepy** (*foramen cecum*).
 
 ~ Czasem krzyżujące się wiązki leżą powierzchownie i prawie przykrywają szczelinę. Innym razem kryją się w jej głębi i z zewnątrz ledwie je widać.
 
@@ -173,7 +173,7 @@ Wzdłuż bruzdy, z prawej i z lewej, leży podłużne wzniesienie – **wyniosł
 
 Wyniosłość przyśrodkową ogranicza z boku płytka **bruzda graniczna** (*sulcus limitans*). Zaczyna się u dołu w pobliżu ujścia kanału środkowego. Ku górze coraz bardziej oddala się od bruzdy pośrodkowej i najdalej od niej leży przy wzgórku nerwu twarzowego. Wyżej skręca łukiem ku górnemu kątowi komory. Najpłytsza jest tam, gdzie krzyżują ją prążki rdzenne. Poniżej i powyżej tego miejsca tworzy wgłębienia. **Dołek dolny** (*fovea inferior*) ma miejsce bocznie od trójkąta nerwu podjęzykowego, na wysokości górnej jego części, natomiast **dołek górny** (*fovea superior*) – w górnym odcinku mostowej części dna.
 
-Dość wąskie, szarawe pole, które znajduje się niżej niż dołek dolny, a w stosunku do bruzdy granicznej i trójkąta nerwu podjęzykowego bocznie, to **trójkąt nerwu błędnego** (*trigonum n. vagi*), inaczej skrzydło popielate (*ala cinerea*). Zawiera on jądra nerwów językowo-gardłowego i błędnego. Wzdłuż jego dolno-bocznego brzegu biegnie skośnie ku dołowi, w stronę ujścia kanału środkowego, pasmo tkanki glejowej – **sznur rozdzielający** (*funiculus separans*). Oddziela on trójkąt od **pola najdalszego** (*area postrema*): wąskiego, lekko pofałdowanego paska istoty szarej, który leży niżej i bardziej z boku. Pola najdalsze, prawe i lewe, łączy ze sobą **zasuwka** (*obex*), przykrywająca wejście do kanału środkowego. ~~(Zasuwka nie zawsze jest wyraźnie zaznaczona.)~~
+Dość wąskie, szarawe pole, które znajduje się niżej niż dołek dolny, a w stosunku do trójkąta nerwu podjęzykowego i bruzdy granicznej bocznie, to **trójkąt nerwu błędnego** (*trigonum n. vagi*), inaczej skrzydło popielate (*ala cinerea*). Zawiera on jądra nerwów językowo-gardłowego i błędnego. Wzdłuż jego dolno-bocznego brzegu biegnie skośnie ku dołowi, w stronę ujścia kanału środkowego, pasmo tkanki glejowej – **sznur rozdzielający** (*funiculus separans*). Oddziela on trójkąt od **pola najdalszego** (*area postrema*): wąskiego, lekko pofałdowanego paska istoty szarej, który leży niżej i bardziej z boku. Pola najdalsze, prawe i lewe, łączy ze sobą **zasuwka** (*obex*), przykrywająca wejście do kanału środkowego. ~~(Zasuwka nie zawsze jest wyraźnie zaznaczona.)~~
 
 Dalej w bok, za wyniosłością przyśrodkową i trójkątem nerwu błędnego, leży trójkątne **pole przedsionkowe** (*area vestibularis*), inaczej pole słuchowe (*area acustica*). Nazwa pochodzi od jąder części przedsionkowej nerwu przedsionkowo-ślimakowego, które leżą w tej okolicy. Pole należy do obu trójkątów: dolną częścią leży w rdzeniu przedłużonym, górną w moście. Środkiem przechodzą przez nie prążki rdzenne. Z boku pole sięga zachyłka bocznego komory czwartej. Jest tam słabo zaznaczony **guzek słuchowy** (*tuberculum acusticum*), wyraźny tylko u płodów. Wypukla go jądro ślimakowe grzbietowe.
 
@@ -254,7 +254,7 @@ Włókna pęczka smukłego, które prowadzą z [dolnych odcinków ciała](14-dro
 
 **Jądro smukłe** zaczyna się na wysokości skrzyżowania piramid. Największe jest na wysokości dolnego bieguna oliwki, gdzie na przekroju ma kształt czworoboku otoczonego cienką warstwą włókien pęczka. Wyżej maleje i przesuwa się w bok, ponieważ między prawe i lewe jądro wsuwa się istota szara środkowa dna komory czwartej. Jego koniec wypada w przybliżeniu w połowie długości odcinka oliwkowego, gdzie przedłuża się w jądro przedsionkowe przyśrodkowe.
 
-~ Na poziomie odcinka oliwkowego sąsiadami jądra smukłego są: po stronie przyśrodkowej jądro pasma samotnego, z boku i od przodu jądra klinowate, a z tyłu powierzchnia rdzenia przedłużonego.
+~ Na poziomie odcinka oliwkowego sąsiadami jądra smukłego są: po stronie przyśrodkowej jądro pasma samotnego, od przodu i z boku jądra klinowate, a z tyłu powierzchnia rdzenia przedłużonego.
 
 **Jądro klinowate** zaczyna się nieco wyżej niż smukłe, jako mały trójkątny wyrostek szyjki rogu tylnego. Na wysokości skrzyżowania wstęg też ma kształt czworoboku i z przodu łączy się jeszcze z istotą szarą środkową oraz z tworem siatkowatym. W górnej części odcinka podoliwkowego traci łączność z istotą szarą środkową, bo oddziela je wiązka włókien z jądra smukłego. W odcinku oliwkowym osiąga największe wymiary, potem szybko maleje. Zastępuje je jądro klinowate dodatkowe.
 
@@ -329,7 +329,7 @@ Część brzuszna, czyli **piramida** (*pyramis*), zawiera podłużne włókna d
 
 Niektórzy nazywają je włóknami zewnętrznymi brzusznymi (*fibrae arcuatae externae ventrales*). Za włókna zewnętrzne grzbietowe (*fibrae arcuatae externae dorsales*) uważają połączenia jądra klinowatego dodatkowego z móżdżkiem.
 
-**Jądra łukowate** to skupienia komórek na powierzchni piramidy, wśród włókien łukowatych zewnętrznych. Obejmują ją z przodu oraz od strony przyśrodkowej, a w wyższych odcinkach zachodzą również za nią. Tam bez wyraźnej granicy przechodzą w jądra mostu. Ich włókna biegną prawdopodobnie do móżdżku.
+**Jądra łukowate** to skupienia komórek na powierzchni piramidy, wśród włókien łukowatych zewnętrznych. Obejmują ją od strony przyśrodkowej oraz z przodu, a w wyższych odcinkach zachodzą również za nią. Tam bez wyraźnej granicy przechodzą w jądra mostu. Ich włókna biegną prawdopodobnie do móżdżku.
 
 ### Jądro oliwki (s. 154–156) {#rpg-oliwka}
 **Jądro oliwki** (*nucleus olivaris*), inaczej jądro dolne oliwki (*nucleus olivaris inferior*) albo oliwka dolna (*oliva inferior*), ma kształt pofałdowanego woreczka, wydłużonego od góry ku dołowi. Po stronie przyśrodkowej woreczek jest otwarty – to **wnęka** (*hilus nuclei olivaris*). Ma dwa bieguny: dolny leży nieco powyżej skrzyżowania wstęg, górny tuż poniżej granicy z mostem.
@@ -363,7 +363,7 @@ Drugą drogą doprowadzającą jest **droga rdzeniowo-oliwkowa** (*tractus spino
 
 ~ Poszczególne odcinki jądra wysyłają włókna do ściśle określonych okolic móżdżku.
 
-**Czynność** jądra oliwki nie jest dobrze znana. Na podstawie połączeń można stwierdzić, że uzgadnia ono działanie móżdżku i tworu siatkowatego, a przez to odgrywa ważną rolę w sterowaniu statyką i motoryką ciała.
+**Czynność** jądra oliwki nie jest dobrze znana. Jego połączenia wskazują, że uzgadnia ono działanie tworu siatkowatego i móżdżku, a przez to odgrywa ważną rolę w sterowaniu statyką i motoryką ciała.
 
 >? [Oliwka a jądra mostu] Jądro oliwki zalicza się do układu pozapiramidowego. Jego rola przypomina tam rolę, którą w układzie piramidowym mają jądra mostu. Oba ośrodki odbierają impulsy, które idą głównie z wyższych pięter układu nerwowego, i przekazują je móżdżkowi.
 

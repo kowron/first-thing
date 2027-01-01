@@ -64,7 +64,7 @@ Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej 
 
 **Ramię wzgórka górnego** (*brachium colliculi superioris*) ma nad sobą poduszkę wzgórza, a pod sobą ciało kolankowate przyśrodkowe. Zwęża się stopniowo ku bokowi. Przyśrodkowo łączy się ze wzgórkiem górnym, a bocznie przechodzi w pasmo wzrokowe i w **ciało kolankowate boczne**.
 
-**Ramię wzgórka dolnego** (*brachium colliculi inferioris*) jest krótsze i znacznie grubsze. Jego początek leży po bocznej stronie wzgórka dolnego, przebieg jest skośny, w górę i na boki, a koniec znajduje się w **ciele kolankowatym przyśrodkowym**. ~~(Jego sąsiadami są: wzgórek górny po stronie górno-przyśrodkowej i trójkąt wstęgi po dolno-bocznej.)~~
+**Ramię wzgórka dolnego** (*brachium colliculi inferioris*) jest krótsze i znacznie grubsze. Jego początek leży po bocznej stronie wzgórka dolnego, przebieg jest skośny, w bok i w górę, a koniec znajduje się w **ciele kolankowatym przyśrodkowym**. ~~(Jego sąsiadami są: wzgórek górny po stronie górno-przyśrodkowej i trójkąt wstęgi po dolno-bocznej.)~~
 
 ~ Inne nazwy ramion to ramię czworacze górne (*brachium quadrigeminum superius*) i dolne (*brachium quadrigeminum inferius*).
 
@@ -240,7 +240,7 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 
 ## Istota czarna i istota szara środkowa (s. 240–243) {#istota-czarna}
 @baza-tez 08-2
-**Istota czarna** (*substantia nigra*) ma postać blaszki z istoty szarej o ciemnym zabarwieniu, dość szerokiej i grubej. Leży po obu stronach, między odnogą mózgu a nakrywką. Ciągnie się przez całą długość śródmózgowia, a jej końce wnikają do międzymózgowia i do mostu.
+**Istota czarna** (*substantia nigra*) ma postać dość grubej i szerokiej blaszki z istoty szarej o ciemnym zabarwieniu. Leży po obu stronach, między odnogą mózgu a nakrywką. Ciągnie się przez całą długość śródmózgowia, a jej końce wnikają do międzymózgowia i do mostu.
 
 ~ Bywa uważana za jeden z ośrodków nakrywki albo za twór związany raczej z odnogą mózgu. Inne nazwy: istota czarna Soemeringa (*substantia nigra Soemeringi*), jądro czarne (*nucleus niger*) i jądro istoty czarnej (*nucleus substantiae nigrae*).
 
@@ -352,7 +352,7 @@ Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, g
 **Czynność.** To jeden z ośrodków [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy). Działa pod silnym wpływem móżdżku, bo z niego dostaje najwięcej włókien.
 
 ### ~ Jądro międzykonarowe (s. 247) {#miedzykonarowe}
-**Jądro międzykonarowe** (*nucleus interpeduncularis*) jest nieparzystym skupiskiem komórek; leży w nakrywce nisko, przyśrodkowo w stosunku do istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#plat-limbiczny). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
+**Jądro międzykonarowe** (*nucleus interpeduncularis*) jest nieparzystym skupiskiem komórek; zajmuje miejsce w dolnym odcinku nakrywki, przyśrodkowo w stosunku do istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#plat-limbiczny). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
 
 - **Doprowadzają** włókna głównie z międzymózgowia dwie drogi:
   - droga suteczkowo-międzykonarowa (*tractus mamillointerpeduncularis*) – z jąder ciała suteczkowatego;
@@ -396,7 +396,7 @@ Przez nakrywkę przebiegają, przeważnie podłużnie, drogi nerwowe. Należą d
 
 Obok niej biegną włókna **wstęgi rdzeniowej**, czyli drogi rdzeniowo-wzgórzowej, i **wstęgi trójdzielnej**, czyli drogi jądrowo-wzgórzowej. Trójdzielna w moście jest jeszcze odrębnym pęczkiem i dopiero w śródmózgowiu zbliża się do przyśrodkowej.
 
-**Wstęga boczna** zawiera głównie włókna drogi słuchowej. Już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Pozostałe włókna ramieniem wzgórka dolnego zdążają dalej, aż do ciała kolankowatego przyśrodkowego.
+**Wstęga boczna** zawiera głównie włókna drogi słuchowej. Już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Inna część ramieniem wzgórka dolnego zdąża dalej, aż do ciała kolankowatego przyśrodkowego.
 
 ~ W śródmózgowiu dołącza do niej droga rdzeniowo-pokrywowa. Niżej jej włókna biegną razem z drogą rdzeniowo-wzgórzową.
 
@@ -456,7 +456,7 @@ Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest 
 Jego dwie powierzchnie pokrywa istota biała – **blaszki rdzenne** (*laminae medullares*):
 
 - **powierzchowna** – na powierzchni grzbietowo-bocznej;
-- **głęboka** – na powierzchni brzuszno-przyśrodkowej; stanowi przegrodę, po której jednej stronie leży jądro, a po drugiej istota szara środkowa i twór siatkowaty nakrywki.
+- **głęboka** – na powierzchni brzuszno-przyśrodkowej; stanowi przegrodę między jądrem a tworem siatkowatym nakrywki i istotą szarą środkową.
 
 Obie blaszki stykają się na brzegach jądra. Przy brzegu bocznym łączą się ze wstęgą boczną. Po stronie przyśrodkowej przechodzą na drugą stronę jako **spoidło wzgórków dolnych** (*commissura colliculorum inferiorum*).
 @/male
@@ -509,9 +509,9 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 2. **pokrywowo-jądrowa** (*tractus tectonuclearis*) – do jąder ruchowych nerwów czaszkowych;
 3. **pokrywowo-siatkowa** (*tractus tectoreticularis*) – do tworu siatkowatego. U człowieka te krótkie włókna przeważają.
 
-**Droga pokrywowo-rdzeniowa** okrąża łukiem istotę szarą środkową. Dalej mija jądro czerwienne i pęczek podłużny przyśrodkowy, przeciskając się między nimi, a w płaszczyźnie pośrodkowej powstaje z niej [skrzyżowanie grzbietowe nakrywki](#skrzyzowania). Po drugiej stronie schodzi obok pęczka podłużnego przyśrodkowego i razem z nim wchodzi do rdzenia kręgowego.
+**Droga pokrywowo-rdzeniowa** okrąża łukiem istotę szarą środkową. Dalej jej droga prowadzi między pęczkiem podłużnym przyśrodkowym a jądrem czerwiennym, a w płaszczyźnie pośrodkowej powstaje z niej [skrzyżowanie grzbietowe nakrywki](#skrzyzowania). Po drugiej stronie schodzi obok pęczka podłużnego przyśrodkowego i razem z nim wchodzi do rdzenia kręgowego.
 
-~ Wzgórek górny wysyła prawdopodobnie włókna także w inne miejsca: do wzgórza, do jąder uzdeczki, do jądra czerwiennego, do istoty czarnej i do móżdżku.
+~ Wzgórek górny wysyła prawdopodobnie włókna także do wzgórza, do jąder uzdeczki, do jądra czerwiennego, do istoty czarnej i do móżdżku.
 
 **Czynność.** Wzgórek górny integruje niektóre odruchy, głównie te, które wywołują bodźce świetlne lub czuciowe.
 
