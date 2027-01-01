@@ -239,10 +239,10 @@ Miejsca niepewne z listy:
 2. Błędnik · zgodne · t. V, s. 476–480 · Zatoki skaliste jako typowe ujścia, opuszka żyły szyjnej na karcie.
 3. Spływ zatok (`s-splyw-zatok`) · nierozstrzygnięte · t. IV, s. 456–457 · Opis odmian jest w tomie, którego tu nie ma; w tekście zgadza się położenie zatok strzałkowej górnej, prostej i poprzecznych.
 
-`s-zatoki-uklad` · nierozstrzygnięte · t. IV, s. 453–457 · Położenie zatok zgodne, spis dopływów i ujść pochodzi z rejestru (tom, którego tu nie ma).
+`s-zatoki-uklad` · poprawione po zgłoszeniu z notatek · t. IV, s. 453–457; t. III, s. 471–473 · Jamista łączy się z obiema skalistymi, międzyjamiste spinają obie jamiste, splot podstawny łączy się z jamistą i skalistą dolną.
 
 Pozostałe schematy naczyń mózgowia i rdzenia:
-- `s-tetnice-mozgowia-drzewko` · zgodne · t. IV, s. 421–432, 444 · Kolejność odgałęzień i odejście tętnicy błędnika (najczęstsze) jak w tekście.
+- `s-tetnice-mozgowia-drzewko` · poprawione po zgłoszeniu z notatek · t. IV, s. 421–432, 444 · Tętnica błędnika ma dwa możliwe początki: od podstawnej albo od dolnej przedniej móżdżku (s. 425).
 - `s-galezie-srodkowe-i-korowe`, `s-unaczynienie-jader-i-torebki` · zgodne · t. IV, s. 427–436 · Zakresy: głowa jądra ogoniastego i odnoga przednia – przednia; jądro soczewkowate i większość torebki – środkowa; część odnogi tylnej i ogon – naczyniówkowa przednia.
 - `s-tetnice-rdzenia`, `s-tetnice-rdzenia-przekroj`, `s-zyly-rdzenia` · zgodne · t. IV, s. 414–420.
 - `s-zyly-glebokie` · zgodne · t. IV, s. 438–440 · Żyła podstawna uchodzi do żyły wielkiej tylko czasem.

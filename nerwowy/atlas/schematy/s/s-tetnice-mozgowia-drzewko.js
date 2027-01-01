@@ -1,4 +1,5 @@
 // Tętnice mózgowia: szyjna wewnętrzna i kręgowa z podstawną (t. IV, s. 421–432, 444; t. V, s. 478)
+// Tętnica błędnika stoi dwa razy, bo odchodzi od podstawnej albo od dolnej przedniej móżdżku (t. IV, s. 425).
 import { naczynia } from '../rdzen/klocki.js';
 
 export default naczynia({
@@ -17,7 +18,8 @@ export default naczynia({
       tetnica-rdzeniowa-przednia [1]
       tetnica-podstawna [pien]
         tetnica-dolna-przednia-mozdzku
-          tetnica-blednika [1]
+          tetnica-blednika > od dolnej przedniej móżdżku [1]
+        tetnica-blednika > albo wprost od podstawnej [1]
         galezie-do-mostu
         tetnica-gorna-mozdzku
         tetnica-tylna-mozgu

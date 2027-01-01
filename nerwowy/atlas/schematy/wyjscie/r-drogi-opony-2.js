@@ -160,7 +160,8 @@
       tetnica-rdzeniowa-przednia [1]
       tetnica-podstawna [pien]
         tetnica-dolna-przednia-mozdzku
-          tetnica-blednika [1]
+          tetnica-blednika > od dolnej przedniej móżdżku [1]
+        tetnica-blednika > albo wprost od podstawnej [1]
         galezie-do-mostu
         tetnica-gorna-mozdzku
         tetnica-tylna-mozgu
