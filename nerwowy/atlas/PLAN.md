@@ -660,3 +660,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Zatrzymany przegląd wagi: w kopii `waga/repo` (scratch) został lokalny, niewypchnięty commit `a90ec22` (mniej trójkątów bez zmiany obrazu) – do podjęcia przy wznowieniu.
 - Punkty: 7/7 (telefon 2; kościec 2; kość skroniowa–braki 2; kadry 1).
 - Kolejka: wygląd komór (czwarta, trzecia); wznowienie wagi; piąta wysyłka po poprawce telefonu; przegląd 5B; dwóch recenzentów kodu.
+
+### 01.01 02:59 – kościec w naturalnych barwach oddany; ruszył wygląd komór
+- Kościec: włączony jednym commitem `a9e7a5c` (cofnięcie: `natura.wlaczona: false` w `silnik/src/wyglad.js` i przebudowa). Kość słoniowa, chrząstki chłodniejsze, w nocy ciepłoszara; nerwy z ciemniejszym brzegiem; w kilku okolicach zdjęte kości, które zasłaniałyby nerwy (mostek i chrząstki w klatce, twarzoczaszka w szyi głębokiej, lewa kość miedniczna, tułów za ramieniem i ręką). Sylwetka ciała, mapy skóry i mięśnie wg nerwu bez zmian. Próby: 296 + 87 wyborów, 0 uwag; waga spadła (szyja głęboka 382 tys./77 → 316 tys./41).
+- Obejrzałem dwie trzecie arkusza `wizja/obwod-kosci-naturalne-przed-po.jpg` – przyjęte jako wyraźnie bardziej realne. Moje zastrzeżenia: w Tułowiu pełne żebra zasłaniają część nerwów międzyżebrowych; w Ręce za dnia złoty nerw na jasnej kości ma mniejszy kontrast niż na dawnym szkle. Decyzja o zostawieniu należy do zleceniodawcy – arkusz wysłany.
+- Uwaga do wysyłek: commity `5ff2e52` i `ac87e7f` miały Rękę bez kości dłoni – nie budować z nich (nikt nie budował).
+- Zostaje: warstwa „mięśnie” ponad budżet (cała postać 529 tys., tułów 531 tys., szyja głęboka 478 tys.) – do wznowionego przeglądu wagi; nazwy na żebrach na telefonie – do pomocnika od telefonu.
+- Nowy grafik (średni wysiłek, 2 pkt): wygląd komór – czwarta (grudka, kłaczek, splot naczyniówkowy, dno), trzecia (jama ze ścianami zamiast ciemnej bryły), boczne; do tego lista słabych miejsc w mózgowiu.
+- Punkty: 7/7 (telefon 2; kość skroniowa–braki 2; komory 2; kadry 1).
