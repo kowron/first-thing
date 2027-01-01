@@ -3,6 +3,7 @@ from _wspolne import *
 from nerwy import *
 import mozgowie as M
 import _miedzymozgowie as W
+from scipy.spatial import cKDTree
 B = wczytaj_bryly('miedzymozgowie', pelne=True)
 
 # ——— 1. kadr i tło ———
@@ -28,11 +29,25 @@ b('trójkąt uzdeczki', 'trojkat-uzdeczki', strona='L+P', zr='allen', barwa='#D8
 b(None, 'podwzgorze', bryla_='podwzgorze-gorna-czesc', czesc=True, barwa='#D6B9EF', **P); b('guz popielaty', 'guz-popielaty', czesc=True, barwa='#A58AD8', **P); b('lejek', 'lejek', barwa='#C99AD8', **P); b('ciała suteczkowate', 'ciala-suteczkowate', 'biala', 'L+P', **P); b('przysadka', 'przysadka', barwa='#C97F9A', **P)
 O.z_podstawy('podwzgórze', 'podwzgorze-gorna-czesc', 'guz-popielaty', 'lejek', 'ciala-suteczkowate', strona='S')
 b('blaszka krańcowa', 'blaszka-krancowa', 'wlokna'); b('korzeń boczny pasma wzrokowego', 'korzen-boczny', 'wlokna', 'L+P'); b('korzeń przyśrodkowy pasma wzrokowego', 'korzen-przysrodkowy', 'wlokna', 'L+P', barwa='#D9A86C')
-for nz, k in (('górna', 'gorna'), ('przyśrodkowa', 'przysrodkowa'), ('dolna', 'dolna'), ('boczna', 'boczna')): b(f'powierzchnia {nz} wzgórza', 'pow-'+k, strona='L+P', zr='allen', barwa=dict(gorna='#FFF6E8', przysrodkowa='#B99AD8', dolna='#7A60B8', boczna='#E8A0C0')[k])
+def powierzchnie(grub=2.4):
+    """cztery powierzchnie wzgórza jako łupiny o gładkim, zaokrąglonym brzegu: pole każdej strony jest wygładzone na siatce, zanim ją wytnie"""
+    import trimesh; m = trimesh.Trimesh(np.concatenate([B[k]['v'] for k in ('wzg-reszta', 'wzg-poduszka', 'wzg-guzek')]), np.concatenate([np.asarray(B[k]['t'], int)+o for k, o in zip(('wzg-reszta', 'wzg-poduszka', 'wzg-guzek'), np.cumsum([0, len(B['wzg-reszta']['v']), len(B['wzg-poduszka']['v'])]))]), process=False); m.merge_vertices(merge_norm=True, merge_tex=True, digits_vertex=2); m = m.subdivide(); v, t = np.asarray(m.vertices, float), np.asarray(m.faces); n = M.normalne(v, t)
+    w_ = np.bincount(t.ravel(), np.repeat(m.area_faces, 3), len(v)); dr_ = cKDTree(v)
+    def gl(f, s):
+        """średnia ważona odległością (mm): brzeg pola nie zależy od układu trójkątów"""
+        y = np.empty(f.shape)
+        for i, L in enumerate(dr_.query_ball_point(v, 2.6*s)): L = np.array(L); k = np.exp(-((v[L]-v[i])**2).sum(1)/(2*s*s))*w_[L]; y[i] = k@f[L]/k.sum()
+        return y
+    n_ = gl(n, 2.6); n_ /= np.linalg.norm(n_, axis=1)[:, None]; q = {'gorna': n_@[-.1, .1, 1.], 'przysrodkowa': n_@[-1.05, 0, -.1], 'dolna': n_@[-.1, -.1, -1.]-.05, 'boczna': n_@[1.05, 0, -.15]}; W_ = {}
+    for k in q:
+        x = W.przytnij(v, t, gl((q[k] > np.max([w for j, w in q.items() if j != k], 0)).astype(float), 3.2)-.5, n, .06); c = trimesh.Trimesh(x[0], x[1], process=False); cz = max(trimesh.graph.connected_components(c.face_adjacency, nodes=np.arange(len(c.faces))), key=len); u = np.unique(x[1][cz]); nr = np.zeros(len(x[0]), int); nr[u] = np.arange(len(u)); y = M.uprosc(x[0][u], nr[x[1][cz]], 2400, x[2][u]); W_[k] = W.lupina(*y[:3], grub)
+    return W_
+for k, q in powierzchnie().items(): B['pow-'+k] = dict(zip('vtn', q))
+for nz, k in (('górna', 'gorna'), ('przyśrodkowa', 'przysrodkowa'), ('dolna', 'dolna'), ('boczna', 'boczna')): b(f'powierzchnia {nz} wzgórza', 'pow-'+k, strona='L+P', zr='allen', barwa=dict(gorna='#F3E9DC', przysrodkowa='#C9A594', dolna='#8F7464', boczna='#DDBFA8')[k]); O.B[f'powierzchnia-{k}-wzgorza']['n'] = 'wzgórze'
 
 # ——— 3. linie i naczynia na brzegu bocznym wzgórza, koło tętnicze ———
 SK = W.linia('prążek krańcowy', lambda q: q[q[:, 2] > q[:, 2].max()-1.5].mean(0), z_od=4); gl = lambda P: gladz(krzywa(P, 1.), 3.)
-v, t, n = M.rury([(gl(SK+[-1.3, 0, .3]), [.25, .42, .5, .5, .3])], boki=8); O.bryla('żyła wzgórzowo-prążkowiowa', v, t, n=n, mat='zyla', strona='L+P')
+v, t, n = M.rury([(gl(SK+[-1.3, 0, .3]), [.25, .42, .5, .5, .3])], boki=8); O.bryla('żyła wzgórzowo-prążkowiowa', v, t, n=n, mat='tkanka', strona='L+P'); O.B['zyla-wzgorzowo-prazkowiowa'].update(n='#7D88A0', barwa='#7D88A0')
 b('taśma naczyniówkowa', 'tasma-naczyniowkowa', 'wlokna', 'L+P', barwa='#D9A86C'); druga('blaszka przytwierdzona', 'blaszka-przytwierdzona-z-zewnatrz', 'blaszka-przytwierdzona', mat='wlokna')
 def naczyn(id, a=0., b_=1., cz=0): P_, r = os_naczynia(id, cz); u = np.linspace(0, 1, len(P_)); k = (u >= a) & (u <= b_); return P_[k], np.asarray(r)[k]
 L = [naczyn('t-laczaca-tylna'), naczyn('t-przednia-mozgu', 0, .14), naczyn('t-laczaca-przednia', 0, .55), naczyn('t-tylna-mozgu', 0, .22), naczyn('t-szyjna-wewnetrzna', .93, 1.)]; v, t, n = M.rury(L, boki=8); O.bryla('koło tętnicze mózgu', v, t, n=n, mat='naczynie', strona='L+P', czesc=True)
@@ -47,10 +62,11 @@ O.karta('zrost międzywzgórzowy', uwaga='bywa różnej wielkości i postaci, a 
 
 # ——— 5. widoki ———
 O.dodaj_widok('s-miedzymozgowie-od-dolu', 'od dołu', az=21, el=-42, cel=(0.6, -82.7, 1531.2), szer=115.2, wys=84.4, niski=dict(cel=(0.4, -82.0, 1530.4), szer=179.9, wys=78.0), rozplyw=1, tel=dict(cel=(1, -92, 1538), szer=56, wys=84), pion=dict(cel=(0, -97, 1538), szer=80, wys=80), gleb=False, rozsun=1, tlo={'kora': .07, 'mozdzek': 'brak', 'prazek-krancowy': 'brak'})
-O.widok.update(rozsun={'przysadka': (0, 6, -12), 'powierzchnia-gorna-wzgorza': (0, 0, 11), 'powierzchnia-przysrodkowa-wzgorza': (-12, 0, 0), 'powierzchnia-dolna-wzgorza': (0, 0, -11), 'powierzchnia-boczna-wzgorza': (13, 0, 0)}, rozsunNazwy=['na miejscu', 'odsunięte'], rozsunStart=0)
+O.widok.update(rozsun={'przysadka': (0, 6, -12), 'powierzchnia-gorna-wzgorza': (0, 0, 9), 'powierzchnia-przysrodkowa-wzgorza': (-11, 0, 0), 'powierzchnia-dolna-wzgorza': (0, 0, -8), 'powierzchnia-boczna-wzgorza': (11, 0, 0)}, rozsunNazwy=['na miejscu', 'odsunięte'], rozsunStart=0)
 O.dodaj_widok('s-miedzymozgowie-od-gory', 'od góry', az=172, el=56, cel=(-3.5, -79.9, 1556.3), szer=132.8, wys=97.3, niski=dict(cel=(-3.4, -78.8, 1555.5), szer=207.4, wys=89.9), rozplyw=1, tel=dict(cel=(0, -80, 1553), szer=62, wys=92), gleb=False, tlo={'kora': .05, 'mozdzek': 'pelny', '*-jadra-ogoniastego': 'pelny'},
               podpisy=['wzgórze', 'komora trzecia', 'guzek przedni wzgórza', 'poduszka wzgórza', 'prążek rdzenny wzgórza', 'prążek krańcowy', 'szyszynka', 'jądro ogoniaste', 'trójkąt uzdeczki', 'blaszka przytwierdzona', 'zrost międzywzgórzowy', 'spoidło uzdeczek', 'spoidło tylne', 'żyła wzgórzowo-prążkowiowa', 'taśma naczyniówkowa', 'taśma wzgórza', 'wzgórki górne', 'wzgórki dolne', 'głowa jądra ogoniastego', 'trzon jądra ogoniastego', 'ogon jądra ogoniastego'])          # części jądra ogoniastego na końcu listy: bez nich atlas nie pokazałby całości
-O.dodaj_widok('s-wzgorze-powierzchnie', 'powierzchnie wzgórza', az=214, el=20, cel=(12, -80, 1555), szer=92, wys=54, tel=dict(cel=(11, -80, 1553), szer=66, wys=92), prawa='brak', gleb=False, rozsun=1,
+O.dodaj_widok('s-wzgorze-powierzchnie', 'powierzchnie wzgórza', az=214, el=20, cel=(12, -80, 1555), szer=92, wys=54, tel=dict(cel=(11, -80, 1553), szer=66, wys=92), prawa='brak', gleb=False, rozsun=.6,
               tlo={'*': 'brak', 'kora': .05, 'mozdzek': 'brak', 'pien': 'brak', 'komory': 'brak', **{k: v for k, v in WZG.items() if v == 'pelny' and 'blaszka' not in k}, 'guzek-przedni-wzgorza': 'pelny', 'powierzchnia-*': 'pelny', 'cialo-kolankowate-*': 'pelny'})
-for w_ in (O.widok['tlo'], *(q['tlo'] for q in O.widok['widoki'] if q.get('tlo'))): w_.update({'nerw-wzrokowy': 'brak', 'nerw-okoruchowy': 'brak', 'korzenie-nerwu-iii': 'pelny'})                       # nerwy tak jak w Podstawie mózgu: kremowe pnie przy mózgowiu, bez kolorowych rurek
+for w_ in (O.widok['tlo'], *(q['tlo'] for q in O.widok['widoki'] if q.get('tlo'))): w_.update({'nerw-wzrokowy': 'brak', 'nerw-okoruchowy': 'brak', 'korzenie-nerwu-iii': 'pelny'})
+next(q for q in O.widok['widoki'] if q['id'] == 's-wzgorze-powierzchnie')['tlo']['korzenie-nerwu-iii'] = 'brak'
 if __name__ == '__main__': O.zapisz()
