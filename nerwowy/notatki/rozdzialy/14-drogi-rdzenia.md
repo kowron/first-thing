@@ -7,6 +7,16 @@ Zasada jest prosta. Korzeniami brzusznymi wychodzą z rdzenia do narządów wyko
 
 ~ Nie wszyscy uważają tę zasadę za bezwyjątkową: korzenie grzbietowe mogą zawierać trochę włókien odśrodkowych, a brzuszne niewielką liczbę dośrodkowych. Korzenie grzbietowe są zwykle grubsze, bo mają więcej włókien. Po obu stronach wchodzi nimi razem około 2 milionów włókien, a brzusznymi wychodzi prawdopodobnie nie więcej niż 600 tysięcy. Najwięcej jest ich w korzeniach obu zgrubień, mniej w korzeniach części piersiowej.
 
+@male
+**Grubość włókien.** W korzeniach grzbietowych przeważają na ogół włókna cieńsze, w brzusznych grubsze. Im włókno grubsze, tym szybciej przewodzi impulsy. Według tego dzieli się włókna na trzy grupy:
+
+- **grupa A** – włókna α, β, γ i δ; najgrubsze są α, najcieńsze δ;
+- **grupa B** – włókna [przedzwojowe](12-rdzen#przedzwojowy) układu autonomicznego;
+- **grupa C** – włókna bez osłonki mielinowej, które przewodzą najwolniej: najcieńsze czuciowe i zazwojowe układu autonomicznego.
+
+Co do podziału włókien według grubości są pewne rozbieżności.
+@/male
+
 ### Korzenie brzuszne (s. 83–86) {#korzenie-brzuszne}
 W korzeniach brzusznych biegną włókna dwojakiego rodzaju. Jedne są **ruchowe** i unerwiają mięśnie poprzecznie prążkowane. Drugie, **współczulne i przywspółczulne**, należą do układu autonomicznego.
 
