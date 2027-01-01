@@ -13,7 +13,7 @@ Najwłaściwiej dzieli się mózgowie według pęcherzyków zarodkowych, z któr
 @pojecie szczelina podłużna mózgu | szczeliny podłużnej mózgu, szczeliną podłużną mózgu, szczelinie podłużnej mózgu
 Pierwszą częścią są **półkule mózgu** (*hemispheria cerebri*). U człowieka są rozwinięte najsilniej: zajmują większą część jamy czaszki i przykrywają od góry wszystkie inne części mózgowia. Prawą półkulę oddziela od lewej **szczelina podłużna mózgu** (*fissura longitudinalis cerebri*). W jej głębi leży [ciało modzelowate](#posrodkowy) (*corpus callosum*), zbudowane z włókien nerwowych, które łączą obie półkule.
 
-Drugą częścią jest **móżdżek** (*cerebellum*), który leży w tylnym dole czaszki. Jego górną powierzchnię oddziela od półkul mózgu **szczelina poprzeczna** (*fissura transversa cerebri*) – wąska, ale głęboka.
+Drugą częścią jest **móżdżek** (*cerebellum*), położony w tylnym dole czaszki. Od góry oddziela go od półkul mózgu **szczelina poprzeczna** (*fissura transversa cerebri*) – wąska, ale głęboka.
 
 Trzecia część to **pień mózgu** (*truncus cerebri*). Spoczywa na podstawie czaszki, do przodu od móżdżku. Składa się z tworów, które pochodzą z różnych pęcherzyków zarodkowych.
 
@@ -41,23 +41,23 @@ Powierzchnia podstawna, czyli brzuszna, kształtem odpowiada wewnętrznej powier
 ### Część tylna (s. 123, 126) {#podstawa-tylna}
 W części tylnej leży **rdzeń przedłużony** (*medulla oblongata*). Jest dalszym ciągiem rdzenia kręgowego i ku górze rozszerza się stożkowato. Na jego powierzchni widać dwie parzyste wyniosłości: przyśrodkowa to **piramida** (*pyramis*), boczna to **oliwka** (*oliva*).
 
-Powyżej rdzenia przedłużonego znajduje się **most** (*pons*) – szerokie poprzeczne uwypuklenie. Jest wyraźnie odgraniczony od dołu i od góry. Z boku takiej granicy nie ma, bo most zwęża się i po każdej stronie przechodzi w **konar środkowy móżdżku** (*pedunculus cerebellaris medius*). W płaszczyźnie pośrodkowej na powierzchni mostu biegnie płytka **bruzda podstawna** (*sulcus basilaris*). Po bokach ograniczają ją podłużne **wyniosłości piramidowe** (*eminentiae pyramidales*).
+Powyżej rdzenia przedłużonego znajduje się **most** (*pons*) – szerokie poprzeczne uwypuklenie. Jest wyraźnie odgraniczony od dołu i od góry. Z boku takiej granicy nie ma, bo most zwęża się i po każdej stronie przechodzi w **konar środkowy móżdżku** (*pedunculus cerebellaris medius*). Pośrodku powierzchni mostu biegnie płytka **bruzda podstawna** (*sulcus basilaris*). Po bokach ograniczają ją podłużne **wyniosłości piramidowe** (*eminentiae pyramidales*).
 
-Z boku i ku tyłowi od rdzenia przedłużonego i mostu leży **móżdżek** (*cerebellum*). Ma część środkową – **robak** (*vermis cerebelli*) – i dwie znacznie większe, symetryczne **półkule** (*hemispheria cerebelli*). Od przodu widać tylko półkule, ponieważ robak zasłaniają rdzeń przedłużony i most. Po powierzchni móżdżku biegnie wiele mniej więcej równoległych **szczelin** (*fissurae cerebelli*), a między nimi leżą dość wąskie **zakręty móżdżku** (*folia cerebelli*).
+Za rdzeniem przedłużonym i mostem, a zarazem z boku od nich, leży **móżdżek** (*cerebellum*). Ma część środkową – **robak** (*vermis cerebelli*) – i dwie znacznie większe, symetryczne **półkule** (*hemispheria cerebelli*). Od przodu widać tylko półkule, ponieważ robak zasłaniają rdzeń przedłużony i most. Po powierzchni móżdżku biegnie wiele mniej więcej równoległych **szczelin** (*fissurae cerebelli*), a między nimi leżą dość wąskie **zakręty móżdżku** (*folia cerebelli*).
 
 ### Część środkowa (s. 126) {#podstawa-srodkowa}
-W części środkowej, tuż nad górną krawędzią mostu, uwypuklają się **odnogi mózgu** (*crura cerebri*). Są one podstawą **konarów mózgu** (*pedunculi cerebri*). Między konarami leży **dół międzykonarowy** (*fossa interpeduncularis*). Wyściela go blaszka z licznymi otworkami, przez które przechodzą naczynia krwionośne – **istota dziurkowana tylna** (*substantia perforata posterior*). Od przodu dół ograniczają parzyste **ciała suteczkowate** (*corpora mamillaria*).
+W części środkowej zaraz powyżej mostu wystają dwie wypukłości – **odnogi mózgu** (*crura cerebri*). Są one podstawą **konarów mózgu** (*pedunculi cerebri*). Między konarami leży **dół międzykonarowy** (*fossa interpeduncularis*). Wyściela go blaszka z licznymi otworkami, przez które przechodzą naczynia krwionośne – **istota dziurkowana tylna** (*substantia perforata posterior*). Od przodu dół ograniczają parzyste **ciała suteczkowate** (*corpora mamillaria*).
 
-Przed dołem międzykonarowym widać **guz popielaty** (*tuber cinereum*), od którego odchodzi wąski **lejek** (*infundibulum*). Na dolnym końcu lejka umocowana jest **przysadka** (*hypophysis*), gruczoł wewnątrzwydzielniczy, który spoczywa w siodle tureckim.
+Przed dołem międzykonarowym widać **guz popielaty** (*tuber cinereum*). Odchodzi od niego wąski **lejek** (*infundibulum*), a na dolnym końcu lejka umocowana jest **przysadka** (*hypophysis*), gruczoł wewnątrzwydzielniczy, który spoczywa w siodle tureckim.
 
-Przed guzem popielatym znajduje się blaszka istoty białej – **skrzyżowanie wzrokowe** (*chiasma opticum*). Z jego bocznych części wychodzą ku przodowi **nerwy wzrokowe** (*nervi optici*), a ku tyłowi **pasma wzrokowe** (*tractus optici*). Pasma otaczają z boku guz popielaty i odnogi mózgu.
+Przed guzem popielatym znajduje się blaszka istoty białej – **skrzyżowanie wzrokowe** (*chiasma opticum*). Po bokach odchodzą od niego do przodu **nerwy wzrokowe** (*nervi optici*), a do tyłu **pasma wzrokowe** (*tractus optici*). Pasma okrążają od strony bocznej guz popielaty i odnogi mózgu.
 
-Ciała suteczkowate, guz popielaty z lejkiem i skrzyżowanie wzrokowe są częściami **podwzgórza** (*hypothalamus*).
+Do **podwzgórza** (*hypothalamus*) należą z tych tworów ciała suteczkowate, guz popielaty z lejkiem i skrzyżowanie wzrokowe.
 
 W środkowym dole czaszki, bardziej z boku niż wszystkie te twory, leży jeszcze parzysty **płat skroniowy** (*lobus temporalis*) półkuli mózgu.
 
 ### Część przednia (s. 126) {#podstawa-przednia}
-W części przedniej widać prawy i lewy **płat czołowy** (*lobi frontales*), przedzielone **szczeliną podłużną mózgu** (*fissura longitudinalis cerebri*). Z boku od szczeliny po obu stronach leży **pasmo węchowe** (*tractus olfactorius*). Ku przodowi rozszerza się ono w **opuszkę węchową** (*bulbus olfactorius*), a ku tyłowi przechodzi w **trójkąt węchowy** (*trigonum olfactorium*). Bezpośrednio za trójkątem znajduje się pole z licznymi otworkami – **istota dziurkowana przednia** (*substantia perforata anterior*).
+W części przedniej widać prawy i lewy **płat czołowy** (*lobi frontales*), a między nimi **szczelinę podłużną mózgu** (*fissura longitudinalis cerebri*). Po obu jej stronach leży **pasmo węchowe** (*tractus olfactorius*). Jego przednie rozszerzenie to **opuszka węchowa** (*bulbus olfactorius*), a tylne przedłużenie – **trójkąt węchowy** (*trigonum olfactorium*). Tuż za trójkątem leży pole, w którym jest wiele otworków – **istota dziurkowana przednia** (*substantia perforata anterior*).
 
 Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opisuje [powierzchnia dolna półkuli](28-polkule#dolna).
 
@@ -100,27 +100,27 @@ Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opi
 @baza 08-61
 Nerwów czaszkowych jest 12 par. Miejsca wyjścia większości z nich widać na powierzchni podstawnej mózgowia. Jedynym wyjątkiem jest nerw bloczkowy, który zaczyna się po stronie tylnej, czyli grzbietowej.
 
-**I. Nerwy węchowe** (*nn. olfactorii*) wchodzą do opuszki węchowej jako liczne cienkie nici. Razem z nimi biegnie do jamy czaszki **nerw krańcowy** (*n. terminalis*). Nie łączy się on jednak z opuszką, tylko podąża dalej ku tyłowi i wnika do mózgowia przyśrodkowo od trójkąta węchowego.
+**I. Nerwy węchowe** (*nn. olfactorii*) są wieloma cienkimi nićmi, które wchodzą do opuszki węchowej. Razem z nimi biegnie do jamy czaszki **nerw krańcowy** (*n. terminalis*). Nie łączy się on jednak z opuszką, tylko podąża dalej ku tyłowi i wnika do mózgowia przyśrodkowo od trójkąta węchowego.
 
-**II. Nerw wzrokowy** (*n. opticus*) właściwie nie jest nerwem obwodowym. To wypustka mózgowia, należąca do ośrodkowego układu nerwowego. Jego koniec mózgowy leży w skrzyżowaniu wzrokowym; ku tyłowi od niego włókna nerwu przechodzą w oba pasma wzrokowe.
+**II. Nerw wzrokowy** (*n. opticus*) właściwie nie jest nerwem obwodowym. To wypustka mózgowia, należąca do ośrodkowego układu nerwowego. Jego koniec mózgowy leży w skrzyżowaniu wzrokowym; za nim włókna nerwu biegną dalej w obu pasmach wzrokowych.
 
 **III. Nerw okoruchowy** (*n. oculomotorius*) wychodzi w dole międzykonarowym, w rowku, który ogranicza odnogę mózgu od strony przyśrodkowej.
 
-**IV. Nerw bloczkowy** (*n. trochlearis*) jako jedyny nerw czaszkowy wychodzi po stronie grzbietowej, poniżej dolnych wzgórków blaszki pokrywy. ~~(Blaszka pokrywy ze wzgórkami to ta część śródmózgowia, która leży najbardziej z tyłu.)~~ Potem zawija się dookoła konarów mózgu i w ten sposób dostaje się na powierzchnię podstawną.
+**IV. Nerw bloczkowy** (*n. trochlearis*) jest jedynym nerwem czaszkowym, który wychodzi po stronie grzbietowej. Pojawia się poniżej dolnych wzgórków blaszki pokrywy. ~~(Blaszka pokrywy ze wzgórkami to ta część śródmózgowia, która leży najbardziej z tyłu.)~~ Potem zawija się dookoła konarów mózgu i w ten sposób dostaje się na powierzchnię podstawną.
 
-**V. Nerw trójdzielny** (*n. trigeminus*) łączy się z mózgowiem na granicy mostu i konaru środkowego móżdżku. Widać tu dwie jego części. **Korzeń czuciowy** (*radix sensoria*), czyli część większa (*portio major*), wchodzi niżej i bardziej z boku. **Korzeń ruchowy** (*radix motoria*), czyli część mniejsza (*portio minor*), leży wyżej i bardziej przyśrodkowo.
+**V. Nerw trójdzielny** (*n. trigeminus*) wychodzi tam, gdzie most graniczy z konarem środkowym móżdżku. Widać tu dwie jego części. **Korzeń czuciowy** (*radix sensoria*), czyli część większa (*portio major*), wchodzi niżej i bardziej z boku. **Korzeń ruchowy** (*radix motoria*), czyli część mniejsza (*portio minor*), leży wyżej i bardziej przyśrodkowo.
 
 **VI. Nerw odwodzący** (*n. abducens*) wychodzi nad piramidą, na granicy mostu i rdzenia przedłużonego.
 
-**VII. Nerw twarzowy** (*n. facialis*) ukazuje się na pograniczu mostu, rdzenia przedłużonego i konaru środkowego móżdżku.
+**VII. Nerw twarzowy** (*n. facialis*) wychodzi tam, gdzie spotykają się most, rdzeń przedłużony i konar środkowy móżdżku.
 
 **VIII. Nerw przedsionkowo-ślimakowy** (*n. vestibulocochlearis*), inaczej statyczno-słuchowy (*n. statoacusticus*), leży nieco z boku od nerwu twarzowego, między konarem środkowym a dolnym móżdżku. Między nerwem twarzowym a przedsionkowo-ślimakowym widać cienki **nerw pośredni** (*n. intermedius*), nazwany tak od swojego położenia. W dalszym przebiegu łączy się on z nerwem twarzowym.
 
-**IX. Nerw językowo-gardłowy** (*n. glossopharyngeus*), **X. nerw błędny** (*n. vagus*) i **korzenie czaszkowe nerwu dodatkowego – XI** (*radices craniales n. accessorii*) wychodzą jednym szeregiem z rdzenia przedłużonego. Leżą bocznie od oliwki, w **bruździe bocznej tylnej** (*sulcus lateralis posterior*).
+**IX. Nerw językowo-gardłowy** (*n. glossopharyngeus*), **X. nerw błędny** (*n. vagus*) i **korzenie czaszkowe nerwu dodatkowego – XI** (*radices craniales n. accessorii*) tworzą jeden szereg na rdzeniu przedłużonym. Wychodzą bocznie od oliwki, w **bruździe bocznej tylnej** (*sulcus lateralis posterior*).
 
 Nerw dodatkowy tworzą nie tylko korzenie czaszkowe, ale także **korzenie rdzeniowe** (*radices spinales n. accessorii*), które zaczynają się w części szyjnej rdzenia kręgowego. Jedne i drugie biegną krótko razem, potem się rozdzielają. Włókna korzeni czaszkowych tworzą **gałąź wewnętrzną** i wchodzą w skład nerwu błędnego. Włókna korzeni rdzeniowych biegną samodzielnie jako **gałąź zewnętrzna**.
 
-**XII. Nerw podjęzykowy** (*n. hypoglossus*) wychodzi z rdzenia przedłużonego w bruździe bocznej przedniej, która biegnie między piramidą a oliwką. Jego nici korzeniowe skupiają się zwykle w dwie, rzadziej w trzy lub cztery wiązki. Dalej łączą się one we wspólny pień.
+**XII. Nerw podjęzykowy** (*n. hypoglossus*) też wychodzi z rdzenia przedłużonego, ale między piramidą a oliwką, w bruździe bocznej przedniej. Jego nici korzeniowe skupiają się zwykle w dwie, rzadziej w trzy lub cztery wiązki. Dalej łączą się one we wspólny pień.
 
 @tabela Gdzie nerwy czaszkowe łączą się z mózgowiem
 | Nerw | Miejsce na mózgowiu |
@@ -149,13 +149,13 @@ Nerw dodatkowy tworzą nie tylko korzenie czaszkowe, ale także **korzenie rdzen
 Przekrój pośrodkowy najlepiej pokazuje, jak części mózgowia leżą względem siebie i jak układają się jego komory, czyli jamy wypełnione płynem. Opis zaczyna się najniżej, od rdzenia przedłużonego, i idzie ku górze, a potem ku przodowi.
 
 ### Pień mózgu, móżdżek i komora czwarta (s. 127–128) {#pos-tylna}
-Najniżej leży rdzeń przedłużony, który ku górze przechodzi w most. W moście odróżnia się **część brzuszną** (*pars ventralis pontis*), wypuklającą się ku przodowi, i **część grzbietową** (*pars dorsalis pontis*), zwróconą do dna komory czwartej.
+Najniżej leży rdzeń przedłużony, który ku górze przechodzi w most. W moście odróżnia się **część brzuszną** (*pars ventralis pontis*), która wypukla się do przodu, i **część grzbietową** (*pars dorsalis pontis*), która zwraca się do dna komory czwartej.
 
-Ku tyłowi od rdzenia przedłużonego i mostu znajduje się móżdżek. Przecięta jest jego nieparzysta część, czyli **robak**. Ma na tym przekroju bardzo charakterystyczny wygląd: przypomina rozgałęzione drzewo. Liczne szczeliny wcinają się w głąb i oddzielają od siebie zakręty. Z wierzchu pokrywa je istota szara, czyli **kora móżdżku** (*cortex cerebelli*). W ich wnętrzu są **blaszki białe** (*laminae albae*).
+Za nimi leży móżdżek. Przecięta jest jego nieparzysta część, czyli **robak**. Ma na tym przekroju bardzo charakterystyczny wygląd: przypomina rozgałęzione drzewo. Liczne szczeliny wcinają się w głąb i oddzielają od siebie zakręty. Z wierzchu pokrywa je istota szara, czyli **kora móżdżku** (*cortex cerebelli*). W ich wnętrzu są **blaszki białe** (*laminae albae*).
 
-Między mostem i rdzeniem przedłużonym a móżdżkiem leży **komora czwarta** (*ventriculus quartus*). Jej strop wcina się ku tyłowi, w stronę móżdżku, i tworzy tak zwany **wierzch** (*fastigium*). Powyżej wierzchu leży cienka, nieparzysta blaszka – **zasłona rdzeniowa górna** (*velum medullare superius*). Poniżej znajdują się parzysta **zasłona rdzeniowa dolna** (*velum medullare inferius*) i [splot naczyniówkowy](#plyn-komory) komory czwartej (*plexus choroideus ventriculi quarti*).
+Przestrzeń, która dzieli móżdżek od mostu i rdzenia przedłużonego, to **komora czwarta** (*ventriculus quartus*). Jej strop wcina się ku tyłowi, w stronę móżdżku, i tworzy tak zwany **wierzch** (*fastigium*). Nad wierzchem jest jedna cienka blaszka – **zasłona rdzeniowa górna** (*velum medullare superius*). Pod nim leżą zasłona parzysta, czyli **zasłona rdzeniowa dolna** (*velum medullare inferius*), i [splot naczyniówkowy](#plyn-komory) komory czwartej (*plexus choroideus ventriculi quarti*).
 
-W przedłużeniu komory czwartej ku górze biegnie wąski **wodociąg mózgu** (*aqueductus cerebri*). Do przodu od niego leżą konary mózgu, a ku tyłowi **blaszka pokrywy** (*lamina tecti*). Składa się ona z parzystych **wzgórków górnych** (*colliculi superiores*) i **dolnych** (*colliculi inferiores*).
+Ku górze komorę czwartą przedłuża wąski **wodociąg mózgu** (*aqueductus cerebri*). Do przodu od niego leżą konary mózgu, a ku tyłowi **blaszka pokrywy** (*lamina tecti*). Składa się ona z parzystych **wzgórków górnych** (*colliculi superiores*) i **dolnych** (*colliculi inferiores*).
 
 ### Komora trzecia i to, co nad nią (s. 128–130) {#pos-trzecia}
 Ku przodowi wodociąg mózgu przechodzi w **komorę trzecią** (*ventriculus tertius*). W jej ścianie dolnej leżą części podwzgórza opisane już na [powierzchni podstawnej](#podstawa-srodkowa): ciała suteczkowate, guz popielaty z lejkiem i skrzyżowanie wzrokowe.
@@ -166,12 +166,12 @@ W ścianie tylnej widać **spoidło tylne** (*commissura posterior*) i **spoidł
 
 @pojecie ciało modzelowate | ciała modzelowatego, ciału modzelowatemu, ciałem modzelowatym
 @pojecie sklepienie | sklepienia, sklepieniem, sklepieniu
-Bezpośrednio nad komorą trzecią leży jej [tkanka naczyniówkowa](26-miedzymozgowie#komora3) (*tela choroidea ventriculi tertii*). Nad nią przebiega łukowato **sklepienie** (*fornix*), a wyżej leży **ciało modzelowate** (*corpus callosum*). Z przodu, między wklęsłym brzegiem sklepienia a wzgórzem, znajduje się **otwór międzykomorowy** (*foramen interventriculare*). Po każdej stronie łączy on komorę trzecią z **komorą boczną** (*ventriculus lateralis*).
+Na komorze trzeciej spoczywa z góry jej [tkanka naczyniówkowa](26-miedzymozgowie#komora3) (*tela choroidea ventriculi tertii*). Nad nią przebiega łukowato **sklepienie** (*fornix*), a wyżej leży **ciało modzelowate** (*corpus callosum*). Wklęsły brzeg sklepienia i wzgórze ograniczają z przodu **otwór międzykomorowy** (*foramen interventriculare*). Po każdej stronie łączy on komorę trzecią z **komorą boczną** (*ventriculus lateralis*).
 
 Ciało modzelowate tworzą włókna spoidłowe, które łączą ze sobą półkule mózgu. Z przodu leży silnie wygięte **kolano** (*genu*). Ku tyłowi kolano przechodzi w **pień** (*truncus*), a ten kończy się zgrubiałym **płatem** (*splenium*). Ku dołowi kolano zwęża się w **dziób** (*rostrum*), zagięty w stronę tylną. ~~(Dokładny opis: [spoidła półkul](34-jadra-istota-biala#spoidla).)~~
 
 @pojecie przegroda przezroczysta | przegrody przezroczystej, przegrodę przezroczystą, przegrodą przezroczystą
-Między ciałem modzelowatym a sklepieniem rozpięta jest z przodu cienka **przegroda przezroczysta** (*septum pellucidum*). Składa się z dwóch **blaszek** (*laminae septi pellucidi*), przeważnie zrośniętych ze sobą.
+Przednią część przestrzeni między ciałem modzelowatym a sklepieniem zamyka cienka **przegroda przezroczysta** (*septum pellucidum*). Składa się z dwóch **blaszek** (*laminae septi pellucidi*), przeważnie zrośniętych ze sobą.
 
 @tabela Co widać na przekroju pośrodkowym, od dołu ku górze i do przodu
 | Twór | Nazwa łacińska |
@@ -219,7 +219,7 @@ Zakręty między nimi opisuje [powierzchnia przyśrodkowa półkuli](28-polkule#
 @baza 08-9
 U płodu wewnątrz pęcherzyków mózgowych leżą obszerne przestrzenie – przedłużenie kanału środkowego. Później przekształcają się one w **układ komór**, połączonych węższymi odcinkami.
 
-Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczne** (*ventriculi laterales*) powstają w półkulach mózgu, które należą do kresomózgowia. **Komora trzecia** (*ventriculus tertius*) rozwija się w nieparzystej części kresomózgowia i w międzymózgowiu. **Komora czwarta** (*ventriculus quartus*) powstaje w obrębie tyłomózgowia wtórnego i rdzeniomózgowia. Wewnątrz śródmózgowia leży wąski **wodociąg mózgu** (*aqueductus cerebri*), który łączy komorę trzecią z czwartą.
+Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczne** (*ventriculi laterales*) powstają w półkulach mózgu, które należą do kresomózgowia. **Komora trzecia** (*ventriculus tertius*) powstaje w międzymózgowiu i w nieparzystej części kresomózgowia. **Komora czwarta** (*ventriculus quartus*) powstaje w obrębie tyłomózgowia wtórnego i rdzeniomózgowia. Wewnątrz śródmózgowia leży wąski **wodociąg mózgu** (*aqueductus cerebri*), który łączy komorę trzecią z czwartą.
 
 @rycina komory-uklad | Cztery komory mózgowia (*ventriculi laterales, tertius, quartus*) i wodociąg mózgu, z boku; suwak usuwa mózgowie.
   rodzaj: plansza
@@ -233,11 +233,11 @@ Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczn
 Ściany każdej komory opisano tam, gdzie mowa o niej samej: [komora boczna](30-komora-boczna#komora), [komora trzecia](26-miedzymozgowie#komora3), [wodociąg mózgu](24-srodmozgowie#przekroj), [komora czwarta](22-mozdzek#komora4).
 
 ### Części komór (s. 130–132) {#czesci-komor}
-**Komory boczne**, prawa i lewa, mają kształt nieregularnej szczeliny. Składają się z **części środkowej** (*pars centralis*) i trzech rogów. **Róg przedni** (*cornu anterius*) leży w płacie czołowym, **róg tylny** (*cornu posterius*) w potylicznym, a **róg dolny** (*cornu inferius*) w skroniowym.
+**Komory boczne**, prawa i lewa, wyglądają jak nieregularna szczelina. Składają się z **części środkowej** (*pars centralis*) i trzech rogów. **Róg przedni** (*cornu anterius*) leży w płacie czołowym, **róg tylny** (*cornu posterius*) w potylicznym, a **róg dolny** (*cornu inferius*) w skroniowym.
 
 **Komora trzecia** jest wąską przestrzenią ustawioną w płaszczyźnie pośrodkowej mózgowia. Ma liczne zachyłki. W ścianie dolnej leżą **zachyłek wzrokowy** (*recessus opticus*) i **zachyłek lejka** (*recessus infundibuli*), a w ścianie tylnej **zachyłek szyszynkowy** (*recessus pinealis*) i **nadszyszynkowy** (*recessus suprapinealis*). Na granicy ściany przedniej i górnej znajduje się jeszcze mały **zachyłek trójkątny** (*recessus triangularis*). Z komorami bocznymi łączy komorę trzecią parzysty **otwór międzykomorowy** (*foramen interventriculare*), a z czwartą – wodociąg mózgu.
 
-**Komora czwarta** ma kształt piramidy. Jej podstawa zwraca się ku przodowi, a szczyt, czyli **wierzch** (*fastigium*), ku tyłowi. Ze środkowej części komory uwypuklają się w bok i nieco ku przodowi długie, wąskie **zachyłki boczne** (*recessus laterales ventriculi quarti*). Ku dołowi komora czwarta przechodzi w **kanał środkowy** (*canalis centralis*), którego światło jest częściowo zarośnięte.
+**Komora czwarta** ma kształt piramidy. Jej podstawa zwraca się ku przodowi, a szczyt, czyli **wierzch** (*fastigium*), ku tyłowi. W części środkowej komora wysyła na boki i trochę do przodu dwa **zachyłki boczne** (*recessus laterales ventriculi quarti*), długie i wąskie. U dołu przedłuża ją **kanał środkowy** (*canalis centralis*) o częściowo zarośniętym świetle.
 
 @tabela Komory mózgowia: części i połączenia
 | Komora | W której części mózgowia | Części i zachyłki | Z czym się łączy |
@@ -249,5 +249,5 @@ Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczn
 @pojecie splot naczyniówkowy | splotu naczyniówkowego, sploty naczyniówkowe, splotów naczyniówkowych, splotami naczyniówkowymi, splotem naczyniówkowym
 Za życia komory wypełnia **płyn mózgowo-rdzeniowy** (*liquor cerebrospinalis*). Powstaje we wszystkich częściach układu komorowego, ale głównie w **splotach naczyniówkowych** (*plexus choroidei*). Są to kosmkowate, bogato unaczynione twory, które wpuklają się do komór.
 
-Płyn przesuwa się przez układ komorowy. Z komór bocznych przepływa do komory trzeciej, a stąd przez wodociąg mózgu do komory czwartej. Dalej wydostaje się na zewnątrz, do **jamy podpajęczynówkowej** (*cavum subarachnoideale*), która leży między oponą miękką a pajęczą. Droga prowadzi przez otwory w stropie komory czwartej: parzysty **otwór boczny** (*apertura lateralis ventriculi quarti*) i nieparzysty **otwór pośrodkowy** (*apertura mediana ventriculi quarti*).
+Płyn przesuwa się przez układ komorowy. Z komór bocznych przepływa do trzeciej, a z niej wodociągiem mózgu do czwartej. Dalej wydostaje się na zewnątrz, do **jamy podpajęczynówkowej** (*cavum subarachnoideale*), która leży między oponą miękką a pajęczą. Przechodzi przez otwory, które komora czwarta ma w stropie: parzysty **otwór boczny** (*apertura lateralis ventriculi quarti*) oraz jeden **otwór pośrodkowy** (*apertura mediana ventriculi quarti*).
 

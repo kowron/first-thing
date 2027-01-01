@@ -10,14 +10,12 @@
 ### Kształt, powierzchnie i brzegi (s. 195–196) {#powierzchnie-mozdzku}
 Móżdżek przypomina kształtem elipsoidę spłaszczoną od góry ku dołowi. Jej dłuższa oś biegnie poprzecznie. Odróżnia się w nim powierzchnię górną i dolną.
 
-- **Powierzchnia górna** (*facies superior*) jest najwyższa w płaszczyźnie pośrodkowej, a ku bokom równomiernie się obniża.
-- **Powierzchnia dolna** (*facies inferior*) jest znacznie większa. Pośrodku ma podłużne wgłębienie – **dolinkę móżdżku** (*vallecula cerebelli*), a po obu jej stronach silnie się uwypukla.
+**Powierzchnia górna** (*facies superior*) jest najwyższa w płaszczyźnie pośrodkowej, a ku bokom równomiernie się obniża. **Powierzchnia dolna** (*facies inferior*) jest znacznie większa. Pośrodku ma podłużne, nieparzyste wgłębienie – **dolinkę móżdżku** (*vallecula cerebelli*), a po obu jej stronach silnie się uwypukla.
 
 @male
-Obie powierzchnie spotykają się w dwóch brzegach. Brzegi łączą się ze sobą w kątach bocznych (*anguli laterales*).
+Obie powierzchnie spotykają się w dwóch brzegach. Po bokach i z tyłu jest to łagodnie zaokrąglony **brzeg tylny** (*margo posterior*), a z przodu wyraźny i ostrzejszy **brzeg przedni** (*margo anterior*). Brzegi łączą się ze sobą w kątach bocznych (*anguli laterales*).
 
-- **Brzeg tylny** (*margo posterior*), po bokach i z tyłu, jest łagodnie zaokrąglony. Pośrodku ma **wcięcie tylne** (*incisura cerebelli posterior*), nieco węższe i ostrzejsze od przedniego. Wpukla się w nie inna wypustka opony twardej, sierp móżdżku.
-- **Brzeg przedni** (*margo anterior*) jest wyraźny i ostrzejszy. Ma głębokie **wcięcie przednie** (*incisura cerebelli anterior*), w którym mieszczą się konary górne móżdżku i [blaszka pokrywy](24-srodmozgowie#pokrywa).
+Brzeg przedni ma głębokie **wcięcie przednie** (*incisura cerebelli anterior*), w którym mieszczą się konary górne móżdżku i [blaszka pokrywy](24-srodmozgowie#pokrywa). Brzeg tylny dzieli pośrodku na dwa łukowate odcinki **wcięcie tylne** (*incisura cerebelli posterior*), nieco węższe i ostrzejsze od przedniego. Wpukla się w nie inna wypustka opony twardej, sierp móżdżku.
 
 Dolinka móżdżku sąsiaduje z przodu z rdzeniem przedłużonym i komorą czwartą, a od tyłu wchodzi do niej sierp móżdżku. Wypukłe części powierzchni dolnej dopasowane są do łuski kości potylicznej. Dzielą je od niej tylko opony.
 @/male
@@ -29,10 +27,7 @@ Dolinka móżdżku sąsiaduje z przodu z rdzeniem przedłużonym i komorą czwar
   nalezy: ksztalt, polozenie-mozdzku, robak-polkule, zakrety
 
 ### Robak i półkule (s. 196) {#robak-polkule}
-Móżdżek składa się z trzech zasadniczych części:
-
-- **robak** (*vermis*) – mniejsza część środkowa;
-- **półkule móżdżku** (*hemispheria cerebelli*) – dwie większe części boczne, prawa i lewa.
+Móżdżek składa się z trzech zasadniczych części: mniejszej, środkowej, czyli **robaka** (*vermis*), i dwóch większych, bocznych, czyli **półkul móżdżku** (*hemispheria cerebelli*).
 
 Podział ten widać wyraźnie tylko na powierzchni dolnej. Po obu stronach dolinki biegnie tam strzałkowo **bruzda przypośrodkowa** (*sulcus paramedianus*). Oddziela ona półkule od **robaka dolnego** (*vermis inferior*), ukrytego w głębi dolinki. Na powierzchni górnej część środkowa to **robak górny** (*vermis superior*). Jest bardziej wypukły niż półkule, ale wyraźnej granicy nie ma. Prowadzi się ją umownie, w przedłużeniu bruzd przypośrodkowych.
 
@@ -47,7 +42,13 @@ Szczeliny mają bardzo różną głębokość. Najpłytsze wcinają się tylko w
 
 ## Płaciki i szczeliny (s. 198–202) {#placiki}
 @baza-tez 08-38
-Robak ma dziewięć płacików, półkule przeważnie także dziewięć. Pięć leży na powierzchni górnej, cztery na dolnej. Wiele szczelin przechodzi przez robaka z jednej półkuli do drugiej, dlatego przyjęto, że każdy płacik robaka ma w półkulach swój odpowiednik.
+Głębsze szczeliny dzielą robaka i półkule na płaciki, a każdy płacik składa się z wielu zakrętów. Płaciki robaka i półkul mają różne nazwy.
+
+**Płacików robaka** jest dziewięć. Pięć leży na powierzchni górnej: języczek móżdżku, płacik środkowy, czub, spadzistość i liść robaka. Cztery leżą na powierzchni dolnej: guz robaka, piramida, czopek i grudka.
+
+**Płacików półkuli** jest przeważnie także dziewięć. Na powierzchni górnej leżą przewiązka języczka, skrzydło płacika środkowego, płacik czworokątny, płacik prosty i płacik półksiężycowaty górny. Powierzchnię dolną tworzą płacik półksiężycowaty dolny, płacik dwubrzuścowy, migdałek móżdżku i kłaczek.
+
+Wiele szczelin przechodzi przez robaka z jednej półkuli do drugiej. Dlatego przyjęto, że każdy płacik robaka ma w półkulach swój odpowiednik.
 
 @tabela Płaciki móżdżku, kolejno od przodu: powierzchnią górną ku tyłowi, potem dolną z powrotem ku przodowi
 | Płacik robaka | Płacik półkuli | Szczelina, która oddziela go od następnego |
@@ -69,14 +70,9 @@ Robak ma dziewięć płacików, półkule przeważnie także dziewięć. Pięć 
   nalezy: szczelina-pozioma, opis-placikow
 
 ### Szczelina pozioma i drzewo życia (s. 198, 200, 204) {#szczelina-pozioma}
-**Szczelina pozioma móżdżku** jest głębsza od pozostałych. Na całej długości biegnie w pobliżu zaokrąglonego brzegu tylnego. Jej dłuższy odcinek boczny leży na powierzchni dolnej, a krótszy, przyśrodkowy – na górnej. W stronę przyśrodkową staje się płytsza i kończy się jeszcze w półkuli albo przechodzi na robaka.
+**Szczelina pozioma móżdżku** oddziela płaciki powierzchni górnej od płacików powierzchni dolnej. Jest głębsza od pozostałych. Na całej długości biegnie w pobliżu zaokrąglonego brzegu tylnego. Jej dłuższy odcinek boczny leży na powierzchni dolnej, a krótszy, przyśrodkowy – na górnej. W stronę przyśrodkową staje się płytsza i kończy się jeszcze w półkuli albo przechodzi na robaka.
 
-Płaciki robaka trudno rozróżnić na powierzchni. Łatwiej zrobić to na przekroju pośrodkowym. Blaszki białe pokryte korą tworzą na nim **drzewo życia** (*arbor vitae*). Z istoty białej za wierzchem komory czwartej wychodzą dwa główne pnie. Płaciki odchodzą od nich najczęściej tak:
-
-- **pień pionowy** – języczek, płacik środkowy i czub;
-- **pień poziomy** – z jego powierzchni dolnej odchodzą czopek i piramida, a z podziału końca spadzistość, liść i guz robaka.
-
-Grudka wychodzi wprost z istoty białej, bez pnia.
+Płaciki robaka trudno rozróżnić na powierzchni. Łatwiej zrobić to na przekroju pośrodkowym. Blaszki białe pokryte korą tworzą na nim **drzewo życia** (*arbor vitae*). Z istoty białej za wierzchem komory czwartej wychodzą dwa główne pnie, pionowy i poziomy. Od pnia pionowego odchodzą najczęściej języczek, płacik środkowy i czub. Z dolnej powierzchni pnia poziomego odchodzą czopek i piramida, a z podziału jego końca powstają spadzistość, liść i guz robaka. Grudka wychodzi wprost z istoty białej, bez pnia.
 
 @rycina robak-drzewo | Robak móżdżku (*vermis*) przecięty pośrodku, przód po lewej: drzewo życia z pniem pionowym i poziomym, dziewięć płacików i szczeliny między nimi.
   rodzaj: schemat
@@ -114,19 +110,15 @@ Grudka wychodzi wprost z istoty białej, bez pnia.
   nalezy: placiki, robak-polkule, powierzchnie-mozdzku
 
 ## Płaty móżdżku (s. 202–204) {#platy}
-Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozwoju, porównania z innymi gatunkami i czynności wyróżnia się jeszcze cztery większe jednostki – **płaty**. Płat przedni, środkowy i tylny tworzą razem **trzon móżdżku** (*corpus cerebelli*).
+Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozwoju, porównania z innymi gatunkami i czynności wyróżnia się jeszcze cztery większe jednostki: **płat przedni** (*lobus anterior*), **środkowy** (*lobus medius*), **tylny** (*lobus posterior*) i **grudkowo-kłaczkowy** (*lobus nodulofloccularis*). Płat przedni, środkowy i tylny tworzą razem **trzon móżdżku** (*corpus cerebelli*).
 
-@tabela Płaty móżdżku
-| Płat | Co obejmuje w robaku | Co obejmuje w półkuli | Gdzie leży i co go ogranicza |
-| **1. przedni** (*lobus anterior*) | języczek, płacik środkowy, czub | przewiązka języczka, skrzydło płacika środkowego, płacik czworokątny | duża część powierzchni górnej; od zasłony rdzeniowej górnej do szczeliny pierwszej |
-| **2. środkowy** (*lobus medius*) | spadzistość, liść, guz | cała reszta półkuli bez kłaczka i kłaczka dodatkowego | największy; od płata przedniego oddziela go szczelina pierwsza |
-| **3. tylny** (*lobus posterior*) | piramida, czopek | | słabo rozwinięty; od środkowego oddzielają go po bokach bruzdy przypośrodkowe, a z tyłu szczelina zapiramidowa |
-| **4. grudkowo-kłaczkowy** (*lobus nodulofloccularis*) | grudka | kłaczek | mała, przednia część powierzchni dolnej; od płata tylnego i środkowego oddziela go szczelina tylno-boczna |
+**Płat przedni** zajmuje dużą część powierzchni górnej, od zasłony rdzeniowej górnej aż do szczeliny pierwszej. W robaku należą do niego języczek, płacik środkowy i czub, a w półkuli leżące w ich przedłużeniu przewiązka języczka, skrzydło płacika środkowego i płacik czworokątny. ~~(Granica między robakiem a półkulami jest tu zupełnie umowna, bo szczeliny i zakręty przechodzą bez przerwy.)~~
 
-**Płat środkowy** składa się z dwóch części:
+**Płat środkowy** jest największy. Od góry graniczy z płatem przednim w szczelinie pierwszej. Na powierzchni dolnej należą do niego półkule z wyjątkiem kłaczka i kłaczka dodatkowego. Z robaka obejmuje tylko twory w sąsiedztwie wcięcia tylnego: spadzistość, liść i guz. Składa się z dwóch części, płacika prostego i złożonego. **Płacik prosty** (*lobulus simplex*) obejmuje w tym podziale także spadzistość robaka. **Płacik złożony** (*lobulus complicatus*) ma małą część robakową, czyli liść i guz, oraz dwie części półkulowe.
 
-- **płacik prosty** (*lobulus simplex*) – w tym podziale razem ze spadzistością robaka;
-- **płacik złożony** (*lobulus complicatus*) – mała część robakowa, czyli liść i guz, oraz dwie części półkulowe.
+**Płat tylny** jest słabo rozwinięty. Tworzą go piramida i czopek, czyli twory dolnej części robaka. Granicą z płatem środkowym są z tyłu szczelina zapiramidowa, a po bokach bruzdy przypośrodkowe.
+
+**Płat grudkowo-kłaczkowy** zajmuje tylko małą, przednią część powierzchni dolnej. Od płata tylnego i środkowego oddziela go szczelina tylno-boczna. Należą do niego grudka i parzysty kłaczek.
 
 @rycina platy-mozdzku | Cztery płaty móżdżku (*lobi cerebelli*) od przodu, każdy w innej barwie. Jasne pola po bokach to przecięte konary.
   rodzaj: plansza
@@ -138,11 +130,9 @@ Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozw
 ~ Podział ten nie jest powszechnie przyjęty. Różnie rozumie się zwłaszcza nazwę „płat tylny”. Jedni zaliczają do niego także płat środkowy i dzielą trzon tylko na płat przedni i tylny. Inni łączą płat środkowy z tylnym pod nazwą środkowego, a płatem tylnym nazywają grudkowo-kłaczkowy. U człowieka zamiast „przedni” i „tylny” właściwsze byłyby nazwy „górny” i „dolny”.
 
 ### Móżdżek dawny, stary i nowy (s. 204, 220, 229) {#dawny-stary-nowy}
-@tabela Części móżdżku według kolejności pojawienia się w rozwoju rodowym
-| Część | Nazwa łacińska | Co ją tworzy | Główne źródło włókien |
-| **móżdżek dawny** – najstarszy | *archicerebellum* | płat grudkowo-kłaczkowy | narząd przedsionkowy |
-| **móżdżek stary** | *paleocerebellum* | płat przedni i tylny, niekiedy też płacik prosty | rdzeń kręgowy |
-| **móżdżek nowy** – rozwija się dopiero u ssaków | *neocerebellum* | większa część płata środkowego | kora mózgu, przez jądra mostu |
+Według kolejności pojawienia się w rozwoju rodowym odróżnia się trzy części móżdżku. Najstarsza to **móżdżek dawny** (*archicerebellum*), czyli płat grudkowo-kłaczkowy. Główne źródło jego włókien to narząd przedsionkowy.
+
+Płat przedni i tylny, a niekiedy też płacik prosty, tworzą **móżdżek stary** (*paleocerebellum*). Dochodzą do niego włókna głównie z rdzenia kręgowego. Dopiero u ssaków pojawia się **móżdżek nowy** (*neocerebellum*), czyli większa część płata środkowego. Dostaje on impulsy głównie z kory mózgu, przez jądra mostu.
 
 ~ Granice między nimi nie są ostre. Na pograniczu części te przenikają się nawzajem.
 
@@ -152,18 +142,11 @@ Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozw
 
 ## Istota szara i biała; jądra móżdżku (s. 204–205, 215–218) {#jadra}
 @baza-tez 08-38
-Istota szara i biała są w móżdżku rozmieszczone prosto:
+Istota szara i biała są w móżdżku rozmieszczone znacznie prościej niż w innych częściach tyłomózgowia. Istota szara pokrywa jednolitą warstwą całą powierzchnię, także w głębi szczelin. To **kora móżdżku** (*cortex cerebelli*).
 
-- **kora móżdżku** (*cortex cerebelli*) – istota szara; jednolitą warstwą pokrywa całą powierzchnię, także w głębi szczelin;
-- **ciało rdzenne** (*corpus medullare*) – istota biała wewnątrz; duże w półkulach, dość małe w robaku. Do zakrętów wysyła cienkie **blaszki białe** (*laminae albae*), które przeważnie rozgałęziają się drzewiasto;
-- **jądra móżdżku** (*nuclei cerebelli*) – cztery parzyste skupienia istoty szarej w ciele rdzennym.
+Wewnątrz znajduje się istota biała, która tworzy **ciało rdzenne** (*corpus medullare*). Jest ono duże w półkulach, a dość małe w robaku. W stronę powierzchni, do poszczególnych zakrętów, wysyła cienkie **blaszki białe** (*laminae albae*), które przeważnie rozgałęziają się drzewiasto.
 
-@tabela Jądra móżdżku, od boku ku linii środkowej
-| Jądro | Nazwa łacińska | Gdzie leży | Kształt | Dokąd biegną jego aksony |
-| **1. zębate** | *nucleus dentatus* | półkula, przyśrodkowa część ciała rdzennego | silnie pofałdowany woreczek z wnęką | przeważnie poza móżdżek, przez konar górny |
-| **2. czopowate** | *nucleus emboliformis* | półkula, przyśrodkowo od zębatego | na przekroju poziomym maczuga, grubszym końcem do przodu | przeważnie do konaru górnego |
-| **3. kulkowate** | *nucleus globosus* | półkula, przyśrodkowo od czopowatego | nieregularny, z kulistymi uwypukleniami | prawdopodobnie do pęczków móżdżkowo-opuszkowych i do konaru górnego |
-| **4. wierzchu** | *nucleus fastigii* | robak, blisko płaszczyzny pośrodkowej | nieco spłaszczona elipsoida | przeważnie do jąder przedsionkowych i do tworu siatkowatego rdzenia przedłużonego |
+W głębi ciała rdzennego istota szara tworzy cztery parzyste skupienia – **jądra móżdżku** (*nuclei cerebelli*). W półkulach leżą jądra zębate, czopowate i kulkowate, a w robaku jądro wierzchu.
 
 @rycina jadra-mozdzku | Jądra móżdżku (*nuclei cerebelli*) na przekroju poziomym, przód u góry, tuż za komorą czwartą: od boku zębate, czopowate, kulkowate i wierzchu.
   rodzaj: schemat
@@ -171,122 +154,130 @@ Istota szara i biała są w móżdżku rozmieszczone prosto:
   nalezy: jadra-opis, jadra-kora
 
 ### Opis jąder (s. 215–217) {#jadra-opis}
-**Jądro zębate** budową przypomina [jądro oliwki](18-rdzen-przedluzony-most#rpg-oliwka). Otwór woreczka to **wnęka jądra zębatego** (*hilus nuclei dentati*), skierowana przyśrodkowo i częściowo ku przodowi. Jądro leży za tylną ścianą komory czwartej i uwypukla ją powyżej zachyłka bocznego.
+**Jądro zębate** (*nucleus dentatus*) leży w przyśrodkowej części ciała rdzennego półkuli, za tylną ścianą komory czwartej. Uwypukla ją powyżej zachyłka bocznego. Budową przypomina [jądro oliwki](18-rdzen-przedluzony-most#rpg-oliwka): ma kształt silnie pofałdowanego woreczka. Otwór woreczka to **wnęka jądra zębatego** (*hilus nuclei dentati*), skierowana przyśrodkowo i częściowo ku przodowi. Aksony komórek jądra biegną przeważnie poza móżdżek, przez konar górny.
 
 ~ Jądro zębate ma dwie blaszki: górno-boczną, skierowaną ku górnej powierzchni móżdżku, i dolno-przyśrodkową, skierowaną ku dolnej. Blaszka górno-boczna ma na ogół wyższe fałdy. Jądro zawiera dużo żelaza, najwięcej w części przednio-bocznej, którą uważa się za młodszą.
 
-**Jądro kulkowate** na przekrojach czołowych wygląda jak kilka grup komórek. Jedne są zupełnie oddzielone, inne łączą cienkie mostki istoty szarej.
+**Jądro czopowate** (*nucleus emboliformis*) leży przyśrodkowo od zębatego. Na większości przekrojów poziomych ma kształt maczugi, zwróconej grubszym końcem do przodu. Jego aksony wchodzą przeważnie do konaru górnego.
 
-**Jądro wierzchu** ciągnie się od języczka i płacika środkowego aż do piramidy. Przedni koniec jest obły i leży blisko komory czwartej. Dzieli go od niej tylko wąska warstwa istoty białej i wyściółka. Koniec tylny jest postrzępiony na kilka pasm.
+**Jądro kulkowate** (*nucleus globosus*) leży przyśrodkowo od czopowatego i ma nieregularny kształt. Nazwę zawdzięcza kulistym uwypukleniom, które widać na przekrojach. Na przekrojach czołowych wygląda jak kilka grup komórek. Jedne są zupełnie oddzielone, inne łączą cienkie mostki istoty szarej. Aksony biegną prawdopodobnie i do pęczków móżdżkowo-opuszkowych, i do konaru górnego.
+
+**Jądro wierzchu** (*nucleus fastigii*) leży w istocie białej robaka, niedaleko płaszczyzny pośrodkowej. Ma kształt nieco spłaszczonej elipsoidy i ciągnie się od języczka i płacika środkowego aż do piramidy. Przedni koniec jest obły i leży blisko komory czwartej. Dzieli go od niej tylko wąska warstwa istoty białej i wyściółka. Koniec tylny jest postrzępiony na kilka pasm. Aksony biegną przeważnie do jąder przedsionkowych i do tworu siatkowatego rdzenia przedłużonego.
 
 ~ Od przodu, tyłu, góry i strony przyśrodkowej jądro wierzchu wyraźnie otacza istota biała. Mniej ostra jest granica z boku, przy jądrze kulkowatym, i od dołu, przy jądrze przedsionkowym górnym.
 
 ### Połączenia kory z jądrami (s. 217–218, 223) {#jadra-kora}
-@tabela Z której części kory dochodzą włókna do jąder
-| Część kory | Jądro |
-| robak i kłaczki | jądro wierzchu |
-| podłużny pas na pograniczu robaka i półkuli | jądro czopowate i kulkowate |
-| półkula | jądro zębate |
+Każde jądro dostaje włókna przeważnie z jednego pola kory. Do **jądra wierzchu** dochodzą włókna z kory robaka i kłaczków, a do **jądra zębatego** z kory półkuli. **Jądro czopowate i kulkowate** dostają włókna z pasa kory, który ciągnie się podłużnie na pograniczu robaka i półkuli.
 
 Kora działa na jądra **hamująco**. Jednocześnie dochodzą do jąder bocznice długich dróg, które biegną z innych części mózgowia do kory móżdżku. W jądrach łączą się więc pobudzenia z różnych okolic mózgowia i hamowanie z kory móżdżku.
 
 ~ Nie można wykluczyć, że każde jądro dostaje też trochę włókien z innych okolic kory.
 
 ## Konary i drogi móżdżku (s. 197–198, 218–223) {#konary}
-Z resztą mózgowia łączą móżdżek trzy pary pasm istoty białej – **konary móżdżku**. Biegną w nich drogi doprowadzające (domóżdżkowe) i odprowadzające (odmóżdżkowe).
+Z sąsiednimi częściami mózgowia łączą móżdżek trzy pary pasm istoty białej – **konary móżdżku**. **Konary dolne** (*pedunculi cerebellares inferiores*) wchodzą do móżdżku z rdzenia przedłużonego. **Konary środkowe** (*pedunculi cerebellares medii*) łączą móżdżek z mostem, a **konary górne** (*pedunculi cerebellares superiores*) biegną w stronę śródmózgowia.
 
-@tabela Co biegnie w konarach móżdżku
-| Konar | Nazwa łacińska | Z czym łączy | Co doprowadza do móżdżku | Co wyprowadza z móżdżku |
-| **dolny** | *pedunculus cerebellaris inferior* | rdzeń przedłużony | drogi: przedsionkowo-móżdżkowa, rdzeniowo-móżdżkowa tylna, klinowo-móżdżkowa, większość siatkowo-móżdżkowej, oliwkowo-móżdżkowa dodatkowa, oliwkowo-móżdżkowa | pęczki móżdżkowo-opuszkowe: droga móżdżkowo-przedsionkowa i móżdżkowo-siatkowa dolna |
-| **środkowy** | *pedunculus cerebellaris medius* | most | droga mostowo-móżdżkowa; część siatkowo-móżdżkowej | prawdopodobnie droga móżdżkowo-siatkowa środkowa |
-| **górny** | *pedunculus cerebellaris superior* | śródmózgowie | droga rdzeniowo-móżdżkowa przednia; część siatkowo-móżdżkowej | drogi: móżdżkowo-czerwienna, móżdżkowo-wzgórzowa, móżdżkowo-siatkowa górna; włókna do jąder oliwki |
-
-Przez konar dolny i środkowy wchodzi do móżdżku większość dróg doprowadzających. Konar górny zawiera głównie włókna odprowadzające.
-
-@rycina konary-co-biegnie | Trzy konary móżdżku (*pedunculi cerebellares*): które drogi wchodzą, które wychodzą, skąd i dokąd. Kolejność jak w tabeli.
-  rodzaj: obraz
-  nalezy: konary-wyglad, drogi-do, drogi-od, czynnosc
+W konarach biegną drogi doprowadzające (domóżdżkowe) i odprowadzające (odmóżdżkowe). Przez konar dolny i środkowy wchodzi do móżdżku większość dróg doprowadzających. Konar górny zawiera głównie włókna odprowadzające.
 
 ### ~ Jak wyglądają konary (s. 197–198) {#konary-wyglad}
-- **Konar dolny** pojawia się powyżej guzka jądra smukłego i klinowatego i ku górze szybko się powiększa. Na wysokości zachyłka bocznego komory czwartej biegnie w jego dnie. Nad zachyłkiem większość włókien zagina się ku tyłowi i wchodzi do móżdżku między konarem środkowym a górnym. Te włókna to ciało powrózkowate (*corpus restiforme*) w ścisłym znaczeniu. Reszta biegnie bardziej przyśrodkowo, między wyściółką komory a konarem górnym, jako **ciało przypowrózkowe** (*corpus juxtarestiforme*).
-- **Konar środkowy** jest bocznym przedłużeniem części brzusznej mostu. Z zewnątrz widać jego trójkątną powierzchnię brzuszną między zakrętami półkuli.
-- **Konar górny**, zwany też ramieniem łączącym (*brachium conjunctivum*), jest najmniejszy. Prawy i lewy zbiegają się ku części grzbietowej mostu i śródmózgowiu. Między nimi rozpina się [zasłona rdzeniowa górna](#strop-gorny).
+**Konar dolny** pojawia się powyżej guzka jądra smukłego i klinowatego i ku górze szybko się powiększa. Na powierzchni rdzenia przedłużonego tworzy wyniosłość, która uwypukla się w stronę tylno-boczną. Na wysokości zachyłka bocznego komory czwartej biegnie w jego dnie. Nad zachyłkiem większość włókien zagina się ku tyłowi i wchodzi do móżdżku między konarem środkowym a górnym. Te włókna to ciało powrózkowate (*corpus restiforme*) w ścisłym znaczeniu. Reszta biegnie bardziej przyśrodkowo, między wyściółką komory a konarem górnym, jako **ciało przypowrózkowe** (*corpus juxtarestiforme*).
+
+**Konar środkowy** jest bocznym przedłużeniem części brzusznej mostu. Z zewnątrz widać jego trójkątną powierzchnię brzuszną między zakrętami półkuli.
+
+**Konar górny**, zwany też ramieniem łączącym (*brachium conjunctivum*), jest najmniejszy. Prawy i lewy zbiegają się ku części grzbietowej mostu i śródmózgowiu. Między nimi rozpina się [zasłona rdzeniowa górna](#strop-gorny).
 
 Wszystkie trzy wchodzą do móżdżku razem, w jednym miejscu nad zachyłkiem bocznym. Na przekroju w tym miejscu konar środkowy leży z boku, górny przyśrodkowo, a większość włókien dolnego między nimi.
 
 ### ~ Drogi własne móżdżku (s. 218) {#drogi-wlasne}
-Drogi własne zaczynają się i kończą w samym móżdżku. Są ich trzy grupy:
+Drogi własne zaczynają się i kończą w samym móżdżku. Należą do nich połączenia kory z jądrami, połączenia między jądrami i połączenia między częściami kory.
 
-1. **połączenia kory z jądrami** – opisane [wyżej](#jadra-kora);
-2. **połączenia między jądrami** – najsłabiej poznane; należą do nich włókna spoidłowe między prawym i lewym jądrem wierzchu;
-3. **połączenia między częściami kory**:
-  - włókna kojarzeniowe – łączą zakręty prawdopodobnie tylko w tej samej połowie móżdżku. Krótkie, w kształcie litery U, biegną między zakrętami sąsiednimi, długie między odległymi; w robaku długich prawdopodobnie nie ma;
-  - włókna spoidłowe – łączą obie półkule. Większość tworzy dwa spoidła: przednio-górne i tylno-dolne; drugie biegnie obok jąder wierzchu.
+**Połączenia kory z jądrami** opisano [wyżej](#jadra-kora). **Połączenia między jądrami** są najsłabiej poznane; należą do nich włókna spoidłowe między prawym i lewym jądrem wierzchu.
+
+**Połączenia między częściami kory** są dość liczne. Włókna kojarzeniowe łączą zakręty prawdopodobnie tylko w tej samej połowie móżdżku. Krótkie, w kształcie litery U, biegną między zakrętami sąsiednimi, długie między odległymi; w robaku długich prawdopodobnie nie ma. Włókna spoidłowe łączą obie półkule. Większość tworzy dwa spoidła: przednio-górne i tylno-dolne; drugie biegnie obok jąder wierzchu.
 
 ### Drogi doprowadzające (s. 220–222) {#drogi-do}
 @baza-tez 08-17
-Kończą się w korze móżdżku, częściowo też w jego jądrach. **Drogi stare** mają wszystkie kręgowce. Przekazują impulsy z receptorów i z pierwotnych ośrodków integracji, a kończą się zasadniczo w [móżdżku dawnym i starym](#dawny-stary-nowy). **Drogi nowe** mają tylko ssaki. Powstały razem z rozwojem kory mózgu i dochodzą do móżdżku nowego.
+Drogi doprowadzające biegną z różnych części ośrodkowego układu nerwowego. Kończą się w korze móżdżku, częściowo też w jego jądrach. **Drogi stare** mają wszystkie kręgowce. Przekazują impulsy z receptorów i z pierwotnych ośrodków integracji, a kończą się zasadniczo w [móżdżku dawnym i starym](#dawny-stary-nowy). **Drogi nowe** mają tylko ssaki. Powstały razem z rozwojem kory mózgu i dochodzą do móżdżku nowego.
 
-@tabela Drogi doprowadzające móżdżku
-| Droga | Nazwa łacińska | Skąd | Konar | Gdzie się kończy |
-| **DROGI STARE** | | | | |
-| **1. przedsionkowo-móżdżkowa** | *tractus vestibulocerebellaris* | jądra przedsionkowe i zwój przedsionka | dolny, przez ciało przypowrózkowe | jądro wierzchu i płat grudkowo-kłaczkowy; niektóre włókna w płacie przednim lub tylnym |
-| **2. rdzeniowo-móżdżkowe** | *tractus spinocerebellares* | rdzeń kręgowy | | |
-| > tylna | *tractus spinocerebellaris posterior* | jądro piersiowe | dolny, część środkowa | większość w płacie przednim; niektóre w płacie tylnym, grudce i sąsiednich okolicach półkuli |
-| > przednia | *tractus spinocerebellaris anterior* | istota szara rdzenia | górny, owija się dookoła niego | płat przedni |
-| **3. klinowo-móżdżkowa** | *tractus cuneocerebellaris* | jądro klinowate dodatkowe | dolny | płat przedni, tylny i grudka |
-| **4. jądrowo-móżdżkowa** | *tractus nucleocerebellaris* | jądra nerwu trójdzielnego i jądro pasma samotnego | | kora móżdżku |
-| **5. siatkowo-móżdżkowa** | *tractus reticulocerebellaris* | twór siatkowaty, głównie jądro boczne i komórki rdzenia przedłużonego przy szwie | przeważnie dolny, częściowo środkowy i górny | |
-| **6. pokrywowo-móżdżkowa** | *tractus tectocerebellaris* | blaszka pokrywy | wnika do móżdżku od góry | robak |
-| **7. oliwkowo-móżdżkowa dodatkowa** | *tractus olivocerebellaris accessorius* | jądra dodatkowe oliwki | dolny | kora robaka |
-| **DROGI NOWE** | | | | |
-| **1. mostowo-móżdżkowa** | *tractus pontocerebellaris* | jądra mostu, głównie strony przeciwnej | środkowy | prawdopodobnie cała kora poza płatem grudkowo-kłaczkowym |
-| **2. oliwkowo-móżdżkowa** | *tractus olivocerebellaris* | jądro oliwki strony przeciwnej | dolny | głównie kora półkul; niewiele włókien w jądrach móżdżku |
+#### Drogi stare
+**Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) należy do najstarszych połączeń móżdżku. Zaczyna się w jądrach przedsionkowych i w zwoju przedsionka. Biegnie przez przyśrodkową część konaru dolnego, czyli ciało przypowrózkowe. Kończy się w jądrze wierzchu i w płacie grudkowo-kłaczkowym; niektóre włókna dochodzą też do płata przedniego lub tylnego. Przynosi do kory impulsy z receptorów przedsionka i kanałów półkolistych tej samej strony. Niektóre włókna dochodzą jednak do jąder wierzchu po obu stronach.
 
-**Droga przedsionkowo-móżdżkowa** należy do najstarszych połączeń móżdżku. Przynosi do kory impulsy z receptorów przedsionka i kanałów półkolistych tej samej strony. Niektóre włókna dochodzą jednak do jąder wierzchu po obu stronach.
+**Drogi rdzeniowo-móżdżkowe** (*tractus spinocerebellares*), tylna i przednia, przewodzą głównie impulsy z narządów ruchu. Ich początek i przebieg w rdzeniu opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#rdz-mozdzk).
 
-**Drogi rdzeniowo-móżdżkowe** przewodzą głównie impulsy z narządów ruchu. Ich początek i przebieg w rdzeniu opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#rdz-mozdzk). **Tylna** ma przeważnie włókna nieskrzyżowane i przekazuje informacje głównie z kończyny dolnej tej samej strony. Pewna liczba włókien jest skrzyżowana i kończy się w przeciwległej połowie móżdżku.
+**Droga rdzeniowo-móżdżkowa tylna** (*tractus spinocerebellaris posterior*) wchodzi do móżdżku przez część środkową konaru dolnego. Większość włókien kończy się w płacie przednim, a niektóre w płacie tylnym, w grudce i w sąsiednich okolicach półkuli. Ma przeważnie włókna nieskrzyżowane i przekazuje informacje głównie z kończyny dolnej tej samej strony. Pewna liczba włókien jest skrzyżowana i kończy się w przeciwległej połowie móżdżku.
 
-**Droga klinowo-móżdżkowa** jest jakby przedłużeniem pęczka klinowatego. Przekazuje do móżdżku impulsy z kończyny górnej i szyi.
+**Droga rdzeniowo-móżdżkowa przednia** (*tractus spinocerebellaris anterior*) przechodzi przez rdzeń kręgowy, rdzeń przedłużony i most. Potem owija się dookoła konaru górnego móżdżku i dochodzi do kory płata przedniego.
 
-**Droga mostowo-móżdżkowa** jest drugim neuronem układu dróg z kory mózgu do móżdżku. Pierwszy neuron to [drogi korowo-mostowe](18-rdzen-przedluzony-most#most-cz-brzuszna). Jej włókna w większości przechodzą na drugą stronę i są zasadniczą częścią konaru środkowego. Dochodzą i do móżdżku starego, i do nowego, ale do nowego znacznie liczniej.
+**Droga klinowo-móżdżkowa** (*tractus cuneocerebellaris*) zaczyna się w jądrze klinowatym dodatkowym i jest jakby przedłużeniem pęczka klinowatego. Wchodzi przez konar dolny i kończy się w płacie przednim, tylnym i w grudce. Przekazuje do móżdżku impulsy z kończyny górnej i szyi.
 
-@male
-W konarze środkowym włókna mostowo-móżdżkowe układają się w trzy pęczki:
+**Droga jądrowo-móżdżkowa** (*tractus nucleocerebellaris*) łączy z korą móżdżku jądra nerwu trójdzielnego i jądro pasma samotnego.
 
-- **górny** – z górnych włókien poprzecznych mostu; leży najbardziej powierzchownie i dochodzi głównie do płacików dolnej powierzchni półkuli;
-- **dolny** – z dolnych powierzchownych włókien poprzecznych; w móżdżku leży bardziej przyśrodkowo i niżej niż górny, kończy się na dolnej powierzchni półkuli, bliżej robaka;
-- **głęboki** – z większości głębokich włókien poprzecznych; leży po przyśrodkowej stronie pęczka górnego, dostaje od niego część włókien i dochodzi do dużych obszarów powierzchni górnej.
-@/male
+**Droga siatkowo-móżdżkowa** (*tractus reticulocerebellaris*) zaczyna się w jądrach tworu siatkowatego, głównie w jądrze bocznym i w komórkach rdzenia przedłużonego przy szwie. Biegnie przeważnie przez konar dolny, a częściowo także przez środkowy i górny.
 
-**Droga oliwkowo-móżdżkowa** krzyżuje płaszczyznę pośrodkową jeszcze w rdzeniu przedłużonym; tylko nieliczne pęczki zostają po tej samej stronie. W konarze dolnym biegnie przyśrodkowo od drogi rdzeniowo-móżdżkowej tylnej. Poszczególne części jąder oliwki wysyłają włókna do ściśle określonych okolic móżdżku.
+**Droga pokrywowo-móżdżkowa** (*tractus tectocerebellaris*), która zaczyna się w blaszce pokrywy, wnika do móżdżku od góry i kończy się w robaku. **Droga oliwkowo-móżdżkowa dodatkowa** (*tractus olivocerebellaris accessorius*) biegnie z jąder dodatkowych oliwki przez konar dolny do kory robaka.
+
+#### Drogi nowe
+**Droga mostowo-móżdżkowa** (*tractus pontocerebellaris*) zaczyna się w jądrach mostu. Jej włókna w większości przechodzą na drugą stronę i wchodzą do konaru środkowego, którego są zasadniczą częścią. Kończą się prawdopodobnie w całej korze móżdżku z wyjątkiem płata grudkowo-kłaczkowego. Dochodzą więc i do móżdżku starego, i do nowego, ale do nowego znacznie liczniej.
+
+Droga ta jest drugim neuronem układu dróg z kory mózgu do móżdżku. Pierwszy neuron to [drogi korowo-mostowe](18-rdzen-przedluzony-most#most-cz-brzuszna).
+
+~ W konarze środkowym włókna mostowo-móżdżkowe układają się w trzy pęczki. **Pęczek górny** powstaje z górnych włókien poprzecznych mostu. Leży najbardziej powierzchownie i dochodzi głównie do płacików dolnej powierzchni półkuli. **Pęczek dolny** powstaje z dolnych powierzchownych włókien poprzecznych. W móżdżku leży bardziej przyśrodkowo i niżej niż górny i kończy się na dolnej powierzchni półkuli, bliżej robaka. **Pęczek głęboki** zawiera większość głębokich włókien poprzecznych. Leży po przyśrodkowej stronie pęczka górnego, dostaje od niego część włókien i dochodzi do dużych obszarów powierzchni górnej.
+
+**Droga oliwkowo-móżdżkowa** (*tractus olivocerebellaris*) zaczyna się w jądrze oliwki strony przeciwnej. Płaszczyznę pośrodkową krzyżuje jeszcze w rdzeniu przedłużonym; tylko nieliczne pęczki zostają po tej samej stronie. W konarze dolnym biegnie przyśrodkowo od drogi rdzeniowo-móżdżkowej tylnej. Kończy się głównie w korze półkul, a niewielka część włókien dochodzi do jąder móżdżku. Poszczególne części jąder oliwki wysyłają włókna do ściśle określonych okolic móżdżku.
 
 ~ W ciele rdzennym jej włókna leżą z boku od jądra zębatego, już jako osobne wiązki. W tych samych pęczkach biegną też włókna w przeciwną stronę – móżdżkowo-oliwkowe.
 
+@tabela Drogi doprowadzające móżdżku
+| Droga | Skąd | Konar | Gdzie się kończy |
+| **DROGI STARE** | | | |
+| **1. przedsionkowo-móżdżkowa** | jądra przedsionkowe i zwój przedsionka | dolny | jądro wierzchu i płat grudkowo-kłaczkowy; niektóre włókna w płacie przednim lub tylnym |
+| **2. rdzeniowo-móżdżkowe** | rdzeń kręgowy | | |
+| > tylna | jądro piersiowe | dolny | większość w płacie przednim |
+| > przednia | istota szara rdzenia | górny | płat przedni |
+| **3. klinowo-móżdżkowa** | jądro klinowate dodatkowe | dolny | płat przedni, tylny i grudka |
+| **4. jądrowo-móżdżkowa** | jądra nerwu trójdzielnego i jądro pasma samotnego | | kora móżdżku |
+| **5. siatkowo-móżdżkowa** | twór siatkowaty | przeważnie dolny, częściowo środkowy i górny | |
+| **6. pokrywowo-móżdżkowa** | blaszka pokrywy | wnika do móżdżku od góry | robak |
+| **7. oliwkowo-móżdżkowa dodatkowa** | jądra dodatkowe oliwki | dolny | kora robaka |
+| **DROGI NOWE** | | | |
+| **1. mostowo-móżdżkowa** | jądra mostu, głównie strony przeciwnej | środkowy | prawdopodobnie cała kora poza płatem grudkowo-kłaczkowym |
+| **2. oliwkowo-móżdżkowa** | jądro oliwki strony przeciwnej | dolny | głównie kora półkul; niewiele włókien w jądrach móżdżku |
+
 ### Drogi odprowadzające (s. 222–223) {#drogi-od}
-Zaczynają się przeważnie w jądrach móżdżku. Wychodzą dwiema drogami: konarem dolnym jako pęczki móżdżkowo-opuszkowe i konarem górnym.
+Drogi odprowadzające zaczynają się przeważnie w jądrach móżdżku. Tworzą pęczki móżdżkowo-opuszkowe, które biegną w konarze dolnym, i konar górny móżdżku.
+
+**Pęczki móżdżkowo-opuszkowe** (*fasciculi cerebellobulbares*) to połączenia stare. Zaczynają się w jądrze wierzchu i w korze móżdżku dawnego. Mniejsza część włókien jest nieskrzyżowana i biegnie w ciele przypowrózkowym, przemieszana z drogą przedsionkowo-móżdżkową. Większość włókien pochodzi głównie z jądra wierzchu strony przeciwnej. To **pęczek haczykowaty** (*fasciculus uncinatus*). Owija się łukiem dookoła konaru górnego, a potem biegnie główną częścią konaru dolnego.
+
+Obie grupy włókien dochodzą do tych samych miejsc. Do jąder przedsionkowych biegną jako **droga móżdżkowo-przedsionkowa** (*tractus cerebellovestibularis*), a do tworu siatkowatego rdzenia przedłużonego jako **droga móżdżkowo-siatkowa dolna** (*tractus cerebelloreticularis inferior*).
+
+**Konar górny móżdżku** (*pedunculus cerebellaris superior*) tworzą włókna, które zaczynają się w jądrze zębatym, czopowatym i kulkowatym. Większość to włókna wstępujące skrzyżowane. Na drugą stronę przechodzą w śródmózgowiu; to miejsce nazywa się **skrzyżowaniem konarów górnych móżdżku** (*decussatio pedunculorum cerebellarium superiorum*). Dalej biegną do jądra czerwiennego jako **droga móżdżkowo-czerwienna** (*tractus cerebellorubralis*) i do wzgórza, głównie do jego jądra brzusznego pośredniego, jako **droga móżdżkowo-wzgórzowa** (*tractus cerebellothalamicus*).
+
+Oprócz nich konar górny ma włókna wstępujące nieskrzyżowane i włókna zstępujące. Wstępujące nieskrzyżowane dochodzą głównie do tworu siatkowatego śródmózgowia i do istoty szarej wokół wodociągu mózgu. Zstępujące zaginają się ku dołowi i jako **droga móżdżkowo-siatkowa górna** (*tractus cerebelloreticularis superior*) biegną do tworu siatkowatego mostu i rdzenia przedłużonego. Dochodzą też do jąder oliwki.
+
+~ Prawdopodobnie istnieją także włókna móżdżkowo-siatkowe w konarze środkowym – droga móżdżkowo-siatkowa środkowa (*tractus cerebelloreticularis medius*).
 
 @tabela Drogi odprowadzające móżdżku
-| Droga | Nazwa łacińska | Skąd | Dokąd |
-| **1. pęczki móżdżkowo-opuszkowe** – konar dolny | *fasciculi cerebellobulbares* | jądro wierzchu i kora móżdżku dawnego | |
-| > a. móżdżkowo-przedsionkowa | *tractus cerebellovestibularis* | | jądra przedsionkowe |
-| > b. móżdżkowo-siatkowa dolna | *tractus cerebelloreticularis inferior* | | twór siatkowaty rdzenia przedłużonego |
-| **2. konar górny móżdżku** | *pedunculus cerebellaris superior* | jądro zębate, czopowate i kulkowate | |
-| > a. móżdżkowo-czerwienna | *tractus cerebellorubralis* | | jądro czerwienne |
-| > b. móżdżkowo-wzgórzowa | *tractus cerebellothalamicus* | | wzgórze, głównie jego jądro brzuszne pośrednie |
-| > c. móżdżkowo-siatkowa górna | *tractus cerebelloreticularis superior* | | twór siatkowaty mostu i rdzenia przedłużonego |
-| ~ 3. móżdżkowo-siatkowa środkowa – konar środkowy, prawdopodobna | *tractus cerebelloreticularis medius* | | twór siatkowaty |
+| Droga | Skąd | Dokąd |
+| **1. pęczki móżdżkowo-opuszkowe** – konar dolny | jądro wierzchu i kora móżdżku dawnego | |
+| > a. móżdżkowo-przedsionkowa | | jądra przedsionkowe |
+| > b. móżdżkowo-siatkowa dolna | | twór siatkowaty rdzenia przedłużonego |
+| **2. konar górny móżdżku** | jądro zębate, czopowate i kulkowate | |
+| > a. móżdżkowo-czerwienna | | jądro czerwienne |
+| > b. móżdżkowo-wzgórzowa | | wzgórze |
+| > c. móżdżkowo-siatkowa górna | | twór siatkowaty mostu i rdzenia przedłużonego |
+| ~ 3. móżdżkowo-siatkowa środkowa – konar środkowy, prawdopodobna | | twór siatkowaty |
 
-**Pęczki móżdżkowo-opuszkowe** to połączenia stare. Ich włókna wybierają jedną z dwóch dróg, ale obie prowadzą do jąder przedsionkowych i do tworu siatkowatego:
+### Co biegnie w konarach (s. 197, 220–223) {#konary-drogi}
+Te same drogi można ułożyć według konarów, przez które przechodzą.
 
-- **włókna nieskrzyżowane** (mniejsza część) biegną w ciele przypowrózkowym, przemieszane z drogą przedsionkowo-móżdżkową;
-- **pęczek haczykowaty** (*fasciculus uncinatus*) zawiera większość włókien, głównie z jądra wierzchu strony przeciwnej. Zatacza łuk dookoła konaru górnego i wchodzi do głównej części konaru dolnego.
+@tabela Co biegnie w konarach móżdżku
+| Konar | Z czym łączy | Co doprowadza do móżdżku | Co wyprowadza z móżdżku |
+| **dolny** | rdzeń przedłużony | drogi: przedsionkowo-móżdżkowa, rdzeniowo-móżdżkowa tylna, klinowo-móżdżkowa, większość siatkowo-móżdżkowej, oliwkowo-móżdżkowa dodatkowa, oliwkowo-móżdżkowa | pęczki móżdżkowo-opuszkowe: droga móżdżkowo-przedsionkowa i móżdżkowo-siatkowa dolna |
+| **środkowy** | most | droga mostowo-móżdżkowa; część siatkowo-móżdżkowej | prawdopodobnie droga móżdżkowo-siatkowa środkowa |
+| **górny** | śródmózgowie | droga rdzeniowo-móżdżkowa przednia; część siatkowo-móżdżkowej | drogi: móżdżkowo-czerwienna, móżdżkowo-wzgórzowa, móżdżkowo-siatkowa górna; włókna do jąder oliwki |
 
-**Konar górny** ma trzy rodzaje włókien:
-
-1. **wstępujące skrzyżowane** – większość. W śródmózgowiu przechodzą na drugą stronę (**skrzyżowanie konarów górnych móżdżku**, *decussatio pedunculorum cerebellarium superiorum*), a potem biegną do jądra czerwiennego i wzgórza;
-2. **wstępujące nieskrzyżowane** – dochodzą głównie do istoty szarej wokół wodociągu mózgu i do tworu siatkowatego śródmózgowia;
-3. **zstępujące** – zaginają się ku dołowi jako droga móżdżkowo-siatkowa górna; dochodzą też do jąder oliwki.
+@rycina konary-co-biegnie | Trzy konary móżdżku (*pedunculi cerebellares*): które drogi wchodzą, które wychodzą, skąd i dokąd. Kolejność jak w tabeli.
+  rodzaj: obraz
+  nalezy: konary, konary-wyglad, drogi-do, drogi-od, czynnosc
 
 ## Czynność móżdżku (s. 223–225) {#czynnosc}
 Móżdżek jest włączony w obwody nerwowe, które regulują trzy rzeczy: **równowagę**, **napięcie mięśni** i **dokładną koordynację ruchów**. Nie działa samodzielnie. Ruchy zaczynają inne części układu nerwowego, a móżdżek wprowadza do nich jakby „poprawkę”, która wyrównuje bezwładność kończyny lub całego ciała i wpływ siły ciężkości.
@@ -294,13 +285,9 @@ Móżdżek jest włączony w obwody nerwowe, które regulują trzy rzeczy: **ró
 @male
 **Gdzie co dochodzi.** Czynność okolicy kory zależy od dróg, które się w niej kończą. Do płata grudkowo-kłaczkowego dochodzą impulsy z narządu przedsionkowego. Płat przedni i tylny oraz sąsiednia część dolnej powierzchni półkuli dostają impulsy z rdzenia kręgowego, wprost lub pośrednio.
 
-**Pola czucia somatycznego.** W korze móżdżku są dwa takie pola. W obu układ jest dość ściśle somatotopowy. Łączą się one w obie strony z odpowiednimi polami kory mózgu. Podobnie powiązane z korą móżdżku i mózgu są receptory słuchu i wzroku.
+**Pola czucia somatycznego.** W korze móżdżku są dwa takie pola. **Pole I** (*area I*) leży w płacie przednim i w płaciku prostym. **Pole II** (*area II*) leży na dolnej powierzchni płata środkowego i w płacie tylnym. Do pola I dochodzą impulsy z tej samej połowy ciała, do pola II z obu połów.
 
-@tabela Pola czucia somatycznego w korze móżdżku
-| | Pole I (*area I*) | Pole II (*area II*) |
-| **Gdzie leży** | płat przedni i płacik prosty | dolna powierzchnia płata środkowego i płat tylny |
-| **Skąd odbiera** | z tej samej połowy ciała | z obu połów ciała |
-| **Układ części ciała** | najniżej, w płaciku prostym, głowa; najwyżej kończyna dolna | odwrotny |
+W obu polach układ jest dość ściśle somatotopowy. W polu I najniżej, czyli w płaciku prostym, dochodzą impulsy z głowy, a najwyżej z kończyny dolnej. W polu II układ jest odwrotny. Oba pola łączą się w obie strony z odpowiednimi polami kory mózgu. Podobnie powiązane z korą móżdżku i mózgu są receptory słuchu i wzroku.
 
 @rycina mozdzek-pola | Pola czucia somatycznego w korze móżdżku (*area I, area II*), zaznaczone ciemniejszą barwą: pole I pokazane od góry i z boku, pole II od dołu.
   rodzaj: plansza
@@ -309,11 +296,8 @@ Móżdżek jest włączony w obwody nerwowe, które regulują trzy rzeczy: **ró
   suwak: warstwy
   kroki: s-mozdzek-pola-czucia/ „pole I”; pole-od-dolu/ „pole II”
 
-**Trzy podłużne pasy.** Liczy się też to, do którego [jądra](#jadra-kora) kora wysyła aksony. Przypuszcza się dlatego, że kora działa trzema pasami:
+**Trzy podłużne pasy.** Liczy się też to, do którego [jądra](#jadra-kora) kora wysyła aksony. Przypuszcza się dlatego, że kora działa trzema pasami. Pas przyśrodkowy wpływa na twór siatkowaty rdzenia przedłużonego i na jądra przedsionkowe. Pas pośredni wpływa na jądro czerwienne i twór siatkowaty śródmózgowia. Pas boczny działa przez wzgórze na [ciało prążkowane](34-jadra-istota-biala#podzial-jader) i korę mózgu.
 
-- **przyśrodkowy** wpływa na jądra przedsionkowe i twór siatkowaty rdzenia przedłużonego;
-- **pośredni** – na jądro czerwienne i twór siatkowaty śródmózgowia;
-- **boczny** – przez wzgórze na [ciało prążkowane](34-jadra-istota-biala#podzial-jader) i korę mózgu.
 @/male
 
 ## Komora czwarta (s. 225–229) {#komora4}
@@ -326,65 +310,42 @@ Kształtem przypomina czworościenną piramidę. Podstawa leży z przodu, na grz
 
 Najszersza jest na granicy mostu i rdzenia przedłużonego. Uwypukla się tam po obu stronach zachyłek boczny. W górę zwęża się i przechodzi w wodociąg mózgu. W dół także się zwęża i w dolnej części rdzenia przedłużonego przechodzi w kanał środkowy.
 
-@pojecie tkanka naczyniówkowa | tkanki naczyniówkowej, tkankę naczyniówkową, tkanką naczyniówkową, tkance naczyniówkowej
-@tabela Ściany, zachyłki i otwory komory czwartej; strop od góry ku dołowi
-| Część | Nazwa łacińska | Co trzeba wiedzieć |
-| **ŚCIANA PRZEDNIA – DNO** | | |
-| **dół równoległoboczny** | *fossa rhomboidea* | powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego; [opis i pola dna](18-rdzen-przedluzony-most#dol) |
-| **ŚCIANA TYLNA – STROP, CZĘŚĆ GÓRNA** | | |
-| **1. konary górne móżdżku** | *pedunculi cerebellares superiores* | parzyste |
-| **2. zasłona rdzeniowa górna** | *velum medullare superius* | nieparzysta; rozpięta między konarami |
-| **GRANICA CZĘŚCI STROPU** | | |
-| **3. wierzch** | *fastigium* | krawędź, która wrzyna się w móżdżek; obie części stropu schodzą się tu pod ostrym kątem |
-| **ŚCIANA TYLNA – STROP, CZĘŚĆ DOLNA** | | |
-| **4. grudka** | *nodulus* | płacik robaka |
-| **5. zasłona rdzeniowa dolna** | *velum medullare inferius* | parzysta; po bokach grudki |
-| **6. tkanka naczyniówkowa** | *tela choroidea ventriculi quarti* | nabłonek zrośnięty z oponą miękką, bez tkanki nerwowej |
-| > 7. splot naczyniówkowy | *plexus choroideus ventriculi quarti* | uwypukla się z tkanki naczyniówkowej do wnętrza komory |
-| **ZACHYŁKI** | | |
-| **8. zachyłek boczny** | *recessus lateralis ventriculi quarti* | parzysty; owija się dookoła konaru dolnego móżdżku |
-| **9. zachyłek wierzchu** | *recessus fastigii* | wcina się w istotę białą móżdżku |
-| ~ komora Arancjusza | | drobny zachyłek przed zasuwką |
-| ~ zachyłek pozazasuwkowy | | drobny, za zasuwką; niestały |
-| **OTWORY** | | |
-| **10. otwór pośrodkowy** | *apertura mediana ventriculi quarti (foramen Magendii)* | nieparzysty; dolny koniec komory |
-| **11. otwory boczne** | *aperturae laterales ventriculi quarti (foramina Luschkae)* | dwa; na końcach zachyłków bocznych |
+Komora ma dwie ściany: przednią, czyli dno, i tylną, która tworzy strop. **Dno**, na ogół dość płaskie, to [dół równoległoboczny](18-rdzen-przedluzony-most#dol) (*fossa rhomboidea*). Tworzą go powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego.
 
-@rycina komora4-strop | Strop komory czwartej (*ventriculus quartus*) na przekroju pośrodkowym i od tyłu: części od góry ku dołowi, zachyłki i trzy otwory. Numery jak w tabeli.
-  rodzaj: obraz
-  nalezy: komora4, strop-gorny, strop-dolny
+@pojecie tkanka naczyniówkowa | tkanki naczyniówkowej, tkankę naczyniówkową, tkanką naczyniówkową, tkance naczyniówkowej
+**Strop** składa się z części górnej i dolnej. Łączą się one pod ostrym kątem w krawędzi, która wrzyna się w móżdżek – to **wierzch** (*fastigium*). Część górną tworzą konary górne móżdżku i rozpięta między nimi zasłona rdzeniowa górna. Część dolną tworzą grudka robaka, zasłony rdzeniowe dolne i tkanka naczyniówkowa komory czwartej.
 
 ### Strop – część górna (s. 226–227) {#strop-gorny}
-**Konary górne móżdżku** biegną od móżdżku ku śródmózgowiu i zbliżają się do siebie. ~~(Ich powierzchnię zewnętrzną widać poniżej wzgórków dolnych blaszki pokrywy. Od strony przyśrodkowej graniczy z zasłoną, z boku z konarem środkowym i trójkątem wstęgi.)~~
+**Konary górne móżdżku** (*pedunculi cerebellares superiores*), prawy i lewy, biegną od móżdżku ku śródmózgowiu i zbliżają się do siebie. ~~(Ich powierzchnię zewnętrzną widać poniżej wzgórków dolnych blaszki pokrywy. Od strony przyśrodkowej graniczy z zasłoną, z boku z konarem środkowym i trójkątem wstęgi.)~~
 
-**Zasłona rdzeniowa górna** to cienka trójkątna blaszka istoty białej, szersza u dołu. Dolny brzeg łączy się z istotą białą móżdżku, a górny kąt wskazuje ku blaszce pokrywy. Z tego kąta biegnie w górę pasmo istoty białej – **wędzidełko zasłony rdzeniowej górnej** (*frenulum veli medullaris superioris*). Wchodzi ono między oba wzgórki dolne.
+**Zasłona rdzeniowa górna** (*velum medullare superius*) to cienka, nieparzysta, trójkątna blaszka istoty białej, rozpięta między konarami górnymi. U dołu jest szersza, u góry węższa. Dolny brzeg łączy się z istotą białą móżdżku, a górny kąt wskazuje ku blaszce pokrywy. Z tego kąta biegnie w górę pasmo istoty białej – **wędzidełko zasłony rdzeniowej górnej** (*frenulum veli medullaris superioris*). Wchodzi ono między oba wzgórki dolne.
 
 ~ W dolnych 3/4 zasłonę pokrywa cienka warstwa istoty szarej. Inna nazwa zasłony górnej to zasłona rdzeniowa przednia (*velum medullare anterius*), a dolnej – tylna (*velum medullare posterius*).
 
 ### Strop – część dolna i splot naczyniówkowy (s. 227–228) {#strop-dolny}
 @baza-tez 08-4
-**Grudka** wpukla się do komory poniżej wierzchu, powierzchnią górną i przednią. Górna nie ma istoty szarej i przylega wprost do wyściółki. Przednią pokrywają istota szara i tkanka naczyniówkowa.
+**Grudka** (*nodulus*) wpukla się do komory poniżej wierzchu, powierzchnią górną i przednią. Górna nie ma istoty szarej i przylega wprost do wyściółki. Przednią pokrywają istota szara i tkanka naczyniówkowa.
 
-**Zasłona rdzeniowa dolna** to cienka, parzysta blaszka istoty białej. Od strony przyśrodkowej łączy się z grudką, a z boku z konarem kłaczka. Ma dwa brzegi: wypukły tylny łączy się z istotą białą móżdżku, a przedni przechodzi w nabłonek tkanki naczyniówkowej. Górna powierzchnia zasłony, pokryta wyściółką, tworzy dolną ścianę zachyłka bocznego. Dolna, pokryta oponą miękką, przylega do migdałka.
+**Zasłona rdzeniowa dolna** (*velum medullare inferius*) to cienka, parzysta blaszka istoty białej. Od strony przyśrodkowej łączy się z grudką, a z boku z konarem kłaczka. Ma dwa brzegi: wypukły tylny łączy się z istotą białą móżdżku, a przedni przechodzi w nabłonek tkanki naczyniówkowej. Górna powierzchnia zasłony, pokryta wyściółką, tworzy dolną ścianę zachyłka bocznego. Dolna, pokryta oponą miękką, przylega do migdałka.
 
-**Tkanka naczyniówkowa.** Poniżej grudki i zasłon dolnych strop nie ma już tkanki nerwowej. Zostaje tylko jedna warstwa nabłonka, pozostałość pierwotnej ściany tyłomózgowia, zrośnięta z oponą miękką. Opona wpukla się tu między dolną powierzchnię móżdżku a rdzeń przedłużony. Ta blaszka opony, razem z nabłonkiem albo bez niego, to **tkanka naczyniówkowa komory czwartej**.
+Poniżej grudki i zasłon dolnych strop nie ma już tkanki nerwowej. Zostaje tylko jedna warstwa nabłonka, pozostałość pierwotnej ściany tyłomózgowia, zrośnięta z oponą miękką. Opona wpukla się tu między dolną powierzchnię móżdżku a rdzeń przedłużony. Ta blaszka opony, razem z nabłonkiem albo bez niego, to **tkanka naczyniówkowa komory czwartej** (*tela choroidea ventriculi quarti*).
 
 @pojecie taśma komory czwartej | taśmy komory czwartej, taśmę komory czwartej, taśmą komory czwartej
 Nabłonek ma kształt trójkąta. Górny brzeg przechodzi w grudkę i zasłony dolne, a oba boczne łączą się z rdzeniem przedłużonym. Gdy tkankę naczyniówkową się oderwie, w miejscu przejścia nabłonka w sąsiednie twory zostaje wąski biały pasek – **taśma komory czwartej** (*tenia ventriculi quarti*).
 
 ~ Nabłonek nosi nazwę blaszki naczyniówkowo-nabłonkowej (*lamina choroidea epithelialis*).
 
-**Splot naczyniówkowy komory czwartej** tworzą wężykowate wyniosłości, palczasto rozgałęzione, które wpuklają się z tkanki naczyniówkowej do światła komory. Z wierzchu pokrywa je nabłonek, a w środku jest tkanka łączna opony miękkiej z licznymi naczyniami krwionośnymi. Splot ma kształt **litery T z podwójnym ramieniem pionowym**:
+**Splot naczyniówkowy komory czwartej** (*plexus choroideus ventriculi quarti*) tworzą wężykowate wyniosłości, palczasto rozgałęzione, które wpuklają się z tkanki naczyniówkowej do światła komory. Z wierzchu pokrywa je nabłonek, a w środku jest tkanka łączna opony miękkiej z licznymi naczyniami krwionośnymi.
 
-- **ramię poziome** biegnie wzdłuż dolnego brzegu grudki i zasłon dolnych do zachyłków bocznych. Po obu stronach jego koniec wychodzi przez otwór boczny na powierzchnię brzuszną mózgowia;
-- **ramiona pionowe**, prawe i lewe, biegną strzałkowo niemal do dolnego kąta komory. U góry są od siebie bardziej oddalone, u dołu leżą tuż obok siebie.
+Splot ma kształt **litery T z podwójnym ramieniem pionowym**. Ramię poziome biegnie wzdłuż dolnego brzegu grudki i zasłon dolnych do zachyłków bocznych. Po obu stronach jego koniec wychodzi przez otwór boczny na powierzchnię brzuszną mózgowia. Ramiona pionowe, prawe i lewe, biegną strzałkowo niemal do dolnego kąta komory. U góry są od siebie bardziej oddalone, u dołu leżą tuż obok siebie.
 
 ### Zachyłki i otwory (s. 228–229) {#k4-zachylki}
 @baza-tez 08-4
-Największe są dwa zachyłki:
+Komora czwarta ma kilka zachyłków. Największe to parzysty zachyłek boczny i zachyłek wierzchu.
 
-- **zachyłek boczny**, parzysty – długie, wąskie uwypuklenie, które owija się dookoła konaru dolnego móżdżku. Część splotu naczyniówkowego, która wydostaje się z niego przez otwór boczny, nazywa się koszyczkiem Bochdaleka. ~~(Koniec zachyłka widać na podstawie mózgowia między kłaczkiem, migdałkiem, konarem środkowym móżdżku i rdzeniem przedłużonym. Częściowo przykrywają go włókna nerwów językowo-gardłowego i błędnego.)~~
-- **zachyłek wierzchu** – wąski, ale dość długi w wymiarze poprzecznym. Jego część środkowa leży między zasłoną rdzeniową górną a grudką. Części boczne, prawa i lewa, leżą między konarem górnym móżdżku a zasłoną rdzeniową dolną.
+**Zachyłek boczny** (*recessus lateralis ventriculi quarti*) to długie, wąskie uwypuklenie, które owija się dookoła konaru dolnego móżdżku. Część splotu naczyniówkowego, która wydostaje się z niego przez otwór boczny, nazywa się koszyczkiem Bochdaleka. ~~(Koniec zachyłka widać na podstawie mózgowia między kłaczkiem, migdałkiem, konarem środkowym móżdżku i rdzeniem przedłużonym. Częściowo przykrywają go włókna nerwów językowo-gardłowego i błędnego.)~~
+
+**Zachyłek wierzchu** (*recessus fastigii*) powstaje tam, gdzie komora wcina się ostro w istotę białą móżdżku. Jest wąski, ale dość długi w wymiarze poprzecznym. Jego część środkowa leży między zasłoną rdzeniową górną a grudką. Części boczne, prawa i lewa, leżą między konarem górnym móżdżku a zasłoną rdzeniową dolną.
 
 ~ U dołu komory mogą być jeszcze dwa drobne zachyłki, które dzieli [zasuwka](18-rdzen-przedluzony-most#dol-pola). Przedni, przy ujściu kanału środkowego, to komora Arancjusza. Tylny, niestały, to zachyłek pozazasuwkowy.
 
@@ -394,9 +355,34 @@ Największe są dwa zachyłki:
   widok: s-komora-czwarta-zachylki-otwory
   nalezy: komora4, k4-sciany
 
-Trzy **otwory** w tkance naczyniówkowej łączą komorę z [jamą podpajęczynówkową](40-opony-plyn#pajeczynowka):
-
-- **otwór pośrodkowy** – nieparzysty, w dolnym końcu komory, przy brzegu zasuwki;
-- **otwory boczne** – prawy i lewy, na końcach zachyłków bocznych.
+Trzy **otwory** w tkance naczyniówkowej łączą komorę z [jamą podpajęczynówkową](40-opony-plyn#pajeczynowka). Nieparzysty **otwór pośrodkowy** (*apertura mediana ventriculi quarti*), inaczej *foramen Magendii*, leży w dolnym końcu komory, przy brzegu zasuwki. Dwa **otwory boczne** (*aperturae laterales ventriculi quarti*), inaczej *foramina Luschkae*, leżą na końcach zachyłków bocznych.
 
 ~ We wczesnym życiu płodowym nabłonek całkowicie oddziela komorę od przestrzeni na zewnątrz. Otwory powstają w nim dopiero później.
+
+@tabela Ściany, zachyłki i otwory komory czwartej; strop od góry ku dołowi
+| Część | Nazwa łacińska |
+| **ŚCIANA PRZEDNIA – DNO** | |
+| **dół równoległoboczny** | *fossa rhomboidea* |
+| **ŚCIANA TYLNA – STROP, CZĘŚĆ GÓRNA** | |
+| **1. konary górne móżdżku** | *pedunculi cerebellares superiores* |
+| **2. zasłona rdzeniowa górna** | *velum medullare superius* |
+| **GRANICA CZĘŚCI STROPU** | |
+| **3. wierzch** | *fastigium* |
+| **ŚCIANA TYLNA – STROP, CZĘŚĆ DOLNA** | |
+| **4. grudka** | *nodulus* |
+| **5. zasłona rdzeniowa dolna** | *velum medullare inferius* |
+| **6. tkanka naczyniówkowa** | *tela choroidea ventriculi quarti* |
+| > 7. splot naczyniówkowy | *plexus choroideus ventriculi quarti* |
+| **ZACHYŁKI** | |
+| **8. zachyłek boczny**, parzysty | *recessus lateralis ventriculi quarti* |
+| **9. zachyłek wierzchu** | *recessus fastigii* |
+| ~ komora Arancjusza | |
+| ~ zachyłek pozazasuwkowy, niestały | |
+| **OTWORY** | |
+| **10. otwór pośrodkowy** | *apertura mediana ventriculi quarti* |
+| **11. otwory boczne** | *aperturae laterales ventriculi quarti* |
+
+@rycina komora4-strop | Strop komory czwartej (*ventriculus quartus*) na przekroju pośrodkowym i od tyłu: części od góry ku dołowi, zachyłki i trzy otwory. Numery jak w tabeli.
+  rodzaj: obraz
+  nalezy: komora4, k4-sciany, strop-gorny, strop-dolny
+

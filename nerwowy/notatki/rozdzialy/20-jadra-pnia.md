@@ -34,15 +34,15 @@ W moście twór siatkowaty też zajmuje znaczną część nakrywki. Z tyłu ogra
 ### Jądra tworu siatkowatego (s. 166–168, 243–245) {#siat-jadra}
 Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia przedłużonego i mostu nawet kilkadziesiąt jąder. Tu są opisane tylko niektóre z nich, razem z jądrami śródmózgowia.
 
-**Jądro boczne** (*nucleus lateralis*) leży w rdzeniu przedłużonym, między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu trójdzielnego z tyłu. Prawdopodobnie przekazuje impulsy z rdzenia kręgowego do innych jąder tworu siatkowatego oraz do wzgórza i móżdżku. Ma więc raczej charakter jądra przekaźnikowego i z tego powodu czasem wyłącza się je z tworu siatkowatego.
+**Jądro boczne** (*nucleus lateralis*) leży w rdzeniu przedłużonym, między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu trójdzielnego z tyłu. Prawdopodobnie odbiera impulsy z rdzenia kręgowego i przekazuje je wzgórzu, móżdżkowi i innym jądrom tworu siatkowatego. Ma więc raczej charakter jądra przekaźnikowego i z tego powodu czasem wyłącza się je z tworu siatkowatego.
 
-**Jądro olbrzymiokomórkowe** (*nucleus gigantocellularis*) znajduje się w górnym odcinku rdzenia przedłużonego i w dolnym odcinku mostu. W rdzeniu przedłużonym zajmuje przyśrodkowo-przednią część tworu siatkowatego i ma przed sobą jądro oliwki. W moście leży jeszcze bliżej linii środkowej, aż przy szwie. Jego cechą charakterystyczną są bardzo duże komórki, które wyglądem przypominają neurony ruchowe. Ich aksony biegną do rdzenia kręgowego. Mają duże znaczenie dla oddychania i regulacji napięcia mięśni, wpływają też na odczuwanie bólu.
+**Jądro olbrzymiokomórkowe** (*nucleus gigantocellularis*) leży na przejściu rdzenia przedłużonego w most: w górnym odcinku pierwszego i w dolnym drugiego. W rdzeniu przedłużonym zajmuje przyśrodkowo-przednią część tworu siatkowatego i ma przed sobą jądro oliwki. W moście leży jeszcze bliżej linii środkowej, aż przy szwie. Jego cechą charakterystyczną są bardzo duże komórki, które wyglądem przypominają neurony ruchowe. Ich aksony biegną do rdzenia kręgowego. Mają duże znaczenie dla oddychania i regulacji napięcia mięśni, wpływają też na odczuwanie bólu.
 
 **Jądro miejsca sinawego** (*nucleus loci cerulei*) leży w górnym odcinku mostu i w przylegającej części śródmózgowia, na pograniczu tworu siatkowatego i istoty szarej środkowej. Od otoczenia odróżnia je niebieskawa barwa, którą nadaje duża ilość melaniny. ~~(Melanina pojawia się w jego komórkach dopiero po 4. roku życia.)~~ Komórki jądra są bogate w noradrenalinę. Wysyłają aksony do dużych obszarów ośrodkowego układu nerwowego i są głównym ośrodkiem noradrenergicznym mózgowia.
 
-**Jądro grzbietowe i brzuszne nakrywki** (*nucleus dorsalis et nucleus ventralis tegmenti*) leżą w górnej części mostu, na pograniczu ze śródmózgowiem. Grzbietowe znajduje się w istocie szarej środkowej i ma liczne połączenia z [układem limbicznym](32-kora-limbiczny#uklad-limbiczny).
+**Jądro grzbietowe i brzuszne nakrywki** (*nucleus dorsalis et nucleus ventralis tegmenti*) leżą u góry mostu, tam gdzie zaczyna się śródmózgowie. Grzbietowe znajduje się w istocie szarej środkowej i ma liczne połączenia z [układem limbicznym](32-kora-limbiczny#uklad-limbiczny).
 
-**Jądra szwu** (*nuclei raphes*) ciągną się od rdzenia przedłużonego aż do śródmózgowia i otaczają bezpośrednio szew. Ich komórki zawierają dość dużo serotoniny. U dołu, głównie w rdzeniu przedłużonym, leży **jądro blade** (*nucleus pallidus raphes*), a bardziej z tyłu **jądro ciemne** (*nucleus obscurus raphes*). W moście i w śródmózgowiu znajdują się jądro pośrodkowe i grzbietowe.
+**Jądra szwu** (*nuclei raphes*) leżą tuż przy szwie, od rdzenia przedłużonego aż do śródmózgowia. Ich komórki zawierają dość dużo serotoniny. U dołu, głównie w rdzeniu przedłużonym, leży **jądro blade** (*nucleus pallidus raphes*), a bardziej z tyłu **jądro ciemne** (*nucleus obscurus raphes*). W moście i w śródmózgowiu znajdują się jądro pośrodkowe i grzbietowe.
 
 **Jądro pośrodkowe szwu** (*nucleus medianus raphes*) leży głównie w moście, a w śródmózgowiu zajmuje niewielką, przyśrodkową część nakrywki. **Jądro grzbietowe szwu** (*nucleus dorsalis raphes*) leży w istocie szarej środkowej, w górnym odcinku mostu i w dolnym śródmózgowia. To jedno z największych skupień komórek z serotoniną. Oba jądra należą do głównych ośrodków serotoninowych pnia mózgu. Wysyłają aksony przede wszystkim do międzymózgowia i do półkul mózgu.
 
@@ -81,7 +81,7 @@ Twór siatkowaty rdzenia przedłużonego i mostu łączy się z bardzo wieloma c
 
 **Drogi doprowadzające** przychodzą z rdzenia kręgowego, kory mózgu, międzymózgowia, móżdżku i pokrywy.
 
-1. **Z rdzenia kręgowego** impulsy czuciowe docierają trzema sposobami: bocznicami długich dróg czuciowych, bezpośrednimi połączeniami rdzeniowo-siatkowymi i łańcuchami kilku neuronów, które leżą w rdzeniu kręgowym i w pniu mózgu. Najwięcej aksonów dochodzi, jak się wydaje, do jądra olbrzymiokomórkowego.
+1. **Z rdzenia kręgowego** impulsy czuciowe docierają trzema sposobami: bocznicami długich dróg czuciowych, bezpośrednimi połączeniami rdzeniowo-siatkowymi i łańcuchami kilku neuronów rdzenia kręgowego i pnia mózgu. Najwięcej aksonów dochodzi, jak się wydaje, do jądra olbrzymiokomórkowego.
 2. **Z kory mózgu** dróg jest dość dużo. Wychodzą z różnych jej części i dochodzą do poszczególnych jąder tworu siatkowatego. Te włókna korowo-siatkowe biegną w dużej mierze razem z korowo-rdzeniowymi i korowo-jądrowymi.
 3. **Z międzymózgowia** drogi są bardzo różnorodne. Zaczynają się i we wzgórzu, i w podwzgórzu. Razem z nimi biegną aksony z układu limbicznego.
 4. **Z móżdżku** drogi wychodzą głównie z jego [płata przedniego i tylnego](22-mozdzek#platy). Dochodzą do wszystkich odcinków tworu siatkowatego i wpływają głównie pobudzająco na napięcie mięśni.
@@ -91,7 +91,7 @@ Twór siatkowaty rdzenia przedłużonego i mostu łączy się z bardzo wieloma c
 
 1. **Drogi wstępujące** są liczne. Dochodzą do niemal wszystkich głównych części międzymózgowia i kresomózgowia, także do kory mózgu. Większość zaczyna się w górnej części mostu i w śródmózgowiu. Szczególnie ważne są połączenia noradrenergiczne z jądra miejsca sinawego, serotoninergiczne z jąder szwu i dopaminergiczne ze śródmózgowia.
 2. **Drogi zstępujące**, czyli siatkowo-rdzeniowe, zaczynają się głównie w górnej części mostu i w jądrze olbrzymiokomórkowym. Z mostu biegnie **droga siatkowo-rdzeniowa przednia**, głównie nieskrzyżowana. Z rdzenia przedłużonego biegnie **boczna**, która ma włókna skrzyżowane i nieskrzyżowane. ~~(W opisie [dróg rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia) droga z mostu nosi nazwę przyśrodkowej.)~~ Obie wpływają na motorykę i napięcie mięśni. Niektóre włókna siatkowo-rdzeniowe kontrolują też czynności autonomiczne rdzenia i przewodzenie czucia.
-3. **Drogi domóżdżkowe** pochodzą z różnych części tworu siatkowatego. Najliczniejsze zaczynają się w górnej części mostu i w jądrze bocznym rdzenia przedłużonego.
+3. **Drogi domóżdżkowe** pochodzą z różnych części tworu siatkowatego. Najwięcej wychodzi ich z jądra bocznego i z górnej części mostu.
 
 ### Czynność tworu siatkowatego (s. 169–171) {#siat-czynnosc}
 Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowego układu nerwowego i sam na nie wpływa. Uczestniczy więc w niemal wszystkich czynnościach układu nerwowego, chociaż dokładne mechanizmy nie są poznane. Najwyraźniej wpływa na:
@@ -101,13 +101,13 @@ Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowe
 3. **sen i czuwanie**,
 4. **odczuwanie bodźców czuciowych**.
 
-**Motoryka.** W pniu mózgu można wyróżnić ośrodki, które hamują czynność ruchową, i ośrodki, które ją torują. **Ośrodki hamujące** zajmują znaczną część tworu siatkowatego; mają leżeć w przednio-przyśrodkowych okolicach rdzenia przedłużonego i mostu. **Ośrodki torujące** mają leżeć bardziej z tyłu i z boku, głównie w śródmózgowiu.
+**Motoryka.** W pniu mózgu można wyróżnić ośrodki, które hamują czynność ruchową, i ośrodki, które ją torują. **Ośrodki hamujące** zajmują znaczną część tworu siatkowatego; mają leżeć w przednio-przyśrodkowych okolicach rdzenia przedłużonego i mostu. **Ośrodki torujące** mają leżeć głównie w śródmózgowiu, bardziej z boku i z tyłu.
 
 **Czynności wegetatywne.** Liczne okolice tworu siatkowatego kierują czynnościami układu autonomicznego. **Ośrodki krążenia**, czyli naczynioruchowe i sercowe, leżą w rdzeniu przedłużonym, a u góry sięgają też do mostu. Regulują akcję serca i ciśnienie krwi. Ośrodek, który podwyższa ciśnienie, leży w innej części niż ten, który je obniża.
 
 **Ośrodki oddychania** leżą w odcinku oliwkowym rdzenia przedłużonego. Wyróżniono je, drażniąc tę okolicę u zwierząt doświadczalnych. **Ośrodek wdechu** znajduje się z przodu, **ośrodek wydechu** bardziej z tyłu i nieco wyżej. Oba współpracują rytmicznie pod wpływem wielu czynników. Ważne są impulsy, które nerwy błędne przynoszą z receptorów płuc, i nadrzędny ośrodek w śródmózgowiu lub w moście.
 
-**Ośrodki związane z przewodem pokarmowym i układem moczowym** leżą w dużej mierze w rdzeniu przedłużonym i moście. Należą do nich ośrodek ssania, ośrodek połykania, ośrodki wydzielania gruczołów przewodu pokarmowego, ośrodki zwiększające napięcie jego mięśniówki, ośrodek wymiotny i ośrodki regulujące napięcie pęcherza moczowego.
+**Ośrodki związane z przewodem pokarmowym i układem moczowym** leżą w dużej mierze w rdzeniu przedłużonym i moście. Są to ośrodki ssania, połykania, wydzielania gruczołów przewodu pokarmowego, napięcia jego mięśniówki (zwiększają je), ośrodek wymiotny i ośrodki, od których zależy napięcie pęcherza moczowego.
 
 **Sen i czuwanie.** Od tworu siatkowatego w dużym stopniu zależy rytm snu i czuwania. W górnej jego części, czyli w moście i śródmózgowiu, leżą ośrodki, których drażnienie budzi śpiące zwierzę i wyraźnie aktywuje korę mózgu. Należą one do [układu siatkowatego pobudzającego](#siat-pobudzajacy). Niżej, w dolnej części mostu i w rdzeniu przedłużonym, leżą ośrodki, których drażnienie może wywołać sen.
 
@@ -123,7 +123,7 @@ Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowe
   nalezy: siat-polaczenia, siat-pobudzajacy
 
 ### Układ siatkowaty pobudzający (s. 245) {#siat-pobudzajacy}
-**Układ siatkowaty pobudzający** zaczyna się w tyłomózgowiu. Jego główne ogniwa leżą w przyśrodkowej części tworu siatkowatego nakrywki, w [niskowzgórzu](26-miedzymozgowie#niskowzgorze) i w niektórych jądrach wzgórza. Impulsy dostaje z bocznic długich dróg wstępujących i przekazuje je krótkimi neuronami do międzymózgowia. Stamtąd biegną one dalej do układu limbicznego i do kory mózgu.
+**Układ siatkowaty pobudzający** zaczyna się w tyłomózgowiu. Jego główne ogniwa leżą w przyśrodkowej części tworu siatkowatego nakrywki, w [niskowzgórzu](26-miedzymozgowie#niskowzgorze) i w niektórych jądrach wzgórza. Impulsy dostaje z bocznic długich dróg wstępujących i przekazuje je krótkimi neuronami do międzymózgowia. Stamtąd idą do kory mózgu i do układu limbicznego.
 
 Impulsy z receptorów mają więc dwie drogi do kory: długie drogi czuciowe i układ siatkowaty pobudzający. Układ ten prawdopodobnie odgrywa dużą rolę w regulowaniu snu i czuwania, ma też istotny związek ze świadomością.
 
@@ -136,7 +136,7 @@ W nerwach czaszkowych, tak jak w rdzeniowych, biegną włókna dośrodkowe i od�
 @pojecie jądra początkowe | jądro początkowe, jądrem początkowym, jądra początkowego, jądrach początkowych
 **Włókna dośrodkowe**, czyli czuciowe, to wypustki komórek ze zwojów obwodowych. W mózgowiu kończą się w **jądrach krańcowych** (*nuclei terminationis*), inaczej czuciowych (*nuclei sensorii*). Komórki tych jąder są drugim neuronem i przekazują impulsy do wyższych pięter mózgowia. Zwoje obwodowe nerwów czaszkowych odpowiadają więc zwojom rdzeniowym, a jądra krańcowe – istocie szarej rogów tylnych rdzenia kręgowego.
 
-**Włókna odśrodkowe** dzielą się na dwie grupy, tak jak w nerwach rdzeniowych. Włókna ruchowe unerwiają mięśnie szkieletowe. Włókna układu autonomicznego, prawdopodobnie wyłącznie przywspółczulne, zaopatrują mięśnie gładkie, mięsień sercowy i tkankę gruczołową. Komórki, w których zaczynają się włókna odśrodkowe, tworzą w istocie szarej pnia mózgu **jądra początkowe** (*nuclei originis*).
+**Włókna odśrodkowe** dzielą się na dwie grupy, tak jak w nerwach rdzeniowych. Włókna ruchowe unerwiają mięśnie szkieletowe. Włókna układu autonomicznego, prawdopodobnie wyłącznie przywspółczulne, zaopatrują mięśnie gładkie, mięsień sercowy i tkankę gruczołową. Zaczynają się w skupieniach komórek istoty szarej pnia mózgu, czyli w **jądrach początkowych** (*nuclei originis*).
 
 Jądra początkowe są więc dwojakie. Te, które wysyłają włókna do mięśni szkieletowych, to **jądra ruchowe** (*nuclei motorii*). Te, w których zaczynają się włókna autonomiczne, to **jądra autonomiczne**, czyli przywspółczulne (*nuclei autonomici seu parasympathici*). Jądra ruchowe odpowiadają rogom przednim rdzenia kręgowego, a przywspółczulne – komórkom układu autonomicznego w segmentach krzyżowych.
 
@@ -153,7 +153,7 @@ Jądra początkowe są więc dwojakie. Te, które wysyłają włókna do mięśn
 
 **Jądra czuciowe** są rozrzucone w różnych okolicach rdzenia przedłużonego, mostu i śródmózgowia. Należą do nich jądra czuciowe nerwu trójdzielnego (*nuclei sensorii n. trigemini*), jądro pasma samotnego (*nucleus tractus solitarii*), jądra ślimakowe (*nuclei cochleares*) i jądra przedsionkowe (*nuclei vestibulares*).
 
-Z dwunastu par nerwów czaszkowych tylko osiem ostatnich, V–XII, ma jądra w tyłomózgowiu. Jądra nerwów III i IV leżą w całości w śródmózgowiu – opisuje je [rozdział o śródmózgowiu](24-srodmozgowie#jadra-iii-iv).
+W tyłomózgowiu mają jądra tylko nerwy V–XII, czyli osiem z dwunastu par. Jądra nerwów III i IV leżą w całości w śródmózgowiu – opisuje je [rozdział o śródmózgowiu](24-srodmozgowie#jadra-iii-iv).
 
 @rycina slupy-jader | Zasada układu jąder nerwów czaszkowych (*nuclei nervorum cranialium*) w pniu widzianym od tyłu: dwa słupy ruchowe, pas autonomiczny i pas czuciowy.
   rodzaj: schemat
@@ -264,7 +264,7 @@ Obie części biegną razem w przewodzie słuchowym wewnętrznym. Rozchodzą si�
 ### Jądra ślimakowe (s. 179–180) {#jadra-slimakowe}
 **Część ślimakową** (*pars cochlearis*), czyli nerw ślimakowy, tworzą głównie dośrodkowe wypustki komórek **zwoju spiralnego** (*ganglion spirale*). W mózgowiu dzielą się na odgałęzienia, które kończą się w dwóch jądrach. ~~(Niektóre wypustki biegną dalej, do jąder ciała czworobocznego i wstęgi bocznej.)~~
 
-**Jądro ślimakowe brzuszne** (*nucleus cochlearis ventralis*) leży na pograniczu rdzenia przedłużonego i mostu, przed konarem dolnym móżdżku i przednio-bocznie od niego. ~~(U dołu przylega z boku i od przodu do powierzchni rdzenia przedłużonego, a u góry do istoty białej móżdżku i do jego konaru środkowego.)~~ Jego włókna biegną w stronę przyśrodkową, przed konarem dolnym móżdżku i pasmem rdzeniowym nerwu trójdzielnego. Wchodzą w skład **ciała czworobocznego** (*corpus trapezoideum*), a potem **wstęgi bocznej** (*lemniscus lateralis*).
+**Jądro ślimakowe brzuszne** (*nucleus cochlearis ventralis*) leży na pograniczu rdzenia przedłużonego i mostu, przed konarem dolnym móżdżku i przednio-bocznie od niego. ~~(U dołu przylega z boku i od przodu do powierzchni rdzenia przedłużonego, a u góry do istoty białej móżdżku i do jego konaru środkowego.)~~ Jego włókna kierują się przyśrodkowo i mijają od przodu konar dolny móżdżku oraz pasmo rdzeniowe nerwu trójdzielnego. Wchodzą w skład **ciała czworobocznego** (*corpus trapezoideum*), a potem **wstęgi bocznej** (*lemniscus lateralis*).
 
 Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała czworobocznego, oliwki i wstęgi bocznej. Stamtąd impulsy biegną do wzgórka dolnego pokrywy i do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#powierzchnie).
 
@@ -277,7 +277,7 @@ Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała 
 
 **Jądra przedsionkowe** (*nuclei vestibulares*) są cztery. Przyśrodkowe wypełnia większą część pola przedsionkowego. Dolne, boczne i górne leżą bardziej z boku, jedno nad drugim.
 
-**Jądro przedsionkowe przyśrodkowe** (*nucleus vestibularis medialis*) leży na pograniczu rdzenia przedłużonego i mostu, w istocie szarej środkowej dna komory czwartej, tuż pod powierzchnią pola przedsionkowego. ~~(Na granicy rdzenia przedłużonego i mostu leży między jądrem poprzedzającym nerwu podjęzykowego a jądrami dolnym i bocznym. Niżej z boku ma jądro klinowate dodatkowe, a przyśrodkowo jądro pasma samotnego.)~~
+**Jądro przedsionkowe przyśrodkowe** (*nucleus vestibularis medialis*) leży w istocie szarej środkowej dna komory czwartej, częściowo w rdzeniu przedłużonym, częściowo w moście, tuż pod powierzchnią pola przedsionkowego. ~~(Na granicy rdzenia przedłużonego i mostu leży między jądrem poprzedzającym nerwu podjęzykowego a jądrami dolnym i bocznym. Niżej z boku ma jądro klinowate dodatkowe, a przyśrodkowo jądro pasma samotnego.)~~
 
 **Jądro przedsionkowe dolne** (*nucleus vestibularis inferior*) leży w górnym odcinku rdzenia przedłużonego, wzdłuż zstępujących włókien nerwu przedsionkowego. ~~(U dołu przechodzi w jądro klinowate dodatkowe, u góry w przedsionkowe boczne. Od zachyłka bocznego komory czwartej częściowo oddziela je jądro nadprzedsionkowe, *nucleus supravestibularis*.)~~
 
@@ -291,9 +291,9 @@ Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała 
 @/male
 
 ### Połączenia jąder przedsionkowych (s. 181–182) {#przeds-polaczenia}
-**Drogi doprowadzające.** W jądrach przedsionkowych kończą się przede wszystkim opisane już włókna korzeniowe części przedsionkowej nerwu oraz włókna z móżdżku. Te drugie tworzą **drogę móżdżkowo-przedsionkową** (*tractus cerebellovestibularis*) i zaczynają się głównie w [jądrze wierzchu](22-mozdzek#jadra) i w najstarszej rodowo części kory móżdżku. Oprócz tego do jąder przedsionkowych, a szczególnie do bocznego, dochodzą bocznice niektórych włókien z rdzenia kręgowego i z tworu siatkowatego tyłomózgowia oraz liczne włókna zstępujące z wyższych pięter mózgowia.
+**Drogi doprowadzające.** W jądrach przedsionkowych kończą się przede wszystkim opisane już włókna korzeniowe części przedsionkowej nerwu oraz włókna z móżdżku. Te drugie tworzą **drogę móżdżkowo-przedsionkową** (*tractus cerebellovestibularis*) i zaczynają się głównie w [jądrze wierzchu](22-mozdzek#jadra) i w najstarszej rodowo części kory móżdżku. Jądra przedsionkowe, zwłaszcza boczne, dostają też bocznice niektórych włókien rdzenia kręgowego i tworu siatkowatego tyłomózgowia oraz liczne włókna zstępujące z wyższych pięter mózgowia.
 
-**Drogi odprowadzające** są liczniejsze; tu opisane są tylko niektóre. **Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) biegnie w tylno-przyśrodkowej części konaru dolnego i kończy się w najstarszych rodowo okolicach móżdżku. **Droga przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) przekazuje impulsy z przedsionka do komórek ruchowych [rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia). **Droga przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki). **Drogę przedsionkowo-siatkową** (*tractus vestibuloreticularis*) tworzą rozproszone włókna do różnych jąder tworu siatkowatego.
+**Drogi odprowadzające** są liczniejsze; tu opisane są tylko niektóre. **Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) wchodzi do móżdżku tylno-przyśrodkową częścią konaru dolnego i kończy się w jego najstarszych rodowo okolicach. **Droga przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) prowadzi impulsy z przedsionka do [rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia), do jego komórek ruchowych. **Droga przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki). **Drogę przedsionkowo-siatkową** (*tractus vestibuloreticularis*) tworzą rozproszone włókna do różnych jąder tworu siatkowatego.
 
 **Droga przedsionkowo-wzgórzowa** (*tractus vestibulothalamicus*) ma być drugim neuronem drogi z przedsionka do kory mózgu. Dotąd dokładnie jej nie stwierdzono. Przypuszcza się, że biegnie między wstęgą przyśrodkową a boczną.
 
@@ -323,11 +323,11 @@ Nerw twarzowy (VII) ma część ruchową, czyli nerw twarzowy w ścisłym znacze
 
 Włókna ruchowe zaczynają się w **jądrze nerwu twarzowego** (*nucleus n. facialis*), a przywspółczulne głównie w **jądrze ślinowym górnym** (*nucleus salivatorius superior*). Włókna czuciowe kończą się w [jądrze pasma samotnego](#j-samotne), a częściowo także w jądrze pasma rdzeniowego nerwu trójdzielnego.
 
-**Jądro nerwu twarzowego** nazywa się też jądrem ruchowym nerwu twarzowego (*nucleus motorius n. facialis*). Zaczyna się u dołu na pograniczu mostu i rdzenia przedłużonego. Leży w części grzbietowej mostu, za jądrami ciała czworobocznego. ~~(Z tyłu, a częściowo i z boku, graniczy z jądrem pasma rdzeniowego nerwu trójdzielnego.)~~ Zaopatruje mięśnie wyrazowe, a także mięsień strzemiączkowy, mięsień rylcowo-gnykowy i tylny brzusiec mięśnia dwubrzuścowego.
+**Jądro nerwu twarzowego** nazywa się też jądrem ruchowym nerwu twarzowego (*nucleus motorius n. facialis*). Dolnym końcem sięga granicy rdzenia przedłużonego i mostu. Leży w części grzbietowej mostu, za jądrami ciała czworobocznego. ~~(Z tyłu, a częściowo i z boku, graniczy z jądrem pasma rdzeniowego nerwu trójdzielnego.)~~ Zaopatruje mięśnie wyrazowe, a także mięsień strzemiączkowy, mięsień rylcowo-gnykowy i tylny brzusiec mięśnia dwubrzuścowego.
 
 **Włókna korzeniowe** nie wychodzą z mostu najkrótszą drogą. Najpierw biegną od jądra skośnie ku tyłowi i przyśrodkowo, przez twór siatkowaty. Ten odcinek to **część pierwsza** (*pars prima*) korzenia. Dalej włókna zaginają się ku górze i biegną po przyśrodkowej stronie jądra nerwu odwodzącego, a potem poprzecznie za nim. Tu wypuklają w dnie komory czwartej [wzgórek nerwu twarzowego](18-rdzen-przedluzony-most#dol-pola). Zagięcie dookoła jądra nerwu odwodzącego nazywa się **kolanem nerwu twarzowego** (*genu n. facialis*).
 
-Za kolanem zaczyna się **część druga** (*pars secunda*) korzenia. Kieruje się ku przodowi i w bok, a zarazem ku dołowi, i przebiega obok jądra nerwu twarzowego. Wychodzi na granicy mostu, rdzenia przedłużonego i konaru środkowego móżdżku.
+Za kolanem zaczyna się **część druga** (*pars secunda*) korzenia. Kieruje się ku przodowi i w bok, a zarazem ku dołowi, i przebiega obok jądra nerwu twarzowego. Wychodzi tam, gdzie most styka się z rdzeniem przedłużonym i konarem środkowym móżdżku.
 
 @rycina kolanko-vii | Przekrój mostu na wysokości wzgórka nerwu twarzowego, przód na dole. Kolano nerwu twarzowego (*genu n. facialis*) owija się dookoła jądra nerwu odwodzącego od strony przyśrodkowej i od tyłu.
   rodzaj: schemat
@@ -350,7 +350,7 @@ Włókna korzeniowe wychodzą przeważnie z przyśrodkowej części jądra. Zbie
 @baza-tez 09-5
 Nerw trójdzielny (V) jest mieszany: ma część mniejszą, ruchową, i większą, czuciową. Włókna ruchowe wychodzą z **jądra ruchowego** (*nucleus motorius n. trigemini*).
 
-Włókna czuciowe po wejściu do mózgowia biegną ku tyłowi i nieco przyśrodkowo. Przeważnie dzielą się na krótkie gałęzie wstępujące i znacznie dłuższe zstępujące. Wstępujące kończą się w moście, w **jądrze czuciowym głównym** (*nucleus sensorius principalis n. trigemini*). Zstępujące tworzą **pasmo rdzeniowe** (*tractus spinalis n. trigemini*), które schodzi aż do części szyjnej rdzenia kręgowego. Po jego przyśrodkowej stronie leży **jądro pasma rdzeniowego** (*nucleus tractus spinalis n. trigemini*).
+Włókna czuciowe po wejściu do mózgowia biegną ku tyłowi i nieco przyśrodkowo. Przeważnie dzielą się na krótkie gałęzie wstępujące i znacznie dłuższe zstępujące. Gałęzie wstępujące dochodzą w moście do **jądra czuciowego głównego** (*nucleus sensorius principalis n. trigemini*). Zstępujące tworzą **pasmo rdzeniowe** (*tractus spinalis n. trigemini*), które schodzi aż do części szyjnej rdzenia kręgowego. Po jego przyśrodkowej stronie leży **jądro pasma rdzeniowego** (*nucleus tractus spinalis n. trigemini*).
 
 Odrębna część włókien czuciowych, głównie z trzeciej gałęzi nerwu, kieruje się ku tyłowi i górze, w stronę śródmózgowia. Tworzy **pasmo śródmózgowiowe** (*tractus mesencephalicus n. trigemini*), które dochodzi do **jądra pasma śródmózgowiowego** (*nucleus tractus mesencephalici n. trigemini*).
 
@@ -368,13 +368,13 @@ Odrębna część włókien czuciowych, głównie z trzeciej gałęzi nerwu, kie
   okolica: o-jadra-nerwow-czaszkowych
   widok: s-jadra-nerwu-trojdzielnego
 
-**Jądro ruchowe** leży w środkowym odcinku mostu, w bocznej części tworu siatkowatego, przyśrodkowo od jądra czuciowego głównego. Jego włókna wychodzą ku tyłowi, zataczają łuk i kierują się do przodu i w bok, do miejsca wyjścia z mózgowia. ~~(Przebiegają między jądrem ruchowym a czuciowym głównym.)~~ Jądro unerwia mięśnie I łuku skrzelowego: mięśnie żwaczowe, mięsień żuchwowo-gnykowy, przedni brzusiec mięśnia dwubrzuścowego i napinacz błony bębenkowej.
+**Jądro ruchowe** leży w środkowym odcinku mostu. Zajmuje boczną część tworu siatkowatego, przyśrodkowo od jądra czuciowego głównego. Jego włókna wychodzą ku tyłowi, zataczają łuk i kierują się do przodu i w bok, do miejsca wyjścia z mózgowia. ~~(Przebiegają między jądrem ruchowym a czuciowym głównym.)~~ Jądro unerwia mięśnie I łuku skrzelowego: mięśnie żwaczowe, mięsień żuchwowo-gnykowy, przedni brzusiec mięśnia dwubrzuścowego i napinacz błony bębenkowej.
 
 ~ Przy dolnym biegunie jądra ruchowego, bardziej z tyłu i przyśrodkowo, leży małe jądro zatrójdzielne (*nucleus retrotrigeminalis*). Jego czynności nie znamy.
 
-**Jądro czuciowe główne** nazywa się też jądrem czuciowym górnym (*nucleus sensorius superior n. trigemini*). Leży w środkowym odcinku mostu, w bocznej części tworu siatkowatego. ~~(Z boku od jądra leży u dołu pasmo rdzeniowe, a wyżej konar środkowy móżdżku.)~~ Jego włókna przeważnie krzyżują się w szwie. Wyżej razem z nieskrzyżowanymi tworzą **wstęgę trójdzielną** (*lemniscus trigeminalis*). W moście jest ona odrębnym pęczkiem, a w śródmózgowiu zbliża się do wstęgi przyśrodkowej.
+**Jądro czuciowe główne** nazywa się też jądrem czuciowym górnym (*nucleus sensorius superior n. trigemini*). Leży tuż z boku od ruchowego, na tej samej wysokości mostu. ~~(Z boku od jądra leży u dołu pasmo rdzeniowe, a wyżej konar środkowy móżdżku.)~~ Jego włókna przeważnie krzyżują się w szwie. Wyżej razem z nieskrzyżowanymi tworzą **wstęgę trójdzielną** (*lemniscus trigeminalis*). W moście jest ona odrębnym pęczkiem, a w śródmózgowiu zbliża się do wstęgi przyśrodkowej.
 
-**Jądro pasma rdzeniowego** ciągnie się przez całą długość rdzenia przedłużonego. Dolnym końcem wchodzi do szyjnych segmentów rdzenia kręgowego, a górnym do dolnego odcinka mostu. Jest przede wszystkim ośrodkiem czucia bólu, ciepła i zimna. Z boku od jądra leży jego pasmo.
+**Jądro pasma rdzeniowego** ciągnie się przez całą długość rdzenia przedłużonego. Na dole sięga jeszcze segmentów szyjnych rdzenia kręgowego, a na górze dolnego odcinka mostu. Jest przede wszystkim ośrodkiem czucia bólu, ciepła i zimna. Z boku od jądra leży jego pasmo.
 
 Oprócz włókien nerwu trójdzielnego kończą się w tym jądrze, mniej liczne, włókna nerwów twarzowego (pośredniego), językowo-gardłowego i błędnego. Wychodzące z niego włókna w większości przechodzą na drugą stronę i we wstędze trójdzielnej biegną do wzgórza. Część kończy się w jądrach tworu siatkowatego i w górnym wzgórku blaszki pokrywy.
 
@@ -383,7 +383,7 @@ W paśmie rdzeniowym włókna poszczególnych gałęzi nerwu trójdzielnego ukł
 @male
 **Pasmo rdzeniowe** jest najgrubsze w moście, a ku dołowi stopniowo cieńsze. Kończy się w warstwie granicznej rdzenia kręgowego. Powierzchownie leży tylko u dołu: w górnych segmentach szyjnych, w odcinku podoliwkowym i na wysokości dolnego bieguna oliwki. Wyżej przykrywa je z boku droga rdzeniowo-móżdżkowa tylna, potem także inne drogi konaru dolnego móżdżku. W moście leży jeszcze głębiej i przylega też do konaru środkowego.
 
-**Jądro pasma rdzeniowego** ma trzy części. **Dolna** jest zbudowana jak róg tylny rdzenia kręgowego. Od powierzchni w głąb leżą w niej warstwa brzeżna, istota galaretowata i odpowiednik głowy rogu tylnego. **Pośrednia** leży na wysokości środkowej 1/3 oliwki i nie ma budowy warstwowej. **Górna** znajduje się w najwyższym odcinku rdzenia przedłużonego i w dolnym odcinku mostu.
+**Jądro pasma rdzeniowego** ma trzy części. **Dolna** jest zbudowana jak róg tylny rdzenia kręgowego. Od powierzchni w głąb leżą w niej warstwa brzeżna, istota galaretowata i odpowiednik głowy rogu tylnego. **Pośrednia** leży na wysokości środkowej 1/3 oliwki i nie ma budowy warstwowej. **Górna** zajmuje sam szczyt rdzenia przedłużonego i dolny odcinek mostu.
 @/male
 
 **Jądro pasma śródmózgowiowego** ma mniejszą część w moście, z boku od istoty szarej środkowej, a większą w śródmózgowiu. Dochodzą do niego impulsy z zakończeń czucia głębokiego w mięśniach żwaczowych. Niektórzy przypuszczają, że także z mięśni mimicznych i z mięśni gałki ocznej.
