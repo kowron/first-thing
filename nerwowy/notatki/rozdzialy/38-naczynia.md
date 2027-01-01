@@ -87,7 +87,7 @@ Z tętnic na powierzchni wchodzą do wnętrza rdzenia liczne gałęzie. Dzieli s
 | **3. żyły korzeniowe** | wzdłuż korzeni nerwów rdzeniowych | |
 | > przednie (*vv. radiculares anteriores*) | | głównie powierzchnia przednia rdzenia |
 | > tylne (*vv. radiculares posteriores*) | | powierzchnia tylna |
-| **4. sploty żylne kręgowe wewnętrzne** (*plexus venosi vertebrales interni*) | w kanale kręgowym, w [jamie nadtwardówkowej](40-opony-plyn#trzy-opony) | z żył korzeniowych |
+| **4. sploty żylne kręgowe wewnętrzne** (*plexus venosi vertebrales interni*) | w kanale kręgowym, w [jamie nadtwardówkowej](40-opony-plyn#przestrzenie) | z żył korzeniowych |
 | **5. sploty żylne kręgowe zewnętrzne** (*plexus venosi vertebrales externi*) | na zewnątrz kanału; krew dochodzi do nich przez otwory międzykręgowe | ze splotów wewnętrznych |
 
 Ze splotów wewnętrznych krew odpływa przez otwory międzykręgowe także wprost do żył krzyżowych, lędźwiowych, międzyżebrowych tylnych i do żyły kręgowej.
@@ -222,7 +222,7 @@ Tętnica kręgowa i podstawna to jeden ciąg: dwie tętnice kręgowe łączą si
 
 ## Gałęzie mózgowe tętnicy szyjnej wewnętrznej (s. 423, 428–432; t. III, s. 269, 274) {#szyjna}
 @baza-tez 08-14
-**Tętnica szyjna wewnętrzna** (*a. carotis interna*) wchodzi do czaszki kanałem, który przebija część skalistą kości skroniowej. Następnie wstępuje po trzonie kości klinowej, w bruździe tętnicy szyjnej. Przy wyrostku pochyłym przednim, na krótkim odcinku, oddaje tętnicę oczną, ostro zagina się ku tyłowi i przebija oponę twardą. Potem oddaje jeszcze dwie gałęzie i dzieli się na dwie tętnice końcowe, środkową i przednią mózgu.
+**Tętnica szyjna wewnętrzna** (*a. carotis interna*) wchodzi do czaszki kanałem, który przebija część skalistą kości skroniowej. Następnie wstępuje po trzonie kości klinowej, w bruździe tętnicy szyjnej. Przy wyrostku pochyłym przednim, na krótkim odcinku, przebija oponę twardą, ostro zagina się ku tyłowi i oddaje tętnicę oczną. Potem oddaje jeszcze dwie gałęzie i dzieli się na dwie tętnice końcowe, środkową i przednią mózgu.
 
 @tabela Gałęzie tętnicy szyjnej wewnętrznej, w kolejności odejścia
 | Gałąź | Gdzie odchodzi | Dokąd |

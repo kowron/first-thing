@@ -13,7 +13,7 @@ Rdzeń kręgowy nie wypełnia całego kanału kręgowego, a mózgowie całej jam
 
 **Opona miękka** (*pia mater*) jest oponą wewnętrzną. To cienka błonka, która ściśle powleka mózgowie i rdzeń kręgowy.
 
-Pajęczynówkę i oponę miękką, obie cienkie, obejmuje się też wspólną nazwą opony miękkiej w szerszym znaczeniu (*leptomeninx*), w przeciwieństwie do grubej opony twardej. Łączą je delikatne beleczki z tkanki łącznej. Między beleczkami jest wiele szczelin, które się ze sobą łączą i są wypełnione **płynem mózgowo-rdzeniowym** (*liquor cerebrospinalis*). Wszystkie te szczeliny razem to **jama podpajęczynówkowa** (*cavum subarachnoideale*).
+Pajęczynówkę i oponę miękką, obie cienkie, obejmuje się też wspólną nazwą opony miękkiej (*leptomeninx*), w przeciwieństwie do grubej opony twardej. Łączą je delikatne beleczki z tkanki łącznej. Między beleczkami jest wiele szczelin, które się ze sobą łączą i są wypełnione **płynem mózgowo-rdzeniowym** (*liquor cerebrospinalis*). Wszystkie te szczeliny razem to **jama podpajęczynówkowa** (*cavum subarachnoideale*).
 
 @tabela Trzy opony, od zewnątrz do wewnątrz
 | Opona | Jaka jest | Jak się układa | Naczynia i nerwy |
@@ -47,7 +47,7 @@ Naczynia krwionośne wchodzą w głąb mózgowia i rdzenia i pociągają ze sob�
 
 Im mniejsze naczynie, tym mniejsza przestrzeń wokół niego. Sięga ona do najdrobniejszych tętniczek i żyłek; naczynia włosowate już jej nie mają. Tą drogą płyn z jamy podpajęczynówkowej dostaje się w głąb mózgowia i rdzenia i może pośredniczyć w przemianie materii.
 
-Szczegóły tej wymiany nie są znane. Niektórych substancji z krwi, na przykład pewnych barwników, nie przepuszcza do płynu **bariera** naczyniowo-mózgowa, czyli naczyniowo-rdzeniowa. Zatrzymuje ona też, przynajmniej częściowo, drobnoustroje i obce związki chemiczne. Nowsze badania w ogóle odrzucają wymianę płynu między krwią a tkanką nerwową wzdłuż tych przestrzeni. Zdaniem niektórych ich rola jest tylko mechaniczna: to ruchome środowisko, które ułatwia naczyniom tętnienie.
+Szczegóły tej wymiany nie są znane. Niektórych substancji z krwi, na przykład pewnych barwników, nie przepuszcza do płynu **bariera** naczyniowo-mózgowa, czyli naczyniowo-rdzeniowa. Zatrzymuje ona też, przynajmniej częściowo, drobnoustroje i obce związki chemiczne. Przypuszczalnie tylko przez tę barierę roztwory wnikają do ośrodkowego układu nerwowego, a głównym miejscem ujścia płynu są kosmki pajęczynówki. Nowsze badania w ogóle odrzucają wymianę płynu między krwią a tkanką nerwową wzdłuż tych przestrzeni. Zdaniem niektórych ich rola jest tylko mechaniczna: to ruchome środowisko, które ułatwia naczyniom tętnienie.
 
 @rycina okolonaczyniowa | Przestrzeń okołonaczyniowa wokół naczynia, które z jamy podpajęczynówkowej (*cavum subarachnoideale*) wchodzi w głąb mózgowia. Nad oponą miękką beleczki pajęczynówki.
   rodzaj: schemat
@@ -72,7 +72,7 @@ Od otworu wielkiego w dół blaszki rozdziela **jama nadtwardówkowa** (*cavum e
 
 >? [Po co jest jama nadtwardówkowa] Chroni rdzeń mechanicznie: dzięki niej nie jest on szarpany przy dużych ruchach kręgosłupa. Gdy worek oponowy się poszerza, krew ze splotów zostaje wyciśnięta do naczyń poza kanałem i jama się zmniejsza. Sploty żylne dostosowują się do tych wahań znacznie szybciej niż tkanka tłuszczowa.
 
-**Blaszka wewnętrzna** tworzy długi, obszerny worek. Z zewnątrz jest on szorstki, od wewnątrz gładki i błyszczący. Rdzeń kręgowy leży w nim tylko do granicy między I a II kręgiem lędźwiowym. Niżej worek obejmuje ogon koński i stopniowo się zwęża. W kanale krzyżowym, mniej więcej na wysokości II albo III kręgu, pozornie kończy się tępym, stożkowatym wierzchołkiem – **stożkiem opony twardej** (*conus durae matris*).
+**Blaszka wewnętrzna** tworzy długi, obszerny worek. Z zewnątrz jest on szorstki, od wewnątrz gładki i błyszczący. Rdzeń kręgowy leży w nim tylko do granicy między I a II kręgiem lędźwiowym. Niżej worek obejmuje ogon koński i stopniowo się zwęża. W kanale krzyżowym, mniej więcej na wysokości II albo III kręgu krzyżowego, pozornie kończy się tępym, stożkowatym wierzchołkiem – **stożkiem opony twardej** (*conus durae matris*). Ten poziom w zasadzie nie zależy od tego, gdzie kończy się stożek rdzeniowy.
 
 W rzeczywistości worek ciągnie się dalej jako cienkie włókno, **nić opony twardej** (*filum durae matris*). Tworzą ją wszystkie trzy opony, już złączone, a w środku leży nić końcowa rdzenia. Nić opony twardej schodzi do kości guzicznej, wnika w jej okostną i się z nią zrasta.
 
@@ -91,6 +91,8 @@ Wewnątrz pochewki korzeń przedni i tylny biegną jeszcze osobno. Dzieli je zwy
   nalezy: twarda, przestrzenie, roznice, paj-rdzenia, umocowanie-rdzenia
 
 @male
+Pochewki nie biegną wszędzie w tym samym kierunku. W obu lordozach, szyjnej i lędźwiowej, zwracają się do przodu, a w kifozie piersiowej ku tyłowi. Z wysokością zmienia się też to, jak stromo schodzą w dół.
+
 @tabela Dokąd kierują się pochewki korzeniowe, od góry ku dołowi
 | Odcinek kręgosłupa | Ku przodowi czy ku tyłowi | Ku dołowi |
 | szyjny | wyraźnie ku przodowi (lordoza) | nieco skośnie; tak samo w górnym piersiowym |
@@ -152,10 +154,14 @@ Zwoje nerwu trójdzielnego, twarzowego, językowo-gardłowego i błędnego leż�
 | **podjęzykowy, dodatkowy, błędny, językowo-gardłowy** | grupa tylna; w otworze kości ich onerwie zrasta się z okostną i z właściwą oponą twardą |
 | **twarzowy i przedsionkowo-ślimakowy** | wchodzą do przewodu słuchowego wewnętrznego; wyściela go wypustka opony twardej, a w środku jest też wypustka pajęczynówki, więc nerwy te i tam obmywa płyn |
 | **trójdzielny** | jego zwój leży między blaszkami opony |
-| **bloczkowy** | najdłuższy przebieg w jamie podpajęczynówkowej; jedyny wychodzi po stronie grzbietowej, koło wędzidełka zasłony rdzeniowej górnej. Owija się dookoła konarów mózgu i od dołu wchodzi do namiotu móżdżku: blisko wolnego brzegu, trochę na bok od wyrostka pochyłego tylnego. Dalej biegnie w ścianie bocznej zatoki jamistej |
-| **wzrokowy** | na całej długości otoczony trzema oponami. W kanale wzrokowym są one zrośnięte, dalej aż do gałki ocznej biegną oddzielnie |
-| > skrzyżowanie wzrokowe | leży w zbiorniku skrzyżowania. Stąd wzdłuż nerwu aż do gałki ciągnie się „przestrzeń międzypochwowa”, wypustka jamy podpajęczynówkowej |
+| **bloczkowy** | najdłuższy przebieg w jamie podpajęczynówkowej; od dołu wchodzi do namiotu móżdżku, dalej biegnie w ścianie bocznej zatoki jamistej |
+| **wzrokowy** | na całej długości otoczony trzema oponami |
+| > skrzyżowanie wzrokowe | leży w [zbiorniku skrzyżowania](#zbiorniki) |
 | **opuszka węchowa** | leży w jamie podpajęczynówkowej na blaszce sitowej |
+
+**Nerw bloczkowy** jako jedyny wychodzi po stronie grzbietowej mózgowia, koło wędzidełka zasłony rdzeniowej górnej. Owija się dookoła konarów mózgu i przechodzi na podstawę mózgowia. Do namiotu móżdżku wchodzi blisko jego wolnego brzegu, trochę bocznie od wyrostka pochyłego tylnego.
+
+Opony **nerwu wzrokowego** są w kanale wzrokowym zrośnięte ze sobą i z okostną. Dalej, aż do gałki ocznej, biegną oddzielnie. Ze zbiornika skrzyżowania ciągnie się wzdłuż nerwu do gałki „przestrzeń międzypochwowa”, czyli wypustka jamy podpajęczynówkowej.
 
 ### ~ Naczynia i nerwy opony twardej rdzenia (s. 452–453) {#naczynia-t-rdzenia}
 Tętnice pochodzą z [gałęzi rdzeniowych](38-naczynia#galezie-rdzeniowe), czyli z tego samego źródła co tętnice rdzenia. Żyły uchodzą do splotów żylnych kręgowych wewnętrznych.
@@ -197,15 +203,15 @@ Do opony dochodzą autonomiczne nerwy naczynioruchowe i liczne włókna czuciowe
 | **nerw trójdzielny i nerwy rdzeniowe szyjne C1–C3** | okolica otworu wielkiego. C1–C2 wnikają po przejściu przez otwór szyjny, C2–C3 idą przez przednią część otworu wielkiego |
 | ~ gałęzie szyjnej części pnia współczulnego | biegną razem z powyższymi; do nerwów rdzeniowych szyjnych dochodzą wprost albo od splotów naczyniowych |
 
-Udział nerwu błędnego i podjęzykowego jest mniej pewny; być może dochodzą jeszcze włókna nerwu twarzowego i językowo-gardłowego. Silne pociąganie opony boli, a jej krajanie prawie wcale.
+Udział nerwu błędnego i podjęzykowego jest mniej pewny; być może dochodzą jeszcze włókna nerwu twarzowego i językowo-gardłowego. Jeżeli nerw błędny i podjęzykowy rzeczywiście unerwiają oponę, to prowadzą włókna wsteczne do nerwów rdzeniowych szyjnych. Wrażliwość opony na ból nie jest całkiem wyjaśniona: silniejsze pociąganie boli, a krajanie prawie wcale.
 
-@rycina czucie-opony | Unerwienie opony twardej (*dura mater*): dół przedni, środkowy i tylny na podstawie czaszki od góry, przód u góry, obok kanał kręgowy w przekroju.
+@rycina czucie-opony | Unerwienie opony twardej (*dura mater*): dół przedni, środkowy i tylny na podstawie czaszki od góry, przód u góry, obok kanał kręgowy w przekroju. Numer 1 to gałąź oponowa nerwu szczękowego.
   rodzaj: schemat
   schemat: s-opona-twarda
 
 ## Wypustki opony twardej (s. 455–458) {#wypustki}
 @baza 08-71
-Opona twarda nie tylko wyściela czaszkę, ale też chroni i podpiera mózgowie. Wysyła w tym celu do jamy czaszki cztery płyty. Dwie są duże: strzałkowy **sierp mózgu** między półkulami i poziomy **namiot móżdżku** między półkulami mózgu a móżdżkiem. Tworzą razem wewnętrzny układ napięcia. Niecałkowicie dzielą one jamę czaszki na części i umocowują wielkie odcinki mózgowia. Trzecia wypustka, **sierp móżdżku**, jest znacznie mniejsza. Czwarta, **przepona siodła**, tworzy sklepienie nad przysadką.
+Opona twarda nie tylko wyściela czaszkę, ale też chroni i podpiera mózgowie. Wysyła w tym celu do jamy czaszki cztery płyty. Dwie są duże: strzałkowy **sierp mózgu** między półkulami i poziomy **namiot móżdżku** między półkulami mózgu a móżdżkiem. Tworzą razem wewnętrzny układ napięcia. Niecałkowicie dzielą one jamę czaszki na części i umocowują wielkie odcinki mózgowia. Szczególnie ważne są przed urodzeniem i w młodym wieku, gdy czaszka łatwo się odkształca. Trzecia wypustka, **sierp móżdżku**, jest znacznie mniejsza. Czwarta, **przepona siodła**, tworzy sklepienie nad przysadką.
 
 @tabela Wypustki opony twardej
 | Wypustka | Co oddziela | Przyczep | Zatoki |
@@ -242,11 +248,11 @@ Dołu tylnego namiot nie zamyka całkiem. Z przodu ma wycięcie w kształcie ost
 ### ~ Układ włókien w sierpie i namiocie (s. 457–458) {#wlokna-wypustek}
 W sierpie mózgu są dwa układy włókien. **Promieniowanie przednie** rozchodzi się wachlarzem od grzebienia koguciego. Najkrótsze włókna idą do łuski czołowej, dłuższe do szwu strzałkowego, a najdłuższe tworzą przednią część dolnego brzegu sierpa.
 
-**Promieniowanie tylne** jest znacznie silniejsze. Zaczyna się na guzowatości potylicznej wewnętrznej, na bruździe zatoki poprzecznej i na górnej krawędzi części skalistej. Jego włókna tworzą najpierw górną warstwę namiotu, a w linii pośrodkowej zaginają się ku górze i wchodzą do sierpa. Miejsce, gdzie oba promieniowania się spotykają, jest najcieńsze.
+**Promieniowanie tylne** jest znacznie silniejsze. Zaczyna się na guzowatości potylicznej wewnętrznej, na bruździe zatoki poprzecznej i na górnej krawędzi części skalistej. Jego włókna tworzą najpierw górną warstwę namiotu, a w linii pośrodkowej zaginają się ku górze i wchodzą do sierpa. Przednie z nich tworzą wolny brzeg jego tylnej części. Miejsce, gdzie oba promieniowania się spotykają, jest najcieńsze.
 
 Namiot ma więc dwie zrośnięte warstwy. Górna to poprzeczne włókna promieniowania tylnego. Dolną tworzą włókna podłużne: z boku biegną do górnej krawędzi części skalistej, przyśrodkowo do wyrostka pochyłego przedniego.
 
-Czaszka i opona tworzą razem jedną konstrukcję. Ma to znacznie większe znaczenie w miękkiej czaszce dziecka niż w starości, po skostnieniu szwów.
+Czaszka i opona tworzą razem jedną konstrukcję. Ma to znacznie większe znaczenie w miękkiej czaszce dziecka niż w starości, po skostnieniu szwów. Dla odporności całości ważne są rytmiczne wahania objętości mózgowia, zgodne z tętnieniem serca i z wdechem; najsilniejsze są na sklepieniu i na bocznych ścianach czaszki.
 
 ## Zatoki opony twardej (t. III, s. 465–473) {#zatoki}
 @baza 08-11
@@ -260,7 +266,7 @@ Czaszka i opona tworzą razem jedną konstrukcję. Ma to znacznie większe znacz
 
 Leżą na wewnętrznej powierzchni czaszki, między obiema blaszkami opony twardej, z których powstają. Pierwotnie żyły mózgowia, tak samo jak żyły rdzenia, prowadzą do układu żylnego w jamie nadtwardówkowej. W kanale kręgowym jama ta zostaje. W czaszce obie blaszki się zlewają, a żyły zewnątrzoponowe stają się zatokami.
 
-Ściany zatok są z włóknistej tkanki łącznej opony i nie mają mięśniówki. Są sztywne i odporne na ucisk, dlatego zatoki prawie nie zależą od tego, jak w danej chwili wypełniona jest jama czaszki. Stale są otwarte, ale też nie mogą się zwężać. Zastawek nie mają wcale.
+Ściany zatok są z włóknistej tkanki łącznej opony, od środka wysłane śródbłonkiem, i nie mają mięśniówki. Są sztywne i odporne na ucisk, dlatego zatoki prawie nie zależą od tego, jak w danej chwili wypełniona jest jama czaszki. Stale są otwarte, ale też nie mogą się zwężać. Zastawek nie mają wcale.
 
 Największe zatoki biegną wzdłuż linii przyczepu sierpa mózgu i namiotu móżdżku. Wciskają się w płytkie, szerokie rowki kości, więc ich przebieg widać także na samej czaszce. Od tych rowków zależy ich przekrój – nieco spłaszczony albo trójkątny.
 
@@ -286,7 +292,7 @@ Krew w zatokach płynie na ogół od przodu i góry ku tyłowi i dołowi. Tylko 
 | **GRUPA GÓRNA** | | | |
 | **1. strzałkowa górna** (*sinus sagittalis superior*), nieparzysta | w przyczepie sierpa mózgu, od otworu ślepego do guzowatości potylicznej wewnętrznej | żyły górne mózgu, kilka żył opony twardej, żyły śródkościa | spływ zatok |
 | **2. strzałkowa dolna** (*sinus sagittalis inferior*), nieparzysta | w dolnym, wolnym brzegu sierpa mózgu | żyły sierpa; drobne żyły górnej powierzchni ciała modzelowatego i sąsiednich zakrętów | zatoka prosta |
-| **3. prosta** (*sinus rectus*), nieparzysta | w linii połączenia sierpa mózgu z namiotem móżdżku | żyła wielka mózgu i zatoka strzałkowa dolna (początek), żyły górne móżdżku | spływ zatok |
+| **3. prosta** (*sinus rectus*) | w linii połączenia sierpa mózgu z namiotem móżdżku | żyła wielka mózgu i zatoka strzałkowa dolna (początek), żyły górne móżdżku | spływ zatok |
 | **4. poprzeczna** (*sinus transversus*), parzysta | w umocowanym brzegu namiotu, w bruździe na łusce potylicznej, do kąta sutkowego kości ciemieniowej | spływ zatok; kilka żył móżdżku, żyły kości czaszki | zatoka esowata |
 | **5. esowata** (*sinus sigmoideus*), parzysta | w głębokiej bruździe na kości skroniowej | zatoka poprzeczna; zwykle skalista górna | opuszka górna żyły szyjnej wewnętrznej |
 | **6. potyliczna** (*sinus occipitalis*), nieparzysta lub parzysta | w przyczepie sierpa móżdżku, od spływu zatok w dół | żyły kości czaszki, opony twardej i móżdżku | przez zatoki brzeżne |
@@ -307,7 +313,7 @@ Krew w zatokach płynie na ogół od przodu i góry ku tyłowi i dołowi. Tylko 
 
 1. zatoka strzałkowa górna; równolegle strzałkowa dolna z żyłą wielką mózgu, a z nich zatoka prosta;
 2. spływ zatok;
-3. zatoka poprzeczna, prawa i lewa;
+3. zatoka poprzeczna, prawa i lewa ~~(najczęściej wychodzi ze spływu także zatoka potyliczna, a z niej zatoki brzeżne)~~;
 4. zatoka esowata;
 5. opuszka górna żyły szyjnej wewnętrznej, w otworze szyjnym.
 
@@ -388,7 +394,7 @@ Na przekroju czołowym zatoka ma kształt zbliżony do trójkąta. Ściana przy�
   - **nerw bloczkowy**,
   - **nerw oczny**, pierwsza gałąź nerwu trójdzielnego.
 
-Tętnicę i nerw odwodzący pokrywa śródbłonek zatoki, więc krew je otacza, ale nie obmywa wprost. Do opony twardej przytwierdzają je pasma tkanki łącznej. Nerwy ściany bocznej też nie stykają się z zatoką bezpośrednio, choć nerw oczny oddziela od niej tylko cienka warstwa tkanki.
+Tętnicę i nerw odwodzący pokrywa śródbłonek zatoki, więc krew je otacza, ale nie obmywa wprost. Do opony twardej przytwierdzają je pasma tkanki łącznej. Nerwy ściany bocznej też nie stykają się z zatoką bezpośrednio, choć nerw oczny oddziela od niej tylko cienka warstwa tkanki. ~~(Na przekroju widać jeszcze niżej, u dołu ściany bocznej, nerw szczękowy, drugą gałąź nerwu trójdzielnego.)~~
 
 Tętnica szyjna wewnętrzna wchodzi do zatoki od tyłu. Biegnie w niej esowato do przodu i ku górze, a wychodzi przez ścianę górną. Zaraz potem oddaje tętnicę oczną.
 
@@ -409,12 +415,13 @@ Obie zatoki jamiste, prawą i lewą, łączą poprzeczne przewody żylne: **zato
 | **DOPŁYWY** | |
 | **zatoka klinowo-ciemieniowa** (*sinus sphenoparietalis*) | od kąta klinowego kości ciemieniowej łukiem przyśrodkowo wzdłuż skrzydła mniejszego; uchodzi pod wyrostkiem pochyłym przednim |
 | **żyła oczna górna** (*v. ophthalmica superior*) | z oczodołu |
+| ~ gałąź górna żyły ocznej dolnej | razem z żyłą oczną górną albo osobno |
 | ~ żyła środkowa siatkówki | przeważnie |
 | ~ żyły oponowe, żyły trzonu kości klinowej i jej zatoki, żyły przysadki | |
 | **ODPŁYWY** | |
 | **zatoka skalista górna** (*sinus petrosus superior*) | odpływ tylny górny; biegnie ku tyłowi i bocznie do początku zatoki esowatej, czasem do poprzecznej. Łączy grupę dolną z górną |
 | **zatoka skalista dolna** (*sinus petrosus inferior*) | odpływ dolny, większy od poprzedniego; w swojej bruździe dochodzi do przyśrodkowej części otworu szyjnego i dopiero pod podstawą czaszki uchodzi do żyły szyjnej wewnętrznej |
-| ~ > żyły błędnika (*vv. labyrinthi*), 2–3 | z ucha wewnętrznego przez przewód słuchowy wewnętrzny, przeważnie do zatoki skalistej dolnej |
+| ~ > żyły błędnika (*vv. labyrinthi*), czyli słuchowe wewnętrzne (*vv. auditivae internae*), 2–3 | z ucha wewnętrznego przez przewód słuchowy wewnętrzny, przeważnie do zatoki skalistej dolnej |
 | ~ splot żylny otworu owalnego i splot żylny tętnicy szyjnej wewnętrznej | łączą zatokę jamistą ze splotem skrzydłowym |
 
 @rycina zatoki-podstawa | Zatoki na podstawie czaszki od góry, przód u góry: zatoka jamista (*sinus cavernosus*), zatoki skaliste, poprzeczna i esowata. Zatoka prosta biegnie pośrodku ku spływowi zatok.
@@ -431,7 +438,7 @@ Wszystkie zatoki są jednym układem, więc zamknięcie jednej mogą wyrównać 
 - zatoka jamista z żyłą twarzową, przez żyłę oczną i żyłę kątową;
 - drobne sploty żylne w otworach podstawy czaszki: splot otworu owalnego (*plexus venosus foraminis ovalis*), tętnicy szyjnej wewnętrznej (*plexus venosus caroticus internus*) i kanału nerwu podjęzykowego (*plexus venosus canalis hypoglossi*);
 - splot podstawny ze splotem żylnym kręgowym wewnętrznym, przez otwór wielki;
-- ~ u zarodka i dziecka: drobna żyła przez otwór ślepy, między zatoką strzałkową górną a błoną śluzową jamy nosowej.
+- ~ u zarodka i dziecka: drobna żyła przez otwór ślepy, między zatoką strzałkową górną a żyłami błony śluzowej jamy nosowej; później zanika.
 
 Dzięki nim krew ma ujścia poboczne, ale odpływ zależy wtedy także od krążenia w żyłach na powierzchni czaszki.
 
@@ -482,8 +489,8 @@ Dlatego szerokość **jamy podpajęczynówkowej** jest bardzo różna. Nad wierz
 | **2. podstawny** (*cisterna basalis*) | podstawa mózgu | | |
 | > **1) mostu** (*cisterna pontis*) – największa część | nad stokiem kości potylicznej, do przodu aż do wyrostków pochyłych tylnych | tętnica podstawna | ku tyłowi z jamą podpajęczynówkową rdzenia i zbiornikiem móżdżkowo-rdzeniowym, do przodu z międzykonarowym |
 | >> **a. okalający** (*cisterna ambiens*) | odgałęzia się od zbiornika mostu i idzie dookoła konarów mózgu | | przedłuża się w dwa następne |
-| >>> żyły wielkiej mózgu (*cisterna venae cerebri magnae*) | dookoła tej żyły | żyła wielka mózgu | |
-| >>> ciała modzelowatego (*cisterna corporis callosi*) | na grzbietowej powierzchni ciała modzelowatego | | |
+| >> ~ przedłużenie okalającego: zbiornik żyły wielkiej mózgu (*cisterna venae cerebri magnae*) | dookoła tej żyły | żyła wielka mózgu | |
+| >> ~ przedłużenie okalającego: zbiornik ciała modzelowatego (*cisterna corporis callosi*) | na grzbietowej powierzchni ciała modzelowatego | | |
 | >> **b. dołu bocznego mózgu** (*cisterna fossae lateralis cerebri*), parzysty | odgałęzia się od zbiornika mostu; w dole i bruździe bocznej mózgu | tętnica środkowa mózgu | |
 | > **2) międzykonarowy** (*cisterna interpeduncularis*) | w dole międzykonarowym | część koła tętniczego mózgu | ze zbiornikiem mostu i skrzyżowania |
 | > **3) skrzyżowania** (*cisterna chiasmatis*) | dookoła skrzyżowania wzrokowego | skrzyżowanie wzrokowe | ku tyłowi z międzykonarowym, do przodu z następnym |
@@ -497,7 +504,7 @@ Dlatego szerokość **jamy podpajęczynówkowej** jest bardzo różna. Nad wierz
 
 ~ Zbiorniki są ochroną mózgowia. W głębi dużych zbiorników leżą części filogenetycznie stare, z ośrodkami o podstawowych czynnościach. Miejsca okryte tylko wąską jamą podpajęczynówkową, na przykład biegun płata czołowego i skroniowego, zawierają ośrodki młode, o bardzo zróżnicowanej czynności. Kora jest tam szczególnie narażona na uszkodzenie.
 
-@rycina zbiorniki-podstawy | Zbiorniki na podstawie mózgu od dołu, przód u góry: skrzyżowania, międzykonarowy i mostu (*cisterna pontis*) z tętnicami, które w nich leżą.
+@rycina zbiorniki-podstawy | Zbiorniki na podstawie mózgu od dołu, przód u góry: od skrzyżowania przez międzykonarowy i zbiornik mostu (*cisterna pontis*) do móżdżkowo-rdzeniowego, z boku zbiornik dołu bocznego.
   rodzaj: plansza
   okolica: o-komory-i-zbiorniki
   widok: zbiorniki-podstawy
@@ -530,7 +537,7 @@ U noworodka i małego dziecka są tylko kosmki pajęczynówki. Rozrastają się 
 | **1. beleczkowata tkanka podpajęczynówkowa** | wąską szypułą łączy się z tkanką jamy podpajęczynówkowej |
 | **2. pajęczynówka** | obejmuje warstwę pierwszą |
 | **3. przestrzeń potencjalna** | przedłużenie jamy podtwardówkowej |
-| **4. ścieńczała blaszka opony twardej** | na samym zewnątrz, od strony krwi |
+| **4. ścieńczała blaszka opony twardej** | na samym zewnątrz, od strony krwi; głównie śródbłonek |
 
 Znaczenie ziarnistości nie jest całkiem ustalone. Większość autorów przyjmuje jednak, że są **drogą odpływu płynu mózgowo-rdzeniowego**: płyn przesącza się przez nie do krwi żylnej zatok.
 
@@ -557,7 +564,7 @@ Z oponą miękką łączy się aparat wieszadłowy. Umocowuje on rdzeń, utrzymu
 - **Przyczep przyśrodkowy** jest ciągły: nieprzerwaną linią biegnie po bocznym obwodzie rdzenia, na oponie miękkiej.
 - **Przyczep boczny** jest przerywany, bo brzeg boczny tworzy trójkątne ząbki. Tylko one dochodzą do pajęczynówki i jak pinezki przypinają ją do opony twardej. Przyczepiają się w zasadzie między miejscami przejścia dwóch sąsiednich nerwów rdzeniowych. Brzegi między ząbkami tworzą arkady, swobodnie rozpięte w jamie podpajęczynówkowej.
 
-Więzadło rozdziela korzenie nerwów rdzeniowych: przednie leżą do przodu od niego, tylne ku tyłowi. Bierze udział w ruchach kręgosłupa; na przykład przy zginaniu napina oponę twardą. ~~(Ząbków jest od 17 do 23. Czasem jednego brakuje albo dwa sąsiednie łączą się łukiem nad odejściem pochewki korzeniowej.)~~
+Więzadło rozdziela korzenie nerwów rdzeniowych: przednie leżą do przodu od niego, tylne ku tyłowi. Bierze udział w ruchach kręgosłupa; na przykład przy zginaniu napina się opona twarda. ~~(Ząbków jest od 17 do 23. Czasem jednego brakuje albo dwa sąsiednie łączą się łukiem nad odejściem pochewki korzeniowej.)~~
 
 @rycina wiezadlo-zabkowane | Więzadło ząbkowane (*ligamentum denticulatum*) od przodu, po otwarciu worka opony twardej: ząbki między kolejnymi korzeniami, pośrodku tętnica rdzeniowa przednia.
   rodzaj: plansza
@@ -610,7 +617,7 @@ Splot komory bocznej ma następujące naczynia:
 - **gałęzie naczyniówkowe tylne** (*rami choroidei posteriores*) – od tętnicy tylnej mózgu;
 - **żyła naczyniówkowa** (*v. choroidea*) – zaczyna się w rogu dolnym i przez otwór międzykomorowy uchodzi do żyły wewnętrznej mózgu.
 
-Gdy splot się usunie, w ścianie komory bocznej zostaje wąska, półkolista szczelina. Jej brzegi to taśma naczyniówkowa (*tenia choroidea*) na blaszce przytwierdzonej i prążku krańcowym oraz taśma sklepienia (*tenia fornicis*) na bocznym brzegu sklepienia. Ku przodowi taśma naczyniówkowa przechodzi w taśmę wzgórza.
+Gdy splot się usunie, w ścianie komory bocznej zostaje wąska, półkolista szczelina. Jej brzegi to taśma naczyniówkowa (*tenia choroidea*) na blaszce przytwierdzonej i prążku krańcowym oraz taśma sklepienia (*tenia fornicis*) na bocznym brzegu sklepienia, które przedłuża się w strzępek hipokampa. Taśmy obu sklepień łączą się w płaszczyźnie pośrodkowej. Ku przodowi taśma naczyniówkowa przechodzi w taśmę wzgórza.
 
 Wspólna **tkanka naczyniówkowa przodomózgowia** (*tela choroidea prosencephali*), czyli komory trzeciej, ma kształt trójkąta równoramiennego zwróconego ostrym kątem do przodu. Wypełnia **szczelinę naczyniówkową** (*fissura choroidea*): od dołu jest wzgórze, od góry sklepienie i ciało modzelowate.
 @/male
@@ -621,7 +628,7 @@ Wspólna **tkanka naczyniówkowa przodomózgowia** (*tela choroidea prosencephal
   nalezy: plyn, miekka-mozgowia
 
 ### Jak krąży (s. 466) {#krazenie}
-Drogi krążenia płynu nie są ustalone jednomyślnie. Na ogół można przyjąć, że wywołuje je różnica ciśnień i że płyn przepływa kolejno przez następujące miejsca.
+Drogi krążenia płynu nie są ustalone jednomyślnie, a samo wytwarzanie i krążenie nie jest do końca wyjaśnione. Na ogół przypuszcza się, że płyn porusza się dzięki różnicy ciśnień i przepływa kolejno przez następujące miejsca.
 
 **Droga płynu od miejsca wytwarzania do jamy podpajęczynówkowej:**
 
@@ -641,7 +648,7 @@ Drogi krążenia płynu nie są ustalone jednomyślnie. Na ogół można przyją
   schemat: s-krazenie-plynu
   nalezy: plyn, wytwarzanie
 
->? [Podział pracy] Układ komorowy płyn wytwarza, a jama podpajęczynówkowa go rozprowadza i wykorzystuje.
+>? [Podział pracy] Wynikałoby z tego, że układ komorowy płyn wytwarza, a jama podpajęczynówkowa go rozprowadza i wykorzystuje.
 
 @rycina plyn-kroki | Droga płynu (*liquor cerebrospinalis*) jako ciąg ponumerowanych kroków: od komór bocznych przez trzy otwory komory czwartej do jamy podpajęczynówkowej i trzech dróg odpływu.
   rodzaj: obraz
