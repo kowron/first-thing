@@ -700,3 +700,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowy pomocnik (grafik-programista / średni wysiłek, 2 pkt): wybór, ciąg dalszy – pełna próba wszystkich struktur we wszystkich okolicach na tablecie i telefonie pionowo, naprawa siedmiu znanych przypadków z przeglądu 5B i wszystkiego, co próba znajdzie.
 - Punkty: 7/7 (komory 2; wybór 2; wysyłka, waga, powłoka–schematy po 1).
 - Kolejka: wygląd – resztki z 5B (punkty 2, 8, 11, 14, 15); szósta wysyłka; dwóch recenzentów kodu; wydanie końcowe.
+
+### 01.01 04:42 – decyzje zleceniodawcy: bez rewizji kodu teraz, wydanie przedkońcowe, bez notatek
+- **Rewizji kodu (dwóch recenzentów i poprawki po nich) teraz NIE robimy** – odłożona na czas po resecie tygodniowym. Przypominajka dla zleceniodawcy ustawiona na środę 6 stycznia, 19:00 (tylko przypomnieć, niczego nie zaczynać).
+- **Cel: wydanie przedkońcowe** – wszystko, co gotowe, na prywatną stronę roboczą, żeby szybciej zamknąć atlas. Ciałko bez zmian, dopóki zleceniodawca nie zdecyduje.
+- **Po skończeniu atlasu nie zaczynać notatek** – zatrzymać się, zgłosić gotowość, czekać.
+- Do zamknięcia zostaje: trwające zadania (komory, wybór–ciąg dalszy, powłoka–schematy na telefonie, waga, piąta wysyłka), jeden grafik na resztki wyglądu z przeglądu 5B (punkty 2, 8, 11, 14, 15), wysyłka przedkońcowa (z wyłączonym przyciskiem pomiaru płynności).
