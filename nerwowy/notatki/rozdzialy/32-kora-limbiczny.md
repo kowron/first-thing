@@ -380,7 +380,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
   nalezy: wech-czesci, kora-wechowa
 
 ### Od opuszki do zakrętów haka (s. 361, 365–366) {#wech-czesci}
-**1. Opuszka węchowa** (*bulbus olfactorius*) jest przednią częścią węchomózgowia. To owalny twór barwy szaroczerwonej, nieco spłaszczony od dołu ku górze. Leży na podstawnej powierzchni mózgowia, w przedniej części bruzdy węchowej. Powierzchnią dolną spoczywa na oponach, które oddzielają ją od kości sitowej. Przez otwory blaszki sitowej wchodzą do niej **nerwy węchowe**.
+**1. Opuszka węchowa** (*bulbus olfactorius*) jest przednią częścią węchomózgowia. Kształt tego tworu jest owalny, z lekkim spłaszczeniem od dołu ku górze, a barwa – szaroczerwona. Leży na podstawnej powierzchni mózgowia, w przedniej części bruzdy węchowej. Powierzchnią dolną spoczywa na oponach, które oddzielają ją od kości sitowej. Przez otwory blaszki sitowej wchodzą do niej **nerwy węchowe**.
 
 **2. Pasmo węchowe** (*tractus olfactorius*). Opuszka zwęża się ku tyłowi i przechodzi w pasmo węchowe. Na przekroju poprzecznym jest ono trójkątne. Jeden brzeg zwraca się przyśrodkowo, drugi do boku, a trzeci ku górze, gdzie wnika do bruzdy węchowej. Z tyłu pasmo łączy się z trójkątem węchowym.
 
@@ -389,7 +389,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 **3. Trójkąt węchowy** (*trigonum olfactorium*) ma za sobą istotę dziurkowaną przednią. Oddziela go od niej płytka poprzeczna bruzda. Wzdłuż dwóch pozostałych boków trójkąta biegną białe pasma, czyli **prążki węchowe**, boczny i przyśrodkowy:
 
 - **prążek węchowy boczny** (*stria olfactoria lateralis*) ma dwa ramiona. Ramię przednie odchodzi od pasma węchowego i zmierza skośnie na bok i do tyłu, do **progu wyspy** (*limen insulae*). Tam zaczyna się ramię tylne. Kieruje się ono do tyłu i przyśrodkowo, aż do przedniej powierzchni haka [zakrętu hipokampa](28-polkule#dolna). Łączy się tam z **zakrętem półksiężycowatym i okalającym**;
-- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Przechodzi z pasma węchowego na powierzchnię przyśrodkową półkuli i łączy się z [zakrętem przykrańcowym](#przykrancowy);
+- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Biorąc początek w paśmie węchowym, kieruje się na przyśrodkową powierzchnię półkuli, gdzie uzyskuje połączenie z [zakrętem przykrańcowym](#przykrancowy);
 - **prążek węchowy pośredni** (*stria olfactoria intermedia*) – widoczny tylko niekiedy. To mała wiązka włókien między dwoma poprzednimi, która biegnie z trójkąta ku tyłowi, do **istoty dziurkowanej przedniej**.
 
 ~ Przyśrodkowo od prążka bocznego, między jego ramionami, mieści się istota dziurkowana przednia. Rozdziela je dość wyraźna bruzda. Od strony bocznej prążek przechodzi stopniowo w korę płata czołowego, skroniowego i wyspy.
@@ -469,7 +469,7 @@ U naczelnych, zwłaszcza u człowieka, rozwój kory nowej i ciała modzelowatego
   nalezy: przezroczysta, przykrancowy, przegroda-jadra
 
 ### Przegroda przezroczysta (s. 130, 367–368) {#przezroczysta}
-**Przegroda przezroczysta** (*septum pellucidum*) to cienka ścianka, która oddziela od siebie rogi przednie komór bocznych. Na przekroju pośrodkowym mózgowia widać ją jako mniej więcej trójkątną błonę, rozpiętą między przednimi częściami sklepienia i ciała modzelowatego. Ma trzy brzegi:
+**Przegroda przezroczysta** (*septum pellucidum*) to cienka ścianka, która oddziela od siebie rogi przednie komór bocznych. Na przekroju pośrodkowym mózgowia ma ona postać błony o zarysie w przybliżeniu trójkątnym, która rozciąga się od przedniej części ciała modzelowatego do przedniej części sklepienia. Ma trzy brzegi:
 
 - **brzeg górny** jest najdłuższy. Przyczepia się do **pnia ciała modzelowatego**, a w jego **kolanie** przechodzi w brzeg przednio-dolny;
 - **brzeg przednio-dolny** schodzi wzdłuż **dzioba ciała modzelowatego** i blaszki dziobowej do **spoidła przedniego**;
@@ -481,7 +481,7 @@ Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pelluc
 **Zakręt przykrańcowy** (*gyrus paraterminalis*), zwany też zakrętem podspoidłowym (*gyrus subcallosus*), leży na powierzchni przyśrodkowej półkuli, poniżej dzioba ciała modzelowatego i przed blaszką krańcową. Z przodu **bruzda przywęchowa tylna** (*sulcus parolfactorius posterior*) oddziela go od pola podspoidłowego. Ku dołowi przechodzi w zakręt przekątny istoty dziurkowanej przedniej.
 
 ### Jądra i połączenia przegrody (s. 368) {#przegroda-jadra}
-Przegroda jest ważnym ośrodkiem układu limbicznego. Ma kilka grup komórek. Dwie największe to **jądro przyśrodkowe** (*nucleus medialis septi*) oraz **jądro boczne** (*nucleus lateralis septi*). Oba leżą u człowieka w zakręcie przykrańcowym. ~~(Jądro przyśrodkowe odpowiada w znacznym stopniu jądru ramienia pionowego pasma przekątnego; jądro ramienia poziomego jest w zakręcie przekątnym. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
+Przegroda jest ważnym ośrodkiem układu limbicznego. Ma kilka grup komórek. Dwie największe to **jądro przyśrodkowe** (*nucleus medialis septi*) oraz **jądro boczne** (*nucleus lateralis septi*). Oba leżą u człowieka w zakręcie przykrańcowym. ~~(Jądro ramienia pionowego pasma przekątnego to w dużej mierze odpowiednik jądra przyśrodkowego, natomiast w zakręcie przekątnym znajduje się jądro ramienia poziomego. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
 
 Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają włókna odprowadzające z przegrody, a najczęściej także doprowadzające:
 
@@ -491,7 +491,7 @@ Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają 
 
 ## Płat limbiczny (s. 326–327, 368–375) {#plat-limbiczny}
 @baza 08-22
-**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy ~~(także: część środkowa węchomózgowia, *pars centralis rhinencephali*)~~, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Przednio-dolny koniec sierpa leży poniżej dzioba ciała modzelowatego, a tylno-dolny w płacie skroniowym.
+**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy ~~(także: część środkowa węchomózgowia, *pars centralis rhinencephali*)~~, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Sierp ma dwa końce: przednio-dolny sięga pod dziób ciała modzelowatego, tylno-dolny znajduje się w płacie skroniowym.
 
 Na całej długości płat dzieli się na dwa pasy nierównej szerokości. **Pas obwodowy**, czyli zewnętrzny, jest szerszy i tworzą go zakręty widoczne na [powierzchni przyśrodkowej i dolnej półkuli](28-polkule#przysrodkowa). **Pas dośrodkowy**, czyli wewnętrzny, jest prawie całkowicie ukryty w bruzdach.
 
@@ -535,7 +535,7 @@ Strzępek przykrywa niekiedy prawie cały zakręt zębaty; czasami przeciwnie, s
 Przedni odcinek zakrętu zębatego nie jest już karbowany i zagina się pod kątem. Dalej biegnie już tylko jako wąskie pasmo po powierzchni haka, ku górze i nieco ku tyłowi. To **rąbek haka** (*limbus unci*, inaczej *limbus Giacomini*). Jego dolnego odcinka, czyli części ukrytej (*pars occulta*), nie widać z zewnątrz. Odcinek górny, część odkryta (*pars aperta*), wychodzi na powierzchnię przyśrodkową i górną haka. Rąbek dzieli hak na dwie części: tylną, czyli **zakręt śródrąbkowy** (*gyrus intralimbicus*), i przednią, czyli **zakręt hakowy** (*gyrus uncinatus*).
 @/male
 
-**4. Zakręty Andrzeja Retziusa**, czyli *gyri Andreae Retzii*, to okrągławe wyniosłości w tylnej części zakrętu hipokampa, poniżej ciała modzelowatego. Są częścią hipokampa, która uwypukla się na powierzchni mózgowia. Nie są stałe: występują mniej więcej w połowie przypadków, w liczbie od 1 do 7. ~~(Przeważnie pojawiają się wtedy, gdy zakręt tasiemeczkowy jest słabo zaznaczony. Gdy jest ich kilka, leżą zwykle w jednym szeregu, tuż poza zakrętem zębatym i tasiemeczkowym.)~~
+**4. Zakręty Andrzeja Retziusa**, czyli *gyri Andreae Retzii*, to wyniosłości o okrągławym kształcie, położone pod ciałem modzelowatym, na tylnym odcinku zakrętu hipokampa. Są częścią hipokampa, która uwypukla się na powierzchni mózgowia. Nie są stałe: występują mniej więcej w połowie przypadków, w liczbie od 1 do 7. ~~(Przeważnie pojawiają się wtedy, gdy zakręt tasiemeczkowy jest słabo zaznaczony. Gdy jest ich kilka, leżą zwykle w jednym szeregu, tuż poza zakrętem zębatym i tasiemeczkowym.)~~
 
 @rycina zakrety-pod-platem | Drobne zakręty poniżej płata ciała modzelowatego (*splenium corporis callosi*), od strony przyśrodkowej; przód po prawej.
   rodzaj: plansza
