@@ -88,7 +88,7 @@ Mała czcionka nie zwalnia z rycin.
 | ~ nerw potyliczny mniejszy | C2 | |
 ```
 
-Na początku pierwszej komórki: `>` – gałąź, `>>` – gałąź gałęzi, `~` – pozycja drobna (cały wiersz mały); można łączyć `> ~`. Puste komórki wolno zostawić. `@tabela Tytuł` nieobowiązkowe.
+Na początku pierwszej komórki: `>` – gałąź, `>>` – gałąź gałęzi, `~` – pozycja drobna (cały wiersz mały); można łączyć w dowolnej kolejności: `> ~` i `~ >` to drobna gałąź, `>> ~` i `~ >>` – drobna gałąź gałęzi. Puste komórki wolno zostawić. `@tabela Tytuł` nieobowiązkowe.
 
 ## 4. Baza
 
