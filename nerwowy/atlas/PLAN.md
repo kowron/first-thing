@@ -706,3 +706,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - **Cel: wydanie przedkońcowe** – wszystko, co gotowe, na prywatną stronę roboczą, żeby szybciej zamknąć atlas. Ciałko bez zmian, dopóki zleceniodawca nie zdecyduje.
 - **Po skończeniu atlasu nie zaczynać notatek** – zatrzymać się, zgłosić gotowość, czekać.
 - Do zamknięcia zostaje: trwające zadania (komory, wybór–ciąg dalszy, powłoka–schematy na telefonie, waga, piąta wysyłka), jeden grafik na resztki wyglądu z przeglądu 5B (punkty 2, 8, 11, 14, 15), wysyłka przedkońcowa (z wyłączonym przyciskiem pomiaru płynności).
+
+### 01.01 04:47 – piąta wysyłka weszła
+- Strona robocza (prywatna): wersja `1798775144-c8c8`, 307 plików (270 wydania + 37 `atlas-wzor/`), budowa z `9cd1455`; wysłano 26 plików, usunięto 0. Wiersz w `STAN.md`: `8553484`. Sprawdziłem sam: wersja i prywatność się zgadzają.
+- Bramki: scalenie 0 błędów; 57/57 okolic na tablecie i telefonie; 225 wyborów, 0 uwag; 8 schematów × 3 układy w porządku; telefon 360×780 – po 8 nazw na całej postaci i w czterech okolicach, po wyborze 6 (w splocie ramiennym po wyborze nerwu promieniowego tylko 3); schemat na cały ekran i powrót działają. Pierwsze otwarcie ok. 5 s (maszyna bez karty graficznej).
+- Co weszło: nowa głowa, zachowanie po wyborze, telefon poziomo, rdzeń, tułów, mózgowie–szyja–spacer, kadry międzymózgowia, wygląd zmysłów (kość skroniowa – pierwszy widok, skóra, nerwy oczodołu), kościec w naturalnych barwach, nazwy na telefonie. Nie weszło: nowe widoki kości skroniowej, późniejsze kadry (skóra), nic z trwających prac.
+- Do poprawienia z raportu: komentarz w `dane/nerwy/kosc_skroniowa.py:24` zgłaszany przez kontrolę tekstu na źródłach; oderwany pęk włókien w Oczodole.
+- Nowy pomocnik (średni wysiłek, 1 pkt): trzy usterki danych – pęk włókien w Oczodole, „Nerwy węchowe” podmieniające preparat nosa, komentarz w źródłach.
+- Punkty: 7/7 (komory 2; wybór 2; waga, powłoka–schematy, usterki danych po 1).
+- Kolejka: grafik na wygląd (nos i mięsień skroniowy w Twarzy, drogi długie, rdzeń) po komorach; wysyłka przedkońcowa.
