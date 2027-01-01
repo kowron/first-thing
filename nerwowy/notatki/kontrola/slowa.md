@@ -3,7 +3,7 @@
 ## Zakres
 Porównany stan po kontrolach K1–K5 ze stanem po przeróbce. Obejrzana cała różnica, zdanie po zdaniu, we wszystkich 14 rozdziałach. Liczona jest każda zmieniona całość: zdanie, komórka tabeli albo kilka sąsiednich zdań zmienionych razem.
 
-W książce (rozpoznany tekst, bez obrazów stron) sprawdzone miejsca sporne: istota galaretowata, ośrodki hamujące, jądro pola Forela, prążek węchowy przyśrodkowy, połączenia jądra bocznego grzbietowego, czynność jądra oliwki.
+Miejsca sporne sprawdzone na obrazach stron: istota galaretowata (s. 70), ośrodki hamujące (s. 169), jądro pola Forela (s. 298). Tylko w rozpoznanym tekście: prążek węchowy przyśrodkowy, połączenia jądra bocznego grzbietowego, czynność jądra oliwki. Pozostałe zdania porównane z wersją sprzed przeróbki, bez zaglądania do książki.
 
 | Rozdział | Obejrzane | Poprawione |
 |---|---|---|
