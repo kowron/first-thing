@@ -390,3 +390,8 @@
   - Po przybliżeniu palcami telefon wchodzi do okolicy, w której leży widoczny wycinek, a nie do małej obok (bark przy 6× dawał Szyję głęboką z jedną nazwą).
   - „Rozłóż na schemat” z karty nerwu: schemat na całym ekranie, karta wraca po dotknięciu (przedtem zasłaniała dolną połowę).
   - Telefon poziomo: po wyborze nerwu w okolicy wysokiej i wąskiej (ramię, podudzie, tułów) model stoi po lewej, a do czterech nazw w jednej kolumnie obok karty, także po dotknięciu na modelu; `ciasno=` nie jest już do tego potrzebne.
+
+### Kadry zmysłów i mózgowia (po przeglądzie, tura 5A) – skończone
+- Poprawione polami widoków: trąbka słuchowa (od boku, od gardła, od dołu, przekrój wzdłuż), brzeg języka, kąt przyśrodkowy oka, ucho na tablecie w pionie (7 widoków), komora trzecia (5), międzymózgowie (3), skóra „warstwy rozsunięte”. Arkusz: `wizja/kadry-zmysly-mozgowie-przed-po.jpg`.
+- `widoki`, `wybor` (tablet, pion, telefon), `obrot tablet dotyk`, `kontrola`, `nazwiska`. Zostają 3 uwagi sprzed zmiany: telefon – po wyborze jądra ogoniastego kadr 0,45 skali okolicy (dwa miejsca); pion – powieki: „dotknięcie pola na przekroju: widok zmienił się na calosc”.
+- Do silnika / brył: zbliżenie po wyborze potrafi uciąć przygaszony preparat; „cieśń trąbki słuchowej” po wyborze nic nie podświetla; telefon pionowo: przekroje komory trzeciej ucięte z boków (celowe zbliżenie).
