@@ -32,7 +32,7 @@ Gałąź rdzeniowa już przy wejściu do kanału kręgowego zaopatruje jego ści
 | **tętnica korzeniowa przednia** (*a. radicularis anterior*) | na przednią powierzchnię rdzenia; jej gałąź wstępująca i zstępująca wchodzą w skład tętnicy rdzeniowej przedniej |
 | **tętnica korzeniowa tylna** (*a. radicularis posterior*) | z korzeniem grzbietowym do rdzenia; jej gałąź wstępująca i zstępująca wchodzą przeważnie w skład tętnicy rdzeniowej tylnej |
 
-Tętnice korzeniowe mają w różnych segmentach bardzo różną wielkość. Spora ich część kończy się już w korzeniach. Często nie ma ich wcale: gałąź rdzeniowa rozpada się wtedy na krótkie gałązki i nie sięga dalej niż do zwoju rdzeniowego. Tylko niektóre dochodzą aż do rdzenia i biorą udział w jego unaczynieniu. ~~(Średnio jest ich 6–8 przednich i 4–8 tylnych.)~~ Najwięcej wnika w odcinku szyjnym, a stosunkowo najmniej w piersiowym.
+Tętnice korzeniowe mają w różnych segmentach bardzo różną wielkość. Spora ich część kończy się już w korzeniach. Często nie ma ich wcale: gałąź rdzeniowa rozpada się wtedy na krótkie gałązki i nie sięga dalej niż do zwoju rdzeniowego. Tylko niektóre dochodzą aż do rdzenia i biorą udział w jego unaczynieniu. ~~(Średnio jest ich 6–8 przednich i 4–8 tylnych.)~~ Najliczniej wnikają w odcinku szyjnym, stosunkowo zaś najskąpiej w piersiowym.
 
 Największa z przednich to **tętnica korzeniowa wielka** (*a. radicularis magna*). Leży zwykle na granicy części piersiowej i lędźwiowej rdzenia, przeważnie po stronie lewej. Tętnice korzeniowe tylne nie są tak duże jak przednie.
 
@@ -41,7 +41,7 @@ Największa z przednich to **tętnica korzeniowa wielka** (*a. radicularis magna
 
 **Tętnica rdzeniowa przednia** (*a. spinalis anterior*) zaczyna się nieco poniżej początku tętnicy podstawnej. Schodzi skośnie po przedniej powierzchni rdzenia przedłużonego. Po krótkim przebiegu prawa i lewa łączą się w **jedno, nieparzyste naczynie**. Schodzi ono wzdłuż szczeliny pośrodkowej przedniej rdzenia, ale nie wchodzi do środka.
 
-**Tętnica rdzeniowa tylna** (*a. spinalis posterior*) odchodzi od tętnicy kręgowej nieco niżej niż przednia. Przechodzi na tylną powierzchnię rdzenia przedłużonego, a potem schodzi w kanale kręgowym. Pozostaje **parzysta**. W górnych segmentach szyjnych biegnie po obu stronach na powierzchni sznura tylnego. Niżej miejscami dzieli się na dwie gałęzie, między którymi wchodzą korzenie grzbietowe:
+**Tętnica rdzeniowa tylna** (*a. spinalis posterior*) bierze początek z tętnicy kręgowej, trochę poniżej miejsca odejścia przedniej. Przechodzi na tylną powierzchnię rdzenia przedłużonego, a potem schodzi w kanale kręgowym. Pozostaje **parzysta**. W górnych segmentach szyjnych biegnie po obu stronach na powierzchni sznura tylnego. Niżej miejscami dzieli się na dwie gałęzie, między którymi wchodzą korzenie grzbietowe:
 
 - **gałąź przyśrodkowa**, mniejsza – leży na powierzchni sznura tylnego;
 - **gałąź boczna**, grubsza, właściwe przedłużenie tętnicy – biegnie bocznie i do przodu od miejsca, w którym korzenie grzbietowe wnikają do rdzenia.
@@ -90,7 +90,7 @@ Z tętnic na powierzchni wchodzą do wnętrza rdzenia liczne gałęzie. Dzieli s
 | **4. sploty żylne kręgowe wewnętrzne** (*plexus venosi vertebrales interni*) | w kanale kręgowym, w [jamie nadtwardówkowej](40-opony-plyn#przestrzenie) | z żył korzeniowych |
 | **5. sploty żylne kręgowe zewnętrzne** (*plexus venosi vertebrales externi*) | na zewnątrz kanału; krew dochodzi do nich przez otwory międzykręgowe | ze splotów wewnętrznych |
 
-Ze splotów wewnętrznych krew odpływa przez otwory międzykręgowe także wprost do żył krzyżowych, lędźwiowych, międzyżebrowych tylnych i do żyły kręgowej.
+Sploty wewnętrzne mają przez otwory międzykręgowe także bezpośredni odpływ – do żył krzyżowych, lędźwiowych i międzyżebrowych tylnych oraz do żyły kręgowej.
 
 @rycina zyly-rdzenia | Żyły rdzenia kręgowego (*vv. spinales*) – schemat; krew płynie od prawej ku lewej, do splotów żylnych kręgowych wewnętrznych.
   rodzaj: schemat
@@ -150,7 +150,7 @@ Tętnica kręgowa i podstawna to jeden ciąg: dwie tętnice kręgowe łączą si
 | **1. tętnica rdzeniowa tylna** (*a. spinalis posterior*) | nieco niżej niż rdzeniowa przednia | grzbietowa powierzchnia rdzenia przedłużonego, dalej rdzeń kręgowy |
 | > ~ gałąź wstępująca | w jamie czaszki, zazwyczaj | powierzchnia komorowa rdzenia przedłużonego |
 | > ~ inne gałęzie | w jamie czaszki | głównie pęczki smukły i klinowaty, pasmo rdzeniowe nerwu trójdzielnego i jego jądra |
-| **2. tętnica rdzeniowa przednia** (*a. spinalis anterior*) | zwykle na wysokości górnej lub środkowej części oliwki | brzuszna powierzchnia rdzenia przedłużonego, dalej rdzeń kręgowy |
+| **2. tętnica rdzeniowa przednia** (*a. spinalis anterior*) | zwykle na poziomie oliwki – jej górnej albo środkowej części | brzuszna powierzchnia rdzenia przedłużonego, dalej rdzeń kręgowy |
 | **3. tętnica dolna tylna móżdżku** (*a. cerebelli inferior posterior*) | z bocznej ściany, najczęściej na wysokości dolnego bieguna oliwki | rdzeń przedłużony, korzenie nerwów IX i X, móżdżek, splot naczyniówkowy komory czwartej |
 | > gałąź przyśrodkowa (*ramus medialis*) | końcowa | wzdłuż dolnej części robaka |
 | > gałąź boczna (*ramus lateralis*) | końcowa | dolna powierzchnia półkuli móżdżku |
@@ -165,7 +165,7 @@ Tętnica kręgowa i podstawna to jeden ciąg: dwie tętnice kręgowe łączą si
 
 ~ Parzyste początki tętnic rdzeniowych przednich i końcowe odcinki tętnic kręgowych tworzą razem, w postaci typowej, równoległobok wydłużony pionowo – **koło tętnicze rdzenia przedłużonego** (*circulus arteriosus medullae oblongatae*). Może w nim powstać krążenie poboczne, gdy zamknie się tętnica kręgowa albo rdzeniowa przednia. Gałęzie tętnicy rdzeniowej przedniej układają się na piramidach w sieć naczyniową. Z tej sieci i wprost z tętnicy wchodzą w głąb rdzenia przedłużonego liczne odgałęzienia.
 
-**Tętnica dolna tylna móżdżku** jest zwykle najgrubszą gałęzią tętnicy kręgowej i ma charakterystyczny, kręty przebieg. Odchodzi z boku, mniej więcej na tym samym poziomie co rdzeniowa przednia. Zwykle wstępuje najpierw skośnie po bocznej powierzchni rdzenia przedłużonego, obok korzeni nerwu błędnego i językowo-gardłowego. Dochodzi do dolnego brzegu mostu. Poniżej korzeni nerwu twarzowego i przedsionkowo-ślimakowego zagina się łukowato w dół i przechodzi na konar dolny móżdżku. Tam dzieli się na dwie gałęzie, przyśrodkową i boczną.
+**Tętnica dolna tylna móżdżku** jest zwykle najgrubszą gałęzią tętnicy kręgowej i ma charakterystyczny, kręty przebieg. Odchodzi z boku, mniej więcej na tym samym poziomie co rdzeniowa przednia. Zwykle wstępuje najpierw skośnie po bocznej powierzchni rdzenia przedłużonego, obok korzeni nerwu błędnego i językowo-gardłowego. Dochodzi do dolnego brzegu mostu. Poniżej korzeni nerwu twarzowego i przedsionkowo-ślimakowego zagina się łukowato w dół i przechodzi na konar dolny móżdżku. Na nim rozwidla się w gałąź przyśrodkową i boczną.
 
 ### Tętnica podstawna (s. 423, 425–426; t. III, s. 307) {#t-podstawna}
 **Tętnica podstawna** (*a. basilaris*) wstępuje w bruździe podstawnej mostu. Kończy się w dole międzykonarowym, gdzie dzieli się na dwie tętnice tylne mózgu. ~~(Zazwyczaj nie leży dokładnie pośrodku, lecz wygina się w bok.)~~
@@ -280,7 +280,7 @@ Wśród tętnic prążkowiowych rozróżnia się zwykle **przyśrodkowe i boczne
 ### Tętnica przednia mózgu (s. 431–432; t. III, s. 276) {#t-przednia}
 **Tętnica przednia mózgu** (*a. cerebri anterior*) odchodzi od szyjnej wewnętrznej prawie pod kątem prostym. Biegnie przyśrodkowo nad nerwem wzrokowym i wchodzi do szczeliny podłużnej mózgu. Od tego miejsca prawa i lewa idą obok siebie. Najpierw leżą do przodu od blaszki krańcowej, potem zataczają łuk dookoła **kolana ciała modzelowatego**. Dalej biegną ku tyłowi po górnej powierzchni jego pnia i płata. Kończą się, zespalając się zwykle z tętnicą tylną mózgu.
 
-**Tętnica łącząca przednia** (*a. communicans anterior*) to przeważnie krótkie zespolenie obu tętnic przednich mózgu, poprzeczne albo skośne. Leży przy wejściu do szczeliny podłużnej, do przodu i ku górze od skrzyżowania wzrokowego.
+**Tętnica łącząca przednia** (*a. communicans anterior*) to przeważnie krótkie zespolenie obu tętnic przednich mózgu, poprzeczne albo skośne. Znajduje się u wejścia do szczeliny podłużnej, ku przodowi i górze względem skrzyżowania wzrokowego.
 
 @tabela Gałęzie tętnicy przedniej mózgu, w kolejności odejścia
 | Gałąź | Którędy biegnie | Co zaopatruje |
@@ -361,7 +361,7 @@ Do móżdżku dochodzą **trzy parzyste tętnice**. Każda dzieli się przeważn
 @tabela Tętnice móżdżku
 | Tętnica | Od czego odchodzi | Co zaopatruje w móżdżku |
 | **1. dolna tylna móżdżku** (*a. cerebelli inferior posterior*) | kręgowa | tylne płaciki robaka dolnego i przylegające części półkuli |
-| **2. dolna przednia móżdżku** (*a. cerebelli inferior anterior*) | podstawna | przednie, czasami też boczne okolice dolnej powierzchni półkuli: kłaczek oraz przednia część migdałka, płacika dwubrzuścowego i półksiężycowatego dolnego |
+| **2. dolna przednia móżdżku** (*a. cerebelli inferior anterior*) | podstawna | na dolnej powierzchni półkuli okolice przednie, niekiedy także boczne – kłaczek, a także przód migdałka oraz płacików dwubrzuścowego i półksiężycowatego dolnego |
 | **3. górna móżdżku** (*a. cerebelli superior*) | podstawna | górna powierzchnia móżdżku |
 
 ~ Kora i ciało rdzenne móżdżku nie mają osobnych naczyń. Krótsze tętniczki, które wnikają z powierzchni, zaopatrują korę i przyległą istotę białą. Dłuższe sięgają aż do jąder móżdżku i tworzą w nich gęstą sieć włosowatą. Do jądra zębatego biegnie najczęściej kilka gałęzi, według większości badaczy przede wszystkim od tętnicy górnej.
@@ -423,7 +423,7 @@ Do kresomózgowia dochodzą gałęzie czterech tętnic: przedniej, środkowej i 
 @rycina obszary-srodkowe | Obszary tętnic mózgu na przekroju poziomym przez półkulę: przednia, środkowa i tylna mózgu (*aa. cerebri*) oraz naczyniówkowa przednia (*a. choroidea anterior*).
   rodzaj: obraz
 
-~ Obszary gałęzi środkowych i korowych nie są ostro rozgraniczone. Od kory, a szczególnie od kory wyspy, biegną dość długie tętnice do istoty białej i jąder podkorowych. Znaczna ich część przebija przedmurze i torebkę zewnętrzną i rozgałęzia się w jądrze soczewkowatym albo w torebce wewnętrznej. Niektóre dochodzą aż do wyściółki komory bocznej.
+~ Obszary gałęzi środkowych i korowych nie są ostro rozgraniczone. Od kory, a szczególnie od kory wyspy, biegną dość długie tętnice do istoty białej i jąder podkorowych. Sporo z nich, przebiwszy przedmurze i torebkę zewnętrzną, rozgałęzia się w jądrze soczewkowatym lub w obrębie torebki wewnętrznej. Niektóre dochodzą aż do wyściółki komory bocznej.
 
 Gałęzie korowe wysyłają gałązki, które wnikają do półkuli przez korę. Jedne kończą się w korze, inne przechodzą do istoty białej. Zakres poszczególnych tętnic na powierzchni półkuli jest w przybliżeniu dość stały.
 
@@ -458,7 +458,7 @@ Po wyjściu z mózgowia żyły układają się łukowato w jamie podpajęczynów
 
 Do większych żył mózgowia należą:
 
-- **żyły mózgu** (*vv. cerebri*) – zbierają krew z półkul mózgu, z międzymózgowia i częściowo ze śródmózgowia; tworzą dwa układy, **głęboki** i **powierzchowny**, które zespalają się wewnątrz półkul;
+- **żyły mózgu** (*vv. cerebri*) – odprowadzają krew półkul mózgu i międzymózgowia, a częściowo także śródmózgowia; dzielą się na dwa układy, **głęboki** i **powierzchowny**, połączone ze sobą zespoleniami w obrębie półkul;
 - **żyły móżdżku** (*vv. cerebelli*) – leżą w tylnym dole czaszki.
 
 ## Żyły głębokie i żyła wielka mózgu (s. 438–440) {#zyly-glebokie}
@@ -501,7 +501,7 @@ Na powierzchni mózgu są cztery rodzaje żył: **górne**, **dolne**, **zespala
 ### Żyły górne, dolne i zespalające (s. 440–442) {#gorne-dolne}
 **Żyły górne mózgu** (*vv. cerebri superiores*) nazywa się też wstępującymi, bo tak przebiegają. Biegną w bruzdach i na powierzchni zakrętów. Uchodzą do **zatoki strzałkowej górnej**. Boczne, grubsze i liczniejsze, leżą na powierzchni górno-bocznej półkuli. Przyśrodkowe są drobniejsze i zbierają krew z powierzchni przyśrodkowej. U dorosłych większość przyśrodkowych łączy się z bocznymi w krótkie, wspólne pnie.
 
-**Żyły dolne mózgu** (*vv. cerebri inferiores*) zbierają krew z powierzchni dolnej półkuli i z dolnych części powierzchni przyśrodkowej i wypukłej. Wpadają do zatok opony twardej wprost albo przez żyłę podstawną i żyłę wielką mózgu. Dzielą się na grupę przednią, środkową i tylną.
+**Żyły dolne mózgu** (*vv. cerebri inferiores*) odprowadzają krew z dolnej powierzchni półkuli oraz z dolnych partii jej powierzchni przyśrodkowej i wypukłej. Wpadają do zatok opony twardej wprost albo przez żyłę podstawną i żyłę wielką mózgu. Dzielą się na grupę przednią, środkową i tylną.
 
 **Żyły zespalające** (*vv. anastomoticae*) to dwie żyły powierzchni wypukłej, które łączą ze sobą różne zatoki. Górna biegnie skośnie ku tyłowi i ku górze. Dolna leży na powierzchni wypukłej płata skroniowego.
 
@@ -516,7 +516,7 @@ Na powierzchni mózgu są cztery rodzaje żył: **górne**, **dolne**, **zespala
 | >> żyła przednia mózgu (*v. cerebri anterior*) | od górnej powierzchni ciała modzelowatego, dookoła jego kolana; mniejsza od tętnicy o tej nazwie | zazwyczaj żyła podstawna, poniżej istoty dziurkowanej przedniej |
 | >> żyła środkowa głęboka mózgu (*v. cerebri media profunda*) | z bruzdy bocznej, z zakrętów wyspy | najczęściej łączy się z przednią w żyłę podstawną; rzadziej żyła środkowa powierzchowna |
 | >> żyła środkowa powierzchowna mózgu (*v. cerebri media superficialis*) | z powierzchni wypukłej, wzdłuż bruzdy bocznej | zatoka jamista lub skalista górna, czasami klinowo-ciemieniowa |
-| > **grupa tylna** | niezbyt duże żyły, głównie z dolnej części płata skroniowego i potylicznego | przyśrodkowe: zatoka prosta, żyła wielka mózgu lub podstawna; boczne: zatoka skalista dolna lub poprzeczna |
+| > **grupa tylna** | żyły o niezbyt dużych rozmiarach, biorące początek głównie w dolnych partiach płata skroniowego i potylicznego | przyśrodkowe: zatoka prosta, żyła wielka mózgu lub podstawna; boczne: zatoka skalista dolna lub poprzeczna |
 | **3. ŻYŁY ZESPALAJĄCE** (*vv. anastomoticae*) | | |
 | > górna (*v. anastomotica superior*), czyli przednia (*anterior*), żyła Trolarda (*v. Trolardi*) | od żyły środkowej powierzchownej | zatoka strzałkowa górna; łączy z nią zatokę jamistą |
 | > dolna (*v. anastomotica inferior*), czyli tylna (*posterior*), żyła Labbégo (*v. Labbéi*) | od żyły środkowej powierzchownej | zatoka poprzeczna; niekiedy także odnoga do strzałkowej górnej |
