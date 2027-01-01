@@ -2,8 +2,8 @@
 // Można też stroić na żywo w konsoli próbnej strony: atlas.wyglad({ szklo: { calosc: { klatka: .3 } } })
 // Barwy: '#RRGGBB'. Moce i krycie: 0–1. Grubości: piksele CSS albo mm (podane przy każdej). Barwy przycisków, kart i schematów są osobno, w silnik/powloka/zmienne.css.
 
-/** preparaty do natura.okolice: klatka piersiowa otwarta od przodu (bez mostka i chrząstek żebrowych), okolice poniżej szyi bez głowy, a w szyi głębokiej z czaszki tylko kości, spod których wychodzą nerwy IX–XII */
-const BEZ_GLOWY = { czaszka: 'brak', twarz: 'brak', mozg: 'brak' }, PODSTAWA = { ...BEZ_GLOWY, 'kosc-potyliczna': 'pelny', 'kosc-skroniowa': 'pelny' }, OTWARTA_KLATKA = { 'chrzastka-zebrowa-*': 'brak', '*-mostka': 'brak', 'wyrostek-mieczykowaty': 'brak' };
+/** preparaty do natura.okolice: klatka piersiowa otwarta od przodu (bez mostka i chrząstek żebrowych), okolice poniżej szyi bez głowy, kończyna górna bez tułowia (pełny tułów odciągał wzrok od nerwów), a w szyi głębokiej z czaszki tylko kość potyliczna, przy której wychodzą nerwy IX–XII (z przodu i w pionie pełna czaszka zasłania je twarzą) */
+const BEZ_GLOWY = { czaszka: 'brak', twarz: 'brak', mozg: 'brak' }, PODSTAWA = { ...BEZ_GLOWY, 'kosc-potyliczna': 'pelny' }, SAMA_REKA = { ...BEZ_GLOWY, klatka: 'brak', kregoslup: 'brak', kosc: 'brak', kosci_nogi: 'brak' }, OTWARTA_KLATKA = { 'chrzastka-zebrowa-*': 'brak', '*-mostka': 'brak', 'wyrostek-mieczykowaty': 'brak' };
 
 export const WYGLAD = {
   motyw: 'dzien',
@@ -25,9 +25,9 @@ export const WYGLAD = {
     okolice: {
       calosc: { czaszka: .2 },
       'o-szyja-gleboka': { ...PODSTAWA, klatka: 'brak' }, 'o-szyja-splot-szyjny': { mozg: 'brak', 'chrzastki-nosa': 'brak', 'malzowina-uszna': 'brak' },
-      'o-splot-ramienny': BEZ_GLOWY, 'o-tulow': BEZ_GLOWY, 'o-ramie-i-przedramie': BEZ_GLOWY,
+      'o-splot-ramienny': BEZ_GLOWY, 'o-tulow': BEZ_GLOWY, 'o-ramie-i-przedramie': SAMA_REKA,
       'o-klatka-piersiowa': { ...BEZ_GLOWY, ...OTWARTA_KLATKA, kosci_reki: 'brak' }, 'o-uklad-autonomiczny': { ...BEZ_GLOWY, ...OTWARTA_KLATKA },
-      'o-splot-ledzwiowo-krzyzowy': { kosci_reki: 'brak' }, 'o-reka': { kosci_nogi: 'brak' },
+      'o-splot-ledzwiowo-krzyzowy': { kosci_reki: 'brak' }, 'o-reka': SAMA_REKA,
       'o-miednica-i-krocze': { 'kosc-miedniczna|L': 'brak', 'kosc-udowa|L': 'brak', mozg: 'brak' },
     },
   },
