@@ -1,5 +1,5 @@
 # Drogi rdzenia kręgowego
-@zrodlo t. IV, s. 21, 78, 82–114, 401–402, 412–413; t. V, s. 369–375
+@zrodlo t. IV, s. 81–114, 121–122, 401–402, 412–413; t. V, s. 369–375
 @dzial 08
 
 ## Co wchodzi i co wychodzi korzeniami (s. 82–89) {#korzenie}
@@ -24,7 +24,7 @@ Oprócz tych włókien, zwanych **włóknami α**, do mięśni idą cieńsze **w
 
 Włókna korzeni brzusznych mogą iść do mięśni na dwa sposoby. Jeżeli nerw jest wprost przedłużeniem jednego nerwu rdzeniowego (nerwy międzyżebrowe), ma włókna ruchowe tylko jednego korzenia. Znacznie częściej gałęzie sąsiednich nerwów łączą się najpierw w splot i dopiero on wysyła nerwy. Taki nerw zawiera włókna kilku korzeni, a włókna jednego korzenia trafiają do kilku nerwów.
 
->? [Dwa różne zakresy] Dlatego obszar unerwiany przez jeden korzeń (unerwienie korzeniowe) przeważnie nie pokrywa się z obszarem jednego nerwu (unerwienie obwodowe). Dotyczy to i mięśni, i skóry. Obszar skóry należący do jednego korzenia grzbietowego ma własną nazwę – [dermatom](50-nerw-rdzeniowy#dermatomy). Sąsiednie takie obszary częściowo na siebie zachodzą: każdą okolicę ciała zaopatrują zasadniczo co najmniej dwa sąsiednie korzenie.
+>? [Dwa różne zakresy] Dlatego obszar unerwiany przez jeden korzeń (unerwienie korzeniowe) przeważnie nie pokrywa się z obszarem jednego nerwu (unerwienie obwodowe). Dotyczy to i mięśni, i skóry. Obszar skóry należący do jednego korzenia grzbietowego ma własną nazwę – [dermatom](50-nerw-rdzeniowy#dermatomy). Sąsiednie takie obszary częściowo na siebie zachodzą: każdą okolicę ciała zaopatrują zasadniczo co najmniej dwa sąsiednie korzenie. Na klatce piersiowej, brzuchu i grzbiecie dermatomy mniej więcej zgadzają się z obszarami nerwów obwodowych, na przykład międzyżebrowych. W innych miejscach, zwłaszcza na kończynach, tej zgodności nie ma.
 
 ### Korzenie grzbietowe – dwie wiązki (s. 86–88) {#korzenie-grzbietowe}
 Komórki, od których pochodzą włókna korzenia grzbietowego, leżą w zwoju rdzeniowym. Są pozornie jednobiegunowe: mają jedną wypustkę, a ta wkrótce rozwidla się jak litera Y. Gałąź obwodowa prowadzi impulsy od receptora do zwoju, gałąź dośrodkowa – ze zwoju do rdzenia.
@@ -45,9 +45,32 @@ Niektóre włókna tej wiązki wnikają ze sznura tylnego do istoty szarej. Koń
 
 **Wiązka boczna** składa się z cienkich włókien, z osłonką mielinową lub bez niej. Przekazuje głównie impulsy bólu, ciepła i zimna. Jej włókna dzielą się w drodze grzbietowo-bocznej na krótkie gałęzie zstępujące i nieco dłuższe wstępujące. Są to włókna krótkie – nie przekraczają dwóch lub trzech segmentów. Ich zakończenia leżą w rogu tylnym: przy komórkach warstwy brzeżnej, przy komórkach istoty galaretowatej i w głowie rogu. ~~(W drodze grzbietowo-bocznej biegną też aksony komórek samego rogu tylnego, dlatego jest ona złożonym układem połączeń z różnych ośrodków.)~~
 
+## Podział dróg nerwowych rdzenia (s. 81, 89, 92, 104, 109, 112, 121–122) {#podzial-drog}
+@baza 08-21
+@pojecie drogi własne | dróg własnych, drogami własnymi, drogach własnych, drogi własnej
+Włókna istoty białej rdzenia pochodzą z trzech źródeł: z komórek samego rdzenia, z komórek mózgowia i z komórek zwojów rdzeniowych. Te ostatnie biegną tylko w sznurze tylnym.
+
+Drogi nerwowe rdzenia dzielą się na dwie duże grupy. Jedna to drogi krótkie, które mają w rdzeniu i początek, i koniec. Druga to drogi długie, łączące rdzeń z mózgowiem. Długie biegną albo w górę, albo w dół, więc razem wychodzą trzy rodzaje dróg.
+
+**Drogi własne** łączą ze sobą części rdzenia. **Drogi rdzeniowo-mózgowe** są wstępujące. Przekazują impulsy z receptorów do mózgowia, są więc drogami czuciowymi. Mają trzy zasadnicze grupy: drogi rdzeniowo-wzgórzowe, drogi wstępujące sznura tylnego i drogi rdzeniowo-móżdżkowe. **Drogi mózgowo-rdzeniowe** są zstępujące i wychodzą z różnych części mózgowia. Drogi korowo-rdzeniowe, czyli piramidowe, zaczynają się w korze mózgu, a pozapiramidowe w ośrodkach pnia mózgu.
+
+@pojecie drogi piramidowe | dróg piramidowych, drogami piramidowymi, droga piramidowa, drogi piramidowej, drogę piramidową, drogą piramidową
+@pojecie drogi pozapiramidowe | dróg pozapiramidowych, drogami pozapiramidowymi, drogach pozapiramidowych
+@tabela Podział dróg rdzenia kręgowego
+| Rodzaj | Kierunek | Skąd – dokąd | Do czego służą |
+| **I. drogi własne** | wstępujące i zstępujące | z rdzenia do rdzenia | łączą części rdzenia, odruchy |
+| **II. drogi rdzeniowo-mózgowe** (czuciowe) | wstępujące | od receptorów przez rdzeń do mózgowia | przekazują impulsy czuciowe |
+| > drogi rdzeniowo-wzgórzowe | | do wzgórza | ból, ciepło, zimno, dotyk, ucisk |
+| > drogi rdzeniowo-opuszkowe, czyli wstępujące sznura tylnego | | do rdzenia przedłużonego | [czucie głębokie](#receptory), złożone formy dotyku i ucisku |
+| > drogi rdzeniowo-móżdżkowe | | do móżdżku | impulsy głównie z mięśni i stawów |
+| **III. drogi mózgowo-rdzeniowe** (ruchowe) | zstępujące | z mózgowia do rdzenia | wpływają na mięśnie |
+| > drogi korowo-rdzeniowe, czyli piramidowe | | z kory mózgu, bez przerwy aż do rdzenia | ruchy dowolne |
+| > drogi pozapiramidowe | | z ośrodków pnia mózgu | napięcie i czynność mięśni |
+
+~ Jako osobną grupę dróg zstępujących można wyróżnić drogi układu autonomicznego. Łączą one ośrodki autonomiczne mózgowia z rdzeniem.
+
 ## Drogi własne rdzenia i odruchy (s. 89–92) {#wlasne}
 @baza 08-54
-@pojecie drogi własne | dróg własnych, drogami własnymi, drogach własnych, drogi własnej
 **Drogi własne** to włókna, które zaczynają się i kończą w samym rdzeniu. Są na ogół dość krótkie i łączą jego części w jedną czynnościową całość.
 
 Powstają z aksonów większości komórek nerwowych rdzenia. Akson dzieli się – jeszcze w istocie szarej albo już po wyjściu do istoty białej – na włókno wstępujące i zstępujące, różnej długości. Oba kończą się w obrębie rdzenia.
@@ -88,28 +111,7 @@ Odruch promieniowy i łokciowy nazywa się okostnowymi, bo kiedyś sądzono, że
 Normalnie czynność odruchowa rdzenia odbywa się pod kontrolą mózgowia. U niższych kręgowców rdzeń jest o wiele bardziej samodzielny niż u ssaków.
 @/male
 
-## Podział dróg i mapa przystanków (s. 21, 89, 92, 104, 109, 112, 121–122) {#podzial-drog}
-@baza 08-21
-Drogi nerwowe rdzenia dzielą się na dwie duże grupy. Jedna to drogi krótkie, które mają w rdzeniu i początek, i koniec. Druga to drogi długie, łączące rdzeń z mózgowiem. Długie biegną albo w górę, albo w dół, więc razem wychodzą trzy rodzaje dróg.
-
-**Drogi własne** łączą ze sobą części rdzenia. **Drogi rdzeniowo-mózgowe** są wstępujące. Przekazują impulsy z receptorów do mózgowia, są więc drogami czuciowymi. Mają trzy zasadnicze grupy: drogi rdzeniowo-wzgórzowe, drogi wstępujące sznura tylnego i drogi rdzeniowo-móżdżkowe. **Drogi mózgowo-rdzeniowe** są zstępujące i wychodzą z różnych części mózgowia. Drogi korowo-rdzeniowe, czyli piramidowe, zaczynają się w korze mózgu, a pozapiramidowe w ośrodkach pnia mózgu.
-
-@pojecie drogi piramidowe | dróg piramidowych, drogami piramidowymi, droga piramidowa, drogi piramidowej, drogę piramidową, drogą piramidową
-@pojecie drogi pozapiramidowe | dróg pozapiramidowych, drogami pozapiramidowymi, drogach pozapiramidowych
-@tabela Podział dróg rdzenia kręgowego
-| Rodzaj | Kierunek | Skąd – dokąd | Do czego służą |
-| **I. drogi własne** | wstępujące i zstępujące | z rdzenia do rdzenia | łączą części rdzenia, odruchy |
-| **II. drogi rdzeniowo-mózgowe** (czuciowe) | wstępujące | od receptorów przez rdzeń do mózgowia | przekazują impulsy czuciowe |
-| > drogi rdzeniowo-wzgórzowe | | do wzgórza | ból, ciepło, zimno, dotyk, ucisk |
-| > drogi rdzeniowo-opuszkowe, czyli wstępujące sznura tylnego | | do rdzenia przedłużonego | [czucie głębokie](#receptory), złożone formy dotyku i ucisku |
-| > drogi rdzeniowo-móżdżkowe | | do móżdżku | impulsy głównie z mięśni i stawów |
-| **III. drogi mózgowo-rdzeniowe** (ruchowe) | zstępujące | z mózgowia do rdzenia | wpływają na mięśnie |
-| > drogi korowo-rdzeniowe, czyli piramidowe | | z kory mózgu, bez przerwy aż do rdzenia | ruchy dowolne |
-| > drogi pozapiramidowe | | z ośrodków pnia mózgu | napięcie i czynność mięśni |
-
-~ Jako osobną grupę dróg zstępujących można wyróżnić drogi układu autonomicznego. Łączą one ośrodki autonomiczne mózgowia z rdzeniem.
-
-### Mapa przystanków (s. 123, 126, 128, 138, 152, 181, 196–197, 233–245, 263, 319–321, 388) {#mapa}
+## Mapa przystanków długich dróg (s. 123, 126, 128, 138, 152, 181, 196–197, 233–245, 263, 319–321, 388) {#mapa}
 Długie drogi przechodzą przez te same miejsca mózgowia. Tu każde z nich ma tylko jedno zdanie – tyle, ile potrzeba, żeby rozumieć opisy dróg. Dokładnie opisują je dalsze rozdziały.
 
 @pojecie zakręt przedśrodkowy | zakrętu przedśrodkowego, zakręcie przedśrodkowym
@@ -148,17 +150,17 @@ Receptory czucia głębokiego leżą w czterech miejscach:
 3. w mięśniach i ścięgnach;
 4. w ścianach naczyń krwionośnych, na pniach nerwowych i w trzewach.
 
-**Mięśnie i ścięgna.** Mięśnie są nie tylko narządami ruchu, lecz także narządami zmysłów. Zakończenia czuciowe leżą na samych włóknach mięśniowych, w tkance łącznej między pęczkami i w miejscu, gdzie mięsień przechodzi w ścięgno. Oprócz nich są osobne narządy: **wrzeciona mięśniowe** (*corpuscula musculonervosa*) i **wrzeciona ścięgien** (*corpuscula neurotendinosa*).
+**Mięśnie i ścięgna.** Mięśnie są nie tylko narządami ruchu, lecz także narządami zmysłów. Zakończenia czuciowe leżą na samych włóknach mięśniowych, w tkance łącznej między pęczkami i w miejscu, gdzie mięsień przechodzi w ścięgno. Oprócz nich są osobne narządy: **wrzeciona mięśniowe**, czyli ciałka mięśniowo-nerwowe (*corpuscula musculonervosa*), i **wrzeciona ścięgien**, czyli ciałka nerwowo-ścięgniste (*corpuscula neurotendinosa*).
 
-**Wrzeciono mięśniowe** (wrzecionko) to pęczek bardzo delikatnych włókien mięśniowych we wspólnej pochewce z tkanki łącznej. Ma zakończenia ruchowe przy obu końcach włókien i czuciowe w ich środkowej części. Włókna czuciowe wnikają przez pochewkę, tracą osłonkę i owijają się dookoła włókien mięśniowych. Wrzeciona mają wszystkie mięśnie szkieletowe, w bardzo różnej liczbie. ~~Przypuszcza się, że jest ich tym więcej, im subtelniejsze ruchy wykonuje mięsień.~~
+**Wrzeciono mięśniowe** (wrzecionko) to pęczek bardzo delikatnych włókien mięśniowych we wspólnej pochewce z tkanki łącznej. Ma zakończenia ruchowe przy obu końcach włókien i czuciowe w ich środkowej części. Włókna czuciowe wnikają przez pochewkę, tracą osłonkę i owijają się dookoła włókien mięśniowych. Wrzeciona mają wszystkie mięśnie szkieletowe, w bardzo różnej liczbie. ~~Przypuszcza się, że jest ich tym więcej, im subtelniejsze ruchy wykonuje mięsień. Sama czynność wrzecion nie jest jeszcze dokładnie poznana.~~
 
 W ścięgnach są zakończenia kłębkowate i drzewkowate, a oprócz nich wrzeciona. **Wrzeciono ścięgna** jest zbudowane podobnie, tylko zamiast włókien mięśniowych ma włókna ścięgniste. Brak w nim też zakończeń ruchowych. Przypuszcza się, że reaguje na czynne lub bierne napięcie mięśnia.
 
-**Tkanka łączna i okostna.** W powięzi i omięsnej zewnętrznej są zakończenia drzewkowate i kłębkowate, a także narządy otorbione: ciałka blaszkowate (*corpuscula lamellosa*), ciałka buławkowate (*corpuscula bulboidea*) i ciałka Ruffiniego. Okostna ma liczne wolne zakończenia drzewkowate i kłębkowate oraz ciałka blaszkowate. Razem z kością odbiera drgania. Dzięki temu czujemy wibracje nawet tam, gdzie skóra jest zniszczona.
+**Tkanka łączna i okostna.** W powięzi i omięsnej zewnętrznej są zakończenia drzewkowate i kłębkowate, a także narządy otorbione: ciałka blaszkowate (*corpuscula lamellosa*), ciałka buławkowate (*corpuscula bulboidea*) i ciałka Ruffiniego. Okostna i ochrzęstna mają liczne wolne zakończenia drzewkowate i kłębkowate oraz ciałka blaszkowate. Okostna razem z kością odbiera drgania. Dzięki temu czujemy wibracje nawet tam, gdzie skóra jest zniszczona.
 
-**Torebki stawowe.** Obszerna sieć nerwowa torebki zawiera zakończenia wolne i otorbione (*corpuscula nervosa incapsulata*) oraz ciałka opuszkowe. Ciałka blaszkowate są tu bardzo rzadkie. Receptory leżą także w tkance łącznej dookoła stawu i w więzadłach, zwłaszcza przy ich przyczepach do kości.
+**Torebki stawowe.** Obszerna sieć nerwowa torebki zawiera zakończenia wolne i otorbione (*corpuscula nervosa incapsulata*) oraz ciałka opuszkowe. Ciałka blaszkowate są tu bardzo rzadkie. Receptory leżą także w tkance łącznej dookoła stawu i w więzadłach, zwłaszcza przy ich przyczepach do kości, i w błonach międzykostnych.
 
-**Trzewa, naczynia i pnie nerwowe.** W tchawicy, oskrzelach, przełyku i kanale odbytniczym są receptory typu ciałek Ruffiniego, ale bez torebki. W ścianie tętnic szyjnych znaleziono ciałka podobne do blaszkowatych i buławkowatych. Na małych pniach nerwowych często spotyka się ciałka blaszkowate.
+**Trzewa, naczynia i pnie nerwowe.** W tchawicy, oskrzelach, przełyku i kanale odbytniczym są receptory typu ciałek Ruffiniego, ale bez torebki. Naczyniom, zwłaszcza tętnicom, towarzyszą sploty nerwowe; mają one także włókna czuciowe, które należą do czucia głębokiego. W ścianie tętnic szyjnych płodu i noworodka znaleziono ciałka podobne do blaszkowatych i buławkowatych. Na małych pniach nerwowych często spotyka się ciałka blaszkowate.
 
 ~ Czynność receptorów torebki stawowej nie jest wyjaśniona. Zakończenia wolne są przypuszczalnie receptorami bólu, a otorbione – receptorami mechanicznymi. Odrębną budowę mają zakończenia w zatoce tętnicy szyjnej, które reagują na zmianę ciśnienia krwi, oraz w kłębku szyjnym, które reagują także na jej skład chemiczny.
 
@@ -180,6 +182,7 @@ Drogi rdzeniowo-wzgórzowe łączą róg tylny rdzenia ze wzgórzem. Biegną w d
 | **Gdzie się krzyżuje** | w rdzeniu, w istocie szarej pośredniej środkowej | w rdzeniu, w spoidle białym |
 | **W którym sznurze biegnie** | w bocznym, strony przeciwległej | w przednim, strony przeciwległej |
 | **Gdzie się kończy** | we wzgórzu | we wzgórzu |
+| **Neurony całej drogi** | 3: zwój rdzeniowy → róg tylny → wzgórze | 3: zwój rdzeniowy → róg tylny → wzgórze |
 
 ~ Żadna z nich nie jest osobnym, zwartym pęczkiem. Ich włókna są przemieszane z drogą rdzeniowo-móżdżkową przednią, z długimi drogami zstępującymi i z pęczkami własnymi sznura przedniego i bocznego.
 
@@ -188,7 +191,7 @@ Drogi rdzeniowo-wzgórzowe łączą róg tylny rdzenia ze wzgórzem. Biegną w d
   schemat: s-droga-rdzeniowo-wzgorzowa
   nalezy: rdz-wzg, rdz-wzg-boczna, rdz-wzg-dodatkowe, rdz-wzg-przednia
 
-### Droga rdzeniowo-wzgórzowa boczna (s. 94–97) {#rdz-wzg-boczna}
+### Droga rdzeniowo-wzgórzowa boczna (s. 94–97, 402) {#rdz-wzg-boczna}
 Przewodzi czucie bólu, ciepła i zimna.
 
 #### Początek i skrzyżowanie
@@ -207,6 +210,8 @@ Każda część ciała ma więc w drodze swoje stałe miejsce. To **lokalizacja 
 
 >? [Im niżej w ciele, tym bliżej powierzchni] To ogólna zasada, zwana prawem odśrodkowego ułożenia dróg nerwowych. Włókna dla niżej położonych części ciała leżą w rdzeniu na ogół bardziej obwodowo niż włókna dla części wyższych. Blaszki z kolejnych segmentów dokładają się od środka, a starsze odsuwają na zewnątrz.
 
+~ Prawdopodobnie także ból, ciepło i zimno mają w tej drodze osobne miejsca. Wszystkie jej włókna leżą jednak blisko siebie, a wiele z nich przewodzi impulsy i cieplne, i bólowe.
+
 #### Przebieg w mózgowiu i zakończenie
 Z rdzenia kręgowego droga wchodzi do rdzenia przedłużonego, dalej do mostu i śródmózgowia, a kończy się we wzgórzu. W pniu mózgu nazywa się **wstęgą rdzeniową** (*lemniscus spinalis*).
 
@@ -215,10 +220,10 @@ Droga rdzeniowo-wzgórzowa boczna jest drugim neuronem większego układu, któr
 
 1. **neuron I (obwodowy)** – komórka zwoju rdzeniowego. Jej wypustka dośrodkowa wchodzi do rdzenia wiązką boczną korzenia grzbietowego;
 2. **neuron II** – komórka rdzenia razem ze swoim aksonem, czyli drogą rdzeniowo-wzgórzową boczną;
-3. **neuron III** – komórka wzgórza z jądra brzusznego tylno-bocznego. Jej akson biegnie do kory mózgu.
+3. **neuron III** – komórka wzgórza z jądra brzusznego tylno-bocznego lub z innych jego jąder. Jej akson biegnie do kory mózgu.
 
 ### ~ Włókna krótsze i drogi dodatkowe (s. 95–97) {#rdz-wzg-dodatkowe}
-Schemat trzech neuronów jest dużym uproszczeniem. Długich włókien, które biegną bez przerwy z rdzenia aż do wzgórza, jest stosunkowo mało. Przeważają krótsze, kończące się niżej. Tworzą one dwie drogi:
+Schemat trzech neuronów jest dużym uproszczeniem, zwłaszcza jeśli chodzi o neuron drugi. Długich włókien, które biegną bez przerwy z rdzenia aż do wzgórza, jest stosunkowo mało. Przeważają krótsze, które kończą się niżej, przede wszystkim w tworze siatkowatym. Tworzą one dwie drogi:
 
 - **droga rdzeniowo-pokrywowa** (*tractus spinotectalis*) – kończy się w blaszce pokrywy;
 - **droga rdzeniowo-siatkowa** (*tractus spinoreticularis*) – kończy się w tworze siatkowatym.
@@ -235,10 +240,12 @@ Droga boczna jest główną, ale nie jedyną drogą bólu i temperatury. Za doda
 
 U zdrowego człowieka drogi dodatkowe mają dla czucia bólu mniejsze znaczenie.
 
-### Droga rdzeniowo-wzgórzowa przednia (s. 97) {#rdz-wzg-przednia}
+### Droga rdzeniowo-wzgórzowa przednia (s. 97, 402) {#rdz-wzg-przednia}
 Przewodzi czucie dotyku i ucisku. Zaczyna się tak jak boczna – głównie w komórkach rogu tylnego. Na stronę przeciwległą przechodzi przez spoidło białe i dalej biegnie w sznurze przednim. Włókna układają się w niej według tej samej zasady: niższe części ciała bardziej na obwodzie.
 
-Nie jest to jedyna droga dotyku i ucisku. W rdzeniu są dla nich dwa układy: jeden tworzy droga rdzeniowo-wzgórzowa przednia, drugi pęczki sznura tylnego. Gdy jeden zawodzi, te rodzaje czucia nie znikają, bo działa drugi.
+Tak jak droga boczna, jest ona **drugim neuronem**. Pierwszy to komórka zwoju rdzeniowego, drugi komórka rogu tylnego, a trzeci komórka wzgórza, której akson biegnie do kory mózgu.
+
+Nie jest to jedyna droga dotyku i ucisku. W rdzeniu są dla nich dwa układy: jeden tworzy droga rdzeniowo-wzgórzowa przednia, drugi pęczki sznura tylnego.
 
 ## Drogi rdzeniowo-opuszkowe (s. 97–101, 121–122, 401–402) {#sznur-tylny}
 @baza 08-12 08-39
@@ -260,7 +267,7 @@ Obydwa kończą się w rdzeniu przedłużonym, w trzech jądrach: **smukłym** (
   nalezy: sznur-tylny, rdz-op-czucie, dwa-peczki, rdz-op-neurony, zstepujace-tylne
 
 ### Neurony, przebieg i skrzyżowanie (s. 98–99, 402) {#rdz-op-neurony}
-Włókna obu pęczków na całym przebiegu, w rdzeniu kręgowym i przedłużonym, są nieskrzyżowane. Są to wypustki komórek zwojów rdzeniowych, tworzą więc **pierwszy neuron** (obwodowy) drogi czuciowej. **Drugi neuron** zaczyna się w jądrach rdzenia przedłużonego. Większość jego włókien krzyżuje się jeszcze w rdzeniu przedłużonym i jako [wstęga przyśrodkowa](18-rdzen-przedluzony-most#rp-dolny) (*lemniscus medialis*) biegnie do wzgórza. **Trzeci neuron** zaczyna się we wzgórzu, a jego włókna dochodzą do kory mózgu.
+Włókna obu pęczków na całym przebiegu, w rdzeniu kręgowym i przedłużonym, są nieskrzyżowane. Są to wypustki komórek zwojów rdzeniowych, tworzą więc **pierwszy neuron** (obwodowy) układu dróg, które niosą do mózgowia czucie powierzchniowe i głębokie. **Drugi neuron** zaczyna się w jądrach rdzenia przedłużonego. Większość jego włókien krzyżuje się jeszcze w rdzeniu przedłużonym i jako [wstęga przyśrodkowa](18-rdzen-przedluzony-most#rp-dolny) (*lemniscus medialis*) biegnie przez rdzeń przedłużony, most i nakrywkę śródmózgowia do wzgórza. **Trzeci neuron** zaczyna się we wzgórzu, a jego włókna dochodzą do kory mózgu.
 
 @tabela Trzy neurony drogi czucia głębokiego
 | Neuron | Gdzie leży komórka | Którędy i dokąd biegnie akson | Skrzyżowanie |
@@ -276,7 +283,7 @@ Oba pęczki przewodzą przede wszystkim **czucie głębokie**. Pozwala ono rozpo
 ### ~ Włókna zstępujące sznura tylnego (s. 101) {#zstepujace-tylne}
 Oprócz włókien wstępujących w sznurze tylnym biegną zstępujące gałęzie włókien korzeni grzbietowych. Leżą na ogół bardziej przyśrodkowo od odpowiednich wstępujących. Zależnie od odcinka rdzenia wchodzą w skład jednego z dwóch pęczków:
 
-- **pęczek międzypęczkowy** (*fasciculus interfascicularis*) – w części szyjnej i górnych segmentach piersiowych, między pęczkiem klinowatym a smukłym. Na przekroju wygląda jak przecinek, mniej więcej równoległy do przyśrodkowego brzegu rogu tylnego. Jego włókna pochodzą głównie z korzeni szyjnych i schodzą aż do dziesiątego segmentu piersiowego;
+- **pęczek międzypęczkowy** (*fasciculus interfascicularis*) – w części szyjnej i górnych segmentach piersiowych, między pęczkiem klinowatym a smukłym. Na przekroju wygląda jak przecinek, mniej więcej równoległy do przyśrodkowego brzegu rogu tylnego. Z przodu zaczyna się niedaleko istoty szarej środkowej, a jego tylny koniec nie dochodzi do powierzchni rdzenia. Jego włókna pochodzą głównie z korzeni szyjnych i schodzą aż do dziesiątego segmentu piersiowego;
 - **pęczek przegrodowo-brzeżny** (*fasciculus septomarginalis*) – w dolnych segmentach piersiowych oraz w części lędźwiowej i krzyżowej. Zmienia kształt i miejsce:
   - w części piersiowej jest cienką warstwą na obwodzie, zwaną pasmem obwodowym grzbietowym;
   - w części lędźwiowej ma kształt półowalu przy przegrodzie pośrodkowej tylnej, a prawy i lewy tworzą razem pole owalne;
@@ -296,6 +303,7 @@ Drogi rdzeniowo-móżdżkowe przewodzą głównie impulsy z mięśni i stawów. 
 | **Miejsce w rdzeniu** | obwód sznura bocznego, z tyłu | obwód sznura bocznego, przed drogą tylną |
 | **Droga w mózgowiu** | boczna część rdzenia przedłużonego | część grzbietowa mostu |
 | **Wejście do móżdżku** | konar dolny | konar górny, potem zasłona rdzeniowa górna |
+| **Neurony** | 2: zwój rdzeniowy → jądro piersiowe | 2: zwój rdzeniowy → istota szara rdzenia |
 
 @rycina rdzeniowo-mozdzkowa | Droga rdzeniowo-móżdżkowa tylna i przednia (*tractus spinocerebellaris posterior et anterior*), od rdzenia do robaka móżdżku.
   rodzaj: schemat
@@ -307,9 +315,9 @@ Pierwszy neuron leży w zwoju rdzeniowym: jego włókna wchodzą wiązką przyś
 
 Aksony te biegną przez istotę szarą i białą prawie poziomo w bok, lekkim łukiem wypukłym do przodu. Na obwodzie sznura bocznego skręcają niemal pod kątem prostym i idą pionowo w górę. Jądro piersiowe kończy się u dołu na L2–L3, dlatego wyraźna wiązka powstaje dopiero w dolnych odcinkach części piersiowej. Większość włókien daje sześć dolnych segmentów piersiowych i dwa górne lędźwiowe. Wyżej przybywa ich już niewiele.
 
-W mózgowiu droga biegnie boczną częścią rdzenia przedłużonego i konarem dolnym wchodzi do móżdżku. Na całej tej długości jest nieskrzyżowana.
+W mózgowiu droga biegnie boczną częścią rdzenia przedłużonego i konarem dolnym wchodzi do móżdżku. Na całej tej długości jest nieskrzyżowana. Dopiero w istocie białej robaka część włókien prawdopodobnie przechodzi na drugą stronę.
 
-~ W dolnych odcinkach części piersiowej droga ma na przekroju kształt przecinka, grubszym końcem do przodu. Z przodu graniczy z drogą rdzeniowo-móżdżkową przednią, a od strony przyśrodkowej z [drogą piramidową boczną](#pir-boczna). Wyżej powiększa się ku tyłowi aż do drogi grzbietowo-bocznej i odsuwa drogę piramidową boczną od powierzchni. W części piersiowej obie są dość dobrze odgraniczone, w szyjnej ich włókna się mieszają. W części szyjnej najbardziej z boku i z tyłu leżą włókna z segmentów lędźwiowych, a im wyższy odcinek, tym bardziej przyśrodkowo i do przodu. Droga ma dużo grubych włókien, dlatego przewodzi szybko.
+~ W dolnych odcinkach części piersiowej droga ma na przekroju kształt przecinka, grubszym końcem do przodu. Z przodu graniczy z drogą rdzeniowo-móżdżkową przednią i nie przekracza płaszczyzny czołowej, która przechodzi przez kanał środkowy, a od strony przyśrodkowej z [drogą piramidową boczną](#pir-boczna). Wyżej powiększa się ku tyłowi aż do drogi grzbietowo-bocznej i odsuwa drogę piramidową boczną od powierzchni. W części piersiowej obie są dość dobrze odgraniczone, w szyjnej ich włókna się mieszają. W części szyjnej najbardziej z boku i z tyłu leżą włókna z segmentów lędźwiowych, a im wyższy odcinek, tym bardziej przyśrodkowo i do przodu. Droga ma dużo grubych włókien, dlatego przewodzi szybko.
 
 ### Droga przednia (s. 103–104) {#rdz-mozdzk-przednia}
 Tak jak tylna, biegnie obwodem sznura bocznego. W części lędźwiowej leży mniej więcej pośrodku bocznej powierzchni rdzenia. Wyżej, gdy pojawia się droga tylna, przesuwa się coraz bardziej do przodu. W części szyjnej zajmuje miejsce od drogi tylnej aż do wyjścia korzeni brzusznych.
@@ -355,7 +363,7 @@ Drogami rdzeniowo-wzgórzowymi biegnie czucie bardziej „prymitywne”: ból, c
 
 ## Droga korowo-rdzeniowa (piramidowa) (s. 104–109, 122, 412–413) {#piramidowa}
 @baza 08-13 08-16
-**Drogi korowo-rdzeniowe**, czyli **piramidowe** (*tractus corticospinales seu pyramidales*), biegną z kory mózgu bez przerwy aż do istoty szarej rdzenia kręgowego. Od nich zależą ruchy dowolne.
+**Drogi korowo-rdzeniowe**, czyli **piramidowe** (*tractus corticospinales seu pyramidales*), biegną z kory mózgu bez przerwy aż do istoty szarej rdzenia kręgowego. Od nich zależą ruchy dowolne. Ze wszystkich dróg mózgowo-rdzeniowych są poznane najlepiej, choć i one tylko częściowo.
 
 ### Początek i przebieg w mózgowiu (s. 104–105) {#pir-przebieg}
 Droga biegnie z góry na dół przez kolejne miejsca:
@@ -398,8 +406,6 @@ Droga przednia (*tractus corticospinalis anterior s. pyramidalis anterior*) bieg
 
 Jej zakończenia są jeszcze mniej znane. Według jednych włókna przechodzą przez spoidła do istoty szarej przeciwnej połowy rdzenia, według innych kończą się po tej samej stronie.
 
-~ Droga przednia może w pewnym stopniu zastępować boczną. Ani ona, ani drogi pozapiramidowe nie wystarczają jednak, żeby w pełni wyrównać jej brak.
-
 ### Dwa neurony drogi ruchowej (s. 108, 412–413) {#ruch-dowolny}
 @baza 08-49
 @pojecie droga ruchu dowolnego | drogi ruchu dowolnego, drogę ruchu dowolnego, drogą ruchu dowolnego
@@ -408,7 +414,7 @@ Drogi piramidowe są tylko pierwszym neuronem układu, który łączy korę móz
 1. **neuron ośrodkowy** – komórka kory mózgu, głównie ruchowej, i jej włókno korowo-rdzeniowe. Nazwa stąd, że cały leży w ośrodkowym układzie nerwowym;
 2. **neuron obwodowy** – komórka ruchowa rogu przedniego i jej włókno, które biegnie korzeniem brzusznym i nerwem rdzeniowym do mięśnia. Nazwa stąd, że jego znaczna część przebiega w nerwach obwodowych.
 
-Droga ta prowadzi do mięśni tułowia, kończyn i większości mięśni szyi. Między obydwoma neuronami może się znaleźć krótki **neuron pośredniczący**. Przekazuje on impuls z włókna korowo-rdzeniowego komórce ruchowej.
+Droga ta prowadzi do mięśni tułowia, kończyn i większości mięśni szyi. Między obydwoma neuronami może się znaleźć krótki **neuron pośredniczący**. Przekazuje on impuls z włókna korowo-rdzeniowego komórce ruchowej. Budowa i przebieg takich neuronów nie są jeszcze dokładnie poznane.
 
 ~ Mięśnie głowy i część mięśni szyi mają osobną drogę, zbudowaną według tej samej zasady. Jej pierwszym neuronem jest [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa), a drugim komórki jąder ruchowych nerwów czaszkowych.
 
@@ -427,7 +433,7 @@ Drogi dzieli się na te, które zaczynają się w śródmózgowiu, i te, które 
 | > 1. **czerwienno-rdzeniowa** (*tractus rubrospinalis*) | jądro czerwienne | tak, w śródmózgowiu | boczny | czynność i napięcie mięśni |
 | > 2. **pokrywowo-rdzeniowa** (*tractus tectospinalis*) | wzgórki górne, prawdopodobnie częściowo i dolne | tak, w śródmózgowiu | przedni | czynność i napięcie mięśni |
 | **II. z tyłomózgowia** | | | | |
-| > 3. **siatkowo-rdzeniowa przyśrodkowa** (*tractus reticulospinalis medialis*) | twór siatkowaty, głównie mostu | głównie nie, ta sama strona | przedni | pobudza neurony ruchowe |
+| > 3. **siatkowo-rdzeniowa przyśrodkowa** (*tractus reticulospinalis medialis*) | twór siatkowaty, głównie mostu | głównie nie, ta sama strona | przedni | pobudza neurony ruchowe (przynajmniej u niektórych zwierząt) |
 | > 4. **siatkowo-rdzeniowa boczna** (*tractus reticulospinalis lateralis*) | twór siatkowaty, głównie rdzenia przedłużonego | głównie tak, znaczna część nie | boczny | hamuje neurony ruchowe |
 | > 5. **przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) | jądra przedsionkowe | część przyśrodkowa tak, boczna nie | głównie przedni | równowaga, napięcie prostowników |
 | > 6. **oliwkowo-rdzeniowa** (*tractus olivospinalis*) | jądra oliwki | | pogranicze bocznego i przedniego | czynność i napięcie mięśni |
