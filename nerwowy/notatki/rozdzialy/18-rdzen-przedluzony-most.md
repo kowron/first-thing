@@ -31,7 +31,7 @@ Rdzeń przedłużony (*medulla oblongata*), inaczej opuszka rdzenia kręgowego (
 Podłużne bruzdy i sznury rdzenia kręgowego mają swój dalszy ciąg w rdzeniu przedłużonym, zarówno po jego stronie brzusznej, jak i grzbietowej. Są tu więc te same bruzdy co w rdzeniu – szczelina pośrodkowa przednia, bruzda pośrodkowa tylna, boczna przednia, boczna tylna i pośrednia tylna – oraz twory, które odpowiadają jego sznurom.
 
 ### Powierzchnia brzuszna (s. 138–140) {#rp-brzuszna}
-W linii pośrodkowej biegnie nieparzysta **szczelina pośrodkowa przednia** (*fissura mediana anterior*). U dołu wypełniają ją, całkowicie albo w znacznej mierze, krzyżujące się wiązki włókien. Ich droga prowadzi z rdzenia przedłużonego do sznurów bocznych rdzenia kręgowego, przy czym powstaje **skrzyżowanie piramid** (*decussatio pyramidum*). Powyżej skrzyżowania szczelina robi się głębsza. U góry, tuż pod mostem, rozszerza się w trójkątny **otwór ślepy** (*foramen cecum*).
+W linii pośrodkowej biegnie nieparzysta **szczelina pośrodkowa przednia** (*fissura mediana anterior*). U dołu wypełniają ją, całkowicie albo w znacznej mierze, krzyżujące się wiązki włókien. Wychodzą z rdzenia przedłużonego i kierują się do tych sznurów rdzenia kręgowego, które są boczne; tak powstaje **skrzyżowanie piramid** (*decussatio pyramidum*). Powyżej skrzyżowania szczelina robi się głębsza. U góry, tuż pod mostem, rozszerza się w trójkątny **otwór ślepy** (*foramen cecum*).
 
 ~ Czasem krzyżujące się wiązki leżą powierzchownie i prawie przykrywają szczelinę. Innym razem kryją się w jej głębi i z zewnątrz ledwie je widać.
 
