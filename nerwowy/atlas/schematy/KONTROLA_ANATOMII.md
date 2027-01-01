@@ -139,7 +139,7 @@ Wynik: 324 z 324 schematów mają werdykt – 274 zgodne, 44 poprawione, 6 niero
 - `s-przekroj-mostu-dolny`, `s-przekroj-mostu-srodkowy`, `s-przekroj-mostu-gorny` (oraz wszystkie schematy z tymi przekrojami) · poprawione · t. IV, s. 163 · Kolejność wstęg od linii pośrodkowej: przyśrodkowa, trójdzielna, rdzeniowa, boczna; trójdzielna stała po złej stronie przyśrodkowej, a na środkowym przekroju zamienione były rdzeniowa i boczna.
 - `s-przekroj-skrzyzowanie-piramid`, `s-przekroj-skrzyzowanie-wsteg`, `s-przekroj-oliwki`, `s-przekroj-wzgorki-dolne`, `s-przekroj-wzgorki-gorne`, `s-pien-w-plasterkach`, `s-wstegi`, `s-skrzyzowania-pnia`, `s-zespoly-uszkodzen-pnia`, `s-srodmozgowie-warstwy` · zgodne · t. IV, s. 146–163, 187–188, 238–258 · Obejrzane osiem przekrojów pnia obok tekstu.
 - `s-jadra-ix-x-xi`, `s-jadro-nerwu-bloczkowego`, `s-peczek-podluzny-przysrodkowy`, `s-kolano-nerwu-twarzowego`, `s-uklad-siatkowaty-pobudzajacy` · zgodne · t. IV, s. 148, 176–184, 237, 245, 248–255.
-- `s-odnoga-mozgu` · zgodne · t. IV, s. 239–240 · Skrajne piąte części dla dróg korowo-mostowych, środek dla korowo-rdzeniowej.
+- `s-odnoga-mozgu` · poprawione po zgłoszeniu z notatek · t. IV, s. 239–240 · Skrajne piąte części dla dróg korowo-mostowych, środek dla korowo-rdzeniowej; korowo-jądrowa przyśrodkowa na samym końcu, boczna przy tylnym brzegu (ryc. 156).
 - `s-strefy-tetnic-pnia` · zgodne · t. IV, s. 433–434 · Trzy strefy opuszki i śródmózgowia, dwie w moście; granice orientacyjne.
 - `s-wodociag`, `s-komora-czwarta-sciany` · zgodne · t. IV, s. 225–228, 237–238.
 

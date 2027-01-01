@@ -13,6 +13,7 @@ Rozdział 40 nie miał w chwili spisu raportu kontrolera; zgłoszenia o nim poch
 - **Jest:** Droga korowo-jądrowa przyśrodkowa leży między czołowo-mostową a korowo-rdzeniową; boczna zajmuje całą grubość odnogi.
 - **Powinno być:** Przyśrodkowa na samym przyśrodkowym końcu odnogi (przyśrodkowo od czołowo-mostowej), boczna tylko przy tylnym brzegu, przy istocie czarnej. Tekst notatek mówi już inaczej niż schemat; wcześniejsza kontrola atlasu uznała go za zgodny.
 - **Książka:** IV, s. 239 (z ryciną) · **zgłosił:** autor T05, potwierdził K3
+- **Stan:** poprawione – sprawdzone na rycinie 156: przyśrodkowa na samym końcu, boczna tylko przy istocie czarnej.
 
 ### 2. `s-osrodki-tworu-siatkowatego`
 
