@@ -684,3 +684,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - W piątej wysyłce (przypiętej do `9cd1455`) nie ma `5b14814` ani późniejszych.
 - Przegląd 5B (pomocnik / średni wysiłek, 1 pkt, bez napraw): okolice obwodowe, rdzeń, drogi, głowa i zmienione zmysły po wszystkich zmianach z doby; telefon pionowo traktowany na równi z tabletem; wynik – sekcja w `PRZEGLAD_ARKUSZE.md` i arkusz sześciu najgorszych miejsc.
 - Punkty: 7/7 (kość skroniowa–braki 2; komory 2; wysyłka, waga, przegląd po 1).
+
+### 01.01 04:19 – przegląd 5B oddany; rozdział napraw
+- Sekcja „Tura 5 – część B” w `PRZEGLAD_ARKUSZE.md` (`0f31bea`), budowa z `58efe14`. Obejrzałem arkusz sześciu najgorszych (`tura5b/top6.jpg` w scratchu) i wysłałem go zleceniodawcy.
+- Podział piętnastu punktów:
+  - **Powłoka i schematy (3, 4, 9, 10, 12, 13)** – ruszył pomocnik (średni wysiłek, 1 pkt): maleńkie schematy-rysunki na telefonie, znikająca reszta schematu, nagłówek kontra przełącznik, legenda pól Heada, pasek widoków na modelu, karta ucinająca wiersz.
+  - **Silnik – wybór, ciąg dalszy (1, 5, 6, 7)** – czeka na 2 pkt: struna bębenkowa niewidoczna w Szczęce, kadr niepodchodzący (małżowina, tkanka podskórna, podudzie, pień współczulny, jądro pośrednio-boczne), mózg-duch w Podstawie czaszki po wyborze nerwu bloczkowego/trójdzielnego, nerw przeponowy rysowany na nieprzezroczystej skórze; do tego uwagi z kadrów: zbliżenie ucinające przygaszony preparat, „cieśń trąbki słuchowej” bez podświetlenia, wnętrze rdzenia ucięte.
+  - **Wygląd – resztki (2, 8, 11, 14, 15)** – czeka na 2 pkt: oderwany pęk włókien przy nerwie wzrokowym w Oczodole, „Nerwy węchowe” w Nosie podmieniające preparat na szklaną czaszkę, szaroniebieski nos w Twarzy (i płaski mięsień skroniowy), drogi długie jako cienkie kreski w ledwo widocznym mózgu, rdzeń – napisy na kościach, maleńkie Th/L, słupy jak patyczki.
+- Punkty: 7/7 (kość skroniowa–braki 2; komory 2; wysyłka, waga, powłoka–schematy po 1).
