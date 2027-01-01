@@ -169,7 +169,7 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
 ### Ściana górna, czyli strop (s. 268, 271) {#strop}
 Ściana górna jest ustawiona zasadniczo poziomo. Tworzą ją dwie zrośnięte warstwy: pojedyncza warstwa komórek nabłonkowych i fałd opony miękkiej, wpuklony między kresomózgowie a międzymózgowie. Razem to **tkanka naczyniówkowa komory trzeciej** (*tela choroidea ventriculi tertii*).
 
-Strop komory zamyka blaszka nabłonkowa, która ku tyłowi sięga od otworów międzykomorowych po szyszynkę oraz spoidło uzdeczek. Z boku, po obu stronach, przyczepia się do prążka rdzennego wzgórza, wzdłuż **taśmy wzgórza** (*tenia thalami*).
+Blaszka nabłonkowa przykrywa komorę od góry, ciągnąc się od otworów międzykomorowych po samą szyszynkę i spoidło uzdeczek. Z boku, po obu stronach, przyczepia się do prążka rdzennego wzgórza, wzdłuż **taśmy wzgórza** (*tenia thalami*).
 
 Z tkanki naczyniówkowej zwisają do komory dwa równoległe szeregi drobnych, palczasto rozgałęzionych kosmków z licznymi naczyniami krwionośnymi. Leżą po obu stronach płaszczyzny pośrodkowej i tworzą parzysty **splot naczyniówkowy komory trzeciej** (*plexus choroideus ventriculi tertii*). Z przodu, przy otworze międzykomorowym, łączy się on ze splotem komory bocznej, a z tyłu zwisa do zachyłka nadszyszynkowego.
 
@@ -481,7 +481,7 @@ W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wy
 | **3. GRUPA TYLNA** – część suteczkowa | | | |
 | > **suteczkowe przyśrodkowe** | *nucleus mamillaris medialis* | większa część ciała suteczkowatego | z boku wnikają włókna sklepienia; od góry i przyśrodkowo wychodzi pęczek suteczkowy główny |
 | > **suteczkowe boczne** | *nucleus mamillaris lateralis* | ciało suteczkowate; bocznie i nieco wyżej od przyśrodkowego | stosunkowo nieduże |
-| > przedsuteczkowe | *nuclei premamillares* | część przyśrodkowa; ku przodowi i ku górze od ciała suteczkowatego | |
+| > przedsuteczkowe | *nuclei premamillares* | część przyśrodkowa; bardziej z przodu i wyżej niż ciało suteczkowate | |
 | > pole tylne | *area posterior* | część przyśrodkowa; grzbietowo od ciała suteczkowatego | |
 | > pole boczne z tylną częścią jądra guzowo-suteczkowego | *area lateralis* | część boczna | |
 
@@ -490,7 +490,7 @@ W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wy
 
 Ku przodowi jądro przednie przechodzi w **pole przedwzrokowe przyśrodkowe** (*area preoptica medialis*), a pole boczne w **pole przedwzrokowe boczne** (*area preoptica lateralis*).
 
-~ Jądro guzowo-suteczkowe nazywa się też suteczkowo-lejkowym (*nucleus mamilloinfundibularis*), a suteczkowe boczne – jądrem wtrąconym ciała suteczkowatego (*nucleus intercalatus corporis mamillaris*). Górna część jądra przykomorowego leży bardziej z tyłu niż dolna. Przy jądrze lejka pod wyściółką komory nie ma warstwy włókien glejowych. Dzięki temu tkanka nerwowa prawdopodobnie łatwiej wymienia substancje z płynem mózgowo-rdzeniowym.
+~ Jądro guzowo-suteczkowe nazywa się też suteczkowo-lejkowym (*nucleus mamilloinfundibularis*), a suteczkowe boczne – jądrem wtrąconym ciała suteczkowatego (*nucleus intercalatus corporis mamillaris*). W jądrze przykomorowym część górna jest w porównaniu z dolną przesunięta ku tyłowi. Przy jądrze lejka pod wyściółką komory nie ma warstwy włókien glejowych. Dzięki temu tkanka nerwowa prawdopodobnie łatwiej wymienia substancje z płynem mózgowo-rdzeniowym.
 
 ## Drogi podwzgórza (s. 292–294) {#podw-drogi}
 @baza-tez 08-3
