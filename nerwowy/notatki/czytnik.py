@@ -341,6 +341,11 @@ def wczytaj(probne=True): return [Rozdzial(p) for p in pliki(probne)]
 
 
 def razem(R):
+    """rozdziały próbne (_…) żyją osobno: nie zajmują pytań bazy ani odnośników prawdziwym"""
+    _razem([r for r in R if r.probny]); return _razem([r for r in R if not r.probny])
+
+
+def _razem(R):
     """sprawy między rozdziałami: pytanie oznaczone dwa razy (błąd); odnośniki do nienapisanych miejsc, pytania bez głównego miejsca, pojęcia przed definicją (uwagi)"""
     gdzie, sek, tez = {}, {r.id: set(r.ids) for r in R}, {}
     for r in R:
