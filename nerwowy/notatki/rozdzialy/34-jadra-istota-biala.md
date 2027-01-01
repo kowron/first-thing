@@ -10,15 +10,18 @@ W głębi każdej półkuli mózgu, otoczona istotą białą, leży istota szara
 
 Największe jest **ciało prążkowane**. Ma dwie części: jądro soczewkowate i jądro ogoniaste. Przedziela je szerokie pasmo istoty białej, czyli [torebka wewnętrzna](#torebka) (*capsula interna*). Samo jądro soczewkowate też nie jest jednolite: składa się z dwóch różnych części, skorupy i gałki bladej.
 
-@tabela Jądra podstawne – co do czego należy
-| Jądro | Nazwa łacińska |
-| **1. ciało prążkowane** | *corpus striatum* |
-| > jądro ogoniaste | *nucleus caudatus* |
-| > jądro soczewkowate | *nucleus lentiformis* |
-| >> skorupa | *putamen* |
-| >> gałka blada | *globus pallidus* |
-| **2. przedmurze** | *claustrum* |
-| **3. ciało migdałowate** | *corpus amygdaloideum* |
+@tabela Jądra podstawne i ich części
+| Jądro | Nazwa łacińska | Gdzie leży |
+| **1. ciało prążkowane** | *corpus striatum* | po obu stronach torebki wewnętrznej |
+| > **jądro ogoniaste** | *nucleus caudatus* | w ścianie komory bocznej |
+| >> głowa | *caput nuclei caudati* | w rogu przednim komory |
+| >> trzon | *corpus nuclei caudati* | w dolnej ścianie części środkowej komory |
+| >> ogon | *cauda nuclei caudati* | w górnej ścianie rogu dolnego |
+| > **jądro soczewkowate** | *nucleus lentiformis* | w głębi półkuli, bocznie od torebki wewnętrznej |
+| >> skorupa | *putamen* | część boczna jądra |
+| >> gałka blada: boczna i przyśrodkowa | *globus pallidus lateralis et medialis* | część przyśrodkowa jądra |
+| **2. przedmurze** | *claustrum* | między jądrem soczewkowatym a wyspą |
+| **3. ciało migdałowate** | *corpus amygdaloideum* | w płacie skroniowym, przed rogiem dolnym komory |
 
 @pojecie prążkowie | prążkowia, prążkowiu, prążkowiem
 Skorupa należy do jądra soczewkowatego, ale wewnątrz jest zbudowana tak samo jak jądro ogoniaste. Dlatego jądro ogoniaste i skorupa mają wspólną nazwę – **prążkowie** (*striatum*). Ciało prążkowane to zatem prążkowie razem z gałką bladą.
@@ -63,15 +66,7 @@ Jądro schodzi ku dołowi z boku od ciała kolankowatego bocznego i przechodzi d
 
 **Powierzchnia przyśrodkowa** jest zrośnięta z torebką wewnętrzną. U dołu dzieli się na dwa odcinki, mniejszy przedni i większy tylny. Schodzą się one pod kątem, który wcina się w kolano torebki. Im wyżej, tym bardziej ten kąt jest rozwarty. Na przekroju poziomym oba odcinki tworzą w końcu jedną wypukłą linię.
 
-**Powierzchnia boczna** ma kształt nieco wypukłej elipsy i biegnie mniej więcej równolegle do wyspy. Od jądra ku wyspie leżą na przemian blaszki białe i szare:
-
-1. torebka zewnętrzna (*capsula externa*) – biała;
-2. [przedmurze](#przedmurze) (*claustrum*) – szare;
-3. torebka ostatnia (*capsula extrema*) – biała, graniczy już z wyspą.
-
-@rycina przekroj-warstwy | Przekrój poziomy i czołowy półkuli na wysokości jąder podstawnych. Warstwy od wyspy (*insula*) do komory, między innymi torebka zewnętrzna, wewnętrzna i ostatnia.
-  rodzaj: obraz
-  nalezy: prazkowie, skorupa-galka, przedmurze, torebka-zewn
+**Powierzchnia boczna** ma kształt nieco wypukłej elipsy i biegnie mniej więcej równolegle do wyspy. Od jądra ku wyspie leżą na przemian blaszki białe i szare: najpierw biała **torebka zewnętrzna** (*capsula externa*), potem szare [przedmurze](#przedmurze) (*claustrum*), a na końcu znowu biała **torebka ostatnia** (*capsula extrema*), która graniczy już z wyspą.
 
 **Powierzchnia dolna** leży prawie poziomo i ciągnie się od płata czołowego aż nad róg dolny komory bocznej. Od dołu wcina się w nią pęczek włókien [spoidła przedniego](#spoidla). Biegnie w bok i trochę ku tyłowi, do płata skroniowego, i tworzy w istocie szarej tak zwany **kanał Gratioleta**. Kanał dzieli tę powierzchnię na dwie części. Z przodu jądro soczewkowate jest zrośnięte z istotą dziurkowaną przednią i z głową jądra ogoniastego.
 
@@ -87,7 +82,28 @@ Części jądra soczewkowatego to przyśrodkowa gałka blada i boczna skorupa. R
 
 **Skorupa** (*putamen*) to część położona bocznie od blaszki rdzennej bocznej. Z przodu zrasta się z głową jądra ogoniastego i razem z nią przylega do istoty dziurkowanej przedniej. Dalej ku tyłowi oba jądra rozdzielają włókna torebki wewnętrznej. Tylko miejscami przebijają ją krótkie listewki i blaszki istoty szarej, które łączą skorupę z jądrem ogoniastym.
 
-~ Przednio-dolną część prążkowia wyodrębnia się czasem jako **dno prążkowia** (*fundus striati*). Częściowo odpowiada ono jądru półleżącemu (*nucleus accumbens*), które u niektórych ssaków jest wyraźnie odgraniczone. Składają się na nie jądro półleżące prążkowia (*nucleus accumbens striati*) i jądro półleżące przegrody (*nucleus accumbens septi*).
+~ Przednio-dolną część prążkowia wyodrębnia się czasem jako **dno prążkowia** (*fundus striati*). Częściowo odpowiada ono jądru półleżącemu (*nucleus accumbens*), które u niektórych ssaków jest wyraźnie odgraniczone. Jądro półleżące ma dwie części: jądro półleżące prążkowia (*nucleus accumbens striati*) i jądro półleżące przegrody (*nucleus accumbens septi*).
+
+Na przekroju przez środek półkuli wszystkie te warstwy leżą jedna za drugą, na przemian szare i białe.
+
+@tabela Od wyspy w głąb półkuli, warstwa po warstwie
+| Warstwa | Nazwa łacińska | Istota |
+| **1. kora wyspy** | *cortex insularis* | szara |
+| **2. torebka ostatnia** | *capsula extrema* | biała |
+| **3. przedmurze** | *claustrum* | szara |
+| **4. torebka zewnętrzna** | *capsula externa* | biała |
+| **5. skorupa** | *putamen* | szara |
+| **6. blaszka rdzenna boczna** | *lamina medullaris lateralis* | biała |
+| **7. gałka blada boczna** | *globus pallidus lateralis* | szara |
+| **8. blaszka rdzenna przyśrodkowa** | *lamina medullaris medialis* | biała |
+| **9. gałka blada przyśrodkowa** | *globus pallidus medialis* | szara |
+| **10. torebka wewnętrzna** | *capsula interna* | biała |
+| **11. jądro ogoniaste**, a bardziej z tyłu **12. wzgórze** | *nucleus caudatus, thalamus* | szara |
+| **13. komora boczna** | *ventriculus lateralis* | – |
+
+@rycina przekroj-warstwy | Przekrój poziomy i czołowy półkuli na wysokości jąder podstawnych. Warstwy od wyspy (*insula*) do komory, między innymi torebka zewnętrzna, wewnętrzna i ostatnia.
+  rodzaj: obraz
+  nalezy: prazkowie, soczewkowate, przedmurze, torebka-zewn
 
 ## Połączenia prążkowia i gałki bladej (s. 382–384, 393) {#polaczenia}
 @baza-tez 08-2
@@ -169,7 +185,7 @@ Ruchy dowolne też nie odbywają się bez układu pozapiramidowego. Żeby przebi
 @tabela Układ piramidowy i pozapiramidowy
 | | Układ piramidowy | Układ pozapiramidowy |
 | **Co do niego należy** | drogi korowo-rdzeniowa i [korowo-jądrowa](36-glowne-drogi#korowo-jadrowa) | prążkowie, gałka blada, jądro niskowzgórzowe, istota czarna, jądro czerwienne, jądra tworu siatkowatego |
-| **Skąd wychodzą drogi do rdzenia** | z kory mózgu, bez przerwy | z ośrodków pnia mózgu |
+| **Skąd idą impulsy do komórek ruchowych** | z kory mózgu | przez ośrodki i drogi pnia mózgu |
 | **Jakimi ruchami kieruje** | dowolnymi | głównie zautomatyzowanymi |
 | **Udział w ruchu dowolnym** | wywołuje go | ruchy towarzyszące i rozłożenie napięcia mięśni |
 
@@ -216,7 +232,7 @@ W ciele migdałowatym są dwie części, **korowo-przyśrodkowa** i **podstawno-
 
 Jądra te różnią się budową, substancjami przekaźnikowymi, połączeniami i znaczeniem. W szczególności rozmaicie wpływają na **napędy i emocje**.
 
-@rycina cialo-migdalowate | Ciało migdałowate (*corpus amygdaloideum*) na przekroju czołowym: jądra części korowo-przyśrodkowej i podstawno-bocznej.
+@rycina cialo-migdalowate | Ciało migdałowate (*corpus amygdaloideum*) na przekroju czołowym: jądra części korowo-przyśrodkowej i podstawno-bocznej. W powiększeniu strona przyśrodkowa jest po prawej; numery nie odpowiadają tabeli.
   rodzaj: schemat
   schemat: s-cialo-migdalowate
   nalezy: migdalowate
@@ -307,7 +323,7 @@ Włókna obu dróg układają się w torebce według części ciała. W kolanie,
 5. mimicznych twarzy – nerw VII;
 6. szyi – nerwy VII i XI.
 
-Dalej, w odnodze tylnej, także od przodu ku tyłowi, leżą włókna korowo-rdzeniowe do mięśni szyi, ręki, przedramienia, ramienia, barku, klatki piersiowej, brzucha, uda, podudzia i stopy, a na końcu do pęcherza i odbytnicy.
+Dalej, w odnodze tylnej, także od przodu ku tyłowi, leżą włókna korowo-rdzeniowe do mięśni szyi, ręki, przedramienia, ramienia i barku, potem klatki piersiowej i brzucha, wreszcie uda, podudzia i stopy, a na końcu do pęcherza i odbytnicy.
 @/male
 
 @rycina torebka-somatotopia | Układ włókien ruchowych w torebce wewnętrznej (*capsula interna*) na przekroju poziomym, przód u góry: w kolanie droga korowo-jądrowa, za nią w odnodze tylnej korowo-rdzeniowa.
@@ -315,26 +331,43 @@ Dalej, w odnodze tylnej, także od przodu ku tyłowi, leżą włókna korowo-rdz
   schemat: s-torebka-somatotopia
 
 ### Drogi korowo-podkorowe (s. 392–393) {#korowo-podkorowe}
-Drogi te są dość liczne, a od dróg sąsiednich na ogół niewyraźnie odgraniczone. Znaczna ich część należy do układu pozapiramidowego:
+Drogi te są dość liczne, a od dróg sąsiednich na ogół niewyraźnie odgraniczone. Znaczna ich część należy do układu pozapiramidowego.
 
-1. **drogi korowo-mostowe** (*tractus corticopontini*) – biegną w torebce dwoma pęczkami. W odnodze przedniej leży **pęczek Arnolda**, czyli droga czołowo-mostowa. W części podsoczewkowej leży **pęczek Türcka**, czyli droga skroniowo-mostowa. Dalej łączą się z nim włókna z płata ciemieniowego i potylicznego, czyli droga ciemieniowo-mostowa i potyliczno-mostowa;
-2. **droga korowo-siatkowa** (*tractus corticoreticularis*) – z płata czołowego do tworu siatkowatego śródmózgowia i tyłomózgowia;
-3. **droga korowo-pokrywowa** (*tractus corticotectalis*) – z różnych okolic kory, głównie z płata potylicznego. Przez torebkę biegnie razem z promienistością wzrokową. Kończy się we wzgórku górnym blaszki pokrywy;
-4. **drogi do nakrywki i niskowzgórza** – zaczynają się głównie w korze płata czołowego:
-  - droga do jądra czerwiennego (*tractus corticorubralis*);
-  - droga do istoty czarnej (*tractus corticonigralis*);
-  - droga do jądra niskowzgórzowego (*tractus corticosubthalamicus*);
-5. **drogi do ciała prążkowanego** – tylko częściowo przechodzą przez torebkę wewnętrzną:
-  - droga do prążkowia (*tractus corticostriatalis*);
-  - droga do gałki bladej (*tractus corticopallidalis*).
+**Drogi korowo-mostowe** biegną w torebce dwoma pęczkami. Jeden leży z przodu, w odnodze przedniej, a drugi z tyłu, w części podsoczewkowej. Z tylnym łączą się w dalszym przebiegu włókna z płata ciemieniowego i potylicznego. **Droga korowo-pokrywowa** biegnie przez torebkę razem z promienistością wzrokową. Drogi do **ciała prążkowanego** tylko częściowo przechodzą przez torebkę.
+
+@tabela Drogi korowo-podkorowe
+| Droga | Początek w korze | Koniec |
+| **1. korowo-mostowe** (*tractus corticopontini*) | | jądra mostu |
+| > pęczek Arnolda, czyli droga czołowo-mostowa | płat czołowy | |
+| > pęczek Türcka, czyli droga skroniowo-mostowa | płat skroniowy | |
+| > droga ciemieniowo-mostowa i potyliczno-mostowa | płat ciemieniowy i potyliczny | |
+| **2. korowo-siatkowa** (*tractus corticoreticularis*) | płat czołowy | twór siatkowaty śródmózgowia i tyłomózgowia |
+| **3. korowo-pokrywowa** (*tractus corticotectalis*) | różne okolice, głównie płat potyliczny | wzgórek górny blaszki pokrywy |
+| **4. do nakrywki i niskowzgórza** | głównie płat czołowy | |
+| > do jądra czerwiennego (*tractus corticorubralis*) | | jądro czerwienne |
+| > do istoty czarnej (*tractus corticonigralis*) | | istota czarna |
+| > do jądra niskowzgórzowego (*tractus corticosubthalamicus*) | | jądro niskowzgórzowe |
+| **5. do ciała prążkowanego** | | |
+| > do prążkowia (*tractus corticostriatalis*) | znaczne obszary kory, najwięcej z ruchowej | prążkowie |
+| > do gałki bladej (*tractus corticopallidalis*) | | gałka blada |
 
 ### Promienistość wzgórza i jej konary (s. 393) {#konary-wzgorza}
-**Promienistość wzgórza** (*radiatio thalami*) to znaczna część włókien rzutowych półkul. Łączą one korę ze wzgórzem w obu kierunkach. Przechodzą przeważnie przez torebkę wewnętrzną, rozproszone między włóknami innych dróg. Dopiero blisko wzgórza skupiają się gęściej w cztery **konary wzgórza**:
+**Promienistość wzgórza** (*radiatio thalami*) to znaczna część włókien rzutowych półkul. Łączą one korę ze wzgórzem w obu kierunkach. Przechodzą przeważnie przez torebkę wewnętrzną, rozproszone między włóknami innych dróg. Dopiero blisko wzgórza skupiają się gęściej w cztery **konary wzgórza**.
 
-1. **konar przedni** (*pedunculus thalami anterior*) łączy jądro przyśrodkowe i przednie wzgórza z korą płata czołowego i z częścią zakrętu obręczy. Biegnie przez odnogę przednią torebki. ~~(W płacie czołowym włókna rozbiegają się promieniście do wszystkich trzech jego powierzchni.)~~
-2. **konar górny** (*pedunculus thalami superior*) prowadzi do płata ciemieniowego i do tylnej części czołowego. U dołu biegnie przez kolano i odnogę tylną, u góry przez część nadsoczewkową. Zawiera między innymi **włókna czuciowe** z jądra brzusznego tylnego wzgórza do kory zakrętu zaśrodkowego. Biegną w nim także włókna, które łączą jądro brzuszne pośrednie z korą ruchową; pośredniczą one w przekazywaniu impulsów z móżdżku do kory.
-3. **konar tylny** (*pedunculus thalami posterior*) łączy z korą jądro boczne wzgórza i poduszkę. Przechodzi przez dwie części torebki. Z podsoczewkowej jego włókna wnikają do płata skroniowego, a z zasoczewkowej do płata potylicznego i tylnych zakrętów płata ciemieniowego.
-4. **konar dolny** (*pedunculus thalami inferior*) jako jedyny **omija torebkę wewnętrzną**. Otacza ją od dołu i biegnie pod jądrem soczewkowatym jako jeden ze składników **pętli konarowej** (*ansa peduncularis*).
+@tabela Konary wzgórza
+| Konar | Jądra wzgórza | Kora | Którędy biegnie |
+| **1. przedni** (*pedunculus thalami anterior*) | przyśrodkowe i przednie | płat czołowy, część zakrętu obręczy | odnoga przednia torebki |
+| **2. górny** (*pedunculus thalami superior*) | między innymi brzuszne tylne i brzuszne pośrednie | tylna część płata czołowego, płat ciemieniowy | u dołu kolano i odnoga tylna, u góry część nadsoczewkowa |
+| **3. tylny** (*pedunculus thalami posterior*) | boczne i poduszka | płat potyliczny, tylne zakręty płata ciemieniowego, płat skroniowy | część zasoczewkowa i podsoczewkowa |
+| **4. dolny** (*pedunculus thalami inferior*) | | płat skroniowy | pod torebką, nie przez nią |
+
+**Konar przedni** rozbiega się w płacie czołowym promieniście do wszystkich trzech jego powierzchni.
+
+**Konar górny** zawiera między innymi **włókna czuciowe**. Prowadzą one z jądra brzusznego tylnego wzgórza do kory zakrętu zaśrodkowego. Biegną w nim także włókna, które łączą jądro brzuszne pośrednie z korą ruchową. Pośredniczą one w przekazywaniu impulsów z móżdżku do kory.
+
+**Konar tylny** rozdziela się zależnie od części torebki. Z podsoczewkowej jego włókna wnikają do płata skroniowego, a z zasoczewkowej do potylicznego i tylnych zakrętów ciemieniowego.
+
+**Konar dolny** jako jedyny **omija torebkę wewnętrzną**. Otacza ją od dołu i biegnie pod jądrem soczewkowatym jako jeden ze składników **pętli konarowej** (*ansa peduncularis*).
 
 ~ Ponieważ konar dolny nie przechodzi przez torebkę, zaproponowano też nazwę konar pozatorebkowy (*pedunculus thalami extracapsularis*). Za konar dolny uważa się wtedy włókna, które biegną między wzgórzem a korą przez część podsoczewkową.
 
@@ -351,35 +384,35 @@ Dalej cała promienistość kieruje się ku tyłowi, z boku i z dołu od rogu ty
 
 **Promienistość słuchowa** (*radiatio acustica*) to końcowe ogniwo drogi słuchowej, która łączy ślimaka z korą mózgu. Zaczyna się w ciele kolankowatym przyśrodkowym, a kończy w korze płata skroniowego. W polu Wernickego krzyżuje się z promienistością wzrokową. Potem przez część podsoczewkową torebki wewnętrznej wchodzi do istoty białej płata skroniowego, zagina się ku górze i dochodzi do kory **zakrętów skroniowych poprzecznych**.
 
-@rycina promienistosci | Promienistość wzrokowa (*radiatio optica*) z kolanem skroniowym i promienistość słuchowa (*radiatio acustica*) w półkuli.
+@rycina promienistosci | Promienistość wzrokowa (*radiatio optica*) z kolanem skroniowym i promienistość słuchowa (*radiatio acustica*) na przekroju poziomym, przód u góry.
   rodzaj: schemat
   schemat: s-promienistosci
 
 ### Torebka wewnętrzna – co przechodzi przez którą część (s. 388–394, 401) {#torebka-drogi-tabela}
 @tabela Części torebki wewnętrznej i ich drogi, od przodu ku tyłowi i ku dołowi
-| Część torebki | Gdzie leży | Co przez nią przechodzi |
-| **1. odnoga przednia** (*crus anterius*), czyli część przedsoczewkowa (*pars prelentiformis*) | między jądrem ogoniastym a soczewkowatym | droga czołowo-mostowa (pęczek Arnolda); konar przedni wzgórza |
-| **2. kolano** (*genu capsulae internae*) | między przednim biegunem wzgórza a głową jądra ogoniastego | droga korowo-jądrowa; konar górny wzgórza |
-| **3. odnoga tylna** (*crus posterius*), u góry część nadsoczewkowa (*pars supralentiformis*) | między wzgórzem (niżej niskowzgórzem) a jądrem soczewkowatym | w części przedniej droga korowo-rdzeniowa; konar górny wzgórza, a w nim włókna czuciowe do kory – w części tylnej |
-| **4. część zasoczewkowa** (*pars retrolentiformis*) | między tylną krawędzią jądra soczewkowatego a ogonem jądra ogoniastego | konar tylny wzgórza; promienistość wzrokowa |
-| **5. część podsoczewkowa** (*pars sublentiformis*) | pod tylnym biegunem jądra soczewkowatego | droga skroniowo-mostowa (pęczek Türcka); konar tylny wzgórza; promienistość wzrokowa i słuchowa |
+| Część torebki | Gdzie leży | Drogi z kory w dół | Konary wzgórza i promienistości |
+| **1. odnoga przednia** (*crus anterius*), czyli część przedsoczewkowa (*pars prelentiformis*) | między jądrem ogoniastym a soczewkowatym | droga czołowo-mostowa (pęczek Arnolda) | konar przedni wzgórza |
+| **2. kolano** (*genu capsulae internae*) | między przednim biegunem wzgórza a głową jądra ogoniastego | droga korowo-jądrowa | konar górny wzgórza |
+| **3. odnoga tylna** (*crus posterius*), u góry część nadsoczewkowa (*pars supralentiformis*) | między wzgórzem (niżej niskowzgórzem) a jądrem soczewkowatym | w części przedniej droga korowo-rdzeniowa; wokół niej włókna korowo-podkorowe | konar górny wzgórza, a w nim włókna czuciowe – w części tylnej |
+| **4. część zasoczewkowa** (*pars retrolentiformis*) | między tylną krawędzią jądra soczewkowatego a ogonem jądra ogoniastego | droga korowo-pokrywowa (razem z promienistością wzrokową) | konar tylny wzgórza; promienistość wzrokowa |
+| **5. część podsoczewkowa** (*pars sublentiformis*) | pod tylnym biegunem jądra soczewkowatego | droga skroniowo-mostowa (pęczek Türcka); droga korowo-pokrywowa | konar tylny wzgórza; promienistość wzrokowa i słuchowa |
 
 @rycina torebka-drogi | Torebka wewnętrzna (*capsula interna*) na powiększonym przekroju poziomym: części i drogi, które przez nie przechodzą. Numery części jak w tabeli.
   rodzaj: obraz
   nalezy: torebka, rzutowe, korowo-podkorowe, konary-wzgorza
 
-## Włókna spoidłowe: ciało modzelowate i inne spoidła (s. 130, 312–313, 394–395) {#spoidla}
+## Włókna spoidłowe: ciało modzelowate i inne spoidła (s. 130, 312–313, 394–395, 401) {#spoidla}
 @baza 08-46
 @baza-tez 08-60
-Włókna, które przechodzą z jednej półkuli do drugiej, tworzą trzy spoidła:
+Włókna, które przechodzą z jednej półkuli do drugiej, tworzą trzy spoidła. Wszystkie są dwukierunkowe: przewodzą impulsy z półkuli prawej do lewej i odwrotnie. Ich części środkowe należą do [kresomózgowia środkowego](28-polkule#kresom-srodkowe), a boczne leżą w półkulach. U człowieka najsilniej rozwinięte jest ciało modzelowate.
 
-1. **spoidło przednie** (*commissura anterior*);
-2. **ciało modzelowate** (*corpus callosum*), czyli spoidło wielkie – u człowieka rozwinięte najsilniej;
-3. **spoidło sklepienia** (*commissura fornicis*), czyli spoidło hipokampa (*commissura hippocampi*).
+@tabela Trzy spoidła kresomózgowia
+| Spoidło | Gdzie leży część środkowa | Co łączy |
+| **1. spoidło przednie** (*commissura anterior*) | w przedniej ścianie komory trzeciej | węchomózgowie i płaty skroniowe |
+| **2. ciało modzelowate** (*corpus callosum*), czyli spoidło wielkie | na dnie szczeliny podłużnej mózgu | korę nową obu półkul |
+| **3. spoidło sklepienia** (*commissura fornicis*), czyli spoidło hipokampa (*commissura hippocampi*) | poniżej płata ciała modzelowatego, między odnogami sklepienia | przede wszystkim korę obu hipokampów |
 
-Wszystkie są dwukierunkowe: przewodzą impulsy z półkuli prawej do lewej i odwrotnie. Ich części środkowe należą do [kresomózgowia środkowego](28-polkule#kresom-srodkowe), a boczne leżą w półkulach.
-
-@rycina spoidla-trzy | Trzy spoidła kresomózgowia: ciało modzelowate (*corpus callosum*), spoidło przednie (*commissura anterior*) z częścią przednią i tylną oraz spoidło sklepienia (*commissura fornicis*).
+@rycina spoidla-trzy | Trzy spoidła kresomózgowia: ciało modzelowate (*corpus callosum*), spoidło przednie (*commissura anterior*) z częścią przednią i tylną oraz spoidło sklepienia (*commissura fornicis*). Przód po lewej.
   rodzaj: plansza
   okolica: o-wlokna-polkul
   widok: s-spoidla
@@ -409,7 +442,7 @@ Na przekroju pośrodkowym część pośrodkowa wygląda jak łukowato zgięta be
 | **1. płat** | *splenium corporis callosi* | do płata potylicznego – kleszcze większe (*forceps major*) |
 | **2. pień** | *truncus corporis callosi* | do tylnej części płata czołowego, do płata ciemieniowego i skroniowego, prawdopodobnie do wyspy |
 | **3. kolano** | *genu corporis callosi* | głównie do płata czołowego – kleszcze mniejsze (*forceps minor*) |
-| **4. dziób** z blaszką dziobową | *rostrum corporis callosi, lamina rostralis* | |
+| **4. dziób**, na końcu blaszka dziobowa | *rostrum corporis callosi, lamina rostralis* | |
 
 @rycina cialo-modzelowate | Ciało modzelowate (*corpus callosum*) na przekroju pośrodkowym i z góry, z kleszczami mniejszymi i większymi; obok spoidło przednie i spoidło sklepienia. Numery jak w tabeli.
   rodzaj: obraz
@@ -439,14 +472,27 @@ Jego włókna łączą istotę szarą [hipokampa](32-kora-limbiczny#hipokamp) pr
 - **włókna łukowate krótkie** (*fibrae arcuatae breves*) łączą sąsiednie zakręty. Przechodzą pod bruzdą i mają kształt litery U;
 - **włókna łukowate długie** (*fibrae arcuatae longae*) są mniej liczne i krzyżują po drodze dwie bruzdy albo nawet więcej.
 
-**Włókna kojarzeniowe długie** łączą odległe części półkuli. Biegną zasadniczo strzałkowo, ale półkula jest wygięta, więc układają się przeważnie wzdłuż łuku między biegunem czołowym a skroniowym. Zbierają się w pęczki. W części środkowej pęczek jest gęsty, a na obu końcach rozbiega się promieniście. Wyróżnia się sześć takich pęczków:
+**Włókna kojarzeniowe długie** łączą odległe części półkuli. Biegną zasadniczo strzałkowo, ale półkula jest wygięta, więc układają się przeważnie wzdłuż łuku między biegunem czołowym a skroniowym. Zbierają się w pęczki. W części środkowej pęczek jest gęsty, a na obu końcach rozbiega się promieniście. Wyróżnia się sześć takich pęczków.
 
-1. **obręcz** (*cingulum*) – biegnie wzdłuż zakrętu obręczy, na przyśrodkowej stronie półkuli. Z przodu jej włókna wnikają do płata czołowego, niektóre aż do pola podspoidłowego. Część zagina się dookoła płata ciała modzelowatego i schodzi do obu zakrętów potyliczno-skroniowych i do zakrętu hipokampa. ~~(Na przekrojach czołowych wygląda jak okrągławe lub półksiężycowate pole nad promienistością ciała modzelowatego. Dołączają do niej także włókna innych układów, rzutowe i spoidłowe.)~~
-2. **pęczek haczykowaty** (*fasciculus uncinatus*) – łączy zakręty oczodołowe i zakręt czołowy dolny z przednią częścią płata skroniowego. Przebiega łukiem nad bruzdą boczną. ~~(Jego krótka, gęsta część środkowa leży w okolicy progu wyspy, między bruzdą okólną wyspy a przednim końcem rogu dolnego komory bocznej. Rozstrzępia tam przedmurze od dołu i łączy się z dwiema torebkami, zewnętrzną i ostatnią.)~~
-3. **pęczek podłużny górny** (*fasciculus longitudinalis superior*) – silne pasmo, które łączy zakręty powierzchni górno-bocznej. Z przodu promieniuje do zakrętu czołowego górnego i środkowego. Z tyłu dzieli się na dwie części: górną, do płata ciemieniowego i potylicznego, i dolną, do płata skroniowego, zwaną też **pęczkiem łukowatym** (*fasciculus arcuatus*). ~~(Na przekroju czołowym jego część środkową widać wzdłuż górnego brzegu jądra soczewkowatego, z boku od wieńca promienistego.)~~
-4. **pęczek podłużny dolny** (*fasciculus longitudinalis inferior*), czyli **skroniowo-potyliczny** (*fasciculus temporooccipitalis*) – łączy zakręty płata skroniowego i potylicznego. ~~(Biegnie w ścianie rogu dolnego i tylnego komory bocznej; od komory oddzielają go promienistość wzrokowa i włókna obicia.)~~
-5. **pęczek podspoidłowy** (*fasciculus subcallosus*) – biegnie między ciałem modzelowatym a jądrem ogoniastym, z boku od rogu przedniego i części środkowej komory bocznej. Co łączy, nie jest pewne. Według niektórych to włókna kojarzeniowe z płata czołowego do potylicznego, czyli **pęczek czołowo-potyliczny**. Inni widzą w nim połączenia jądra ogoniastego ze skorupą albo włókna z kory do jądra ogoniastego. ~~(Na przekroju czołowym ma kształt półksiężyca lub owalu.)~~
-6. **pęczek potyliczny pionowy** (*fasciculus occipitalis verticalis*) – leży pod korą powierzchni górno-bocznej. Jego pasma biegną pionowo, od tylnej części płata ciemieniowego do płata potylicznego i skroniowego.
+@tabela Długie pęczki kojarzeniowe
+| Pęczek | Co łączy | Którędy biegnie |
+| **1. obręcz** (*cingulum*) | płat czołowy, zakręt obręczy, oba zakręty potyliczno-skroniowe i zakręt hipokampa | wzdłuż zakrętu obręczy, dookoła płata ciała modzelowatego |
+| **2. pęczek haczykowaty** (*fasciculus uncinatus*) | zakręty oczodołowe i czołowy dolny z przednią częścią płata skroniowego | łukiem nad bruzdą boczną |
+| **3. pęczek podłużny górny** (*fasciculus longitudinalis superior*) | zakręty powierzchni górno-bocznej: czołowy górny i środkowy z płatem ciemieniowym, potylicznym i skroniowym | wzdłuż górnego brzegu jądra soczewkowatego |
+| > część dolna – pęczek łukowaty (*fasciculus arcuatus*) | | do płata skroniowego |
+| **4. pęczek podłużny dolny** (*fasciculus longitudinalis inferior*), czyli skroniowo-potyliczny (*fasciculus temporooccipitalis*) | zakręty płata skroniowego i potylicznego | w ścianie rogu dolnego i tylnego komory bocznej |
+| **5. pęczek podspoidłowy** (*fasciculus subcallosus*) | niepewne | między ciałem modzelowatym a jądrem ogoniastym |
+| **6. pęczek potyliczny pionowy** (*fasciculus occipitalis verticalis*) | tylną część płata ciemieniowego z potylicznym i skroniowym | pionowo, pod korą powierzchni górno-bocznej |
+
+**Obręcz** leży na przyśrodkowej stronie półkuli. Z przodu jej włókna rozchodzą się w płacie czołowym, a niektóre docierają aż do pola podspoidłowego. Część zagina się dookoła płata ciała modzelowatego i schodzi do obu zakrętów potyliczno-skroniowych i do zakrętu hipokampa. ~~(Na przekrojach czołowych wygląda jak okrągławe lub półksiężycowate pole nad promienistością ciała modzelowatego. Dołączają do niej także włókna innych układów, rzutowe i spoidłowe.)~~
+
+**Pęczek haczykowaty** jest w środku krótki i gęsty, a z przodu rozchodzi się wachlarzem. Z tyłu większość jego włókien zagina się ku dołowi i schodzi do płata skroniowego. ~~(Część środkowa leży w okolicy progu wyspy, między bruzdą okólną wyspy a przednim końcem rogu dolnego komory bocznej. Rozstrzępia tam przedmurze od dołu i łączy się z dwiema torebkami, zewnętrzną i ostatnią.)~~
+
+**Pęczek podłużny górny** to silne pasmo. Przed wyspą promieniuje do zakrętu czołowego górnego i środkowego. Z tyłu dzieli się na dwie części: górną, do płata ciemieniowego i potylicznego, i dolną, do płata skroniowego, czyli pęczek łukowaty. ~~(Na przekroju czołowym jego część środkową widać z boku od wieńca promienistego.)~~
+
+**Pęczek podłużny dolny** oddzielają od komory bocznej promienistość wzrokowa i włókna obicia.
+
+**Pęczek podspoidłowy** leży z boku od rogu przedniego i części środkowej komory bocznej. Co łączy, nie jest pewne. Według niektórych to włókna kojarzeniowe z płata czołowego do potylicznego, czyli **pęczek czołowo-potyliczny**. Inni widzą w nim połączenia jądra ogoniastego ze skorupą albo włókna z kory do jądra ogoniastego. ~~(Na przekroju czołowym ma kształt półksiężyca lub owalu.)~~
 
 ~ Dawniej przypuszczano, że pęczki te składają się prawie wyłącznie z długich włókien kojarzeniowych. Później znaleziono w nich także dużo włókien krótkich i rzutowych.
 
