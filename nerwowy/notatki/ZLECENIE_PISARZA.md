@@ -110,3 +110,11 @@ Dodatkowo (koordynator): **otwieraj obraz strony** dla każdej liczby, segmentu,
 4. Baza i wiedza o tym, co bywa pytane, służą tylko do dwóch rzeczy: znacznik „N× w bazie” przy podrozdziale, w którym książka omawia temat pytania (jak w Brzuszku), oraz wybór czcionki (zwykła / mała). Nic więcej.
 5. Kategorie, które wypadają (wymiary, klinika, zmienność, chłonka itd.), wypadają także wtedy, gdy pytanie o nie zahacza.
 W raporcie wypisz miejsca, gdzie plan kazał zrobić coś sprzecznego z tą poprawką, i co zrobiłeś zamiast tego.
+
+## 11. Proza prowadzi, tabela służy (jak w Brzuszku)
+
+Notatki Brzuszka prowadzi tekst ciągły; tabele są tam rzadsze. Tu wymieniania jest więcej, więc tabel będzie więcej – ale:
+- **Tabela nigdy nie zastępuje pierwszego opisu.** Najpierw zwykłymi zdaniami, tak jak w książce: co to jest, gdzie leży, jak wygląda, po co. Dopiero potem tabela albo lista tego, co się wymienia.
+- Tabela jest tam, gdzie książka coś wylicza albo zestawia (gałęzie, jądra, części, ściany, drogi). Nie robi się tabeli z opisu, który w książce jest zwykłym tekstem (kształt, powierzchnie, brzegi, przebieg).
+- Jeśli po tabeli książka opisuje pozycje po kolei – opis zostaje prozą, w tej samej kolejności.
+Sprawdź się na wzorze: otwórz `brzuszek/data/notatka/nerka.md` albo `trzustka.md` i porównaj, ile tekstu stoi przed pierwszą tabelą i między tabelami.
