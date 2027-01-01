@@ -80,6 +80,8 @@ Droga korowo-jądrowa zawiera włókna skrzyżowane i nieskrzyżowane. Dlatego k
 | **6. [dwuznaczne](20-jadra-pnia#j-dwuznaczne)** | IX, X, XI | z obu |
 | **7. [nerwu podjęzykowego](20-jadra-pnia#jadro-xii)** | XII | **tylko z przeciwległej** |
 
+~ Przy nerwach III, IV i VI „z obu” wynika z ogólnej reguły: wśród wyjątków ich nie ma.
+
 ## Droga piramidowa i drogi czucia obok siebie (s. 239–240, 390–393, 401–402, 412–414) {#obok-siebie}
 @baza 08-50 08-51
 Cztery z opisanych dróg przechodzą przez te same piętra, ale w różnych miejscach. Obie ruchowe, korowo-rdzeniowa i korowo-jądrowa, biegną od kory w dół. Mają po dwa neurony, a na drugą stronę przechodzi u nich neuron pierwszy. Obie czuciowe, rdzeniowo-wzgórzowa i rdzeniowo-opuszkowa, biegną w górę. Mają po trzy neurony, a na drugą stronę przechodzi u nich neuron drugi.
