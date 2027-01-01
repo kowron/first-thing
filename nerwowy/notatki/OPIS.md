@@ -49,6 +49,15 @@ Strony działu z innych zakładek mogą otworzyć notatki na miejscu: `NotatkiDz
 
 Noc (księżyc przy tematach) dotyczy tylko tej zakładki – reszta strony roboczej nie ma trybu nocnego.
 
+### Tabele, mała czcionka, tematy
+- Składanie daje zwykłą tabelę w `.nt-tab`; skrypt po otwarciu rozdziału wyjmuje tytuł nad nią i sprawdza, czy się mieści (`oprawTabele`, `miaryTabel` – ponownie przy zmianie szerokości tekstu).
+- Mieści się: zwykła, nagłówek rubryk stoi u góry ekranu (`position: sticky`). 2–3 rubryki za szerokie: klasa `ciasna` – drobniejszy druk i dzielenie długich słów miękkimi łącznikami (`sylaby`), bez przewijania. 4–5 rubryk: `wszerz` – własne pole przewijane w bok, pierwsza rubryka stoi, cień po prawej (`nt-wiecej`) znika na końcu. Nad polem leży kopia nagłówka, bo w przewijanym polu nie przykleiłby się do ekranu.
+- Mała czcionka: 70% zwykłej, nie mniej niż 12,5 px (telefon 13 px), interlinia 1,6, akapit do 54 em. Zmienne `--n-maly`, `--n-min`.
+- Lista tematów zaczyna się zawsze od całego wiersza. U góry strony ma miejsce na co najmniej jeden temat kosztem ryciny; na ekranie niższym niż 700 px pojawia się dopiero po przewinięciu nagłówka strony.
+- Telefon: „Tematy” to pasek przy dolnej krawędzi z nazwą czytanego podrozdziału; tekst kończy się nad nim.
+- Pod rysunkami i schematami jest pasek 26 px na znak powiększenia (`.nt-okno.rys`); na planszach 3D znak leży w rogu, który atlas omija z nazwami.
+- Przed i po: `wizja/zakladka-poprawki.jpg`.
+
 ## 4. Automat ryciny
 
 - Miejsce czytania to wysokość ok. 1/5 ekranu od góry; przy samym końcu rozdziału zjeżdża w dół, żeby krótkie ostatnie podrozdziały też miały swoją chwilę.

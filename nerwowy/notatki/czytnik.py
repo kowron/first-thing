@@ -230,8 +230,8 @@ class Rozdzial:
         if len(T) < 2: R.blad(n0, 'tabela ma sam nagłówek')
         out.append('<thead><tr>' + ''.join(f'<th>{w(c, n0)}</th>' for c in gl) + '</tr></thead><tbody>')
         for k, n in T[1:]:
-            m = re.match(r'^((?:>|~(?!~)|\s)*)(.*)$', k[0]); g, dr = m[1].count('>'), m[1].count('~'); kl = ' '.join(x for x in (f'g{min(g, 2)}' if g else '', 'dr' if dr else '') if x)      # „> ~” i „~ >” znaczą to samo
-            if g > 2 or dr > 1: R.blad(n, f'początek wiersza tabeli „{m[1].strip()}”: najwyżej „>>” i jedna „~”')
+            m = re.match(r'^((?:>|~(?!~)|\s)*)(.*)$', k[0]); g, dr = m[1].count('>'), m[1].count('~'); kl = ' '.join(x for x in (f'g{min(g, 3)}' if g else '', 'dr' if dr else '') if x)      # „> ~” i „~ >” znaczą to samo
+            if g > 3 or dr > 1: R.blad(n, f'początek wiersza tabeli „{m[1].strip()}”: najwyżej „>>>” i jedna „~”')
             if any(re.match(r'(>|~(?!~))', c) for c in k[1:]): R.uwaga(n, 'znak „>” albo „~” działa tylko na początku pierwszej komórki wiersza')
             out.append(f'<tr{f" class=\"{kl}\"" if kl else ""}><th scope="row">{w(m[2], n)}</th>' + ''.join(f'<td>{w(c, n)}</td>' for c in k[1:]) + '</tr>')
         return ''.join(out) + '</tbody></table></div>'
