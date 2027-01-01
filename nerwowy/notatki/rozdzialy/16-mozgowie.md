@@ -182,7 +182,7 @@ W ścianie tylnej widać **spoidło tylne** (*commissura posterior*) i **spoidł
 
 @pojecie ciało modzelowate | ciała modzelowatego, ciału modzelowatemu, ciałem modzelowatym
 @pojecie sklepienie | sklepienia, sklepieniem, sklepieniu
-Na komorze trzeciej spoczywa z góry jej [tkanka naczyniówkowa](26-miedzymozgowie#komora3) (*tela choroidea ventriculi tertii*). Nad nią przebiega łukowato **sklepienie** (*fornix*), a wyżej leży **ciało modzelowate** (*corpus callosum*). Wklęsły brzeg sklepienia i wzgórze ograniczają z przodu **otwór międzykomorowy** (*foramen interventriculare*). Po każdej stronie łączy on komorę trzecią z **komorą boczną** (*ventriculus lateralis*).
+Na komorze trzeciej spoczywa z góry jej [tkanka naczyniówkowa](26-miedzymozgowie#strop) (*tela choroidea ventriculi tertii*). Nad nią przebiega łukowato **sklepienie** (*fornix*), a wyżej leży **ciało modzelowate** (*corpus callosum*). Wklęsły brzeg sklepienia i wzgórze ograniczają z przodu **otwór międzykomorowy** (*foramen interventriculare*). Po każdej stronie łączy on komorę trzecią z **komorą boczną** (*ventriculus lateralis*).
 
 Ciało modzelowate tworzą włókna spoidłowe, które łączą ze sobą półkule mózgu. Z przodu leży silnie wygięte **kolano** (*genu*). Ku tyłowi kolano przechodzi w **pień** (*truncus*), a ten kończy się zgrubiałym **płatem** (*splenium*). Ku dołowi kolano zwęża się w **dziób** (*rostrum*), zagięty w stronę tylną. ~~(Dokładny opis: [spoidła półkul](34-jadra-istota-biala#spoidla).)~~
 
@@ -253,7 +253,7 @@ Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczn
   kroki: kora „w mózgowiu”; same „same komory”
   nalezy: czesci-komor, plyn-komory
 
-Ściany każdej komory opisano tam, gdzie mowa o niej samej: [komora boczna](30-komora-boczna#komora), [komora trzecia](26-miedzymozgowie#komora3), [wodociąg mózgu](24-srodmozgowie#przekroj), [komora czwarta](22-mozdzek#komora4).
+Ściany każdej komory opisano tam, gdzie mowa o niej samej: [komora boczna](30-komora-boczna#komora), [komora trzecia](26-miedzymozgowie#komora3), [wodociąg mózgu](24-srodmozgowie#wodociag), [komora czwarta](22-mozdzek#komora4).
 
 ### Części komór (s. 130–132) {#czesci-komor}
 **Komory boczne**, prawa i lewa, wyglądają jak nieregularna szczelina. Składają się z **części środkowej** (*pars centralis*) i trzech rogów. **Róg przedni** (*cornu anterius*) leży w płacie czołowym, **róg tylny** (*cornu posterius*) w potylicznym, a **róg dolny** (*cornu inferius*) w skroniowym.

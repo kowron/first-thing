@@ -577,7 +577,7 @@ Więzadło rozdziela korzenie nerwów rdzeniowych: przednie leżą do przodu od 
 ~ **Przegroda tylna** (*septum posterius*), inaczej *septum subarachnoideale dorsale* albo przegroda Schwalbego, powstaje z zagęszczonych beleczek jamy podpajęczynówkowej. Łączy oponę miękką z twardą, biegnie z tyłu w linii pośrodkowej i dzieli tę część jamy na połowę prawą i lewą. W górnej części szyjnej jest znacznie słabsza niż w dolnej i w części grzbietowo-lędźwiowej.
 
 ### Opona miękka mózgowia (s. 470–471) {#miekka-mozgowia}
-**Opona miękka mózgowia** (*pia mater encephali*) ciasno do niego przylega i wchodzi do każdego zagłębienia, szczeliny i bruzdy. Pokrywa nawet miejsca schowane w głębi i zasłonięte przez inne części mózgowia. Przykładem jest powierzchnia wzgórza między [taśmą wzgórza](26-miedzymozgowie#komora3) (*tenia thalami*) a brzegiem blaszki przytwierdzonej (*lamina affixa*).
+**Opona miękka mózgowia** (*pia mater encephali*) ciasno do niego przylega i wchodzi do każdego zagłębienia, szczeliny i bruzdy. Pokrywa nawet miejsca schowane w głębi i zasłonięte przez inne części mózgowia. Przykładem jest powierzchnia wzgórza między [taśmą wzgórza](26-miedzymozgowie#strop) (*tenia thalami*) a brzegiem blaszki przytwierdzonej (*lamina affixa*).
 
 @tabela Co tworzy opona miękka oprócz samej osłony
 | Twór | Gdzie i co robi |

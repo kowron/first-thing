@@ -22,7 +22,7 @@
 Granice zewnętrzne są wyraźne u płodu. Z wiekiem trochę się zacierają i stają się faliste.
 
 - **Dolna**, z tyłomózgowiem, ma kształt elipsy. Z przodu biegnie wzdłuż górnego brzegu mostu, z tyłu wkracza na [trójkąt wstęgi](#grzbietowa), a jej koniec leży poniżej wzgórków dolnych. Odpowiada to w przybliżeniu miejscu wyjścia nerwów bloczkowych.
-- **Górna**, z międzymózgowiem, okrąża od tyłu ciało suteczkowate i dalej trzyma się brzegu pasma wzrokowego aż do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#powierzchnie). Omija je łukiem od dołu. Stąd kieruje się przyśrodkowo, między wzgórzem a ramieniem wzgórka górnego, i przechodzi za tylną ścianą komory trzeciej, ku przodowi od wzgórków górnych.
+- **Górna**, z międzymózgowiem, okrąża od tyłu ciało suteczkowate i dalej trzyma się brzegu pasma wzrokowego aż do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#grzbietowa). Omija je łukiem od dołu. Stąd kieruje się przyśrodkowo, między wzgórzem a ramieniem wzgórka górnego, i przechodzi za tylną ścianą komory trzeciej, ku przodowi od wzgórków górnych.
 
 ## Powierzchnia brzuszna i grzbietowa (s. 233–237) {#powierzchnie}
 @baza-tez 08-1 08-24
@@ -56,7 +56,7 @@ Na powierzchnię grzbietową składają się trzy twory. Dwa pierwsze należą d
 
 **Blaszka pokrywy**, inaczej blaszka czworacza (*lamina quadrigemina*), ma cztery charakterystyczne uwypuklenia – wzgórki. Leżą one parami po obu stronach płaszczyzny pośrodkowej. **Wzgórki górne** (*colliculi superiores*) są nieco owalne, a ich długa oś biegnie skośnie, w bok i ku górze. **Wzgórki dolne** (*colliculi inferiores*) są mniejsze i bardziej wypukłe. Kształtem przypominają wycinek kuli.
 
-Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej rozszerzony dolny koniec wchodzi wędzidełko [zasłony rdzeniowej górnej](22-mozdzek#komora4). Między wzgórkami górnymi a dolnymi biegnie bruzda poprzeczna. ~~(Miejsce, gdzie obie bruzdy się krzyżują, to pole kwadratowe blaszki pokrywy.)~~
+Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej rozszerzony dolny koniec wchodzi wędzidełko [zasłony rdzeniowej górnej](22-mozdzek#strop-gorny). Między wzgórkami górnymi a dolnymi biegnie bruzda poprzeczna. ~~(Miejsce, gdzie obie bruzdy się krzyżują, to pole kwadratowe blaszki pokrywy.)~~
 
 ~ Górny koniec bruzdy podłużnej rozszerza się w trójkątne pole. Po bokach ograniczają je wzgórki górne, a z przodu spoidło tylne, które należy już do międzymózgowia. Środkową część tego pola nazywa się trójkątem podszyszynkowym (*trigonum subpineale*), bo spoczywa na niej szyszynka.
 
@@ -289,7 +289,7 @@ Przez istotę czarną przechodzi wiele włókien. Część tylko ją przebija, a
 >? [Obwód istoty czarnej i prążkowia] Oba te ośrodki są połączone w obie strony, ale drogami o różnej chemii. Ich współdziałanie utrzymuje prawidłowe napięcie mięśni i hamuje pewne typy ruchów mimowolnych.
 
 ### Istota szara środkowa (s. 243) {#istota-szara}
-**Istota szara środkowa** (*substantia grisea centralis*) otacza wodociąg mózgu. Na przekroju poprzecznym ma kształt serca z kart, zwróconego ostrym końcem ku przodowi. Włókien mielinowych jest w niej stosunkowo mało i tym różni się od sąsiednich części nakrywki i blaszki pokrywy.
+**Istota szara środkowa** (*substantia grisea centralis*) otacza wodociąg mózgu; dlatego mówi się też o istocie szarej wokół wodociągu. Na przekroju poprzecznym ma kształt serca z kart, zwróconego ostrym końcem ku przodowi. Włókien mielinowych jest w niej stosunkowo mało i tym różni się od sąsiednich części nakrywki i blaszki pokrywy.
 
 W jej przedniej części leżą [jądra dwóch nerwów czaszkowych](#jadra-iii-iv):
 
@@ -354,11 +354,11 @@ Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, g
 **Czynność.** To jeden z ośrodków [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy). Działa pod silnym wpływem móżdżku, bo z niego dostaje najwięcej włókien.
 
 ### ~ Jądro międzykonarowe (s. 247) {#miedzykonarowe}
-**Jądro międzykonarowe** (*nucleus interpeduncularis*) to nieparzyste skupisko komórek w dolnym odcinku nakrywki, przyśrodkowo od istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#plat-limbiczny). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
+**Jądro międzykonarowe** (*nucleus interpeduncularis*) to nieparzyste skupisko komórek w dolnym odcinku nakrywki, przyśrodkowo od istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#pojecia). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
 
 - **Doprowadzają** włókna głównie z międzymózgowia dwie drogi:
   - droga suteczkowo-międzykonarowa (*tractus mamillointerpeduncularis*) – z jąder ciała suteczkowatego;
-  - droga uzdeczkowo-międzykonarowa (*tractus habenulointerpeduncularis*) – z [jąder uzdeczki](26-miedzymozgowie#nadwzgorze); wcina się od strony przyśrodkowej w jądro czerwienne. To właśnie **pęczek tyłozgięty**, czyli pęczek Meynerta (*fasciculus retroflexus*).
+  - droga uzdeczkowo-międzykonarowa (*tractus habenulointerpeduncularis*) – z [jąder uzdeczki](26-miedzymozgowie#uzdeczka); wcina się od strony przyśrodkowej w jądro czerwienne. To właśnie **pęczek tyłozgięty**, czyli pęczek Meynerta (*fasciculus retroflexus*).
 - **Odprowadzają** włókna biegnące przeważnie ku tyłowi, do tworu siatkowatego i istoty szarej środkowej.
 
 ## Pęczki i wstęgi w nakrywce (s. 151, 163, 186, 247–250, 253) {#peczki}
@@ -410,7 +410,7 @@ Obok niej biegną włókna **wstęgi rdzeniowej**, czyli drogi rdzeniowo-wzgórz
 | **boczna** (*lemniscus lateralis*) – część drogi słuchowej | jądra ciała czworobocznego, oliwki górnej i wstęgi bocznej | część tak, część nie | część do jądra wzgórka dolnego, część do ciała kolankowatego przyśrodkowego | głównie słuch |
 
 ### Pęczek podłużny przyśrodkowy (s. 248–250) {#podluzny}
-**Pęczek podłużny przyśrodkowy** (*fasciculus longitudinalis medialis*) zaczyna się w górnym odcinku śródmózgowia, w [jądrze śródmiąższowym](20-jadra-pnia#siatkowaty), i ciągnie się aż do części szyjnej rdzenia kręgowego. W całym pniu mózgu leży tuż przed istotą szarą środkową i sąsiaduje z jądrami ruchowymi nerwów czaszkowych. Od góry do dołu:
+**Pęczek podłużny przyśrodkowy** (*fasciculus longitudinalis medialis*) zaczyna się w górnym odcinku śródmózgowia, w [jądrze śródmiąższowym](20-jadra-pnia#siat-jadra), i ciągnie się aż do części szyjnej rdzenia kręgowego. W całym pniu mózgu leży tuż przed istotą szarą środkową i sąsiaduje z jądrami ruchowymi nerwów czaszkowych. Od góry do dołu:
 
 - **na wysokości wzgórków górnych** pęczek jest skośnie ustawioną blaszką istoty białej. Blaszki obu stron stykają się w kształcie litery V, szczytem ku przodowi, a między nimi leżą jądra nerwu okoruchowego (III);
 - **na wysokości wzgórków dolnych** leży tuż przed jądrem nerwu bloczkowego (IV);

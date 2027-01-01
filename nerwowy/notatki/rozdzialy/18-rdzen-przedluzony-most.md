@@ -41,7 +41,7 @@ Z boku od piramidy leży **bruzda boczna przednia** (*sulcus lateralis anterior*
 
 Za bruzdą boczną przednią i bardziej z boku leży **sznur boczny** (*funiculus lateralis*), przedłużenie sznura bocznego rdzenia kręgowego. W jego górnej części uwypukla się owalna wyniosłość – **oliwka** (*oliva*).
 
-Od strony przyśrodkowej oliwkę ogranicza bruzda boczna przednia. Za oliwką leży podłużne wgłębienie, które przechodzi w bruzdę boczną tylną. Górny biegun oliwki widać wyraźnie. Dolny przykrywają [włókna łukowate zewnętrzne](#rp-gorny) (*fibrae arcuatae externae*), biegnące skośnie lub poprzecznie.
+Od strony przyśrodkowej oliwkę ogranicza bruzda boczna przednia. Za oliwką leży podłużne wgłębienie, które przechodzi w bruzdę boczną tylną. Górny biegun oliwki widać wyraźnie. Dolny przykrywają [włókna łukowate zewnętrzne](#rpg-brzuszna) (*fibrae arcuatae externae*), biegnące skośnie lub poprzecznie.
 
 ~ Włókna łukowate zewnętrzne pokrywają prawie całą powierzchnię brzuszną. Biegną poprzecznie od szczeliny pośrodkowej przedniej do konaru dolnego móżdżku, po piramidzie i oliwce.
 
@@ -56,7 +56,7 @@ Od strony przyśrodkowej oliwkę ogranicza bruzda boczna przednia. Za oliwką le
 | > oliwka | *oliva* | owalna wyniosłość w górnej części sznura bocznego; z przodu ma bruzdę boczną przednią, z tyłu wgłębienie, które przechodzi w bruzdę boczną tylną |
 
 ### Powierzchnia grzbietowa (s. 140–141) {#rp-grzbietowa}
-Powierzchnia grzbietowa składa się z dwóch różnych części, które oddziela [taśma komory czwartej](22-mozdzek#komora4) (*tenia ventriculi quarti*). Część górno-przyśrodkowa jest trójkątna i należy do [dołu równoległobocznego](#dol), czyli dna komory czwartej. Część dolno-boczna jest przedłużeniem powierzchni rdzenia kręgowego.
+Powierzchnia grzbietowa składa się z dwóch różnych części, które oddziela [taśma komory czwartej](22-mozdzek#strop-dolny) (*tenia ventriculi quarti*). Część górno-przyśrodkowa jest trójkątna i należy do [dołu równoległobocznego](#dol), czyli dna komory czwartej. Część dolno-boczna jest przedłużeniem powierzchni rdzenia kręgowego.
 
 Część dolno-boczną dzieli na dwie równe połowy **bruzda pośrodkowa tylna** (*sulcus medianus posterior*). Ku dołowi przechodzi ona w taką samą bruzdę rdzenia kręgowego. Z każdej jej strony znajdują się dwa pęczki, smukły i klinowaty, a granicę między nimi stanowi **bruzda pośrednia tylna** (*sulcus intermedius posterior*).
 
@@ -70,7 +70,7 @@ Przyśrodkowo od bruzdy pośredniej tylnej leży **pęczek smukły** (*fasciculu
 
 Ku górze bruzda pośrednia tylna zanika. Miejsce pęczków sznura tylnego zajmuje z każdej strony **konar dolny móżdżku** (*pedunculus cerebellaris inferior*), zwany też ciałem powrózkowatym (*corpus restiforme*). Konary prawy i lewy oddalają się od siebie pod kątem. W ten sposób ograniczają od boków komorę czwartą w jej dolnej części.
 
-W dolnej części rdzenia przedłużonego na zewnątrz od guzka jądra klinowatego leży wydłużone pole. Do powierzchni zbliża się tam istota szara – [jądro pasma rdzeniowego nerwu trójdzielnego](#rp-dolny) (*nucleus tractus spinalis n. trigemini*). To odpowiednik rogu tylnego rdzenia kręgowego. U płodów i noworodków przykrywa je tylko cienka warstwa istoty białej. Dlatego uwypukla się na zewnątrz jako szarawa wyniosłość – **guzek popielaty** (*tuberculum cinereum*).
+W dolnej części rdzenia przedłużonego na zewnątrz od guzka jądra klinowatego leży wydłużone pole. Do powierzchni zbliża się tam istota szara – [jądro pasma rdzeniowego nerwu trójdzielnego](#rpd-rogi) (*nucleus tractus spinalis n. trigemini*). To odpowiednik rogu tylnego rdzenia kręgowego. U płodów i noworodków przykrywa je tylko cienka warstwa istoty białej. Dlatego uwypukla się na zewnątrz jako szarawa wyniosłość – **guzek popielaty** (*tuberculum cinereum*).
 
 ~ U płodu z tyłu widać zatem wyraźnie trzy parzyste wzniesienia: guzek jądra smukłego, guzek jądra klinowatego i guzek popielaty. Z wiekiem stają się coraz mniej wypukłe i słabiej odcinają się od otoczenia.
 
@@ -390,7 +390,7 @@ Przyśrodkowo od tworu szarego i od jąder oliwki leży **twór siatkowaty biał
 | **Co zawiera** | jądro dwuznaczne – ruchowe dla nerwów IX, X i korzeni czaszkowych XI; jądro boczne | włókna wstęgi przyśrodkowej |
 
 ### Istota szara środkowa (s. 158) {#rpg-szara}
-Powierzchnię grzbietową, czyli dno komory czwartej, pokrywa warstwa **istoty szarej środkowej** (*substantia grisea centralis*). Leżą w niej jądra nerwów czaszkowych. Najbliżej linii środkowej, koło [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki) (*fasciculus longitudinalis medialis*), znajduje się **jądro nerwu podjęzykowego** (*nucleus n. hypoglossi*). Od **jądra grzbietowego nerwu błędnego** (*nucleus dorsalis n. vagi*) oddziela je mała grupa komórek – **jądro wtrącone** (*nucleus intercalatus*). Bocznie od tych jąder biegnie **pasmo samotne** (*tractus solitarius*), otoczone komórkami **jądra pasma samotnego** (*nucleus tractus solitarii*).
+Powierzchnię grzbietową, czyli dno komory czwartej, pokrywa warstwa **istoty szarej środkowej** (*substantia grisea centralis*). Leżą w niej jądra nerwów czaszkowych. Najbliżej linii środkowej, koło [pęczka podłużnego przyśrodkowego](24-srodmozgowie#podluzny) (*fasciculus longitudinalis medialis*), znajduje się **jądro nerwu podjęzykowego** (*nucleus n. hypoglossi*). Od **jądra grzbietowego nerwu błędnego** (*nucleus dorsalis n. vagi*) oddziela je mała grupa komórek – **jądro wtrącone** (*nucleus intercalatus*). Bocznie od tych jąder biegnie **pasmo samotne** (*tractus solitarius*), otoczone komórkami **jądra pasma samotnego** (*nucleus tractus solitarii*).
 
 Od linii środkowej na boki leżą więc:
 
@@ -493,7 +493,7 @@ Bezpośrednio z boku od wstęgi przyśrodkowej leżą wstęga rdzeniowa i trójd
 
 **Ciało czworoboczne** (*corpus trapezoideum*) to poprzeczne, nieco łukowate pasma włókien, które krzyżują wstęgę przyśrodkową. Należą do drogi słuchowej i są po części skrzyżowane, po części nieskrzyżowane. Przeważająca część bierze się z jąder ślimakowych, z **jąder ciała czworobocznego**, przedniego i tylnego (*nucleus anterior et nucleus posterior corporis trapezoidei*), a także z **jąder oliwki górnej** (*nuclei olivae superioris*). Jądra ciała czworobocznego leżą w bocznej części nakrywki, a jądra oliwki górnej bocznie od nich. ~~(Jądra oliwki górnej też należą do układu słuchowego; u człowieka większe jest tylko jądro przyśrodkowe.)~~
 
-**Wstęga boczna** (*lemniscus lateralis*) powstaje, gdy włókna drogi słuchowej wychodzą z ciała czworobocznego i skręcają z kierunku poziomego w pionowy. Układają się wtedy z boku od pozostałych wstęg: przyśrodkowej, trójdzielnej i rdzeniowej. Biegnąc ku górze, wstęga przesuwa się stopniowo w bok i ku tyłowi. Dochodzi do powierzchni mózgowia w [trójkącie wstęgi](24-srodmozgowie#powierzchnie). Przy jej włóknach leżą dwie grupy komórek – **jądra wstęgi bocznej** (*nuclei lemnisci lateralis*).
+**Wstęga boczna** (*lemniscus lateralis*) powstaje, gdy włókna drogi słuchowej wychodzą z ciała czworobocznego i skręcają z kierunku poziomego w pionowy. Układają się wtedy z boku od pozostałych wstęg: przyśrodkowej, trójdzielnej i rdzeniowej. Biegnąc ku górze, wstęga przesuwa się stopniowo w bok i ku tyłowi. Dochodzi do powierzchni mózgowia w [trójkącie wstęgi](24-srodmozgowie#grzbietowa). Przy jej włóknach leżą dwie grupy komórek – **jądra wstęgi bocznej** (*nuclei lemnisci lateralis*).
 
 #### Jądra i pęczki
 Powierzchnię grzbietową mostu, zwróconą do komory czwartej, wyściela warstwa **istoty szarej środkowej** (*substantia grisea centralis*). Leżą w niej drobne komórki nerwowe i **pęczek podłużny grzbietowy** (*fasciculus longitudinalis dorsalis*). Przed istotą szarą środkową, już poza nią, biegnie nieco grubsze pasmo – **pęczek podłużny przyśrodkowy** (*fasciculus longitudinalis medialis*). W dolnym odcinku mostu, za pęczkiem i z boku od niego, leży **jądro nerwu odwodzącego** (*nucleus n. abducentis*). Dookoła tego jądra owijają się włókna korzeniowe nerwu twarzowego.

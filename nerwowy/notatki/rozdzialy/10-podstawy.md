@@ -80,7 +80,7 @@ Niektóre neuryty wychodzą z układu ośrodkowego: jedne tworzą nerwy ruchowe,
 
 Komórki samego rdzenia kręgowego dzieli się jeszcze inaczej – według tego, dokąd biegnie ich akson: na korzeniowe, sznurowe i wewnętrzne. Opisuje je podrozdział o [komórkach i jądrach rdzenia](12-rdzen#jadra).
 
-~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona przestrzenie, które zostają między komórkami nerwowymi i ich wypustkami, stanowi ich zrąb, a wymiana materii pomiędzy nimi a krwią odbywa się za jej pośrednictwem. Jedna z odmian gleju, [wyściółka](12-rdzen#poziomy), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym.
+~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona przestrzenie, które zostają między komórkami nerwowymi i ich wypustkami, stanowi ich zrąb, a wymiana materii pomiędzy nimi a krwią odbywa się za jej pośrednictwem. Jedna z odmian gleju, [wyściółka](12-rdzen#kanal), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym.
 
 ## Odruch i łuk odruchowy (s. 1–3) {#odruch}
 @pojecie receptor | receptora, receptory, receptorów, receptorem, receptorze, receptorami

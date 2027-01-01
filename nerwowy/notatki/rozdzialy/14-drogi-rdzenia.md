@@ -309,7 +309,7 @@ Obydwa kończą się w rdzeniu przedłużonym, w trzech jądrach: **smukłym** (
   nalezy: sznur-tylny, rdz-op-czucie, dwa-peczki, rdz-op-neurony, zstepujace-tylne
 
 ### Neurony, przebieg i skrzyżowanie (s. 98–99, 402) {#rdz-op-neurony}
-Włókna obu pęczków na całym przebiegu, w rdzeniu kręgowym i przedłużonym, są nieskrzyżowane. Są to wypustki komórek zwojów rdzeniowych, tworzą więc **pierwszy neuron** (obwodowy) układu dróg, które niosą do mózgowia czucie powierzchniowe i głębokie. **Drugi neuron** zaczyna się w jądrach rdzenia przedłużonego. Większość jego włókien krzyżuje się jeszcze w rdzeniu przedłużonym i jako [wstęga przyśrodkowa](18-rdzen-przedluzony-most#rp-dolny) (*lemniscus medialis*) biegnie przez rdzeń przedłużony, most i nakrywkę śródmózgowia do wzgórza. **Trzeci neuron** zaczyna się we wzgórzu, a jego włókna dochodzą do kory mózgu.
+Włókna obu pęczków na całym przebiegu, w rdzeniu kręgowym i przedłużonym, są nieskrzyżowane. Są to wypustki komórek zwojów rdzeniowych, tworzą więc **pierwszy neuron** (obwodowy) układu dróg, które niosą do mózgowia czucie powierzchniowe i głębokie. **Drugi neuron** zaczyna się w jądrach rdzenia przedłużonego. Większość jego włókien krzyżuje się jeszcze w rdzeniu przedłużonym i jako [wstęga przyśrodkowa](18-rdzen-przedluzony-most#rpd-wstegi) (*lemniscus medialis*) biegnie przez rdzeń przedłużony, most i nakrywkę śródmózgowia do wzgórza. **Trzeci neuron** zaczyna się we wzgórzu, a jego włókna dochodzą do kory mózgu.
 
 @tabela Trzy neurony drogi czucia głębokiego
 | Neuron | Gdzie leży komórka | Którędy i dokąd biegnie akson | Skrzyżowanie |

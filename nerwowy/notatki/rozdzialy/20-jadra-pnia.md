@@ -40,7 +40,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 
 **Jądro miejsca sinawego** (*nucleus loci cerulei*) zajmuje górny odcinek mostu oraz przyległy fragment śródmózgowia; znajduje się tam, gdzie twór siatkowaty graniczy z istotą szarą środkową. Od otoczenia odróżnia je niebieskawa barwa, którą nadaje duża ilość melaniny. ~~(Melanina pojawia się w jego komórkach dopiero po 4. roku życia.)~~ Komórki jądra są bogate w noradrenalinę. Wysyłają aksony do dużych obszarów ośrodkowego układu nerwowego i są głównym ośrodkiem noradrenergicznym mózgowia.
 
-**Jądro grzbietowe i brzuszne nakrywki** (*nucleus dorsalis et nucleus ventralis tegmenti*) leżą u góry mostu, tam gdzie zaczyna się śródmózgowie. Grzbietowe znajduje się w istocie szarej środkowej i ma liczne połączenia z [układem limbicznym](32-kora-limbiczny#uklad-limbiczny).
+**Jądro grzbietowe i brzuszne nakrywki** (*nucleus dorsalis et nucleus ventralis tegmenti*) leżą u góry mostu, tam gdzie zaczyna się śródmózgowie. Grzbietowe znajduje się w istocie szarej środkowej i ma liczne połączenia z [układem limbicznym](32-kora-limbiczny#pojecia).
 
 **Jądra szwu** (*nuclei raphes*) leżą tuż przy szwie, od rdzenia przedłużonego aż do śródmózgowia. Ich komórki zawierają dość dużo serotoniny. U dołu, głównie w rdzeniu przedłużonym, leży **jądro blade** (*nucleus pallidus raphes*), a bardziej z tyłu **jądro ciemne** (*nucleus obscurus raphes*). W moście i w śródmózgowiu znajdują się jądro pośrodkowe i grzbietowe.
 
@@ -48,7 +48,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 
 **Pole nakrywkowe brzuszne** (*area tegmentalis ventralis*) należy do śródmózgowia: zajmuje przyśrodkowo-brzuszny obszar nakrywki, z boku i do przodu od [jądra międzykonarowego](24-srodmozgowie#miedzykonarowe). Jego komórki zawierają dość dużo dopaminy. Aksony biegną do międzymózgowia i półkul mózgu, przede wszystkim do układu limbicznego.
 
-**Jądro śródmiąższowe** (*nucleus interstitialis*) leży w górnym odcinku śródmózgowia, między włóknami [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki). Prawdopodobnie kieruje ruchami gałek ocznych w pionie i ruchami obrotowymi.
+**Jądro śródmiąższowe** (*nucleus interstitialis*) leży w górnym odcinku śródmózgowia, między włóknami [pęczka podłużnego przyśrodkowego](24-srodmozgowie#podluzny). Prawdopodobnie kieruje ruchami gałek ocznych w pionie i ruchami obrotowymi.
 
 ~ **Inne nazwy:** jądro pośrodkowe szwu to jądro środkowe górne (*nucleus centralis superior*), pole nakrywkowe brzuszne – pole Tsaia (*area Tsai*), a jądro śródmiąższowe – jądro Cajala.
 
@@ -57,7 +57,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 | **1. boczne** (*nucleus lateralis*) | rdzeń przedłużony; między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu V z tyłu | prawdopodobnie przekazuje to, co przychodzi z rdzenia kręgowego, dalej: do pozostałych jąder tworu siatkowatego, do wzgórza i do móżdżku |
 | **2. olbrzymiokomórkowe** (*nucleus gigantocellularis*) | górny odcinek rdzenia przedłużonego i dolny mostu | bardzo duże komórki, podobne do ruchowych; aksony biegną do rdzenia kręgowego |
 | **3. miejsca sinawego** (*nucleus loci cerulei*) | górny odcinek mostu i przylegająca część śródmózgowia | niebieskawe od melaniny; komórki bogate w noradrenalinę |
-| **4. grzbietowe nakrywki** (*nucleus dorsalis tegmenti*) | górna część mostu przy granicy ze śródmózgowiem, w istocie szarej środkowej | liczne połączenia z [układem limbicznym](32-kora-limbiczny#uklad-limbiczny) |
+| **4. grzbietowe nakrywki** (*nucleus dorsalis tegmenti*) | górna część mostu przy granicy ze śródmózgowiem, w istocie szarej środkowej | liczne połączenia z [układem limbicznym](32-kora-limbiczny#pojecia) |
 | ~ 5. brzuszne nakrywki (*nucleus ventralis tegmenti*) | górna część mostu przy granicy ze śródmózgowiem | |
 | **6. jądra szwu** (*nuclei raphes*) | tuż przy szwie, od rdzenia przedłużonego aż do śródmózgowia | dość dużo serotoniny |
 | > blade (*nucleus pallidus raphes*) | u dołu, głównie rdzeń przedłużony | |
@@ -65,7 +65,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 | > pośrodkowe (*nucleus medianus raphes*) | głównie most, mała przyśrodkowa część nakrywki śródmózgowia | razem z grzbietowym należy do głównych ośrodków serotoninowych pnia |
 | > grzbietowe (*nucleus dorsalis raphes*) | górny odcinek mostu i dolny śródmózgowia, w istocie szarej środkowej | jedno z największych skupień komórek z serotoniną |
 | **7. pole nakrywkowe brzuszne** (*area tegmentalis ventralis*) | śródmózgowie, przyśrodkowo-brzuszna część nakrywki; z boku i do przodu od jądra międzykonarowego | dość dużo dopaminy; aksony głównie do układu limbicznego |
-| **8. śródmiąższowe** (*nucleus interstitialis*) | górny odcinek śródmózgowia, między włóknami [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki) | prawdopodobnie kieruje ruchami gałek ocznych w pionie i ruchami obrotowymi |
+| **8. śródmiąższowe** (*nucleus interstitialis*) | górny odcinek śródmózgowia, między włóknami [pęczka podłużnego przyśrodkowego](24-srodmozgowie#podluzny) | prawdopodobnie kieruje ruchami gałek ocznych w pionie i ruchami obrotowymi |
 
 ### ~ Ośrodki aminowe (s. 168) {#siat-aminy}
 W tworze siatkowatym leżą ośrodki monoaminergiczne. Ich prawdopodobną substancją przekaźnikową jest dopamina, noradrenalina albo serotonina, czyli 5-hydroksytryptamina.
@@ -296,7 +296,7 @@ W mózgowiu włókna dzielą się na gałąź wstępującą i zstępującą albo
 
 @/male
 
-Aksony komórek jądra biegną między innymi do ośrodków śródmózgowia, podwzgórza i [ciała migdałowatego](32-kora-limbiczny#plat-limbiczny). W ten sposób jądro wpływa na układ autonomiczny, układ limbiczny, a pośrednio na gruczoły wydzielania dokrewnego.
+Aksony komórek jądra biegną między innymi do ośrodków śródmózgowia, podwzgórza i [ciała migdałowatego](34-jadra-istota-biala#migdalowate). W ten sposób jądro wpływa na układ autonomiczny, układ limbiczny, a pośrednio na gruczoły wydzielania dokrewnego.
 
 ## Jądra nerwu przedsionkowo-ślimakowego (s. 179–182) {#jadra-viii}
 Nerw przedsionkowo-ślimakowy (VIII) ma dwie części. **Ślimakowa** przewodzi impulsy słuchowe ze ślimaka. **Przedsionkowa** zaczyna się w przedsionku i kanałach półkolistych, gdzie leżą receptory zmysłu równowagi.
@@ -315,7 +315,7 @@ Obie części biegną razem w przewodzie słuchowym wewnętrznym. Rozchodzą si�
 
 **Jądro ślimakowe brzuszne** (*nucleus cochlearis ventralis*) leży na pograniczu rdzenia przedłużonego i mostu, przed konarem dolnym móżdżku i przednio-bocznie od niego. ~~(Jego dolna część styka się z powierzchnią rdzenia przedłużonego od boku i z przodu, górna zaś przylega do istoty białej móżdżku i do jego konaru środkowego.)~~ Jego włókna kierują się przyśrodkowo i mijają od przodu konar dolny móżdżku oraz pasmo rdzeniowe nerwu trójdzielnego. Wchodzą w skład **ciała czworobocznego** (*corpus trapezoideum*), a potem **wstęgi bocznej** (*lemniscus lateralis*).
 
-Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała czworobocznego, oliwki górnej i wstęgi bocznej. Stamtąd impulsy biegną do wzgórka dolnego pokrywy i do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#powierzchnie).
+Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała czworobocznego, oliwki górnej i wstęgi bocznej. Stamtąd impulsy biegną do wzgórka dolnego pokrywy i do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#grzbietowa).
 
 **Jądro ślimakowe grzbietowe** (*nucleus cochlearis dorsalis*) leży na tylno-bocznej powierzchni konaru dolnego móżdżku. W dnie komory czwartej tworzy [guzek słuchowy](18-rdzen-przedluzony-most#dol-pola), u człowieka słabo zaznaczony. Jego włókna też biegną w ciele czworobocznym i we wstędze bocznej i kończą się podobnie jak włókna jądra brzusznego.
 
@@ -352,9 +352,9 @@ Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała 
 @/male
 
 ### Połączenia jąder przedsionkowych (s. 181–182) {#przeds-polaczenia}
-**Drogi doprowadzające.** W jądrach przedsionkowych kończą się przede wszystkim opisane już włókna korzeniowe części przedsionkowej nerwu oraz włókna z móżdżku. Te drugie tworzą **drogę móżdżkowo-przedsionkową** (*tractus cerebellovestibularis*) i zaczynają się głównie w [jądrze wierzchu](22-mozdzek#jadra) i w najstarszej rodowo części kory móżdżku. Jądra przedsionkowe, zwłaszcza boczne, dostają też bocznice niektórych włókien rdzenia kręgowego i tworu siatkowatego tyłomózgowia oraz liczne włókna zstępujące z wyższych pięter mózgowia.
+**Drogi doprowadzające.** W jądrach przedsionkowych kończą się przede wszystkim opisane już włókna korzeniowe części przedsionkowej nerwu oraz włókna z móżdżku. Te drugie tworzą **drogę móżdżkowo-przedsionkową** (*tractus cerebellovestibularis*) i zaczynają się głównie w [jądrze wierzchu](22-mozdzek#jadra-opis) i w najstarszej rodowo części kory móżdżku. Jądra przedsionkowe, zwłaszcza boczne, dostają też bocznice niektórych włókien rdzenia kręgowego i tworu siatkowatego tyłomózgowia oraz liczne włókna zstępujące z wyższych pięter mózgowia.
 
-**Drogi odprowadzające** są liczniejsze; tu opisane są tylko niektóre. **Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) wchodzi do móżdżku tylno-przyśrodkową częścią konaru dolnego i kończy się w jego najstarszych rodowo okolicach. **Droga przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) prowadzi impulsy z przedsionka do [rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia), do jego komórek ruchowych. **Droga przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki). **Drogę przedsionkowo-siatkową** (*tractus vestibuloreticularis*) tworzą rozproszone włókna do różnych jąder tworu siatkowatego.
+**Drogi odprowadzające** są liczniejsze; tu opisane są tylko niektóre. **Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) wchodzi do móżdżku tylno-przyśrodkową częścią konaru dolnego i kończy się w jego najstarszych rodowo okolicach. **Droga przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) prowadzi impulsy z przedsionka do [rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia), do jego komórek ruchowych. **Droga przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#podluzny). **Drogę przedsionkowo-siatkową** (*tractus vestibuloreticularis*) tworzą rozproszone włókna do różnych jąder tworu siatkowatego.
 
 **Droga przedsionkowo-wzgórzowa** (*tractus vestibulothalamicus*) ma być drugim neuronem drogi z przedsionka do kory mózgu. Dotąd dokładnie jej nie stwierdzono. Przypuszcza się, że biegnie między wstęgą przyśrodkową a boczną.
 
@@ -362,13 +362,13 @@ Jest to drugi neuron drogi słuchowej. Kończy się głównie w jądrach ciała 
 | Droga | Skąd i dokąd |
 | **DOPROWADZAJĄCE** | |
 | **1. włókna korzeniowe części przedsionkowej** | ze zwoju przedsionkowego |
-| **2. móżdżkowo-przedsionkowa** (*tractus cerebellovestibularis*) | głównie z [jądra wierzchu](22-mozdzek#jadra) i z najstarszej rodowo części kory móżdżku |
+| **2. móżdżkowo-przedsionkowa** (*tractus cerebellovestibularis*) | głównie z [jądra wierzchu](22-mozdzek#jadra-opis) i z najstarszej rodowo części kory móżdżku |
 | ~ 3. bocznice włókien | z rdzenia kręgowego i z tworu siatkowatego tyłomózgowia; szczególnie do jądra bocznego |
 | ~ 4. włókna zstępujące | z wyższych pięter mózgowia, liczne; szczególnie do jądra bocznego |
 | **ODPROWADZAJĄCE** | |
 | **1. przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) | tylno-przyśrodkową częścią konaru dolnego do najstarszych rodowo okolic móżdżku |
 | **2. przedsionkowo-rdzeniowa** (*tractus vestibulospinalis*) | do komórek ruchowych [rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia) |
-| **3. przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) | wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki) |
+| **3. przedsionkowo-podłużna** (*tractus vestibulolongitudinalis*) | wchodzi w skład [pęczka podłużnego przyśrodkowego](24-srodmozgowie#podluzny) |
 | **4. przedsionkowo-siatkowa** (*tractus vestibuloreticularis*) | rozproszone włókna do różnych jąder tworu siatkowatego |
 | **5. przedsionkowo-wzgórzowa** (*tractus vestibulothalamicus*) | ma być drugim neuronem drogi z przedsionka do kory mózgu; dotąd dokładnie niestwierdzona |
 

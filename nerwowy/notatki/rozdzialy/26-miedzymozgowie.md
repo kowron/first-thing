@@ -248,18 +248,18 @@ Według budowy komórkowej można wyodrębnić we wzgórzu ponad sto jąder. Opi
 ### Jądra przednie i jądro przyśrodkowe (s. 275–277) {#jadra-przednie-opis}
 **Jądra przednie** (*nuclei anteriores thalami*) zajmują obszar w kształcie maczugi. Jej gruby przedni koniec widać na powierzchni jako guzek przedni. Od powierzchni grzbietowej oddziela je tylko warstwa obwodowa, a z pozostałych stron odnogi blaszki rdzennej wewnętrznej. Są trzy: przednio-brzuszne, które jest główne, przednio-grzbietowe i przednio-przyśrodkowe. ~~(Jądro przednio-grzbietowe to cienka blaszka po przyśrodkowo-górnej stronie przednio-brzusznego. Przednio-przyśrodkowe u człowieka składa się tylko z drobnych grup komórek, które rozprasza pęczek suteczkowo-wzgórzowy, wnikający tu od dołu.)~~
 
-Dochodzi do nich przede wszystkim pęczek suteczkowo-wzgórzowy z ciała suteczkowatego, a poza tym włókna z hipokampa. Z korą [zakrętu obręczy](28-polkule#przysrodkowa) łączą się licznymi włóknami w obie strony. Uważa się, że jądra przednie zespalają czynność hipokampa, zakrętu obręczy i niektórych ośrodków wzgórza i podwzgórza. Zespół tych ośrodków jest prawdopodobnie ważny dla złożonych czynności, do których należą też odpowiedzi narządów wewnętrznych. Zdaniem niektórych jądra przednie mają też nadawać impulsom czuciowym zabarwienie uczuciowe.
+Dochodzi do nich przede wszystkim pęczek suteczkowo-wzgórzowy z ciała suteczkowatego, a poza tym włókna z [hipokampa](32-kora-limbiczny#hipokamp). Z korą [zakrętu obręczy](28-polkule#przysrodkowa) łączą się licznymi włóknami w obie strony. Uważa się, że jądra przednie zespalają czynność hipokampa, zakrętu obręczy i niektórych ośrodków wzgórza i podwzgórza. Zespół tych ośrodków jest prawdopodobnie ważny dla złożonych czynności, do których należą też odpowiedzi narządów wewnętrznych. Zdaniem niektórych jądra przednie mają też nadawać impulsom czuciowym zabarwienie uczuciowe.
 
 **Jądro przyśrodkowe** (*nucleus medialis thalami*), inaczej przyśrodkowe grzbietowe (*nucleus medialis dorsalis*), zajmuje przestrzeń, którą z jednej strony ogranicza istota szara środkowa, a z drugiej blaszka rdzenna wewnętrzna. Ma dwie części: wielkokomórkową (*pars magnocellularis*) po stronie przyśrodkowej i drobnokomórkową (*pars parvocellularis*). Najlepiej poznane są trzy jego połączenia:
 
-- **z korą czołową** przed korą ruchową i przedruchową – w obie strony;
-- **z układem limbicznym** – między innymi z korą gruszkowatą i [ciałem migdałowatym](34-jadra-istota-biala#migdalowate);
+- **z korą czołową** przed korą [ruchową i przedruchową](32-kora-limbiczny#ruch-czucie) – w obie strony;
+- **z układem limbicznym** – między innymi z korą gruszkowatą, która należy do [kory dawnej](32-kora-limbiczny#rodzaje-kory) węchomózgowia, i z [ciałem migdałowatym](34-jadra-istota-biala#migdalowate);
 - **z podwzgórzem** – w obie strony, głównie przez istotę szarą dookoła komory trzeciej. ~~(Inne włókna wzgórzowo-podwzgórzowe dochodzą do bocznej części podwzgórza i do [pola przedwzrokowego](#podwzgorze).)~~
 
 ### Jądra boczne i poduszka (s. 277–280) {#jadra-boczne-opis}
 Jądra boczne mają **segment dolny**, czyli jądra brzuszne, i **segment górny**, czyli jądra boczne w węższym znaczeniu. Segment górny przechodzi ku tyłowi w jądra poduszki. ~~(Nazwy i podziały tych jąder są złożone i różnie rozumiane przez różnych autorów.)~~
 
-**Jądro brzuszne przednie** (*nucleus ventralis anterior*), inaczej przednio-boczne (*nucleus ventralis anterolateralis*), dostaje włókna z ciała prążkowanego, tworu siatkowatego śródmózgowia i [jąder niespecyficznych](#specyficzne) wzgórza, a w mniejszym stopniu z móżdżku. Swoje włókna wysyła w znacznym stopniu do prążkowia i kory przedruchowej. Kora przedruchowa odsyła włókna z powrotem. Jądro jest związane z ruchem. Jego drażnienie wzmaga napięcie mięśni i wywołuje drżenie. Niektórzy wiążą je też z układem pobudzającym mózgowia.
+**Jądro brzuszne przednie** (*nucleus ventralis anterior*), inaczej przednio-boczne (*nucleus ventralis anterolateralis*), dostaje włókna z [ciała prążkowanego](34-jadra-istota-biala#podzial-jader), tworu siatkowatego śródmózgowia i [jąder niespecyficznych](#specyficzne) wzgórza, a w mniejszym stopniu z móżdżku. Swoje włókna wysyła w znacznym stopniu do prążkowia i kory przedruchowej. Kora przedruchowa odsyła włókna z powrotem. Jądro jest związane z ruchem. Jego drażnienie wzmaga napięcie mięśni i wywołuje drżenie. Niektórzy wiążą je też z układem pobudzającym mózgowia.
 
 **Jądro brzuszne pośrednie** (*nucleus ventralis intermedius*), inaczej brzuszne boczne (*nucleus ventralis lateralis*), jest ogniwem obwodu, w którym móżdżek i kora mózgu wpływają na siebie nawzajem. Dochodzą do niego aksony z jądra zębatego móżdżku strony przeciwległej, z jądra czerwiennego swojej strony i z gałki bladej. Większość włókien wychodzących biegnie do kory ruchowej i przedruchowej, a kora odsyła włókna z powrotem.
 
@@ -345,7 +345,7 @@ Poszczególne jądra mają w korze swoje okolice, z którymi są dość ściśle
 | > ~ *nucleus centralis lateralis* | | | |
 | **7. SIATKOWATE** (*nucleus reticularis thalami*) | znaczne obszary kory mózgu | w dół, do ośrodków międzymózgowia i śródmózgowia | |
 
-~ Połączenia z korą podano w tabeli schematycznie. Nowsze badania pokazują, że ten schemat nie jest zupełnie ścisły, ale w ogólnych zarysach dobrze tłumaczy stosunek części wzgórza do kory. Opisy [zakrętu obręczy](28-polkule#przysrodkowa), [prążkowia, ciała prążkowanego i gałki bladej](34-jadra-istota-biala#podzial-jader), [układu limbicznego](32-kora-limbiczny#plat-limbiczny) i [okolic kory](32-kora-limbiczny#osrodki) są w dalszych rozdziałach.
+~ Połączenia z korą podano w tabeli schematycznie. Nowsze badania pokazują, że ten schemat nie jest zupełnie ścisły, ale w ogólnych zarysach dobrze tłumaczy stosunek części wzgórza do kory. Opisy [zakrętu obręczy](28-polkule#przysrodkowa), [prążkowia, ciała prążkowanego i gałki bladej](34-jadra-istota-biala#podzial-jader), [układu limbicznego](32-kora-limbiczny#pojecia) i [okolic kory](32-kora-limbiczny#osrodki) są w dalszych rozdziałach.
 
 ### Jądra specyficzne i niespecyficzne (s. 284) {#specyficzne}
 @pojecie jądra niespecyficzne | jąder niespecyficznych, jądrami niespecyficznymi
@@ -377,7 +377,7 @@ Wzgórze nie jest jednak tylko „stacją przekaźnikową”. Ma też ważne czy
 
 Jądra brzuszne pośrednie i przednie, dzięki połączeniom z ciałem prążkowanym i korą ruchową, są ważne dla **ruchu**.
 
-Przez połączenia niespecyficzne wzgórze może **pobudzać** całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siatkowaty). Przez specyficzne pobudza ściśle określone okolice.
+Przez połączenia niespecyficzne wzgórze może **pobudzać** całą korę, razem z innymi strukturami [układu siatkowatego pobudzającego](20-jadra-pnia#siat-pobudzajacy). Przez specyficzne pobudza ściśle określone okolice.
 
 ## Nadwzgórze i szyszynka (s. 267–268, 285–286; t. III, s. 56, 59) {#nadwzgorze}
 @baza 08-27
@@ -433,7 +433,7 @@ Włókna odprowadzające biegną w większości ku dołowi, do śródmózgowia, 
 - **górna** łączy się ze spoidłem uzdeczek;
 - **dolna** łączy się ze spoidłem tylnym.
 
-Szczelina między blaszkami to [zachyłek szyszynkowy](#komora3).
+Szczelina między blaszkami to [zachyłek szyszynkowy](#zachylki).
 
 ~ Szyszynka spoczywa na trójkącie podszyszynkowym, pomiędzy obydwoma wzgórkami górnymi. Od góry w znacznym stopniu przykrywa ją tkanka naczyniówkowa. Dochodzą do niej włókna z sąsiednich części mózgowia, między innymi z jądra uzdeczki, oraz włókna współczulne ze zwoju szyjnego górnego. Bardzo często widać w niej drobne żółtawe ziarenka – **piasek mózgu** (*acervulus cerebri*), zbudowane głównie z fosforanów i węglanów wapnia. Występują też w spoidle uzdeczek i w tkance naczyniówkowej.
 
@@ -445,7 +445,7 @@ Szczelina między blaszkami to [zachyłek szyszynkowy](#komora3).
 **Podwzgórze** (*hypothalamus*) to twory widoczne na [powierzchni brzusznej](#brzuszna) międzymózgowia oraz istota szara, która pokrywa dno i ściany boczne komory trzeciej poniżej bruzdy podwzgórzowej.
 
 @pojecie pole przedwzrokowe | pola przedwzrokowego, polem przedwzrokowym, polu przedwzrokowym, okolica przedwzrokowa, okolicą przedwzrokową, okolicy przedwzrokowej
-Od góry podwzgórze graniczy ze wzgórzem. Z boku ma niskowzgórze, torebkę wewnętrzną i pasmo wzrokowe. Z tyłu, razem z niskowzgórzem, łączy się z nakrywką śródmózgowia. Z przodu przechodzi bez wyraźnej granicy w **pole przedwzrokowe** (*area preoptica*). Należy ono już do kresomózgowia, ale czynnościowo tworzy z podwzgórzem jedną całość.
+Od góry podwzgórze graniczy ze wzgórzem. Z boku ma niskowzgórze, torebkę wewnętrzną i pasmo wzrokowe. Z tyłu, razem z niskowzgórzem, łączy się z nakrywką śródmózgowia. Z przodu przechodzi bez wyraźnej granicy w **pole przedwzrokowe** (*area preoptica*), czyli okolicę przedwzrokową. Należy ono już do kresomózgowia, ale czynnościowo tworzy z podwzgórzem jedną całość.
 
 Nie ma jednego, powszechnie przyjętego podziału podwzgórza. Gołym okiem wyodrębnia się tylko ciała suteczkowate, bo mają torebkę z istoty białej. Stosuje się dwa podziały, które na siebie zachodzą:
 
@@ -503,7 +503,7 @@ Ku przodowi jądro przednie przechodzi w **pole przedwzrokowe przyśrodkowe** (*
 
 **3. Połączenia z układu limbicznego** to największa grupa. Zaczynają się w korze węchomózgowia, przegrodzie, zakręcie przykrańcowym, ciele migdałowatym i hipokampie. Najważniejsze są trzy drogi:
 
-- **sklepienie** (*fornix*) – głównie z [hipokampa](32-kora-limbiczny#plat-limbiczny) do ciała suteczkowatego, częściowo do innych jąder podwzgórza i okolicy przedwzrokowej;
+- **sklepienie** (*fornix*) – głównie z [hipokampa](32-kora-limbiczny#hipokamp) do ciała suteczkowatego, częściowo do innych jąder podwzgórza i okolicy przedwzrokowej;
 - **prążek krańcowy** (*stria terminalis*) – między innymi z ciała migdałowatego do pola przedwzrokowego i podwzgórza;
 - **pęczek przyśrodkowy przodomózgowia** – jego włókna zstępujące zaczynają się przeważnie w ośrodkach układu limbicznego, korze węchowej i przegrodzie. Przez sklepienie i prążek krańcowy dołączają do nich włókna z hipokampa i ciała migdałowatego. Ich zakończenia leżą głównie w bocznej części podwzgórza, a niektóre w przyśrodkowej.
 
@@ -577,7 +577,7 @@ Płat przedni obejmuje tylny od przodu i z boków. Na przekroju granica między 
 **Położenie.** Przysadka leży na podstawie mózgu, za skrzyżowaniem wzrokowym i przed ciałami suteczkowatymi. Całkowicie wypełnia dół przysadki w siodle tureckim. Jej sąsiedzi:
 
 - **od góry** – skrzyżowanie wzrokowe i pasma wzrokowe; oddziela je [przepona siodła](40-opony-plyn#wypustki) (*diaphragma sellae*), przez której otwór przechodzi lejek;
-- **z boku** – [zatoka jamista](40-opony-plyn#zatoki) i biegnąca w niej tętnica szyjna wewnętrzna;
+- **z boku** – [zatoka jamista](40-opony-plyn#jamista) i biegnąca w niej tętnica szyjna wewnętrzna;
 - **z tyłu** – grzbiet siodła;
 - **z przodu** – zatoka klinowa;
 - **od dołu** – także zatoka klinowa, jeśli jest duża, a jeśli nie, istota gąbczasta trzonu kości klinowej.
@@ -713,6 +713,8 @@ Sięgają tu także przednie części dwóch jąder, które leżą zasadniczo w 
 - z warstwą niepewną, wzgórzem i istotą szarą środkową podwzgórza;
 - z jądrem niskowzgórzowym drugiej strony;
 - z płatem czołowym – to **droga korowo-niskowzgórzowa** (*tractus corticosubthalamicus*), która dochodzi do jądra.
+
+Oprócz tego jądro niskowzgórzowe wymienia się wśród [połączeń gałki bladej](34-jadra-istota-biala#pol-galka), obustronnych, i wśród ośrodków, które wysyłają włókna do [istoty czarnej](24-srodmozgowie#czarna-polaczenia).
 
 ~ Powierzchnia dolno-boczna jądra spoczywa na torebce wewnętrznej, a z tyłu także na istocie czarnej. Tylny koniec leży na granicy z nakrywką, przedni w pobliżu ciała suteczkowatego.
 
