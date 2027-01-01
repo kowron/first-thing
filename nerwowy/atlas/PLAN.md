@@ -785,3 +785,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   - pełny przegląd `widac.mjs` po ostatnich zmianach silnika (`33f7ccf`, `44d2723`, `5229dbb`) nie był powtórzony; ostatnie pełne liczby: 182 nieudane wybory na tablecie i 124 na telefonie na 3356, od tego czasu komory zeszły do zera;
   - słabe miejsca: pola na Skórze całego ciała małe, Wnętrze móżdżku i Móżdżek (po ok. 8 nieudanych wyborów), Pień mózgu (3), Śródmózgowie od środka (kanciasty klocek), litery 10–12 px w trzech największych drzewach schematów, krzyżujące się linie podpisów w „jądrach w słupach” na telefonie, kilka stanów lekko ponad budżet wagi (Ucho na telefonie, Ośrodki kory);
   - nigdy niesprawdzone: prawdziwy telefon i tablet, Safari, płynność na prawdziwym sprzęcie, strona otwarta po wgraniu; obracanie gałki ocznej dotykiem czeka na potwierdzenie użytkownika.
+
+### Uwaga użytkownika po wydaniu przedkońcowym: mechanika całej postaci (1 stycznia, po południu)
+- Użytkownik na prawdziwym tablecie: za mało nazw na całej postaci (ok. 6–8, a ma być jak w atlasie żył 10–18, nie więcej niż 18), zbliżanie samo wchodziło w „Układ autonomiczny” i gasiło nerwy obwodowe, nazwy w ruchu blakły i zostawały daleko od modelu.
+- Pomocnik (średni wysiłek), commity `9054ec2`, `2189774`; arkusz `wizja/postac-mechanika-przed-po.jpg` (obejrzany – przyjęte); nowa próba `narzedzia/testy/postac.mjs`. Nazwy w spoczynku: tablet 8–9 → 15–16, telefon 8 → 12; w trakcie ruchu 0 → 14–16. Zbliżanie niczego nie otwiera ani nie gasi; do okolicy wchodzi się dotknięciem nazwy albo przyciskiem „Otwórz: …”. W sześciu okolicach na tablecie 7 → 10–13 nazw.
+- Ustalenie: tablet użytkownika ma prawdopodobnie ok. 1660×840 px i atlas traktuje go jak komputer.
+- Zostaje: układ nazw po zatrzymaniu czasem 0,4 s; pierwsza połowa animacji otwarcia bez nazw; na telefonie w szybkim geście nazw chwilowo kilka; telefon poziomo bardzo blisko 9 nazw.
+- Siódma wysyłka na prywatną stronę roboczą w toku (pomocnik, średni wysiłek). Dalej bez rewizji kodu i bez notatek.
