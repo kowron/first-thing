@@ -145,7 +145,7 @@ Ma sześć ścian. Ściany boczne są stosunkowo duże i mniej więcej równoleg
   nalezy: sciany-opis, strop, zachylki, narzady
 
 ### Ściany boczna, przednia, dolna i tylna (s. 268, 270–271) {#sciany-opis}
-**Ściana boczna.** Ma ona poziomy przebieg: zaczyna się przy otworze międzykomorowym, a kończy przy wejściu do wodociągu. Tak biegnie na tej ścianie **bruzda podwzgórzowa** (*sulcus hypothalamicus*, inaczej *sulcus Monroi*). Dzieli ona ścianę na część górną – wzgórzową, i dolną – podwzgórzową.
+**Ściana boczna.** Na tej ścianie widać bruzdę, która ciągnie się poziomo: zaczyna się przy otworze międzykomorowym, a kończy przy wejściu do wodociągu. Jest to **bruzda podwzgórzowa** (*sulcus hypothalamicus*, inaczej *sulcus Monroi*). Dzieli ona ścianę na część górną – wzgórzową, i dolną – podwzgórzową.
 
 - **Część wzgórzowa.** Blisko otworu międzykomorowego istota szara środkowa jednego wzgórza łączy się z istotą szarą drugiego. Powstaje okrągłe lub owalne pasmo. To **zrost międzywzgórzowy** (*adhesio interthalamica*), inaczej bryła pośrednia (*massa intermedia*). Niekiedy w ogóle go nie ma.
 - **Część podwzgórzowa** jest trójkątna. Tworzy ją istota szara środkowa podwzgórza. ~~(Od bruzdy biegną po niej ku dołowi delikatne fałdy wyściółki, zmarszczki podwzgórzowe, wyraźne dopiero pod lupą.)~~
