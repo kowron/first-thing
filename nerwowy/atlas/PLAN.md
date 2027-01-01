@@ -728,3 +728,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Zgłoszone dalej: Podstawa czaszki – wachlarze włókien za końcami nerwu wzrokowego (do grafika); Twarz · mapa skóry – nerwy z listy leżą na wierzchu skóry (ten sam rodzaj co punkt 7, pomocnik od wyboru); struna bębenkowa w Szczęce nadal niewidoczna (pomocnik od wyboru).
 - Ostatni grafik (średni wysiłek, 2 pkt): mięśnie wyrazowe (nos, mięsień skroniowy), drogi długie, rdzeń i wnętrze rdzenia, wachlarze w Podstawie czaszki.
 - Punkty: 7/7 (komory 2; wybór 2; wygląd–resztki 2; powłoka–schematy 1). Po nich: wysyłka przedkońcowa i koniec.
+
+### Komory mózgowia oddane; ostatni grafik od barw mózgowia (1 stycznia, rano)
+- Komory (pomocnik, średni wysiłek): komora trzecia jako otwarta jama na malowanym przekroju pośrodkowym (zamiast ciemnej bryły), ten sam przekrój w Pniu mózgu i Śródmózgowiu; komora czwarta z drobnymi listkami grudki i kłaczka, splot kosmkowaty; dno komory czwartej w barwach tkanki; odlew komór w barwie jasnej żywicy. Commity `4f83e21` … `4cb970e`, arkusz `wizja/mozg-komory-przed-po.jpg` (obejrzany – przyjęte).
+- Próby pomocnika: `scal` 57 okolic 0 błędów; `wybor` 533 wybory, 2 uwagi (te same co przed zmianą, Pień mózgu: nerw trójdzielny i twarzowy poza kadrem); rejestry 0 błędów; nazwiska czysto. Drugi przebieg `obrot` na tablecie zakończył się błędem bez znanej przyczyny – do powtórzenia w bramkach wysyłki.
+- Zostaje słabe (wypisane przez pomocnika): mała komora w pierwszym widoku Komory trzeciej, otwór pośrodkowy komory czwartej od tyłu, dolny odcinek splotu komory bocznej.
+- Lista 10 słabych miejsc mózgowia (fioletowe jądra wzgórza i podwzgórza, ciało prążkowane, wzgórki, mapy kory i móżdżku, stara komora czwarta w Móżdżku) oddana nowemu pomocnikowi (grafik, średni wysiłek) z limitem czasu do ok. 9:20; arkusz ma być w `wizja/mozg-barwy-przed-po.jpg`.
+- Pracują: silnik wyboru (ciąg dalszy), powłoka i schematy na telefonie, ostatnie resztki wyglądu, barwy mózgowia – razem 7 punktów. Po nich: wydanie przedkońcowe na stronę roboczą (bez przycisku pomiaru), potem stop. Bez rewizji kodu, bez notatek.
