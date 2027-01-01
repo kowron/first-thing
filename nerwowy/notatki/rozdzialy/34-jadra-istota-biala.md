@@ -374,7 +374,7 @@ Drogi te są dość liczne, a od dróg sąsiednich na ogół niewyraźnie odgran
 ### Promienistość wzrokowa i słuchowa (s. 393–394) {#promienistosci}
 **Promienistość wzrokowa** (*radiatio optica s. Gratioleti*) to ostatni odcinek drogi wzrokowej. Łączy ciało kolankowate boczne z korą płata potylicznego.
 
-Włókna skupiają się najpierw obok jądra ciała kolankowatego bocznego, w trójkątnym **polu Wernickego**. W dalszej drodze dostają się do torebki wewnętrznej, do jej części zasoczewkowej i podsoczewkowej, po czym biegną nad rogiem dolnym komory bocznej.
+Włókna skupiają się najpierw obok jądra ciała kolankowatego bocznego, w trójkątnym **polu Wernickego**. Stamtąd dostają się do torebki wewnętrznej, do jej części zasoczewkowej i podsoczewkowej, po czym biegną nad rogiem dolnym komory bocznej.
 
 Niżej położone włókna idą najpierw do przodu, aż w okolicę ciała migdałowatego. Tam ostrym łukiem zawracają ku tyłowi. Ten łuk to **kolano skroniowe** (*genu temporale*). Łuki włókien górnych są mniejsze i leżą bardziej z tyłu. Im wyżej leży włókno, tym słabiej się zagina i tym mniej wysuwa się do przodu.
 
@@ -455,7 +455,7 @@ Znaczenie ciała modzelowatego polega na tym, że uzgadnia ono czynności ośrod
 
 **Powierzchnia obwodowa** ciała modzelowatego jest wypukła i tworzy dno szczeliny podłużnej mózgu. Pokrywa ją cienka warstwa [nawleczki szarej](32-kora-limbiczny#pas-dosrodkowy) (*indusium griseum*). Pod nawleczką po każdej stronie biegną prążki podłużne, przyśrodkowy i boczny (*striae longitudinales medialis et lateralis*). Do tej powierzchni przylegają tętnice przednie mózgu, a przy płacie także sierp mózgu, a w nim zatoka strzałkowa dolna. Po obu stronach wznosi się nad nią zakręt obręczy, oddzielony bruzdą ciała modzelowatego.
 
-**Powierzchnia dośrodkowa** jest zwrócona do pozostałych tworów kresomózgowia środkowego. Z przodu przyczepiają się do niej obie blaszki przegrody przezroczystej. W swoim tylnym odcinku jest zespolone zarówno ze sklepieniem, jak i z jego spoidłem.
+**Powierzchnia dośrodkowa** jest zwrócona do pozostałych tworów kresomózgowia środkowego. Z przodu przyczepiają się do niej obie blaszki przegrody przezroczystej. W swoim tylnym odcinku jest zespolona zarówno ze sklepieniem, jak i z jego spoidłem.
 @/male
 
 ### Spoidło sklepienia (s. 313, 395) {#spoidlo-sklepienia}
