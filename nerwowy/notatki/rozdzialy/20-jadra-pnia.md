@@ -44,7 +44,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 
 **Jądra szwu** (*nuclei raphes*) leżą tuż przy szwie, od rdzenia przedłużonego aż do śródmózgowia. Ich komórki zawierają dość dużo serotoniny. U dołu, głównie w rdzeniu przedłużonym, leży **jądro blade** (*nucleus pallidus raphes*), a bardziej z tyłu **jądro ciemne** (*nucleus obscurus raphes*). W moście i w śródmózgowiu znajdują się jądro pośrodkowe i grzbietowe.
 
-**Jądro pośrodkowe szwu** (*nucleus medianus raphes*) leży głównie w moście, a w śródmózgowiu zajmuje niewielką, przyśrodkową część nakrywki. **Jądro grzbietowe szwu** (*nucleus dorsalis raphes*) leży w istocie szarej środkowej, w górnym odcinku mostu i w dolnym śródmózgowia. To jedno z największych skupień komórek z serotoniną. Oba jądra należą do głównych ośrodków serotoninowych pnia mózgu. Ich aksony podążają głównie do półkul mózgu i do międzymózgowia.
+**Jądro pośrodkowe szwu** (*nucleus medianus raphes*) leży głównie w moście, a w śródmózgowiu zajmuje niewielką, przyśrodkową część nakrywki. **Jądro grzbietowe szwu** (*nucleus dorsalis raphes*) leży w istocie szarej środkowej, w górnym odcinku mostu i w dolnym śródmózgowia. To jedno z największych skupień komórek z serotoniną. Oba jądra należą do głównych ośrodków serotoninowych pnia mózgu. Ich aksony podążają głównie do międzymózgowia, a także do półkul mózgu.
 
 **Pole nakrywkowe brzuszne** (*area tegmentalis ventralis*) należy do śródmózgowia: zajmuje przyśrodkowo-brzuszny obszar nakrywki i względem jądra międzykonarowego jest położone bocznie oraz z przodu. Jego komórki zawierają dość dużo dopaminy. Aksony biegną do międzymózgowia i półkul mózgu, przede wszystkim do układu limbicznego.
 
@@ -54,7 +54,7 @@ Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia
 
 @tabela Jądra tworu siatkowatego, od dołu ku górze
 | Jądro | Gdzie leży | Cechy i połączenia |
-| **1. boczne** (*nucleus lateralis*) | rdzeń przedłużony; między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu V z tyłu | prawdopodobnie przekazuje to, co przychodzi z rdzenia kręgowego, dalej: do móżdżku, wzgórza i pozostałych jąder tworu siatkowatego |
+| **1. boczne** (*nucleus lateralis*) | rdzeń przedłużony; między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu V z tyłu | prawdopodobnie przekazuje to, co przychodzi z rdzenia kręgowego, dalej: do pozostałych jąder tworu siatkowatego, do wzgórza i do móżdżku |
 | **2. olbrzymiokomórkowe** (*nucleus gigantocellularis*) | górny odcinek rdzenia przedłużonego i dolny mostu | bardzo duże komórki, podobne do ruchowych; aksony biegną do rdzenia kręgowego |
 | **3. miejsca sinawego** (*nucleus loci cerulei*) | górny odcinek mostu i przylegająca część śródmózgowia | niebieskawe od melaniny; komórki bogate w noradrenalinę |
 | **4. grzbietowe nakrywki** (*nucleus dorsalis tegmenti*) | górna część mostu przy granicy ze śródmózgowiem, w istocie szarej środkowej | liczne połączenia z [układem limbicznym](32-kora-limbiczny#uklad-limbiczny) |
@@ -109,7 +109,7 @@ Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowe
 3. **sen i czuwanie**,
 4. **odczuwanie bodźców czuciowych**.
 
-**Motoryka.** W pniu mózgu można wyróżnić ośrodki, które hamują czynność ruchową, i ośrodki, które ją torują. **Ośrodki hamujące** obejmują dużą część tworu siatkowatego; ich położenie to podobno przednio-przyśrodkowe okolice mostu oraz rdzenia przedłużonego. **Ośrodki torujące** mają leżeć głównie w śródmózgowiu, bardziej z boku i z tyłu.
+**Motoryka.** W pniu mózgu można wyróżnić ośrodki, które hamują czynność ruchową, i ośrodki, które ją torują. **Ośrodki hamujące** obejmują dużą część tworu siatkowatego; ich położenie to podobno przednio-przyśrodkowe okolice w rdzeniu przedłużonym i w moście. **Ośrodki torujące** mają leżeć głównie w śródmózgowiu, bardziej z boku i z tyłu.
 
 **Czynności wegetatywne.** Liczne okolice tworu siatkowatego kierują czynnościami układu autonomicznego. **Ośrodki krążenia**, czyli naczynioruchowe i sercowe, mieszczą się w rdzeniu przedłużonym i ku górze dochodzą również do mostu. Regulują akcję serca i ciśnienie krwi. Ośrodek, który podwyższa ciśnienie, leży w innej części niż ten, który je obniża.
 
@@ -126,7 +126,7 @@ Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowe
 @tabela Ośrodki tworu siatkowatego
 | Ośrodek | Gdzie leży | Co robi |
 | **MOTORYKA** | | |
-| **hamujące** | prawdopodobne położenie: przednio-przyśrodkowe okolice mostu oraz rdzenia przedłużonego | hamują czynność ruchową |
+| **hamujące** | prawdopodobne położenie: przednio-przyśrodkowe okolice w rdzeniu przedłużonym i w moście | hamują czynność ruchową |
 | **torujące** | mają leżeć głównie w śródmózgowiu, bardziej z boku i z tyłu | pobudzają czynność ruchową |
 | **CZYNNOŚCI WEGETATYWNE** | | |
 | **krążenia** – naczynioruchowe i sercowe | rdzeń przedłużony, u góry sięgają też do mostu | regulują akcję serca i ciśnienie krwi; ośrodek podwyższający ciśnienie leży w innej części niż obniżający |
@@ -311,7 +311,7 @@ Obie części biegną razem w przewodzie słuchowym wewnętrznym. Rozchodzą si�
   nalezy: jadra-slimakowe
 
 ### Jądra ślimakowe (s. 179–180) {#jadra-slimakowe}
-**Część ślimakową** (*pars cochlearis*), czyli nerw ślimakowy, tworzą głównie dośrodkowe wypustki komórek **zwoju spiralnego** (*ganglion spirale*). W mózgowiu dzielą się na odgałęzienia, które kończą się w dwóch jądrach. ~~(Część wypustek nie kończy się tutaj, lecz zdąża dalej – do jąder wstęgi bocznej i ciała czworobocznego.)~~
+**Część ślimakową** (*pars cochlearis*), czyli nerw ślimakowy, tworzą głównie dośrodkowe wypustki komórek **zwoju spiralnego** (*ganglion spirale*). W mózgowiu dzielą się na odgałęzienia, które kończą się w dwóch jądrach. ~~(Część wypustek nie kończy się tutaj, lecz zdąża dalej – do jąder ciała czworobocznego, a także wstęgi bocznej.)~~
 
 **Jądro ślimakowe brzuszne** (*nucleus cochlearis ventralis*) zajmuje pogranicze mostu i rdzenia przedłużonego; konar dolny móżdżku ma za sobą, a samo jest wysunięte względem niego do przodu i w bok. ~~(Jego dolna część styka się z powierzchnią rdzenia przedłużonego od boku i z przodu, górna zaś przylega do istoty białej móżdżku i do jego konaru środkowego.)~~ Jego włókna kierują się przyśrodkowo i mijają od przodu konar dolny móżdżku oraz pasmo rdzeniowe nerwu trójdzielnego. Wchodzą w skład **ciała czworobocznego** (*corpus trapezoideum*), a potem **wstęgi bocznej** (*lemniscus lateralis*).
 
