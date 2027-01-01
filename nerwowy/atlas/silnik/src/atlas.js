@@ -251,9 +251,9 @@ export class Atlas {
     const na = ([k, v]) => v - (/^(szklo-|rdzen-kregowy)/.test(k) ? 1e6 : 0), L = [...G].sort((a, b) => na(b) - na(a)), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
   /** pole rozplyw= okolicy albo widoku (rdzeń, kręgosłup): preparat dłuższy niż ekran nie wchodzi pod tytuł ani pod pasek widoków */
-  rozplywTeraz() { const q = this.sk && this.okolicaTeraz(), w = q && this.widokTeraz(); return !!q && (!!((w && w.rozplyw) ?? q.rozplyw) || this.niskiEkran() && this.K.m < this.okM * 1.15); }
-  /** telefon poziomo (klasę ustawia powłoka): to, co w kadrze domyślnym wychodzi poza pas między przyciskami a paskiem widoków, też się rozpływa; po przybliżeniu widać wszystko */
-  niskiEkran() { return this.el.classList.contains('an-niski'); }
+  rozplywTeraz() { const q = this.sk && this.okolicaTeraz(), w = q && this.widokTeraz(); return !!q && (!!((w && w.rozplyw) ?? q.rozplyw) || this.pasWidokow() && this.K.m < this.okM * 1.15); }
+  /** telefon poziomo, tablet i komputer z paskiem widoków (klasy ustawia powłoka): to, co w kadrze domyślnym wchodzi pod przyciski albo pasek, też się rozpływa; po przybliżeniu widać wszystko */
+  pasWidokow() { return this.el.classList.contains('an-niski') || this.el.classList.contains('an-pas'); }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }
   /** zdjęcie powierzchni cięcia w bieżącym widoku: gotowa tekstura albo null (widok bez zdjęcia ma płaskie pola) */
   zdjTeraz() { const w = this.sk && this.widokTeraz(); return (w && w.zdj && this.zdjecia.get(w.zdj)) || null; }
