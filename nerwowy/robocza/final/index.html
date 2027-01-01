@@ -1738,6 +1738,124 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
 @media (max-height: 480px) { .lac-dok { position: relative; } .lac-ustaw { position: static; margin-bottom: 8px; width: auto; } .lac-swiaty { position: relative; top: 0; } }
 @media (prefers-reduced-motion: reduce) { .lac-fiolka .plyn { transition: none; } }
 </style>
+<style>
+/* Notatki (.nt-…): z lewej tematy i rycina, z prawej sam tekst. Działanie: notatki.js, ryciny: notatki_rycina.js.
+   Spis: 1. zmienne i noc  2. układy  3. tematy  4. tekst  5. listy i tabele  6. rycina  7. powiększenie  8. telefon */
+
+/* ==== 1. zmienne i noc ==== */
+#p-notatki { --n-tekst: 18px; --n-maly: .69; --n-tlo: var(--mleko); --n-linia: #D9CEEC; --n-wglab: var(--mleko-wglab); --n-rycina: radial-gradient(90% 90% at 46% 34%, #FFFFFF 0%, #FAF7FE 46%, #EFE8F8 100%); --n-maly-tekst: #4C3C6C;
+  --r-linia: #4B3182; --r-tekst: #2A1A47; --r-tekst2: #57467A; --r-tlo: #fff; --r-szara: #B9A3DC; --r-biala: #F7F1E4; --r-ruch: #D9486F; --r-czucie: #4384DC; --r-wspol: #2FAA85; --r-przyw: #F08C2E; --r-tetnica: #D0453F; --r-zyla: #5D7BC4; --r-plyn: #7CC7DC; --r-opona: #C9A98F; --r-kosc: #E2D3BA; --r-akcent: #E9A92B; }
+.nt-noc { background: #140C29; color-scheme: dark; --mgla: #1B1135; --lawenda: #140C29; --lawenda-cien: #2A1B52; --ametyst: #B79CF0; --ametyst-ciemny: #D3C1FA; --sliwka: #EFE8FD; --wrzos: #BBAAE0; --nitka: #55447F;
+  --mleko: linear-gradient(177deg, #261A45 0%, #21163D 48%, #1D1336 100%); --mleko-wglab: #191030; --mleko-wglab-cien: inset 0 2px 5px -1px rgba(5,2,15,.6), inset 0 0 0 1px rgba(185,160,245,.16); --jasny-guzik: linear-gradient(180deg, #3A2A66, #2F2156); --jasny-guzik-cien: inset 0 0 0 1.4px rgba(185,160,245,.34), 0 7px 11px -9px rgba(5,2,15,.8);
+  --cien-tafli: inset 0 0 0 1px rgba(185,160,245,.20), 0 14px 26px -18px rgba(3,1,10,.9); --rowek: linear-gradient(180deg, #120A26 50%, #3A2A62 50%); --miod-jasny: #5A4316; }
+.nt-noc body { color: var(--sliwka); }
+.nt-noc .tlo { background: radial-gradient(56% 44% at 84% 8%, #35246A 0%, rgba(53,36,106,0) 100%), radial-gradient(60% 56% at 0% 98%, #2B1A58 0%, rgba(43,26,88,0) 100%), #140C29; }
+.nt-noc .mozg-cien { opacity: 0; } .nt-noc .nerw-zakladek { background: #55447F; box-shadow: none; }
+.nt-noc :is(.powrot, .przejdz.jasny, .nt-tematy-otworz).szklo, .nt-noc .przejdz.jasny { background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); } .nt-noc .szklo::before { display: none; }
+.nt-noc #p-notatki { --n-linia: #43336E; --n-rycina: radial-gradient(90% 90% at 46% 34%, #2E2346 0%, #211836 48%, #150F25 100%); --n-maly-tekst: #C3B4E4;
+  --r-linia: #C9B6F2; --r-tekst: #F1EAFF; --r-tekst2: #BBAAE0; --r-tlo: #1D1336; --r-szara: #7E66B4; --r-biala: #D8CDBB; --r-ruch: #F07B92; --r-czucie: #6CA2EA; --r-wspol: #4CC4A0; --r-przyw: #F5A555; --r-tetnica: #EE7A72; --r-zyla: #8BA4E6; --r-plyn: #5FB2CC; --r-opona: #B9977C; --r-kosc: #CDBDA2; --r-akcent: #F4B63C; }
+.nt-noc .koniec i { opacity: .25; }
+
+/* ==== 2. układy ==== */
+.nt-jest .scena { opacity: .9; }
+.nt { --gora: 12px; --l: clamp(390px, 41%, 720px); --sz: min(1720px, 100vw - 32px); position: relative; margin-inline: calc((100% - var(--sz)) / 2); margin-top: 8px; }
+.nt-bok { --bokx: calc((100vw - var(--sz)) / 2); --lw: clamp(380px, calc(var(--sz) * .41), 700px); }
+.nt-bok .nt-lewa { position: fixed; z-index: 3; left: var(--bokx); top: var(--gora); bottom: 12px; width: var(--lw); display: flex; flex-direction: column; gap: 12px; }
+.nt-bok .nt-tekst { margin-left: calc(var(--lw) + 16px); }
+.nt-tekst { --r: 24px; outline: 0; min-height: 70vh; padding: clamp(20px, 2.6vw, 44px) clamp(20px, 3.2vw, 60px) 60px; }
+.nt-wstep { display: grid; place-items: center; min-height: 260px; margin-top: 8px; }
+.nt-tematy-otworz, .nt-zamknij { display: none; }
+
+/* ==== 3. tematy ==== */
+.nt-tematy { --r: 20px; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.nt-przy-gorze .nt-tematy { min-height: 0; }
+.nt-tematy header { display: flex; align-items: center; gap: 4px; padding: 7px 8px 3px 20px; flex: none; } .nt-tematy h2 { flex: 1; font: 330 23px/1.1 var(--tytuly); }
+.nt-guzik { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 22px; color: var(--ametyst); flex: none; } .nt-guzik svg { width: 22px; height: 22px; } .nt-guzik.nt-zamknij { display: none; }
+@media (hover: hover) { .nt-guzik:hover { background: var(--n-wglab); } }
+.nt-lista { overflow: auto; overscroll-behavior: contain; padding: 0 10px 12px 12px; scrollbar-width: thin; scrollbar-color: var(--nitka) transparent; }
+.nt-lista h3 { margin: 10px 8px 2px; font: 500 15px/1.3 var(--tytuly); color: var(--wrzos); }
+.nt-rozdz > button { display: block; width: 100%; min-height: 44px; padding: 9px 10px; border-radius: 12px; font: 560 17px/1.25 var(--tekst); } .nt-rozdz > button small { display: block; font: 400 14px/1.3 var(--tekst); color: var(--wrzos); }
+.nt-lista ol { position: relative; margin: 0 0 6px; padding: 0 0 0 26px; list-style: none; }
+.nt-lista ol::before { content: ''; position: absolute; left: 16px; top: 14px; bottom: 14px; width: 2px; border-radius: 1px; background: var(--nitka); }
+.nt-lista li { position: relative; } .nt-lista li button { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 6px 8px 6px 12px; border-radius: 12px; font: 400 16px/1.25 var(--tekst); } .nt-lista li span { flex: 1; }
+.nt-lista li.p3 button { padding-left: 28px; font-size: 15px; } .nt-lista li.male button { color: var(--wrzos); }
+/* miejsce czytania: osłonka na włóknie; to, co już minęło, zostaje ametystowe */
+.nt-lista li::before { content: ''; position: absolute; left: -10.500px; top: 0; bottom: 0; width: 3px; border-radius: 2px; background: var(--ametyst); opacity: 0; } .nt-lista li.za::before { opacity: .55; } .nt-lista li.tu::before { opacity: 1; left: -12.500px; width: 7px; top: 6px; bottom: 6px; border-radius: 4px; background: var(--ametyst-szklo); }
+.nt-lista li:first-child::before { top: 14px; } .nt-lista [aria-current] { font-weight: 640 !important; background: var(--jasny-guzik); box-shadow: inset 0 0 0 1px rgba(106,75,163,.10), 0 7px 12px -8px rgba(58,34,108,.44); }
+.nt-lista .kropla, .nt-pytania .kropla { font-style: normal; } .nt-noc #p-notatki .kropla { color: #33200C; background: linear-gradient(180deg, #F3CE78, #D9A03A); box-shadow: none; }
+
+/* ==== 4. tekst ==== */
+.nt-tekst { font-size: var(--n-tekst); line-height: 1.56; } .nt-tekst > * { max-width: 46em; margin-inline: auto; }
+.nt-tytul { margin-bottom: 30px; } .nt-tytul > p:first-child { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font: 500 16px/1.3 var(--tytuly); color: var(--wrzos); } .nt-tytul h2 { margin: 2px 0 0 -.03em; font: 270 clamp(32px, 3.3vw, 50px)/1.05 var(--tytuly); letter-spacing: -.012em; text-wrap: balance; } .nt-pod { font: 400 21px/1.3 var(--tytuly); color: var(--wrzos); } .nt-tytul small { color: var(--wrzos); font-size: 14px; }
+.nt-proba { padding: 2px 11px 3px; border-radius: 12px; background: var(--ametyst); color: #fff; font: 600 14px/1.4 var(--tekst); } .nt-noc .nt-proba { color: #1D1336; }
+.nt-sek { padding-bottom: 6px; } .nt-sek.p2:not(:first-of-type) { margin-top: 26px; }
+.nt-nagl { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0 0 9px; } .nt-nagl h3 { font: 480 27px/1.15 var(--tytuly); text-wrap: balance; } .nt-nagl h4 { font: 560 21px/1.2 var(--tytuly); } .nt-nagl small { font: 400 14px/1 var(--tekst); color: var(--wrzos); white-space: nowrap; margin-left: 4px; } .nt-sek.p3 { margin-top: 12px; }
+.nt-tekst h4 { margin: 0; } .nt-tekst p + p, .nt-tekst :is(ul, ol, .nt-tab, aside, .nt-kot) + p { margin-top: .72em; } .nt-tekst .nt-sek > h4 { margin: 1.1em 0 .3em; font: 600 18px/1.25 var(--tytuly); color: var(--ametyst-ciemny); }
+.nt-tekst b { font-weight: 680; } .nt-tekst i[lang=la] { font: italic 500 1.06em/1 var(--tytuly); color: var(--ametyst-ciemny); } .nt-tekst a { color: var(--ametyst-ciemny); text-decoration: underline; text-decoration-color: var(--nitka); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+/* mała czcionka: topografia i rzeczy do poczytania */
+.nt-tekst :is(p, ul, ol, .nt-tab).male, .nt-sek.male > :not(.nt-nagl, .nt-kot, .nt-pytania) { font-size: calc(var(--n-tekst) * var(--n-maly)); line-height: 1.52; color: var(--n-maly-tekst); } .nt-sek.male .nt-nagl h3 { font-size: 21px; } .nt-sek.male .nt-nagl h4 { font-size: 17.500px; color: var(--wrzos); } .nt-tekst p > small { font-size: calc(1em * var(--n-maly)); color: var(--n-maly-tekst); }
+.nt-tekst :is(ul, ol, .nt-tab).male :is(ul, ol), .nt-sek.male :is(ul, ol) :is(ul, ol) { font-size: inherit; }
+.nt-ramka { margin: 14px 0; padding: 12px 18px 14px; border-radius: 16px; background: var(--n-wglab); } .nt-ramka h4 { font: 600 18px/1.3 var(--tytuly); color: var(--ametyst-ciemny); } .nt-ramka.wazne { box-shadow: inset 4px 0 0 var(--ametyst); border-radius: 4px 16px 16px 4px; }
+.nt-baza { min-height: 32px; padding: 3px 13px 4px; border-radius: 16px; position: relative; font: 620 15px/1.5 var(--tekst); color: var(--miod-tekst); background: linear-gradient(180deg, #FBDD92, #EBB03E); box-shadow: inset 0 0 0 1px rgba(176,112,16,.3), inset 0 1.5px 0 rgba(255,255,255,.7), 0 5px 8px -6px rgba(120,70,10,.7); white-space: nowrap; } .nt-baza::after { content: ''; position: absolute; inset: -7px -4px; }
+.nt-pytania { margin: 0 0 12px; padding: 5px; border-radius: 16px; background: var(--n-wglab); font-size: 16px; } .nt-pytania button { display: flex; gap: 10px; align-items: center; width: 100%; min-height: 44px; padding: 7px 10px; line-height: 1.35; }
+.nt-dalej { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 46px !important; } .nt-dalej svg { width: 9px; height: 15px; }
+
+/* ==== 5. listy i tabele ==== */
+.nt-tekst :is(ul, ol) { margin: .5em 0 .2em; padding-left: 1.25em; list-style: none; } .nt-tekst p + :is(ul, ol) { margin-top: .4em; } .nt-nagl + .nt-tab { margin-top: 4px; }
+.nt-sek li { position: relative; margin-top: .34em; } .nt-sek li li { margin-top: .22em; } .nt-sek li > :is(ul, ol) { margin: .1em 0 .3em; }
+.nt-sek ul > li::before { content: ''; position: absolute; left: -1em; top: .58em; width: 7px; height: 7px; border-radius: 50%; background: var(--ametyst); } .nt-sek li li::before { background: none; box-shadow: inset 0 0 0 1.700px var(--ametyst); } .nt-sek ul > li.dr::before { width: 5px; height: 5px; top: .66em; background: var(--nitka); box-shadow: none; }
+.nt-sek ol { counter-reset: n; padding-left: 1.7em; } .nt-sek ol > li { counter-increment: n; } .nt-sek ol > li::before { content: counter(n) '.'; position: absolute; left: -1.5em; width: 1.2em; text-align: right; font-weight: 640; color: var(--ametyst); box-shadow: none; background: none; }
+.nt-sek li.dr { font-size: .86em; color: var(--n-maly-tekst); }
+.nt-tab { margin: 14px 0 6px; overflow-x: auto; } .nt-tab table { width: 100%; border-collapse: collapse; font-size: .95em; line-height: 1.4; } .nt-tab.male table { font-size: 1em; } .nt-tab caption { padding: 0 0 7px; text-align: left; font: 560 1.08em/1.25 var(--tytuly); }
+.nt-tab :is(th, td) { padding: 7px 14px 8px 0; text-align: left; vertical-align: top; font-weight: 400; border-bottom: 1px solid var(--n-linia); } .nt-tab thead th { font: 500 15.500px/1.25 var(--tytuly); color: var(--wrzos); border-bottom-width: 2px; } .nt-tab tbody tr:last-child > * { border-bottom: 0; }
+.nt-tab tbody th { min-width: 9em; } .nt-tab .g1 > th { padding-left: 1.3em; } .nt-tab .g2 > th { padding-left: 2.6em; } .nt-tab :is(.g1, .g2) > th { position: relative; } .nt-tab :is(.g1, .g2) > th::before { content: ''; position: absolute; left: .25em; top: 0; width: .7em; height: 1.1em; border: solid var(--nitka); border-width: 0 0 2px 2px; border-radius: 0 0 0 6px; } .nt-tab .g2 > th::before { left: 1.55em; } .nt-tab .dr > * { font-size: .86em; color: var(--n-maly-tekst); padding-block: 5px; }
+
+/* ==== 6. rycina ==== */
+.nt-ryc { --r: 20px; --stopka: 86px; flex: 0 0 auto; display: flex; flex-direction: column; overflow: hidden; height: min(calc(var(--lw) * .78 + var(--stopka)), 64dvh); max-height: 100%; } .nt-przy-gorze .nt-ryc { flex-shrink: 1; min-height: 250px; }
+.nt-okno { position: relative; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; margin: 7px 7px 0; border-radius: 14px; overflow: hidden; background: var(--n-rycina); }
+.nt-pole { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; } .nt-pole > * { position: absolute; inset: 0; }
+.nt-scena, .nt-odbitka { border-radius: 0; } .nt-pole .an { position: absolute; } .nt-scena { transition: opacity .18s; } .nt-pole.zmienia .nt-scena { opacity: .35; } .nt-odbitka canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.nt-pole.jasna { background: #FBF9FE; }
+.nt-obraz { display: grid; place-items: center; padding: 10px; } .nt-obraz :is(svg, img) { width: 100%; height: 100%; min-height: 0; object-fit: contain; fill: #000; stroke: none; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: miter; font-family: var(--tekst); }
+.nt-sch { background: var(--n-rycina); contain: none !important; } .nt-sch .an-schemat { position: absolute; } .nt-ryc:not(.pelna) .sch-ster { display: none; }
+.nt-powieksz { position: absolute; inset: 0; z-index: 4; border-radius: 14px; cursor: zoom-in; } .nt-okno:has(.nt-suwak:not([hidden])) .nt-powieksz { bottom: 62px; }
+.nt-powieksz::after { content: ''; position: absolute; right: 3px; bottom: 3px; width: 32px; height: 32px; border-radius: 10px; opacity: .9; background: var(--ametyst); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8h6v6M14 24H8v-6M24 8l-7 7M8 24l7-7'/%3E%3C/svg%3E") center/100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8h6v6M14 24H8v-6M24 8l-7 7M8 24l7-7'/%3E%3C/svg%3E") center/100% no-repeat; }
+.nt-ryc footer { flex: none; display: flex; align-items: center; gap: 4px; height: calc(var(--stopka) - 7px); padding: 4px 6px 6px; }
+.nt-podpis { flex: 1; max-height: 100%; overflow: auto; margin: auto 0 !important; font-size: 15px; line-height: 1.32; text-align: center; text-wrap: pretty; scrollbar-width: none; } .nt-podpis i[lang=la] { font: italic 500 1.06em/1 var(--tytuly); color: var(--ametyst-ciemny); } .nt-lewa .nt-podpis::after { content: attr(data-nr); }
+.nt-strz { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 26px; color: var(--ametyst); background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); } .nt-strz svg { width: 11px; height: 18px; stroke-width: 2.3; } .nt-strz:disabled { opacity: .38; box-shadow: none; } .nt-strz.wroc { color: #fff; background: var(--ametyst-szklo); box-shadow: var(--ametyst-cien); }
+.nt-czeka { display: grid; place-items: center; padding: 20px; text-align: center; z-index: 3; } .nt-czeka .atlas-czeka { position: static; width: 190px; transform: none; }
+.nt-suwak { flex: none; height: 62px; padding: 0 22px 5px; position: relative; z-index: 5; } .nt-suwak input { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 36px; margin: 0; background: none; touch-action: none; cursor: pointer; }
+.nt-suwak input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--ametyst) calc(var(--k, 0) * 100%), var(--nitka) 0); } .nt-suwak input::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--ametyst) calc(var(--k, 0) * 100%), var(--nitka) 0); }
+.nt-suwak input::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 50%; background: radial-gradient(circle at 36% 28%, #fff 0 10%, #B79CE8 34%, #6A4BA3 72%); box-shadow: 0 0 0 2px #fff, 0 5px 8px -3px rgba(58,34,108,.7); } .nt-suwak input::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: radial-gradient(circle at 36% 28%, #fff 0 10%, #B79CE8 34%, #6A4BA3 72%); box-shadow: 0 0 0 2px #fff; }
+.nt-przystanki { display: flex; justify-content: space-between; margin: -9px -14px 0; } .nt-przystanki button { position: relative; padding: 0 6px; font: 500 15px/24px var(--tytuly); color: var(--wrzos); white-space: nowrap; } .nt-przystanki button::after { content: ''; position: absolute; inset: -6px -4px -8px; } .nt-przystanki [aria-current] { color: var(--sliwka); font-weight: 680; }
+
+/* ==== 7. powiększenie ==== */
+.nt-x { display: none; } .nt-pelno, .nt-pelno body { overflow: hidden; }
+.nt-ryc.pelna { position: fixed; inset: 0; z-index: 45; height: auto !important; max-height: none; border-radius: 0; background: var(--n-rycina) !important; box-shadow: none; } .nt-ryc.pelna::before { display: none; } .nt-pelno .nt-lewa { z-index: 45; }
+.pelna .nt-okno { margin: 0; border-radius: 0; background: none; } .pelna .nt-powieksz { cursor: zoom-out; } .pelna .nt-powieksz::after { display: none; } .pelna:has([data-rodzaj=schemat]) .nt-powieksz { display: none; }
+.pelna .nt-x { display: grid; position: absolute; right: 14px; top: 14px; z-index: 6; width: 52px; height: 52px; border-radius: 26px; background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); }
+.pelna footer { padding: 4px max(14px, env(safe-area-inset-right)) 8px max(14px, env(safe-area-inset-left)); background: var(--n-tlo); } .pelna .nt-podpis { font-size: 17px; } .pelna .nt-suwak { width: min(620px, 100%); margin: 0 auto; }
+
+/* ==== tablet pionowo: rycina w pasie na dole, tematy wysuwane ==== */
+.nt-pion { --lw: 62vw; } .nt-pion .nt-tekst { margin-bottom: calc(var(--pas) + 20px); } .nt-pion { --pas: min(37dvh, 470px); }
+.nt-pion .nt-lewa { position: fixed; z-index: 6; left: 10px; right: 10px; bottom: 10px; height: var(--pas); }
+.nt-pion .nt-ryc { height: 100%; display: grid; grid-template: minmax(0, 1fr) 66px / minmax(0, 1fr) minmax(190px, 29%); box-shadow: 0 -10px 34px -12px rgba(58,34,108,.45), var(--cien-tafli); } .nt-pion .nt-ryc:not(.pelna) .nt-okno { grid-row: 1 / 3; margin: 7px 0 7px 7px; }
+.nt-pion .nt-ryc:not(.pelna) footer { grid-column: 2; grid-row: 1 / 3; height: auto; flex-wrap: wrap; justify-content: center; align-content: space-between; padding: 70px 12px 12px; } .nt-pion .nt-ryc:not(.pelna) .nt-podpis { order: -1; flex: 1 0 100%; max-height: calc(100% - 64px); font-size: 16px; }
+.nt-pion .nt-ryc.pelna { display: flex; }
+.nt-pion .nt-tematy-otworz { display: flex; position: fixed; z-index: 7; right: 26px; bottom: calc(var(--pas) - 58px); } .nt-pelno .nt-tematy-otworz { visibility: hidden; }
+.nt-tematy-otworz { --r: 24px; align-items: center; justify-content: center; gap: 9px; height: 48px; padding: 0 20px 0 15px; font: 600 16px/1 var(--tekst); } .nt-tematy-otworz svg { width: 22px; height: 22px; color: var(--ametyst); }
+:is(.nt-pion, .nt-tel) .nt-tematy { display: none; } :is(.nt-pion, .nt-tel).nt-tematy-sa .nt-tematy { display: flex; position: fixed; z-index: 20; left: 10px; top: 10px; width: min(440px, 100vw - 20px); height: min(640px, 100dvh - 20px); box-shadow: var(--cien-tafli), 0 0 0 100vmax rgba(40,24,80,.34); } :is(.nt-pion, .nt-tel) .nt-guzik.nt-zamknij { display: grid; } .nt-tematy-sa .nt-tematy-otworz { visibility: hidden; }
+
+/* ==== 8. telefon ==== */
+.nt-tel .nt-lewa > .nt-ryc { display: none; } .nt-tel .nt-lewa { position: static; } .nt-tel { --n-tekst: 17px; } .nt-tel .nt-tekst { padding: 20px 16px 90px; font-size: 17px; }
+.nt-tel .nt-tematy-otworz { display: flex; position: fixed; z-index: 7; left: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); }
+.nt-kot { display: block; height: 0; margin: 0; } .nt-tel .nt-kot { height: auto; margin: 16px -9px 18px; } .nt-tel .nt-kot + p { margin-top: 0; }
+.nt-wtek { --stopka: auto; height: auto; position: relative; border-radius: 18px; background: var(--n-wglab); } .nt-wtek:not(.pelna) .nt-okno { flex: none; } .nt-wtek:not(.pelna) .nt-pole { flex: none; aspect-ratio: var(--wsp, 1); }
+.nt-wtek footer { height: auto; padding: 8px 12px 11px; } .nt-wtek .nt-podpis { text-align: left; max-height: none; } .nt-wtek.pelna { --stopka: 84px; } .nt-wtek.pelna footer { min-height: 64px; }
+.nt-znow { min-height: 44px; padding: 8px 14px; border-radius: 14px; background: var(--n-wglab); font-size: 15px; }
+@media (min-width: 1400px) { #p-notatki { --n-tekst: 19px; } }
+@media (max-height: 620px) { .nt-bok .nt-ryc { height: min(calc(var(--lw) * .72 + var(--stopka)), 62dvh); --stopka: 72px; } .nt-bok .nt-strz { width: 46px; height: 46px; } .nt-bok .nt-podpis { font-size: 14px; } .nt-tematy header { padding-top: 3px; } }
+</style>
 </head>
 <body>
 <div class="tlo" aria-hidden="true"></div>
@@ -1759,7 +1877,7 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
       <button role="tab" id="z-wymienianka" aria-controls="p-wymienianka" aria-selected="false" tabindex="-1">Wymienianka</button>
       <button role="tab" id="z-atlas" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="Nerwy na całej postaci, okolica po okolicy." data-obraz="atlas">Atlas</button>
       <button role="tab" id="z-lacina" aria-controls="p-lacina" aria-selected="false" tabindex="-1">Łacina</button>
-      <button role="tab" id="z-notatki" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Notatkach jeszcze nic nie ma." data-obraz="notatki">Notatki</button>
+      <button role="tab" id="z-notatki" aria-controls="p-notatki" aria-selected="false" tabindex="-1">Notatki</button>
       <i class="nerw-zakladek" aria-hidden="true"></i>
       <i class="kreska" aria-hidden="true"></i>
     </nav>
@@ -1820,6 +1938,7 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
       </div>
       <button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
     <section id="p-lacina" role="tabpanel" aria-labelledby="z-lacina" hidden></section>
+    <section id="p-notatki" role="tabpanel" aria-labelledby="z-notatki" hidden></section>
   </main>
   <footer class="koniec"><i aria-hidden="true"></i><button type="button" class="przejdz jasny na-gore" hidden>Na górę</button></footer>
 </div>
@@ -2395,10 +2514,10 @@ window.NERWOWY_ODPOWIEDZI = {};
     const pusto = z.dataset.pusto, panel = $('#p-pusto');
     const atlas = z.id === 'z-atlas'; $('.wzor-atlasu', panel).hidden = $('[data-atlas]', panel).hidden = !atlas; $('[data-zakladka]', panel).hidden = atlas; $('.atlas-uwaga', panel).hidden = true;      // sam atlas: atlas.js
     baza.hidden = !!pusto; panel.hidden = !pusto;
-    $('#p-lacina').hidden = z.id !== 'z-lacina'; if (z.id === 'z-lacina') baza.hidden = true;
+    $('#p-lacina').hidden = z.id !== 'z-lacina'; $('#p-notatki').hidden = z.id !== 'z-notatki'; if (z.id === 'z-lacina' || z.id === 'z-notatki') baza.hidden = true;      // notatki: notatki.js
     if (pusto) {
       $('p', panel).textContent = pusto; panel.setAttribute('aria-labelledby', z.id);
-      $('.pusto-obraz', panel).innerHTML = z.dataset.obraz === 'atlas' ? ['przysrodkowa', 'rdzen', 'oko'].map(n => ZNAKI.duzy(n)).join('') : '<i class="kartka"></i>';
+      $('.pusto-obraz', panel).innerHTML = ['przysrodkowa', 'rdzen', 'oko'].map(n => ZNAKI.duzy(n)).join('');
     } else przesunSuwak();
     mozg.dataset.swieci = z.id;
     przesunKreske();
@@ -4594,9 +4713,13 @@ window.NERWOWY_LACINA = {"worlds":[{"id":"rdzen","czesc":"osrodkowy","name":"Rdz
   const skrypt = adres => dolacz(document.createElement('script'), adres), arkusz = adres => dolacz(Object.assign(document.createElement('link'), { rel: 'stylesheet' }), adres);
   let A = null, wToku = null, otwarty = false, czas = 0;
   /** wersja.js jest pytana za każdym razem na świeżo, a jej numer pilnuje reszty plików – po podmianie atlasu nie trzeba ruszać tej strony */
-  const wczytaj = () => (wToku ||= (async () => {
+  let pliki = null;
+  const silnik = () => (pliki ||= (async () => {
     await skrypt('atlas/wersja.js?t=' + Date.now()); const wersja = self.WERSJA_ATLASU;
-    await Promise.all([arkusz('atlas/atlas.css?v=' + wersja), skrypt('atlas/atlas.js?v=' + wersja)]);
+    await Promise.all([arkusz('atlas/atlas.css?v=' + wersja), skrypt('atlas/atlas.js?v=' + wersja)]); return wersja;
+  })().catch(e => { pliki = null; throw e; }));
+  const wczytaj = () => (wToku ||= (async () => {
+    const wersja = await silnik();
     const scena = Object.assign(document.createElement('div'), { className: 'atlas-scena' }); okno.replaceChildren(scena); return (A = await self.AtlasNerwowy.otworz(scena, { baza: 'atlas/paczki/', wersja, powloka: true, na: { wyjscie: wyjdz } }));
   })().catch(e => { wToku = null; okno.replaceChildren(); throw e; }));
   async function otworz(cel) {
@@ -4614,7 +4737,283 @@ window.NERWOWY_LACINA = {"worlds":[{"id":"rdzen","czesc":"osrodkowy","name":"Rdz
   function wyjdz() { zamknij(); if (history.state && history.state.atlas) history.back(); }
   addEventListener('popstate', () => { if (!otwarty) return; if (A && A.powloka && A.powloka.cofnij(true)) historia('push'); else zamknij(); });
   zakladka.addEventListener('click', () => otworz()); $('[data-atlas]').addEventListener('click', () => otworz());
-  self.AtlasDzialu = { otworz };            // np. AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' }) albo { struktura: 'nerw-promieniowy' }
+  self.AtlasDzialu = { otworz, silnik, skrypt, arkusz };            // np. AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' }) albo { struktura: 'nerw-promieniowy' }
+})();
+</script>
+<script>
+/* Ryciny w Notatkach: trzy rodzaje w jednym okienku (opis pól: ../../../notatki/FORMAT.md, p. 5).
+     obraz   – gotowy rysunek SVG albo WebP z pliku rozdziału,
+     schemat – rysunek z atlasu (atlas/schematy/), bez silnika 3D,
+     plansza – okolica atlasu: JEDNA scena 3D na całą stronę. Silnik (atlas/atlas.js) pobiera się przy pierwszej planszy, paczki okolicy – gdy jest potrzebna,
+               a po przejściu dalej niepotrzebne są oddawane (atlas.oproznij). Scena nie reaguje na palec: widok ustawia rycina, zmienia go tylko suwak.
+   NERWOWY_RYCINY.okienko(el, { motyw }) → { pokaz(rycina), pelna(tak), motyw(m), rozmiar(), zwolnij() };   NERWOWY_RYCINY.koniec() oddaje scenę. */
+window.NERWOWY_RYCINY = (function () {
+  'use strict';
+  const BUDZET = 700e3, SEN = 40e3;          // ile trójkątów wolno trzymać po zmianie okolicy; po ilu ms bez planszy scena znika z pamięci
+  const h = (t, k, html) => { const e = document.createElement(t); if (k) e.className = k; if (html != null) e.innerHTML = html; return e; };
+  const klatka = () => new Promise(ok => setTimeout(ok, 50)), atlas = () => self.AtlasDzialu;
+  const CZEKA = '<svg class="atlas-czeka" viewBox="0 0 240 60" role="img" aria-label="Wczytuję"><path pathLength="1" d="M4 44C60 44 70 16 120 16S180 44 236 44"/></svg>';
+  const urz = (w, hh) => w < 700 ? 'telefon' : (w < 1400 && hh < 1000) || w < 1000 ? 'tablet' : 'komputer';
+
+  /* ==== scena 3D ==== */
+  const Scena = {
+    el: null, A: null, wToku: null, czyja: null, tSen: 0, cofnij: null, teraz: null,
+    async silnik(motyw) {
+      if (this.A) return this.A; const nr = this.nr;
+      return (this.wToku ||= (async () => {
+        const wersja = await atlas().silnik(), A = await self.AtlasNerwowy.otworz(this.el, { baza: 'atlas/paczki/', wersja, powloka: false, wejscie: false, motyw, na: { rozmiar: () => queueMicrotask(() => this.kadr()), blad: e => console.warn(e) } });
+        if (nr !== this.nr) { A.zwolnij(); throw Error('zamknięta'); } clearTimeout(A.tZap); return (this.A = A);      // tZap: atlas w wolnej chwili dociąga resztę nerwów – tu niepotrzebne
+      })().finally(() => { this.wToku = null; }));
+    },
+    nr: 0,
+    /** wstawia scenę do okienka i ustawia rycinę; false – w międzyczasie ktoś poprosił o inną */
+    async ustaw(host, r, motyw) {
+      clearTimeout(this.tSen); if (this.czyja && this.czyja !== host) this.zostawObraz();
+      if (!this.el) { this.el = h('div', 'nt-scena'); this.el.inert = true; } this.czyja = host; if (this.el.parentNode !== host) host.prepend(this.el); const moja = this.moja = {};
+      const A = await this.silnik(motyw); if (this.moja !== moja) return false; if (this.cofnij) { this.cofnij(); this.cofnij = null; }
+      A.uspij(false); A.rozmiar(); A.motyw(motyw);      // rozmiar(): po przestawieniu scena wie od razu, że ma gdzie rysować
+      A.ustTryb(r.tryb || 'uklad'); A.wybierz(null, { cicho: true }); const q = A.D.spis.okolice[r.ok], st = id => A.D.st.get(id) || A.D.grupy.get(id), bryly = id => A.gdzieBryla.has(id) ? [id] : (st(id) || {}).bryly || [];
+      if (r.naz || (r.su && r.su.b && r.su.r === 'rozsun')) {          // własne nazwy i przesunięcia: dopisane do opisu okolicy tylko na czas tej ryciny
+        const w = (q.widoki || []).find(x => x.id === (r.wid || (q.widoki[0] || {}).id)) || q, pod = w.pod, roz = q.rozsun, rs = q.rozsunStart; if (r.naz) w.pod = r.naz; if (r.su && r.su.r === 'rozsun' && r.su.b) { q.rozsun = {}; for (const k in r.su.b) for (const b of bryly(k)) q.rozsun[b] = r.su.b[k]; q.rozsunStart = 0; }
+        this.cofnij = () => { w.pod = pod; q.rozsun = roz; q.rozsunStart = rs; };
+      }
+      A.warstwy = {}; if (A.okol) A.ustOkolice(null); this.teraz = r; this.war = null; this.wid = r.wid || null; A.napisy.ustJezyk && A.napisy.ustJezyk('pl'); this.kadr(); if (r.war) A.glebokosc(r.war); if (r.su) this.suwak(r, 0, true);
+      if (!await this.cisza(A, moja)) return false; if (r.wyb) { await A.wybierz(r.wyb, { lot: false, cicho: true, skad: 'model' }); if (!await this.cisza(A, moja)) return false; }
+      A.oproznij(BUDZET); return true;
+    },
+    /** czeka, aż okolica ma wszystkie swoje paczki, a obraz stanie */
+    async cisza(A, moja) { const t = performance.now(); let n = 0; while (n < 2 && performance.now() - t < 20000) { await klatka(); if (this.moja !== moja || A !== this.A) return false; n = A.wToku.size || (A.ukryty === false && !A.klatek) ? 0 : n + 1; } return true; },
+    kadr() { const A = this.A, r = this.teraz; if (!A || !r || A.ukryty || !this.el.clientWidth) return; A.lec(r.ok, { ...(r.kadr || {}), ...(this.wid || r.wid ? { widok: this.wid || r.wid } : {}), czas: 0 }); if (this.war || r.war) A.glebokosc(this.war || r.war); if (r.su && r.su.r === 'rozsun') A.rozsun(this.k || 0); },
+    /** k: 0–1 (rozsuwanie, krycie) albo numer przystanku (warstwy) */
+    suwak(r, k, start) {
+      const A = this.A; this.k = k; if (!A || this.teraz !== r) return; const s = r.su;
+      if (s.r === 'rozsun') A.rozsun(k);
+      else if (s.r === 'krycie') { if (!start || k) { const z = {}; for (const b of s.b) z[b] = k < .02 ? null : k > .97 ? 'brak' : +(1 - k).toFixed(3); A.tloCiala(z); } }
+      else { const p = s.k[k]; if (p.wid && A.widokTeraz() && A.widokTeraz().id !== p.wid) { this.wid = p.wid; if (start) this.kadr(); else A.ustWidok(p.wid, { czas: 700 }); } if (p.war) { this.war = p.war; A.glebokosc(p.war); } }
+    },
+    /** telefon: w opuszczanym okienku zostaje nieruchomy obraz tego, co w nim było */
+    zostawObraz() {
+      const A = this.A, host = this.czyja; if (!A || !host || !host.dataset.zostaw || A.ukryty || A.utrata || !this.teraz) return; host.querySelectorAll('.nt-odbitka').forEach(e => e.remove());
+      try { A.rysuj(); const k = h('canvas'); const s = Math.min(1, 900 / A.plotno.width); k.width = Math.round(A.plotno.width * s); k.height = Math.round(A.plotno.height * s); k.getContext('2d').drawImage(A.plotno, 0, 0, k.width, k.height); const o = h('div', 'nt-odbitka an an-' + A.mot); o.append(k, A.napisy.el.cloneNode(true)); host.append(o); } catch (e) { /* bez obrazka */ }
+    },
+    /** okienko przestało pokazywać planszę: scena zasypia, a po chwili znika z pamięci */
+    odloz(host) { if (this.czyja !== host) return; this.zostawObraz(); this.moja = null; this.teraz = null; this.czyja = null; if (this.A) this.A.uspij(true); if (this.el) this.el.remove(); clearTimeout(this.tSen); this.tSen = setTimeout(() => this.zwolnij(), SEN); },
+    zwolnij() { clearTimeout(this.tSen); this.nr++; this.moja = null; this.teraz = null; this.czyja = null; this.cofnij = null; if (this.A) this.A.zwolnij(); this.A = null; this.wToku = null; if (this.el) this.el.remove(); this.el = null; },
+  };
+
+  /* ==== schematy ==== */
+  let podsystem = null;
+  const schematy = () => (podsystem ||= (async () => {
+    const A = atlas(); await A.skrypt('atlas/wersja.js?t=' + Date.now()); const v = '?v=' + self.WERSJA_ATLASU;
+    await Promise.all([A.arkusz('atlas/atlas.css' + v), A.arkusz('atlas/schematy/schematy.css' + v), self.ATLAS_SCHEMATY ? null : A.skrypt('atlas/schematy/spis.js' + v), self.AtlasSchematy ? null : A.skrypt('atlas/schematy/schematy.js' + v)]); return self.AtlasSchematy;
+  })().catch(e => { podsystem = null; throw e; }));
+  /** ekran schematu (UMOWA_SCHEMATY.md, p. 5). V – ile razy większy jest rysunek przed pomniejszeniem do okienka. W panelu: układ na wąski tablet, lekko pomniejszony;
+      droga (wieża przekrojów) nie ma takiego układu, więc jest cała i mniejsza */
+  function ekran(w, hh, pelna, droga) {
+    const u = urz(innerWidth, innerHeight), waski = pelna ? null : innerWidth < 700, g = pelna ? (u === 'telefon' ? 66 : 12) : 4, V = pelna || waski ? 1 : droga ? Math.max(1, 800 / w, 452 / (hh - 2 * g)) : Math.max(1.12, 640 / w);
+    return { V, e: { urz: waski || (pelna && u === 'telefon') ? 'telefon' : pelna ? u : droga ? 'komputer' : 'tablet', w: w * V, h: hh * V, pion: !(droga && !pelna && !waski) && hh > w, karta: null, wolne: { x: 0, y: g, w: w * V, h: hh * V - g - (pelna ? 12 : 4) } } };
+  }
+
+  /* ==== okienko ==== */
+  function okienko(el, o = {}) {
+    let motyw = o.motyw || 'dzien', akt = null, stary = null, nr = 0, pelna = false, sch = null; const pole = h('div', 'nt-pole'), suw = h('div', 'nt-suwak'); suw.hidden = true; el.append(pole, suw); if (o.zostaw) pole.dataset.zostaw = 1;
+    const sprzatnij = () => { if (sch) { try { sch.x.zwolnij(); } catch (e) { /* już nie ma */ } sch = null; } };
+    function narysujSuwak(r) {
+      const s = r.su; suw.hidden = !s; suw.replaceChildren(); if (!s) return; const war = s.r === 'warstwy', n = war ? s.k.length - 1 : 1, p = h('input'); Object.assign(p, { type: 'range', min: 0, max: n, step: war ? 1 : .01, value: 0 }); p.setAttribute('aria-label', war ? 'Warstwy' : s.n.join(' – '));
+      const opis = () => { suw.style.setProperty('--k', p.value / n); if (war) { p.setAttribute('aria-valuetext', s.k[+p.value].n); suw.querySelectorAll('button').forEach((b, i) => b.toggleAttribute('aria-current', i === +p.value)); } else suw.querySelectorAll('button').forEach((b, i) => b.toggleAttribute('aria-current', i ? p.value > .97 : p.value < .03)); };
+      let raf = 0; const zmien = () => { opis(); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => Scena.suwak(r, +p.value)); }; p.addEventListener('input', zmien);
+      let anim = 0; const doc = v => { cancelAnimationFrame(anim); if (war) { p.value = v; return zmien(); } const a = +p.value, t0 = performance.now(), T = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 620, krok = t => { const x = Math.min(1, (t - t0) / T); p.value = a + (v - a) * (x * x * (3 - 2 * x)); zmien(); if (x < 1) anim = requestAnimationFrame(krok); }; anim = requestAnimationFrame(krok); }; p.addEventListener('pointerdown', () => cancelAnimationFrame(anim));
+      const napisy = h('div', 'nt-przystanki' + (war ? ' wiele' : '')); (war ? s.k.map(k => k.n) : s.n).forEach((t, i) => { const b = h('button', '', t); b.type = 'button'; b.addEventListener('click', () => doc(i)); napisy.append(b); }); suw.append(p, napisy); opis();
+    }
+    const czekaj = (tak, tekst) => { pole.querySelectorAll('.nt-czeka').forEach(e => e.remove()); if (tak) pole.append(h('div', 'nt-czeka', tekst ? `<p>${tekst}</p>` : CZEKA)); };
+    async function pokaz(r) {
+      if (akt === r) return true; const moj = ++nr, byla = akt; akt = r; narysujSuwak(r); pole.dataset.rodzaj = r.r; pole.classList.toggle('jasna', !!r.jasna); const t = setTimeout(() => moj === nr && czekaj(true), 140);
+      if (r.r !== 'plansza' && byla && byla.r === 'plansza') Scena.odloz(pole);
+      try {
+        if (r.r === 'plansza') { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(e => e.remove()); pole.classList.add('zmienia'); const jest = await Scena.ustaw(pole, r, motyw); if (!jest || moj !== nr) return false; pole.querySelectorAll('.nt-odbitka').forEach(e => e.remove()); }
+        else {
+          let e; if (r.r === 'obraz') { e = h('div', 'nt-obraz', r.svg || ''); if (!r.svg) { const i = new Image(); i.alt = ''; i.src = 'notatki/' + r.plik; await i.decode(); e.append(i); } } else e = h('div', 'nt-sch an an-' + motyw);
+          if (moj !== nr) return false; if (r.r === 'schemat') { const S = await schematy(); if (moj !== nr) return false; sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(x => x.remove()); pole.append(e); const k = h('div', 'an-schemat'); e.append(k); const droga = !!r.wieza, E = ekran(pole.clientWidth, pole.clientHeight, pelna, droga); uloz(k, E); const x = await S.otworz(k, { id: r.id, wybrana: r.wyb || null, motyw, ekran: E.e, ruch: false, baza: 'atlas/schematy/', wersja: self.WERSJA_ATLASU, P: {} }); if (moj !== nr) { x.zwolnij(); e.remove(); return false; } sch = { x, k, droga }; }
+          else { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(x => x.remove()); pole.append(e); }
+        }
+        return true;
+      } catch (e) { if (moj !== nr) return false; console.warn(e); akt = null; clearTimeout(t); czekaj(true, e.kod === 'brak-webgl' ? 'Ta przeglądarka nie pokaże planszy trójwymiarowej.' : 'Nie udało się pobrać ryciny. Sprawdź połączenie.'); return false; }
+      finally { clearTimeout(t); if (moj === nr) { if (akt) czekaj(false); pole.classList.remove('zmienia'); } }
+    }
+    const uloz = (k, { V, e }) => Object.assign(k.style, V > 1 ? { inset: 'auto', left: 0, top: 0, width: e.w + 'px', height: e.h + 'px', transform: `scale(${1 / V})`, transformOrigin: '0 0' } : { inset: 0, width: '', height: '', transform: '' });
+    function rozmiar() { if (!sch || !pole.clientWidth) return; const E = ekran(pole.clientWidth, pole.clientHeight, pelna, sch.droga); uloz(sch.k, E); sch.x.rozmiar(E.e); }
+    const ob = new ResizeObserver(rozmiar); ob.observe(pole);
+    return {
+      pokaz, rozmiar, get teraz() { return akt; }, pole,
+      pelna(t) { pelna = t; rozmiar(); },
+      motyw(m) { motyw = m; if (sch) { sch.x.motyw && sch.x.motyw(m); const e = pole.querySelector('.nt-sch'); e.classList.toggle('an-noc', m === 'noc'); e.classList.toggle('an-dzien', m !== 'noc'); } if (Scena.czyja === pole && Scena.A) Scena.A.motyw(m); },
+      schowaj() { nr++; if (akt && akt.r === 'plansza') Scena.odloz(pole); sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch, .nt-czeka').forEach(e => e.remove()); akt = null; },
+      zwolnij() { nr++; ob.disconnect(); sprzatnij(); if (Scena.czyja === pole) Scena.odloz(pole); },
+    };
+  }
+  return { okienko, Scena, koniec: () => Scena.zwolnij() };
+})();
+</script>
+<script>
+/* Zakładka Notatki. Dane: katalog notatki/ obok strony (składa go ../../../notatki/zbuduj.py) – spis.js i po jednym pliku na rozdział, pobierane dopiero tutaj.
+   Układy: bok – komputer i tablet poziomo (z lewej tematy i rycina, z prawej tekst), pion – tablet pionowo (rycina w pasie na dole), tel – telefon (ryciny w tekście).
+   Rycina w panelu idzie za czytanym miejscem. Strzałki przełączają ręcznie: gdy wybrana rycina nie pasuje do czytanego podrozdziału, automat się wyłącza
+   i włącza dopiero, gdy strzałkami wróci się na pasującą.   Zapis: nerwowy-notatki { r: rozdział, m: { rozdział: [podrozdział, ułamek] }, noc } */
+(function () {
+  'use strict';
+  const $ = (s, w = document) => w.querySelector(s), $$ = (s, w = document) => [...w.querySelectorAll(s)], html = document.documentElement;
+  const zakladka = $('#z-notatki'), panel = $('#p-notatki'), RY = window.NERWOWY_RYCINY; if (!zakladka || !panel) return;
+  const czytaj = () => { try { return JSON.parse(localStorage.getItem('nerwowy-notatki')) || {}; } catch (e) { return {}; } }, zapis = Object.assign({ r: null, m: {}, noc: 0 }, czytaj());
+  const zapisz = () => { try { localStorage.setItem('nerwowy-notatki', JSON.stringify(zapis)); } catch (e) { /* prywatne okno */ } };
+  const PYT = {}; for (const c of window.NERWOWY || []) for (const p of c.pytania) PYT[p.id] = p;
+  const razem = L => L.reduce((a, q) => a + ((PYT[q] || {}).ile || 0), 0), bezp = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const STRZ = '<svg viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5l-6 6 6 6"/></svg>', STRZP = '<svg viewBox="0 0 9 15" aria-hidden="true"><path d="M1.5 1.5l6 6-6 6"/></svg>';
+  const IK = { noc: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M18 13.2A7.6 7.6 0 1 1 9.2 3.9a6 6 0 0 0 8.800 9.300z"/></svg>', gora: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 17.500V5M5.500 10.200L11 4.700l5.500 5.500"/></svg>', lista: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 5.500h11M8 11h11M8 16.500h11M3.500 5.500h.01M3.500 11h.01M3.500 16.500h.01"/></svg>', x: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5.500 5.500l11 11M16.500 5.500l-11 11"/></svg>', wieksza: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M13 4h5v5M9 18H4v-5M18 4l-6 6M4 18l6-6"/></svg>' };
+
+  let SPIS = null, R = null, wToku = null, czynna = false, uklad = '', el = {}, O = null;      // R: otwarty rozdział { id, t, sek, ryc, kol }
+  let miejsca = [], kotwice = [], sek = -1, wskazana = null, cel = null, auto = true, widac = null, tPokaz = 0, pelna = null;
+
+  const skrypt = u => new Promise((ok, zle) => { const s = document.createElement('script'); s.src = u; s.onload = () => { s.remove(); ok(); }; s.onerror = () => { s.remove(); zle(Error('Nie udało się pobrać: ' + u)); }; document.head.append(s); });
+  const poczatek = () => panel.getBoundingClientRect().top + scrollY;
+
+  /* ==== wejście i wyjście ==== */
+  const ktoryUklad = () => innerWidth < 700 || innerHeight < 430 ? 'tel' : innerWidth < 1000 && innerHeight > innerWidth ? 'pion' : 'bok';
+  function noc() { html.classList.toggle('nt-noc', czynna && !!zapis.noc); html.classList.toggle('nt-jest', czynna); }
+  const motyw = () => zapis.noc ? 'noc' : 'dzien';
+  async function wejdz() {
+    czynna = true; noc(); if (R) { mierz(); naMiejsce(); return; }
+    panel.innerHTML = '<div class="nt-wstep tafla szklo"><svg class="atlas-czeka" viewBox="0 0 240 60" role="img" aria-label="Wczytuję"><path pathLength="1" d="M4 44C60 44 70 16 120 16S180 44 236 44"/></svg></div>';
+    try { await (wToku ||= skrypt('notatki/spis.js?t=' + Date.now())); SPIS = self.NOTATKI_SPIS; } catch (e) { wToku = null; }
+    if (!SPIS || !SPIS.r.length) { panel.innerHTML = '<div class="pusto tafla szklo"><div class="pusto-obraz" aria-hidden="true"><i class="kartka"></i></div><p>W Notatkach jeszcze nic nie ma.</p></div>'; return; }
+    rama(); await rozdzial(SPIS.r.some(r => r.id === zapis.r) ? zapis.r : SPIS.r[0].id);
+  }
+  function wyjdz() { if (!czynna) return; zapamietaj(); if (pelna) zamknijPelna(); czynna = false; noc(); if (O) O.schowaj(); widac = null; okna.forEach(o => o.okno.schowaj()); RY.koniec(); }
+  new MutationObserver(() => { const tak = zakladka.getAttribute('aria-selected') === 'true'; if (tak !== czynna) tak ? wejdz() : wyjdz(); }).observe(zakladka, { attributes: true, attributeFilter: ['aria-selected'] });
+
+  /* ==== rama ==== */
+  function rama() {
+    panel.innerHTML = `<div class="nt">
+      <div class="nt-lewa">
+        <nav class="nt-tematy tafla szklo" aria-label="Tematy"><header><h2>Tematy</h2>
+          <button type="button" class="nt-guzik" data-nt="gora" aria-label="Do zakładek">${IK.gora}</button><button type="button" class="nt-guzik" data-nt="noc" aria-label="Tryb nocny">${IK.noc}</button><button type="button" class="nt-guzik nt-zamknij" data-nt="tematy" aria-label="Zamknij tematy">${IK.x}</button></header><div class="nt-lista"></div></nav>
+        <section class="nt-ryc tafla szklo" aria-label="Rycina do czytanego fragmentu" aria-live="off"><div class="nt-okno"><button type="button" class="nt-powieksz" data-nt="pelna" aria-label="Powiększ rycinę"></button></div>
+          <footer><button type="button" class="nt-strz" data-ryc="-1" aria-label="Poprzednia rycina">${STRZ}</button><p class="nt-podpis"></p><button type="button" class="nt-strz" data-ryc="1" aria-label="Następna rycina">${STRZP}</button></footer>
+          <button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></section>
+      </div>
+      <button type="button" class="nt-tematy-otworz szklo mleko" data-nt="tematy">${IK.lista}<span>Tematy</span></button>
+      <article class="nt-tekst tafla szklo" tabindex="-1"></article></div>`;
+    el = { nt: $('.nt', panel), lewa: $('.nt-lewa', panel), tematy: $('.nt-tematy', panel), lista: $('.nt-lista', panel), ryc: $('.nt-ryc', panel), okno: $('.nt-okno', panel), podpis: $('.nt-podpis', panel), tekst: $('.nt-tekst', panel) };
+    O = RY.okienko(el.okno, { motyw: motyw() }); new ResizeObserver(() => { if (czynna) mierz(); }).observe(el.tekst); ustawUklad();
+  }
+  function ustawUklad() {
+    const u = ktoryUklad(); if (u === uklad || !el.nt) return; const byl = uklad; uklad = u; for (const k of ['bok', 'pion', 'tel']) el.nt.classList.toggle('nt-' + k, k === u); if (!byl) return;
+    if (pelna) zamknijPelna(); if (u === 'tel') { O.schowaj(); widac = null; } naTelefon(); mierz(); naMiejsce();
+  }
+
+  /* ==== rozdział ==== */
+  const DZIALY = { '08': 'Ośrodkowy układ nerwowy', '09': 'Obwodowy układ nerwowy', '10': 'Narządy zmysłów' };
+  const plakietka = L => L && L.length ? `<button type="button" class="nt-baza" data-pyt="${L.join(' ')}">${razem(L)}× w bazie</button>` : '';
+  async function rozdzial(id, doSek) {
+    const S = SPIS.r.find(r => r.id === id); if (!S) return; if (R) zapamietaj();
+    try { if (!(self.NOTATKI_R || {})[id]) await skrypt(`notatki/r-${id}.js?v=${SPIS.w}`); } catch (e) { el.tekst.innerHTML = '<p class="nt-brak">Nie udało się pobrać rozdziału. Sprawdź połączenie i spróbuj jeszcze raz.</p>'; return; }
+    R = { ...S, ...self.NOTATKI_R[id] }; zapis.r = id; auto = true; cel = null; sek = -1; widac = null; okna.forEach(o => o.okno.zwolnij()); okna = []; const nast = SPIS.r[SPIS.r.indexOf(S) + 1];
+    el.tekst.innerHTML = `<header class="nt-tytul"><p>${DZIALY[S.dzial] || ''}${S.probny ? '<b class="nt-proba">treść próbna</b>' : ''}</p><h2>${bezp(S.t)}</h2>${S.sub ? `<p class="nt-pod">${bezp(S.sub)}</p>` : ''}${S.zrodlo ? `<small>${bezp(S.zrodlo)}</small>` : ''}</header>` +
+      R.sek.map(s => `<section class="nt-sek p${s.p}${s.male ? ' male' : ''}" data-sek="${s.id}"><div class="nt-nagl"><h${s.p + 1}>${s.t}${s.s ? ` <small>${s.s}</small>` : ''}</h${s.p + 1}>${plakietka(s.baza)}</div>${s.html || ''}</section>`).join('') +
+      (nast ? `<button type="button" class="przejdz nt-dalej" data-rozdz="${nast.id}"><span>Następny rozdział: <b>${bezp(nast.t)}</b></span>${STRZP}</button>` : '');
+    spis(); naTelefon(); mierz(); naMiejsce(doSek);
+  }
+  function spis() {
+    let dz = ''; el.lista.innerHTML = SPIS.r.map(r => { const tu = r.id === R.id, n = dz !== r.dzial ? `<h3>${DZIALY[dz = r.dzial] || ''}</h3>` : ''; return `${n}<div class="nt-rozdz${tu ? ' tu' : ''}"><button type="button" data-rozdz="${r.id}"${tu ? ' aria-expanded="true"' : ''}>${bezp(r.t)}${r.sub ? `<small>${bezp(r.sub)}</small>` : ''}</button>${tu ? `<ol>${r.sek.map(s => `<li class="p${s.p}${s.male ? ' male' : ''}"><button type="button" data-do="#${s.id}"><span>${bezp(s.t)}</span>${s.baza ? `<i class="kropla">${razem(s.baza)}×</i>` : ''}</button></li>`).join('')}</ol>` : ''}</div>`; }).join('');
+    el.pozycje = $$('.nt-rozdz.tu li', el.lista);
+  }
+
+  /* ==== gdzie się czyta ==== */
+  /** położenia podrozdziałów i rycin w tekście; liczone raz po każdej zmianie rozmiaru, żeby przewijanie nic nie mierzyło */
+  function mierz() {
+    if (!R || !el.tekst || panel.hidden) return; const y = e => e.getBoundingClientRect().top + scrollY; miejsca = $$('.nt-sek', el.tekst).map((e, i) => ({ id: R.sek[i].id, y: y(e), h: e.offsetHeight })); kotwice = $$('.nt-kot', el.tekst).map(e => ({ id: e.dataset.r, y: y(e), sek: e.closest('.nt-sek').dataset.sek }));
+    krok();
+  }
+  /** wysokość, na której się czyta: kawałek pod górą ekranu; przy samym końcu rozdziału zjeżdża w dół, żeby ostatnie krótkie podrozdziały też miały swoją chwilę */
+  function linia() { const H = innerHeight, zost = html.scrollHeight - H - scrollY, k = Math.max(0, 1 - zost / (H * .5)); return scrollY + Math.max(90, H * .22) + k * H * .6; }
+  const tematSek = id => { const i = R.sek.findIndex(s => s.id === id); for (let j = i; j >= 0; j--) if (R.sek[j].p === 2) return R.sek[j].id; return id; };
+  /** ryciny pasujące do podrozdziału: stoją w nim albo mają go na swojej liście; gdy nie ma żadnej – te z podrozdziału nadrzędnego */
+  function pasujace(id) { const z = s => R.kol.filter(r => R.ryc[r].nalezy.includes(s) || kotwice.some(k => k.id === r && k.sek === s)), L = z(id); return L.length ? L : z(tematSek(id)); }
+  /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza z pasujących */
+  function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; return r || (K[0] || {}).id || pasujace(id)[0] || null; }
+
+  let raf = 0, tZap = 0; const naScroll = () => { if (czynna && R && !raf) raf = requestAnimationFrame(() => { raf = 0; krok(); }); };
+  addEventListener('scroll', naScroll, { passive: true });
+  function krok() {
+    if (!R || !miejsca.length || !czynna || pelna) return; const gora = Math.max(12, poczatek() - scrollY + 8); el.nt.style.setProperty('--gora', Math.round(gora) + 'px'); el.nt.classList.toggle('nt-przy-gorze', gora > 60);
+    const y = linia(); if (wskazana && Math.abs(scrollY - wskazana.y) > 48) wskazana = null; let i = 0; if (wskazana) i = Math.max(0, miejsca.findIndex(m => m.id === wskazana.id)); else for (let j = 0; j < miejsca.length; j++) if (miejsca[j].y <= y) i = j;
+    if (i !== sek) { sek = i; zaznacz(); } const c = rycinaDla(miejsca[i].id, wskazana ? miejsca[i].y : y);
+    if (c !== cel) { cel = c; if (auto && uklad !== 'tel') { clearTimeout(tPokaz); tPokaz = setTimeout(() => { if (auto && czynna && cel) pokaz(cel); }, widac ? 160 : 0); } else strzalki(); }
+    clearTimeout(tZap); tZap = setTimeout(zapamietaj, 400);
+  }
+  function zaznacz() {
+    (el.pozycje || []).forEach((p, i) => { p.classList.toggle('tu', i === sek); p.classList.toggle('za', i < sek); const b = p.firstElementChild; if (i === sek) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    const p = el.pozycje && el.pozycje[sek]; if (p && el.lista.offsetHeight) { const a = p.getBoundingClientRect(), b = el.lista.getBoundingClientRect(); if (a.top < b.top + 30 || a.bottom > b.bottom - 30) el.lista.scrollTop += a.top - b.top - b.height * .4; }
+  }
+  function zapamietaj() { clearTimeout(tZap); if (!R || sek < 0 || !miejsca[sek] || panel.hidden) return; const m = miejsca[sek], y = linia(); zapis.r = R.id; zapis.m[R.id] = scrollY < poczatek() - 40 && sek === 0 ? [m.id, 0] : [m.id, +Math.max(0, Math.min(1, (y - m.y) / Math.max(1, m.h))).toFixed(4)]; zapisz(); }
+  /** ustawia stronę w podrozdziale albo w zapamiętanym miejscu */
+  function naMiejsce(id) {
+    if (!R || !miejsca.length) return; const z = id ? [id, null] : zapis.m[R.id] || [R.sek[0].id, 0], m = miejsca.find(x => x.id === z[0]) || miejsca[0], H = innerHeight; let y;
+    if (z[1] == null) y = m.y - (uklad === 'bok' ? 20 : 12); else if (m === miejsca[0] && z[1] < .02) y = poczatek() - 8; else y = m.y + z[1] * m.h - Math.max(90, H * .22);
+    scrollTo(0, Math.max(0, Math.round(y))); wskazana = z[1] == null ? { id: m.id, y: scrollY } : null; sek = -1; krok();
+  }
+
+  /* ==== panel ryciny ==== */
+  function pokaz(id) { if (!R.ryc[id]) return; clearTimeout(tPokaz); const zmiana = widac !== id; widac = id; const r = R.ryc[id]; el.podpis.innerHTML = `<span>${r.podpis}</span>`; el.podpis.scrollTop = 0; strzalki(); if (zmiana) O.pokaz(r); }
+  /** strzałka w stronę ryciny pasującej do tekstu jest wypełniona, gdy automat stoi */
+  function strzalki() { const i = R.kol.indexOf(widac), c = R.kol.indexOf(cel); $$('[data-ryc]', el.ryc).forEach(b => { const d = +b.dataset.ryc; b.disabled = !R.kol[i + d]; b.classList.toggle('wroc', !auto && c >= 0 && Math.sign(c - i) === d); }); el.ryc.dataset.nr = i >= 0 ? `${i + 1} z ${R.kol.length}` : ''; el.ryc.dataset.auto = auto ? 1 : 0; }
+  /** ręczne przełączenie: automat zostaje tylko wtedy, gdy nowa rycina też pasuje do czytanego podrozdziału */
+  function przelacz(d) { const id = R.kol[R.kol.indexOf(widac) + d]; if (!id) return; auto = pasujace(miejsca[sek].id).includes(id); pokaz(id); }
+
+  /* ==== powiększenie ==== */
+  function otworzPelna(ramka, okno) {
+    if (pelna) return; pelna = { ramka, okno }; if (uklad === 'tel') ramka.parentNode.style.minHeight = ramka.offsetHeight + 'px'; ramka.classList.add('pelna'); html.classList.add('nt-pelno'); okno.pelna(true); try { history.pushState({ rycina: 1 }, ''); } catch (e) { /* podgląd bez historii */ } $('.nt-x', ramka).focus({ preventScroll: true });
+  }
+  function zamknijPelna(zHistorii) {
+    if (!pelna) return; const { ramka, okno } = pelna; pelna = null; ramka.classList.remove('pelna'); html.classList.remove('nt-pelno'); okno.pelna(false); if (ramka.parentNode) ramka.parentNode.style.minHeight = ''; if (!zHistorii && history.state && history.state.rycina) { pomin = true; history.back(); } requestAnimationFrame(krok);
+  }
+  let pomin = false; addEventListener('popstate', e => { if (pomin) { pomin = false; e.stopImmediatePropagation(); return; } if (pelna) { e.stopImmediatePropagation(); zamknijPelna(true); } }, true);
+  addEventListener('keydown', e => { if (!czynna) return; if (e.key === 'Escape' && pelna) { e.preventDefault(); zamknijPelna(); } else if (/^Arrow(Left|Right)$/.test(e.key) && uklad !== 'tel' && widac && !e.target.closest('input, [role=tab]') && !e.altKey && !e.ctrlKey && !e.metaKey) przelacz(e.key === 'ArrowLeft' ? -1 : 1); });
+
+  /* ==== telefon: ryciny w tekście ==== */
+  let okna = [], ogladane = null, stoi = null;
+  function naTelefon() {
+    okna.forEach(o => { o.okno.zwolnij(); o.kot.replaceChildren(); }); okna = []; if (ogladane) ogladane.disconnect(); ogladane = null; if (uklad !== 'tel' || !R) return;
+    for (const kot of $$('.nt-kot', el.tekst)) {
+      const id = kot.dataset.r, r = R.ryc[id]; if ('znow' in kot.dataset) { kot.innerHTML = `<button type="button" class="nt-znow" data-do-ryc="${id}">Zobacz rycinę wyżej: <span>${r.podpis.replace(/<\/?i[^>]*>/g, '')}</span></button>`; continue; }
+      const w = r.wym ? r.wym[0] / r.wym[1] : r.r === 'schemat' ? (r.wieza ? .52 : .82) : 1.05; kot.innerHTML = `<div class="nt-ryc nt-wtek"><div class="nt-okno" style="--wsp:${w}"><button type="button" class="nt-powieksz" aria-label="Powiększ rycinę"></button></div><footer><p class="nt-podpis"><span>${r.podpis}</span></p></footer><button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></div>`;
+      okna.push({ id, r, kot, okno: RY.okienko($('.nt-okno', kot), { motyw: motyw(), zostaw: 1 }) });
+    }
+    // rysunki wczytują się tuż przed wejściem na ekran; scena 3D jest jedna, więc dostaje ją plansza najbliżej środka ekranu, gdy przewijanie stanie
+    ogladane = new IntersectionObserver(W => { for (const w of W) { const o = okna.find(x => x.kot === w.target); o.blisko = w.isIntersecting; if (o.r.r !== 'plansza') { if (o.blisko) o.okno.pokaz(o.r); else if (o.r.r === 'schemat') o.okno.schowaj(); } } plansze(); }, { rootMargin: '300px 0px' }); okna.forEach(o => ogladane.observe(o.kot));
+  }
+  function plansze() { clearTimeout(stoi); stoi = setTimeout(() => { if (uklad !== 'tel' || !czynna || pelna) return; const s = innerHeight / 2, d = o => { const b = o.kot.getBoundingClientRect(); return Math.abs(b.top + b.height / 2 - s); }, P = okna.filter(o => o.r.r === 'plansza'), W = P.filter(o => o.blisko).sort((a, b) => d(a) - d(b))[0]; for (const o of P) if (o !== W && o.okno.teraz) o.okno.schowaj(); if (W) W.okno.pokaz(W.r); }, 160); }
+  addEventListener('scroll', () => { if (czynna && uklad === 'tel') plansze(); }, { passive: true });
+
+  /* ==== dotknięcia ==== */
+  /** lista pytań pod plakietką „N× w bazie”; pytanie otwiera się w Bazie */
+  function pytania(b) { const n = b.closest('.nt-nagl'), jest = n.nextElementSibling; if (jest && jest.classList.contains('nt-pytania')) { jest.remove(); b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); const u = document.createElement('ul'); u.className = 'nt-pytania'; u.innerHTML = b.dataset.pyt.split(' ').filter(q => PYT[q]).map(q => `<li><button type="button" data-baza="${q}"><i class="kropla">${PYT[q].ile}×</i><span>${bezp(PYT[q].tresc)}</span></button></li>`).join(''); n.after(u); }
+  function wBazie(id) { $('#z-baza').click(); const b = document.createElement('button'); b.dataset.pytanie = id; b.hidden = true; document.body.append(b); b.click(); b.remove(); }
+  const tematy = tak => { el.nt.classList.toggle('nt-tematy-sa', tak); if (tak) zaznacz(); };
+  panel.addEventListener('click', e => {
+    const c = s => e.target.closest(s); let b;
+    if (b = c('[data-nt]')) { const co = b.dataset.nt; if (co === 'gora') scrollTo({ top: 0, behavior: 'smooth' }); else if (co === 'noc') { zapis.noc = zapis.noc ? 0 : 1; zapisz(); noc(); O.motyw(motyw()); okna.forEach(o => o.okno.motyw(motyw())); } else if (co === 'tematy') tematy(!el.nt.classList.contains('nt-tematy-sa')); else if (co === 'pelna') pelna ? zamknijPelna() : otworzPelna(el.ryc, O); else if (co === 'zamknij') zamknijPelna(); }
+    else if (b = c('.nt-powieksz')) { const o = okna.find(x => x.kot.contains(b)); if (pelna) zamknijPelna(); else if (o) { if (!o.okno.teraz) o.okno.pokaz(o.r); otworzPelna($('.nt-ryc', o.kot), o.okno); } }
+    else if (b = c('[data-ryc]')) przelacz(+b.dataset.ryc);
+    else if (b = c('[data-do-ryc]')) { const o = okna.find(x => x.id === b.dataset.doRyc); if (o) o.kot.scrollIntoView({ block: 'center' }); }
+    else if (b = c('[data-pyt]')) pytania(b);
+    else if (b = c('[data-baza]')) wBazie(b.dataset.baza);
+    else if (b = c('[data-rozdz]')) { if (b.dataset.rozdz !== R.id) rozdzial(b.dataset.rozdz); else naMiejsce(R.sek[0].id); if (c('.nt-dalej')) naMiejsce(R.sek[0].id); }
+    else if (b = c('[data-do]')) { e.preventDefault(); const [r, s] = b.dataset.do.split('#'); tematy(false); if (r && r !== R.id) rozdzial(r, s); else naMiejsce(s); }
+  });
+  let tRoz = 0; addEventListener('resize', () => { if (!czynna || !R) return; clearTimeout(tRoz); const b = zapis.m[R.id]; tRoz = setTimeout(() => { const u = uklad; ustawUklad(); if (u === uklad) { if (b && !pelna) zapis.m[R.id] = b; mierz(); if (!pelna && Math.abs(innerWidth - szer) > 2) naMiejsce(); szer = innerWidth; } }, 120); }); let szer = innerWidth;
+  addEventListener('pagehide', zapamietaj); document.addEventListener('visibilitychange', () => { if (document.hidden && czynna) zapamietaj(); });
+  if (zakladka.getAttribute('aria-selected') === 'true') wejdz(); else if (location.hash === '#notatki') zakladka.click();
+  self.NotatkiDzialu = { otworz(r, s) { if (!czynna) zakladka.click(); return Promise.resolve(wToku).then(() => rozdzial(r, s)); }, stan: () => ({ auto, widac, cel, sek: R && miejsca[sek] && miejsca[sek].id, uklad, pelna: !!pelna, kol: R && R.kol }) };      // np. z odpowiedzi w Bazie: NotatkiDzialu.otworz('10-rdzen', 'stozek')
 })();
 </script>
 </body>

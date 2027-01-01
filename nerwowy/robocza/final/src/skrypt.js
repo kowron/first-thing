@@ -278,10 +278,10 @@
     const pusto = z.dataset.pusto, panel = $('#p-pusto');
     const atlas = z.id === 'z-atlas'; $('.wzor-atlasu', panel).hidden = $('[data-atlas]', panel).hidden = !atlas; $('[data-zakladka]', panel).hidden = atlas; $('.atlas-uwaga', panel).hidden = true;      // sam atlas: atlas.js
     baza.hidden = !!pusto; panel.hidden = !pusto;
-    $('#p-lacina').hidden = z.id !== 'z-lacina'; if (z.id === 'z-lacina') baza.hidden = true;
+    $('#p-lacina').hidden = z.id !== 'z-lacina'; $('#p-notatki').hidden = z.id !== 'z-notatki'; if (z.id === 'z-lacina' || z.id === 'z-notatki') baza.hidden = true;      // notatki: notatki.js
     if (pusto) {
       $('p', panel).textContent = pusto; panel.setAttribute('aria-labelledby', z.id);
-      $('.pusto-obraz', panel).innerHTML = z.dataset.obraz === 'atlas' ? ['przysrodkowa', 'rdzen', 'oko'].map(n => ZNAKI.duzy(n)).join('') : '<i class="kartka"></i>';
+      $('.pusto-obraz', panel).innerHTML = ['przysrodkowa', 'rdzen', 'oko'].map(n => ZNAKI.duzy(n)).join('');
     } else przesunSuwak();
     mozg.dataset.swieci = z.id;
     przesunKreske();

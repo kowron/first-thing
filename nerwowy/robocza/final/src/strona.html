@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="znaki.css">
 <link rel="stylesheet" href="wym.css">
 <link rel="stylesheet" href="lacina.css">
+<link rel="stylesheet" href="notatki.css">
 </head>
 <body>
 <div class="tlo" aria-hidden="true"></div>
@@ -31,7 +32,7 @@
       <button role="tab" id="z-wymienianka" aria-controls="p-wymienianka" aria-selected="false" tabindex="-1">Wymienianka</button>
       <button role="tab" id="z-atlas" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="Nerwy na całej postaci, okolica po okolicy." data-obraz="atlas">Atlas</button>
       <button role="tab" id="z-lacina" aria-controls="p-lacina" aria-selected="false" tabindex="-1">Łacina</button>
-      <button role="tab" id="z-notatki" aria-controls="p-pusto" aria-selected="false" tabindex="-1" data-pusto="W Notatkach jeszcze nic nie ma." data-obraz="notatki">Notatki</button>
+      <button role="tab" id="z-notatki" aria-controls="p-notatki" aria-selected="false" tabindex="-1">Notatki</button>
       <i class="nerw-zakladek" aria-hidden="true"></i>
       <i class="kreska" aria-hidden="true"></i>
     </nav>
@@ -92,6 +93,7 @@
       </div>
       <button type="button" class="przejdz" data-zakladka="z-baza">Otwórz Bazę</button></section>
     <section id="p-lacina" role="tabpanel" aria-labelledby="z-lacina" hidden></section>
+    <section id="p-notatki" role="tabpanel" aria-labelledby="z-notatki" hidden></section>
   </main>
   <footer class="koniec"><i aria-hidden="true"></i><button type="button" class="przejdz jasny na-gore" hidden>Na górę</button></footer>
 </div>
@@ -106,5 +108,7 @@
 <script src="lacina_dane.js"></script>
 <script src="lacina.js"></script>
 <script src="atlas.js"></script>
+<script src="notatki_rycina.js"></script>
+<script src="notatki.js"></script>
 </body>
 </html>

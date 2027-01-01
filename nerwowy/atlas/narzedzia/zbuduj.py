@@ -545,7 +545,7 @@ def wydanie(do=None, wyslane=False):
     """komplet plików na stronę działu: index.html (robocza/final) i atlas/ obok niego. Wypisuje, co się zmieniło od ostatniego wysłania; po wysłaniu: wydanie --wyslane"""
     global PROBA; do = Path(do).resolve() if do else ROB.parent/'wydanie'; sp = do.parent/(do.name + '.wyslane.json'); skrot = lambda: {str(f.relative_to(do)): hashlib.sha1(f.read_bytes()).hexdigest() for f in sorted(do.rglob('*')) if f.is_file()}
     if wyslane: sp.write_text(json.dumps(skrot(), indent=0)); print(f'zapamiętane jako wysłane: {len(skrot())} plików'); return
-    dz = REPO/'nerwowy/robocza/final'; subprocess.run([sys.executable, str(dz/'zbuduj.py')], check=True); PROBA = do/'atlas'; shutil.rmtree(PROBA, ignore_errors=True); do.mkdir(parents=True, exist_ok=True); shutil.copy(dz/'index.html', do); strona(z_indeksem=False)
+    dz = REPO/'nerwowy/robocza/final'; subprocess.run([sys.executable, str(dz/'zbuduj.py')], check=True); PROBA = do/'atlas'; shutil.rmtree(PROBA, ignore_errors=True); do.mkdir(parents=True, exist_ok=True); shutil.copy(dz/'index.html', do); shutil.rmtree(do/'notatki', ignore_errors=True); (dz/'notatki').exists() and shutil.copytree(dz/'notatki', do/'notatki'); strona(z_indeksem=False)
     N = skrot(); S_ = json.loads(sp.read_text()) if sp.exists() else {}; zm = [f for f in N if S_.get(f) != N[f]]; us = [f for f in S_ if f not in N]; print(f'\nkatalog: {do}\ndo wysłania {len(zm)} z {len(N)} plików ({sum((do/f).stat().st_size for f in zm)/1048576:.1f} MB):'); [print('  ' + f) for f in zm]
     if us: print('do usunięcia:'); [print('  ' + f) for f in us]
 

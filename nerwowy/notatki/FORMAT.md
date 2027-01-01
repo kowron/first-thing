@@ -48,7 +48,7 @@ Id: małe litery bez polskich znaków, cyfry, myślniki. W obrębie rozdziału n
 
 ### Dwie wielkości czcionki
 
-Zwykła: to, co jest w bazie, co jest do niej analogiczne, i podstawy. Mała (35% mniejsza): topografia i rzeczy do poczytania.
+Zwykła: to, co jest w bazie, co jest do niej analogiczne, i podstawy. Mała (o 31% mniejsza): topografia i rzeczy do poczytania.
 
 | Zakres | Zapis |
 |---|---|
@@ -173,9 +173,9 @@ W wierszu przed akapitem, który pojęcie wyjaśnia. Po kresce formy, w jakich w
 
 ## 7. Czego nie wolno
 
-Błąd (zatrzymuje budowanie): nieznane pole albo znacznik, rycina bez podpisu, okolica/widok/warstwa/struktura/schemat, których nie ma w atlasie, brak pliku ryciny, pytanie spoza bazy albo oznaczone dwa razy, odnośnik donikąd, powtórzone id, lata, nazwiska autorów podręczników, niezamknięte `**`, `*`, `~~`, `@male`, nierówna liczba komórek w tabeli.
+Błąd (zatrzymuje budowanie): nieznane pole albo znacznik, rycina bez podpisu, okolica/widok/warstwa/struktura/schemat, których nie ma w atlasie, pytanie spoza bazy albo oznaczone dwa razy, powtórzone id, lata, nazwiska autorów podręczników, niezamknięte `**`, `*`, `~~`, `@male`, nierówna liczba komórek w tabeli.
 
-Uwaga (do przejrzenia): wymiary w cm i mm, podrozdział `##` bez żadnej ryciny, za mało rycin, pojęcie przed definicją, podpis bez łaciny, akapit dłuższy niż 130 słów, myślnik `-` zamiast `–`.
+Uwaga (strona i tak się składa): brak pliku nowej ryciny (na stronie pusta ramka z podpisem), odnośnik do rozdziału lub podrozdziału, którego jeszcze nie ma (na stronie zwykły tekst), pytanie, które ma na razie tylko `@baza-tez`, wymiary w cm i mm, podrozdział `##` bez żadnej ryciny, za mało rycin, pojęcie przed definicją, podpis bez łaciny, akapit dłuższy niż 130 słów, myślnik `-` zamiast `–`.
 
 Repozytorium jest publiczne: własne słowa, bez przepisanych zdań, skanów i nazwisk.
 

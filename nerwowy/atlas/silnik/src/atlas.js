@@ -20,6 +20,7 @@ import { Rozwijanie } from './rozwijanie.js';
 import { Zdjecie } from './zdjecie.js';
 import { Widoki } from './widoki.js';
 import { Zaslony } from './zaslony.js';
+import { Pamiec } from './pamiec.js';
 
 // kości dzielą się na warstwy, bo każda zasłania co innego: czaszka mózgowa, twarzoczaszka, klatka piersiowa, kręgosłup, łopatka, obojczyk, reszta (miednica i kończyny)
 const KOSCI = [['czaszka', /^(kosc-(czolowa|ciemieniowa|potyliczna|skroniowa|klinowa|sitowa|lzowa|podniebienna)$|malzowina-dolna|lemiesz)/], ['twarz', /^(szczeka|zuchwa|zeby-|kosc-(jarzmowa|nosowa)$|malzowina-uszna|chrzastki-nosa)/], ['kregoslup', /^(kreg-|krazki-|kosc-(krzyzowa|guziczna)$)/], ['klatka', /^(zebro-|chrzastka-zebrowa|chrzastki-zebrowe|rekojesc-mostka|trzon-mostka|mostek|wyrostek-mieczykowaty)/], ['lopatka', /^lopatka/], ['obojczyk', /^obojczyk/],
@@ -91,7 +92,7 @@ export class Atlas {
         const q = await this.paczki.wez(n); if (this.koniec) return; const typ = q[1].typ;
         if (typ === 'nerwy') { const L = await rozpakujNerwy(q, this.D); if (this.koniec) return; this.D.zmiana = true; this.wezly(); this.rury.push(new Rury(this.gl, L, this.D.E)); for (const e of L) this.stanOdcinka(e); if (this.wyb) this.pokazWybor(); else this.przygas(); }
         // klucz ustawia bryły w paczce tak, żeby rysowane razem leżały obok siebie (mniej poleceń); paczek mózgowia nie rusza – u nich sąsiedztwo z pliku wychodzi lepiej
-        else if (typ === 'bryly') { const d = await rozpakujBryly(q); if (this.koniec) return; const nr0 = this.pakiB.reduce((a, p) => a + p.ob.length, 0), P = new Paczka(this.gl, n, d, nr0, o => { if (/mozgowie/.test(n)) return ''; const w = warstwaBryly(o.id, o.g), g = SZKLO.findIndex(x => x.includes(w)); return [g < 0 ? SZKLO.length : g, w, +(o.str === 'P'), +(o.str === 'S'), o.g, o.id.split('-')[0]].join('|'); }); P.lod = q[1].lod || 0; this.pakiB.push(P); for (const o of P.ob) this.dodajBryle(o, P); }
+        else if (typ === 'bryly') { const d = await rozpakujBryly(q); if (this.koniec) return; const nr0 = this.wolnyNr(d.obiekty.length), P = new Paczka(this.gl, n, d, nr0, o => { if (/mozgowie/.test(n)) return ''; const w = warstwaBryly(o.id, o.g), g = SZKLO.findIndex(x => x.includes(w)); return [g < 0 ? SZKLO.length : g, w, +(o.str === 'P'), +(o.str === 'S'), o.g, o.id.split('-')[0]].join('|'); }); P.lod = q[1].lod || 0; this.pakiB.push(P); for (const o of P.ob) this.dodajBryle(o, P); }
         else if (typ === 'zdjecie') { const Z = await wczytajZdjecie(this.gl, q); if (this.koniec) return; this.zdjecia.set(n, Z); for (const [k, x] of this.zdjecia) if (this.zdjecia.size > MAKS_ZDJEC && this.D.spis.paczki[k].ok !== this.okol) { this.gl.deleteTexture(x.tex); this.zdjecia.delete(k); this.gotowe.delete(k); } }
         this.gotowe.add(n); this.wToku.delete(n); this.przelicz(); this.brud = true; this.glebia.nieaktualna(); this.na.paczka && this.na.paczka(n); this.zadanie();
       } catch (e) { this.wToku.delete(n); if ((this.D.spis.paczki[n] || {}).typ === 'zdjecie') { (this.zdjZle ||= new Set()).add(n); this.przelicz(); this.zadanie(); } this.blad(e); throw e; }
@@ -312,4 +313,4 @@ export class Atlas {
   diag() { return { klatek: this.klatek, wywolan: this.wywolan, trojkatyKlatki: Math.round(this.trKl || 0), ms: +(this.msJS || 0).toFixed(2), dpr: this.dpr, urz: this.urz, trojkatyNerwow: this.rury.reduce((a, r) => a + r.nt, 0), trojkatyBryl: this.pakiB.reduce((a, p) => a + p.nt, 0), odcinkow: this.D.E.filter(Boolean).length, praca: !!this.raf || !!this.wejscie, paczki: [...this.gotowe] }; }
   zwolnij() { this.koniec = true; if (this.powloka) this.powloka.zwolnij(); this.pola.zwolnij(); this.plaster.zwolnij(); this.strumien.zwolnij(); cancelAnimationFrame(this.raf); clearTimeout(this.tO2); clearTimeout(this.tZap); if (this.ob) this.ob.disconnect(); document.removeEventListener('visibilitychange', this.fWid); this.K.zwolnij(); this.napisy.zwolnij(); this.glebia.zwolnij(); for (const r of this.rury) r.zwolnij(); for (const p of this.pakiB) p.zwolnij(); this.cien.zwolnij(); const x = this.gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); this.plotno.remove(); this.el.classList.remove('an', 'an-dzien', 'an-noc'); }
 }
-Object.assign(Atlas.prototype, Wybor, Odkrywanie, Zdjecie, Widoki, Zaslony);
+Object.assign(Atlas.prototype, Wybor, Odkrywanie, Zdjecie, Widoki, Zaslony, Pamiec);

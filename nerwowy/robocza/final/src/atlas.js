@@ -8,9 +8,13 @@
   const skrypt = adres => dolacz(document.createElement('script'), adres), arkusz = adres => dolacz(Object.assign(document.createElement('link'), { rel: 'stylesheet' }), adres);
   let A = null, wToku = null, otwarty = false, czas = 0;
   /** wersja.js jest pytana za każdym razem na świeżo, a jej numer pilnuje reszty plików – po podmianie atlasu nie trzeba ruszać tej strony */
-  const wczytaj = () => (wToku ||= (async () => {
+  let pliki = null;
+  const silnik = () => (pliki ||= (async () => {
     await skrypt('atlas/wersja.js?t=' + Date.now()); const wersja = self.WERSJA_ATLASU;
-    await Promise.all([arkusz('atlas/atlas.css?v=' + wersja), skrypt('atlas/atlas.js?v=' + wersja)]);
+    await Promise.all([arkusz('atlas/atlas.css?v=' + wersja), skrypt('atlas/atlas.js?v=' + wersja)]); return wersja;
+  })().catch(e => { pliki = null; throw e; }));
+  const wczytaj = () => (wToku ||= (async () => {
+    const wersja = await silnik();
     const scena = Object.assign(document.createElement('div'), { className: 'atlas-scena' }); okno.replaceChildren(scena); return (A = await self.AtlasNerwowy.otworz(scena, { baza: 'atlas/paczki/', wersja, powloka: true, na: { wyjscie: wyjdz } }));
   })().catch(e => { wToku = null; okno.replaceChildren(); throw e; }));
   async function otworz(cel) {
@@ -28,5 +32,5 @@
   function wyjdz() { zamknij(); if (history.state && history.state.atlas) history.back(); }
   addEventListener('popstate', () => { if (!otwarty) return; if (A && A.powloka && A.powloka.cofnij(true)) historia('push'); else zamknij(); });
   zakladka.addEventListener('click', () => otworz()); $('[data-atlas]').addEventListener('click', () => otworz());
-  self.AtlasDzialu = { otworz };            // np. AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' }) albo { struktura: 'nerw-promieniowy' }
+  self.AtlasDzialu = { otworz, silnik, skrypt, arkusz };            // np. AtlasDzialu.otworz({ okolica: 'o-splot-ramienny' }) albo { struktura: 'nerw-promieniowy' }
 })();
