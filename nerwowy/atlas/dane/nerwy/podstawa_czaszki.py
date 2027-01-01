@@ -9,6 +9,10 @@ CZN = ['nerw-wzrokowy', 'nerw-okoruchowy', 'nerw-bloczkowy', 'nerw-odwodzacy', '
 MOZG = {**CICHO, **{k: v for k, v in json.loads((GOTOWE/'podstawa_mozgowia.json').read_text())['widok']['tlo'].items() if k not in CZN}, **dict.fromkeys([k for k in CZN if '*' not in k and k not in ('galaz-oponowa-nerwu-zuchwowego', 'nerw-skalisty-wiekszy')], 'pelny'), '=nerw-wzrokowy': 'brak', '=mozdzek': 'brak', 'dr-nerw-nos': 'brak', 'dr-nerw-skr': 'brak', 'dr-n-v': 'brak', 'dr-n-v2': 'brak', 'dr-zwoj-v': 'brak', 'nerw-vii': 'brak', 'nerw-viii-slimakowy': 'brak', 'nerw-viii-przedsionkowy': 'brak'}
 O = Okolica('podstawa_czaszki', 'Podstawa mózgowia i czaszki – wyjścia nerwów czaszkowych', widok=dict(kr='Podstawa czaszki', cel=(0, -88, 1510), szer=175, wys=190, az=14, el=-58, tkanka=True, naturalne=1, gleb=False, trwaly=1, moje=2, zostan=['kora', 'mozdzek', 'pien'], nazwa='wyjścia nerwów'), tlo=MOZG)
 M = O.z_modelu
+# ——— II: gałek tu nie ma, więc nerw kończy się czystym przecięciem w osłonce. Ta bryła jest własnym obrazem nerwu w tej okolicy – dzięki niej po wyborze nie zapalają się włókna drogi wzrokowej, sterczące za końcami nerwów ———
+OS2 = np.array(next(q for q in json.loads((GOTOWE/'oczodol.json').read_text())['struktury'] if q['id'] == 'nerw-wzrokowy')['krzywe'][0]['os'], float)
+from _bryly_wspolne import rura; k_ = OS2[-1]-OS2[-3]; k_ /= np.linalg.norm(k_); P2_ = np.vstack([OS2[-7:], OS2[-1]+1.1*k_, OS2[-1]+2.2*k_]); w_ = rura(P2_, np.r_[2.02, np.full(len(P2_)-2, 2.3), 2.15], 20)
+O.dolacz('nerw wzrokowy', 'pc-oslonka-n-wzrokowego', w_[0], w_[1], n=w_[2], mat='tkanka', strona='L+P', czesc=True, zr='wlasne', barwa='#E8C48C'); O.B['pc-oslonka-n-wzrokowego'].update(n='#E8C48C', dom=3, paczka='glowa-podstawa-czaszki')          # osobna paczka z nazwą okolicy: po niej silnik poznaje własne bryły okolicy
 # ——— V (s. 180–207) ———
 ZT = (21, -87.5, 1517)
 # ——— I, II (s. 166–169) ———

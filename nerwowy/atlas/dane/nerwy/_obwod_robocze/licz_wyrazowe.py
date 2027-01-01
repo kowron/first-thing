@@ -22,15 +22,17 @@ def poloz(P, h):
     P = np.array(P, float); h = np.broadcast_to(h, P.shape[:-1])
     for _ in range(14): P -= .8*(pole(P)-h)[..., None]*grad(P)
     return P
+def pila(x): x = x % 2; return np.where(x < 1, x, 2-x)          # włókna w shaderze są gęste na odcinku 0–1, więc szeroki mięsień dostaje kilka takich odcinków
 def platek(S, U, Q, h, th, sciegno, ziarno, peczki=9, zam=False):
     """S, U – siatka (wzdłuż włókien 0–1, w poprzek −1–1), Q – punkty wyjściowe; brzegi schodzą do podłoża, wierzch ma podłużne pęczki"""
     r = np.random.default_rng(ziarno); fa = r.uniform(0, 6.28, 4); x = U*peczki+.5*np.sin(S*5+fa[0]); pe = .5+.5*np.cos(x*np.pi+fa[1]+.8*np.sin(U*3+fa[2])); pr = np.clip(1-np.abs(U)**3.2, 0, 1)**.55; T = poloz(Q, h-.7+(th+.7)*pr*(.80+.20*pe)); a, b = S.shape; i, j = np.meshgrid(np.arange(a-1), np.arange(b-1), indexing='ij'); q = lambda i, j: (i*b+j).ravel(); t = np.concatenate([np.c_[q(i, j), q(i+1, j), q(i+1, j+1)], np.c_[q(i, j), q(i+1, j+1), q(i, j+1)]]); v = T.reshape(-1, 3); n = grad(v); f = np.cross(v[t[:, 1]]-v[t[:, 0]], v[t[:, 2]]-v[t[:, 0]]); zl = np.einsum('ij,ij->i', f, n[t[:, 0]]) < 0; t[zl] = t[zl][:, ::-1]; nn = normalne(v, t)
     if zam: k = np.r_[0:b], np.r_[(a-1)*b:a*b]; s = nn[k[0]]+nn[k[1]]; s /= np.linalg.norm(s, axis=1)[:, None]; nn[k[0]] = nn[k[1]] = s
-    wz = .5-.5*np.cos(2*np.pi*S) if zam else S; return dict(v=v, t=t, n=nn, wl=np.clip(np.c_[wz.ravel(), (.5+.5*U).ravel(), (.5+.25*np.sin(S*3+U*2)).ravel(), sciegno.ravel()]*255, 0, 255))
-def pasmo(P, w, h, th, sc=(.06, .08), nu=34, nv=13, zi=1, skos=0.):
+    wz = .5-.5*np.cos(2*np.pi*S) if zam else S; return dict(v=v, t=t, n=nn, wl=np.clip(np.c_[wz.ravel(), pila((.5+.5*U)*max(1, peczki//6)).ravel(), (.5+.25*np.sin(S*3+U*2)).ravel(), sciegno.ravel()]*255, 0, 255))
+def pasmo(P, w, h, th, sc=(.06, .08), nu=34, nv=13, zi=1, skos=0., luk=0.):
     """płaskie pasmo wzdłuż łamanej P o połowie szerokości w (ciąg wzdłuż długości); sc – jaka część długości na obu końcach jest ścięgnem"""
     P = poloz(np.array(P, float), h); K = krzywa(P, .5); K = poloz(K[np.linspace(0, len(K)-1, nu).round().astype(int)], h); K = nd.gaussian_filter1d(K, 1.5, axis=0, mode='nearest'); st = np.gradient(K, axis=0); st /= np.linalg.norm(st, axis=1)[:, None]; b = np.cross(grad(K), st); b /= np.linalg.norm(b, axis=1)[:, None]; s = np.linspace(0, 1, nu); u = np.linspace(-1, 1, nv); ww = np.interp(s, np.linspace(0, 1, len(w)), w); ww = nd.gaussian_filter1d(ww, 2, mode='nearest'); S, U = np.meshgrid(s, u, indexing='ij'); S2 = np.clip(S+skos*U*(1-S), 0, 1); Q = K[:, None]+b[:, None]*(U*ww[:, None])[..., None]
-    g = np.maximum(gst(sc[0]+.03, sc[0]*.3, S+.03*np.sin(U*11+zi)), gst(1-sc[1]-.03, 1-sc[1]*.3, S+.03*np.sin(U*9+zi*2))) if max(sc) > 0 else 0*S; kon = np.minimum(gst(0, .06, S), gst(1, .94, S)); return platek(S, U, Q, h, th*(.35+.65*kon), .9*g, zi, max(4, int(round(2*np.mean(w)/1.5))))
+    if luk: k_ = S*(1-luk*np.abs(U)**2.4)*(nu-1); Q = np.stack([nd.map_coordinates(Q[..., i], [k_, np.broadcast_to(np.arange(nv), k_.shape)], order=1) for i in range(3)], -1)          # górny brzeg łukiem
+    pal = .5*np.sin(U*13+zi)+.3*np.sin(U*29+zi*3)+.2*np.sin(U*47+zi); d0, d1 = sc[0]*(1.25+.7*pal), sc[1]*(1.25+.7*np.roll(pal, 3, 1)); g = np.maximum(gst(d0+.05, d0*.2, S), gst(1-d1-.05, 1-d1*.2, S)) if max(sc) > 0 else 0*S; kon = np.minimum(gst(0, .06, S), gst(1, .94, S)); return platek(S, U, Q, h, th*(.35+.65*kon), .52*g, zi, max(4, int(round(2*np.mean(w)/1.5))))
 def pierscien(C_, e1, e2, wew, zew, h, th, kat=(0, 360), nu=72, nv=15, zi=1, wych=0.):
     """mięsień okrężny: włókna biegną dokoła szpary; wew, zew – półosie (na bok, do środka, w górę, w dół)"""
     f = np.radians(np.linspace(*kat, nu)); S, U = np.meshgrid(np.linspace(0, 1, nu), np.linspace(-1, 1, nv), indexing='ij'); R = (.5+.5*U)**.9; c, s = np.cos(f), np.sin(f); pol = lambda q: (np.where(c > 0, q[0], q[1]), np.where(s > 0, q[2], q[3])); (a0, b0), (a1, b1) = pol(wew), pol(zew); A, B = a0[:, None]*(1-R)+a1[:, None]*R, b0[:, None]*(1-R)+b1[:, None]*R; Q = np.array(C_, float)+(A*c[:, None])[..., None]*np.array(e1)+(B*s[:, None])[..., None]*np.array(e2)
@@ -39,7 +41,7 @@ if __name__ == '__main__':
     F0, Z_ = powierzchnia(sys.argv[1] if len(sys.argv) > 1 else None); FF = F0; GF = np.gradient(nd.gaussian_filter(F0, 1.5)); O = np.array([0, 0, 1.])
     n0 = np.array([.42, -.9, .02]); e1 = np.cross(O, n0); e1 *= np.sign(e1[0]); e1 /= np.linalg.norm(e1)
     M = {}
-    x = np.linspace(-1, 1, 21); M['czolowy'] = pasmo([(24, -182, 1541), (25, -183, 1556), (26, -180, 1574), (27, -174, 1591)], (15, 17, 18, 17), 1.6, 1.5, (.02, .2), 36, 23, 1)
+    x = np.linspace(-1, 1, 21); M['czolowy'] = pasmo([(26, -181, 1535), (27.5, -183, 1551), (29, -180, 1571), (31, -172, 1592), (33, -159, 1611)], (24, 25.5, 27, 27.5, 26), 1.7, 2.3, (.03, .30), 50, 111, 1, luk=.24)
     M['okrezny-oka'] = pierscien(OKO+n0*14, e1, O, (14, 13.5, .12, .15), (28, 19, 21.5, 21.5), 2.3, 1.7, zi=2, nu=84, nv=19)
     M['nosowy'] = pasmo([(17, -175, 1484), (13.5, -184, 1492), (8, -190, 1501), (1.2, -193, 1507)], (3.6, 4.4, 5.5, 5), .9, 1., (.05, .16), 22, 11, 3)
     M['dzwigacz-wargi-skrzydla'] = pasmo([(12.5, -173, 1519), (14.5, -177, 1502), (15.5, -180, 1486), (12, -186, 1466)], (2.2, 2.8, 3.4, 3.2), 1.6, 1.3, (.05, 0), 34, 11, 4)

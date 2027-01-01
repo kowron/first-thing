@@ -37,6 +37,7 @@ ODC = ['odc-'+k for k in (*NO, 'spod', 'kb', 'kg', 'zw', 'pn')]
 O._nazwa('sznur przedni', ['odc-sznur-przedni', 'odc-pole-przednie'], poziom=3); O._nazwa('sznur tylny', ['odc-klinowaty', 'odc-posrednia', 'odc-smukly'], poziom=3); [O.pola_ciecia.pop(k, None) for k in ('sznur-przedni',)]
 O.pola_ciecia['pole-korzeniowe-tylne'] = ['pole korzeniowe tylne', ['odc-bruzda-boczna']]; O.pola_ciecia['bruzda-boczna-przednia'] = ['bruzda boczna przednia', ['odc-pole-przednie']]; O.pola_ciecia['nici-korzeniowe'] = ['nici korzeniowe', ['odc-kb', 'odc-kg']]
 # ——— numery ———
+from _rdzen_siatki import tubki, obrys
 num = []; [num.append(napis(p, P(ZS[p], float(ab(ZS[p])[0])+.15, 0), (0, 1, 0), (0, 0, 1), min(3.9, (ZAK[p][0]-ZAK[p][1])*.62))) for p in SEGM if NR[p] < 31]
 def srodki(n):
     """środek przeciętego trzonu i wyrostka kolczystego kręgu n na linii pośrodkowej (y, z)"""
@@ -49,9 +50,21 @@ for n in KREGI:
         if c is None or n == 'c1' and i == 0: continue
         nk.append(napis(ozn(n), (float(x0(c[2]))+1.25, c[1]-(2.5 if n == 'c2' and i == 0 else 0), c[2]-(4 if n == 'c2' and i == 0 else 0)), (0, 1, 0), (0, 0, 1), (4.6 if n[0] == 'c' else 5.4 if n[0] == 't' else 6.4)*(1 if i == 0 else .72)))
 from _rdzen_siatki import tubki, obrys
+# te same oznaczenia duże – na widok całego kręgosłupa: kręgi na trzonach, segmenty w kolumnie za wyrostkami kolczystymi, każdy z kreską do swojego miejsca w rdzeniu
+DUZE = lambda n: 10. if n[0] == 'c' else 11.5 if n[0] == 't' else 13.5
+nd_, ns_, kr_ = [], [], []
+for n in KREGI:
+    c = srodki(n)[0]
+    if c is not None and n not in ('c1', 'c2'): nd_.append(napis(ozn(n), (float(x0(c[2]))+1.4, c[1], c[2]), (0, 1, 0), (0, 0, 1), DUZE(n)*(.72 if n[0] == 't' and len(n) > 3 else .84 if n[0] == 't' else 1), gruby=True))
+def za_wyrostkami(z): return float(np.interp(z, [1040, 1100, 1200, 1300, 1400, 1470], TYL_))
+TYL_ = [float(max(np.asarray(K['s-'+n]['v'])[:, 1].max() for n in KREGI if abs(np.asarray(K['s-'+n]['v'])[:, 2].mean()-z) < 34))+9 for z in (1040, 1100, 1200, 1300, 1400, 1466)]
+_zl = [(ZAK[p][0]+ZAK[p][1])/2 for p in SEGM]; _zn = list(_zl)
+for p, z in zip(SEGM, _zl):
+    i = NR[p]-1; w_ = 9.5; kol_ = 1 if i >= 20 and i % 2 else 0; y_ = za_wyrostkami(z)+kol_*23.; ns_.append(napis(p, (.9, y_, z), (0, 1, 0), (0, 0, 1), w_, srodek=False, gruby=True)); kr_.append((np.array([P(z, float(ab(z)[0])*.3+2., float(ab(z)[1])*.6), [1.35, y_-1.6, z]]), .32))
 def obwodka(z): q = obrys(z, 20, 3)[3:]; return P(z, q[:, 0]+.05, q[:, 1]*1.012)
-linie = tubki([(obwodka(z_), .13) for z_ in GRAN[1:-1]], 4, .06); num.append(dict(zip('vtn', linie)))
+ns_.append(dict(zip('vtn', tubki(kr_, 4, .05)))); linie = tubki([(obwodka(z_), .13) for z_ in GRAN[1:-1]], 4, .06); num.append(dict(zip('vtn', linie)))
 Z.bryla('kręgi', 'nr-kregi', zlacz(*nk), '#3E2C54', strona='S', cicho=True)
+Z.bryla('kręgi', 'nr-kregi-d', zlacz(*nd_), '#3A2850', strona='S', cicho=True); Z.bryla('neuromery', 'nr-segmenty-d', zlacz(*ns_, dict(zip('vtn', linie))), '#7E66B4', strona='S', cicho=True, zewn=1)
 b = zlacz(*num); Z.bryla('neuromery', 'nr-segmenty', b, '#5A4470', strona='S', cicho=True)
 WSZ = [*Z.N['rdzeń kręgowy'], *[b for L in Z.N.values() for b in L], *OKNO, *POL]; P0 = {'*': 'brak', 'mozg': 'brak', **bez(*STAN, 'kregoslup', 'klatka', 'czaszka', 'twarz', 'lopatka', 'obojczyk', 'kosc', 'kosci_reki', 'kosci_nogi', 'miesien', 'narzad', 'naczynie', 'oko', 'skora', 'bruzda-boczna-przednia', 'bruzda-boczna-tylna', 'bruzda-posrednia-tylna', 'peczek-klinowaty', 'peczek-smukly', 'sznur-boczny', *dict.fromkeys(WSZ))}                 # sześć pojedynczych nazw: bryły rdzenia przedłużonego z innej okolicy
 PRZ_N = zdjecie(O, 's-rdzen-powierzchnia', 'rdzen_przekroje', 'odc'); zdjecie(O, 'od-przodu', 'rdzen_przekroje', 'odc')
@@ -78,10 +91,11 @@ def strzalkowe():
 ks, Q = strzalkowe(); plaster(O, 's-neuromery-a-kregi', Q['p0'], (0, 1, 0), (0, 0, 1), np.asarray(Image.open(io.BytesIO(Q['zdj'].tobytes())), 'f4')/255, {'_'+str(n): np.unpackbits(Q[f'm{i}'])[:ks[0]*ks[1]].reshape(ks).astype(bool) for i, n in enumerate(Q['nazwy'])}, float(Q['px']), normalna=(1, 0, 0))
 O.dodaj_widok('s-rdzen-w-calosci', 'cały rdzeń', az=0, el=3, cel=(-24, -50, 1242), szer=430, wys=560, gleb=False, tlo={**P0, **tak(*EG)}, tel=dict(cel=(-24, -50, 1235), szer=320, wys=560), pion=dict(cel=(-24, -50, 1235), szer=340, wys=520))
 kd = lambda c, sz, w, ts, tw: dict(cel=c, szer=sz, wys=w, tel=dict(cel=c, szer=ts, wys=tw), pion=dict(cel=c, szer=ts*1.25, wys=tw))
-O.dodaj_widok('s-neuromery-a-kregi', 'segmenty a kręgi', az=86, el=3, cel=(0, -50, 1246), szer=420, wys=520, ciecie=dict(n=[1, 0, 0], d=.6), plyta=1, gleb='caly', kadry={'caly': dict(kd((0, -50, 1246), 420, 520, 190, 500), az=86, el=3), 'szyja': dict(kd((0, -58, 1404), 250, 160, 92, 160), az=86, el=3), 'dol': dict(kd((0, -52, 1094), 250, 160, 104, 168), az=86, el=3), 'korz': dict(kd((0, -52, 1060), 330, 220, 140, 230), az=80, el=3, tlo={**tak(*KORZ), 'nr-segmenty': 'brak'})}, tlo={**P0, **tak(*rd(SEGM), 'rd-opuszka', 'nk-gora', *POL, 'nr-segmenty', 'nr-kregi')}, barwy={'rd-'+p.lower(): '#E2BFA6' for p in SEGM[1::2]})
+MALE = {'nr-segmenty': 'pelny', 'nr-kregi': 'pelny', 'nr-segmenty-d': 'brak', 'nr-kregi-d': 'brak'}
+O.dodaj_widok('s-neuromery-a-kregi', 'segmenty a kręgi', az=86, el=3, cel=(0, -50, 1246), szer=420, wys=520, ciecie=dict(n=[1, 0, 0], d=.6), plyta=1, gleb='caly', kadry={'caly': dict(poziom=2, **kd((0, -38, 1244), 420, 500, 196, 500), az=86, el=3), 'szyja': dict(poziom=2, **kd((0, -58, 1404), 250, 160, 92, 160), az=86, el=3, tlo=MALE), 'dol': dict(poziom=2, **kd((0, -52, 1094), 250, 160, 104, 168), az=86, el=3, tlo=MALE), 'korz': dict(kd((0, -52, 1060), 330, 220, 140, 230), az=80, el=3, tlo={**tak(*KORZ), **bez('nr-segmenty', 'nr-segmenty-d', 'nr-kregi-d'), 'nr-kregi': 'pelny'})}, tlo={**P0, **tak(*rd(SEGM), 'rd-opuszka', 'nk-gora', *POL, 'nr-segmenty-d', 'nr-kregi-d')}, barwy={'rd-'+p.lower(): '#E2BFA6' for p in SEGM[1::2]})
 O.dodaj_widok('s-rdzen-powierzchnia', 'powierzchnia, od tyłu', az=198, el=31, cel=(0, -67, 1407), szer=74, wys=47, gleb=False, ciecie=ciecie(1427.4), plyta=1, tlo={**P0, **tak(*ODC)}, tel=dict(cel=(0, -67, 1404), szer=38, wys=54), pion=dict(cel=(0, -67, 1404), szer=48, wys=56))
 O.dodaj_widok('od-przodu', 'powierzchnia, od przodu', az=-16, el=27, cel=(0, -67, 1406), szer=74, wys=47, gleb=False, ciecie=ciecie(1427.4), plyta=1, tlo={**P0, **tak(*ODC)}, podpisy=['szczelina pośrodkowa przednia rdzenia kręgowego', 'sznur przedni', 'pole korzeniowe przednie', 'sznur boczny', 'korzeń brzuszny', 'zwój rdzeniowy', 'korzeń grzbietowy', 'pień nerwu rdzeniowego', 'nici korzeniowe'], tel=dict(cel=(0, -67, 1404), szer=38, wys=54), pion=dict(cel=(0, -67, 1404), szer=48, wys=56))
 O.dodaj_widok('stozek', 'stożek i ogon koński', az=190, el=6, cel=(0, -58, 968), szer=320, wys=212, gleb=False, tlo={**P0, **tak(*CALY, *OKNO)}, podpisy=['stożek rdzeniowy', 'ogon koński', 'nić końcowa', 'nić opony twardej', 'zwój rdzeniowy', 'nerwy lędźwiowe', 'nerwy krzyżowe', 'część krzyżowa rdzenia kręgowego'], tel=dict(cel=(0, -58, 985), szer=120, wys=220), pion=dict(cel=(0, -58, 985), szer=150, wys=220))
-[O.B[i].update(cale=1) for i in (*CALY, 'nr-segmenty', 'nr-kregi')]
+[O.B[i].update(cale=1) for i in (*CALY, 'nr-segmenty', 'nr-kregi', 'nr-segmenty-d', 'nr-kregi-d')]
 O._znajdz('kregi')['poziom'] = 2                                                    # tło bez podpisu: ma być widać także z daleka (widok 31 par w o-tulow)
 if __name__ == '__main__': zapisz_r(O)

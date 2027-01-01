@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wnętrze rdzenia jako bryły → ../bryly/rdzen_slupy.npz: słupy istoty szarej i jądra (w całości i w trzech dłuższych odcinkach), klocek szyjny z warstwami na różnej wysokości, pęczki włókien dróg, plastry czterech poziomów, kanał i komora końcowa."""
+"""Wnętrze rdzenia jako bryły → ../bryly/rdzen_slupy.npz: słupy istoty szarej i jądra (w całości; trzy krótkie odcinki do widoków liczy licz_odcinki.py), klocek szyjny z warstwami na różnej wysokości, pęczki włókien dróg, plastry czterech poziomów, kanał i komora końcowa."""
 import sys; from pathlib import Path; sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(Path(__file__).resolve().parent)]
 from _rdzen_siatki import *; from licz_przekroje import ROZ, ZC, SROD
 from skimage.draw import polygon2mask; from _bryly_wspolne import przytnij
@@ -45,11 +45,6 @@ from nerwy import slug as slug_
 # ——— w całości, na swoim miejscu ———
 istota('gs', 1477, 1040, 4.2); jadra_('gs', 1477, 1050, 1.5); W['gs-komora'] = d_(*slup(zz(1050.5, 1039, .8), komora))
 X, N, a, UV = powierzchnia(zz(1477.5, 1035.5, 5.), 15, 3); v, t = plat_pol(X); n = N.reshape(-1, 3); W['gs-zarys'] = dict(v=v, t=zwrot(v, t, n), n=n, a=a.ravel())
-# ——— trzy odcinki tej samej długości: szyjny, piersiowy, lędźwiowo-krzyżowy ———
-ODCINKI = {'c': (1446, 1364), 't': (1300, 1218), 's': (1121, 1039.6)}
-for o, (g, d) in ODCINKI.items():
-    istota('od-'+o, g, d, 2.); jadra_('od-'+o, g, d, 1.1); X, N, a, UV = powierzchnia(zz(g, d, 3.4), 18, 4); v, t = plat_pol(X); n = N.reshape(-1, 3); W[f'od-{o}-zarys'] = dict(v=v, t=zwrot(v, t, n), n=n, a=a.ravel())
-W['od-s-komora'] = d_(*slup(zz(1050.5, 1039, .6), komora))
 # ——— klocek szyjny: pod spodem cały rdzeń, wyżej same słupy, najwyżej jądra ———
 KG, KS, KJ, KD = 1404., 1414.5, 1419.5, 1377.
 for n, f in SZA.items(): 
