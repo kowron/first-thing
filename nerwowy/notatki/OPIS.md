@@ -1,6 +1,14 @@
 # Zakładka „Notatki” – opis techniczny
 
-Jak pisać źródła: `FORMAT.md`. Wymagania właściciela: `../UWAGI_DO_NOTATEK.md`, `DECYZJE.md`. Wygląd: `wizja/zakladka-notatki.jpg`.
+Jak pisać źródła: `FORMAT.md`. Wymagania właściciela: `../U
+| Co | Kiedy | Ile |
+|---|---|---|
+| tekst rozdziału z rycinami SVG | otwarcie rozdziału | 7–20 KB |
+| schematy: kod i pierwszy rysunek | pierwszy schemat | ok. 660 KB, następne tylko swój rysunek |
+| silnik, lekkie ciało i pierwsza okolica | pierwsza plansza | ok. 2,3 MB |
+| następna okolica | pierwszy raz w niej | ok. 1–1,2 MB; kolejna rycina z tej samej okolicy nic |
+
+Zdjęcia przekrojów pobierają się tylko dla widoków, których rycina używa. Powtórnie otwarta okolica bierze pliki z pamięci przeglądarki._DO_NOTATEK.md`, `DECYZJE.md`. Wygląd: `wizja/zakladka-notatki.jpg`.
 
 ## 1. Pliki i składanie
 
@@ -57,13 +65,30 @@ Noc (księżyc przy tematach) dotyczy tylko tej zakładki – reszta strony robo
 - Schematy nie potrzebują silnika: `schematy.js`, `atlas.css` i paczka rysunków. W panelu używają układu na wąski tablet, lekko pomniejszonego; osiem schematów-wież (drogi przez piętra) ma jeden układ i w panelu drobniejsze napisy.
 - Ekran „Oko” (`o-galka-oczna`, `o-miesnie-oka`) ma w atlasie osobny silnik. Format go jeszcze nie przyjmuje – do dorobienia przed zmysłami.
 
-**Ile to waży** (po spakowaniu, pobierane raz): WAGI
+**Ile to waży** (po spakowaniu, pobierane raz): 
+| Co | Kiedy | Ile |
+|---|---|---|
+| tekst rozdziału z rycinami SVG | otwarcie rozdziału | 7–20 KB |
+| schematy: kod i pierwszy rysunek | pierwszy schemat | ok. 660 KB, następne tylko swój rysunek |
+| silnik, lekkie ciało i pierwsza okolica | pierwsza plansza | ok. 2,3 MB |
+| następna okolica | pierwszy raz w niej | ok. 1–1,2 MB; kolejna rycina z tej samej okolicy nic |
+
+Zdjęcia przekrojów pobierają się tylko dla widoków, których rycina używa. Powtórnie otwarta okolica bierze pliki z pamięci przeglądarki.
 
 ## 6. Próby
 
 `python3 notatki/zbuduj.py --probny --do TMP`, podłożyć jako `notatki/` w wydaniu, potem `node notatki/proby/zakladka.mjs WYDANIE [katalog na zrzuty]`.
 
-WYNIKI
+Ostatni przebieg (Chromium bez karty graficznej, więc czasy tylko do porównań), 1660×842, 1054×535, 840×1344, 360×780, prawdziwe zdarzenia dotyku: wszystko przeszło.
+
+| | |
+|---|---|
+| tekst po dotknięciu zakładki | 0,2–0,35 s |
+| pierwsza plansza gotowa | 3,3–3,7 s |
+| zmiana planszy na inną okolicę, mediana i najdłuższa | 2,2 i 4,5 s |
+| pamięć po 20, 40 i 60 zmianach plansz (20 okolic w kółko) | 86, 84, 83 MB; 836 tys. trójkątów, 12 paczek – bez wzrostu |
+
+Starsze próby strony działu i atlasu przed i po: bez różnic (`wym`, `lac`, `skoki`, `odslon`, `wszedzie`, `osadzenie`, `nazwiska`). `baza.js`, `baza2.js` i `osadzenie.mjs` kończą się przedwcześnie także na starej stronie – opisują dawny wygląd zakładki Atlas.
 
 ## 7. Ograniczenia
 
