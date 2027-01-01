@@ -7,7 +7,7 @@ import { KULA_GLSL } from './kule.js';
 import { CIEN_GLSL } from './cien.js';
 import { TKANKA_GLSL } from './tkanka.js';
 
-export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, wilgotność (0 = zwykła)] [barwa cienia rgb, –] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, 1 = nie tnij]
+export const KOL_BRYL = 5;                                                   // [krycie pełnej bryły, wyróżnienie, przygaszenie, krycie szkła] [barwa rgb, wilgotność (0 = zwykła)] [barwa cienia rgb, siła plamek tkanki (0 = zwykła)] [ścięgno rgb, rodzaj: ma włókna + 2 × kula + 8 × materiał] [przesunięcie x y z mm, 1 = nie tnij]
 const ATR = ['aP', 'aN', 'aS', 'aW'];
 const VS = `${STAN_GLSL}
 in vec3 aP;in vec4 aN;in vec4 aS;in vec4 aW;uniform mat4 uPV,uV;uniform sampler2D uStan;uniform float uNr0;
@@ -36,7 +36,7 @@ vec3 cieniuj(vec3 N,vec3 V){float q=vE.w+.01,tl=mod(floor(q*.5),4.),ro=floor(q*.
  if(ro==11.&&uObrM>0.){vec2 uo=vec2(dot(vL.xy,vec2(65280.,255.)),dot(vL.zw,vec2(65280.,255.)))/65535.,tx=uo*vec2(textureSize(uObr,0));vec4 o=texture(uObr,uo);b=o.rgb;N=rzezba(N,o.a,uObrM*smoothstep(.06,.34,max(length(dFdx(tx)),length(dFdy(tx)))));}                       // malowana powierzchnia cięcia; przy bardzo dużym zbliżeniu (kilkanaście pikseli ekranu na punkt obrazu) rzeźba gaśnie, żeby nie było widać jej schodków
  if(ro==8.)b=mix(b,vE.rgb,vC.y);                                                                                                  // tkanka dwubarwna: druga barwa według pola w bryły
  if(ro==10.){float d=vC.y*20.,h=max(.55,fwidth(d)*.9),k=mix(mix(.40,.58,smoothstep(0.,9.,d))*(1.-.76*vA.z),.86,vA.y),l=(1.-smoothstep(h*.6,h*1.5,d))*(1.-.45*vA.z);b=mix(vE.rgb,vB.rgb,k);b=mix(b,mix(vE.rgb,vec3(1.),.45),l*.8);}         // pole na skórze: odcień nerwu położony na barwie skóry, słabszy przy granicy, a na samej granicy cienka jasna linia (w = odległość od niej, 1 = 20 mm)
- if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),ro>=8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
+ if(ro>=6.)return tkankaP(b*(1.+.16*(vC.z-.5)),a,N,V,vW,pow(vD.rgb,vec3(2.2)),mat3(uV),vD.w>0.?vD.w:ro>=8.?.42:1.);                                              // tkanka: matowa, z ziarnem i wilgotnym połyskiem (tkanka.js)
  if(ro==4.)return b*mix(.72,1.,a);                                                                                              // pole na przekroju: płaska, czysta barwa
  if(uKuleM>0.)return kula(tl,N,V)*b*pow(mix(vD.rgb,vec3(1.),mix(1.,a,.92)),vec3(2.2))*(1.+.12*(vC.z-.5));
  vec3 L=normalize(uSwiatlo);float d=clamp((dot(N,L)+.4)/1.4,0.,1.);return b*mix(pow(vD.rgb,vec3(2.2)),vec3(1.),a)*(mix(uZiemia,uNiebo,N.y*.5+.5)*.62+d*d*(3.-2.*d)*uJasnB+max(dot(N,normalize(uSwiatlo2)),0.)*.14);}

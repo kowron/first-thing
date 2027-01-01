@@ -42,7 +42,7 @@ void main(){tnij(vW);
   float bl=smoothstep(3.2,9.,R)*vF,q=vA.z*6.28318,o=sin(q*7.+vA.y*.035)*.55+sin(q*13.-vA.y*.05+1.7)*.3+sin(q*23.+vA.y*.02)*.15,do_=cos(q*7.+vA.y*.035)*.55+cos(q*13.-vA.y*.05+1.7)*.45+cos(q*23.+vA.y*.02)*.4;
   N=normalize(n0+B*do_*.30*bl);N=normalize(mix(N,normalize(V+vec3(-.12,.22,0.)),smoothstep(1.7,.7,R)*.75));      // bardzo cienkie nici: równa barwa zamiast migotania
   c=kula(vH.z,N,V);c*=pow(1.-.16*bl*(.5-.5*o),2.2);c+=.05*bl*smoothstep(.2,1.,sin(vA.y*.55+sin(q*3.+vA.y*.04)*1.6+sin(vA.y*.13)*2.));
-  c*=pow(mix(1.,mix(.62,.9,uNoc),pow(1.-nv,2.6)),2.2)*vB.rgb;p=kula(0.,N,V);                    // ciemniejszy brzeg trzyma nerw na jasnym tle bez obrysu
+  c*=pow(mix(1.,uBrzeg>0.?uBrzeg:mix(.62,.9,uNoc),pow(1.-nv,2.6)),2.2)*vB.rgb;p=kula(0.,N,V);                    // ciemniejszy brzeg trzyma nerw na jasnym tle bez obrysu
  }else{
   float wl=uWlokna*smoothstep(7.,26.,R);if(wl>.001){float f=vA.z*6.2832*uWlGest+sin(vA.y*.11+vB.x*9.)*1.6;N=normalize(N+B*(sin(f)*.6+sin(f*2.31+vA.y*.07)*.4)*wl);}
   vec3 L=normalize(uSwiatlo),H=normalize(L+V);float d=clamp((dot(N,L)+.45)/1.45,0.,1.);c=vB.rgb*(mix(uZiemia,uNiebo,N.y*.5+.5)*.55+d*d*(3.-2.*d)*uJasn+clamp(dot(N,normalize(uSwiatlo2)),0.,1.)*.18);

@@ -2,6 +2,9 @@
 // Można też stroić na żywo w konsoli próbnej strony: atlas.wyglad({ szklo: { calosc: { klatka: .3 } } })
 // Barwy: '#RRGGBB'. Moce i krycie: 0–1. Grubości: piksele CSS albo mm (podane przy każdej). Barwy przycisków, kart i schematów są osobno, w silnik/powloka/zmienne.css.
 
+/** preparaty do natura.okolice: klatka piersiowa otwarta od przodu (bez mostka i chrząstek żebrowych), okolice poniżej szyi bez głowy, a w szyi głębokiej z czaszki tylko kości, spod których wychodzą nerwy IX–XII */
+const BEZ_GLOWY = { czaszka: 'brak', twarz: 'brak', mozg: 'brak' }, PODSTAWA = { ...BEZ_GLOWY, 'kosc-potyliczna': 'pelny', 'kosc-skroniowa': 'pelny' }, OTWARTA_KLATKA = { 'chrzastka-zebrowa-*': 'brak', '*-mostka': 'brak', 'wyrostek-mieczykowaty': 'brak' };
+
 export const WYGLAD = {
   motyw: 'dzien',
 
@@ -11,6 +14,22 @@ export const WYGLAD = {
     wlaczone: true, nerwAutonomiczny: '#E9C2A6',
     material: { kosc: 'porcelana', chrzastka: 'porcelana', skora: 'ametyst', oko: 'porcelana', narzad: 'miesien', naczynie: 'miesien', zyla: 'miesien', miesien: 'miesien', sciegno: 'porcelana', mozg: 'ametyst', rdzen: 'ametyst', jadro: 'porcelana', wlokna: 'zloto', plyn: 'porcelana', opona: 'porcelana', biala: 'porcelana', pasmo: 'porcelana', ciecie: 'porcelana', tkanka: 'porcelana' },
     barwy: { chrzastka: '#EEF0FA', miesien: '#EC859D', sciegno: '#F6EFEA', narzad: '#EBC2B4', naczynie: '#D8707C', zyla: '#8FA2D8', jadro: '#A78BE6', plyn: '#8FD3E6', biala: '#FBF1DF', pasmo: '#F1BE4C' },
+  },
+
+  // KOŚĆ JAK KOŚĆ: na całej postaci i w okolicach obwodowych (szyja, tułów, kończyny) kości, chrząstki, narządy i naczynia postaci mają naturalne barwy (motywy.*.natura) i matowy materiał tkanki zamiast liliowej porcelany.
+  // JEDNO USTAWIENIE COFAJĄCE: wlaczona: false – wraca dawny wygląd. Nie dotyczy okolic mózgowia i zmysłów, sylwetki ciała, map skóry ani brył, którym widok nadał własną barwę (mięśnie według nerwu)
+  // Kości, którym plik okolicy (tlo=) albo szklo.* daje krycie szkła, stoją wtedy pełne. okolice – wyjątki w pierwszym widoku okolicy: co zdjąć z preparatu ('brak') albo zostawić przejrzyste (liczba), żeby kość nie zasłaniała nerwów; klucz jak w tlo=, a „bryła|L” to jedna strona
+  natura: {
+    wlaczona: true, grupy: ['kosc', 'chrzastka', 'narzad', 'zenskie', 'naczynie', 'zyla'],                                                           // mięśnie zostają po staremu: różowe szkło warstwy „mięśnie” i barwy według nerwu są oznaczeniem, a naturalny brąz w szkle wyglądał brudno
+    gdzie: ['o-cala-postac', 'o-twarz', 'o-szyja-gleboka', 'o-szyja-splot-szyjny', 'o-splot-ramienny', 'o-ramie-i-przedramie', 'o-reka', 'o-klatka-piersiowa', 'o-tulow', 'o-jama-brzuszna', 'o-uklad-autonomiczny', 'o-splot-ledzwiowo-krzyzowy', 'o-miednica-i-krocze', 'o-udo', 'o-podudzie', 'o-stopa'],      // okolice, których to dotyczy (i cała postać); nowa okolica obwodowa dopisuje się tutaj. Twarz miała już naturalną kość – dostaje tylko wspólny ton
+    okolice: {
+      calosc: { czaszka: .2 },
+      'o-szyja-gleboka': { ...PODSTAWA, klatka: 'brak' }, 'o-szyja-splot-szyjny': { mozg: 'brak', 'chrzastki-nosa': 'brak', 'malzowina-uszna': 'brak' },
+      'o-splot-ramienny': BEZ_GLOWY, 'o-tulow': BEZ_GLOWY, 'o-ramie-i-przedramie': BEZ_GLOWY,
+      'o-klatka-piersiowa': { ...BEZ_GLOWY, ...OTWARTA_KLATKA, kosci_reki: 'brak' }, 'o-uklad-autonomiczny': { ...BEZ_GLOWY, ...OTWARTA_KLATKA },
+      'o-splot-ledzwiowo-krzyzowy': { kosci_reki: 'brak' }, 'o-reka': { kosci_nogi: 'brak' },
+      'o-miednica-i-krocze': { 'kosc-miedniczna|L': 'brak', 'kosc-udowa|L': 'brak', mozg: 'brak' },
+    },
   },
 
   // widok wyjściowy: nigdy na wprost (mózgowie widziane dokładnie z przodu przypomina maskę)
@@ -56,6 +75,8 @@ export const WYGLAD = {
       tkanka: { otoczenie: .56, swiatlo: .62, wilgoc: 1, zdjecie: '#FFFFFF' },                                                          // materiał „tkanka” i zdjęcia przekrojów: światło rozproszone, światło główne, wilgotny połysk, jasność zdjęcia
       skora: { barwa: '#7E5FBF', moc: .62, blysk: .85, blyskMoc: .22 }, szkloMozgu: { blysk: .7, blyskMoc: .3 },                                                               // cienka błona szkła: brzeg i odbicia, środek prawie pusty
       cienNerwu: { barwa: '#7A5A86', moc: .62 },                                                                                         // miękki cień, dzięki któremu nerw leży na kości, a nie jest na niej namalowany
+      // naturalne barwy brył postaci (natura.wlaczona); kość trochę chłodniejsza i ciemniejsza od bieli, żeby złoty nerw był na niej najjaśniejszy i najbardziej nasycony. cien – barwa zagłębień, wilgoc – połysk kości (1 – mokra tkanka, .01 – całkiem matowa), plamki – siła plamek na kości, brzegNerwu – jasność brzegu nerwu (mniej = ciemniejszy obrys), przezKosc – blada nić nerwu schowanego za kością
+      natura: { barwy: { kosc: '#DCCFBA', zab: '#ECE6D9', chrzastka: '#CFD8DC', narzad: '#BE8577', zenskie: '#BE8577', naczynie: '#B23A40', zyla: '#5D6EA6' }, cien: '#7E5E4C', wilgoc: .25, plamki: .45, brzegNerwu: .44, przezKosc: .15 },
       wyroznionaBryla: { barwa: '#EE7F9B', moc: .35 }, przygaszonaBryla: { barwa: '#E4DDED', moc: .3, tlo: '#CFC2E4', jasnosc: .9, odbarwienie: .62 },
       pole: { barwa: '#2C6BC9', wypelnienie: .22, obrysPx: 2.6 },                                                                        // skóra, którą czuje wybrany nerw
       mapa: { fuga: '#FFFFFF', fugaPx: 3.4, barwy: ['#2F6FCB', '#7FB2EE', '#4C8ADD', '#A9CCF5', '#2459AE', '#6AA3E8'] },                 // głębokość „skóra”: pola wszystkich nerwów w odcieniach fajansu z białą fugą
@@ -74,6 +95,7 @@ export const WYGLAD = {
       tkanka: { otoczenie: .34, swiatlo: .60, wilgoc: .9, zdjecie: '#E2D8DC' },
       skora: { barwa: '#9C7BFF', moc: .55, blysk: .5, blyskMoc: .12 }, szkloMozgu: { blysk: .12, blyskMoc: .1 },
       cienNerwu: { barwa: '#0A0418', moc: .75 },
+      natura: { barwy: { kosc: '#B4A797', zab: '#C6BEB2', chrzastka: '#A2A8AC', narzad: '#A06F65', zenskie: '#A06F65', naczynie: '#A8363E', zyla: '#566AA8' }, cien: '#5A443E', wilgoc: .2, plamki: .45, brzegNerwu: .6, przezKosc: .16 },
       wyroznionaBryla: { barwa: '#E8607F', moc: .45 }, przygaszonaBryla: { barwa: '#4A3D6C', moc: .35, tlo: '#3A2A62', jasnosc: .42, odbarwienie: .55 },
       pole: { barwa: '#5FA0F5', wypelnienie: .26, obrysPx: 2.6 },
       mapa: { fuga: '#1A0F36', fugaPx: 3.4, barwy: ['#3D7BD8', '#8CBBF2', '#5B97E6', '#B4D3F8', '#3064BE', '#78ADEE'] },

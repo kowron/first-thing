@@ -69,7 +69,7 @@ export const Odkrywanie = {
   tloCele(odRazu) {
     this.barwyWidoku(); const w = this.zlozWarstwy(), S = this.W.szklo, y = this.wyb, mi = y && y.miesnie, bry = y && y.bryly && y.bryly.size ? y.bryly : null, zmLod = this.lodOst !== this.lodWys, puste = this.tryb !== 'uklad' && !this.sk, q = this.sk && this.zWidokiem(this.okolicaTeraz()), bokL = !!(q && q.bok === 'L'), prawa = q && q.prawa, rys = q && q.ciecie ? this.naMiejscu() : false, zdj = !!this.zdjTeraz(); this.prawaS = typeof prawa === 'number'; this.lodOst = this.lodWys;
     // klucz z „=” na początku dotyczy samej bryły, gdy tak samo nazywa się nerw (nerw wzrokowy ze skrzyżowaniem)
-    const wprost = B => { let v = w['=' + B.id] ?? w[B.id]; if (v == null && B.wl) v = w[this.brylaStruktura(B)]; if (v == null) for (const [r, x] of this.wzory) if (r.test(B.id)) return x; return v; };
+    const wprost = B => { let v = w['=' + B.id] ?? w[B.k] ?? w[B.id]; if (v == null && B.wl) v = w[this.brylaStruktura(B)]; if (v == null) for (const [r, x] of this.wzory) if (r.test(B.id)) return x; return v; };
     // własne bryły: każda warstwa ustawień po kolei, od najważniejszej – nazwa bryły, struktury, grupy (kora, pien, komory…), wzór
     const wprostWl = B => this.tloWlasnej(B);
     // bryła z cudzego pliku, której okolica nie wymienia w tlo: przechodząca tędy – cień (.16), znana tylko z przekroju – ukryta
@@ -91,7 +91,7 @@ export const Odkrywanie = {
         if (sam) s = 'pelny'; else if (swoj) s = B.war === 'miesien' ? this.wybM ?? this.W.poWyborze.miesnie : 'pelny'; else if (B.war === 'miesien') { s = wl != null ? wl : 'brak'; pr = 1; }
         else if (B.war !== 'skora') {
           // reszta modelu przygasa, ale zostaje pełna; przejrzyste robi się tylko to, co zasłania wybraną strukturę (zaslony.js). Pole wybSzklo=1: po staremu, cała reszta jako szkło
-          const cos = (bry || (q && q.podstawa)) && s !== 'brak', mozg = B.war === 'mozg' && !B.wl; pr = 1; if (cos && (szklo || !this.sk) && (B.wl || mozg)) s = B.wl ? Math.min(s === 'pelny' ? 1 : +s || 0, B.baza && SZKIELET[B.gr] ? .12 : .2) : Math.min(S.domyslne.mozg, s === 'pelny' || s === 'duch' ? 1 : s); else if (mozg && s === 'pelny' && y.czaszkowy) s = S.domyslne.mozg;
+          const cos = (bry || (q && q.podstawa) || (this.wNatP && this.sk && KOSTNE.includes(B.war))) && s !== 'brak', mozg = B.war === 'mozg' && !B.wl; pr = 1; if (cos && (szklo || !this.sk) && (B.wl || mozg)) s = B.wl ? Math.min(s === 'pelny' ? 1 : +s || 0, B.baza && SZKIELET[B.gr] ? .12 : .2) : Math.min(S.domyslne.mozg, s === 'pelny' || s === 'duch' ? 1 : s); else if (mozg && s === 'pelny' && y.czaszkowy) s = S.domyslne.mozg;
           else if (cos && s === 'pelny') { B.zas = B.wl && SZKIELET[B.gr] ? 2 : 1; if (zas && zas.has(B.k)) s = B.zas === 2 ? .14 : .22; }
         }
       } else if (B.str === 'P' && this.W.jednaStrona.includes(B.war) && wl == null) s = 'brak';
