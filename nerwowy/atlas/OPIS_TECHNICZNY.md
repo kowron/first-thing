@@ -288,6 +288,8 @@ Widok „warstwy” to oryginalne oko ze wzorca wyglądu (`wizja/src/3d/oko.js`,
 
 **Budowanie.** `node oko/buduj.mjs` składa `oko.js` z `oko.css` (198 KB po spakowaniu, w tym three.js) i `oczodol.js` (353 KB, pobierany przy pierwszym wejściu do oczodołu); `zbuduj.py strona` i `wydanie` robią to same i kładą je w `atlas/oko/`. Okno próbne: `index.html?okolica=o-galka-oczna&wybrana=soczewka`, `?okolica=o-miesnie-oka`.
 
+**Widok „nerwy” oczodołu** nie ma szkła: mięśnie leżące głębiej są z tkanki, a trzy zasłaniające (prosty górny, prosty boczny, skośny górny) są odcięte płaszczyzną czołową przy gałce – pole widoku `kikut: {mięsień: z}` w `oko/src/widoki.js`. Nerw wzrokowy ma tu osłonkę rozciętą wzdłuż (`rynna()` w `oczodol.js`; `tylkoW`/`bezW` – bryła tylko w tym widoku albo poza nim). Po wyborze sąsiednie nerwy bledną lekko, reszta jak wszędzie. `kot: {struktura: [[x, y, z], …]}` – gdzie w danym widoku staje kropka podpisu.
+
 **Droga.** Dotknięcie warstwy przybliża ją i podpisuje jej części; strzałka cofa o jeden wybór, a potem do atlasu. Karta ma przejście na schemat, a przy nerwach także „Pokaż na postaci” – do okolicy `o-oczodol`, skąd strzałka wraca do tego samego nerwu w oku. Z `o-oczodol` do mięśni prowadzi przycisk „Mięśnie oka”. Ze schematu do oka: „Pokaż w oku” – tylko przy strukturach, których nie ma na postaci.
 
 **Osobno od atlasu:** `AtlasOko.otworz(element, { motyw, bez, jezyk: () => 'pl', struktura, widok, ui: { h, rysujKarte }, przyciski, dane: nazwa => obietnica, na: { wybor, widok, blad } })` zwraca `{ wybierz(id), widok(nazwa), rozloz(0…1), cofnij(), motyw(m), diag(), zwolnij() }`.
