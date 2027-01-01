@@ -10,7 +10,7 @@ Otaczają go trzy **opony** i płyn mózgowo-rdzeniowy. Od zewnątrz ku wnętrzu
 
 Między oponami a ścianą kanału kręgowego leży wiotka tkanka łączna i tłuszczowa ze splotami żylnymi. Chroni ona rdzeń przed uciskiem podczas ruchów kręgosłupa.
 
-**Górna granica.** W otworze wielkim rdzeń łączy się z dolną częścią mózgowia – rdzeniem przedłużonym. Nie ma między nimi ścisłego odgraniczenia, dlatego przyjmuje się umowną płaszczyznę poziomą. Prowadzi się ją przez miejsce odejścia najwyższych włókien pierwszego nerwu rdzeniowego albo przez dolny brzeg [skrzyżowania piramid](18-rdzen-przedluzony-most#rp-brzuszna). Z tyłu płaszczyzna ta przechodzi przez górny brzeg kręgu szczytowego, a z przodu przez środek zęba kręgu obrotowego.
+**Górna granica.** W otworze wielkim rdzeń łączy się z dolną częścią mózgowia – rdzeniem przedłużonym. Nie ma między nimi ścisłego odgraniczenia, dlatego przyjmuje się umowną płaszczyznę poziomą. Prowadzi się ją przez miejsce odejścia najwyższych włókien pierwszego nerwu rdzeniowego albo przez dolny brzeg [skrzyżowania piramid](18-rdzen-przedluzony-most#rp-brzuszna). Płaszczyzna ta trafia z tyłu na górny brzeg kręgu szczytowego, z przodu zaś na środek zęba kręgu obrotowego. W rzeczywistości najniższe wiązki skrzyżowania piramid leżą nieco poniżej niej, a najwyższe włókna pierwszego nerwu rdzeniowego nieco powyżej.
 
 **Dolna granica.** U dołu rdzeń zwęża się i kończy stożkiem rdzeniowym, najczęściej na jednym z tych poziomów:
 
@@ -34,7 +34,7 @@ Jeszcze niżej, w przedłużeniu stożka, biegnie już tylko szczątkowy odcinek
 ### Kształt i zgrubienia (s. 59) {#ksztalt}
 Rdzeń kręgowy wygląda jak długi walec, lekko spłaszczony od przodu ku tyłowi. Nie wszędzie jest jednakowo gruby: w dwóch miejscach rozszerza się wrzecionowato, a między tymi rozszerzeniami ciągnie się długi, węższy odcinek piersiowy.
 
-| Zgrubienie | Gdzie leży | Gdzie jest najgrubsze | Co jest za nim |
+| Zgrubienie | Gdzie leży | Gdzie jest najgrubsze | Co jest dalej |
 | **szyjne** (*intumescentia cervicalis*) | od III kręgu szyjnego do I piersiowego | na wysokości V i VI kręgu szyjnego | u góry rdzeń się zwęża i w otworze wielkim przechodzi w rdzeń przedłużony |
 | **lędźwiowe** (*intumescentia lumbalis*) | od X kręgu piersiowego do I lędźwiowego | na wysokości XII kręgu piersiowego | u dołu zwęża się w stożek rdzeniowy |
 
@@ -77,7 +77,7 @@ Wzdłuż rdzenia biegną bruzdy, które dzielą jego powierzchnię na sześć **
 @rycina rdzen-powierzchnia-numery | Odcinek rdzenia kręgowego (*medulla spinalis*) z przodu i z tyłu; numery w kolejności tabeli, od przodu ku tyłowi.
   rodzaj: obraz
 
-Przód i tył różnią się więc jednym szczegółem. Nici korzeni brzusznych nie wychodzą w jednej linii: część leży bliżej środka, część bardziej z boku, dlatego tworzą nie bruzdę, lecz pasmo. Dawna nazwa „bruzda boczna przednia” (*sulcus lateralis anterior*) jest myląca, bo prawdziwego wgłębienia tam nie ma. Z tyłu jest odwrotnie – miejsce wejścia korzeni grzbietowych naprawdę jest zagłębione.
+Oba pola korzeniowe wyglądają inaczej. Nici korzeni brzusznych nie wychodzą w jednej linii: część leży bliżej środka, część bardziej z boku, dlatego tworzą nie bruzdę, lecz pasmo. Dawna nazwa „bruzda boczna przednia” (*sulcus lateralis anterior*) jest myląca, bo prawdziwego wgłębienia tam nie ma. Z tyłu jest odwrotnie – miejsce wejścia korzeni grzbietowych naprawdę jest zagłębione.
 
 @rycina rdzen-powierzchnia | Odcinek rdzenia od tyłu: bruzdy, sznur tylny (*funiculus posterior*) i nici korzeni grzbietowych.
   rodzaj: plansza
@@ -136,7 +136,7 @@ Segmenty piersiowe są dłuższe i cieńsze od szyjnych, lędźwiowych i górnyc
   widok: s-neuromery-a-kregi
 
 ### ~ Segmenty a kręgi (s. 66–67) {#segmenty-a-kregi}
-Wskutek [pozornego wstępowania rdzenia](#korzenie) każda jego część jest krótsza od swojego odcinka kanału kręgowego. Najbardziej skrócone są części krzyżowa i lędźwiowa, mniej szyjna, najmniej piersiowa. Dlatego segmenty i początki korzeni leżą wyżej niż odpowiadające im kręgi. Końce wyrostków kolczystych większości kręgów sięgają niżej niż trzony, więc w stosunku do wyrostków przesunięcie jest na ogół jeszcze większe.
+Wskutek [pozornego wstępowania rdzenia](#korzenie) każda jego część jest krótsza od swojego odcinka kanału kręgowego. Najbardziej skrócone są części krzyżowa i lędźwiowa, mniej szyjna, najmniej piersiowa, choć i w niej skrócenie jest dość znaczne. Dlatego segmenty i początki korzeni leżą wyżej niż odpowiadające im kręgi. Końce wyrostków kolczystych większości kręgów sięgają niżej niż trzony, więc w stosunku do wyrostków przesunięcie jest na ogół jeszcze większe.
 
 @tabela Gdzie leżą segmenty rdzenia
 | Segmenty | Względem trzonów kręgów | Względem wyrostków kolczystych |
@@ -177,7 +177,7 @@ Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery 
 @pojecie słup | słupa, słupy, słupów, słupami, słupem
 >? [Róg a słup] Rogi widać tylko na przekroju. W rzeczywistości są to długie, pionowe listwy istoty szarej, które ciągną się wzdłuż rdzenia i nazywają się **słupami** (*columnae*). Rogowi przedniemu odpowiada słup przedni (*columna anterior*), tylnemu – tylny (*columna posterior*), a bocznemu – boczny (*columna lateralis*).
 
-@rycina przekroj-rdzenia | Przekrój poprzeczny rdzenia kręgowego: rogi istoty szarej (*substantia grisea*) i sznury istoty białej.
+@rycina przekroj-rdzenia | Przekrój poprzeczny rdzenia kręgowego: rogi istoty szarej (*substantia grisea*) i sznury istoty białej. Przód jest na dole.
   rodzaj: schemat
   schemat: s-przekroj-rdzenia
   nalezy: przekroj, istota-biala, rog-przedni, rog-tylny, istota-posrednia, blaszki
@@ -204,6 +204,8 @@ Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery 
 
 Szyjka i większa część głowy wyglądają jak zwykła istota szara. W szczycie i częściowo po obu stronach głowy leży natomiast jednolita, połyskliwa masa – **istota galaretowata** (*substantia gelatinosa*). Na przekroju przypomina półksiężyc albo odwróconą literę V i swoimi ramionami obejmuje głowę rogu. W zgrubieniach jest silnie rozwinięta i zajmuje znaczną część rogu tylnego. W części piersiowej to tylko wąskie pasmo, które otacza róg od tyłu i z boków.
 
+@pojecie droga grzbietowo-boczna | drogi grzbietowo-bocznej, drogę grzbietowo-boczną, drogą grzbietowo-boczną, drodze grzbietowo-bocznej
+@pojecie twór siatkowaty | tworu siatkowatego, tworze siatkowatym
 Granice rogu tylnego:
 
 - **przyśrodkowa**, od strony sznura tylnego – wyraźna; w części piersiowej uwypukla się w niej u podstawy [jądro piersiowe](#jadra);
@@ -283,13 +285,13 @@ Komórki nerwowe rdzenia dzieli się według tego, dokąd biegnie ich akson:
 Komórki skupiają się w jądra, na ogół niewyraźnie odgraniczone. Wszystkie jądra rogu przedniego są ruchowe (*nuclei motorii*).
 
 @tabela Jądra rdzenia kręgowego, od rogu przedniego do tylnego
-| Jądro | Nazwa łacińska | W których segmentach | Zadanie |
+| Jądro | Nazwa łacińska | W których segmentach | Zadanie, uwagi |
 | **Róg przedni: grupa przyśrodkowa** | | niemal cały rdzeń, bez niektórych segmentów lędźwiowych i krzyżowych | mięśnie grzbietu, prawdopodobnie też inne mięśnie tułowia |
-| > jądro przednio-przyśrodkowe | *nucleus anteromedialis* | jak cała grupa | większa, przednia część grupy |
-| > jądro tylno-przyśrodkowe | *nucleus posteromedialis* | jak cała grupa | mniejsza, tylna część grupy |
+| > jądro przednio-przyśrodkowe | *nucleus anteromedialis* | | większa, przednia część grupy |
+| > jądro tylno-przyśrodkowe | *nucleus posteromedialis* | | mniejsza, tylna część grupy |
 | **Róg przedni: grupa boczna** | | zgrubienie szyjne i lędźwiowe; w części piersiowej właściwie jej brak | wszystkie mięśnie kończyn |
-| > jądro przednio-boczne | *nucleus anterolateralis* | zgrubienia | uważa się, że mięśnie bliższych części kończyn |
-| > jądro tylno-boczne | *nucleus posterolateralis* | zgrubienia | uważa się, że mięśnie dalszych części kończyn |
+| > jądro przednio-boczne | *nucleus anterolateralis* | zgrubienia | leży z przodu – uważa się, że dla mięśni bliższych części kończyn |
+| > jądro tylno-boczne | *nucleus posterolateralis* | zgrubienia | leży z tyłu – uważa się, że dla mięśni dalszych części kończyn |
 | > jądro zatylno-boczne | *nucleus retroposterolateralis* | zgrubienia | jak tylno-boczne |
 | **Róg przedni: grupa środkowa** – jądro środkowe | *nucleus centralis* | wyraźne tylko w niektórych odcinkach obu zgrubień | w części szyjnej – przepona; w lędźwiowo-krzyżowej nie wiadomo |
 | **Róg przedni: jądro części rdzeniowej n. dodatkowego** | | część szyjna | część rdzeniowa n. dodatkowego |
@@ -306,10 +308,10 @@ Komórki skupiają się w jądra, na ogół niewyraźnie odgraniczone. Wszystkie
   nalezy: jadra, typy-komorek, jadra-rogu-przedniego, jadra-rogu-tylnego
 
 ### Jądra rogu przedniego (s. 76–78) {#jadra-rogu-przedniego}
-Najbardziej typowe dla rogu przedniego są duże **komórki ruchowe typu α**. Ich grube aksony biegną przez korzenie brzuszne do płytek ruchowych w mięśniach poprzecznie prążkowanych. Mniejsze **komórki typu γ** unerwiają włókna śródwrzecionkowe tych mięśni. ~~Prawdopodobnie są jeszcze komórki typu β, które zaopatrują oba rodzaje włókien.~~ Komórek ruchowych jest więcej w zgrubieniach, a mniej w części piersiowej.
+Najbardziej typowe dla rogu przedniego są duże **komórki ruchowe typu α**. Ich grube aksony biegną przez korzenie brzuszne do płytek ruchowych w mięśniach poprzecznie prążkowanych. Mniejsze **komórki typu γ** unerwiają włókna mięśniowe śródwrzecionkowe, czyli te, które leżą we [wrzecionkach](14-drogi-rdzenia#receptory). ~~Prawdopodobnie są jeszcze komórki typu β, które zaopatrują i włókna śródwrzecionkowe, i zwykłe, pozawrzecionkowe.~~ Komórek ruchowych jest więcej w zgrubieniach, a mniej w części piersiowej.
 
 1. **Grupa przyśrodkowa** ciągnie się wzdłuż przyśrodkowego brzegu rogu przedniego.
-2. **Grupa boczna** jest znacznie większa. Na jednym przekroju widać zwykle tylko niektóre jej jądra.
+2. **Grupa boczna** jest znacznie większa. Jej trzy najważniejsze jądra są w tabeli. Na jednym przekroju widać zwykle tylko niektóre jej jądra.
 3. **Grupa środkowa** leży w głębi rogu przedniego i położeniem wiąże się z grupą boczną.
 4. **Komórki części rdzeniowej nerwu dodatkowego** leżą wzdłuż brzegu rogu przedniego.
 
@@ -331,8 +333,10 @@ W rogu tylnym leżą komórki sznurowe i wewnętrzne, ułożone w znacznej mierz
 
 Istota galaretowata i warstwa brzeżna mają ważny udział w mechanizmach czucia bólu.
 
+~ Pojedyncze komórki podobne do komórek jądra piersiowego spotyka się także w innych segmentach – w części szyjnej i krzyżowej.
+
 ### Jądra istoty pośredniej (s. 79–80) {#jadra-istoty-posredniej}
-**Jądro pośrednio-boczne** tworzą komórki korzeniowe istoty pośredniej bocznej; obok nich leżą tam liczne komórki sznurowe i wewnętrzne. **Jądro krzyżowe przywspółczulne** jest niezbyt wyraźnie odgraniczone. Oba opisuje podrozdział o [rogu bocznym](#rog-boczny).
+**Jądro pośrednio-boczne** tworzą komórki korzeniowe istoty pośredniej bocznej; obok nich leżą tam liczne komórki sznurowe i wewnętrzne. **Jądro krzyżowe przywspółczulne** jest niezbyt wyraźnie odgraniczone. Oba opisuje podrozdział o [rogu bocznym](#rog-boczny). ~~Niektórzy do jądra pośrednio-bocznego zaliczają też podobne komórki w segmentach krzyżowych.~~
 
 **Jądro pośrednio-przyśrodkowe** to komórki średnie i małe istoty pośredniej środkowej, które nie tworzą wyraźnie odgraniczonych jąder. Ma ono być ośrodkiem autonomicznym. Bardziej prawdopodobne jest jednak, że nie ma tu komórek korzeniowych, lecz tylko sznurowe i wewnętrzne.
 
@@ -345,9 +349,9 @@ Układ autonomiczny ma dwie części: współczulną i przywspółczulną. Na wi
 - **współczulne** – w części piersiowej i w sąsiednich segmentach szyjnym i lędźwiowych;
 - **przywspółczulne** – głównie, a może wyłącznie, w części krzyżowej.
 
-Jedne i drugie kierują najprostszymi czynnościami, na przykład miejscowym wydzielaniem potu albo zwężaniem naczyń w danym odcinku skóry. Bardziej złożone czynności scalają wyższe piętra: rdzeń przedłużony, podwzgórze i kora mózgu.
+Jedne i drugie kierują najprostszymi czynnościami, na przykład miejscowym wydzielaniem potu albo ruchami naczyń krwionośnych w danym odcinku skóry. Bardziej złożone czynności scalają wyższe piętra: rdzeń przedłużony, podwzgórze i kora mózgu.
 
-@rycina rog-boczny | Róg boczny (*cornu laterale*) i droga włókien współczulnych z rdzenia do zwoju i narządu.
+@rycina rog-boczny | Róg boczny (*cornu laterale*) na przekroju części piersiowej i włókna współczulne, które wychodzą z rdzenia do zwoju pnia współczulnego.
   rodzaj: schemat
   schemat: s-rog-boczny-rdzenia
 
@@ -361,7 +365,7 @@ Akson komórki ruchowej rogu przedniego biegnie bez przerwy aż do mięśnia szk
 
 Zwoje te leżą w pniu współczulnym, w splotach nerwowych albo w tkankach narządów. Dalszy ciąg jest w rozdziale o [układzie autonomicznym](72-autonomiczny#zasada).
 
-~ Z narządów wewnętrznych biegną też włókna dośrodkowe, czyli czuciowe. Wchodzą one do rdzenia przez korzenie grzbietowe, tak samo jak włókna ze skóry i narządów ruchu, i niczym się od nich nie różnią budową. Dlatego do układu autonomicznego zalicza się zwykle tylko włókna odśrodkowe.
+~ Z narządów wewnętrznych biegną też włókna dośrodkowe, czyli czuciowe. Wchodzą one do rdzenia przez korzenie grzbietowe, tak samo jak włókna ze skóry i narządów ruchu, i niczym się od nich nie różnią budową. Dlatego do układu autonomicznego zalicza się zwykle tylko włókna odśrodkowe: **wisceromotoryczne** do mięśni gładkich, **wydzielnicze** do gruczołów i włókna do mięśnia sercowego.
 
 ### Ośrodki i ich segmenty (s. 117–120) {#osrodki}
 @tabela Ośrodki autonomiczne rdzenia kręgowego

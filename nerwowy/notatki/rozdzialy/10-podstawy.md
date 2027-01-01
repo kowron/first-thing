@@ -91,9 +91,9 @@ Pod wpływem bodźca w receptorze i w komórkach nerwowych powstaje **impuls** �
 4. **neuron odśrodkowy** („ruchowy”) – pobudza narząd wykonawczy,
 5. **narząd wykonawczy** (efektor).
 
-U kręgowców łuk ma zasadniczo co najmniej dwa neurony: dośrodkowy i odśrodkowy. Na samych dwóch neuronach opierają się jednak tylko niektóre odruchy. Przeważnie między nie włącza się neuron kojarzeniowy, a często kilka, więc w odruchu biorą zwykle udział całe łańcuchy neuronów.
+U kręgowców łuk ma zasadniczo co najmniej dwa neurony: dośrodkowy i odśrodkowy. Na samych dwóch neuronach opierają się jednak tylko niektóre odruchy. Przeważnie między nie włącza się jeden neuron kojarzeniowy albo większa ich liczba, więc w odruchu biorą zwykle udział całe łańcuchy neuronów.
 
-@rycina luk-odruchowy | Łuk odruchowy: receptor, neuron dośrodkowy, kojarzeniowy, odśrodkowy (*neurocytus*) i narząd wykonawczy.
+@rycina luk-odruchowy | Dwa łuki odruchowe: z dwóch neuronów (*neurocyti*) i z neuronem kojarzeniowym między dośrodkowym a odśrodkowym. Od receptora do narządu wykonawczego.
   rodzaj: schemat
   schemat: s-luk-odruchowy
 
@@ -121,9 +121,9 @@ Komórki istoty szarej są rozproszone albo zebrane w grupy. Nazwa grupy zależy
 | **ośrodek nerwowy** | *centrum nervosum* | gdy chodzi o czynność, np. ośrodek oddychania, krążenia, ośrodki ruchowe i czuciowe |
 | **jądro** | *nucleus* | grupa komórek o podobnej budowie, którą da się oddzielić od sąsiednich |
 | **pole** albo **okolica** | *area, regio* | grupa bez wyraźnych granic |
-| **blaszka**, czyli **warstwa** | *lamina, stratum* | komórki ułożone cienką płytką |
+| **blaszka**, czyli **warstwa** | *lamina, stratum* | komórki ułożone cienką płytką, np. w korze mózgu |
 
-Znaczna część komórek to neurony o krótkich aksonach. Kończą się one zwykle w tym samym ośrodku, w którym leży ciało komórki, i przez liczne synapsy pobudzają albo hamują komórki w pobliżu. Tak powstają w ośrodkach złożone sieci neuronów. Neurony o długich aksonach przenoszą informacje daleko i łączą pracę różnych ośrodków.
+Znaczna część komórek to neurony o krótkich aksonach. Kończą się one zwykle w tym samym ośrodku, w którym leży ciało komórki, i przez liczne synapsy pobudzają albo hamują komórki w pobliżu. Tak w większości ośrodków powstają złożone sieci neuronów; pobudzają je albo hamują także impulsy, które dochodzą długimi aksonami z dalszych okolic. Neurony o długich aksonach przenoszą informacje daleko i łączą pracę różnych ośrodków.
 
 ### Drogi nerwowe (s. 21–22) {#drogi}
 @pojecie pęczek | pęczka, pęczki, pęczków, pęczkiem, pęczkami, pęczku
@@ -136,7 +136,7 @@ Długie aksony biegną w rozproszeniu albo łączą się w **pęczki** (*fascicu
 | > wstępujące | piętra niższe z wyższymi, kierunek w górę | z rdzenia kręgowego do mózgowia |
 | > zstępujące | piętra wyższe z niższymi, kierunek w dół | korowo-rdzeniowe, czyli piramidowe |
 | **kojarzeniowe** (asocjacyjne) | części tego samego piętra, bez przekraczania płaszczyzny pośrodkowej | pęczki między częściami jednej półkuli mózgu |
-| **spoidłowe** (komisuralne) | jednoimienne ośrodki prawej i lewej połowy | ciało modzelowate, czyli spoidło wielkie, między półkulami mózgu |
+| **spoidłowe** (komisuralne) | jednoimienne ośrodki prawej i lewej połowy mózgowia albo rdzenia | ciało modzelowate, czyli spoidło wielkie, między półkulami mózgu |
 
 **Drogi wstępujące** dostają impulsy z receptorów; przynoszą je włókna dośrodkowe nerwów obwodowych. Część tych dróg, zgodnie z ich czynnością, nazywa się „drogami czuciowymi”.
 
@@ -181,4 +181,4 @@ Dwa z tych tworów mają jeszcze własne części. **Konary mózgu** składają 
 @rycina pecherzyki-mapa | Pięć pęcherzyków wtórnych i powstałe z nich części dorosłego mózgowia (*encephalon*) na przekroju pośrodkowym, w tych samych pięciu barwach, z komorami.
   rodzaj: obraz
 
-**Jamy łączą się ze sobą.** Ze ścian bocznych kresomózgowia wypuklają się półkule mózgu: prawa i lewa. Razem z nimi wąski kanał poszerza się w dwie komory boczne. Łączą się one przez **otwory międzykomorowe** (*foramina interventricularia*) z **komorą trzecią**. Ściany komory trzeciej tworzy międzymózgowie i mała, nieparzysta część kresomózgowia (*telencephalon impar*). Komora trzecia przechodzi w wąski wodociąg mózgu, a ten prowadzi do **komory czwartej**. Komora czwarta powstaje w tyłomózgowiu i zachowuje łączność z dalszą częścią kanału nerwowego. W rdzeniu kręgowym kanał ten nosi nazwę kanału centralnego (*canalis centralis*).
+**Jamy łączą się ze sobą.** Ze ścian bocznych kresomózgowia wypuklają się półkule mózgu: prawa i lewa. Razem z nimi wąski kanał poszerza się w dwie komory boczne. Łączą się one przez **otwory międzykomorowe** (*foramina interventricularia*) z **komorą trzecią**. Ściany komory trzeciej tworzy międzymózgowie i mała, nieparzysta część kresomózgowia (*telencephalon impar*). Komora trzecia przechodzi w wąski wodociąg mózgu, a ten prowadzi do **komory czwartej**. Komora czwarta powstaje w tyłomózgowiu i zachowuje łączność z dalszą częścią kanału nerwowego. W rdzeniu kręgowym kanał ten nosi nazwę [kanału środkowego](12-rdzen#kanal), czyli centralnego (*canalis centralis*).
