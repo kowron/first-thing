@@ -14,7 +14,7 @@ Najwłaściwiej dzieli się mózgowie według pęcherzyków zarodkowych, z któr
 @tabela Trzy zasadnicze części mózgowia
 | Część | Nazwa łacińska | Co trzeba wiedzieć |
 | **półkule mózgu** | *hemispheria cerebri* | u człowieka najsilniej rozwinięte; zajmują większą część jamy czaszki i przykrywają od góry wszystko inne. Prawą od lewej oddziela **szczelina podłużna mózgu** (*fissura longitudinalis cerebri*) |
-| **móżdżek** | *cerebellum* | leży w tylnym dole czaszki; od góry oddziela go od półkul mózgu szczelina poprzeczna – wąska, ale głęboka |
+| **móżdżek** | *cerebellum* | leży w tylnym dole czaszki; od góry oddziela go od półkul mózgu **szczelina poprzeczna** (*fissura transversa cerebri*) – wąska, ale głęboka |
 | **pień mózgu** | *truncus cerebri* | spoczywa na podstawie czaszki, do przodu od móżdżku; składa się z tworów pochodzących z różnych pęcherzyków |
 
 W głębi szczeliny podłużnej leży [ciało modzelowate](#posrodkowy) (*corpus callosum*). Budują je włókna nerwowe, które łączą obie półkule.
@@ -36,6 +36,7 @@ Powierzchnię górno-boczną tworzą półkule mózgu. Pokrywa je warstwa istoty
   rodzaj: plansza
   okolica: o-polkule-z-zewnatrz
   widok: s-platy-i-granice
+  nazwy: plat-czolowy, plat-ciemieniowy, plat-skroniowy, plat-potyliczny, bruzda-srodkowa, bruzda-boczna-mozgu, bruzda-ciemieniowo-potyliczna, wciecie-przedpotyliczne
   nalezy: czesci
 
 ## Powierzchnia podstawna (dolna) mózgowia (s. 123–126) {#podstawa}
@@ -71,7 +72,7 @@ Powierzchnia podstawna, czyli brzuszna, kształtem odpowiada wewnętrznej powier
 | **22. pasmo węchowe** | *tractus olfactorius* | po obu stronach szczeliny podłużnej, z boku od niej |
 | > **23. opuszka węchowa** | *bulbus olfactorius* | przednie rozszerzenie pasma |
 | > **24. trójkąt węchowy** | *trigonum olfactorium* | w niego przechodzi pasmo ku tyłowi |
-| **25. istota dziurkowana przednia** | *substantia perforata anterior* | pole z licznymi otworkami tuż za trójkątem węchowym |
+| **25. istota dziurkowana przednia** | *substantia perforata anterior* | pole z licznymi otworkami, bezpośrednio za trójkątem węchowym |
 
 @rycina podstawa-numery | Powierzchnia podstawna mózgowia (*encephalon*) widziana od dołu, podzielona na część tylną, środkową i przednią. Numery jak w tabeli.
   rodzaj: obraz
@@ -112,6 +113,7 @@ Nerwów czaszkowych jest 12 par. Miejsca wyjścia większości z nich widać na 
   rodzaj: plansza
   okolica: o-podstawa-czaszki
   widok: s-wyjscia-z-mozgowia
+  nazwy: nerw-okoruchowy, nerw-trojdzielny, nerw-odwodzacy, nerw-twarzowy, nerw-przedsionkowo-slimakowy, nerw-jezykowo-gardlowy, nerw-bledny, nerw-podjezykowy, nerw-wzrokowy
 
 - **I i nerw krańcowy.** Nerw krańcowy biegnie do jamy czaszki razem z nerwami węchowymi. Nie łączy się jednak z opuszką węchową, tylko podąża dalej ku tyłowi.
 - **II.** Nerw wzrokowy właściwie nie jest nerwem obwodowym. To wypustka mózgowia, należąca do ośrodkowego układu nerwowego. Za skrzyżowaniem wzrokowym jego włókna przechodzą w oba pasma wzrokowe.
@@ -119,10 +121,9 @@ Nerwów czaszkowych jest 12 par. Miejsca wyjścia większości z nich widać na 
 - **VII i nerw pośredni.** Nazwa „pośredni” pochodzi od położenia między dwoma nerwami. W dalszym przebiegu łączy się on z nerwem twarzowym.
 - **VIII.** Inna nazwa: nerw statyczno-słuchowy (*n. statoacusticus*).
 - **XI.** Nerw dodatkowy powstaje z korzeni czaszkowych i rdzeniowych, które krótko biegną razem. Potem się rozdzielają. Włókna korzeni czaszkowych tworzą **gałąź wewnętrzną** i wchodzą w skład nerwu błędnego. Włókna korzeni rdzeniowych biegną samodzielnie jako **gałąź zewnętrzna**.
-- **XII.** Wychodzi dwiema lub trzema wiązkami nici korzeniowych, które łączą się dalej we wspólny pień.
+- **XII.** Nici korzeniowe skupiają się zwykle w dwie, rzadziej w trzy lub cztery wiązki. Dalej łączą się one we wspólny pień.
 
 ## Mózgowie przecięte w płaszczyźnie pośrodkowej (s. 127–130) {#posrodkowy}
-@baza-tez 08-29
 Przekrój pośrodkowy najlepiej pokazuje, jak części mózgowia leżą względem siebie i jak układają się jego komory, czyli jamy wypełnione płynem. Opis zaczyna się najniżej, od rdzenia przedłużonego, i idzie ku górze, a potem ku przodowi.
 
 @pojecie ciało modzelowate | ciała modzelowatego, ciału modzelowatemu, ciałem modzelowatym
@@ -163,18 +164,12 @@ Strop komory czwartej wcina się w stronę móżdżku. To wcięcie nazywa się *
 ### Komora trzecia i to, co nad nią (s. 128–130) {#pos-trzecia}
 W **ścianie dolnej** komory trzeciej leżą części podwzgórza opisane już na [powierzchni podstawnej](#podstawa): ciała suteczkowate, guz popielaty z lejkiem i skrzyżowanie wzrokowe. **Od góry** bezpośrednio na komorze leży jej [tkanka naczyniówkowa](26-miedzymozgowie#komora3) (*tela choroidea ventriculi tertii*), wyżej kolejno sklepienie i ciało modzelowate.
 
-**Ciało modzelowate** to zbiór włókien spoidłowych, które łączą ze sobą półkule mózgu. Ma cztery części:
+**Ciało modzelowate** ma z przodu silnie wygięte **kolano** (*genu*). Ku tyłowi kolano przechodzi w **pień** (*truncus*), a ten kończy się zgrubiałym **płatem** (*splenium*). Ku dołowi kolano zwęża się w **dziób** (*rostrum*), zagięty w stronę tylną. ~~(Dokładny opis: [spoidła półkul](34-jadra-istota-biala#spoidla).)~~
 
-@tabela Części ciała modzelowatego, od dzioba do płata
-| Część | Nazwa łacińska | Opis |
-| **dziób** | *rostrum corporis callosi* | zwężenie kolana ku dołowi, zagięte w stronę tylną |
-| **kolano** | *genu corporis callosi* | leży z przodu, silnie wygięte |
-| **pień** | *truncus corporis callosi* | w niego przechodzi kolano ku tyłowi |
-| **płat** | *splenium corporis callosi* | zgrubiały koniec tylny |
-
-**Sklepienie** to łukowate pasmo między komorą trzecią a ciałem modzelowatym. **Przegroda przezroczysta** jest z przodu rozpięta między nimi. Składa się z dwóch **blaszek** (*laminae septi pellucidi*), przeważnie zrośniętych ze sobą.
+**Przegroda przezroczysta** składa się z dwóch **blaszek** (*laminae septi pellucidi*), przeważnie zrośniętych ze sobą.
 
 ### Bruzdy powierzchni przyśrodkowej półkuli (s. 130) {#pos-bruzdy}
+@baza-tez 08-29
 Na zewnątrz od ciała modzelowatego widać **powierzchnię przyśrodkową półkuli** (*facies medialis hemispherii*) z licznymi bruzdami i zakrętami. Cztery bruzdy mają najbardziej stały przebieg:
 
 1. **bruzda ciała modzelowatego** (*sulcus corporis callosi*) – otacza ciało modzelowate, leżąc tuż przy nim;
@@ -184,7 +179,7 @@ Na zewnątrz od ciała modzelowatego widać **powierzchnię przyśrodkową pół
 
 Zakręty między nimi opisuje [powierzchnia przyśrodkowa półkuli](28-polkule#przysrodkowa).
 
-@rycina posrodkowy-bruzdy | Powierzchnia przyśrodkowa półkuli (*facies medialis hemispherii*): cztery bruzdy o najbardziej stałym przebiegu wokół ciała modzelowatego i za nim.
+@rycina posrodkowy-bruzdy | Powierzchnia przyśrodkowa półkuli (*facies medialis hemispherii*), przód po prawej: cztery bruzdy o najbardziej stałym przebiegu.
   rodzaj: plansza
   okolica: o-polkula-przysrodkowa
   widok: s-powierzchnia-przysrodkowa
@@ -196,15 +191,16 @@ U płodu wewnątrz pęcherzyków mózgowych leżą obszerne przestrzenie – prz
 
 @tabela Komory mózgowia, od góry do dołu
 | Komora | W której części mózgowia | Kształt i części | Z czym się łączy |
-| **boczne** – prawa i lewa (*ventriculi laterales*) | półkule mózgu, czyli kresomózgowie | nieregularna szczelina; część środkowa i trzy rogi | z trzecią – każda swoim **otworem międzykomorowym** (*foramen interventriculare*) |
-| **trzecia** (*ventriculus tertius*) | nieparzysta część kresomózgowia i międzymózgowie | wąska przestrzeń ustawiona w płaszczyźnie pośrodkowej; pięć zachyłków | z bocznymi – otworami międzykomorowymi; z czwartą – wodociągiem |
-| ~ wodociąg mózgu (*aqueductus cerebri*) – wąskie połączenie, nie komora | śródmózgowie | | komora trzecia z czwartą |
+| **boczne** – prawa i lewa (*ventriculi laterales*) | półkule mózgu, należące do kresomózgowia | nieregularna szczelina; część środkowa i trzy rogi | z trzecią – każda swoim **otworem międzykomorowym** (*foramen interventriculare*) |
+| **trzecia** (*ventriculus tertius*) | nieparzysta część kresomózgowia i międzymózgowie | wąska przestrzeń ustawiona w płaszczyźnie pośrodkowej; liczne zachyłki | z bocznymi – otworami międzykomorowymi; z czwartą – wodociągiem |
+| > **wodociąg mózgu** (*aqueductus cerebri*) – wąskie połączenie, nie komora | śródmózgowie | | komora trzecia z czwartą |
 | **czwarta** (*ventriculus quartus*) | tyłomózgowie wtórne i rdzeniomózgowie | piramida z wierzchem i dwoma zachyłkami bocznymi | z trzecią – wodociągiem; ku dołowi z kanałem środkowym; trzema otworami z przestrzenią podpajęczynówkową |
 
 @rycina komory-uklad | Cztery komory mózgowia (*ventriculi laterales, tertius, quartus*) i wodociąg mózgu, z boku; suwak usuwa mózgowie.
   rodzaj: plansza
   okolica: o-komory-i-zbiorniki
   widok: s-komory-uklad
+  nazwy: czesc-srodkowa-komory-bocznej, rog-przedni-komory-bocznej, rog-tylny-komory-bocznej, rog-dolny-komory-bocznej, komora-trzecia, wodociag-mozgu, komora-czwarta
   suwak: warstwy
   kroki: kora „w mózgowiu”; same „same komory”
   nalezy: czesci-komor, plyn-komory
