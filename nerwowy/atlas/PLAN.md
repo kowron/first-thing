@@ -645,3 +645,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Arkusza `wizja/glowa-resztki-przed-po.jpg` nie oglądałem.
 - Piąta wysyłka (pomocnik / średni wysiłek, 1 pkt): budowa przypięta do `15075f9` – wszystko oddane do tej pory (głowa, zachowanie po wyborze, telefon poziomo, rdzeń, tułów, mózgowie–szyja–spacer, pierwsza poprawka kadrów międzymózgowia), bez trwających prac nad kośćcem, zmysłami i wagą.
 - Punkty: 7/7 (zmysły–wygląd 2; kościec 2; kadry, waga, wysyłka po 1).
+
+### 01.01 02:08 – zgłoszenie zleceniodawcy: telefon pokazuje za mało
+- Zleceniodawca obejrzał atlas na telefonie: na całej postaci nic nie widać, żadne nazwy nie są podpisane, trzeba bardzo mocno przybliżać. Miało być jak w atlasie żył (tam tablet i komputer idealnie, telefon odrobinę za tłoczny), a odchudziliśmy telefon za mocno. Schemat po kliknięciu na telefonie: wielkości jak w żyłach albo odrobinę mniejszy.
+- Nowy pomocnik (grafik, średni wysiłek, 2 pkt): zmierzyć atlas żył na telefonie (wzorzec: ile struktur i nazw na każdym stopniu przybliżenia, wielkość panelu schematu), zrównać z nim atlas nerwowy na telefonie; tablet i komputer bez zmian. Arkusz `wizja/telefon-gestosc-przed-po.jpg`.
+- Żeby zwolnić punkty, zatrzymałem piątą wysyłkę (dopiero startowała – pójdzie po poprawce telefonu, żeby ją objęła) i przegląd wagi (do wznowienia; jego kopia robocza `waga/repo` i notatki zostają w scratchu).
+- Dopiski do grafików kośćca i zmysłów: gałąź ma być w każdej chwili w stanie do pokazania (nowy kościec włączany jednym końcowym commitem).
+- Punkty: 7/7 (zmysły–wygląd 2; kościec 2; telefon 2; kadry 1).
