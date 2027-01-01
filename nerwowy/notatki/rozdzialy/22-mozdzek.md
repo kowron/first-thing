@@ -114,7 +114,7 @@ Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozw
 
 **Płat przedni** zajmuje dużą część powierzchni górnej, od zasłony rdzeniowej górnej aż do szczeliny pierwszej. W robaku należą do niego języczek, płacik środkowy i czub, a w półkuli leżące w ich przedłużeniu przewiązka języczka, skrzydło płacika środkowego i płacik czworokątny. ~~(Granica między robakiem a półkulami jest tu zupełnie umowna, bo szczeliny i zakręty przechodzą bez przerwy.)~~
 
-**Płat środkowy** jest największy. Od góry graniczy z płatem przednim w szczelinie pierwszej. Na powierzchni dolnej należą do niego półkule z wyjątkiem kłaczka i kłaczka dodatkowego. Z robaka obejmuje tylko twory w sąsiedztwie wcięcia tylnego: spadzistość, liść i guz. Składa się z dwóch części, płacika prostego i złożonego. **Płacik prosty** (*lobulus simplex*) obejmuje w tym podziale także spadzistość robaka. **Płacik złożony** (*lobulus complicatus*) ma małą część robakową, czyli liść i guz, oraz dwie części półkulowe.
+**Płat środkowy** jest największy. Na powierzchni górnej graniczy z płatem przednim wzdłuż szczeliny pierwszej. Na powierzchni dolnej należą do niego półkule z wyjątkiem kłaczka i kłaczka dodatkowego. Z robaka obejmuje tylko twory w sąsiedztwie wcięcia tylnego: spadzistość, liść i guz. Składa się z dwóch części, płacika prostego i złożonego. **Płacik prosty** (*lobulus simplex*) obejmuje w tym podziale także spadzistość robaka. **Płacik złożony** (*lobulus complicatus*) ma małą część robakową, czyli liść i guz, oraz dwie części półkulowe.
 
 **Płat tylny** jest słabo rozwinięty. Tworzą go piramida i czopek, czyli twory dolnej części robaka. Granicą z płatem środkowym są z tyłu szczelina zapiramidowa, a po bokach bruzdy przypośrodkowe.
 

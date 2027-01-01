@@ -34,7 +34,7 @@ W moście twór siatkowaty też zajmuje znaczną część nakrywki. Z tyłu ogra
 ### Jądra tworu siatkowatego (s. 166–168, 243–245) {#siat-jadra}
 Na podstawie różnic w budowie komórek wydzielono w tworze siatkowatym rdzenia przedłużonego i mostu nawet kilkadziesiąt jąder. Tu są opisane tylko niektóre z nich, razem z jądrami śródmózgowia.
 
-**Jądro boczne** (*nucleus lateralis*) leży w rdzeniu przedłużonym, między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu trójdzielnego z tyłu. Prawdopodobnie odbiera impulsy z rdzenia kręgowego i przekazuje je wzgórzu, móżdżkowi i innym jądrom tworu siatkowatego. Ma więc raczej charakter jądra przekaźnikowego i z tego powodu czasem wyłącza się je z tworu siatkowatego.
+**Jądro boczne** (*nucleus lateralis*) leży w rdzeniu przedłużonym, między jądrem oliwki z przodu a jądrem pasma rdzeniowego nerwu trójdzielnego z tyłu. Prawdopodobnie odbiera impulsy z rdzenia kręgowego i przekazuje je wzgórzu, móżdżkowi i innym jądrom tworu siatkowatego. Ma raczej charakter jądra przekaźnikowego i z tego powodu czasem wyłącza się je z tworu siatkowatego.
 
 **Jądro olbrzymiokomórkowe** (*nucleus gigantocellularis*) leży na przejściu rdzenia przedłużonego w most: w górnym odcinku pierwszego i w dolnym drugiego. W rdzeniu przedłużonym zajmuje przyśrodkowo-przednią część tworu siatkowatego i ma przed sobą jądro oliwki. W moście leży jeszcze bliżej linii środkowej, aż przy szwie. Jego cechą charakterystyczną są bardzo duże komórki, które wyglądem przypominają neurony ruchowe. Ich aksony biegną do rdzenia kręgowego. Mają duże znaczenie dla oddychania i regulacji napięcia mięśni, wpływają też na odczuwanie bólu.
 
