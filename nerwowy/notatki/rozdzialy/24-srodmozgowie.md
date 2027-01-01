@@ -3,7 +3,7 @@
 @dzial 08
 
 ## Części i granice (s. 233, 238) {#czesci}
-**Śródmózgowie** (*mesencephalon*) to krótki i stosunkowo wąski odcinek pnia mózgu, położony między mostem a międzymózgowiem. Składa się z części brzusznej i grzbietowej. Brzuszną tworzą **konary mózgu**, grzbietową – **pokrywa śródmózgowia**. Konary dzielą się jeszcze na dwie warstwy i stąd bierze się najczęstsze pomieszanie nazw:
+**Śródmózgowie** (*mesencephalon*) to krótki i stosunkowo wąski odcinek pnia mózgu, położony między mostem a międzymózgowiem. Składa się z części brzusznej i grzbietowej. Brzuszną tworzą **konary mózgu**, grzbietową – **pokrywa śródmózgowia**. Konary dzielą się jeszcze na dwie warstwy, odnogi i nakrywkę. Te nazwy łatwo ze sobą pomylić:
 
 @tabela Części śródmózgowia, od przodu ku tyłowi
 | Część | Nazwa łacińska | Co to jest |
@@ -49,7 +49,7 @@ Granice zewnętrzne są wyraźne u płodu. Z wiekiem trochę się zacierają i s
 
 **Bruzda boczna odnogi mózgu** to śródmózgowiowy odcinek dłuższej bruzdy. Zaczyna się ona u góry przy ciele kolankowatym przyśrodkowym, a sięga aż do móżdżku.
 
-~ **Wiązki poprzeczne.** Taśma mostu zaczyna się w dole międzykonarowym, blisko górnego brzegu mostu, i krzyżuje odnogę mózgu. W bruździe bocznej zagina się ku dołowi i wchodzi między konar górny a środkowy móżdżku; część włókien biegnie być może dalej, aż do zasłony rdzeniowej górnej. Inna jej nazwa to pęczek Spitzki. Droga konarowa poprzeczna biegnie od ciała kolankowatego przyśrodkowego do dołu międzykonarowego i krzyżuje górną część odnogi. Zalicza się ją zwykle do połączeń odruchowych drogi wzrokowej.
+~ **Wiązki poprzeczne.** Taśma mostu zaczyna się w dole międzykonarowym, blisko górnego brzegu mostu, i krzyżuje odnogę mózgu. W bruździe bocznej zagina się ku dołowi i wchodzi między konar górny a środkowy móżdżku; część włókien biegnie być może dalej, aż do zasłony rdzeniowej górnej. Inna jej nazwa to pęczek Spitzki. Droga konarowa poprzeczna biegnie od ciała kolankowatego przyśrodkowego do dołu międzykonarowego i krzyżuje górną część odnogi. Zalicza się ją zwykle do połączeń odruchowych drogi wzrokowej jako korzeń dodatkowy pasma wzrokowego.
 
 ### Powierzchnia grzbietowa (s. 235–237) {#grzbietowa}
 @tabela Powierzchnia grzbietowa śródmózgowia
@@ -148,6 +148,7 @@ Powierzchnię grzbietową mostu i rdzenia przedłużonego widać dopiero po usun
 | 11. guzki jąder klinowatych | *tubercula nuclei cuneati* | bocznie od poprzednich |
 | 12. bruzda boczna tylna | *sulcus lateralis posterior* | wychodzą z niej nerwy **IX, X** i korzenie czaszkowe **XI** |
 | 13. pęczki klinowate | *fasciculi cuneati* | bocznie |
+| > ~ bruzdy pośrednie tylne | *sulci intermedii posteriores* | między pęczkiem klinowatym a smukłym |
 | 14. pęczki smukłe | *fasciculi graciles* | przyśrodkowo |
 | 15. bruzda pośrodkowa tylna | *sulcus medianus posterior* | dzieli tę część na dwie połowy |
 
@@ -236,6 +237,8 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
   rodzaj: schemat
   schemat: s-odnoga-mozgu
 
+~ Spotyka się też sformułowanie, że droga korowo-rdzeniowa zajmuje przyśrodkowe 3/5 odnogi. Nie znaczy to, że sięga do jej przyśrodkowego brzegu: włókna korowo-mostowe biegną po obu jej stronach, a przyśrodkową 1/5 zajmuje droga czołowo-mostowa.
+
 **Włókna korowo-rdzeniowe** też mają w odnodze swój porządek. Na ogół uważa się, że te dla kończyny dolnej leżą bardziej z boku niż te dla tułowia i kończyny górnej. Cały przebieg tej drogi opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#piramidowa).
 
 **Włókna korowo-jądrowe** tworzą dwa skupienia: **drogę korowo-jądrową przyśrodkową** (*tractus corticonuclearis medialis*) i **boczną** (*tractus corticonuclearis lateralis*). Dalszy przebieg: [droga korowo-jądrowa](36-glowne-drogi#korowo-jadrowa).
@@ -260,7 +263,7 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 **Warstwa siatkowata** wysyła w stronę odnogi zębate wypustki, dlatego granica między nimi nie jest wyraźna. W górnym odcinku jest grubsza od zbitej. Sięga też dalej w stronę międzymózgowia i łączy się tam z [gałką bladą](34-jadra-istota-biala#podzial-jader). ~~(U osób starszych ma odcień różowobrunatny.)~~
 
 ### Połączenia istoty czarnej (s. 241–243) {#czarna-polaczenia}
-Przez istotę czarną przechodzi wiele włókien. Część tylko ją przebija, a część jest z nią bezpośrednio połączona.
+Przez istotę czarną przechodzi wiele włókien. Część tylko ją przebija, a część jest z nią bezpośrednio połączona. W tabeli są połączenia, które wymienia się najczęściej.
 
 @tabela Połączenia istoty czarnej
 | Skąd – dokąd | Co trzeba wiedzieć |
@@ -354,7 +357,7 @@ Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, g
 - **Odprowadzają** włókna biegnące przeważnie ku tyłowi, do tworu siatkowatego i istoty szarej środkowej.
 
 ## Pęczki i wstęgi w nakrywce (s. 151, 163, 186, 247–250, 253) {#peczki}
-Przez nakrywkę przebiega, przeważnie podłużnie, pięć dużych dróg nerwowych:
+Przez nakrywkę przebiegają, przeważnie podłużnie, drogi nerwowe. Należą do nich:
 
 1. **konary górne móżdżku** (*pedunculi cerebellares superiores*);
 2. **wstęga przyśrodkowa** (*lemniscus medialis*), a obok niej rdzeniowa i trójdzielna;
@@ -382,7 +385,7 @@ Przez nakrywkę przebiega, przeważnie podłużnie, pięć dużych dróg nerwowy
 | Wstęga | Skąd są włókna | Skrzyżowanie | Dokąd biegną | Co przewodzą |
 | **przyśrodkowa** (*lemniscus medialis*) – droga opuszkowo-wzgórzowa | przede wszystkim jądro smukłe i klinowate | przeważnie tak, w rdzeniu przedłużonym | wzgórze | czucie głębokie, złożone formy dotyku i ucisku |
 | **rdzeniowa** (*lemniscus spinalis*) – droga rdzeniowo-wzgórzowa | róg tylny rdzenia kręgowego | tak, w rdzeniu kręgowym | wzgórze | ból, ciepło, zimno, dotyk i ucisk |
-| **trójdzielna** (*lemniscus trigeminalis*) – droga jądrowo-wzgórzowa | [jądra czuciowe nerwu trójdzielnego](20-jadra-pnia#jadra-v) | przeważnie tak | wzgórze | głównie ból, ciepło i zimno z twarzy |
+| **trójdzielna** (*lemniscus trigeminalis*) – droga jądrowo-wzgórzowa | [jądra czuciowe nerwu trójdzielnego](20-jadra-pnia#jadra-v) | przeważnie tak | wzgórze | głównie ból, ciepło i zimno z przeciwległej połowy twarzy i z błon śluzowych jamy nosowej, ustnej i spojówki |
 | **boczna** (*lemniscus lateralis*) – część drogi słuchowej | jądra ciała czworobocznego, oliwki górnej i wstęgi bocznej | część tak, część nie | część do jądra wzgórka dolnego, część do ciała kolankowatego przyśrodkowego | głównie słuch |
 
 @rycina wstegi | Cztery wstęgi (*lemnisci*) na kolejnych przekrojach: od skrzyżowania wstęg w rdzeniu przedłużonym, przez most i śródmózgowie, do wzgórza.
@@ -397,7 +400,7 @@ Przez nakrywkę przebiega, przeważnie podłużnie, pięć dużych dróg nerwowy
 
 Obok niej biegną włókna **wstęgi rdzeniowej** i **wstęgi trójdzielnej**. Trójdzielna w moście jest jeszcze odrębnym pęczkiem i dopiero w śródmózgowiu zbliża się do przyśrodkowej.
 
-**Wstęga boczna** już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Reszta wchodzi do ramienia wzgórka dolnego i dochodzi do ciała kolankowatego przyśrodkowego.
+**Wstęga boczna** już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Część biegnie dalej, przez ramię wzgórka dolnego, do ciała kolankowatego przyśrodkowego.
 
 ~ W śródmózgowiu dołącza do niej droga rdzeniowo-pokrywowa. Niżej jej włókna biegną razem z drogą rdzeniowo-wzgórzową.
 
@@ -435,7 +438,7 @@ Pęczek składa się z włókien różnego pochodzenia. Najlepiej poznane są dw
 **Droga środkowa nakrywki** (*tractus tegmentalis centralis*) leży w moście tuż za wstęgą przyśrodkową. W śródmózgowiu konar górny móżdżku i jądro czerwienne odsuwają ją ku tyłowi. Leży tu bocznie od pęczka podłużnego przyśrodkowego i przed istotą szarą środkową.
 
 ## Pokrywa: wzgórki górne i dolne (s. 250–254) {#pokrywa}
-Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest **blaszka pokrywy** (*lamina tecti*) z jej wzgórkami. Wzgórki górne i dolne różnią się budową wewnętrzną i czynnością. Przed istotą szarą wzgórka górnego leży jeszcze okolica przedpokrywowa.
+Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest **blaszka pokrywy** (*lamina tecti*) z jej wzgórkami. Wzgórki górne i dolne różnią się budową wewnętrzną i czynnością. Istotę szarą wzgórka górnego oddziela od wzgórka dolnego **jądro międzywzgórkowe**. Przed nią leży jeszcze okolica przedpokrywowa.
 
 @tabela Wzgórki górne i dolne
 | | Wzgórek górny | Wzgórek dolny |
@@ -458,7 +461,7 @@ Głównym składnikiem **pokrywy śródmózgowia** (*tectum mesencephali*) jest 
 Jego dwie powierzchnie pokrywa istota biała – **blaszki rdzenne** (*laminae medullares*):
 
 - **powierzchowna** – na powierzchni grzbietowo-bocznej;
-- **głęboka** – na powierzchni brzuszno-przyśrodkowej; za nią leżą już twór siatkowaty nakrywki i istota szara środkowa.
+- **głęboka** – na powierzchni brzuszno-przyśrodkowej; oddziela jądro od tworu siatkowatego nakrywki i od istoty szarej środkowej.
 
 Obie blaszki stykają się na brzegach jądra. Przy brzegu bocznym łączą się ze wstęgą boczną. Po stronie przyśrodkowej przechodzą na drugą stronę jako **spoidło wzgórków dolnych** (*commissura colliculorum inferiorum*).
 @/male
@@ -478,7 +481,7 @@ Obie blaszki stykają się na brzegach jądra. Przy brzegu bocznym łączą się
 4. we wstędze bocznej ku dołowi, do **niżej położonych ośrodków słuchowych** – w kierunku przeciwnym niż droga słuchowa.
 
 ### Wzgórek górny (s. 251–254) {#wzgorek-gorny}
-Wzgórek górny, inaczej niż dolny, ma budowę warstwową i przypomina tym korę móżdżku i korę mózgu. U człowieka warstwy są jednak mniej wyraźne niż u innych kręgowców. Układają się mniej więcej równolegle do powierzchni, a istota biała leży w nich na przemian z szarą.
+Wzgórek górny, inaczej niż dolny, ma budowę warstwową i przypomina tym korę móżdżku i korę mózgu. U człowieka warstwy są jednak mniej wyraźne niż u innych kręgowców. Przy dokładnym badaniu widać ich siedem. Układają się mniej więcej równolegle do powierzchni, a warstwy białe leżą na przemian z szarymi.
 
 @male
 @tabela Warstwy wzgórka górnego, od powierzchni w głąb
@@ -499,7 +502,7 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 
 1. **z pasma wzrokowego** – przez ramię wzgórka górnego, głównie do warstwy białej i szarej powierzchownej;
 2. **z kory mózgu**, głównie płata potylicznego – włókna korowo-pokrywowe, także przez ramię wzgórka. Droga **zewnętrzna** kończy się w warstwie brzeżnej, a **wewnętrzna** w warstwie wstęgi. Wewnętrzna ma odpowiadać za ruchy śledzenia gałek ocznych;
-3. **z dróg wstępujących pnia mózgu** – droga rdzeniowo-pokrywowa, bocznice wstęgi przyśrodkowej i prawdopodobnie włókna z jąder czuciowych nerwu trójdzielnego. Przynoszą impulsy czuciowe.
+3. **z dróg wstępujących pnia mózgu** – droga rdzeniowo-pokrywowa, bocznice wstęgi przyśrodkowej i prawdopodobnie włókna z jąder czuciowych nerwu trójdzielnego. Przynoszą impulsy czuciowe. ~~(Droga rdzeniowo-pokrywowa kończy się w warstwie białej środkowej i w warstwach głębokich.)~~
 
 ~ Dochodzą tu także włókna słuchowe ze wzgórka dolnego oraz aksony z jąder móżdżku i nakrywki.
 
@@ -516,7 +519,7 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 >? [Dlaczego wzgórek górny nie jest głównym ośrodkiem wzroku] U niższych kręgowców w tej części mózgowia kończą się niemal wszystkie włókna pasma wzrokowego. U ssaków dochodzą tu tylko niektóre, a większość kończy się w ciele kolankowatym bocznym. Znaczną część czynności pokrywy przejęło więc międzymózgowie, a wzgórki górne służą głównie integracji niektórych odruchów.
 
 ### Okolica przedpokrywowa (s. 250, 254) {#przedpokrywowa}
-**Okolica przedpokrywowa** (*regio pretectalis*) przedłuża istotę szarą wzgórka górnego w stronę międzymózgowia. Inne nazwy to pole przedpokrywowe (*area pretectalis*) i okolica przedczworacza. Zawiera szereg drobnych jąder (*nuclei pretectales*). Prawdopodobnie przechodzi przez nią łuk **odruchu źrenicy na światło**.
+**Okolica przedpokrywowa** (*regio pretectalis*) przedłuża istotę szarą wzgórka górnego w stronę międzymózgowia. Inne nazwy to pole przedpokrywowe (*area pretectalis*) i okolica przedczworacza. Zawiera szereg drobnych jąder (*nuclei pretectales*), część z nich w pobliżu międzymózgowia. Prawdopodobnie przechodzi przez nią łuk **odruchu źrenicy na światło**.
 
 ~ Niektóre z tych jąder wnikają do istoty szarej środkowej. Inne są ściśle związane ze spoidłem tylnym albo z włóknami pasma wzrokowego, które biegną w ramieniu wzgórka górnego.
 

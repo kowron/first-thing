@@ -247,7 +247,7 @@ Według budowy komórkowej można wyodrębnić we wzgórzu ponad sto jąder. Te,
 | **4. CIAŁ KOLANKOWATYCH** | | | |
 | > ciała kolankowatego przyśrodkowego (*nucleus corporis geniculati medialis*) | wstęga boczna i jądro wzgórka dolnego, przez ramię wzgórka dolnego | kora słuchowa płata skroniowego | podkorowy ośrodek słuchu |
 | > ciała kolankowatego bocznego (*nuclei corporis geniculati lateralis*) | pasmo wzrokowe; kora wzrokowa | kora wzrokowa płata potylicznego | podkorowy ośrodek wzroku |
-| **5. ISTOTY SZAREJ ŚRODKOWEJ**, czyli pośrodkowe (*nuclei mediani*) | | | połączone z tworem siatkowatym, jądrami podwzgórza i niektórymi ośrodkami układu limbicznego |
+| **5. ISTOTY SZAREJ ŚRODKOWEJ**, czyli pośrodkowe (*nuclei mediani*) | | | połączone z tworem siatkowatym, jądrami podwzgórza i niektórymi ośrodkami układu limbicznego (ciało migdałowate, kora płata gruszkowatego) |
 | > ~ przytaśmowe (*nucleus paratenialis*) | | | |
 | > ~ łączące (*nucleus reuniens*) | | | |
 | **6. ŚRÓDBLASZKOWE** (*nuclei intralaminares*) | | większość do prążkowia i do znacznych obszarów kory mózgu | |
@@ -317,7 +317,7 @@ Wydaje się więc, że jest tu wyraźna lokalizacja somatotopowa. **Smak** docho
 - **Włókna z oka** dochodzą korzeniem bocznym pasma wzrokowego, skrzyżowane i nieskrzyżowane. Każda warstwa dostaje je tylko z jednej gałki ocznej: warstwy 2, 3 i 5 ze swojej strony, a 1, 4 i 6 z przeciwległej.
 - **Do kory wzrokowej** impulsy idą dalej przez torebkę wewnętrzną. To ostatni odcinek drogi wzrokowej. Kora odsyła do tego jądra dużo włókien zwrotnych.
 
-~ Nad przednią częścią jądra głównego leży blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
+~ Jądro główne leży z boku od poduszki i od jądra ciała kolankowatego przyśrodkowego. Nad jego przednią częścią znajduje się blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
 
 ### Jądra pośrodkowe, śródblaszkowe i siatkowate (s. 282) {#jadra-srodek}
 **Jądra pośrodkowe** leżą w istocie szarej, która wyściela boczną ścianę komory trzeciej. Jądro przytaśmowe znajduje się poniżej prążka rdzennego wzgórza, a jądro łączące tworzy zrost międzywzgórzowy. U człowieka są stosunkowo niewielkie.
@@ -390,7 +390,7 @@ Wewnątrz trójkąta leżą **jądra uzdeczki**, przyśrodkowe i boczne (*nuclei
 
 **Spoidło uzdeczek** zawiera głównie włókna prążków rdzennych wzgórza i trochę włókien jąder przyśrodkowych uzdeczki. Są w nim też włókna spoidłowe, które łączą bardziej odległe części mózgowia.
 
-**Spoidło tylne** leży poniżej spoidła uzdeczek. Górnym brzegiem łączy się z dolną blaszką szyszynki, a dolnym z blaszką pokrywy. Jego część dolna ma włókna grubsze, a górna cieńsze.
+**Spoidło tylne** leży poniżej spoidła uzdeczek. Górnym brzegiem łączy się z dolną blaszką szyszynki, a dolnym z blaszką pokrywy. Jego część dolna ma włókna grubsze, a górna cieńsze. Po bokach pęczki włókien wnikają do [okolicy przedpokrywowej](24-srodmozgowie#przedpokrywowa).
 
 ~ Pochodzenie włókien spoidła tylnego nie jest całkiem wyjaśnione. Część zaczyna się w jądrze spoidła tylnego (*nucleus commissurae posterioris*), którego komórki są rozrzucone między włóknami. Inne pochodzą z jąder przedpokrywowych, istoty szarej wzgórka górnego, jąder uzdeczki i tylnej części wzgórza. Przypuszcza się, że przechodzą tu na drugą stronę także niektóre włókna pęczka podłużnego przyśrodkowego.
 
@@ -446,7 +446,7 @@ W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wy
 | > pole boczne | *area lateralis* | część boczna | |
 | > guzowo-suteczkowe | *nucleus tuberomamillaris* | część boczna; tylna część pola bocznego | sięga ku tyłowi aż nad jądra ciała suteczkowatego |
 | >> ~ okołosklepieniowe | *nucleus perifornicalis* | część jądra guzowo-suteczkowego, która otacza sklepienie | |
-| > boczne guza | *nuclei tuberales laterales* | część boczna; wewnątrz jądra guzowo-suteczkowego | dwie lub trzy wydłużone grupy komórek |
+| > boczne guza | *nuclei tuberales laterales* | część boczna; wewnątrz jądra guzowo-suteczkowego | dwie lub trzy wydłużone grupy komórek, wyraźnie odgraniczone od jądra guzowo-suteczkowego |
 | **3. GRUPA TYLNA** – część suteczkowa | | | |
 | > **suteczkowe przyśrodkowe** | *nucleus mamillaris medialis* | większa część ciała suteczkowatego | z boku wnikają włókna sklepienia; od góry i przyśrodkowo wychodzi pęczek suteczkowy główny |
 | > **suteczkowe boczne** | *nucleus mamillaris lateralis* | ciało suteczkowate; bocznie i nieco wyżej od przyśrodkowego | stosunkowo nieduże |
@@ -495,13 +495,13 @@ Podwzgórze dostaje włókna z różnych części ośrodkowego układu nerwowego
 
 **Pęczek suteczkowo-wzgórzowy** wychodzi z ciała suteczkowatego razem z suteczkowo-nakrywkowym. Ich wspólny początkowy odcinek, który biegnie ku górze, to **pęczek suteczkowy główny** (*fasciculus mamillaris princeps*). Potem suteczkowo-nakrywkowy odchodzi ku tyłowi do śródmózgowia, a suteczkowo-wzgórzowy biegnie dalej ku górze przez tylną część podwzgórza i wnika do wzgórza.
 
-~ **Sklepienie** przed wejściem do podwzgórza dzieli się na mniejszą część przedspoidłową, która biegnie przed spoidłem przednim, i główną, zaspoidłową. Główna to część ukryta słupa sklepienia (*pars tecta columnae fornicis*). Przechodzi skośnie przez podwzgórze, ku dołowi i do tyłu, a przy ciele suteczkowatym rozdziela się na pasmo górne, środkowe i dolne. Część włókien z ciała migdałowatego omija prążek krańcowy i biegnie osobno, poniżej ciała prążkowanego.
+~ **Sklepienie** przed wejściem do podwzgórza dzieli się na mniejszą część przedspoidłową, która biegnie przed spoidłem przednim, i główną, zaspoidłową. Główna to część ukryta słupa sklepienia (*pars tecta columnae fornicis*). Przechodzi skośnie przez podwzgórze, ku dołowi i do tyłu, a przy ciele suteczkowatym rozdziela się na pasmo górne, środkowe i dolne. Pasma wnikają do niego od strony przednio-bocznej. Część włókien z ciała migdałowatego omija prążek krańcowy i biegnie osobno, poniżej ciała prążkowanego.
 
-## Przysadka i jej związek z podwzgórzem (s. 265, 293–294; t. III, s. 59–61, 66–71) {#przysadka}
+## Przysadka i jej związek z podwzgórzem (s. 265, 293–294; t. III, s. 59–62, 66–71) {#przysadka}
 @baza 08-31
 **Przysadka** (*hypophysis*) jest nieparzystym, elipsoidalnym gruczołem wydzielania wewnętrznego. Jej długa oś jest ustawiona poprzecznie. Wisi na końcu lejka, który wychodzi z dna komory trzeciej; końcowy odcinek lejka to **szypuła przysadki**.
 
-Zajmuje ośrodkowe miejsce wśród gruczołów dokrewnych: kieruje czynnością innych, choć sama podlega ich wpływom. Łączy też układ wewnątrzwydzielniczy z autonomicznym układem nerwowym. To w niej bodźce nerwowe przełączają się na hormonalne.
+Zajmuje ośrodkowe miejsce wśród gruczołów dokrewnych: kieruje czynnością innych, choć sama podlega ich wpływom. Łączy też układ wewnątrzwydzielniczy z autonomicznym układem nerwowym. To w niej bodźce nerwowe przełączają się na hormonalne, a jej hormony działają z kolei na ośrodki nerwowe. Część jej hormonów działa na ustrój wprost, a część pośrednio, przez inne gruczoły.
 
 @tabela Płaty i części przysadki
 | Płat i część | Nazwa łacińska | Co trzeba wiedzieć |
@@ -542,8 +542,8 @@ Do każdego płata prowadzi inna droga. Do tylnego hormony płyną aksonami, do 
 **Płat przedni i układ wrotny przysadki.** Układ wrotny zaczyna się i kończy siecią naczyń włosowatych. W przysadce wygląda to tak:
 
 1. **tętnice przysadkowe górne** (*aa. hypophyseos superiores*), para przednia i tylna, tworzą dookoła szypuły splot płaszczowy;
-2. część jego naczyń wnika do szypuły i tworzy w niej **kłębki**, czyli kłębuszki (*glomeruli*). To pierwsza sieć; tu do krwi dostają się hormony podwzgórza;
-3. z kłębków krew zbierają krótkie **żyły wrotne przysadki**;
+2. część jego naczyń wnika do szypuły i tworzy w niej **kłębki**, czyli kłębuszki (*glomeruli*). To pierwsza sieć. Hormony podwzgórza dostają się do krwi w naczyniach włosowatych lejka, przede wszystkim w kłębuszkach;
+3. z kłębków krew zbierają krótkie **żyły wrotne przysadki** (*vv. portae hypophyseos*);
 4. żyły oddają ją do drugiej sieci – naczyń włosowatych **części głównej płata przedniego**. Hormony podwzgórza pobudzają tu albo hamują uwalnianie hormonów.
 
 @rycina uklad-wrotny | Układ wrotny przysadki: od tętnicy przysadkowej górnej przez sieć naczyń w lejku i żyły wrotne do płata przedniego (*lobus anterior*). Schemat połączeń.
@@ -551,7 +551,7 @@ Do każdego płata prowadzi inna droga. Do tylnego hormony płyną aksonami, do 
   schemat: s-uklad-wrotny-przysadki
   nalezy: przysadka
 
-~ Żyły wrotne nie mają zastawek, więc krew może w nich popłynąć w odwrotną stronę, do szypuły, lejka i podwzgórza. Główny odpływ żylny przysadki prowadzi jednak do zatok jamistych i międzyjamistych. Tętnice przysadkowe górne odchodzą z tętnicy łączącej tylnej lub z koła tętniczego mózgu. Jedna para **tętnic przysadkowych dolnych** (*aa. hypophyseos inferiores*), wprost z tętnicy szyjnej wewnętrznej, zaopatruje płat tylny i boczne części przedniego. Część włókien dróg nadwzrokowo- i przykomorowo-przysadkowej kończy się już w lejku. Mogą one też wpływać na płat przedni.
+~ Część splotu płaszczowego oddaje krew od razu do sieci części głównej płata przedniego, z pominięciem kłębków. Żyły wrotne nie mają zastawek, więc krew może w nich popłynąć w odwrotną stronę, do szypuły, lejka i podwzgórza. Główny odpływ żylny przysadki prowadzi jednak do zatok jamistych i międzyjamistych. Tętnice przysadkowe górne odchodzą z tętnicy łączącej tylnej lub z koła tętniczego mózgu. Jedna para **tętnic przysadkowych dolnych** (*aa. hypophyseos inferiores*), wprost z tętnicy szyjnej wewnętrznej, zaopatruje płat tylny i boczne części przedniego. Część włókien dróg nadwzrokowo- i przykomorowo-przysadkowej kończy się już w lejku. Mogą one też wpływać na płat przedni.
 
 ### Hormony przysadki (s. 293–294; t. III, s. 68–69) {#hormony}
 Płat przedni wydziela co najmniej sześć hormonów: dwa gonadotropowe, wzrostowy, prolaktynę, tyreotropowy i adrenokortykotropowy. W płacie tylnym gromadzą się dwa hormony podwzgórza.
@@ -622,7 +622,7 @@ Podwzgórze jest małe, ale ma zasadnicze znaczenie. Jest głównym ośrodkiem [
 
 **5. Ośrodki płciowe** reagują na poziom estrogenów i testosteronu. Sterują podstawowymi elementami napędu płciowego. Bardziej złożone mechanizmy, jak szukanie partnera, są związane raczej z układem limbicznym.
 
-~ **6. Emocje.** Zwierzęta pozbawione kory mózgu, ale z zachowanym podwzgórzem, mają pod wpływem minimalnych bodźców napady takie jak w gwałtownych emocjach – „pozorną wściekłość”. Bez podwzgórza napady znikają. Kiedyś sądzono, że nie towarzyszy im odczuwanie gniewu. Nowsze badania zdają się wskazywać, że prawdopodobnie łączą się one z przeżyciem przykrości.
+~ **6. Emocje.** Trudno przypisać konkretną czynność emocjonalną pojedynczej strukturze. Zwierzęta pozbawione kory mózgu, ale z zachowanym podwzgórzem, mają pod wpływem minimalnych bodźców napady takie jak w gwałtownych emocjach – „pozorną wściekłość”. Bez podwzgórza napady znikają. Kiedyś sądzono, że nie towarzyszy im odczuwanie gniewu. Nowsze badania zdają się wskazywać, że prawdopodobnie łączą się one z przeżyciem przykrości.
 
 **7. Sen i czuwanie** zależą od różnych ośrodków pnia mózgu i międzymózgowia. Z jednej strony działa układ pobudzający mózg, z drugiej okolice hipnogenne. Oprócz podwzgórza są nimi niektóre okolice rdzenia przedłużonego, mostu i nakrywki, głównie jądra szwu. Zniszczenie przedniej części podwzgórza po obu stronach wyraźnie zaburza u zwierząt rytm dobowy.
 
