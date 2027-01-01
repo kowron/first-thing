@@ -107,7 +107,7 @@ Na przekroju przez środek półkuli wszystkie te warstwy leżą jedna za drugą
 
 ## Połączenia prążkowia i gałki bladej (s. 382–384, 393) {#polaczenia}
 @baza-tez 08-2
-Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Większość własnych włókien wysyła do gałki bladej, skąd impulsy idą dalej, przede wszystkim do trzech miejsc: istoty czarnej, jądra niskowzgórzowego i wzgórza.
+Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Większość własnych włókien wysyła do gałki bladej, skąd impulsy idą dalej, przede wszystkim do trzech miejsc: do wzgórza, do jądra niskowzgórzowego i do istoty czarnej.
 
 ### Połączenia prążkowia (s. 382–383) {#pol-prazkowie}
 **Drogi doprowadzające** dochodzą do jądra ogoniastego i skorupy głównie z trzech miejsc:
@@ -440,7 +440,7 @@ Na przekroju pośrodkowym część pośrodkowa wygląda jak łukowato zgięta be
 @tabela Części ciała modzelowatego, od tyłu ku przodowi
 | Część | Nazwa łacińska | Dokąd biegną jej włókna |
 | **1. płat** | *splenium corporis callosi* | do płata potylicznego – kleszcze większe (*forceps major*) |
-| **2. pień** | *truncus corporis callosi* | docelowe obszary: płaty skroniowy i ciemieniowy oraz tył płata czołowego, a prawdopodobnie także wyspa |
+| **2. pień** | *truncus corporis callosi* | docelowe obszary: tył płata czołowego, dalej płaty ciemieniowy i skroniowy, a prawdopodobnie także wyspa |
 | **3. kolano** | *genu corporis callosi* | głównie do płata czołowego – kleszcze mniejsze (*forceps minor*) |
 | **4. dziób**, na końcu blaszka dziobowa | *rostrum corporis callosi, lamina rostralis* | |
 
@@ -488,7 +488,7 @@ Jego włókna łączą istotę szarą [hipokampa](32-kora-limbiczny#hipokamp) pr
 
 **Pęczek haczykowaty** jest w środku krótki i gęsty, a z przodu rozchodzi się wachlarzem. Z tyłu większość jego włókien zagina się ku dołowi i schodzi do płata skroniowego. ~~(Część środkowa leży w okolicy progu wyspy, między bruzdą okólną wyspy a przednim końcem rogu dolnego komory bocznej. Rozstrzępia tam przedmurze od dołu i łączy się z dwiema torebkami, zewnętrzną i ostatnią.)~~
 
-**Pęczek podłużny górny** to silne pasmo. Przed wyspą promieniuje do zakrętu czołowego górnego i środkowego. W tylnym odcinku rozdwaja się: część górna zdąża do płatów potylicznego i ciemieniowego, a dolna, nazywana pęczkiem łukowatym, do płata skroniowego. ~~(Na przekroju czołowym jego część środkową widać z boku od wieńca promienistego.)~~
+**Pęczek podłużny górny** to silne pasmo. Przed wyspą promieniuje do zakrętu czołowego górnego i środkowego. W tylnym odcinku rozdwaja się: część górna zdąża do płata ciemieniowego i do potylicznego, a dolna, nazywana pęczkiem łukowatym, do płata skroniowego. ~~(Na przekroju czołowym jego część środkową widać z boku od wieńca promienistego.)~~
 
 **Pęczek podłużny dolny** oddzielają od komory bocznej promienistość wzrokowa i włókna obicia.
 
