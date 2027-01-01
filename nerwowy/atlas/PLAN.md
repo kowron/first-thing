@@ -761,3 +761,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Próby grafika: `scal` 0 błędów; `wybor` 9 okolic, 788 wyborów, 0 uwag; `widoki` tablet i telefon bez uwag; rejestry 0 błędów; nazwiska czysto. Waga: największa zmiana Ośrodki kory 418 → 439 tys. trójkątów, 61 → 65 poleceń.
 - Dwa potknięcia zgłoszone przez grafika: raz `scal` bez ustawionego katalogu nadpisał wspólną stronę próbną w katalogu roboczym (poza repo) w czasie, gdy inny pomocnik mierzył wagę – jego pomiar wagi z tej chwili jest niepewny; raz pobranie zmian z automatycznym schowkiem mimo zakazu (nic nie zginęło). Do zlecenia wspólnego warto dopisać: próby zawsze z własnym katalogiem wyjściowym.
 - Pracują: wybór w komorach, Podstawa czaszki i drobiazgi rdzenia – 3 punkty. Potem wydanie przedkońcowe.
+
+### Wybór w komorach – oddany (1 stycznia, rano)
+- Pomocnik (średni wysiłek): nieudane wybory próbą `widac.mjs` – Komora trzecia 19 → 0 (tablet) i 9 → 0 (telefon), Komora czwarta 7 → 0 i 8 → 0, Dół równoległoboczny 1 → 0, Pień mózgu 6 → 3 i 6 → 3, Śródmózgowie 0. Commity `44d2723`, `f9ca7cb`; arkusz `wizja/komory-wybor-przed-po.jpg` (obejrzany – przyjęte).
+- Dane: nowy widok „dno” w Komorze czwartej; w Komorze trzeciej struktury otwierają swoje widoki, pole najdalsze leży na płaszczyźnie przekroju; zasuwka w Dole równoległobocznym podniesiona o 0,4 mm. Silnik: dwa nowe pola okolic `widokWyb` (który widok otworzyć dla struktury) i `blizej` (jak blisko wolno podejść do drobiazgu), opisane w `OPIS_TECHNICZNY.md`.
+- Przewiązka języczka zdjęta z listy Komory trzeciej (leży z boku od przekroju); w rejestrze bez zmian, zostaje w Móżdżku i Komorze czwartej.
+- Zostaje w Pniu mózgu: bruzda przyśrodkowa i boczna odnogi mózgu prawie niewidoczne w „całości” (pewnie wystarczy `widokWyb` na „od przodu”), zasuwka za mała na tablecie, trójkąt podszyszynkowy niewidoczny na telefonie. Móżdżek nadal po 8 nieudanych wyborów.
+- Pracuje jeszcze: Podstawa czaszki i drobiazgi rdzenia (1 punkt). Po nim wydanie przedkońcowe.
