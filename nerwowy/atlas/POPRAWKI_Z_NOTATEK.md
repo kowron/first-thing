@@ -32,6 +32,7 @@ Rozdział 40 nie miał w chwili spisu raportu kontrolera; zgłoszenia o nim poch
 - **Jest:** Nerw dodatkowy nie ma włókien do jądra pasma samotnego.
 - **Powinno być:** Dorysować to połączenie.
 - **Książka:** IV, s. 178 · **zgłosił:** K2
+- **Stan:** poprawione – dodane włókna czuciowe nerwu dodatkowego do jądra pasma samotnego.
 
 ### 5. `s-przegroda`
 

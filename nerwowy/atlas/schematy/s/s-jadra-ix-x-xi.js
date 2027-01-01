@@ -15,6 +15,7 @@ export default polaczenia({
     jadro-slinowe-dolne -> nerw-jezykowo-gardlowy [przyw x2]
     nerw-jezykowo-gardlowy -> jadro-pasma-samotnego : pasmo-samotne [czucie 1]
     nerw-bledny -> jadro-pasma-samotnego [czucie x2]
+    nerw-dodatkowy -> jadro-pasma-samotnego [czucie]
     jadro-dwuznaczne -> nerw-jezykowo-gardlowy [ruch]
     jadro-dwuznaczne -> nerw-bledny [ruch x2]
     jadro-dwuznaczne -> nerw-dodatkowy [ruch]
