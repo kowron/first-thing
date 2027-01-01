@@ -314,8 +314,6 @@ Móżdżek jest włączony w obwody nerwowe, które regulują trzy rzeczy: **ró
 - **przyśrodkowy** wpływa na jądra przedsionkowe i twór siatkowaty rdzenia przedłużonego;
 - **pośredni** – na jądro czerwienne i twór siatkowaty śródmózgowia;
 - **boczny** – przez wzgórze na [ciało prążkowane](34-jadra-istota-biala#podzial-jader) i korę mózgu.
-
-**Móżdżek a sznury tylne.** Uszkodzenie półkul móżdżku też powoduje niezborność ruchów, czyli ataksję. Zaburzenia równowagi po uszkodzeniu płata grudkowo-kłaczkowego nie nasilają się jednak po zamknięciu oczu, a podobne objawy po [uszkodzeniu sznurów tylnych](14-drogi-rdzenia#ataksja) się nasilają.
 @/male
 
 ## Komora czwarta (s. 225–229) {#komora4}

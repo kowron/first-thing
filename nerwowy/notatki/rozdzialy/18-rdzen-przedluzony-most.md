@@ -130,7 +130,7 @@ Korzeń czuciowy nerwu trójdzielnego w pewnej odległości od mózgowia przecho
 ### Powierzchnia grzbietowa (s. 143) {#most-grzbietowa}
 Powierzchnia grzbietowa mostu jest przednią, większą częścią [dołu równoległobocznego](#dol). Jej pola opisano tam razem z polami rdzenia przedłużonego.
 
-## Dół równoległoboczny (s. 143–146, 226) {#dol}
+## Dół równoległoboczny (s. 143–146) {#dol}
 @baza 08-18
 @baza-tez 08-1 08-20
 **Dół równoległoboczny** (*fossa rhomboidea*) to dno komory czwartej, nazwane tak od kształtu. Tworzą go razem cała powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego. Widać go dopiero po usunięciu móżdżku i reszty stropu, czyli tylnej ściany komory.
@@ -138,10 +138,10 @@ Powierzchnia grzbietowa mostu jest przednią, większą częścią [dołu równo
 ### Części i ograniczenia (s. 143) {#dol-granice}
 Dół składa się z dwóch trójkątów równoramiennych. Stykają się one podstawami na pograniczu mostu i rdzenia przedłużonego – tam dół jest najszerszy. Ku górze i ku dołowi stopniowo się zwęża i kończy ostrymi kątami.
 
-@tabela Co ogranicza dół równoległoboczny
+@tabela Trójkąty i kąty dołu równoległobocznego
 | Miejsce | Co tam jest |
-| **trójkąt górny** – większy, mostowy | tworzy go powierzchnia grzbietowa mostu; na tej wysokości zbiegają się ku śródmózgowiu konary górne móżdżku, ale to już [strop komory](22-mozdzek#strop-gorny) |
-| **trójkąt dolny** – mniejszy, należy do rdzenia przedłużonego | po bokach skośne konary dolne móżdżku |
+| **trójkąt górny** – większy, mostowy | tworzy go powierzchnia grzbietowa mostu |
+| **trójkąt dolny** – mniejszy, należy do rdzenia przedłużonego | po bokach ograniczają go skośne konary dolne móżdżku |
 | **kąt górny** | połączenie z wodociągiem mózgu |
 | **kąty boczne** – prawy i lewy | zachyłek boczny komory czwartej (*recessus lateralis ventriculi quarti*); otacza konar dolny móżdżku i przechodzi łukiem na zewnętrzną powierzchnię rdzenia przedłużonego |
 | **kąt dolny** | wejście do kanału środkowego rdzenia przedłużonego (*canalis centralis medullae oblongatae*), przykryte [zasuwką](#dol-pola) |
