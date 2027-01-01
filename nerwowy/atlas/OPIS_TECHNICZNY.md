@@ -169,6 +169,13 @@ Wszystko, co widać na płótnie, ustawia się w `silnik/src/wyglad.js`; każda 
 | `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu |
 | `poWyborze`, `ruch`, `kamera`, `jednaStrona`, `jakosc` | zachowanie po wyborze, czasy, widok wyjściowy, warstwy tylko po lewej, rozdzielczość |
 
+**Kość jak kość** (`natura` i `motywy.*.natura`). Na całej postaci i w okolicach z listy `natura.gdzie` kości, chrząstki, narządy i naczynia postaci mają naturalne barwy i matowy materiał tkanki, a kości, którym plik okolicy daje krycie szkła, stoją pełne. **Powrót do dawnego wyglądu: `natura.wlaczona: false`** i `zbuduj.py strona` (na próbę w konsoli: `atlas.wyglad({natura: {wlaczona: false}})`).
+
+- `natura.okolice` – co w pierwszym widoku okolicy zdjąć z preparatu, żeby pełna kość nie zasłaniała nerwów (otwarta klatka, szyja bez twarzoczaszki, miednica bez lewej kości miednicznej). Ma pierwszeństwo przed `tlo=` z pliku okolicy. `bryła|L` to jedna strona.
+- `motywy.*.natura` – barwy, zagłębienia (`cien`), połysk (`wilgoc`), plamki, ciemniejszy brzeg nerwu (`brzegNerwu`), nić nerwu za kością (`przezKosc`); osobno dzień i noc.
+- Po wyborze nerwu kość, która go zasłania, robi się przejrzysta (`zaslony.js`), reszta tylko przygasa.
+- Bez zmian: sylwetka ciała, mapy skóry, mięśnie (warstwa i barwy według nerwu), okolice mózgowia, zmysłów i głębokie okolice głowy.
+
 Przyciski, karta i spis: `silnik/powloka/powloka.css`, barwy i kroje: `zmienne.css`.
 
 ## 9. Trzy sposoby na to, co zasłania
