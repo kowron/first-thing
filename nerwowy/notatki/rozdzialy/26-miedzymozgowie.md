@@ -410,7 +410,7 @@ Wewnątrz trójkąta leżą **jądra uzdeczki**, przyśrodkowe i boczne (*nuclei
 
 **Połączenia.** Włókna doprowadza do jąder uzdeczki przede wszystkim **prążek rdzenny wzgórza** (*stria medullaris thalami*). Zaczynają się one w istocie dziurkowanej przedniej, [zakręcie przykrańcowym](32-kora-limbiczny#przegroda) (przegrodzie), [polu przedwzrokowym](#podwzgorze), przedniej części podwzgórza i ciele migdałowatym. Poza tym dochodzą tu włókna z gałki bladej.
 
-Włókna odprowadzające biegną w większości ku dołowi, do śródmózgowia, jako **pęczek tyłozgięty** (*fasciculus retroflexus*). Większość kończy się w [jądrze międzykonarowym](24-srodmozgowie#miedzykonarowe), a część włókien dociera do tworu siatkowatego oraz do wzgórków górnych pokrywy.
+Włókna odprowadzające biegną w większości ku dołowi, do śródmózgowia, jako **pęczek tyłozgięty** (*fasciculus retroflexus*). Większość kończy się w [jądrze międzykonarowym](24-srodmozgowie#miedzykonarowe), a część włókien dociera do wzgórków górnych pokrywy, jak również do tworu siatkowatego.
 
 @tabela Połączenia jąder uzdeczki
 | Droga | Skąd | Dokąd |
@@ -457,7 +457,7 @@ Nie ma jednego, powszechnie przyjętego podziału podwzgórza. Gołym okiem wyod
 
 W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wyraźnie odgraniczone.
 
-**Grupa przednia** leży w części wzrokowej. Wyróżniają się w niej dwa jądra o bardzo charakterystycznej budowie: nadwzrokowe i przykomorowe. **Grupa środkowa** leży w guzie popielatym. W jego części przyśrodkowej są kolejno od dołu ku górze jądro lejka, brzuszno-przyśrodkowe i grzbietowo-przyśrodkowe. Część boczna to pole boczne, do którego należą jądra boczne guza oraz jądro guzowo-suteczkowe. **Grupę tylną** tworzą jądra ciała suteczkowatego, w części przyśrodkowej są to jądra przedsuteczkowe wraz z polem tylnym, a ponadto należy tu znajdujące się w części bocznej pole boczne z tylną częścią jądra guzowo-suteczkowego.
+**Grupa przednia** leży w części wzrokowej. Wyróżniają się w niej dwa jądra o bardzo charakterystycznej budowie: nadwzrokowe i przykomorowe. **Grupa środkowa** leży w guzie popielatym. W jego części przyśrodkowej są kolejno od dołu ku górze jądro lejka, brzuszno-przyśrodkowe i grzbietowo-przyśrodkowe. Część boczna to pole boczne, do którego należy jądro guzowo-suteczkowe, a także jądra boczne guza. **Grupę tylną** tworzą jądra ciała suteczkowatego, w części przyśrodkowej są to jądra przedsuteczkowe wraz z polem tylnym, a ponadto należy tu znajdujące się w części bocznej pole boczne z tylną częścią jądra guzowo-suteczkowego.
 
 @pojecie jądra neurosekrecyjne | jąder neurosekrecyjnych, jądrem neurosekrecyjnym, jądro neurosekrecyjne, jądrach neurosekrecyjnych
 **Jądra neurosekrecyjne** to takie, w których komórki nerwowe wydzielają hormony. Samo zjawisko nazywa się **neurosekrecją**.
@@ -527,7 +527,7 @@ Impulsy dochodzą wprost albo pośrednio do przywspółczulnych i ruchowych jąd
 
 **3. Drogi podwzgórzowo-wzgórzowe** (*tractus hypothalamothalamici*) to liczne rozsiane włókna i jeden pęczek widoczny gołym okiem – **pęczek suteczkowo-wzgórzowy** (*fasciculus mamillothalamicus*). Wychodzi on z ciała suteczkowatego razem z suteczkowo-nakrywkowym. Ich wspólny początkowy odcinek, który biegnie ku górze, to **pęczek suteczkowy główny** (*fasciculus mamillaris princeps*). Potem suteczkowo-nakrywkowy odchodzi ku tyłowi do śródmózgowia. Suteczkowo-wzgórzowy biegnie dalej ku górze przez tylną część podwzgórza i kończy się w jądrach przednich wzgórza.
 
-**4. Połączenia z układem limbicznym** biegną w kierunku przeciwnym niż drogi, które z tego układu dochodzą do podwzgórza. Ich głównym celem jest ciało migdałowate, a czynność tego ciała i podwzgórza jest ze sobą ściśle powiązana. Poza tym sięgają niektórych obszarów kory limbicznej oraz przegrody (zakrętu przykrańcowego).
+**4. Połączenia z układem limbicznym** biegną w kierunku przeciwnym niż drogi, które z tego układu dochodzą do podwzgórza. Ich głównym celem jest ciało migdałowate, a czynność tego ciała i podwzgórza jest ze sobą ściśle powiązana. Poza tym sięgają przegrody (zakrętu przykrańcowego), jak również niektórych obszarów kory limbicznej.
 
 @tabela Drogi podwzgórza
 | Droga | Skąd | Dokąd |
@@ -707,7 +707,7 @@ Sięgają tu także przednie części dwóch jąder, które leżą zasadniczo w 
   rodzaj: schemat
   schemat: s-niskowzgorze
 
-~ **Granice.** Od góry graniczy z istotą szarą wzgórza, od strony dolno-bocznej z torebką wewnętrzną, a przyśrodkowo i z przodu z podwzgórzem. Ze względu na wspólne pochodzenie i czynność zalicza się tu także [gałkę bladą](34-jadra-istota-biala#podzial-jader), oddzieloną od reszty torebką wewnętrzną, oraz pętlę soczewkową i konarową.
+~ **Granice.** Przyśrodkowo i z przodu graniczy z podwzgórzem, od góry z istotą szarą wzgórza, a od strony dolno-bocznej z torebką wewnętrzną. Ze względu na wspólne pochodzenie i czynność zalicza się tu także [gałkę bladą](34-jadra-istota-biala#podzial-jader), oddzieloną od reszty torebką wewnętrzną, oraz pętlę soczewkową i konarową.
 
 **1. Jądro niskowzgórzowe** (*nucleus subthalamicus*), inaczej jądro podwzgórzowe (*nucleus hypothalamicus*) albo ciało Luysa (*corpus subthalamicum seu Luysi*), ma kształt spłaszczonego wrzeciona. Na przekroju czołowym wygląda jak dwuwypukła soczewka. Zalicza się je zwykle do układu pozapiramidowego. Ma barwę czerwonawą lub jasnobrunatną, bo jest gęsto unaczynione, a jego komórki zawierają barwnik. Połączenia nie są jeszcze dokładnie zbadane. Na pewno istnieją włókna, które łączą je:
 
@@ -721,7 +721,7 @@ Sięgają tu także przednie części dwóch jąder, które leżą zasadniczo w 
 
 **2. Warstwa niepewna** (*zona incerta*) to cienka blaszka istoty szarej między wzgórzem a jądrem niskowzgórzowym. Od wzgórza oddziela ją pole H₁, a od jądra niskowzgórzowego pole H₂. Dostaje włókna z gałki bladej, prążkowia i kory mózgu. Wysyła je głównie w stronę śródmózgowia: do okolicy przedpokrywowej, nakrywki i tworu siatkowatego tyłomózgowia. Biegną głównie przez pole H₂. ~~(Z boku i z przodu łączy się z jądrem siatkowatym wzgórza.)~~
 
-**3. Jądro pola Forela** (*nucleus campi Foreli*) znajduje się w obrębie pola H, które rozdziela warstwę niepewną i podwzgórze – właśnie tam, pomiędzy nimi. Włókna dochodzą do niego prawdopodobnie z trzech źródeł: jądra niskowzgórzowego, gałki bladej oraz kory mózgu, natomiast z niego idą przypuszczalnie do nakrywki śródmózgowia.
+**3. Jądro pola Forela** (*nucleus campi Foreli*) znajduje się w obrębie pola H, które rozdziela warstwę niepewną i podwzgórze – właśnie tam, pomiędzy nimi. Włókna dochodzą do niego prawdopodobnie z trzech źródeł: z kory mózgu, z gałki bladej i z jądra niskowzgórzowego, natomiast z niego idą przypuszczalnie do nakrywki śródmózgowia.
 
 **Pola Forela** to blaszki istoty białej.
 
