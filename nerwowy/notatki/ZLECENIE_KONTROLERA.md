@@ -37,3 +37,8 @@ Na koniec `sprawdz.py` bez argumentów: zero błędów (poza nowymi rycinami, kt
 ## Raport (krótko, po polsku)
 
 Dla każdej paczki: ile błędów rzeczowych (najważniejsze wymień: było – jest – strona), ile braków dopisanych, ile wyliczeń sprawdzonych i w ilu była luka lub zła kolejność, co usunięte jako spoza książki; sprzeczności w książce i rozstrzygnięcia; co odsyłasz autorowi; czego nie sprawdziłeś. Bez cytatów z książki.
+
+## Poprawka właściciela (nadrzędna)
+
+**Notatki to podręcznik, który ma uczyć – nie zbiór odpowiedzi na pytania z bazy.** Punkt o pytaniach z bazy czytaj teraz tak: sprawdź tylko, czy znacznik „N× w bazie” stoi przy podrozdziale, w którym książka omawia temat pytania. NIE wymagaj, żeby podrozdział sam odpowiadał na całe pytanie, i niczego w tym celu nie dopisuj.
+Dodatkowo usuń to, co autor wstawił wyłącznie „pod pytanie”: ramki i zdania odnoszące się do brzmienia pytania, zdania ściągnięte z innych miejsc książki tylko dlatego, że pyta o nie baza, przeróbki początku podrozdziału na „odpowiedź”. Treść ma stać tam, gdzie w książce (albo gdzie przeniósł ją plan z powodów dydaktycznych). Każde takie usunięcie wpisz do raportu – przyda się później przy pisaniu odpowiedzi do Bazy.

@@ -32,13 +32,13 @@ Układ tabeli dobierz do treści: nerw – gałąź, dokąd idzie, co unerwia; d
 
 Wypada: chłonka, odmiany i zmienność, choroby, porażenia, badanie i zabiegi, **wymiary** (długości, grubości, pola, masy, średnice), rozwój, budowa mikroskopowa, historia i metody badań, nazwiska badaczy (nazwy odimienne struktur wolno), streszczenia książki, lata. Zostają poziomy kręgów i segmentów, liczby par, gałęzi, zwojów i neuronów, odsetki włókien.
 Uwaga: w akapicie, który wypada, bywa jedno zdanie zwykłej anatomii – uratuj je.
-**Wyjątek:** to, o co wprost pyta pytanie z bazy, zostaje w zakresie pytania.
+(Dawny wyjątek „bo pyta o to baza” nie obowiązuje – patrz „Poprawka właściciela” na końcu.)
 
 Zwykła czcionka: rzeczy z bazy, analogiczne do nich i podstawy zagadnienia. **Mała:** topografia (położenie, sąsiedztwo) i rzeczy warte przeczytania, lecz spoza tych trzech grup. Wskazówki dla Twojego rozdziału są w planie („Mała czcionka i co wypada”). W razie wątpliwości: czy ktoś mógłby o to zapytać tak samo, jak pyta o inne rzeczy w bazie? Tak – zwykła; nie – mała.
 
 ## 5. Baza i ryciny
 
-- `@baza` i `@baza-tez` wpisz dokładnie tam, gdzie każe plan. Podrozdział z `@baza` ma sam, od pierwszego zdania, odpowiadać na całe pytanie (brzmienie: `sprawdz.py --baza <słowo>`, także wszystko, co po myślniku).
+- `@baza` i `@baza-tez` wpisz tam, gdzie każe plan: to tylko znacznik „N× w bazie” przy podrozdziale, w którym książka omawia temat pytania. Podrozdziału NIE układa się pod pytanie – patrz „Poprawka właściciela” na końcu.
 - Ryciny: wszystkie z tabeli planu, które nie są zapasem. Linię `@rycina` stawiasz po akapicie, który ilustruje; `nalezy` – podrozdziały z planu (możesz dodać id swoich części `###`). Każde `##` ma mieć rycinę własną albo z listy `nalezy`. Zapasowe plansze dołóż, gdy tekst wyszedł dłuższy i wskaźnik spada poniżej 1,45 albo podrozdział zostałby z ryciną, która do niego nie pasuje.
 - Zanim wpiszesz planszę, sprawdź `sprawdz.py --okolice <słowo>`, czy jej nazwy zgadzają się z tekstem; potrzebne 6–9 nazw podaj w polu `nazwy` (identyfikatory: `--struktury`).
 - **Nowa rycina** jeszcze nie istnieje: wpisujesz ją z podpisem i `rodzaj: obraz`, a pod nią, w komentarzu raportu, zostawiasz listę numerów z nazwami (kolejność jak w Twojej tabeli). Zgłoszenie „nie ma pliku ryciny” jest wtedy w porządku.
@@ -78,7 +78,7 @@ Zmieniasz tylko pliki rozdziałów swojej paczki. Plan, format, skrypty, cudze r
 - [ ] `porownaj`: brak łaciny spoza stron bez wyjaśnienia, brak ciągów 9+ słów jak w książce, brak wymiarów, lat, kliniki.
 - [ ] Żadne pojęcie nie pada przed wyjaśnieniem ani bez odnośnika.
 - [ ] Topografia i dodatki małą czcionką; to, o co pyta baza – zwykłą.
-- [ ] Każde pytanie z bazy: przeczytaj sam podrozdział i odpowiedz na nie na głos. Czegoś brakuje? Dopisz z książki.
+- [ ] Znaczniki bazy stoją przy właściwych podrozdziałach; niczego nie dopisano ani nie przeniesiono tylko dlatego, że pyta o to baza.
 - [ ] Ryciny przypisane, wskaźnik co najmniej 1,45 na 1000 słów, podpisy z łaciną.
 - [ ] Żadnych nazwisk, lat, wzmianek o sposobie odpytywania ani o tym, skąd wiadomo, co ważne.
 
@@ -100,3 +100,13 @@ Rozdziały i liczba słów; łacina pominięta świadomie, pogrupowana powodami;
 10. **Jedna rzecz, jedna nazwa.** Gdy książka używa dwóch (kanał centralny i środkowy, wrzeciono i wrzecionko), połącz je jednym zdaniem przy pierwszym użyciu.
 
 Dodatkowo (koordynator): **otwieraj obraz strony** dla każdej liczby, segmentu, odsetka, strony ciała i każdego miejsca, gdzie rozpoznany tekst jest urwany – nie odczytuj „z sensu”. Przed oddaniem przeczytaj gotowy rozdział raz ciągiem. Podpis planszy atlasu pisz po obejrzeniu planszy lub jej opisu.
+
+## 10. Poprawka właściciela (nadrzędna wobec wszystkiego wyżej i wobec planu)
+
+**To jest podręcznik, który ma uczyć – nie zbiór odpowiedzi na pytania z bazy.** Odpowiedzi na pytania powstaną osobno, w zakładce Baza. Dlatego:
+1. Rozdział i podrozdział układa się tak, jak prowadzi książka i jak wymaga zrozumienia tematu. Nie przerabia się go tak, żeby „od pierwszego zdania odpowiadał na pytanie”.
+2. Nie dopisuje się ramek, zdań ani akapitów, które istnieją tylko po to, żeby odnieść się do brzmienia pytania (np. wyjaśnień, że pytanie używa podziału, którego książka w tym miejscu nie zna). Takie rzeczy trafią do odpowiedzi w Bazie.
+3. Nie ściąga się zdań z innych miejsc książki tylko dlatego, że pytanie o nie pyta. Treść stoi tam, gdzie stoi w książce (albo gdzie przeniósł ją plan z powodów dydaktycznych).
+4. Baza i wiedza o tym, co bywa pytane, służą tylko do dwóch rzeczy: znacznik „N× w bazie” przy podrozdziale, w którym książka omawia temat pytania (jak w Brzuszku), oraz wybór czcionki (zwykła / mała). Nic więcej.
+5. Kategorie, które wypadają (wymiary, klinika, zmienność, chłonka itd.), wypadają także wtedy, gdy pytanie o nie zahacza.
+W raporcie wypisz miejsca, gdzie plan kazał zrobić coś sprzecznego z tą poprawką, i co zrobiłeś zamiast tego.

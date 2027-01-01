@@ -15,3 +15,7 @@ Uzupełnia `nerwowy/UWAGI_DO_NOTATEK.md`. Zapisane przez koordynatora; sformuło
 - Plan treści i zlecenia dla pisarzy: pomocnik (wysoki wysiłek) → `PLAN_NOTATEK.md`, `ZLECENIE_PISARZA.md`, `ZLECENIE_KONTROLERA.md`, `wzor/`.
 - Technika zakładki „Notatki” i format plików: pomocnik (średni wysiłek) → `FORMAT.md`, `zbuduj.py`, `sprawdz.py`, `OPIS.md`.
 - Osobno, poza repo: przebudowa pliku PDF o tętnicach i żyłach (jedna tabela na naczynie, pnie do palców, mniej opisów).
+
+## Poprawka właściciela (1 stycznia, noc)
+
+Notatki są podręcznikiem, który ma uczyć, tylko trochę opartym na bazie – jak w Brzuszku. Nie pisze się podrozdziałów „będących odpowiedzią” na pytania: odpowiedzi są w Bazie. Baza i wiedza o zwyczajach odpytywania mają być używane (znacznik „N× w bazie”, wybór czcionki, rozłożenie akcentów), a nie rządzić układem tekstu. Błąd był w pierwszej wersji zlecenia piszącego („podrozdział ma sam odpowiadać na całe pytanie”) – usunięty; rozdziały 10–26 do przejrzenia pod tym kątem.
