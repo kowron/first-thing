@@ -424,3 +424,8 @@
   - **Mięśnie wyrazowe**: `_obwod_robocze/licz_glowa_miesnie.py` → `bryly/glowa_miesnie.npz` (skroniowy, żwacz, policzkowy, szeroki szyi z siatek postaci; nos 2,6 mm pod skórą modelu). Układ chrząstek nosa i wachlarz włókien – z wiedzy ogólnej.
   - **Podstawa czaszki**: nerw wzrokowy ma tu własną osłonkę na końcu (`pc-oslonka-n-wzrokowego`), więc po wyborze nie zapalają się włókna drogi wzrokowej.
   - **Zostaje**: na telefonie w „jądrach w słupach” odsyłacze krzyżują się nad odcinkami; cały przebieg drogi jest z natury cienki (rdzeń ok. 1 cm na 60 cm).
+- 01.01 – **BARWY MÓZGOWIA** (arkusz `wizja/mozg-barwy-przed-po.jpg`): jądra, podwzgórze, kora i móżdżek w barwach tkanki zamiast fioletów, różów i granatów.
+  - **Źródło barw jest jedno**: `narzedzia/barwy_bryl.py`. `barwa=` w pliku okolicy i `M.POLA` to barwa podświetlenia po wyborze; w spoczynku bryła bierze barwę tkanki, a z akcentu głównie jasność. Po zmianie tego pliku wystarczy `zbuduj.py nerwy` i `strona`, przekroje się nie liczą od nowa.
+  - **Kształty**: w „całości” wzgórza jądra rozdziela biała blaszka rdzenna; jądra podwzgórza leżą do połowy w tkance (`podwzgorze-lozysko`, liczy `podwzgorze.py`); powierzchnie wzgórza to łupiny o gładkim brzegu; pień i śródmózgowie od tyłu mają nad sobą wzgórze, więc ciała kolankowate nie wiszą; przekrój robaka i drzewo życia mają otwartą komorę czwartą (`CZWARTA` w `_komory.py`).
+  - Mapy (ośrodki i okolice kory, płaciki, pola i pasy móżdżku, czynności podwzgórza): odcienie tkanki, podział z jasności. W „wzgórzu i korze” jądro ma odcień swojej kory.
+  - Zostaje: śródmózgowie „od środka” ma nowe barwy, ale nadal kanciastą bryłę i płaską istotę czarną.
