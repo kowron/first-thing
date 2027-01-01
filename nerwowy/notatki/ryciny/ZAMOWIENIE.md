@@ -2,9 +2,9 @@
 
 Stan rozdziałów na gałęzi w chwili spisu. Format plików: `notatki/FORMAT.md`, §5 (c); plik `ryciny/<id>.svg`. Numeracja pozycji = obecna tabela albo lista w rozdziale; gdzie tabela nie ma numerów, ponumerowano po kolei wiersze (jest to zaznaczone).
 
-**Razem: 44 nowych rycin, z tego 5 ze zmienioną numeracją** (`jadra-segmenty`, `most-blok`, `podwzgorze-drogi`, `korowe-galezie`, `zyla-wielka-doplywy`).
+**Razem: 44 nowych rycin, z tego 4 ze zmienioną numeracją** (`jadra-segmenty`, `most-blok`, `podwzgorze-drogi`, `zyla-wielka-doplywy`).
 
-Rozdziałów **28 i 30 nie ma w repo** – pominięte. Rozdziały 38 i 40 nie miały w chwili spisu raportu kontrolera (K5) – przed rysowaniem ich rycin sprawdzić, czy tabele się nie zmieniły.
+Rozdziałów **28 i 30 nie ma w repo** – pominięte. Rozdział 38 jest po kontroli (K5). Rozdział 40 nie miał w chwili spisu raportu kontrolera – przed rysowaniem jego pięciu rycin sprawdzić, czy tabele się nie zmieniły.
 
 | Rozdział | Nowe ryciny | Z atlasu (plansze + schematy) | Rycin na 1000 słów |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Rozdziałów **28 i 30 nie ma w repo** – pominięte. Rozdziały 38 i 40 nie mi
 | 32-kora-limbiczny | 4 | 16 (11 + 5) | 3,18 |
 | 34-jadra-istota-biala | 4 | 13 (5 + 8) | 3,26 |
 | 36-glowne-drogi | 2 | 3 (0 + 3) | 4,86 |
-| 38-naczynia | 5 | 19 (12 + 7) | 4,05 |
+| 38-naczynia | 5 | 19 (12 + 7) | 3,75 |
 | 40-opony-plyn | 5 | 20 (7 + 13) | 3,56 |
 
 W 18 i 20 brakuje po jednej rycinie do progu.
@@ -268,15 +268,15 @@ W 18 i 20 brakuje po jednej rycinie do progu.
 
 - **Podpis:** Tętnica kręgowa (*a. vertebralis*) i podstawna (*a. basilaris*) na brzusznej powierzchni pnia mózgu, z gałęziami ponumerowanymi jak w tabelach.
 - **Podrozdziały:** `#t-kregowa`, `#t-podstawna`
-- **Co ma pokazać:** Brzuszna powierzchnia pnia; numery jak w dwóch tabelach (osobna numeracja – oznaczyć np. K i P). Kręgowa: K1 rdzeniowa tylna, K2 rdzeniowa przednia, K3 dolna tylna móżdżku (3a gałąź przyśrodkowa, 3b boczna). Podstawna (od dołu ku górze): P1 dolna przednia móżdżku (bez numeru: t. błędnika – od podstawnej albo od P1), P2 gałęzie do mostu, P3 górna móżdżku, P4 tylna mózgu. Uwaga: numeracja K nie oznacza kolejności odejścia (K3 zwykle odchodzi niżej niż K2).
+- **Co ma pokazać:** Brzuszna powierzchnia pnia; numery jak w dwóch tabelach (osobna numeracja – oznaczyć np. K i P). Kręgowa: K1 rdzeniowa tylna, K2 rdzeniowa przednia, K3 dolna tylna móżdżku (3a gałąź przyśrodkowa, 3b boczna). Podstawna (od dołu ku górze): P1 dolna przednia móżdżku (bez numeru: t. błędnika – od podstawnej albo od P1), P2 gałęzie do mostu, P3 górna móżdżku, P4 tylna mózgu. K2 i K3 odchodzą mniej więcej na jednym poziomie (K5). Gałęzie szyjne tętnicy kręgowej z tabeli (mięśniowe, rdzeniowe, oponowa) nie mają numerów – nie rysować.
 
 ### `korowe-galezie`
 
 - **Podpis:** Gałęzie korowe (*rami corticales*) tętnicy środkowej i przedniej mózgu na powierzchni górno-bocznej i przyśrodkowej półkuli, ponumerowane w kolejności z tabel.
 - **Podrozdziały:** `#t-przednia`, `#t-srodkowa`
-- **Co ma pokazać:** **NUMERACJA ZMIENIONA** – t. okołospoidłowa nie stoi w tabeli (tylko w tekście), więc dalsze numery przedniej mózgu przesunęły się.
+- **Co ma pokazać:** Numeracja bez zmian po kontroli K5 (okołospoidłowa wróciła do tabeli). Numery według kolejności wierszy gałęzi korowych.
   Górno-boczna, t. środkowa: 1 gałęzie skroniowe, 2 skroniowa tylna, 3 oczodołowa, 4 czołowo-oczodołowa, 5 przedśrodkowa, 6 środkowa, 7 zaśrodkowa, 8 ciemieniowa tylna, 9 zakrętu kątowego.
-  Przyśrodkowa, t. przednia: 1 gałęzie oczodołowe, 2 czołowo-biegunowa, 3 spoidłowo-brzeżna, 4 okołośrodkowa, 5 ciemieniowa wewnętrzna (przedklinowa); okołospoidłowa jako podpis bez numeru.
+  Przyśrodkowa, t. przednia: 1 gałęzie oczodołowe, 2 czołowo-biegunowa, 3 spoidłowo-brzeżna, 4 okołospoidłowa, 5 okołośrodkowa, 6 ciemieniowa wewnętrzna (przedklinowa). Nie mylić z numerami 1–3 w tabeli (gałęzie środkowe, łącząca przednia, korowe).
 
 ### `kolo-schemat`
 
