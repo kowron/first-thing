@@ -385,3 +385,8 @@
   - **Oczodół na ekranie oka, „nerwy”**: bez szkła, nerw wzrokowy widoczny na całej długości (opis: `OPIS_TECHNICZNY.md`, rozdział 13).
   - **Z podręcznika** (t. V, s. 170–172, 210–218): przebieg nerwu VII w kości i kolejność gałęzi, położenie nerwu VII względem VIII. **Z wiedzy ogólnej**: grubości nerwów, kierunek odcinków poza kością, dorzeźbiony brzeg łuski, budowa histologiczna na malowanych ścianach.
   - **Zostaje**: w kości skroniowej nie ma jeszcze splotu bębenkowego, nerwu bębenkowego i skalistego mniejszego ani gałęzi usznej nerwu błędnego (ta ostatnia ma dziś tylko pole na mapie skóry głowy, więc wybrana ze szukania w tej okolicy nic nie pokazuje – tak było i przedtem); najlepiej w osobnym widoku od boku.
+- 01.01 – **TELEFON: TYLE WIDAĆ CO W ATLASIE ŻYŁ** (arkusz `wizja/telefon-gestosc-przed-po.jpg`, opis: `OPIS_TECHNICZNY.md`, wiersz `napisy`). Centralnie, w silniku i powłoce; tablet i komputer bez zmian.
+  - Pionowo: nazw na całej postaci 5–6 → 8, w okolicy 4 → 8, po przybliżeniu 5 → 8, po wyborze 5 → 6; nerwy dwa razy grubsze (`minPx` .92 → 1.8); pismo 14 → 13 px, nazwy okolic 17,5 → 16; w ruchu napisy zostają czytelne (.2 → .6); na całej postaci nazwę ma także nerw schowany za kością; linie nie biegną w poprzek ciała.
+  - Po przybliżeniu palcami telefon wchodzi do okolicy, w której leży widoczny wycinek, a nie do małej obok (bark przy 6× dawał Szyję głęboką z jedną nazwą).
+  - „Rozłóż na schemat” z karty nerwu: schemat na całym ekranie, karta wraca po dotknięciu (przedtem zasłaniała dolną połowę).
+  - Telefon poziomo: po wyborze nerwu w okolicy wysokiej i wąskiej (ramię, podudzie, tułów) model stoi po lewej, a do czterech nazw w jednej kolumnie obok karty, także po dotknięciu na modelu; `ciasno=` nie jest już do tego potrzebne.

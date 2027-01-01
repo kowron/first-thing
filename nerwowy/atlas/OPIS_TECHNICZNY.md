@@ -166,7 +166,8 @@ Wszystko, co widać na płótnie, ustawia się w `silnik/src/wyglad.js`; każda 
 | `motywy.dzien`, `motywy.noc` | tło, barwy materiałów, nerwów, skóry, pól i napisów |
 | `grubosc` | grubość nerwów i najmniejsza grubość na ekranie |
 | `odkrywanie` | przy jakim zbliżeniu wyrastają kolejne poziomy |
-| `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu |
+| `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu. Telefon pionowo ma tyle co atlas żył: 8 na całej postaci i w okolicy, 6 po wyborze (czwarta liczba w `ile`); `telefonStrony` – strona nazwy i miejsce kropki na całej postaci; `wRuchu` – jak mocno napisy bledną podczas ruchu |
+| `grubosc.minPx` | najmniejsza grubość nerwu na ekranie (promień w px), osobno na telefon |
 | `poWyborze`, `ruch`, `kamera`, `jednaStrona`, `jakosc` | zachowanie po wyborze, czasy, widok wyjściowy, warstwy tylko po lewej, rozdzielczość |
 
 **Kość jak kość** (`natura` i `motywy.*.natura`). Na całej postaci i w okolicach z listy `natura.gdzie` kości, chrząstki, narządy i naczynia postaci mają naturalne barwy i matowy materiał tkanki, a kości, którym plik okolicy daje krycie szkła, stoją pełne. **Powrót do dawnego wyglądu: `natura.wlaczona: false`** i `zbuduj.py strona` (na próbę w konsoli: `atlas.wyglad({natura: {wlaczona: false}})`).
