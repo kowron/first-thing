@@ -20,7 +20,7 @@ export const WYGLAD = {
   // JEDNO USTAWIENIE COFAJĄCE: wlaczona: false – wraca dawny wygląd. Nie dotyczy okolic mózgowia i zmysłów, sylwetki ciała, map skóry ani brył, którym widok nadał własną barwę (mięśnie według nerwu)
   // Kości, którym plik okolicy (tlo=) albo szklo.* daje krycie szkła, stoją wtedy pełne. okolice – wyjątki w pierwszym widoku okolicy: co zdjąć z preparatu ('brak') albo zostawić przejrzyste (liczba), żeby kość nie zasłaniała nerwów; klucz jak w tlo=, a „bryła|L” to jedna strona
   natura: {
-    wlaczona: true, grupy: ['kosc', 'chrzastka', 'narzad', 'zenskie', 'naczynie', 'zyla'],                                                           // mięśnie zostają po staremu: różowe szkło warstwy „mięśnie” i barwy według nerwu są oznaczeniem, a naturalny brąz w szkle wyglądał brudno
+    wlaczona: false, grupy: ['kosc', 'chrzastka', 'narzad', 'zenskie', 'naczynie', 'zyla'],                                                           // mięśnie zostają po staremu: różowe szkło warstwy „mięśnie” i barwy według nerwu są oznaczeniem, a naturalny brąz w szkle wyglądał brudno
     gdzie: ['o-cala-postac', 'o-twarz', 'o-szyja-gleboka', 'o-szyja-splot-szyjny', 'o-splot-ramienny', 'o-ramie-i-przedramie', 'o-reka', 'o-klatka-piersiowa', 'o-tulow', 'o-jama-brzuszna', 'o-uklad-autonomiczny', 'o-splot-ledzwiowo-krzyzowy', 'o-miednica-i-krocze', 'o-udo', 'o-podudzie', 'o-stopa'],      // okolice, których to dotyczy (i cała postać); nowa okolica obwodowa dopisuje się tutaj. Twarz miała już naturalną kość – dostaje tylko wspólny ton
     okolice: {
       calosc: { czaszka: .2 },
