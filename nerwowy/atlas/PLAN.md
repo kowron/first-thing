@@ -668,3 +668,12 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Zostaje: warstwa „mięśnie” ponad budżet (cała postać 529 tys., tułów 531 tys., szyja głęboka 478 tys.) – do wznowionego przeglądu wagi; nazwy na żebrach na telefonie – do pomocnika od telefonu.
 - Nowy grafik (średni wysiłek, 2 pkt): wygląd komór – czwarta (grudka, kłaczek, splot naczyniówkowy, dno), trzecia (jama ze ścianami zamiast ciemnej bryły), boczne; do tego lista słabych miejsc w mózgowiu.
 - Punkty: 7/7 (telefon 2; kość skroniowa–braki 2; komory 2; kadry 1).
+
+### 01.01 03:17 – telefon: gęstość jak w atlasie żył oddana; piąta wysyłka i wznowienie wagi
+- Telefon (grafik / średni wysiłek): `712b4ab`, `3a19bcf`, `42af3e7`, `599d321`. Limity nazw na telefonie 6/4/5/5 → 8/8/8/6 (cała postać / okolica / po zbliżeniu / po wyborze), najcieńszy nerw 0,92 → 1,8 px, nazwy podczas ruchu 20% → 60% widoczności, przybliżanie palcami wchodzi do właściwej okolicy, schemat z karty na cały ekran. W porównaniu ze wzorcem (360×780) nerwowy ma teraz 8 nazw na każdym stopniu (żyły 6–8). Tablet i komputer: te same nazwy co przedtem.
+- Obejrzałem arkusz `wizja/telefon-gestosc-przed-po.jpg` – przyjęte.
+- Zastrzeżenie: objawu „żadne nazwy nie są podpisane” nie udało się odtworzyć w emulacji – także w wersji z czwartej wysyłki cała postać miała 5–6 nazw. Jeśli po piątej wysyłce zleceniodawca nadal nie zobaczy nazw, potrzebny jego zrzut ekranu (osobna usterka prawdziwego telefonu).
+- Różnice względem żył zostawione świadomie, do decyzji zleceniodawcy: na całej postaci podpisane są głównie okolice (prowadzą w głąb), nie pojedyncze nerwy; schemat otwiera się przyciskiem z karty i na cały ekran (drzewa nerwów są większe niż schematy żył).
+- Piąta wysyłka (średni wysiłek, 1 pkt): budowa przypięta do `9cd1455` – wszystko oddane, bez trwających prac w kości skroniowej i komorach; dodatkowa bramka telefonu (liczba nazw na 5 ekranach).
+- Wznowiony przegląd wagi (średni, 1 pkt): podejmuje lokalny commit `a90ec22` i aktualną listę przekroczeń (warstwa mięśni: cała postać, tułów, szyja).
+- Punkty: 7/7 (kość skroniowa–braki 2; komory 2; kadry, wysyłka, waga po 1).
