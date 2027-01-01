@@ -1,13 +1,13 @@
 # Kora mózgu, węchomózgowie i układ limbiczny
-@zrodlo t. IV, s. 342–375, 411–412
+@zrodlo t. IV, s. 130, 326–327, 342–375, 411–412
 @dzial 08
 
-## Kora mózgu – rodzaje i warstwy (s. 342, 345–350) {#warstwy}
+## Kora mózgu – rodzaje i warstwy (s. 342, 344–350) {#warstwy}
 Wewnątrz półkul mózgu, oprócz komór bocznych, znajdują się istota szara i istota biała. Istota szara leży w dwóch miejscach: na powierzchni jako **kora mózgu** i w głębi jako [jądra podkorowe](34-jadra-istota-biala#podzial-jader).
 
 **Kora mózgu** (*cortex cerebri*) pokrywa zakręty i bruzdy obu półkul. Z zewnątrz widać tylko mniej więcej trzecią jej część. Reszta kryje się w bruzdach i tworzy ich ściany i dno.
 
-Gołym okiem istota szara kory wygląda przeważnie jednolicie. Przy dokładniejszym oglądaniu przekroju można jednak w niektórych okolicach dostrzec dwa wąskie białe pasma, równoległe do powierzchni zakrętu. Są to **prążek warstwy ziarnistej wewnętrznej** i **prążek warstwy zwojowej**. Pierwszy z nich wyraźnie się poszerza przy bruździe ostrogowej i nosi tam nazwę **prążka Gennariego** albo prążka Vicq d'Azyra.
+Gołym okiem istota szara kory wygląda przeważnie jednolicie. Przy dokładniejszym oglądaniu przekroju można jednak w niektórych okolicach dostrzec dwa wąskie białe pasma, równoległe do powierzchni zakrętu. Jedno to **prążek warstwy ziarnistej wewnętrznej**, drugie – **prążek warstwy zwojowej**. Pierwszy z nich wyraźnie się poszerza przy bruździe ostrogowej i nosi tam nazwę **prążka Gennariego** albo prążka Vicq d'Azyra.
 
 @rycina prazki-kory | Prążki kory nowej (*striae*) na przekroju: kora z jednym prążkiem, z dwoma, z wieloma i kora wzrokowa z prążkiem Gennariego.
   rodzaj: schemat
@@ -15,18 +15,26 @@ Gołym okiem istota szara kory wygląda przeważnie jednolicie. Przy dokładniej
   nalezy: wlokna-kory, pola
 
 ### Kora nowa, dawna i stara (s. 345, 350) {#rodzaje-kory}
-W korze mózgu rozróżnia się trzy części, które różnią się pochodzeniem w rozwoju:
+W korze mózgu rozróżnia się trzy części, które różnią się pochodzeniem w rozwoju: korę dawną, starą i nową.
 
-1. **kora dawna** (*paleocortex*);
-2. **kora stara** (*archicortex*);
-3. **kora nowa** (*neocortex*), zwana też *isocortex*.
-
-**Kora nowa** jest u człowieka rozwinięta najsilniej i zajmuje ponad 95% powierzchni półkuli. Jej budowa wywodzi się z jednego zasadniczego typu, w którym leży kolejno sześć (albo siedem) warstw.
+**Kora nowa** (*neocortex*) jest u człowieka rozwinięta najsilniej i zajmuje ponad 95% powierzchni półkuli. Jej budowa wywodzi się z jednego zasadniczego typu, w którym leży kolejno sześć (albo siedem) warstw. Na całym obszarze jest w zasadzie podobna, dlatego nazywa się ją też *isocortex*.
 
 **Kora dawna i stara** są u człowieka rozwinięte stosunkowo słabo. Obie razem zajmują niespełna 5% powierzchni półkul i leżą w obrębie [węchomózgowia](#pojecia). Mają tylko trzy (lub dwie) warstwy zasadnicze. Ponieważ są zbudowane zupełnie inaczej niż kora nowa, większość badaczy nazywa je wspólnie *allocortex*.
 
-- **Kora dawna** niewyraźnie odgranicza się od jąder podkorowych. Należy do niej głównie kora związana bezpośrednio z węchem. ~~(Od kory nowej oddziela ją wąska okolica przejściowa, *peripaleocortex* albo *mesopaleocortex*. Jej pola leżą głównie na pograniczu wyspy.)~~
-- **Kora stara** nie przylega do jąder podkorowych. Najsilniej rozwinięta jest w [hipokampie](#hipokamp) i w [zakręcie zębatym](#plat-limbiczny). ~~(Także między hipokampem a korą nową jest kora przejściowa, przede wszystkim w zakręcie hipokampa: *periarchicortex* lub *mesoarchicortex*.)~~
+**Kora dawna** (*paleocortex*) niewyraźnie odgranicza się od jąder podkorowych. ~~(Są to: ciało prążkowane, przedmurze, ciało migdałowate i istota bezimienna.)~~ Należy do niej głównie kora związana bezpośrednio z węchem.
+
+**Kora stara** (*archicortex*) nie przylega do jąder podkorowych. Najsilniej rozwinięta jest w [hipokampie](#hipokamp) i w [zakręcie zębatym](#pas-dosrodkowy).
+
+~ Od kory nowej obie oddziela kora przejściowa. Przy korze dawnej jest to wąskie pasmo (*peripaleocortex* albo *mesopaleocortex*), którego pola leżą głównie na pograniczu wyspy. Między hipokampem a korą nową leży *periarchicortex*, czyli *mesoarchicortex* – głównie w zakręcie hipokampa.
+
+@tabela Kora dawna, stara i nowa
+| | Kora dawna (*paleocortex*) | Kora stara (*archicortex*) | Kora nowa (*neocortex*) |
+| **Inna nazwa** | *allocortex* | *allocortex* | *isocortex* |
+| **Powierzchnia półkuli** | razem ze starą niespełna 5% | razem z dawną niespełna 5% | ponad 95% |
+| **Warstwy zasadnicze** | trzy (lub dwie) | trzy (lub dwie) | sześć (albo siedem) |
+| **Gdzie leży** | głównie kora związana z węchem | przede wszystkim hipokamp i zakręt zębaty | prawie cała powierzchnia półkuli |
+| **Jądra podkorowe** | granica z nimi niewyraźna | nie przylega do nich | – |
+| ~ **Kora przejściowa do kory nowej** | *peripaleocortex* | *periarchicortex* | – |
 
 @rycina rodzaje-kory | Kora nowa (*neocortex*), stara (*archicortex*) i dawna (*paleocortex*) na przyśrodkowej stronie półkuli; przód po prawej.
   rodzaj: plansza
@@ -35,16 +43,22 @@ W korze mózgu rozróżnia się trzy części, które różnią się pochodzenie
   nazwy: kora-nowa, kora-stara, kora-dawna, hipokamp, zakret-hipokampa, cialo-modzelowate
 
 ### ~ Sześć warstw kory nowej (s. 346–349) {#szesc-warstw}
-Warstwy kory nowej nazywa się też blaszkami. Liczy się je od powierzchni w głąb i oznacza cyframi rzymskimi:
+Warstwy kory nowej nazywa się też blaszkami. Liczy się je od powierzchni w głąb i oznacza cyframi rzymskimi.
 
-1. **warstwa drobinowa** (*lamina molecularis*), czyli brzeżna (*lamina zonalis*) lub splotowata (*lamina plexiformis*) – ma dużo włókien nerwowych i gleju, a stosunkowo mało komórek nerwowych. Przez sieć swoich włókien spełnia czynności kojarzeniowe;
-2. **warstwa ziarnista zewnętrzna** (*lamina granularis externa*) – małe, dość gęsto ułożone komórki piramidalne i ziarniste. Najgrubsza jest w polach czuciowych;
-3. **warstwa piramidalna** (*lamina pyramidalis*), czyli piramidalna zewnętrzna (*lamina pyramidalis externa*) – luźno rozmieszczone komórki piramidalne, coraz większe ku głębi. U człowieka jest przeważnie grubsza od pozostałych warstw, a najgrubsza w korze ruchowej;
-4. **warstwa ziarnista wewnętrzna** (*lamina granularis interna*) – gęsto rozmieszczone komórki ziarniste i małe piramidalne. Najlepiej rozwija się w tych polach, do których dochodzi dużo włókien dośrodkowych. W korze ruchowej zakrętu przedśrodkowego prawie całkiem zanika;
-5. **warstwa zwojowa** (*lamina ganglionaris*), czyli piramidalna wewnętrzna (*lamina pyramidalis interna*) – komórki piramidalne małe, średnie i duże. W tylnej części zakrętu przedśrodkowego są tu także komórki olbrzymie, czyli komórki Betza. Wychodzą z nich grube włókna drogi korowo-rdzeniowej i korowo-jądrowej;
-6. **warstwa komórek wielokształtnych** (*lamina multiformis*) – komórki różnego typu, ułożone gęściej niż w warstwie zwojowej. Jej głęboką część niektórzy wyróżniają jako warstwę siódmą, wrzecionowatą (*lamina fusiformis*), czyli najbliższą (*lamina intima*).
+Pierwsza warstwa ma mało komórek, a dużo włókien. Przez ich sieć spełnia czynności kojarzeniowe. Dalej na przemian leżą warstwy ziarniste (II i IV) i piramidalne (III i V). Ziarniste są dobrze rozwinięte tam, gdzie do kory dochodzą włókna czuciowe, a piramidalne w korze ruchowej. Najgłębiej leżą komórki o różnych kształtach, na granicy z istotą białą.
 
-@rycina warstwy-kory | Warstwy kory nowej (*neocortex*), powierzchnia u góry: typowa kora sześciowarstwowa, obok kora ruchowa (bezziarnista) i czuciowa (ziarnista).
+@tabela Warstwy kory nowej, od powierzchni w głąb
+| Warstwa | Inne nazwy | Co w niej jest | Gdzie jest najsilniejsza |
+| **I. drobinowa** (*lamina molecularis*) | brzeżna (*lamina zonalis*), splotowata (*lamina plexiformis*) | dużo włókien nerwowych i gleju, stosunkowo mało komórek nerwowych | |
+| **II. ziarnista zewnętrzna** (*lamina granularis externa*) | | małe, dość gęsto ułożone komórki piramidalne i ziarniste | w polach czuciowych |
+| **III. piramidalna** (*lamina pyramidalis*) | piramidalna zewnętrzna (*lamina pyramidalis externa*) | luźno rozmieszczone komórki piramidalne, coraz większe ku głębi | w korze ruchowej; u człowieka przeważnie grubsza od innych warstw |
+| **IV. ziarnista wewnętrzna** (*lamina granularis interna*) | | gęsto rozmieszczone komórki ziarniste i małe piramidalne | w polach, do których dochodzi dużo włókien dośrodkowych; w korze ruchowej prawie zanika |
+| **V. zwojowa** (*lamina ganglionaris*) | piramidalna wewnętrzna (*lamina pyramidalis interna*) | komórki piramidalne małe, średnie i duże, a w tylnej części zakrętu przedśrodkowego także olbrzymie | w przedniej części zakrętu obręczy i w zakręcie przedśrodkowym |
+| **VI. komórek wielokształtnych** (*lamina multiformis*) | | komórki różnego typu, ułożone gęściej niż w warstwie V | |
+
+Komórki olbrzymie warstwy V to **komórki Betza**. Wychodzą z nich grube włókna drogi korowo-rdzeniowej i korowo-jądrowej. Głęboką część warstwy VI niektórzy wyróżniają jako siódmą warstwę, wrzecionowatą (*lamina fusiformis*), czyli najbliższą (*lamina intima*). Od istoty białej nie odgranicza się ona zbyt ostro.
+
+@rycina warstwy-kory | Warstwy kory nowej (*neocortex*), powierzchnia u góry: typowa kora sześciowarstwowa, obok kora ruchowa (bezziarnista) i czuciowa (ziarnista). Numery w kółkach nie są numerami warstw.
   rodzaj: schemat
   schemat: s-warstwy-kory
   nalezy: warstwy
@@ -54,15 +68,23 @@ W przeważającej części kory te warstwy są wyraźne. Takie okolice to **kora
 - **kora bezziarnista** (*cortex agranularis*) nie ma typowych warstw ziarnistych, II i IV. Ich miejsce zajmują liczne komórki piramidalne. Leży w zakręcie przedśrodkowym oraz w przedniej części płacika okołośrodkowego i zakrętu obręczy;
 - **kora ziarnista** (*cortex granularis seu coniocortex*) jest na ogół cienka i ma bardzo dużo komórek ziarnistych. Zajmują one warstwy II, IV i III, a częściowo też V i VI. Występuje zasadniczo w polach, do których wchodzą drogi czuciowe.
 
-### ~ Włókna w korze (s. 349–350) {#wlokna-kory}
+### ~ Włókna w korze (s. 344, 349–350) {#wlokna-kory}
+W korze są trzy zasadnicze rodzaje włókien:
+
+1. **doprowadzające** – przede wszystkim ze wzgórza (rzutowe), a także z innych pól kory: tej samej półkuli (kojarzeniowe) albo drugiej (spoidłowe);
+2. **odprowadzające** – idą przez istotę białą do innych części kory (kojarzeniowe i spoidłowe) albo do ośrodków pnia mózgu i rdzenia kręgowego (rzutowe);
+3. **śródkorowe** – stosunkowo krótkie, nie wychodzą poza istotę szarą.
+
 Włókna nerwowe też układają się w korze warstwami. Odpowiadają one w dużym stopniu warstwom komórek, choć nie są z nimi identyczne.
 
-**Włókna styczne** (*neurofibrae tangentiales*) biegną równolegle do powierzchni zakrętów. Tworzą cztery prążki:
+**Włókna styczne** (*neurofibrae tangentiales*) biegną równolegle do powierzchni zakrętów. To głównie one sprawiają, że w korze widać warstwy. Tworzą cztery prążki:
 
-1. **prążek warstwy drobinowej** (*stria laminae molecularis*), czyli prążek Exnera;
-2. **prążek warstwy ziarnistej zewnętrznej** (*stria laminae granularis externae*), czyli prążek Kaes-Bechterewa; nie zawsze się wykształca;
-3. **prążek warstwy ziarnistej wewnętrznej** (*stria laminae granularis internae*), czyli prążek Baillargera zewnętrzny. To on w korze wzrokowej nazywa się prążkiem Gennariego;
-4. **prążek warstwy zwojowej** (*stria laminae ganglionaris*), czyli prążek Baillargera wewnętrzny.
+@tabela Prążki kory nowej, od powierzchni w głąb
+| Prążek warstwy | Nazwa łacińska | Nazwa odimienna | Uwagi |
+| **1. drobinowej** | *stria laminae molecularis* | prążek Exnera | powstaje w środkowej części warstwy, gdy włókien jest dużo |
+| **2. ziarnistej zewnętrznej** | *stria laminae granularis externae* | prążek Kaes-Bechterewa | nie zawsze się wykształca |
+| **3. ziarnistej wewnętrznej** | *stria laminae granularis internae* | prążek Baillargera zewnętrzny | w korze wzrokowej bardzo silny – prążek Gennariego |
+| **4. zwojowej** | *stria laminae ganglionaris* | prążek Baillargera wewnętrzny | |
 
 Liczba i grubość prążków są różne w różnych okolicach. Na tej podstawie niektórzy dzielą korę nową na **jednoprążkową** (*cortex unistriatus*), **dwuprążkową** (*cortex bistriatus*) i **wieloprążkową** (*cortex multistriatus*).
 
@@ -97,7 +119,7 @@ Według tych cech rozróżniono około 200 pól (podział Vogtów). Tylko w pewn
 @/male
 
 ### ~ Okolice kory nowej (s. 352) {#okolice}
-Sąsiednie pola o wspólnych cechach łączy się w większe jednostki – **okolice** (*regiones*). W jednym z podziałów kora nowa ma dziewięć okolic. Dwie liczby z kreską oznaczają dodatkowe pola, których nie ma w podziale Brodmanna.
+Sąsiednie pola o wspólnych cechach łączy się w większe jednostki – **okolice** (*regiones*). W jednym z podziałów kora nowa ma dziewięć okolic, zebranych w tabeli. Dwie liczby z kreską oznaczają dodatkowe pola, których nie ma w podziale Brodmanna.
 
 @tabela Dziewięć okolic kory nowej
 | Okolica | Nazwa łacińska | Pola |
@@ -125,9 +147,9 @@ Podział na pola architektoniczne opiera się na budowie kory. Od dawna przypusz
 Ścisłą lokalizację czynności mają tylko dwa rodzaje pól: te, w których kończą się drogi czuciowe (**pierwotne pola czuciowe**), i te, w których zaczynają się główne drogi ruchowe. Nazywa się je **polami rzutowymi**, czyli **projekcyjnymi**. Należą do nich:
 
 1. **kora ruchowa**, czyli somatomotoryczna – w tylnej części płata czołowego;
-2. **kora czuciowa**, czyli somatosensoryczna – w płacie ciemieniowym, tuż za bruzdą środkową;
-3. **kora wzrokowa** – w płacie potylicznym;
-4. **kora słuchowa** – na zakrętach skroniowych poprzecznych;
+2. **kora czuciowa**, czyli somatosensoryczna – w płacie ciemieniowym, tuż za bruzdą środkową; pola 3, 1 i 2;
+3. **kora wzrokowa** – w płacie potylicznym; pole 17;
+4. **kora słuchowa** – na zakrętach skroniowych poprzecznych; pole 41;
 5. **kora smakowa** – [jej położenie](#smakowa) określano różnie;
 6. **kora węchowa** – w obrębie [węchomózgowia](#kora-wechowa).
 
@@ -158,13 +180,15 @@ Kora ruchowa ma dwie części, między którymi nie ma ostrej granicy. Na ogół
   okolica: o-osrodki-korowe
   widok: s-kora-ruchowa-i-czuciowa
 
-**Pierwotna kora ruchowa** (pole 4). Gdy drażni się ją słabym bodźcem, w przeciwległej połowie ciała poruszają się poszczególne grupy mięśni, a nawet pojedyncze mięśnie. Ruchy są rozłożone w korze zakrętu przedśrodkowego i płacika okołośrodkowego w określonej kolejności, od dołu ku górze:
+**Pierwotna kora ruchowa** (pole 4). Gdy drażni się ją słabym bodźcem, tylko trochę silniejszym od progowego, w przeciwległej połowie ciała poruszają się poszczególne grupy mięśni, a nawet pojedyncze mięśnie. Ruchy są rozłożone w korze zakrętu przedśrodkowego i płacika okołośrodkowego w określonej kolejności, od dołu ku górze:
 
 1. **głowa** – najniżej, w sąsiedztwie bruzdy bocznej: mięśnie gardła, języka, krtani, żuchwy i twarzy;
 2. **kończyna górna i tułów** – wyżej;
 3. **kończyna dolna, krocze, pęcherz moczowy i odbytnica** – najdalej, zwykle już na powierzchni przyśrodkowej półkuli.
 
 Można to sobie wyobrazić jako zniekształconą postać człowieka (*homunculus*), który leży wzdłuż zakrętu przedśrodkowego. Jego głowa jest u dołu, blisko bruzdy bocznej, a nogi zawijają się na płacik okołośrodkowy, czyli na powierzchnię przyśrodkową.
+
+~ Dokładniej, od dołu ku górze, leżą pola dla: połykania, języka, żuchwy, warg, twarzy, oka, brwi i czoła, szyi, palców ręki od pierwszego do piątego, ręki, nadgarstka, łokcia, barku, tułowia, biodra, kolana, stawów skokowych i palców stopy.
 
 @rycina homunkulus | Rozkład ruchów w zakręcie przedśrodkowym (*gyrus precentralis*) na przekroju czołowym: od gardła i języka u dołu do palców stopy na powierzchni przyśrodkowej.
   rodzaj: obraz
@@ -243,9 +267,11 @@ U zwierząt stwierdzono jeszcze dodatkowe pola, do których dochodzą impulsy ze
 W sąsiedztwie kory słuchowej kończy się prawdopodobnie droga z **narządu równowagi**. Według jednych jest to płat skroniowy, według innych dolna część zakrętu zaśrodkowego, czyli dolny odcinek pola 2.
 @/male
 
-### Kora smakowa (s. 358–359) {#smakowa}
+### Kora smakowa (s. 358–360, 411) {#smakowa}
 @baza 08-58
-Dawniej sądzono, że droga smakowa kończy się w korze zakrętu hipokampa albo wyspy. Nowsze badania zdają się przemawiać za innym miejscem: **wieczkiem czołowo-ciemieniowym**, a dokładniej jego powierzchnią ukrytą w bruździe bocznej. Jest to **pole 43**. Leży poniżej pola czuciowego twarzy, jako przedłużenie zakrętu zaśrodkowego.
+Dawniej sądzono, że droga smakowa kończy się w korze zakrętu hipokampa albo wyspy. Nowsze badania zdają się przemawiać za innym miejscem: **wieczkiem czołowo-ciemieniowym**, a dokładniej jego powierzchnią ukrytą w bruździe bocznej. Jest to **pole 43**. ~~(W ogólnym wyliczeniu pól rzutowych przy korze smakowej podaje się pole 35.)~~ Leży poniżej pola czuciowego twarzy, jako przedłużenie zakrętu zaśrodkowego.
+
+~ Niektórzy umiejscawiają ośrodek smaku w korze wyspy. Końcowy odcinek drogi smakowej jest stosunkowo mało zbadany. Jej włókna kończą się w dolnej części zakrętu zaśrodkowego i prawdopodobnie także w korze wyspy.
 
 @rycina kora-smakowa | Kora smakowa w wieczku czołowo-ciemieniowym (*operculum frontoparietale*), nad wyspą; półkula lewa z boku, bruzda boczna rozchylona.
   rodzaj: plansza
@@ -255,13 +281,9 @@ Dawniej sądzono, że droga smakowa kończy się w korze zakrętu hipokampa albo
 ### Kora kojarzeniowa (s. 359) {#kojarzeniowa}
 **Asocjacyjna kora czołowa** leży do przodu od kory ruchowej i zajmuje większą część płata czołowego. Nazywa się ją też **korą czołową ziarnistą** albo **przedczołową**. Ma wyraźne warstwy ziarniste i nie wykazuje ścisłej lokalizacji czynności. U człowieka jest rozwinięta najsilniej. Od dawna łączono ją z najbardziej złożonymi czynnościami intelektualnymi i z tak zwaną uczuciowością wyższą.
 
-**Asocjacyjna kora płatów ciemieniowego, potylicznego i skroniowego** leży za bruzdą środkową i zajmuje większą część tych płatów. Należą do niej także **wtórne pola czuciowe**:
+**Asocjacyjna kora płatów ciemieniowego, potylicznego i skroniowego** leży za bruzdą środkową i zajmuje większą część tych płatów. Należą do niej także **wtórne pola czuciowe**: somatosensoryczne, wzrokowe i słuchowe, opisane wyżej przy korach pierwotnych.
 
-- somatosensoryczne – pola 5, 7 i 40;
-- wzrokowe – pola 18 i 19;
-- słuchowe – pola 22 i 42.
-
-Gdy impuls z receptora dotrze do pierwotnego pola czuciowego, na przykład do kory wzrokowej, powstają w nim zmiany potencjałów. Powodują one, że impulsy rozchodzą się dalej, do pól wtórnych. Dzięki polom wtórnym można analizować cechy bodźca w oparciu o dotychczasowe doświadczenie i rozpoznać znaczenie przedmiotu albo sytuacji.
+Gdy impuls z receptora dotrze do pierwotnego pola czuciowego, na przykład do kory wzrokowej, powstają w nim zmiany potencjałów. Powodują one, że impulsy rozchodzą się dalej, do pól wtórnych. ~~(Czynność pól wtórnych znana jest ze skutków ich zniszczenia. Dużo trudniej jest wtedy analizować cechy bodźca na podstawie dotychczasowego doświadczenia. Może to prowadzić na przykład do agnozji, w której nie rozpoznaje się znaczenia przedmiotów lub sytuacji.)~~
 
 Szczególnie ważne obszary kory asocjacyjnej to **zakręt kątowy** i większa część płata skroniowego. W [półkuli dominującej](#mowa) mają one istotny udział w całościowym interpretowaniu informacji wzrokowych, słuchowych i czuciowych. Zdaniem wielu badaczy gromadzą się tu też złożone wzorce pamięciowe.
 
@@ -275,10 +297,12 @@ Pola kojarzeniowe są u człowieka o wiele silniej rozwinięte niż u innych ssa
 - **ośrodek ruchowy mowy**, czyli **ośrodek Broca** – w tylnej części zakrętu czołowego dolnego; pole 44, częściowo też 45;
 - **ośrodek czuciowy mowy**, czyli **ośrodek Wernickego** – w tylnej części zakrętów skroniowych górnego i środkowego.
 
-Zniszczenie tych pól albo dróg, które je łączą, wywołuje zaburzenia mowy, czyli **afazję**. Widać po nich, za co każdy ośrodek odpowiada:
+@male
+Czynność obu ośrodków znana jest z tego, co dzieje się po ich uszkodzeniu. Zniszczenie tych pól albo dróg, które je łączą, wywołuje zaburzenia mowy, czyli **afazję**:
 
-- **afazja ruchowa** – powstaje często po uszkodzeniu ośrodka Broca. Chory nie może wykonywać skoordynowanych ruchów potrzebnych do mówienia. Same ruchy języka, warg, podniebienia i fałdów głosowych są jednak możliwe, a chory rozumie, co się do niego mówi;
-- **afazja czuciowa** – może powstać po uszkodzeniu ośrodka Wernickego. Chory słyszy, ale nie rozumie mowy. Sam mówić potrafi, popełnia jednak wiele błędów, bo trudno mu dobierać słowa i brakuje mu kontroli słuchowej.
+- **afazja ruchowa** powstaje często po uszkodzeniu ośrodka Broca. Chory nie może wykonywać skoordynowanych ruchów potrzebnych do mówienia. Same ruchy języka, warg, podniebienia i fałdów głosowych są jednak możliwe, a mowę innych chory rozumie;
+- **afazja czuciowa** może powstać po uszkodzeniu ośrodka Wernickego. Chory słyszy, ale nie rozumie mowy. Sam mówić potrafi, popełnia jednak wiele błędów, bo trudno mu dobierać słowa i brakuje mu kontroli słuchowej.
+@/male
 
 @rycina osrodki-mowy | Ośrodek ruchowy i czuciowy mowy na półkuli lewej, z boku. Pierwszy leży w zakręcie czołowym dolnym (*gyrus frontalis inferior*), drugi w tylnej części zakrętu skroniowego górnego i środkowego.
   rodzaj: plansza
@@ -293,17 +317,20 @@ Zniszczenie tych pól albo dróg, które je łączą, wywołuje zaburzenia mowy,
 | **3. dodatkowe pole ruchowe** (M II) | czołowy | powierzchnia przyśrodkowa | – | ruchy po stronie przeciwległej, często też po tej samej |
 | **4. korowy ośrodek spojrzenia w bok** | czołowy | zakręt czołowy środkowy | część 8 | zwrot gałek ocznych i głowy w stronę przeciwległą |
 | **5. ośrodek ruchowy mowy** (Broca) | czołowy | tylna część zakrętu czołowego dolnego półkuli dominującej | 44, częściowo 45 | skoordynowane ruchy potrzebne do mówienia |
-| **6. asocjacyjna kora czołowa** | czołowy | większa część płata, przed korą ruchową | – | złożone czynności intelektualne i uczuciowość wyższa |
+| **6. asocjacyjna kora czołowa** | czołowy | większa część płata, przed korą ruchową | – | łączona z najbardziej złożonymi czynnościami intelektualnymi i uczuciowością wyższą |
 | **7. pierwotna kora czuciowa** (S I) | ciemieniowy | zakręt zaśrodkowy i sąsiednia część płacika okołośrodkowego | 3, 1, 2 | czucie ze skóry i narządów ruchu przeciwległej połowy ciała |
-| **8. wtórna kora czuciowa** | ciemieniowy | tuż za korą pierwotną | 5, 7, 40 | bardziej złożona analiza bodźców czuciowych |
+| **8. wtórna kora czuciowa** | ciemieniowy | tuż za korą pierwotną | 5, 7 i 40 | bardziej złożona analiza bodźców czuciowych |
 | **9. drugie przedstawicielstwo czuciowe** (S II) | wieczko czołowo-ciemieniowe | z przodu twarz, z tyłu kończyna dolna | – | czucie, z mniej wyraźnym podziałem na okolice ciała |
 | **10. kora smakowa** | wieczko czołowo-ciemieniowe | powierzchnia ukryta w bruździe bocznej, przedłużenie zakrętu zaśrodkowego | 43 | smak |
 | **11. pierwotna kora słuchowa** | skroniowy | zakręty skroniowe poprzeczne, głównie przedni | 41 | słuch |
-| **12. wtórne pole słuchowe** | skroniowy | – | 22, 42 | słuch |
+| **12. wtórne pole słuchowe** | skroniowy | | 22 i 42 | słuch |
 | **13. ośrodek czuciowy mowy** (Wernickego) | skroniowy | tylna część zakrętu skroniowego górnego i środkowego półkuli dominującej | – | rozumienie mowy |
 | **14. pierwotna kora wzrokowa** | potyliczny | ściany bruzdy ostrogowej, klinek i zakręt językowaty | 17 | wzrok |
 | **15. wtórne pola wzrokowe** | potyliczny | wokół pola 17 | 18, 19 | wzrok |
 | **16. kora węchowa** | [węchomózgowie](#kora-wechowa) | pierwotna: istota dziurkowana przednia, prążki węchowe, zakręt półksiężycowaty i część okalającego; wtórna: zakręt hipokampa | wtórna: 28 | węch |
+| ~ zakręt kątowy i większa część płata skroniowego | ciemieniowy i skroniowy | kora asocjacyjna półkuli dominującej | | całościowa interpretacja informacji wzrokowych, słuchowych i czuciowych; wzorce pamięciowe |
+| ~ zakończenie drogi z narządu równowagi (prawdopodobnie) | skroniowy albo ciemieniowy | sąsiedztwo kory słuchowej albo dolna część zakrętu zaśrodkowego | dolna część 2 | równowaga |
+| ~ [kora wyspy](28-polkule#wyspa) | wyspa | pod wieczkami | | ruchy i czucie narządów wewnętrznych |
 
 ## Płat limbiczny, węchomózgowie i układ limbiczny – pojęcia (s. 360–361) {#pojecia}
 @baza-tez 08-22 08-23
@@ -331,13 +358,20 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 
 ## Węchomózgowie (s. 361–366, 411–412) {#wechomozgowie}
 @baza 08-23
-**Węchomózgowie** (*rhinencephalon*) w węższym zakresie to twory, które bezpośrednio przekazują i odbierają impulsy węchowe. Należą do niego kolejno:
+**Węchomózgowie** (*rhinencephalon*) w węższym zakresie to twory, które bezpośrednio przekazują i odbierają impulsy węchowe. Układają się w ciąg na dolnej powierzchni mózgowia: od opuszki, do której wchodzą nerwy węchowe, aż do małych zakrętów na haku zakrętu hipokampa.
 
-1. opuszka węchowa;
-2. pasmo węchowe;
-3. trójkąt węchowy i prążki węchowe;
-4. istota dziurkowana przednia;
-5. zakręt półksiężycowaty i zakręt okalający.
+@tabela Części węchomózgowia, od przodu ku tyłowi
+| Część | Gdzie leży | Dokąd prowadzi, z czym się łączy |
+| **1. opuszka węchowa** (*bulbus olfactorius*) | w przedniej części bruzdy węchowej, nad kością sitową | przyjmuje nerwy węchowe, przechodzi w pasmo |
+| **2. pasmo węchowe** (*tractus olfactorius*) | za opuszką, wnika do bruzdy węchowej | z tyłu łączy się z trójkątem |
+| **3. trójkąt węchowy** (*trigonum olfactorium*) i prążki węchowe | przed istotą dziurkowaną przednią | prążki biegną wzdłuż boków trójkąta |
+| > prążek boczny (*stria olfactoria lateralis*) | bok trójkąta, próg wyspy | zakręt półksiężycowaty i okalający |
+| > prążek przyśrodkowy (*stria olfactoria medialis*) | przechodzi na powierzchnię przyśrodkową półkuli | zakręt przykrańcowy |
+| > ~ prążek pośredni (*stria olfactoria intermedia*) – niestały | między bocznym a przyśrodkowym | istota dziurkowana przednia |
+| **4. istota dziurkowana przednia** (*substantia perforata anterior*) | za trójkątem węchowym | |
+| > zakręt dziurkowany (*gyrus perforatus*) | część przednia | |
+| > zakręt przekątny (*gyrus diagonalis*) | część tylna | zakręt przykrańcowy |
+| **5. zakręt półksiężycowaty** (*gyrus semilunaris*) i **okalający** (*gyrus ambiens*) | z przodu, na powierzchni przyśrodkowo-górnej haka | przylegają do istoty dziurkowanej przedniej i pasma wzrokowego |
 
 ~ U zwierząt o dobrym węchu twory te są bardzo duże i tworzą płat węchowy (*lobus olfactorius*). U człowieka są zredukowane i zajmują niewielką część powierzchni dolnej półkuli.
 
@@ -373,7 +407,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 @male
 U ssaków o dobrym węchu część przednia jest silnie wypukła i nazywa się guzkiem węchowym (*tuberculum olfactorium*). U człowieka tej wypukłości nie ma wcale. Ku górze istota szara tej okolicy łączy się z ciałem prążkowanym przez **istotę bezimienną** (*substantia innominata*).
 
-W zakręcie przekątnym biegną poziomo włókna **pasma przekątnego** (jego ramię poziome), a między nimi leżą duże komórki jądra tego pasma.
+W zakręcie przekątnym biegną poziomo włókna **pasma przekątnego** (jego ramię poziome), a między nimi duże komórki jego jądra.
 @/male
 
 **5. Zakręt półksiężycowaty** (*gyrus semilunaris*) i **zakręt okalający** (*gyrus ambiens*) to niewielkie wyniosłości z przodu, na przyśrodkowo-górnej powierzchni haka. Przylegają do istoty dziurkowanej przedniej i do pasma wzrokowego. Półksiężycowaty jest większy i leży bardziej przyśrodkowo. Okalający jest mniejszy i ukryty głębiej, w dole bocznym mózgu. Rozdziela je **bruzda półpierścienna** (*sulcus semianularis*). ~~(U dorosłego widać oba w całości dopiero po odciągnięciu haka. Zaznaczają się słabiej niż w życiu płodowym.)~~
@@ -401,7 +435,16 @@ Droga węchowa składa się z **dwóch neuronów**. Prowadzi od nabłonka jamy n
 - część kończy się wcześniej, w paśmie albo w trójkącie węchowym;
 - niektóre idą do istoty dziurkowanej przedniej, do prążka węchowego przyśrodkowego i do opuszki węchowej strony przeciwległej.
 
+Miejsca, w których kończy się większość włókien, czyli zakręt półksiężycowaty i część okalającego, tworzą pierwotną korę węchową. ~~(W [szerszym ujęciu](#kora-wechowa) zalicza się do niej też korę istoty dziurkowanej przedniej i prążków.)~~
+
 Z pierwotnej kory węchowej pewna liczba aksonów biegnie dalej, do przedniej części **pola śródwęchowego** (*area entorhinalis*; pole 28) na powierzchni zakrętu hipokampa. Jest to **wtórna kora węchowa**.
+
+@tabela Droga węchowa neuron po neuronie
+| | Neuron I | Neuron II |
+| **Komórki** | nerwowo-zmysłowe węchowe (zarazem receptory) | mitralne i pędzelkowate |
+| **Gdzie leżą** | błona śluzowa części węchowej jamy nosowej | opuszka węchowa |
+| **Którędy biegną ich włókna** | nerwy węchowe, blaszka sitowa | pasmo węchowe, głównie prążek węchowy boczny |
+| **Gdzie się kończą** | kłębuszki węchowe opuszki | większość w zakręcie półksiężycowatym i przylegających częściach okalającego |
 
 >? [Wiele włókien, mało komórek] W każdym kłębuszku wiele włókien nerwów węchowych łączy się z niewielką liczbą komórek mitralnych. Dlatego nawet przy słabym bodźcu do jednej komórki mitralnej mogą dotrzeć impulsy z wielu komórek zmysłowych.
 
@@ -425,20 +468,20 @@ U naczelnych, zwłaszcza u człowieka, rozwój kory nowej i ciała modzelowatego
   widok: s-przegroda
   nalezy: przezroczysta, przykrancowy, przegroda-jadra
 
-### Przegroda przezroczysta (s. 367–368) {#przezroczysta}
+### Przegroda przezroczysta (s. 130, 367–368) {#przezroczysta}
 **Przegroda przezroczysta** (*septum pellucidum*) to cienka ścianka, która oddziela od siebie rogi przednie komór bocznych. Na przekroju pośrodkowym mózgowia widać ją jako mniej więcej trójkątną błonę, rozpiętą między przednimi częściami sklepienia i ciała modzelowatego. Ma trzy brzegi:
 
 - **brzeg górny** jest najdłuższy. Przyczepia się do **pnia ciała modzelowatego**, a w jego **kolanie** przechodzi w brzeg przednio-dolny;
 - **brzeg przednio-dolny** schodzi wzdłuż **dzioba ciała modzelowatego** i blaszki dziobowej do **spoidła przedniego**;
 - **brzeg tylno-dolny** jest zrośnięty z przednią ścianą [zachyłka trójkątnego](26-miedzymozgowie#zachylki) komory trzeciej. Dalej biegnie ku górze wzdłuż **słupów sklepienia** i przedniego odcinka jego **trzonu**.
 
-Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pellucidi*). Odpowiadają one przyśrodkowym ścianom półkul mózgu. Między nimi jest wąska **jama przegrody przezroczystej** (*cavum septi pellucidi*). Jama jest zamknięta: nie ma połączenia z komorami ani ze szczeliną podłużną mózgu. Od tej szczeliny dzieli ją ciało modzelowate.
+Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pellucidi*). Odpowiadają one przyśrodkowym ścianom półkul mózgu. Między nimi jest wąska **jama przegrody przezroczystej** (*cavum septi pellucidi*). Jama jest zamknięta: nie ma połączenia z komorami ani ze szczeliną podłużną mózgu. Od tej szczeliny dzieli ją ciało modzelowate. ~~(Blaszki przeważnie się ze sobą zrastają, ale przebiega to bardzo różnie. Dlatego wielkość jamy jest u różnych osób różna.)~~
 
 ### Zakręt przykrańcowy (s. 368) {#przykrancowy}
 **Zakręt przykrańcowy** (*gyrus paraterminalis*), zwany też zakrętem podspoidłowym (*gyrus subcallosus*), leży na powierzchni przyśrodkowej półkuli, poniżej dzioba ciała modzelowatego i przed blaszką krańcową. Z przodu **bruzda przywęchowa tylna** (*sulcus parolfactorius posterior*) oddziela go od pola podspoidłowego. Ku dołowi przechodzi w zakręt przekątny istoty dziurkowanej przedniej.
 
 ### Jądra i połączenia przegrody (s. 368) {#przegroda-jadra}
-Przegroda jest ważnym ośrodkiem układu limbicznego. Największe z jej jąder to **jądro przyśrodkowe** (*nucleus medialis septi*) i **jądro boczne** (*nucleus lateralis septi*). U człowieka leżą w zakręcie przykrańcowym. ~~(Jądro przyśrodkowe odpowiada w znacznym stopniu jądru ramienia pionowego pasma przekątnego. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
+Przegroda jest ważnym ośrodkiem układu limbicznego. Ma kilka grup komórek. Dwie największe to **jądro przyśrodkowe** (*nucleus medialis septi*) oraz **jądro boczne** (*nucleus lateralis septi*). Oba leżą u człowieka w zakręcie przykrańcowym. ~~(Jądro przyśrodkowe odpowiada w znacznym stopniu jądru ramienia pionowego pasma przekątnego; jądro ramienia poziomego jest w zakręcie przekątnym. Mniejsze jądra leżą bardziej z tyłu, między włóknami sklepienia, które biegną przed spoidłem przednim.)~~
 
 Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają włókna odprowadzające z przegrody, a najczęściej także doprowadzające:
 
@@ -446,22 +489,22 @@ Większość połączeń przegrody biegnie trzema drogami. Wszystkie zawierają 
 - **pęczek przyśrodkowy przodomózgowia** – z polem przedwzrokowym, podwzgórzem i tworem siatkowatym;
 - **prążek rdzenny wzgórza** – z uzdeczką i jądrami wzgórza.
 
-## Płat limbiczny (s. 368–375) {#plat-limbiczny}
+## Płat limbiczny (s. 326–327, 368–375) {#plat-limbiczny}
 @baza 08-22
-**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Przednio-dolny koniec sierpa leży poniżej dzioba ciała modzelowatego, a tylno-dolny w płacie skroniowym.
+**Płat limbiczny** (*lobus limbicus*), czyli przybrzeżny albo rąbkowy ~~(także: część środkowa węchomózgowia, *pars centralis rhinencephali*)~~, jest u człowieka dość wąskim pasem na przyśrodkowej ścianie półkuli. Ma kształt **sierpa**, który otacza ciało modzelowate i szczelinę naczyniówkową. Przednio-dolny koniec sierpa leży poniżej dzioba ciała modzelowatego, a tylno-dolny w płacie skroniowym.
 
 Na całej długości płat dzieli się na dwa pasy nierównej szerokości. **Pas obwodowy**, czyli zewnętrzny, jest szerszy i tworzą go zakręty widoczne na [powierzchni przyśrodkowej i dolnej półkuli](28-polkule#przysrodkowa). **Pas dośrodkowy**, czyli wewnętrzny, jest prawie całkowicie ukryty w bruzdach.
 
 @tabela Części płata limbicznego
-| Pas | Część | Nazwa łacińska |
-| **OBWODOWY** (zewnętrzny) | **1. zakręt obręczy** | *gyrus cinguli* |
-| | **2. pole podspoidłowe** | *area subcallosa* |
-| | **3. zakręt hipokampa** (przyhipokampowy) | *gyrus parahippocampalis* |
-| **DOŚRODKOWY** (wewnętrzny) | **1. nawleczka szara** | *indusium griseum* |
-| | **2. zakręt tasiemeczkowy** | *gyrus fasciolaris* |
-| | **3. zakręt zębaty** | *gyrus dentatus* |
-| | **4. zakręty Andrzeja Retziusa** – niestałe | *gyri Andreae Retzii* |
-| | **5. hipokamp** | *hippocampus* |
+| Pas | Część | Nazwa łacińska | Co to jest, gdzie leży |
+| **OBWODOWY** (zewnętrzny) | **1. zakręt obręczy** | *gyrus cinguli* | łukowato otacza ciało modzelowate |
+| | **2. pole podspoidłowe** | *area subcallosa* | poniżej dzioba ciała modzelowatego, przed zakrętem przykrańcowym |
+| | **3. zakręt hipokampa** (przyhipokampowy) | *gyrus parahippocampalis* | biegnie podłużnie na powierzchni dolnej i przyśrodkowej; z przodu zagięty w hak |
+| **DOŚRODKOWY** (wewnętrzny) | **1. nawleczka szara** | *indusium griseum* | cienka blaszka na wypukłej powierzchni ciała modzelowatego |
+| | **2. zakręt tasiemeczkowy** | *gyrus fasciolaris* | gładka listewka, przejście od nawleczki do zakrętu zębatego |
+| | **3. zakręt zębaty** | *gyrus dentatus* | karbowane pasmo między zakrętem hipokampa a strzępkiem hipokampa |
+| | **4. zakręty Andrzeja Retziusa** – niestałe | *gyri Andreae Retzii* | okrągławe wyniosłości poniżej ciała modzelowatego |
+| | **5. hipokamp** | *hippocampus* | podłużna wyniosłość w rogu dolnym komory bocznej |
 
 @rycina limbiczny-pierscienie | Płat limbiczny (*lobus limbicus*) jako dwa pasy wokół ciała modzelowatego: obwodowy i dośrodkowy. Numery jak w tabeli; obok ośrodki podkorowe.
   rodzaj: obraz
@@ -487,12 +530,12 @@ Uważa się, że prążki łączą hipokamp z przegrodą. Należą do **sklepien
 - **bruzda strzępkowo-zębata** (*sulcus fimbriodentatus*) oddziela go od strzępka hipokampa.
 
 @male
-Strzępek przykrywa niekiedy prawie cały zakręt zębaty. Z tyłu zakręt łączy się z tasiemeczkowym albo oddziela go od niego bruzda zębato-tasiemeczkowa (*sulcus dentatofasciolaris*).
+Strzępek przykrywa niekiedy prawie cały zakręt zębaty; czasami przeciwnie, szeroki pas zakrętu wysuwa się spod strzępka. Z tyłu zakręt łączy się z tasiemeczkowym albo oddziela go od niego bruzda zębato-tasiemeczkowa (*sulcus dentatofasciolaris*).
 
 Przedni odcinek zakrętu zębatego nie jest już karbowany i zagina się pod kątem. Dalej biegnie już tylko jako wąskie pasmo po powierzchni haka, ku górze i nieco ku tyłowi. To **rąbek haka** (*limbus unci*, inaczej *limbus Giacomini*). Jego dolnego odcinka, czyli części ukrytej (*pars occulta*), nie widać z zewnątrz. Odcinek górny, część odkryta (*pars aperta*), wychodzi na powierzchnię przyśrodkową i górną haka. Rąbek dzieli hak na dwie części: tylną, czyli **zakręt śródrąbkowy** (*gyrus intralimbicus*), i przednią, czyli **zakręt hakowy** (*gyrus uncinatus*).
 @/male
 
-**4. Zakręty Andrzeja Retziusa** (*gyri Andreae Retzii*) to okrągławe wyniosłości w tylnej części zakrętu hipokampa, poniżej ciała modzelowatego. Są częścią hipokampa, która uwypukla się na powierzchni mózgowia. Nie są stałe: występują mniej więcej w połowie przypadków, w liczbie od 1 do 7. ~~(Gdy jest ich kilka, leżą zwykle w jednym szeregu, tuż poza zakrętem zębatym i tasiemeczkowym.)~~
+**4. Zakręty Andrzeja Retziusa**, czyli *gyri Andreae Retzii*, to okrągławe wyniosłości w tylnej części zakrętu hipokampa, poniżej ciała modzelowatego. Są częścią hipokampa, która uwypukla się na powierzchni mózgowia. Nie są stałe: występują mniej więcej w połowie przypadków, w liczbie od 1 do 7. ~~(Przeważnie pojawiają się wtedy, gdy zakręt tasiemeczkowy jest słabo zaznaczony. Gdy jest ich kilka, leżą zwykle w jednym szeregu, tuż poza zakrętem zębatym i tasiemeczkowym.)~~
 
 @rycina zakrety-pod-platem | Drobne zakręty poniżej płata ciała modzelowatego (*splenium corporis callosi*), od strony przyśrodkowej; przód po prawej.
   rodzaj: plansza
@@ -522,20 +565,24 @@ Wypukła powierzchnia hipokampa zwraca się do komory bocznej. Pokrywa ją warst
 ~ U dołu strzępek graniczy z zakrętem zębatym. Ku tyłowi, poniżej płata ciała modzelowatego, strzępek i zakręt zębaty oddalają się od siebie. Ograniczają tam trójkątne **pole strzępkowo-zębate** (*area fimbriodentata*), w którym leży zakręt tasiemeczkowy.
 
 ### ~ Rodzaje kory w płacie limbicznym (s. 373–374) {#lim-kora}
-W płacie limbicznym występują trzy typy kory:
+W płacie limbicznym występują trzy typy kory. Kora stara zajmuje hipokamp z najbliższym otoczeniem i jego przedłużenie ku górze i ku przodowi. Od kory nowej oddziela ją kora przejściowa. Kora nowa leży w zakręcie obręczy i zakręcie podspoidłowym: oba należą do układu limbicznego, ale mają budowę typową dla kory nowej.
 
-- **kora stara** (*archicortex*) – trójwarstwowa. Zajmuje zakręt zębaty, hipokamp i podkładkę, a także ich przedłużenie ku górze i ku przodowi: zakręt tasiemeczkowy, zakręty Andrzeja Retziusa i nawleczkę szarą;
-- **kora przejściowa** (*periarchicortex*) – oddziela podkładkę od kory nowej. Należą do niej przedpodkładka (*presubiculum*) z przypodkładką (*parasubiculum*) i pole śródwęchowe (*area entorhinalis*), które zajmuje znaczną część zakrętu hipokampa;
-- **kora nowa** (*neocortex*) – zakręt obręczy i zakręt podspoidłowy. Mimo że są częścią układu limbicznego, ich budowa jest typowa dla kory nowej. Do układu limbicznego zalicza się także niektóre pola kory nowej z dolnej części płata czołowego, czyli korę czołowo-oczodołową.
+@tabela Kora w płacie limbicznym
+| Typ kory | Gdzie leży |
+| **1. kora stara** (*archicortex*), trójwarstwowa | zakręt zębaty, hipokamp, podkładka; ich przedłużenie: zakręt tasiemeczkowy, zakręty Andrzeja Retziusa, nawleczka szara |
+| **2. kora przejściowa** (*periarchicortex*) | przedpodkładka (*presubiculum*) z przypodkładką (*parasubiculum*), pole śródwęchowe (*area entorhinalis*) – znaczna część zakrętu hipokampa |
+| **3. kora nowa** (*neocortex*) | zakręt obręczy, zakręt podspoidłowy |
 
-W samej korze hipokampa wyróżnia się, zależnie od układu komórek, pięć pól (h1–h5). Według innych podziałów pola są cztery (CA1–CA4) lub tylko dwa.
+Do układu limbicznego zalicza się także niektóre pola kory nowej z dolnej części płata czołowego, czyli korę czołowo-oczodołową.
+
+W samej korze hipokampa wyróżnia się, zależnie od układu komórek, pięć pól (h1–h5). Pole h1 graniczy z podkładką i leży po stronie bocznej, u dołu, a pozostałe bardziej przyśrodkowo. Według innych podziałów pola są cztery (CA1–CA4) lub tylko dwa (CA1/2 i CA3/4).
 
 ### Połączenia hipokampa (s. 375) {#hipokamp-polaczenia}
 Główne połączenia hipokampa są cztery:
 
-1. **sklepienie** (*fornix*) – prowadzi włókna między hipokampem a podwzgórzem, przegrodą i jądrami przednimi wzgórza;
+1. **sklepienie** (*fornix*) – prowadzi włókna między hipokampem a trzema miejscami: podwzgórzem, przegrodą i jądrami przednimi wzgórza;
 2. **spoidło sklepienia** (*commissura fornicis*) – jego włókna spoidłowe łączą ze sobą oba hipokampy;
-3. **obręcz** (*cingulum*) – biegną w niej włókna, które zaczynają się głównie w zakręcie obręczy. Duża część z nich dociera do hipokampa i podkładki;
+3. **obręcz** (*cingulum*) – biegną w niej włókna, które zaczynają się głównie w zakręcie obręczy. Duża część z nich dociera do podkładki i do hipokampa;
 4. **włókna z zakrętu hipokampa** – dochodzą do kory hipokampa w dużej liczbie. Jedne biegną przez koryto, a inne, **włókna przeszywające**, docierają do jej warstwy drobinowej.
 
 @rycina polaczenia-hipokampa | Połączenia hipokampa (*hippocampus*) od strony przyśrodkowej, przód po lewej: sklepienie, spoidło sklepienia, obręcz i włókna z zakrętu hipokampa.
