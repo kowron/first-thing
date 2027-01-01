@@ -54,11 +54,11 @@ def bok(z, L, x=0): return dict.fromkeys(L, (x, 0, z))
 ROZ = {**bok(26, G('zrog')), **bok(20, G('ziarn')), **bok(14.5, G('kolcz')), **bok(9, G('podst')), **bok(20, G('lodygi', 'pot-sruba')), **bok(-12, [*PODSK, *G('pot-cialo', 'blaszkowate', 'blaszkowate-b', 'bulawkowate', 'chl-podskorny', 'tet-skorna', 'zyl-skorna')]), **bok(-20, G('powiez', 'tet-powiez')), **bok(-27, G('miesien')),
     **bok(24, G('p-zrog')), **bok(18.5, G('p-jasna')), **bok(14.5, G('p-ziarn')), **bok(10, G('p-kolcz', 'p-pot-sruba')), **bok(5, G('p-podst')), **bok(-12, G('p-pot-cialo'))}
 O = Okolica('skora', 'Skóra – klocek z rozsuwanymi warstwami', widok=dict(cel=CEL, szer=100, wys=79, az=26, el=20, bok='L', poziom=4, nazwa='klocek', kr='Skóra', tkanka=True, zostan=WSZ, rozsun=ROZ, rozsunNazwy=['złożone', 'rozsunięte'], rozsunStart=0,
-    glebokosc=[dict(id='warstwy', n='warstwy', start=True, tlo=(tlo_start := {k: v for k, v in tlo(*KLOCEK, *[k for k in PRZOD if k not in G('mieszki', 'cebulki', 'brodawki-wl')]).items()}), podpisy=['naskórek', 'warstwa podbrodawkowa', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'ciałka blaszkowate', 'gruczoły łojowe', 'łodyga włosa', 'mieszek włosa', 'troczki skóry', 'powięź powierzchowna', 'mięsień przywłosowy', 'ciało gruczołu potowego', 'cebulka włosa']),
+    glebokosc=[dict(id='warstwy', n='warstwy', start=True, tlo=(tlo_start := {k: v for k, v in tlo(*KLOCEK, *[k for k in PRZOD if k not in G('mieszki', 'cebulki', 'brodawki-wl')]).items()}), podpisy=['naskórek', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'ciałka blaszkowate', 'gruczoły łojowe', 'łodyga włosa', 'warstwa podbrodawkowa', 'mieszek włosa', 'troczki skóry', 'powięź powierzchowna', 'mięsień przywłosowy', 'ciało gruczołu potowego', 'cebulka włosa']),
         dict(id='wlos', n='włos i gruczoły', tlo=tlo(*WLOS, *GRUCZ, szk=OBRYS(.13, .13)), podpisy=['łodyga włosa', 'korzeń włosa', 'mieszek włosa', 'cebulka włosa', 'brodawka włosa', 'lejek mieszka włosa', 'gruczoły łojowe', 'mięsień przywłosowy', 'ciało gruczołu potowego', 'przewód potowy', 'otwór potowy']),
         dict(id='naczynia', n='naczynia', tlo=tlo(*TET, *ZYL, *LIM, szk=OBRYS(.10, .09)), podpisy=['tętnicza sieć powięziowa', 'tętnicza sieć skórna', 'tętnicza sieć podbrodawkowa', 'pętle naczyniowe brodawek', 'splot żylny podbrodawkowy', 'żylna sieć skórna', 'kłębki naczyniowe skóry', 'splot limfatyczny podskórny']),
         dict(id='nerwy', n='nerwy i ciałka', tlo=tlo(*NER, *RECEP, *G('mieszki', 'mieszek1', 'lodygi', 'korzenie'), szk={**OBRYS(.10, .09), **szklo(G('mieszki', 'mieszek1'), .35)}), podpisy=['ciałka blaszkowate', 'sieć nerwowa podbrodawkowa', 'ciałka Ruffiniego', 'kolby końcowe', 'zakończenia nerwowe włosa', 'wolne zakończenia nerwowe', 'ciałka buławkowate', 'łąkotki dotykowe', 'kłębki nerwowe'])],
-    tel=dict(cel=CEL, szer=62, wys=92), pion=dict(cel=CEL, szer=74, wys=92)), tlo=PUSTO)
+    tel=dict(cel=CEL, szer=70, wys=96), pion=dict(cel=CEL, szer=74, wys=92)), tlo=PUSTO)
 def b(pl, k, c, c2=None, nowa=True, **kw): return tk(O, pl, 'sk-'+k, A['sk-'+k], c, c2, strona='L', nowa=nowa, **kw)
 # ——— naskórek ———
 b('warstwa zrogowaciała', 'zrog', CIALO, RUM, poziom=3); b('warstwa zrogowaciała', 'p-zrog', '#F1D8C2', '#DDAE94', nowa=False); b('warstwa jasna', 'p-jasna', '#F4E7D2', poziom=4); b('warstwa ziarnista', 'ziarn', '#BC958C', poziom=4); b('warstwa ziarnista', 'p-ziarn', '#C8A298', '#A5786F', nowa=False)
@@ -90,10 +90,12 @@ def kropki_sciany():
         if k[3:-2] not in ('zrog', 'ziarn', 'kolcz', 'podst', 'brodawki', 'podbrodawkowa', 'siateczkowata', 'powiez', 'p-zrog', 'p-jasna', 'p-ziarn', 'p-kolcz', 'p-podst', 'p-brodawki', 'p-podbrodawkowa', 'p-siateczkowata'): continue
         zn = 1 if pre else -1; f = np.flatnonzero(n[:, 1]*zn > .7); r_ = np.random.default_rng(2); j = f[r_.choice(len(f), 6000, p=d[f]/d[f].sum())]; a = np.sort(r_.uniform(size=(6000, 2)), axis=1); q = w[j, 0]*a[:, :1]+w[j, 1]*(a[:, 1:]-a[:, :1])+w[j, 2]*(1-a[:, 1:]); K_ = []
         for x0 in np.linspace(-22, 22, 15):
-            if not pre and -17 < x0 < -2 or not pre and 3 < x0 < 8 and k == 'sk-siateczkowata-c': continue
+            if not pre and (x0 < -2 or k == 'sk-podbrodawkowa-c' and x0 < 9) or not pre and 3 < x0 < 8 and k == 'sk-siateczkowata-c': continue
             i = np.flatnonzero(np.abs(q[:, 0]-x0) < .5)
             if len(i) > 4: z_ = q[i, 2]; g = i[np.abs(z_-(z_.min()+z_.max())/2).argmin()]; K_.append([*(round(float(x), 2) for x in q[g]+C0), 0, 9*zn, 0])
         if len(K_) > 4: b_['kt'] = K_
+for k in ('blaszkowate-c', 'blaszkowate-b-c', 'p-dotykowe-c', 'pot-cialo-c', 'p-pot-cialo-c', 'cebulka1-c', 'brodawka1-c'):          # drobne twory: kropka w środku
+    b_ = A['sk-'+k]; O.B['sk-'+k]['kt'] = [[*(round(float(x), 2) for x in (b_['v'][q].min(0)+b_['v'][q].max(0))/2), 0, int(round(float(b_['n'][q, 1].mean())*9)), 0] for q in sorted(kawalki(b_), key=len, reverse=True)[:14]]
 kropki_sciany(); O.obraz((Path(__file__).parent/'bryly/skora_obraz.webp').read_bytes(), .10)
 NAZW = {k: v for k, v in (('naskórek', NASK+PNASK), ('skóra właściwa', DER+PDER), ('skóra', NASK+DER+PNASK+PDER), ('warstwa brodawkowa', G('brodawki', 'p-brodawki')), ('tkanka podskórna', PODSK), ('grzebienie skóry', G('p-zrog')))}
 for pl, L in NAZW.items(): O.pola_ciecia.setdefault(slug(pl), [pl, []])[1].extend(k for k in c_(L) if k in CC and k not in O.pola_ciecia.get(slug(pl), [0, []])[1])
@@ -103,8 +105,8 @@ for pl, p, r, poz in [('sople naskórkowe', (0, 17, -9.6), 1.4, 4), ('bruzdy mi�
 # ——— widoki ———
 O.dodaj_widok('warstwy', 'warstwy rozsunięte', rozsun=1, az=26, el=15, cel=m(0, 0, -21), szer=160, wys=138, gleb=False, tlo=tlo(*KLOCEK, *G('lodygi', 'mieszek1', 'korzenie', 'lojowe', 'przywlosowe', 'pot-cialo-c', 'pot-cialo', 'pot-przewod', 'blaszkowate-c', 'blaszkowate')), podpisy=['warstwa zrogowaciała', 'warstwa ziarnista', 'warstwa kolczysta', 'warstwa podstawna', 'brodawki skóry', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'powięź powierzchowna', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -21), szer=76, wys=132))
 ROZ.update({k: ROZ[k[:-2]] for k in CC if k[:-2] in ROZ and k != 'sk-pot-sruba-c'})
-PAL = PNASK+PDER+PODSK+SPOD+PGR+PNACZ+PREC+SCP
-O.dodaj_widok('s-rzezba-skory', 'opuszka palca', rozsun=0, az=206, el=22, cel=m(0, 0, -27), szer=108, wys=86, gleb=False, tlo=tlo(*PAL), podpisy=['grzebienie skóry', 'warstwa zrogowaciała', 'bruzdy międzybrodawkowe', 'przewód potowy', 'ciałka dotykowe', 'brodawki skóry', 'podściółka tłuszczowa', 'troczki skóry', 'ciałka blaszkowate', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -20), szer=60, wys=90))
+PAL = [k for k in PNASK+PDER+PODSK+SPOD+PGR+PNACZ+PREC+SCP if 'dotykowe' not in k and k != 'sk-p-nici']          # ciałka dotykowe wybrane ze spisu otwierają „naskórek z bliska”, gdzie widać ich budowę
+O.dodaj_widok('s-rzezba-skory', 'opuszka palca', rozsun=0, az=206, el=22, cel=m(0, 0, -27), szer=108, wys=86, gleb=False, tlo=tlo(*PAL), podpisy=['grzebienie skóry', 'warstwa zrogowaciała', 'bruzdy międzybrodawkowe', 'przewód potowy', 'brodawki skóry', 'warstwa siateczkowata', 'podściółka tłuszczowa', 'troczki skóry', 'ciałka blaszkowate', 'ciało gruczołu potowego'], tel=dict(cel=m(0, 0, -20), szer=60, wys=90))
 # sam naskórek i skóra właściwa opuszki, bez tkanki podskórnej: płytka mieści się w kadrze, więc nazwy stoją na tle, a nie na tkance
 O.dodaj_widok('naskorek', 'naskórek z bliska', rozsun=0, az=196, el=14, cel=m(0, 8, -10.5), szer=62, wys=36, gleb=False, tlo=tlo(*PNASK, *PDER, *PNACZ, *[k for k in PREC if k != 'sk-blaszkowate-b'], *[k for k in SCP if 'pot-cialo' not in k and 'blaszk' not in k]), podpisy=['ciałka dotykowe', 'warstwa zrogowaciała', 'warstwa ziarnista', 'warstwa kolczysta', 'warstwa jasna', 'warstwa podstawna', 'pętle naczyniowe brodawek', 'przewód potowy', 'sople naskórkowe', 'brodawki skóry'], tel=dict(cel=m(0, 8, -10.5), szer=54, wys=60), pion=dict(cel=m(0, 8, -10.5), szer=84, wys=70))
 O.dodaj_widok('wzory', 'pętla, wir, łuk', az=0, el=4, cel=m(0, 0, -19.5), szer=68, wys=46, gleb=False, tlo=tlo(*WZORY), podpisy=['dermatoglify', 'opuszki palców'], tel=dict(cel=m(0, 0, -19.5), szer=66, wys=70))
@@ -115,6 +117,6 @@ if __name__ == '__main__':
     for k, w in O.B.items():
         if w.get('wid'): continue
         if k in WZORY: w.update(paczka='skora-wzory', tylko=['wzory'])
-        elif k.startswith('sk-p-'): w.update(paczka='skora-opuszka', tylko=['s-rzezba-skory', 'naskorek'])
+        elif k.startswith('sk-p-'): w.update(paczka='skora-opuszka', tylko=['naskorek'] if 'dotykowe' in k or k == 'sk-p-nici' else ['s-rzezba-skory', 'naskorek'])
         elif k not in START: w.update(paczka='skora-wnetrze')
     O.zapisz()
