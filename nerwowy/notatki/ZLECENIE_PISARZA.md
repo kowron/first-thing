@@ -85,3 +85,18 @@ Zmieniasz tylko pliki rozdziałów swojej paczki. Plan, format, skrypty, cudze r
 ## 9. Raport (krótko, po polsku)
 
 Rozdziały i liczba słów; łacina pominięta świadomie, pogrupowana powodami; przestawienia spoza planu; miejsca, gdzie książka jest sprzeczna lub niejasna i co wybrałeś; numeracja dla nowych rycin; błędy w planie; czego nie zdążyłeś.
+
+## 9. Wnioski z pierwszej kontroli (K1) – obowiązują każdą następną paczkę
+
+1. **Zastrzeżenia książki są treścią.** „Prawdopodobnie”, „mają”, „przynajmniej u niektórych zwierząt”, „głównie” giną najczęściej – zwłaszcza w komórkach tabel. Po napisaniu tabeli sprawdź każdą komórkę pod tym kątem.
+2. **Puste pole jest lepsze niż domysł.** Gdy książka podaje zasięg, czynność albo skrzyżowanie tylko dla całej grupy, nie przepisuj go do wierszy pojedynczych jąder czy dróg.
+3. **Przykład to nie nazwa grupy.** Jeśli książka dzieli na A i B, a potem opisuje najlepiej znany przykład B, nagłówek ma nosić nazwę B.
+4. **Uważaj na słowa dwuznaczne:** „w środku” (wewnątrz czy w części środkowej), „wyżej”, „niżej”, „nad”, „te, które”. Przy warstwach i blaszkach napisz wprost, co kogo odsuwa i w którą stronę.
+5. **Nie dodawaj przymiotników dla porządku** („zwykły”, „wolne”, „głęboki”). Jedno takie słowo tworzy podział, którego w książce nie ma.
+6. **Każda droga i każdy nerw: ta sama siatka pytań w tabeli** – ile neuronów, gdzie początek, gdzie skrzyżowanie, koniec. Baza pyta o liczbę neuronów prawie zawsze, a łatwo ją zostawić tylko w opisie jednej z dwóch dróg.
+7. **To, co jest tylko w komórce tabeli, sprawdź z opisem.** Przy porównaniu dwóch dróg jedna dostaje zwykle pełny opis, a druga urywa się w połowie przebiegu.
+8. **Przypisy i petit czytaj do końca.** Właśnie tam były prawie wszystkie zgubione fakty: druga nazwa, wyjątek, część włókien idąca inną drogą.
+9. **Podpis ryciny pisz po obejrzeniu planszy.** Część „schematów” to pola połączone strzałkami, a nie przekroje; przy przekroju podaj, gdzie jest przód.
+10. **Jedna rzecz, jedna nazwa.** Gdy książka używa dwóch (kanał centralny i środkowy, wrzeciono i wrzecionko), połącz je jednym zdaniem przy pierwszym użyciu.
+
+Dodatkowo (koordynator): **otwieraj obraz strony** dla każdej liczby, segmentu, odsetka, strony ciała i każdego miejsca, gdzie rozpoznany tekst jest urwany – nie odczytuj „z sensu”. Przed oddaniem przeczytaj gotowy rozdział raz ciągiem. Podpis planszy atlasu pisz po obejrzeniu planszy lub jej opisu.
