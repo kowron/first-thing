@@ -4,7 +4,29 @@
 
 ## Kształt, powierzchnie, robak i półkule (s. 195–197) {#ksztalt}
 @baza 08-38
-**Móżdżek** (*cerebellum*) przypomina kształtem elipsoidę spłaszczoną od góry ku dołowi. Jej dłuższa oś biegnie poprzecznie.
+### ~ Położenie (s. 195) {#polozenie-mozdzku}
+**Móżdżek** (*cerebellum*) zajmuje większą część tylnego dołu czaszki. Leży ku tyłowi od rdzenia przedłużonego, mostu i śródmózgowia. Z góry przykrywa go wypustka opony twardej – [namiot móżdżku](40-opony-plyn#wypustki).
+
+### Kształt, powierzchnie i brzegi (s. 195–196) {#powierzchnie-mozdzku}
+Móżdżek przypomina kształtem elipsoidę spłaszczoną od góry ku dołowi. Jej dłuższa oś biegnie poprzecznie. Odróżnia się w nim powierzchnię górną i dolną.
+
+- **Powierzchnia górna** (*facies superior*) jest najwyższa w płaszczyźnie pośrodkowej, a ku bokom równomiernie się obniża.
+- **Powierzchnia dolna** (*facies inferior*) jest znacznie większa. Pośrodku ma podłużne wgłębienie – **dolinkę móżdżku** (*vallecula cerebelli*), a po obu jej stronach silnie się uwypukla.
+
+@male
+Obie powierzchnie spotykają się w dwóch brzegach. Brzegi łączą się ze sobą w kątach bocznych (*anguli laterales*).
+
+- **Brzeg tylny** (*margo posterior*), po bokach i z tyłu, jest łagodnie zaokrąglony. Pośrodku ma **wcięcie tylne** (*incisura cerebelli posterior*), nieco węższe i ostrzejsze od przedniego. Wpukla się w nie inna wypustka opony twardej, sierp móżdżku.
+- **Brzeg przedni** (*margo anterior*) jest wyraźny i ostrzejszy. Ma głębokie **wcięcie przednie** (*incisura cerebelli anterior*), w którym mieszczą się konary górne móżdżku i [blaszka pokrywy](24-srodmozgowie#pokrywa).
+
+Dolinka móżdżku sąsiaduje z przodu z rdzeniem przedłużonym i komorą czwartą, a od tyłu wchodzi do niej sierp móżdżku. Wypukłe części powierzchni dolnej dopasowane są do łuski kości potylicznej. Dzielą je od niej tylko opony.
+@/male
+
+@rycina mozdzek-z-gory | Móżdżek (*cerebellum*) od góry, przód u góry ryciny: pośrodku robak górny, po bokach półkule, a między płacikami łukowate szczeliny. Płacik czworoboczny to inna nazwa czworokątnego.
+  rodzaj: plansza
+  okolica: o-mozdzek
+  widok: s-mozdzek-od-gory
+  nalezy: ksztalt, polozenie-mozdzku, robak-polkule, zakrety
 
 ### Robak i półkule (s. 196) {#robak-polkule}
 Móżdżek składa się z trzech zasadniczych części:
@@ -12,29 +34,7 @@ Móżdżek składa się z trzech zasadniczych części:
 - **robak** (*vermis*) – mniejsza część środkowa;
 - **półkule móżdżku** (*hemispheria cerebelli*) – dwie większe części boczne, prawa i lewa.
 
-Podział ten widać wyraźnie tylko na powierzchni dolnej. Po obu stronach robaka biegnie tam strzałkowo **bruzda przypośrodkowa** (*sulcus paramedianus*) i oddziela go od półkul. Na powierzchni górnej wyraźnej granicy nie ma. Prowadzi się ją umownie, w przedłużeniu bruzd przypośrodkowych.
-
-@tabela Dwie powierzchnie móżdżku
-| | Powierzchnia górna | Powierzchnia dolna |
-| **Nazwa łacińska** | *facies superior* | *facies inferior* |
-| **Kształt** | najwyższa w płaszczyźnie pośrodkowej, ku bokom równomiernie się obniża | znacznie większa; po bokach silnie wypukła, pośrodku podłużne wgłębienie – dolinka móżdżku (*vallecula cerebelli*) |
-| **Część robaka** | robak górny (*vermis superior*), bardziej wypukły niż półkule | robak dolny (*vermis inferior*), ukryty w głębi dolinki |
-
-@rycina mozdzek-z-gory | Móżdżek (*cerebellum*) od góry, przód u góry ryciny: pośrodku robak górny, po bokach półkule, a między płacikami łukowate szczeliny. Płacik czworoboczny to inna nazwa czworokątnego.
-  rodzaj: plansza
-  okolica: o-mozdzek
-  widok: s-mozdzek-od-gory
-  nalezy: ksztalt, polozenie-mozdzku, zakrety
-
-### ~ Położenie, brzegi i wcięcia (s. 195–196) {#polozenie-mozdzku}
-Móżdżek zajmuje większą część tylnego dołu czaszki. Leży ku tyłowi od rdzenia przedłużonego, mostu i śródmózgowia. Z góry przykrywa go wypustka opony twardej – [namiot móżdżku](40-opony-plyn#wypustki).
-
-Powierzchnie górna i dolna spotykają się w dwóch brzegach. Brzegi łączą się ze sobą w kątach bocznych (*anguli laterales*).
-
-- **Brzeg tylny** (*margo posterior*), po bokach i z tyłu, jest łagodnie zaokrąglony. Pośrodku ma **wcięcie tylne** (*incisura cerebelli posterior*), węższe i ostrzejsze od przedniego. Wpukla się w nie inna wypustka opony twardej, sierp móżdżku.
-- **Brzeg przedni** (*margo anterior*) jest wyraźny i ostrzejszy. Ma głębokie **wcięcie przednie** (*incisura cerebelli anterior*), w którym mieszczą się konary górne móżdżku i [blaszka pokrywy](24-srodmozgowie#pokrywa).
-
-Dolinka móżdżku sąsiaduje z przodu z rdzeniem przedłużonym i komorą czwartą, a od tyłu wchodzi do niej sierp móżdżku. Wypukłe części powierzchni dolnej dopasowane są do łuski kości potylicznej. Dzielą je od niej tylko opony.
+Podział ten widać wyraźnie tylko na powierzchni dolnej. Po obu stronach dolinki biegnie tam strzałkowo **bruzda przypośrodkowa** (*sulcus paramedianus*). Oddziela ona półkule od **robaka dolnego** (*vermis inferior*), ukrytego w głębi dolinki. Na powierzchni górnej część środkowa to **robak górny** (*vermis superior*). Jest bardziej wypukły niż półkule, ale wyraźnej granicy nie ma. Prowadzi się ją umownie, w przedłużeniu bruzd przypośrodkowych.
 
 ### Zakręty i szczeliny (s. 196–197) {#zakrety}
 Powierzchnię móżdżku tworzą wąskie blaszki – **zakręty** (*folia cerebelli*). Dzielą je **szczeliny** (*fissurae cerebelli*). Jedne i drugie biegną przeważnie równolegle do siebie, w kierunku poprzecznym.
@@ -111,7 +111,7 @@ Grudka wychodzi wprost z istoty białej, bez pnia.
   okolica: o-mozdzek
   widok: s-mozdzek-od-dolu
   nazwy: guz-robaka, piramida-robaka, czopek, placik-polksiezycowaty-dolny, placik-smukly, placik-dwubrzuscowy, migdalek-mozdzku, klaczek
-  nalezy: placiki, robak-polkule, polozenie-mozdzku
+  nalezy: placiki, robak-polkule, powierzchnie-mozdzku
 
 ## Płaty móżdżku (s. 202–204) {#platy}
 Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozwoju, porównania z innymi gatunkami i czynności wyróżnia się jeszcze cztery większe jednostki – **płaty**. Płat przedni, środkowy i tylny tworzą razem **trzon móżdżku** (*corpus cerebelli*).

@@ -340,8 +340,6 @@ Jądro przyśrodkowe wypełnia większą część pola przedsionkowego. Trzy poz
   nalezy: jadra-viii, jadra-przeds
 
 ## Jądra nerwów twarzowego i odwodzącego (s. 182–184) {#jadra-vii-vi}
-Te dwa jądra opisuje się razem, bo włókna nerwu twarzowego owijają się dookoła jądra nerwu odwodzącego.
-
 ### Jądra nerwu twarzowego (s. 182–183) {#jadra-vii}
 @baza-tez 09-3 09-35
 Nerw twarzowy (VII) ma część ruchową, czyli nerw twarzowy w ścisłym znaczeniu, i część zwaną **nerwem pośrednim** (*n. intermedius*). Nerw pośredni zawiera włókna przywspółczulne i czuciowe.

@@ -94,10 +94,9 @@ Składa się z dwóch różnych części, które oddziela [taśma komory czwarte
 ## Most – powierzchnie (s. 142–143) {#most-powierzchnie}
 @baza 08-37
 @baza-tez 08-1
-Most ma dwie powierzchnie. **Brzuszna** jest silnie wypukła. **Grzbietowa** należy do dna komory czwartej.
 
 ### Powierzchnia brzuszna (s. 142–143) {#most-brzuszna}
-Jest wypukła w obu kierunkach, poprzecznym i podłużnym. Mocno zaznaczony brzeg górny oddziela ją od konarów mózgu, a dolny od rdzenia przedłużonego. ~~(Brzeg górny jest po bokach wypukły, a pośrodku ma wyraźne wcięcie. Brzeg dolny biegnie równiej.)~~
+Powierzchnia brzuszna mostu jest silnie wypukła w obu kierunkach, poprzecznym i podłużnym. Mocno zaznaczony brzeg górny oddziela ją od konarów mózgu, a dolny od rdzenia przedłużonego. ~~(Brzeg górny jest po bokach wypukły, a pośrodku ma wyraźne wcięcie. Brzeg dolny biegnie równiej.)~~
 
 @tabela Powierzchnia brzuszna mostu, od linii środkowej na boki
 | Twór | Nazwa łacińska | Co trzeba wiedzieć |
@@ -135,7 +134,7 @@ Powierzchnia grzbietowa mostu jest przednią, większą częścią [dołu równo
 @baza-tez 08-1 08-20
 **Dół równoległoboczny** (*fossa rhomboidea*) to dno komory czwartej, nazwane tak od kształtu. Tworzą go razem cała powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego. Widać go dopiero po usunięciu móżdżku i reszty stropu, czyli tylnej ściany komory.
 
-### Części i ograniczenia (s. 143) {#dol-granice}
+### Trójkąty i kąty dołu (s. 143) {#dol-granice}
 Dół składa się z dwóch trójkątów równoramiennych. Stykają się one podstawami na pograniczu mostu i rdzenia przedłużonego – tam dół jest najszerszy. Ku górze i ku dołowi stopniowo się zwęża i kończy ostrymi kątami.
 
 @tabela Trójkąty i kąty dołu równoległobocznego
@@ -256,7 +255,7 @@ Pęczek smukły i pęczek klinowaty przechodzą z rdzenia kręgowego bez wyraźn
 @baza-tez 08-12
 @pojecie włókna łukowate wewnętrzne | włókien łukowatych wewnętrznych, włóknami łukowatymi wewnętrznymi
 @pojecie wstęga przyśrodkowa | wstęgi przyśrodkowej, wstęgę przyśrodkową, wstędze przyśrodkowej, wstęgą przyśrodkową
-Od jądra smukłego i klinowatego zaczyna się drugi neuron drogi czucia głębokiego. Jego włókna biegną przeważnie do wzgórza strony przeciwnej. To **droga opuszkowo-wzgórzowa**, czyli **wstęga przyśrodkowa** (*lemniscus medialis*). Przebiegają kolejno:
+Włókna, które zaczynają się w jądrze smukłym i klinowatym, biegną przeważnie do wzgórza strony przeciwnej. To **droga opuszkowo-wzgórzowa**, czyli **wstęga przyśrodkowa** (*lemniscus medialis*). Przebiegają kolejno:
 
 1. wychodzą z jąder sznura tylnego;
 2. okrążają łukiem istotę szarą środkową – tu nazywają się **włóknami łukowatymi wewnętrznymi**;
@@ -269,7 +268,6 @@ Od jądra smukłego i klinowatego zaczyna się drugi neuron drogi czucia głębo
 | **Wysokość** | niżej, na granicy z rdzeniem kręgowym | wyżej, nieco poniżej dolnego bieguna jądra oliwki |
 | **Położenie** | przed istotą szarą środkową | za piramidami |
 | **Które włókna** | większa część korowo-rdzeniowych, zstępujące | od jądra smukłego i klinowatego, wstępujące |
-| **Co przewodzą** | impulsy ruchowe | czucie głębokie i bardziej złożone formy dotyku i ucisku |
 | **Dokąd biegną dalej** | sznur boczny rdzenia kręgowego po drugiej stronie | przeważnie wzgórze, jako wstęga przyśrodkowa |
 
 ### Twór siatkowaty i włókna łukowate wewnętrzne (s. 152) {#rpd-twor}
