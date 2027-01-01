@@ -66,7 +66,7 @@ Po drodze stopniowo odłączają się włókna do poszczególnych jąder ruchowy
   schemat: s-droga-korowo-jadrowa
 
 ### Z której półkuli dochodzą impulsy (s. 413–414) {#kj-polkule}
-Droga korowo-jądrowa zawiera włókna skrzyżowane i nieskrzyżowane. Dlatego kora jednej półkuli działa na mięśnie, które zaopatrują nerwy czaszkowe zarówno jednej, jak i drugiej strony. Są **dwa wyjątki**: mięśnie języka (nerw XII) i mięśnie wyrazowe dolnej części twarzy (nerw VII). Do nich impulsy docierają wyłącznie z przeciwległej półkuli.
+W drodze korowo-jądrowej biegną zarówno włókna, które się krzyżują, jak i takie, które się nie krzyżują. Dlatego kora jednej półkuli działa na mięśnie, które zaopatrują nerwy czaszkowe zarówno jednej, jak i drugiej strony. Są **dwa wyjątki**: mięśnie języka (nerw XII) i mięśnie wyrazowe dolnej części twarzy (nerw VII). Do nich impulsy docierają wyłącznie z przeciwległej półkuli.
 
 @tabela Jądra ruchowe nerwów czaszkowych i strona kory, od góry pnia ku dołowi
 | Jądro | Nerw | Z której półkuli dochodzą włókna |
