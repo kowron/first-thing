@@ -2,6 +2,87 @@
 
 Obejrzane na arkuszach z `narzedzia/testy/arkusze.mjs`: tablet poziomo w nocy (wszystko) i komputer 1440×900 w dzień (okolice 3D, oko, ucho, co dziesiąty schemat). Stan: commit `6c288fd` i schematy z `79952c9`; okolice mózgowia obejrzane drugi raz (noc, tablet) na `0a18044`. Rysowanie bez karty graficznej – o płynności i ostrości te arkusze nic nie mówią. Numer po usterce to arkusz (`noc` = `tablet-noc`, `noc2` = `tablet-noc-nowe`, `komp` = `komputer-dzien`).
 
+## Tura 5 – część B
+
+Przegląd po zmianach z ostatniej doby (wybór przygaszający resztę, szkielet w naturalnych barwach, telefon z 8 podpisami i schematem na cały ekran, nowe preparaty głowy i skóry, przesunięte segmenty rdzenia), zbudowane z `58efe14` (`zbuduj.py scal`: 0 błędów kontroli i przeglądarki, wersja `07f942f9`). Obejrzane: cała postać, okolice szyi, kończyn, tułowia, układ autonomiczny, trzy okolice rdzenia i drogi długie, głowa (nos, oczodół, twarz, szczęka i język, podstawa czaszki) oraz Skóra, Oko, Ucho i Język. Bez kości skroniowej i okolic komór mózgu. Rysowanie bez karty graficznej. W każdej okolicy widok domyślny, widoki z paska, wybór drobnego nerwu i dużej struktury; na telefonie w pionie także schemat z karty i powrót (komputer: tylko widok domyślny i jeden wybór). Nic poniżej nie jest poprawione.
+
+Arkusze w `tura5b/`: `td` telefon pion dzień (`telefon-dzien`), `tn` telefon pion noc (`telefon-noc`), `tab` tablet poziomo noc (`tablet-noc`), `pion` tablet pionowo dzień (`pion-dzien`), `poz` telefon poziomo (`poziom-dzien`), `komp` komputer (`komputer-dzien`); liczba to numer pliku `ark-NN.jpg`. Najważniejsze sześć: `tura5b/top6.jpg`.
+
+### 15 najważniejszych
+
+1. **Szczęka i język · wybór „Struna bębenkowa”** · wszystkie układy: wybranej struny nie widać wcale, bez podpisu i podświetlenia, kadr pokazuje górę czaszki-ducha. (td 18, tn 18, tab 14, pion 12, poz 10) → silnik / dane okolicy
+2. **Oczodół · wybór „Nerw wzrokowy”** · wszystkie układy: z lewej w powietrzu wisi odcięty pęk pomarańczowych włókien, niczym niepołączony z preparatem. (td 17, tn 17, tab 13, pion 12, poz 10, komp 4) → dane okolicy (bryła)
+3. **Schematy-rysunki na telefonie są maleńkie** · wąski pasek na środku pustego ekranu, napisy kilka punktów: nerw wzrokowy, nerwy węchowe, dwa nakłucia, kanał środkowy, czucie zębów i podniebienia, „im wyżej, tym więcej”, splot podbrzuszny dolny, nerw bloczkowy w pniu, gruczoły skóry, małżowina, pętla szyjna, pień współczulny, język, ciałka czuciowe, róg boczny. (td 12, 13, 15, 17, 19, 21, 22; tn 17) → powłoka (schematy)
+4. **Schemat z karty: wszystko poza wybraną gałęzią prawie znika** · nazw sąsiadów nie da się przeczytać, w nocy szczególnie (gałąź brzeżna żuchwy, nerw biodrowo-pachwinowy, sromowy, podrzepkowy, oczny, tętnice rdzenia, legendy z numerami). (td 8, 9, 18, 19; tn 5, 11, 17, 18) → powłoka (schematy)
+5. **Po wyborze kadr nie podchodzi do struktury** · model zajmuje górną połowę lub środek i jest za mały, żeby coś rozpoznać: małżowina, tkanka podskórna, ciałka dotykowe, podudzie i stopa (nerw piszczelowy), pień współczulny, jądro pośrednio-boczne (trzy cienkie patyczki), drogi korowe, nić końcowa. (td 10, 11, 13–15, 20, 22; tab 10, 15; poz 5, 6) → silnik
+6. **Podstawa czaszki · wybór nerwu bloczkowego lub trójdzielnego** · cały ekran to szary mózg-duch z kłębem półprzezroczystych nitek; bloczkowy jest włosem, trójdzielny gęstwiną, nie wiadomo, gdzie się patrzy. (td 16, 17; tn 16; tab 12; pion 11; poz 9) → silnik
+7. **„Skóra całego ciała” · wybór nerwu przeponowego** · nerw narysowany na wierzchu nieprzezroczystej skóry, z gładką „plastikową” klatką i twarzą bez rysów; wygląda jak kreska po skórze. (td 2, tn 1, tab 1, pion 1, poz 1) → silnik / dane okolicy
+8. **Nos · wybór „Nerwy węchowe”** · preparat nosa znika, pojawia się cała szklana czaszka z mózgiem, nagłówek zmienia się na „Układ nerwowy / Zmysły”, a wybrany pęczek jest drobny. (td 19, tn 19, tab 14, pion 13, komp 5) → dane okolicy
+9. **Telefon · nagłówek zderza się z przełącznikiem widoków** · przy dwuwierszowym tytule podtytuł wchodzi pod pigułki („Opony i naczynia rdzenia”, „Splot lędźwiowo-krzyżowy”), a długie podtytuły są ucięte wielokropkiem (szyja, tułów, klatka, miednica, układ autonomiczny). (td 7, 11; tn 5, 11) → powłoka
+10. **Tułów · „pola Heada” na telefonie** · w pionie legenda to same kolorowe kropki bez nazw; poziomo nazwy legendy nachodzą na podpisy modelu („przełyk”, „wątroba”, „jelito cienkie” jedno na drugim). (td 6, tn 5, poz 3) → powłoka
+11. **Twarz · mięśnie wyrazowe i wybór w nerwach twarzy** · nos to szaroniebieski stożek jak dziób, obcy wśród naturalnych tkanek. (td 18, tn 17, tab 13, pion 12, poz 10) → wygląd bryły
+12. **Pasek widoków leży na modelu** · tablet, komputer i telefon poziomo: przykrywa nerkę i jądro w polach Heada, dół splotów, rdzenia, opon, twarzy i pni w drogach; poziomo także dół mięśni głowy i grzbietu. (tab 4, 8, 9, 13; poz 3, 10; komp 4) → powłoka / silnik (kadr)
+13. **Karta na telefonie ucina treść w pół wiersza** nad „Rozłóż na schemat” („Czuje… i stopa”, „Gałęzie”, „Którędy biegnie”), bez wyraźnego znaku, że da się przewinąć. (td 3–5, 10; tn 1, 5; poz 1, 5, 10) → powłoka
+14. **Drogi długie** · drogi jako cienkie kreski w ledwo widocznym szklanym mózgu, w nocy niemal bez mózgu; połowa ekranu pusta, nazwy w pigułkach skrótowe („twarz”, „czerwienna”). (td 15, tn 14, tab 10–12, pion 9–10) → wygląd bryły / silnik
+15. **Rdzeń i wnętrze rdzenia · napisy na modelu i patyczki** · „segmenty a kręgi” ma drobne napisy wypalone na kościach (nieczytelne na telefonie), „ośrodki autonomiczne” maleńkie Th/L i cienkie klamry, „słupy” i „jądra” to trzy cienkie patyki. (td 13, 14; tn 13; tab 9, 10; poz 7, 8) → wygląd bryły / dane okolicy
+
+### Pełna lista okolicami
+
+**Cała postać i skóra ciała**
+- domyślny · td, tn: „Pomiar płynności” leży na nogach postaci, nad przyciskiem „Schematy”. (td 2, tn 1)
+- „Skóra całego ciała” · widok otwierany identyfikatorem `calosc` · wszystkie: pusty ekran (znane z części A, z paska nieosiągalny). (tn 1, poz 1, komp 1)
+- nerw przeponowy na skórze: punkt 7.
+
+**Szyja, splot ramienny, kończyna górna**
+- szyja, szyja głęboka · wybór · tn, tab: przygaszone otoczenie to fioletowobrązowa gęstwina, drobny nerw ginie wśród podobnych beżowych nitek. (tn 2, tab 2)
+- splot ramienny · domyślny · td, tn: lewa połowa szyi i barku poza ekranem. (td 4, tn 3)
+- „Szyja i kark”, „Szyja głęboka”: ucięte podtytuły (punkt 9).
+- ręka · „trzy nerwy” · poz: suwak głębokości leży na podpisie „nerwy dłoniowe właściwe palców od nerwu łokciowego”. (poz 3)
+
+**Tułów, klatka, brzuch, miednica, układ autonomiczny**
+- tułów · nerwy międzyżebrowe · tn, pion, poz: sześć–osiem dużych podpisów z łaciną stłoczonych na żebrach zasłania to, co pokazują; poziomo wychodzą poza model i górną krawędź. (tn 5, pion 4, poz 3)
+- tułów · pola Heada: punkty 10 i 12.
+- klatka · domyślny: pełne kremowe żebra i pomarańczowe nerwy międzyżebrowe o zbliżonej jasności, dużo liliowych nitek – gęsto. (td 6, komp 2)
+- miednica · splot podbrzuszny dolny · td, tab: długie cienkie szare pręty przez cały ekran jak druty. (td 8, tab 5)
+- brzuch · splot trzewny · pion: narządy i aorta w brudnym fiolecie, kadr ucina nerki. (pion 4)
+- układ autonomiczny · wybór nerwu trzewnego: nagłówek okolicy zamienia się na „Układ nerwowy / Zmysły”. (tab 7, td 11)
+
+**Splot lędźwiowo-krzyżowy i kończyna dolna**
+- udo, podudzie, stopa · wybór: pole skórne to gruba niebieska pętla obrysu, wygląda jak kolorowanka i konkuruje z wybranym nerwem. (td 9, 10; tab 6, 7; komp 3)
+- splot lędźwiowo-krzyżowy · domyślny · tab: dół pod paskiem widoków; na telefonie tytuł i pigułki się zderzają. (tab 5, td 8)
+- mapa skóry kończyn · telefon: brzegi preparatu ucięte. (td 10)
+
+**Rdzeń, opony, drogi**
+- opony i naczynia · td, tn: nagłówek (punkt 9); tab: pasek widoków na dole preparatu. (td 11, tn 11, tab 8)
+- rdzeń, wnętrze rdzenia: punkt 15; jądro pośrednio-boczne po wyborze ledwo widoczne. (td 14, tn 13)
+- drogi długie: punkt 14.
+
+**Głowa**
+- szczęka i język: punkt 1.
+- oczodół: punkt 2; nerw nadbloczkowy · komp, tab: linia podpisu biegnie przez cały oczodół. (tab 13)
+- podstawa czaszki: punkt 6; „otwór szyjny” · td, tab: tak blisko, że kość wypełnia ekran i jest ucięta z czterech stron. (td 16, tab 12)
+- twarz: punkt 11.
+- nos: punkt 8.
+
+**Zmysły**
+- skóra · „opuszka palca” · td: klocek przy bokach na styk/ucięty; poziomo i tablet czysto. (td 20)
+- skóra · wybór ciałek dotykowych · tn, pion: mały poszarzały pasek naskórka; suwak „złożone / rozsunięte” wystaje poza lewą krawędź (tablet pionowo). (pion 13, tab 15)
+- język · brodawki okolone: widok za blisko, ucięty góra i dół, pigułki na języku. (td 21, tab 15, poz 12)
+- język · struna bębenkowa: luźny żółty zawijas na języku-duchu, nie widać, skąd i dokąd idzie. (td 21, tab 16, pion 14)
+- ucho · „z góry” · tab, td, poz: preparat ucięty krawędziami i wchodzi pod przyciski „Wejdź do ucha / Schemat”. (tab 16, td 21, poz 12)
+- ucho · wybór n. VIII · pion, tab: preparat ucięty przy lewej krawędzi, podpis nerwu leży na tkance. (pion 15, tab 17)
+- oko · telefon: wybór „m. prosty boczny” wsuwa oczodół pod rząd ikon „Oko / Ucho / Smak / Skóra”; pigułka „przyczepy” ucięta; podpisy w białych ramkach na kości i gałce. (td 1, 2)
+
+**Wspólne**
+- noc, telefon: przycisk „Schemat” (szkło na dole ekranu) ledwo widoczny, gdy leży na kościach. (tn 5, 13)
+- punkty 3, 4, 13.
+
+W porządku: widoki domyślne na telefonie w pionie (ok. 8–12 czytelnych podpisów), drzewka schematów nerwów, naturalna kość w dzień i w nocy (nerwy na niej czytelne), nos, powierzchnia rdzenia, ucho i język w widokach domyślnych.
+
+### Czego nie sprawdzono
+
+Kość skroniowa i komory. Spacer po uchu. Na komputerze pozostałe widoki i drugi wybór. Poziomy suwaka głębokości i suwaki rozsuwania. Arkusze `tn`, `pion` i `komp` przejrzane wyrywkowo, `td` i `tab` w całości. Gesty, obracanie, przybliżanie, płynność i ostrość, prawdziwe urządzenia.
+
 ## Tura 5 – część A
 
 Okolice trybu zmysłów (powieki, skóra, język, ucho, błędnik, trąbka, kość skroniowa, ekran oka z oczodołem, spacer po uchu) i mózgowia, stan `0382865`; bez rdzenia, głowy obwodowej, tułowia, splotów, kończyn i map skóry całego ciała. Układy: tablet poziomo w nocy (`tura5/tablet-noc`, 307 kadrów), telefon poziomo 844×390 w dzień (`tura5/poziom-dzien`, 274), komputer 1440×900 w dzień (`tura5/komputer-dzien`, 66: widok domyślny i jeden wybór z listy). Rysowanie bez karty graficznej. Numer w nawiasie to arkusz (`noc`, `poz`, `komp`). Nic poniżej nie jest poprawione.
