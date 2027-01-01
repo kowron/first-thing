@@ -768,3 +768,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Przewiązka języczka zdjęta z listy Komory trzeciej (leży z boku od przekroju); w rejestrze bez zmian, zostaje w Móżdżku i Komorze czwartej.
 - Zostaje w Pniu mózgu: bruzda przyśrodkowa i boczna odnogi mózgu prawie niewidoczne w „całości” (pewnie wystarczy `widokWyb` na „od przodu”), zasuwka za mała na tablecie, trójkąt podszyszynkowy niewidoczny na telefonie. Móżdżek nadal po 8 nieudanych wyborów.
 - Pracuje jeszcze: Podstawa czaszki i drobiazgi rdzenia (1 punkt). Po nim wydanie przedkońcowe.
+
+### Podstawa czaszki i drobiazgi rdzenia – oddane; ruszyła szósta wysyłka (1 stycznia, przed południem)
+- Pomocnik (średni wysiłek): próba `widoki.mjs` na Podstawie czaszki padała z winy próby (za dużo dotknięć brył, ok. 10 minut bez karty graficznej) – skrócona do ok. 3 minut (`21b7b50`). Pamięć atlasu nie rośnie przy przełączaniu widoków (193 → 202 bufory po trzech rundach na tablecie).
+- Przy okazji znaleziona i naprawiona wada atlasu: dotknięcie nerwu wzrokowego w „otworach czaszki” przenosiło do Oczodołu; po dotknięciu modelu, podpisu albo lupy reguła „leży z tyłu” już nie przenosi (`33f7ccf`, `silnik/src/wybor.js`, dotyczy wszystkich okolic z tą regułą; pełnego przeglądu po tej zmianie nie było).
+- „Spoidło białe” w czterech poziomach: fałszywa uwaga próby, próba poprawiona. „Neuromery” mają podpis (`c94f59a`, `2ab0b3f`). Jądro części rdzeniowej nerwu dodatkowego nadal bez podpisu – znana jednolinijkowa poprawka w `silnik/src/napisy.js` (płaszczyzna cięcia nie powinna odcinać od podpisów brył rysowanych w całości), oddana pomocnikowi od wysyłki z zabezpieczeniem: cofnąć, jeśli cokolwiek gorzej.
+- Szósta wysyłka = wydanie przedkońcowe: pomocnik (średni wysiłek) buduje z jednego commitu, bez przycisku pomiaru, 11 bramek, wysyłka tylko zmienionych plików na prywatną stronę roboczą. Po niej: stop. Bez rewizji kodu (przypomnienie ustawione na środę 19:00), bez notatek.
