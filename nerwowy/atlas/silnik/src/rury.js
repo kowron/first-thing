@@ -132,7 +132,9 @@ function odcinek0(e, wy) {
 const siatka = (gl, wy, I) => { const nv = wy.P.length / 3, N = new Int8Array(4 * nv), T = new Int8Array(4 * nv); for (let i = 0; i < nv; i++) for (let k = 0; k < 4; k++) { N[4 * i + k] = Math.round(127 * wy.N[4 * i + k]); if (k < 3) T[4 * i + k] = Math.round(127 * Math.max(-1, Math.min(1, wy.T[3 * i + k]))); } return new Siatka(gl, [[new Float32Array(wy.P), 3], [N, 4, gl.BYTE, true], [T, 4, gl.BYTE, true], [new Float32Array(wy.Q), 3]], nv > 65535 ? new Uint32Array(I) : new Uint16Array(I)); };
 const pusto = () => ({ P: [], N: [], T: [], Q: [], wiersze: 0 });
 
-const MOSTEK = 24000;                                                         // najdłuższa przerwa (w indeksach lekkiej siatki), którą opłaca się narysować razem z sąsiadami zamiast osobnym poleceniem
+const MOSTEK = 6000, MOSTEK_D = 6000;                                         // najdłuższa przerwa (w indeksach siatki lekkiej i dokładnej), którą opłaca się narysować razem z sąsiadami zamiast osobnym poleceniem
+/** zakresy odcinków kawałka, które już wyrosły (odcinki leżą w siatce po kolei); pole: 'trk' – dokładna siatka, 'trk0' – lekka. Niewyrosłych shader i tak nie rysuje, więc nie ma po co ich posyłać */
+function wyrosle(k, wzrost, pole, mostek) { const Z = []; for (const e of k.L) { if (wzrost[e.nr] <= .0005) continue; const o = Z[Z.length - 1], [p, n] = e[pole]; if (o && p - o[0] - o[1] <= mostek) o[1] = p + n - o[0]; else Z.push([p, n]); } return Z; }
 /** skleja zakresy lekkiej siatki przez krótkie przerwy, w których żaden odcinek jeszcze nie wyrósł: shader i tak wyrzuca je w całości, więc obraz jest ten sam */
 function zszyj(Z, kolej, wzrost) {
   const W = []; let i = 0;
@@ -168,7 +170,7 @@ export class Rury {
   /** rysuje to, co jest w kadrze i już wyrosło; tylko – warunek na numer odcinka; lekko – lekka siatka; kawalki – tylko te kawałki siatki, w których jest taki odcinek (cały kawałek to jedno polecenie); zwraca liczbę wywołań karty */
   rysuj(K, wzrost, tylko, lekko, pmm, kawalki) {
     const Z0 = []; let w = 0; for (const k of this.kaw) {
-      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005 && (!kawalki || kawalki(e.nr)))) continue; if (dok) w += k.s.rysuj([[0, k.nI]]); else Z0.push([k.od, k.ile]); continue; }
+      if (!K.wKadrze(k.b, 6)) continue; const dok = !lekko && k.s && k.rm * pmm >= PROG_DOKL; if (!tylko) { if (!k.L.some(e => wzrost[e.nr] > .0005 && (!kawalki || kawalki(e.nr)))) continue; if (dok) w += k.s.rysuj(wyrosle(k, wzrost, 'trk', MOSTEK_D)); else Z0.push(...wyrosle(k, wzrost, 'trk0', 0)); continue; }
       const Z = dok ? [] : Z0; for (const e of k.L) if (tylko(e.nr)) Z.push(dok ? e.trk : e.trk0); if (dok && Z.length) w += k.s.rysuj(Z);
     } return Z0.length ? w + this.s0.rysuj(zszyj(Z0, this.kolej, wzrost)) : w;
   }
