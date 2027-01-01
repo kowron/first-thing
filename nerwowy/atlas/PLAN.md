@@ -677,3 +677,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Piąta wysyłka (średni wysiłek, 1 pkt): budowa przypięta do `9cd1455` – wszystko oddane, bez trwających prac w kości skroniowej i komorach; dodatkowa bramka telefonu (liczba nazw na 5 ekranach).
 - Wznowiony przegląd wagi (średni, 1 pkt): podejmuje lokalny commit `a90ec22` i aktualną listę przekroczeń (warstwa mięśni: cała postać, tułów, szyja).
 - Punkty: 7/7 (kość skroniowa–braki 2; komory 2; kadry, wysyłka, waga po 1).
+
+### 01.01 03:27 – kadry zmysłów i mózgowia oddane; ruszył przegląd 5B
+- Kadry (pomocnik / średni wysiłek): `a90fb62` ucho w pionie (7 widoków większych 1,4–2×), `2db6d76` kąt przyśrodkowy oka, `720636e` trąbka słuchowa i brzeg języka, `ce77d28` komora trzecia i międzymózgowie, `5b14814` skóra „warstwy rozsunięte”, `f177221` arkusz. Arkusza `wizja/kadry-zmysly-mozgowie-przed-po.jpg` nie oglądałem – obejmie to przegląd 5B.
+- Zostaje (silnik / bryły): zbliżenie po wyborze potrafi uciąć przygaszony preparat (komory, trąbka, powieki, ucho, błędnik w pionie); „cieśń trąbki słuchowej” po wyborze nic nie podświetla; przy kącie oka płat skóry wychodzi poza ekran i „Schemat” leży na skórze; telefon pionowo – przekroje komory trzeciej ucięte z boków; „brodawki okolone” nieruszone.
+- W piątej wysyłce (przypiętej do `9cd1455`) nie ma `5b14814` ani późniejszych.
+- Przegląd 5B (pomocnik / średni wysiłek, 1 pkt, bez napraw): okolice obwodowe, rdzeń, drogi, głowa i zmienione zmysły po wszystkich zmianach z doby; telefon pionowo traktowany na równi z tabletem; wynik – sekcja w `PRZEGLAD_ARKUSZE.md` i arkusz sześciu najgorszych miejsc.
+- Punkty: 7/7 (kość skroniowa–braki 2; komory 2; wysyłka, waga, przegląd po 1).
