@@ -9,7 +9,7 @@ Każdą z dróg opisują rozdziały o tych częściach układu nerwowego, przez 
 
 **Drogi czucia powierzchniowego i głębokiego** (somatosensoryczne) przewodzą do kory mózgu impulsy z receptorów, które leżą głównie w skórze i w narządach ruchu. Mają **co najmniej trzy neurony**. Pierwszy, obwodowy, leży poza ośrodkowym układem nerwowym. Drugi i trzeci leżą wewnątrz niego. Włókna neuronu drugiego przechodzą na drugą stronę, dlatego impulsy trafiają głównie do przeciwległej półkuli.
 
-Z obszarów, które unerwiają nerwy rdzeniowe, prowadzą dwie drogi. Jedną biegnie czucie temperatury i bólu oraz dotyku i ucisku, czyli [czucie protopatyczne](14-drogi-rdzenia#epikrytyczne). Drugą biegnie czucie głębokie oraz dotyku i ucisku, czyli czucie epikrytyczne. Z obszarów nerwów czaszkowych, a dokładniej **nerwu trójdzielnego**, prowadzi jedna droga dla czucia powierzchniowego i głębokiego.
+Z obszarów, które unerwiają nerwy rdzeniowe, prowadzą dwie drogi. Jedną biegnie czucie temperatury i bólu, a także dotyku i ucisku, określane razem jako [czucie protopatyczne](14-drogi-rdzenia#epikrytyczne). Drugą biegnie czucie głębokie, a razem z nim czucie dotyku i ucisku zwane epikrytycznym. Z obszarów nerwów czaszkowych, a dokładniej **nerwu trójdzielnego**, prowadzi jedna droga dla czucia powierzchniowego i głębokiego.
 
 @tabela Drogi czucia do kory mózgu, neuron po neuronie
 | | Nerwy rdzeniowe: czucie protopatyczne | Nerwy rdzeniowe: czucie epikrytyczne i głębokie | Nerw trójdzielny |

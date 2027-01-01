@@ -64,7 +64,7 @@ Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej 
 
 **Ramię wzgórka górnego** (*brachium colliculi superioris*) ma nad sobą poduszkę wzgórza, a pod sobą ciało kolankowate przyśrodkowe. Zwęża się stopniowo ku bokowi. Przyśrodkowo łączy się ze wzgórkiem górnym, a bocznie przechodzi w pasmo wzrokowe i w **ciało kolankowate boczne**.
 
-**Ramię wzgórka dolnego** (*brachium colliculi inferioris*) jest krótsze i znacznie grubsze. Jego początek leży po bocznej stronie wzgórka dolnego, przebieg jest skośny, w bok i w górę, a koniec znajduje się w **ciele kolankowatym przyśrodkowym**. ~~(Jego sąsiadami są: wzgórek górny po stronie górno-przyśrodkowej i trójkąt wstęgi po dolno-bocznej.)~~
+**Ramię wzgórka dolnego** (*brachium colliculi inferioris*) jest krótsze i znacznie grubsze. Zaczyna się po bocznej stronie wzgórka dolnego, biegnie skośnie w bok i w górę, a kończy się w **ciele kolankowatym przyśrodkowym**. ~~(Jego sąsiadami są: wzgórek górny po stronie górno-przyśrodkowej i trójkąt wstęgi po dolno-bocznej.)~~
 
 ~ Inne nazwy ramion to ramię czworacze górne (*brachium quadrigeminum superius*) i dolne (*brachium quadrigeminum inferius*).
 
@@ -83,6 +83,8 @@ Boki górny i dolny są słabiej zaznaczone. Nazwa pochodzi od włókien wstęgi
 Pień mózgu tworzą, od góry do dołu, śródmózgowie, most i rdzeń przedłużony. Ma powierzchnię brzuszną i grzbietową. To, co widać na każdej z nich, zebrano tu w dwóch tabelach. Dokładne opisy są wyżej oraz w rozdziale o [rdzeniu przedłużonym i moście](18-rdzen-przedluzony-most#rp-powierzchnia).
 
 ### Od przodu (s. 138–143, 188–189, 233–234, 258) {#pien-przod}
+Po stronie brzusznej widać trzy części pnia jedną nad drugą. Oddzielają je od siebie górny i dolny brzeg mostu.
+
 @tabela Powierzchnia brzuszna pnia mózgu, od góry do dołu
 | Twór | Nazwa łacińska | W kilku słowach |
 | **ŚRÓDMÓZGOWIE** | *mesencephalon* | |
@@ -296,7 +298,7 @@ W jej przedniej części leżą [jądra dwóch nerwów czaszkowych](#jadra-iii-i
 
 Pozostałe komórki są na ogół małe lub średnie i przypominają komórki układu autonomicznego. Tworzą szereg jąder. Najbardziej znane są dwa:
 
-- **jądro Darkszewicza** – leży w śródmózgowiu wysoko, w jego górnym odcinku; w stosunku do jąder nerwu okoruchowego ma położenie grzbietowo-boczne, a w stosunku do pęczka podłużnego przyśrodkowego – grzbietowe. Przypuszcza się, że większość jego włókien biegnie do spoidła tylnego;
+- **jądro Darkszewicza** – leży w górnym odcinku śródmózgowia, grzbietowo-bocznie od jąder nerwu okoruchowego i grzbietowo od pęczka podłużnego przyśrodkowego. Przypuszcza się, że większość jego włókien biegnie do spoidła tylnego;
 - **jądro grzbietowe szwu** (*nucleus dorsalis raphes*) – w części brzusznej istoty szarej środkowej, w górnym odcinku mostu i dolnym śródmózgowia. To jedno z największych skupisk komórek bogatych w serotoninę. Ich wstępujące aksony dochodzą do dużych obszarów przodomózgowia.
 
 ~ Powyżej skrzyżowania konarów górnych móżdżku jądro grzbietowe szwu przechodzi w nieco inne komórki, które leżą w tworze siatkowatym blisko płaszczyzny pośrodkowej. Niektórzy nazywają jedne i drugie razem jądrem nadbloczkowym (*nucleus supratrochlearis*), bo tak są położone względem jądra nerwu bloczkowego.
@@ -352,7 +354,7 @@ Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, g
 **Czynność.** To jeden z ośrodków [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy). Działa pod silnym wpływem móżdżku, bo z niego dostaje najwięcej włókien.
 
 ### ~ Jądro międzykonarowe (s. 247) {#miedzykonarowe}
-**Jądro międzykonarowe** (*nucleus interpeduncularis*) jest nieparzystym skupiskiem komórek; zajmuje miejsce w dolnym odcinku nakrywki, przyśrodkowo w stosunku do istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#plat-limbiczny). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
+**Jądro międzykonarowe** (*nucleus interpeduncularis*) to nieparzyste skupisko komórek w dolnym odcinku nakrywki, przyśrodkowo od istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#plat-limbiczny). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
 
 - **Doprowadzają** włókna głównie z międzymózgowia dwie drogi:
   - droga suteczkowo-międzykonarowa (*tractus mamillointerpeduncularis*) – z jąder ciała suteczkowatego;
@@ -509,7 +511,7 @@ Granice między warstwami nie są wyraźne, bo w szarych jest dużo włókien, a
 2. **pokrywowo-jądrowa** (*tractus tectonuclearis*) – do jąder ruchowych nerwów czaszkowych;
 3. **pokrywowo-siatkowa** (*tractus tectoreticularis*) – do tworu siatkowatego. U człowieka te krótkie włókna przeważają.
 
-**Droga pokrywowo-rdzeniowa** okrąża łukiem istotę szarą środkową. Dalej jej droga prowadzi między pęczkiem podłużnym przyśrodkowym a jądrem czerwiennym, a w płaszczyźnie pośrodkowej powstaje z niej [skrzyżowanie grzbietowe nakrywki](#skrzyzowania). Po drugiej stronie schodzi obok pęczka podłużnego przyśrodkowego i razem z nim wchodzi do rdzenia kręgowego.
+**Droga pokrywowo-rdzeniowa** okrąża łukiem istotę szarą środkową. Dalej biegnie między pęczkiem podłużnym przyśrodkowym a jądrem czerwiennym, a w płaszczyźnie pośrodkowej tworzy [skrzyżowanie grzbietowe nakrywki](#skrzyzowania). Po drugiej stronie schodzi obok pęczka podłużnego przyśrodkowego i razem z nim wchodzi do rdzenia kręgowego.
 
 ~ Wzgórek górny wysyła prawdopodobnie włókna także do wzgórza, do jąder uzdeczki, do jądra czerwiennego, do istoty czarnej i do móżdżku.
 

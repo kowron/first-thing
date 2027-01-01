@@ -49,11 +49,11 @@ Dwa twory są dla układu autonomicznego najbardziej charakterystyczne: **pień 
 
 Liczba wypustek bywa różna. Na tej podstawie wyróżnia się komórki jedno-, dwu- i wielobiegunowe.
 
-**Komórki jednobiegunowe** (*neurocyti unipolares*) mają tylko jedną wypustkę – neuryt. Leżą w [jądrze](#istota-szara-biala) śródmózgowiowym nerwu trójdzielnego.
+**Komórki jednobiegunowe** (*neurocyti unipolares*) mają tylko jedną wypustkę – neuryt. Leżą w [jądrze](#istota-szara-biala) pasma śródmózgowiowego [nerwu trójdzielnego](20-jadra-pnia#jadra-v).
 
 **Komórki dwubiegunowe** (*neurocyti bipolares*) mają dwie wypustki, często obie o cechach neurytów. Występują w siatkówce i w dwóch zwojach, przedsionkowym i ślimakowym.
 
-**Komórki pozornie jednobiegunowe** (*neurocyti pseudounipolares*) powstają z dwubiegunowych, gdy podstawy obu wypustek zrosną się w jedną. Z ciała komórki wychodzi więc jedna wypustka, która w pewnej odległości dzieli się na dwa neuryty. Neuryt dośrodkowy biegnie do rdzenia kręgowego albo do pnia mózgu. Neuryt obwodowy biegnie na obwód ciała i tworzy tam czuciowe zakończenia nerwowe (*terminatio nervi somatosensoria*). Takie komórki leżą w [zwojach rdzeniowych](12-rdzen#korzenie) i mózgowiowych.
+**Komórki pozornie jednobiegunowe** (*neurocyti pseudounipolares*) powstają z dwubiegunowych, gdy podstawy obu wypustek zrosną się w jedną. Z ciała komórki wychodzi więc jedna wypustka, która w pewnej odległości dzieli się na dwa neuryty. Neuryt dośrodkowy biegnie do rdzenia kręgowego albo do pnia mózgu. Neuryt obwodowy biegnie na obwód ciała i tworzy tam czuciowe zakończenia nerwowe (*terminatio nervi somatosensoria*). Takie komórki leżą w [zwojach rdzeniowych](12-rdzen#korzenie) i mózgowiowych, czyli w zwojach nerwów czaszkowych.
 
 **Komórki wielobiegunowe** (*neurocyti multipolares*) mają jeden neuryt i więcej dendrytów. W układzie ośrodkowym są najliczniejsze. Występują w dwóch postaciach:
 
@@ -62,7 +62,7 @@ Liczba wypustek bywa różna. Na tej podstawie wyróżnia się komórki jedno-, 
 
 @tabela Typy neuronów, od jednej wypustki do wielu
 | Typ | Nazwa łacińska | Wypustki | Gdzie występuje |
-| **1. jednobiegunowy** | *neurocytus unipolaris* | jedna – neuryt | jądro śródmózgowiowe nerwu trójdzielnego |
+| **1. jednobiegunowy** | *neurocytus unipolaris* | jedna – neuryt | jądro pasma śródmózgowiowego nerwu trójdzielnego |
 | **2. dwubiegunowy** | *neurocytus bipolaris* | dwie, często obie o cechach neurytów | siatkówka, zwój przedsionkowy i zwój ślimakowy |
 | **3. pozornie jednobiegunowy** | *neurocytus pseudounipolaris* | jedna, która w pewnej odległości od ciała dzieli się na neuryt dośrodkowy i obwodowy | zwoje rdzeniowe i mózgowiowe |
 | **4. wielobiegunowy** | *neurocytus multipolaris* | jeden neuryt i więcej dendrytów | najliczniejszy w układzie ośrodkowym |
@@ -76,7 +76,7 @@ Liczba wypustek bywa różna. Na tej podstawie wyróżnia się komórki jedno-, 
 @pojecie synapsa | synapsy, synaps, synapsę, synapsą, synapsie, synapsami
 Zakończenie aksonu tylko styka się z powierzchnią następnej komórki nerwowej. Takie złącze, przez które impuls przechodzi na kolejny neuron, nazywa się **synapsą**.
 
-Niektóre neuryty wychodzą z układu ośrodkowego: jedne tworzą nerwy ruchowe, inne zdążają do zwojów autonomicznych. W przeciwnym kierunku, do istoty białej, wchodzą dośrodkowe neuryty czuciowe ze zwojów rdzeniowych i mózgowych.
+Niektóre neuryty wychodzą z układu ośrodkowego: jedne tworzą nerwy ruchowe, inne zdążają do zwojów autonomicznych. W przeciwnym kierunku, do istoty białej, wchodzą dośrodkowe neuryty czuciowe ze zwojów rdzeniowych i mózgowiowych.
 
 Komórki samego rdzenia kręgowego dzieli się jeszcze inaczej – według tego, dokąd biegnie ich akson: na korzeniowe, sznurowe i wewnętrzne. Opisuje je podrozdział o [komórkach i jądrach rdzenia](12-rdzen#jadra).
 

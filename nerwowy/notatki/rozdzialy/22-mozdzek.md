@@ -241,7 +241,7 @@ Drogi własne zaczynają się i kończą w samym móżdżku. Należą do nich po
 Drogi doprowadzające biegną z różnych części ośrodkowego układu nerwowego. Kończą się w korze móżdżku, częściowo też w jego jądrach. **Drogi stare** mają wszystkie kręgowce. Przekazują impulsy z receptorów i z pierwotnych ośrodków integracji, a kończą się zasadniczo w [móżdżku dawnym i starym](#dawny-stary-nowy). **Drogi nowe** mają tylko ssaki. Powstały razem z rozwojem kory mózgu i dochodzą do móżdżku nowego.
 
 #### Drogi stare
-**Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) należy do najstarszych połączeń móżdżku. Zaczyna się w jądrach przedsionkowych i w zwoju przedsionka. Biegnie przez przyśrodkową część konaru dolnego, czyli ciało przypowrózkowe. Kończy się w jądrze wierzchu i w płacie grudkowo-kłaczkowym; niektóre włókna dochodzą też do płata przedniego lub tylnego. Przynosi do kory impulsy z receptorów przedsionka i kanałów półkolistych tej samej strony. Niektóre włókna dochodzą jednak do jąder wierzchu po obu stronach.
+**Droga przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) należy do najstarszych połączeń móżdżku. Zaczyna się w jądrach przedsionkowych i w zwoju przedsionkowym. Biegnie przez przyśrodkową część konaru dolnego, czyli ciało przypowrózkowe. Kończy się w jądrze wierzchu i w płacie grudkowo-kłaczkowym; niektóre włókna dochodzą też do płata przedniego lub tylnego. Przynosi do kory impulsy z receptorów przedsionka i kanałów półkolistych tej samej strony. Niektóre włókna dochodzą jednak do jąder wierzchu po obu stronach.
 
 **Drogi rdzeniowo-móżdżkowe** (*tractus spinocerebellares*), tylna i przednia, przewodzą głównie impulsy z narządów ruchu. Ich początek i przebieg w rdzeniu opisuje [rozdział o drogach rdzenia](14-drogi-rdzenia#rdz-mozdzk).
 
@@ -279,7 +279,7 @@ Droga ta jest drugim neuronem układu dróg z kory mózgu do móżdżku. Pierwsz
 @tabela Drogi doprowadzające móżdżku
 | Droga | Skąd | Konar | Gdzie się kończy |
 | **DROGI STARE** | | | |
-| **1. przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) | jądra przedsionkowe i zwój przedsionka | dolny, przez ciało przypowrózkowe | jądro wierzchu i płat grudkowo-kłaczkowy; niektóre włókna w płacie przednim lub tylnym |
+| **1. przedsionkowo-móżdżkowa** (*tractus vestibulocerebellaris*) | jądra przedsionkowe i zwój przedsionkowy | dolny, przez ciało przypowrózkowe | jądro wierzchu i płat grudkowo-kłaczkowy; niektóre włókna w płacie przednim lub tylnym |
 | **2. rdzeniowo-móżdżkowe** (*tractus spinocerebellares*) | rdzeń kręgowy | | |
 | > tylna (*tractus spinocerebellaris posterior*) | jądro piersiowe | dolny, część środkowa | większość w płacie przednim; niektóre w płacie tylnym, grudce i sąsiednich okolicach półkuli |
 | > przednia (*tractus spinocerebellaris anterior*) | istota szara rdzenia | górny, owija się dookoła niego | płat przedni |
@@ -371,7 +371,7 @@ W obu polach układ jest dość ściśle somatotopowy. W polu I najniżej, czyli
 ### Kształt i ściany (s. 225–226) {#k4-sciany}
 Kształtem przypomina czworościenną piramidę. Podstawa leży z przodu, na grzbietowej powierzchni rdzenia przedłużonego i mostu. Szczyt wskazuje ku tyłowi, w stronę móżdżku.
 
-Najszersza jest na granicy mostu i rdzenia przedłużonego. Uwypukla się tam po obu stronach zachyłek boczny. W górę zwęża się i przechodzi w wodociąg mózgu. Zwężenie następuje też ku dołowi, a w dolnym odcinku rdzenia przedłużonego ma ona swoje przedłużenie w postaci kanału środkowego.
+Najszersza jest na granicy mostu i rdzenia przedłużonego. Uwypukla się tam po obu stronach zachyłek boczny. W górę zwęża się i przechodzi w wodociąg mózgu. Ku dołowi też się zwęża, a w dolnym odcinku rdzenia przedłużonego przedłuża się w kanał środkowy.
 
 Komora ma dwie ściany: przednią, czyli dno, i tylną, która tworzy strop. **Dno**, na ogół dość płaskie, to [dół równoległoboczny](18-rdzen-przedluzony-most#dol) (*fossa rhomboidea*). Tworzą go powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego.
 

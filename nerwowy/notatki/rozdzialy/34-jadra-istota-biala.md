@@ -389,6 +389,8 @@ Dalej cała promienistość kieruje się ku tyłowi, z boku i z dołu od rogu ty
   schemat: s-promienistosci
 
 ### Torebka wewnętrzna – co przechodzi przez którą część (s. 388–394, 401) {#torebka-drogi-tabela}
+Opisane wyżej drogi można ułożyć odwrotnie: według części torebki, przez które przechodzą.
+
 @tabela Części torebki wewnętrznej i ich drogi, od przodu ku tyłowi i ku dołowi
 | Część torebki | Gdzie leży | Drogi z kory w dół | Konary wzgórza i promienistości |
 | **1. odnoga przednia** (*crus anterius*), czyli część przedsoczewkowa (*pars prelentiformis*) | między jądrem ogoniastym a soczewkowatym | droga czołowo-mostowa (pęczek Arnolda) | konar przedni wzgórza |

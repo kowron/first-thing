@@ -310,6 +310,8 @@ Czynność obu ośrodków znana jest z tego, co dzieje się po ich uszkodzeniu. 
   widok: s-osrodki-mowy
 
 ### Ośrodki korowe – zestawienie (s. 353–360, 366) {#osrodki-tabela}
+Tabela zbiera wszystkie opisane wyżej ośrodki. Numery w kolumnie „Pole” to pola podziału Brodmanna; kreska oznacza, że ośrodek nie ma tu podanego numeru.
+
 @tabela Ośrodki korowe płatami, od przodu ku tyłowi
 | Ośrodek | Gdzie leży | Pole | Czynność |
 | **1. pierwotna kora ruchowa** (M I) | **płat czołowy** – zakręt przedśrodkowy i płacik okołośrodkowy, przy bruździe środkowej | 4 | ruchy poszczególnych grup mięśni przeciwległej połowy ciała |
@@ -380,7 +382,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
   nalezy: wech-czesci, kora-wechowa
 
 ### Od opuszki do zakrętów haka (s. 361, 365–366) {#wech-czesci}
-**1. Opuszka węchowa** (*bulbus olfactorius*) jest przednią częścią węchomózgowia. Kształt tego tworu jest owalny, z lekkim spłaszczeniem od dołu ku górze, a barwa – szaroczerwona. Leży na podstawnej powierzchni mózgowia, w przedniej części bruzdy węchowej. Powierzchnią dolną spoczywa na oponach, które oddzielają ją od kości sitowej. Przez otwory blaszki sitowej wchodzą do niej **nerwy węchowe**.
+**1. Opuszka węchowa** (*bulbus olfactorius*) jest przednią częścią węchomózgowia. Jest owalna, lekko spłaszczona od dołu ku górze i szaroczerwona. Leży na podstawnej powierzchni mózgowia, w przedniej części bruzdy węchowej. Powierzchnią dolną spoczywa na oponach, które oddzielają ją od kości sitowej. Przez otwory blaszki sitowej wchodzą do niej **nerwy węchowe**.
 
 **2. Pasmo węchowe** (*tractus olfactorius*). Opuszka zwęża się ku tyłowi i przechodzi w pasmo węchowe. Na przekroju poprzecznym jest ono trójkątne. Jeden brzeg zwraca się przyśrodkowo, drugi do boku, a trzeci ku górze, gdzie wnika do bruzdy węchowej. Z tyłu pasmo łączy się z trójkątem węchowym.
 
@@ -389,7 +391,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 **3. Trójkąt węchowy** (*trigonum olfactorium*) ma za sobą istotę dziurkowaną przednią. Oddziela go od niej płytka poprzeczna bruzda. Wzdłuż dwóch pozostałych boków trójkąta biegną białe pasma, czyli **prążki węchowe**, boczny i przyśrodkowy:
 
 - **prążek węchowy boczny** (*stria olfactoria lateralis*) ma dwa ramiona. Ramię przednie odchodzi od pasma węchowego i zmierza skośnie na bok i do tyłu, do **progu wyspy** (*limen insulae*). Tam zaczyna się ramię tylne. Kieruje się ono do tyłu i przyśrodkowo, aż do przedniej powierzchni haka [zakrętu hipokampa](28-polkule#dolna). Łączy się tam z **zakrętem półksiężycowatym i okalającym**;
-- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Z pasma węchowego kieruje się na przyśrodkową powierzchnię półkuli i uzyskuje połączenie z [zakrętem przykrańcowym](#przykrancowy);
+- **prążek węchowy przyśrodkowy** (*stria olfactoria medialis*) jest znacznie krótszy. Z pasma węchowego kieruje się na przyśrodkową powierzchnię półkuli i łączy się z [zakrętem przykrańcowym](#przykrancowy);
 - **prążek węchowy pośredni** (*stria olfactoria intermedia*) – widoczny tylko niekiedy. To mała wiązka włókien między dwoma poprzednimi, która biegnie z trójkąta ku tyłowi, do **istoty dziurkowanej przedniej**.
 
 ~ Przyśrodkowo od prążka bocznego, między jego ramionami, mieści się istota dziurkowana przednia. Rozdziela je dość wyraźna bruzda. Od strony bocznej prążek przechodzi stopniowo w korę płata czołowego, skroniowego i wyspy.
@@ -511,7 +513,7 @@ Na całej długości płat dzieli się na dwa pasy nierównej szerokości. **Pas
   nalezy: podkorowe, pas-dosrodkowy
 
 ### Pas dośrodkowy (s. 370–371) {#pas-dosrodkowy}
-**1. Nawleczka szara** (*indusium griseum*) to cienka nieparzysta blaszka. Istota szara kory limbicznej przechodzi w niej z zakrętu obręczy i zakrętu podspoidłowego na wypukłą powierzchnię ciała modzelowatego. Prześwitują przez nią poprzeczne włókna spoidłowe ciała modzelowatego i dwie pary prążków:
+**1. Nawleczka szara** (*indusium griseum*) to cienka nieparzysta blaszka. Istota szara kory limbicznej przechodzi w niej z zakrętu obręczy i zakrętu podspoidłowego, czyli [przykrańcowego](#przykrancowy), na wypukłą powierzchnię ciała modzelowatego. Prześwitują przez nią poprzeczne włókna spoidłowe ciała modzelowatego i dwie pary prążków:
 
 - **prążek podłużny przyśrodkowy** (*stria longitudinalis medialis*) – cienkie pasmo tuż przy płaszczyźnie pośrodkowej. Prawy i lewy dzieli tylko wąska przestrzeń, a czasami zrastają się ze sobą;
 - **prążek podłużny boczny** (*stria longitudinalis lateralis*) – słabszy, ukryty w bruździe ciała modzelowatego.
@@ -565,13 +567,13 @@ Wypukła powierzchnia hipokampa zwraca się do komory bocznej. Pokrywa ją warst
 ~ U dołu strzępek graniczy z zakrętem zębatym. Ku tyłowi, poniżej płata ciała modzelowatego, strzępek i zakręt zębaty oddalają się od siebie. Ograniczają tam trójkątne **pole strzępkowo-zębate** (*area fimbriodentata*), w którym leży zakręt tasiemeczkowy.
 
 ### ~ Rodzaje kory w płacie limbicznym (s. 373–374) {#lim-kora}
-W płacie limbicznym występują trzy typy kory. Kora stara zajmuje hipokamp z najbliższym otoczeniem i jego przedłużenie ku górze i ku przodowi. Od kory nowej oddziela ją kora przejściowa. Kora nowa leży w zakręcie obręczy i zakręcie podspoidłowym: oba należą do układu limbicznego, ale mają budowę typową dla kory nowej.
+W płacie limbicznym występują trzy typy kory. Kora stara zajmuje hipokamp z najbliższym otoczeniem i jego przedłużenie ku górze i ku przodowi. Od kory nowej oddziela ją kora przejściowa. Kora nowa leży w zakręcie obręczy i zakręcie podspoidłowym (przykrańcowym): oba należą do układu limbicznego, ale mają budowę typową dla kory nowej.
 
 @tabela Kora w płacie limbicznym
 | Typ kory | Gdzie leży |
 | **1. kora stara** (*archicortex*), trójwarstwowa | zakręt zębaty, hipokamp, podkładka; ich przedłużenie: zakręt tasiemeczkowy, zakręty Andrzeja Retziusa, nawleczka szara |
 | **2. kora przejściowa** (*periarchicortex*) | przedpodkładka (*presubiculum*) z przypodkładką (*parasubiculum*), pole śródwęchowe (*area entorhinalis*) – znaczna część zakrętu hipokampa |
-| **3. kora nowa** (*neocortex*) | zakręt obręczy, zakręt podspoidłowy |
+| **3. kora nowa** (*neocortex*) | zakręt obręczy, zakręt podspoidłowy (przykrańcowy) |
 
 Do układu limbicznego zalicza się także niektóre pola kory nowej z dolnej części płata czołowego, czyli korę czołowo-oczodołową.
 
@@ -594,7 +596,7 @@ Główne połączenia hipokampa są cztery:
 Największym ośrodkiem podkorowym układu limbicznego jest **ciało migdałowate**. Oprócz niego zalicza się tu niektóre inne skupiska istoty szarej przodomózgowia:
 
 1. [ciało migdałowate](34-jadra-istota-biala#migdalowate) (*corpus amygdaloideum*);
-2. **jądro półleżące** (*nucleus accumbens*), czyli dno prążkowia;
+2. **jądro półleżące** (*nucleus accumbens*), które odpowiada, przynajmniej częściowo, [dnu prążkowia](34-jadra-istota-biala#skorupa-galka);
 3. **istota bezimienna** (*substantia innominata*);
 4. [pole przedwzrokowe](26-miedzymozgowie#podwzgorze) (*area preoptica*);
 5. **jądro prążka krańcowego** (*nucleus striae terminalis*) – grupa komórek wokół przedniej części tego prążka;

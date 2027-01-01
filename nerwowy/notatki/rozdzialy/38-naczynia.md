@@ -121,7 +121,7 @@ Krew żylna płynie zazwyczaj od kanału kręgowego na zewnątrz. Gdy rośnie ci
 Te połączenia przeważnie jednak nie wystarczają, żeby wytworzyć dostateczne krążenie poboczne, bo tkanka nerwowa jest bardzo wrażliwa na brak tlenu. Gdy zamknie się któraś z gałęzi wchodzących do mózgowia, zaopatrywana przez nią tkanka często obumiera.
 
 @male
-Oprócz połączeń między tętnicami są w mózgowiu połączenia tętniczo-żylne, ważne dla regulowania przepływu krwi. Ściany tętnic są na ogół dość cienkie, ale mają wyraźną mięśniówkę. Wewnątrz mózgowia tętnice i żyły otacza szczelinowata **przestrzeń okołonaczyniowa**, czyli przestrzeń Virchowa-Robina.
+Oprócz połączeń między tętnicami są w mózgowiu połączenia tętniczo-żylne, ważne dla regulowania przepływu krwi. Ściany tętnic są na ogół dość cienkie, ale mają wyraźną mięśniówkę. Wewnątrz mózgowia tętnice i żyły otacza szczelinowata [przestrzeń okołonaczyniowa](40-opony-plyn#okolonaczyniowe), czyli przestrzeń Virchowa-Robina.
 
 **Naczynia włosowate** tworzą u człowieka jednolitą sieć, która dostaje krew z wielu tętnic. W istocie szarej jest ich na ogół więcej niż w białej. Ich ściany, względnie otaczające je struktury, nie przepuszczają wielu substancji. Powstaje w ten sposób bariera między krwią a mózgowiem. Brakuje jej tylko w niektórych okolicach, na przykład w polu najdalszym i w niektórych częściach podwzgórza.
 @/male

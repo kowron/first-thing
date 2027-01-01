@@ -6,7 +6,7 @@
 Rdzeń kręgowy (*medulla spinalis*) leży w kanale kręgowym. Zajmuje całą jego część szyjną i piersiową oraz górny odcinek części lędźwiowej.
 
 @pojecie przestrzeń podpajęczynówkowa | przestrzeni podpajęczynówkowej, przestrzenią podpajęczynówkową
-Otaczają go trzy **opony** i płyn mózgowo-rdzeniowy. Od zewnątrz ku wnętrzu są to: gruba **opona twarda**, cienka **pajęczynówka** i **opona miękka**, która ściśle powleka rdzeń. Między pajęczynówką a oponą miękką znajduje się wypełniona płynem **przestrzeń podpajęczynówkowa**. Dokładnie opisuje to rozdział o [oponach](40-opony-plyn#trzy-opony).
+Otaczają go trzy **opony** i płyn mózgowo-rdzeniowy. Od zewnątrz ku wnętrzu są to: gruba **opona twarda**, cienka **pajęczynówka** i **opona miękka**, która ściśle powleka rdzeń. Między pajęczynówką a oponą miękką znajduje się wypełniona płynem **przestrzeń podpajęczynówkowa**, czyli jama podpajęczynówkowa. Dokładnie opisuje to rozdział o [oponach](40-opony-plyn#trzy-opony).
 
 Między oponami a ścianą kanału kręgowego leży wiotka tkanka łączna i tłuszczowa ze splotami żylnymi. Chroni ona rdzeń przed uciskiem podczas ruchów kręgosłupa.
 
@@ -335,9 +335,9 @@ W rogu tylnym leżą komórki sznurowe i wewnętrzne, ułożone w znacznej mierz
 
 1. **warstwa brzeżna** (*zona marginalis*) – najbardziej z tyłu; od powierzchni rdzenia oddziela ją droga grzbietowo-boczna. Jest bardzo cienka, niezbyt wyraźnie odgraniczona od sąsiednich struktur i ma wygląd siatkowaty. Typowe są dla niej dość duże komórki z dendrytami sięgającymi do przodu, do istoty galaretowatej. Ich aksony wnikają w znacznym stopniu do głowy rogu tylnego, a częściowo idą przez spoidła do sznura bocznego po drugiej stronie;
 2. **istota galaretowata** (*substantia gelatinosa*) – dużo drobnych, gęsto ułożonych komórek. Ich aksony kończą się w niej samej i w warstwie brzeżnej, a znaczna część przechodzi do drogi grzbietowo-bocznej; niektóre dochodzą do głowy rogu;
-3. **jądro własne rogu tylnego** (*nucleus proprius cornus posterioris*) – w głowie. Występuje w całym rdzeniu, a najsilniejsze jest w części krzyżowej i lędźwiowej. Znaczna część aksonów zdąża do sznurów istoty białej; część przechodzi na drugą stronę i biegnie w górę jako drogi rdzeniowo-wzgórzowe;
+3. **jądro własne rogu tylnego** (*nucleus proprius cornus posterioris*) – w głowie. Występuje w całym rdzeniu, a najsilniejsze jest w części krzyżowej i lędźwiowej. Znaczna część aksonów zdąża do sznurów istoty białej; część przechodzi na drugą stronę i biegnie w górę jako [drogi rdzeniowo-wzgórzowe](14-drogi-rdzenia#rdz-wzg);
 4. **komórki szyjki** – leżą rzadziej niż w głowie, bo przechodzą tędy liczne włókna w różnych kierunkach; z boku przechodzą w komórki tworu siatkowatego;
-5. **jądro piersiowe** (*nucleus thoracicus*), czyli grzbietowe (*nucleus dorsalis*) – u podstawy, na granicy z istotą pośrednią środkową. Ciągnie się od C8 do L2 lub L3 i ma kształt różańca: największe rozmiary osiąga w dolnych segmentach piersiowych oraz w dwóch górnych lędźwiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład drogi rdzeniowo-móżdżkowej tylnej.
+5. **jądro piersiowe** (*nucleus thoracicus*), czyli grzbietowe (*nucleus dorsalis*) – u podstawy, na granicy z istotą pośrednią środkową. Ciągnie się od C8 do L2 lub L3 i ma kształt różańca: największe rozmiary osiąga w dolnych segmentach piersiowych oraz w dwóch górnych lędźwiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład [drogi rdzeniowo-móżdżkowej tylnej](14-drogi-rdzenia#rdz-mozdzk-tylna).
 
 Istota galaretowata i warstwa brzeżna mają ważny udział w mechanizmach czucia bólu.
 

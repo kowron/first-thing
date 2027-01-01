@@ -125,11 +125,13 @@ Rdzeń ma dwie osobne blaszki opony, bo kręgosłup się porusza. Czaszka jest s
 
 Między obiema pierwotnymi blaszkami zawiązuje się obfity układ żylny. Gdy blaszki się zleją, przekształca się on w [zatoki opony twardej](#zatoki) (*sinus durae matris*). Tworzą się one przede wszystkim tam, gdzie wewnętrzna powierzchnia czaszki nie pasuje ściśle do powierzchni mózgowia i zostają „przestrzenie martwe”. Zatoki odprowadzają krew zarówno z mózgowia, jak i z kości.
 
-~ Blaszki pozostają rozdzielone nie tylko przy zatokach. Leżą między nimi również zwój półksiężycowaty nerwu trójdzielnego, na przedniej powierzchni części skalistej kości skroniowej, i **worek śródchłonki** (*saccus endolymphaticus*), na jej powierzchni tylnej.
+~ Blaszki pozostają rozdzielone nie tylko przy zatokach. Leżą między nimi również zwój trójdzielny, czyli półksiężycowaty, na przedniej powierzchni części skalistej kości skroniowej, i **worek śródchłonki** (*saccus endolymphaticus*), na jej powierzchni tylnej.
 
 ~ U noworodka opona wszędzie ściśle łączy się z kością. Później, najdalej od dziesiątego roku życia, daje się od niej dość łatwo oddzielić. Silne zespolenie utrzymuje się między innymi w środkowych częściach podstawy czaszki, a także tam, gdzie sierp mózgu i namiot móżdżku przyczepiają się do bruzdy zatoki strzałkowej górnej i poprzecznej. Najmocniejsze jest na grzebieniu kogucim i wyrostkach pochyłych.
 
 ### Różnice między oponą twardą rdzenia i mózgowia (s. 448–460) {#roznice}
+Różnice między oponą w kanale kręgowym a oponą w czaszce wynikają głównie z tego, że kręgosłup jest ruchomy, a czaszka sztywna.
+
 @tabela Opona twarda rdzenia i mózgowia – porównanie
 | Cecha | Rdzeń kręgowy (*dura mater spinalis*) | Mózgowie (*dura mater encephali*) |
 | **warunki** | ruchomy kręgosłup, rdzeń swobodnie zawieszony | sztywna czaszka, mózgowie prawie nieruchome |
@@ -370,7 +372,7 @@ Zatoka prosta leży w linii, w której sierp mózgu łączy się z namiotem mó�
 
 ### Zatoka jamista (t. III, s. 471–472) {#jamista}
 @baza 08-78
-**Zatoka jamista** (*sinus cavernosus*) występuje parzyście, po prawej i po lewej stronie siodła tureckiego, a oparciem dla niej jest podstawa skrzydła większego kości klinowej. Ciągnie się od szczeliny oczodołowej górnej do szczytu części skalistej kości skroniowej.
+**Zatoka jamista** (*sinus cavernosus*) jest parzysta. Leży po obu stronach siodła tureckiego i opiera się na podstawie skrzydła większego kości klinowej. Ciągnie się od szczeliny oczodołowej górnej do szczytu części skalistej kości skroniowej.
 
 Jest dość obszerna. Przenikają ją liczne grubsze i cieńsze beleczki z tkanki łącznej, dlatego na przekroju bardzo często wygląda jak gąbka – stąd jej nazwa. Kiedyś były to oddzielne żyły, większe i mniejsze. Zlały się, ich ściany zanikły, a beleczki są tych ścian resztkami.
 
@@ -380,7 +382,7 @@ Na przekroju czołowym zatoka ma kształt zbliżony do trójkąta. Ściana przy�
 | Ściana | Z czego jest zbudowana | Z czym sąsiaduje |
 | **górna** | sama opona twarda w postaci przepony siodła, która rozciąga się od wyrostków pochyłych przednich do tylnych | przebija ją, wychodząc z zatoki, tętnica szyjna wewnętrzna |
 | **przyśrodkowa** | | w części górnej oddziela zatokę od komory przysadki, w dolnej przylega do bocznej powierzchni trzonu kości klinowej |
-| **boczna** | tylko opona twarda; ustawiona pionowo | w części przedniej dół środkowy czaszki z płatem skroniowym, w tylnej przestrzeń oponowa dla zwoju półksiężycowatego nerwu trójdzielnego |
+| **boczna** | tylko opona twarda; ustawiona pionowo | w części przedniej dół środkowy czaszki z płatem skroniowym, w tylnej przestrzeń oponowa dla zwoju trójdzielnego (półksiężycowatego) |
 
 ~ Gdy zatoka klinowa jest silnie rozwinięta, ściana kostna między nią a zatoką jamistą bywa bardzo cienka.
 

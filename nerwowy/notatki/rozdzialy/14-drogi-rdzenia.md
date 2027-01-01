@@ -163,7 +163,7 @@ Długie drogi przechodzą przez te same miejsca mózgowia. Tu każde z nich ma t
 | **3. wzgórze** | parzyste skupienie istoty szarej w międzymózgowiu (*thalamus*) | przystanek czucia przed korą |
 | **4. śródmózgowie** | górna część pnia mózgu | z przodu **odnogi mózgu** (*crura cerebri*) – grube pęki włókien zstępujących; za nimi nakrywka (*tegmentum*) z jądrem czerwiennym (*nucleus ruber*); najbardziej z tyłu blaszka pokrywy (*lamina tecti*) ze wzgórkami górnymi i dolnymi |
 | **5. most** | szerokie poprzeczne uwypuklenie pnia (*pons*) | część brzuszna i część grzbietowa |
-| **6. rdzeń przedłużony** | dolna część pnia, przedłużenie rdzenia kręgowego | z przodu piramidy, bocznie od nich oliwki (*oliva*); z tyłu jądro smukłe i klinowate; na pograniczu z mostem jądra przedsionkowe (*nuclei vestibulares*) – odbierają impulsy z błędnika |
+| **6. rdzeń przedłużony** | dolna część pnia, przedłużenie rdzenia kręgowego | z przodu piramidy, bocznie od nich oliwki (*oliva*); z tyłu jądro smukłe i klinowate; na pograniczu z mostem jądra przedsionkowe (*nuclei vestibulares*) – odbierają impulsy z narządu równowagi, czyli błędnika |
 | **7. móżdżek** | leży ku tyłowi od pnia; środkową część zajmuje robak | wchodzą do niego konary: dolne z rdzenia przedłużonego, środkowe z mostu, górne od strony śródmózgowia |
 | **8. rdzeń kręgowy** | początek dróg wstępujących, koniec zstępujących | sznury, rogi, istota szara pośrednia |
 
@@ -286,7 +286,7 @@ Nie jest to jedyna droga dotyku i ucisku. W rdzeniu są dla nich dwa układy: je
 
 ## Drogi rdzeniowo-opuszkowe (s. 97–101, 121–122, 401–402) {#sznur-tylny}
 @baza 08-12 08-39
-**Drogi rdzeniowo-opuszkowe** (*tractus spinobulbares*), czyli drogi wstępujące sznura tylnego, prowadzą z rdzenia kręgowego do rdzenia przedłużonego. Od pozostałych dróg czuciowych różnią się tym, że nie zaczynają się w istocie szarej rdzenia. Ich włókna to wypustki komórek zwojów rdzeniowych: długie gałęzie, które weszły do rdzenia korzeniami grzbietowymi.
+**Drogi rdzeniowo-opuszkowe** (*tractus spinobulbares*), czyli drogi wstępujące sznura tylnego, prowadzą z rdzenia kręgowego do rdzenia przedłużonego. Rdzeń przedłużony to inaczej opuszka rdzenia kręgowego (*bulbus medullae spinalis*), stąd nazwa tych dróg. Od pozostałych dróg czuciowych różnią się tym, że nie zaczynają się w istocie szarej rdzenia. Ich włókna to wypustki komórek zwojów rdzeniowych: długie gałęzie, które weszły do rdzenia korzeniami grzbietowymi.
 
 ### Pęczek smukły i klinowaty (s. 98) {#dwa-peczki}
 Drogi te tworzą w sznurze tylnym dwa pęczki. **Pęczek smukły** (*fasciculus gracilis*) leży przyśrodkowo i występuje na całej długości rdzenia. **Pęczek klinowaty** (*fasciculus cuneatus*) leży bocznie, przy rogu tylnym. Spotyka się go jedynie w części szyjnej oraz w tych segmentach piersiowych, które leżą najwyżej.
@@ -325,7 +325,7 @@ Oba pęczki przewodzą przede wszystkim **czucie głębokie**. Pozwala ono rozpo
 ### ~ Włókna zstępujące sznura tylnego (s. 101) {#zstepujace-tylne}
 Oprócz włókien wstępujących w sznurze tylnym biegną zstępujące gałęzie włókien korzeni grzbietowych. Leżą na ogół bardziej przyśrodkowo od odpowiednich wstępujących. Zależnie od odcinka rdzenia wchodzą w skład jednego z dwóch pęczków:
 
-- **pęczek międzypęczkowy** (*fasciculus interfascicularis*) – w części szyjnej i górnych segmentach piersiowych, między pęczkiem klinowatym a smukłym. Na przekroju wygląda jak przecinek, mniej więcej równoległy do przyśrodkowego brzegu rogu tylnego. Z przodu zaczyna się niedaleko istoty szarej środkowej, a jego tylny koniec nie dochodzi do powierzchni rdzenia. Jego włókna pochodzą głównie z korzeni szyjnych i schodzą aż do dziesiątego segmentu piersiowego;
+- **pęczek międzypęczkowy** (*fasciculus interfascicularis*) – w części szyjnej i górnych segmentach piersiowych, między pęczkiem klinowatym a smukłym. Na przekroju wygląda jak przecinek, mniej więcej równoległy do przyśrodkowego brzegu rogu tylnego. Z przodu zaczyna się niedaleko istoty pośredniej środkowej, a jego tylny koniec nie dochodzi do powierzchni rdzenia. Jego włókna pochodzą głównie z korzeni szyjnych i schodzą aż do dziesiątego segmentu piersiowego;
 - **pęczek przegrodowo-brzeżny** (*fasciculus septomarginalis*) – w dolnych segmentach piersiowych oraz w części lędźwiowej i krzyżowej. Zmienia kształt i miejsce:
   - w części piersiowej jest cienką warstwą na obwodzie, zwaną pasmem obwodowym grzbietowym;
   - w części lędźwiowej ma kształt półowalu przy przegrodzie pośrodkowej tylnej, a prawy i lewy tworzą razem pole owalne;
