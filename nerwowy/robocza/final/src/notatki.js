@@ -43,9 +43,9 @@
           <footer><button type="button" class="nt-strz" data-ryc="-1" aria-label="Poprzednia rycina">${STRZ}</button><p class="nt-podpis"></p><button type="button" class="nt-strz" data-ryc="1" aria-label="Następna rycina">${STRZP}</button></footer>
           <button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></section>
       </div>
-      <button type="button" class="nt-tematy-otworz szklo mleko" data-nt="tematy">${IK.lista}<span>Tematy</span></button>
+      <button type="button" class="nt-tematy-otworz szklo mleko" data-nt="tematy">${IK.lista}<span>Tematy</span><em aria-hidden="true"></em></button>
       <article class="nt-tekst tafla szklo" tabindex="-1"></article></div>`;
-    el = { nt: $('.nt', panel), lewa: $('.nt-lewa', panel), tematy: $('.nt-tematy', panel), lista: $('.nt-lista', panel), ryc: $('.nt-ryc', panel), okno: $('.nt-okno', panel), podpis: $('.nt-podpis', panel), tekst: $('.nt-tekst', panel) };
+    el = { nt: $('.nt', panel), lewa: $('.nt-lewa', panel), tematy: $('.nt-tematy', panel), lista: $('.nt-lista', panel), ryc: $('.nt-ryc', panel), okno: $('.nt-okno', panel), podpis: $('.nt-podpis', panel), tekst: $('.nt-tekst', panel), teraz: $('.nt-tematy-otworz em', panel) }; new ResizeObserver(() => { if (czynna && R && sek >= 0) doTematu(); }).observe(el.lista);
     O = RY.okienko(el.okno, { motyw: motyw() }); new ResizeObserver(() => { if (!czynna || !R) return; mierz(); const o = otwarte; if (o && o.id === R.id && !ruszone && performance.now() - o.t < 2500) { if (o.z) zapis.m[o.id] = o.z; naMiejsce(o.doSek); } }).observe(el.tekst);      /* krój pisma bywa gotowy dopiero po ustawieniu miejsca */ ustawUklad();
   }
   function ustawUklad() {
@@ -63,7 +63,32 @@
     el.tekst.innerHTML = `<header class="nt-tytul"><p>${DZIALY[S.dzial] || ''}${S.probny ? '<b class="nt-proba">treść próbna</b>' : ''}</p><h2>${bezp(S.t)}</h2>${S.sub ? `<p class="nt-pod">${bezp(S.sub)}</p>` : ''}${S.zrodlo ? `<small>${bezp(S.zrodlo)}</small>` : ''}</header>` +
       R.sek.map(s => `<section class="nt-sek p${s.p}${s.male ? ' male' : ''}" data-sek="${s.id}"><div class="nt-nagl"><h${s.p + 1}>${s.t}${s.s ? ` <small>${s.s}</small>` : ''}</h${s.p + 1}>${plakietka(s.baza)}</div>${s.html || ''}</section>`).join('') +
       (nast ? `<button type="button" class="przejdz nt-dalej" data-rozdz="${nast.id}"><span>Następny rozdział: <b>${bezp(nast.t)}</b></span>${STRZP}</button>` : '');
-    spis(); naTelefon(); mierz(); naMiejsce(doSek); ruszone = false; otwarte = { id, doSek, z: zapis.m[id] && zapis.m[id].slice(), t: performance.now() };
+    oprawTabele(); spis(); naTelefon(); mierz(); naMiejsce(doSek); ruszone = false; otwarte = { id, doSek, z: zapis.m[id] && zapis.m[id].slice(), t: performance.now() };
+  }
+  /** tabela: tytuł nad nią (nie przewija się z nią), sama tabela we własnym polu; szersza niż tekst przewija się w bok, węższa nie, więc jej nagłówek może się przyklejać do góry ekranu */
+  let tabele = [];
+  function oprawTabele() {
+    tabele = $$('.nt-tab', el.tekst).map(t => {
+      const tab = $('table', t), c = $('caption', t), ram = document.createElement('div'), pole = document.createElement('div'); ram.className = 'nt-tabr'; pole.className = 'nt-tabp'; t.classList.add('k' + $('thead tr', tab).cells.length);
+      if (c) { const n = document.createElement('div'); n.className = 'nt-tabt'; n.innerHTML = c.innerHTML; tab.setAttribute('aria-label', c.textContent); c.remove(); t.append(n); }
+      pole.append(tab); ram.append(pole); t.append(ram); const q = { t, pole, tab }; pole.addEventListener('scroll', () => brzeg(q), { passive: true }); return q;
+    });
+  }
+  const brzeg = q => { const z = q.pole.scrollWidth - q.pole.clientWidth; q.t.classList.toggle('nt-wiecej', q.pole.scrollLeft < z - 3); q.t.classList.toggle('nt-wbok', q.pole.scrollLeft > 2); if (q.gl) q.gl.scrollLeft = q.pole.scrollLeft; };
+  /** pole przewijane w bok nie pozwala nagłówkowi przykleić się do ekranu, więc nad polem leży jego kopia, która stoi u góry i jedzie w bok razem z tabelą */
+  function naglowek(q) {
+    const th = $$('thead th', q.tab), szer = th.map(e => e.getBoundingClientRect().width), wys = q.tab.tHead.getBoundingClientRect().height, g = q.gl = document.createElement('div'), t = document.createElement('table'); g.className = 'nt-tabg'; g.setAttribute('aria-hidden', 'true'); g.style.height = wys + 'px';
+    t.append(q.tab.tHead.cloneNode(true)); t.style.width = q.tab.offsetWidth + 'px'; $$('th', t).forEach((e, i) => { e.style.cssText = `width:${szer[i]}px;min-width:${szer[i]}px;max-width:${szer[i]}px`; }); g.append(t); q.pole.before(g); q.pole.style.marginTop = -wys + 'px';
+  }
+  /** wąska rubryka: długie słowa dostają miękkie łączniki na granicach sylab (przed ostatnią spółgłoską przed samogłoską), bo przeglądarka nie zawsze dzieli polskie i łacińskie słowa */
+  const SYL = /([aeiouyąęó](?:[^aeiouyąęó\W\d_]|[ćłńśźż])*?)(?=(?:sz|cz|rz|ch|dz|dź|dż|ph|th|qu|[bcdfghjklmnpqrstvwxzćłńśźż])[aeiouyąęó])/gi;
+  function sylaby(e) {
+    if (e.dataset.syl) return; e.dataset.syl = 1; const W = document.createTreeWalker(e, 4); while (W.nextNode()) W.currentNode.data = W.currentNode.data.replace(/[a-ząćęłńóśźż]{9,}/gi, s => { const K = s.replace(SYL, '$1\u00AD').split('\u00AD'); let w = K.shift(), dl = w.length; while (K.length) { const k = K.shift(), ok = dl >= 3 && K.join('').length + k.length >= 3; w += (ok ? '\u00AD' : '') + k; dl += k.length; } return w.replace(/(pod|nad)wz\u00ADg/gi, '$1\u00ADwzg').replace(/wew\u00ADn/gi, 'we\u00ADwn'); });
+  }
+  function miaryTabel() {
+    for (const q of tabele) { q.t.classList.remove('wszerz', 'ciasna'); if (q.gl) { q.gl.remove(); q.gl = null; q.pole.style.marginTop = ''; } } const szer = q => q.tab.offsetWidth > q.pole.clientWidth + 1, L = tabele.filter(szer);
+    for (const q of L) { sylaby(q.tab); q.t.classList.add(/\bk[23]\b/.test(q.t.className) ? 'ciasna' : 'wszerz'); }
+    for (const q of L) { if (q.t.classList.contains('ciasna') && szer(q)) q.t.classList.replace('ciasna', 'wszerz'); if (q.t.classList.contains('wszerz')) naglowek(q); brzeg(q); } for (const q of tabele) if (!L.includes(q)) q.t.classList.remove('nt-wiecej', 'nt-wbok');
   }
   function spis() {
     let dz = ''; el.lista.innerHTML = SPIS.r.map(r => { const tu = r.id === R.id, n = dz !== r.dzial ? `<h3>${DZIALY[dz = r.dzial] || ''}</h3>` : ''; return `${n}<div class="nt-rozdz${tu ? ' tu' : ''}"><button type="button" data-rozdz="${r.id}"${tu ? ' aria-expanded="true"' : ''}>${bezp(r.t)}${r.sub ? `<small>${bezp(r.sub)}</small>` : ''}</button>${tu ? `<ol>${r.sek.map(s => `<li class="p${s.p}${s.male ? ' male' : ''}"><button type="button" data-do="#${s.id}"><span>${bezp(s.t)}</span>${s.baza ? `<i class="kropla">${razem(s.baza)}×</i>` : ''}</button></li>`).join('')}</ol>` : ''}</div>`; }).join('');
@@ -72,8 +97,9 @@
 
   /* ==== gdzie się czyta ==== */
   /** położenia podrozdziałów i rycin w tekście; liczone raz po każdej zmianie rozmiaru, żeby przewijanie nic nie mierzyło */
+  let szerTab = 0, tabR = null;
   function mierz() {
-    if (!R || !el.tekst || panel.hidden) return; const y = e => e.getBoundingClientRect().top + scrollY; miejsca = $$('.nt-sek', el.tekst).map((e, i) => ({ id: R.sek[i].id, y: y(e), h: e.offsetHeight })); kotwice = $$('.nt-kot', el.tekst).map(e => ({ id: e.dataset.r, y: y(e), sek: e.closest('.nt-sek').dataset.sek }));
+    if (!R || !el.tekst || panel.hidden) return; if (szerTab !== el.tekst.clientWidth || tabR !== R) { szerTab = el.tekst.clientWidth; tabR = R; miaryTabel(); } const y = e => e.getBoundingClientRect().top + scrollY; miejsca = $$('.nt-sek', el.tekst).map((e, i) => ({ id: R.sek[i].id, y: y(e), h: e.offsetHeight })); kotwice = $$('.nt-kot', el.tekst).map(e => ({ id: e.dataset.r, y: y(e), sek: e.closest('.nt-sek').dataset.sek }));
     krok();
   }
   /** wysokość, na której się czyta: kawałek pod górą ekranu; przy samym końcu rozdziału zjeżdża w dół, żeby ostatnie krótkie podrozdziały też miały swoją chwilę */
@@ -96,7 +122,12 @@
   }
   function zaznacz() {
     (el.pozycje || []).forEach((p, i) => { p.classList.toggle('tu', i === sek); p.classList.toggle('za', i < sek); const b = p.firstElementChild; if (i === sek) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-    const p = el.pozycje && el.pozycje[sek]; if (p && el.lista.offsetHeight) { const a = p.getBoundingClientRect(), b = el.lista.getBoundingClientRect(); if (a.top < b.top + 30 || a.bottom > b.bottom - 30) el.lista.scrollTop += a.top - b.top - b.height * .4; }
+    if (el.teraz && R.sek[sek]) el.teraz.textContent = goly(R.sek[sek].t); doTematu();
+  }
+  /** lista staje tak, żeby bieżący temat był w środku, a u góry zaczynał się cały wiersz */
+  function doTematu() {
+    const p = el.pozycje && el.pozycje[sek], L = el.lista; if (!p || L.offsetHeight < 40) return; const g = L.getBoundingClientRect().top, a = p.getBoundingClientRect(), H = L.clientHeight; if (a.top >= g + 20 && a.bottom <= g + H - 20) return;
+    const y = e => e.getBoundingClientRect().top - g + L.scrollTop, chce = y(p) - Math.max(0, H * .5 - a.height / 2); let ile = 0; for (const e of $$('.nt-rozdz > button, li', L)) { const t = y(e); if (t > y(p)) break; if (t >= chce - 2) { ile = t; break; } } L.scrollTop = chce <= 0 ? 0 : ile;
   }
   function zapamietaj() { clearTimeout(tZap); if (!R || sek < 0 || !miejsca[sek] || panel.hidden) return; const m = miejsca[sek], y = linia(); zapis.r = R.id; zapis.m[R.id] = scrollY < poczatek() - 40 && sek === 0 ? [m.id, 0] : [m.id, +Math.max(0, Math.min(1, (y - m.y) / Math.max(1, m.h))).toFixed(4)]; zapisz(); }
   /** ustawia stronę w podrozdziale albo w zapamiętanym miejscu */
@@ -129,7 +160,7 @@
     okna.forEach(o => { o.okno.zwolnij(); o.kot.replaceChildren(); }); okna = []; if (ogladane) ogladane.disconnect(); ogladane = null; if (uklad !== 'tel' || !R) return;
     for (const kot of $$('.nt-kot', el.tekst)) {
       const id = kot.dataset.r, r = R.ryc[id]; if ('znow' in kot.dataset) { kot.innerHTML = `<button type="button" class="nt-znow" data-do-ryc="${id}">Zobacz rycinę wyżej: <span>${r.podpis.replace(/<\/?i[^>]*>/g, '')}</span></button>`; continue; }
-      const w = r.wym ? r.wym[0] / r.wym[1] : r.r === 'schemat' ? (r.wieza ? .52 : .82) : 1.05; kot.innerHTML = `<div class="nt-ryc nt-wtek"><div class="nt-okno" style="--wsp:${w}"><button type="button" class="nt-powieksz" aria-label="Powiększ rycinę"></button></div><footer><p class="nt-podpis"><span>${r.podpis}</span></p></footer><button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></div>`;
+      const w = r.wym ? r.wym[0] / r.wym[1] : r.r === 'schemat' ? (r.wieza ? .52 : .82) : 1.05; kot.innerHTML = `<div class="nt-ryc nt-wtek"><div class="nt-okno${r.r === 'plansza' ? '' : ' rys'}" style="--wsp:${w}"><button type="button" class="nt-powieksz" aria-label="Powiększ rycinę"></button></div><footer><p class="nt-podpis"><span>${r.podpis}</span></p></footer><button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></div>`;
       okna.push({ id, r, kot, okno: RY.okienko($('.nt-okno', kot), { motyw: motyw(), zostaw: 1 }) }); okna.at(-1).okno.przygotuj(r);
     }
     // rysunki wczytują się tuż przed wejściem na ekran; scena 3D jest jedna, więc dostaje ją plansza najbliżej środka ekranu, gdy przewijanie stanie
@@ -142,6 +173,7 @@
   /** lista pytań pod plakietką „N× w bazie”; pytanie otwiera się w Bazie */
   function pytania(b) { const n = b.closest('.nt-nagl'), jest = n.nextElementSibling; if (jest && jest.classList.contains('nt-pytania')) { jest.remove(); b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); const u = document.createElement('ul'); u.className = 'nt-pytania'; u.innerHTML = b.dataset.pyt.split(' ').filter(q => PYT[q]).map(q => `<li><button type="button" data-baza="${q}"><i class="kropla">${PYT[q].ile}×</i><span>${bezp(PYT[q].tresc)}</span></button></li>`).join(''); n.after(u); }
   function wBazie(id) { $('#z-baza').click(); const b = document.createElement('button'); b.dataset.pytanie = id; b.hidden = true; document.body.append(b); b.click(); b.remove(); }
+  const goly = t => t.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
   const tematy = tak => { el.nt.classList.toggle('nt-tematy-sa', tak); if (tak) zaznacz(); };
   panel.addEventListener('click', e => {
     const c = s => e.target.closest(s); let b;

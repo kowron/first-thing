@@ -86,7 +86,7 @@ window.NERWOWY_RYCINY = (function () {
     }
     const czekaj = (tak, tekst) => { pole.querySelectorAll('.nt-czeka').forEach(e => e.remove()); if (tak) pole.append(h('div', 'nt-czeka', tekst ? `<p>${tekst}</p>` : CZEKA)); };
     async function pokaz(r) {
-      if (akt === r) return true; const moj = ++nr, byla = akt; akt = r; narysujSuwak(r); pole.dataset.rodzaj = r.r; pole.classList.toggle('jasna', !!r.jasna); const t = setTimeout(() => moj === nr && czekaj(true), 140);
+      if (akt === r) return true; const moj = ++nr, byla = akt; akt = r; narysujSuwak(r); pole.dataset.rodzaj = r.r; el.classList.toggle('rys', r.r !== 'plansza'); pole.classList.toggle('jasna', !!r.jasna); const t = setTimeout(() => moj === nr && czekaj(true), 140);
       if (r.r !== 'plansza' && byla && byla.r === 'plansza') Scena.odloz(pole);
       try {
         if (r.r === 'plansza') { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(e => e.remove()); pole.classList.add('zmienia'); const jest = await Scena.ustaw(pole, r, motyw); if (!jest || moj !== nr) return false; pole.querySelectorAll('.nt-odbitka').forEach(e => e.remove()); }
