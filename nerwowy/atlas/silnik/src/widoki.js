@@ -19,7 +19,7 @@ export const Widoki = {
   ustWidok(id, o = {}) {
     const q = this.sk && this.okolicaTeraz(), W = this.widokiOkolicy(), w = W.find(x => x.id === id) || W[0]; if (!q || !w) return Promise.resolve(false); const zmiana = this.wid !== w.id; this.wid = w.id; if (w.kadry && !this.wezlyGl().some(g => g.id === this.gleb)) this.gleb = this.wezelStart(this.wezlyGl()); else this.naprawGl(); const k = this.kadrOkolicy(q); this.okM = Math.max(1, k.skala / this.K.calosc());
     if (w.gleb && this.wezlyGl().some(g => g.id === w.gleb)) this.gleb = w.gleb; else if (zmiana && w.gleb === undefined && this.wlasneGl && !w.kadry) this.gleb = this.wezelStart(this.wezlyGl()); if (q.rozsun) { this.rozsuniecie = w.rozsun ?? q.rozsunStart ?? 0; this.przesunBryly(); this.na.rozsun && this.na.rozsun(this.rozsuniecie); }
-    if (zmiana && this.wyb && ![...this.wyb.L, ...(this.wyb.grupa ? [this.wyb.grupa] : [])].some(S => this.widacS(S))) this.wybierz(null, { skad: 'widok' });
+    if (zmiana && !o.wybor && this.wyb && ![...this.wyb.L, ...(this.wyb.grupa ? [this.wyb.grupa] : [])].some(S => this.widacS(S))) this.wybierz(null, { skad: 'widok' });
     if (zmiana && this.wyb && o.skad === 'pasek' && this.pozaWidokiem(w)) this.wybierz(null, { skad: 'karta' }); this.napisy.kolK = null; this.ustCiecie(w.ciecie || null, o.lot === false); this.trzymaj = true; this.zlozWarstwy(); this.dociagnij(k.cel, k.skala / this.K.calosc()); const l = o.lot === false ? (this.przelicz(true), Promise.resolve(true)) : this.K.lec(k, o.czas ?? this.W.ruch.lot); this.przelicz(); this.trzymaj = false; this.glebia.nieaktualna(); this.na.widok && this.na.widok(w); this.zadanie(); return l;
   },
   /** czy wybranej struktury nie ma w tym widoku: pole skóry z innej mapy albo – w widoku z prawdziwej tkanki, który wprost wymienia, co pokazuje – nerw spoza listy */
@@ -36,7 +36,7 @@ export const Widoki = {
   poleTu(b, w) { const c = (this.cechy[b] || {}).wid; return !!(c && w && w.plyta && c[0] === this.okol && c[1] === w.id); },
   /** okolica zmysłów (i każda z polem moje=2) miewa kilka preparatów (skóra owłosiona i opuszka palca): struktury, której wszystkie bryły ten widok wprost ukrywa w każdym swoim węźle, trzeba szukać w innym widoku */
   ukryteW(S, w) {
-    const q = this.sk && this.okolicaTeraz(); if (!q || (q.tryb !== 'zmysly' && q.moje !== 2) || !w || (S.p && !this.naPreparacie(S)) || S.grupa || (q.moje === 2 && (S.bryly || []).some(b => this.poleTu(b, w)))) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}); if (!B.length || !T.length) return false;
+    const q = this.sk && this.okolicaTeraz(); if (!q || (q.tryb !== 'zmysly' && q.moje !== 2) || !w || (S.p && !this.naPreparacie(S)) || S.grupa || (q.moje === 2 && (S.bryly || []).some(b => this.poleTu(b, w)))) return false; const B = this.brylyTu(S).filter(b => !this.plyty.has(b)), T = w.tlo ? [w.tlo] : (q.glebokosc || []).map(g => g.tlo || {}), O = B.length ? [] : (S.bryly || []).filter(b => this.obca(b, S)); if (O.length && O.every(b => !this.plyty.has(b)) && !(S.nry.L.length + S.nry.P.length + S.nry.S.length)) return true; if (!B.length || !T.length) return false;
     return B.every(b => T.every(t => (t[b] ?? (q.tlo || {})[b]) === 'brak'));
   },
   /** węzeł nici głębokości, w którym strukturę widać, gdy bieżący wprost ją ukrywa (splot żylny w klocku skóry, młoteczek pod skórą ucha); tylko okolice zmysłów. null = zostaje bieżący */
@@ -50,9 +50,18 @@ export const Widoki = {
     // pole dookola= (preparat, który się obchodzi): struktura wybrana ze spisu, a zasłonięta z tej strony albo ukryta w tym widoku, otwiera widok, który ma ją w podpisach (dla nazwy zbiorczej: najwięcej jej części), a gdy żaden – ten z dookola=
     const ma = w => w !== teraz && !w.ciecie && L.some(S => this.widacS(S, w)), ile = w => (w.pod || []).filter(i => L.some(S => S.id === i)).length;
     const najlepszy = () => ([...W.slice(1), W[0]].filter(w => ma(w) && ile(w)).sort((x, y) => ile(y) - ile(x))[0] || W.find(w => w.id === q.dookola && ma(w)) || {}).id ?? null;
-    if (L.some(S => this.widacS(S, teraz))) { const M = L.filter(S => (!S.p || this.naPreparacie(S)) && !S.grupa); return !q.dookola || /^(model|napis|lupa)$/.test(o.skad || '') || teraz.ciecie || !M.length || M.some(S => this.odslonieta(S)) ? null : najlepszy(); }
+    // mapa skóry (twarz, kończyna): nerw, który nie ma na niej pola, byłby kreską na wierzchu skóry – pokazuje go zwykły widok okolicy
+    if (this.mapaSkory(teraz)) { const N = L.filter(S => !S.grupa), nerw = S => S.nry.L.length + S.nry.P.length + S.nry.S.length > 0, w = N.length && N.every(S => nerw(S) && !this.brylyTu(S).some(b => ['L', 'P', 'S'].some(s => (this.bl.get(b + '|' + s) || {}).mat === 'pole'))) && W.find(w => w !== teraz && !w.ciecie && !this.mapaSkory(w) && N.some(S => this.widacS(S, w))); if (w) return w.id; }
+    if (L.some(S => this.widacS(S, teraz))) { const M = L.filter(S => (!S.p || this.naPreparacie(S)) && !S.grupa), zList = !/^(model|napis|lupa)$/.test(o.skad || '');
+      // zwykła okolica z kilkoma widokami: struktura z listy, w bieżącym widoku schowana za resztą (wzgórki dolne, gdy patrzymy na pień od przodu), otwiera widok, który ma ją w podpisach
+      if (!q.dookola) { const B = zList && !teraz.ciecie && M.length && M.every(S => !(S.nry.L.length + S.nry.P.length + S.nry.S.length)) ? M.flatMap(S => this.brylyTu(S)).flatMap(b => ['L', 'P', 'S'].map(s => this.bl.get(b + '|' + s))).filter(x => x && !x.wid) : []; if (!B.length) return null; const k0 = this.kadrOkolicy(q), ile0 = this.widocznaCzesc(B, k0); if (ile0 >= ((teraz.pod || []).some(i => L.some(S => S.id === i)) ? .13 : .25)) return null;
+        // z widoków, które mają ją w podpisach – ten, z którego naprawdę widać ją wyraźnie lepiej
+        const K = W.filter(w => ma(w) && ile(w)).map(w => { const z = this.zWidokiem(q, w); return [w.id, this.widocznaCzesc(B, { ...k0, az: z.az ?? k0.az, el: z.el ?? k0.el, cel: z.cel || k0.cel })]; }).sort((x, y) => y[1] - x[1])[0]; return K && K[1] > ile0 + .15 ? K[0] : null; }
+      return !q.dookola || /^(model|napis|lupa)$/.test(o.skad || '') || teraz.ciecie || !M.length || M.some(S => this.odslonieta(S)) ? null : najlepszy(); }
     return (q.dookola && najlepszy()) || (W.find(w => !w.ciecie && L.some(S => this.widacS(S, w))) || W.find(w => L.some(S => this.widacS(S, w))) || {}).id || null;
   },
+  /** czy widok jest mapą skóry: ma własne bryły z polami nerwów na nieprzezroczystej skórze */
+  mapaSkory(w) { for (const B of this.bl.values()) if (B.mat === 'pole') { const t = (this.cechy[B.id] || {}).tw; if (t && t[0] === this.okol && t[1].includes(w.id)) return true; } return false; },
   /** czy z obecnego miejsca kamery widać przynajmniej kawałek struktury (próbka wierzchołków jej brył i mapa głębokości) */
   odslonieta(S) {
     const K = this.K, o = [0, 0, 0]; let n = 0, w = 0; for (const b of this.brylyTu(S)) for (const s of ['L', 'P', 'S']) { const B = this.bl.get(b + '|' + s), ob = B && !B.wid && B.kpC > 0 && this.lodDla(B); if (!ob) continue; const P = ob.pak.poz, d = B.o3, [v0, m] = ob.w, kr = Math.max(1, Math.floor(m / 80)); for (let i = v0; i < v0 + m; i += kr) { K.rzut(P[3 * i] + d[0], P[3 * i + 1] + d[1], P[3 * i + 2] + d[2], o); n++; if (o[0] > 0 && o[0] < K.W && o[1] > 0 && o[1] < K.H && this.glebia.w(o[0], o[1]) >= o[2] - 1.5) w++; } }

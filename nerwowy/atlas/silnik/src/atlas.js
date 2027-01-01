@@ -251,7 +251,7 @@ export class Atlas {
     const na = ([k, v]) => v - (/^(szklo-|rdzen-kregowy)/.test(k) ? 1e6 : 0), L = [...G].sort((a, b) => na(b) - na(a)), jed = k => B => B.osobno && B.kd > .004 && sz(B) === k; if (G.size <= MAKS_OSOBNO) return L.map(([k]) => jed(k)); const zar = L.filter(([k]) => ZARYS[k]); return [B => B.osobno && B.kd > .004 && !ZARYS[sz(B)], ...zar.map(([k]) => jed(k))];
   }
   /** pole rozplyw= okolicy albo widoku (rdzeń, kręgosłup): preparat dłuższy niż ekran nie wchodzi pod tytuł ani pod pasek widoków */
-  rozplywTeraz() { const q = this.sk && this.okolicaTeraz(), w = q && this.widokTeraz(); return !!q && (!!((w && w.rozplyw) ?? q.rozplyw) || this.pasWidokow() && this.K.m < this.okM * 1.15); }
+  rozplywTeraz() { const q = this.sk && this.okolicaTeraz(), w = q && this.widokTeraz(); return !!q && (!!((w && w.rozplyw) ?? q.rozplyw) || this.pasWidokow() && (!!this.wyb || this.K.m < this.okM * 1.15)); }
   /** telefon poziomo, tablet i komputer z paskiem widoków (klasy ustawia powłoka): to, co w kadrze domyślnym wchodzi pod przyciski albo pasek, też się rozpływa; po przybliżeniu widać wszystko */
   pasWidokow() { return this.el.classList.contains('an-niski') || this.el.classList.contains('an-pas'); }
   pakPodstawy() { return this.pakPod ??= Object.keys(this.D.spis.paczki).find(n => /^bryly-mozgowie(-allen)?$/.test(n)) || ''; }
@@ -305,7 +305,7 @@ export class Atlas {
   naEkran(p) { return this.K.rzut(p[0], p[1], p[2], [0, 0, 0]); }
   oddal() { const K = this.K, s = K.skala / 2.3; K.lec(s < K.calosc() * 1.12 ? { cel: SRODEK, skala: K.calosc() } : { skala: s }, 460); }
   /** ile miejsca zajmują nakładki: {gora, dol, lewy, prawy} w px; zaraz po wyborze (karta wysuwa się chwilę później) kadr liczy się jeszcze raz */
-  margines(m, o = {}) { this.K.margines(m, o.odRazu, o.stoj, o.baz); if (this.wyb && this.ostKadr && performance.now() - this.ostKadr.t < 900) this.kadruj(this.ostKadr.o); this.napisy.trzeba = true; this.zadanie(); }
+  margines(m, o = {}) { this.K.margines(m, o.odRazu, o.stoj, o.baz); if (this.wyb && this.wyb.bryly && this.ostKadr && performance.now() - this.ostKadr.t < 900) { this.odNowa = true; this.kadruj(this.ostKadr.o); this.odNowa = false; } this.napisy.trzeba = true; this.zadanie(); }
   stan() { const K = this.K; return { az: +K.az.toFixed(1), el: +K.elw.toFixed(1), ro: +K.ro.toFixed(1), cel: K.cel.map(v => +v.toFixed(1)), m: +K.m.toFixed(3), wyb: this.wyb && [this.wyb.klucz, this.wyb.str], warstwy: { ...this.warstwy }, glebokosc: this.gleb, motyw: this.mot, tryb: this.tryb, okolica: this.okol, widok: this.sk && this.widokiOkolicy().length ? this.wid : null, przekroj: this.tnie && !this.ciecie ? this.tnie.wej : null }; }
   ustaw(s) { const K = this.K; K.przerwij(); if (s.motyw) this.motyw(s.motyw); if (s.warstwy) this.warstwy = { ...s.warstwy }; if (s.tryb) this.tryb = s.tryb; K.ro = s.ro || 0; if (s.az != null) K.az = s.az; if (s.el != null) K.elw = s.el; if (s.cel) K.cel = s.cel.slice(); if (s.m) K.lnS = Math.log(s.m * K.calosc()); K.skok = true; K.licz(); if ('przekroj' in s) this.przekroj(s.przekroj); if ('okolica' in s) { this.ustOkolice(s.okolica); const wd = s.widok && this.widokiOkolicy().find(w => w.id === s.widok); if (wd) { this.wid = s.widok; this.ustCiecie(wd.ciecie || null, true); } } if (s.glebokosc) this.glebokosc(s.glebokosc); this.przelicz(true); if ('wyb' in s) this.wybierz(s.wyb && s.wyb[0], { str: s.wyb && s.wyb[1], lot: false }); this.zadanie(); }
   /** liczby do testów i pomiarów */
