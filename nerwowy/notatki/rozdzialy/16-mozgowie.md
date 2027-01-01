@@ -19,6 +19,12 @@ Trzecia część to **pień mózgu** (*truncus cerebri*). Spoczywa na podstawie 
 
 ~ Granice pnia mózgu nie są ustalone jednakowo. Według jednych należą do niego rdzeń przedłużony, most i śródmózgowie. Inni dodają jeszcze międzymózgowie, a nawet jądra kresomózgowia ukryte w głębi półkul.
 
+@tabela Trzy zasadnicze części mózgowia
+| Część | Nazwa łacińska | Gdzie leży, co je oddziela |
+| **półkule mózgu** | *hemispheria cerebri* | u człowieka najsilniej rozwinięte; zajmują większą część jamy czaszki i przykrywają od góry wszystko inne; prawą od lewej oddziela szczelina podłużna mózgu |
+| **móżdżek** | *cerebellum* | leży w tylnym dole czaszki; od góry oddziela go od półkul mózgu szczelina poprzeczna |
+| **pień mózgu** | *truncus cerebri* | spoczywa na podstawie czaszki, do przodu od móżdżku; składa się z tworów pochodzących z różnych pęcherzyków |
+
 ### Płaty na powierzchni górno-bocznej (s. 123) {#platy-wypukle}
 @pojecie płaty półkuli | płaty półkul, płatów półkuli
 Powierzchnię górno-boczną tworzą półkule mózgu. Pokrywa je warstwa istoty szarej – **kora mózgu** (*cortex cerebri*), zwana też **płaszczem** (*pallium*). Jest ona silnie pofałdowana: w różnych kierunkach biegną po niej płytsze i głębsze **bruzdy** (*sulci*), a fałdy wystające między nimi to **zakręty** (*gyri*). Grupy zakrętów łączy się w większe jednostki – **płaty** (*lobi*).
@@ -26,6 +32,13 @@ Powierzchnię górno-boczną tworzą półkule mózgu. Pokrywa je warstwa istoty
 Na powierzchni wypukłej widać cztery płaty, nazwane od kości sklepienia czaszki, które je przykrywają. Są to płat **czołowy** (*lobus frontalis*), **ciemieniowy** (*lobus parietalis*), **skroniowy** (*lobus temporalis*) i **potyliczny** (*lobus occipitalis*).
 
 Płat czołowy oddziela od ciemieniowego **bruzda środkowa** (*sulcus centralis*), która biegnie nieco skośnie ku górze i do tyłu. Poniżej płata czołowego leży **bruzda boczna** (*sulcus lateralis*); odgranicza go ona od płata skroniowego. Płat potyliczny jest stosunkowo nieduży i wysunięty najbardziej ku tyłowi. Z przodu ogranicza go linia, którą prowadzi się przez dwa punkty: u góry przez **bruzdę ciemieniowo-potyliczną** (*sulcus parietooccipitalis*), u dołu przez **wcięcie przedpotyliczne** (*incisura preoccipitalis*), położone na dolnym brzegu półkuli.
+
+@tabela Płaty widoczne na powierzchni górno-bocznej, od przodu ku tyłowi
+| Płat | Nazwa łacińska | Granice |
+| **czołowy** | *lobus frontalis* | od ciemieniowego oddziela go bruzda środkowa, od skroniowego boczna |
+| **ciemieniowy** | *lobus parietalis* | leży za bruzdą środkową; z tyłu linia graniczna płata potylicznego |
+| **skroniowy** | *lobus temporalis* | od czołowego oddziela go bruzda boczna |
+| **potyliczny** | *lobus occipitalis* | z przodu linia od bruzdy ciemieniowo-potylicznej do wcięcia przedpotylicznego |
 
 @rycina platy | Płaty półkuli mózgu (*lobi cerebri*) z boku. Bruzda środkowa oddziela płat czołowy od ciemieniowego, boczna – czołowy od skroniowego.
   rodzaj: plansza
@@ -62,35 +75,35 @@ W części przedniej widać prawy i lewy **płat czołowy** (*lobi frontales*), 
 Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opisuje [powierzchnia dolna półkuli](28-polkule#dolna).
 
 @tabela Twory na podstawie mózgowia, od tyłu ku przodowi
-| Twór | Nazwa łacińska |
-| **CZĘŚĆ TYLNA** | |
-| **1. rdzeń przedłużony** | *medulla oblongata* |
-| > 2. piramida | *pyramis* |
-| > 3. oliwka | *oliva* |
-| **4. most** | *pons* |
-| > 5. bruzda podstawna | *sulcus basilaris* |
-| > 6. wyniosłości piramidowe | *eminentiae pyramidales* |
-| > 7. konar środkowy móżdżku | *pedunculus cerebellaris medius* |
-| **8. móżdżek** | *cerebellum* |
-| **CZĘŚĆ ŚRODKOWA** | |
-| **9. odnogi mózgu** | *crura cerebri* |
-| **10. dół międzykonarowy** | *fossa interpeduncularis* |
-| > 11. istota dziurkowana tylna | *substantia perforata posterior* |
-| **12. ciała suteczkowate** | *corpora mamillaria* |
-| **13. guz popielaty** | *tuber cinereum* |
-| > 14. lejek | *infundibulum* |
-| > 15. przysadka | *hypophysis* |
-| **16. skrzyżowanie wzrokowe** | *chiasma opticum* |
-| > 17. nerwy wzrokowe | *nervi optici* |
-| > 18. pasma wzrokowe | *tractus optici* |
-| **19. płat skroniowy** | *lobus temporalis* |
-| **CZĘŚĆ PRZEDNIA** | |
-| **20. płaty czołowe** | *lobi frontales* |
-| **21. szczelina podłużna mózgu** | *fissura longitudinalis cerebri* |
-| **22. pasmo węchowe** | *tractus olfactorius* |
-| > 23. opuszka węchowa | *bulbus olfactorius* |
-| > 24. trójkąt węchowy | *trigonum olfactorium* |
-| **25. istota dziurkowana przednia** | *substantia perforata anterior* |
+| Twór | Nazwa łacińska | Gdzie leży, jak wygląda |
+| **CZĘŚĆ TYLNA** | | dół tylny czaszki |
+| **1. rdzeń przedłużony** | *medulla oblongata* | dalszy ciąg rdzenia kręgowego; ku górze rozszerza się stożkowato |
+| > 2. piramida | *pyramis* | parzysta wyniosłość przyśrodkowa |
+| > 3. oliwka | *oliva* | parzysta wyniosłość boczna |
+| **4. most** | *pons* | szerokie poprzeczne uwypuklenie nad rdzeniem przedłużonym |
+| > 5. bruzda podstawna | *sulcus basilaris* | płytka, w płaszczyźnie pośrodkowej mostu |
+| > 6. wyniosłości piramidowe | *eminentiae pyramidales* | podłużne, po bokach bruzdy podstawnej |
+| > 7. konar środkowy móżdżku | *pedunculus cerebellaris medius* | w niego most przechodzi z boku, zwężając się |
+| **8. móżdżek** | *cerebellum* | z boku i ku tyłowi od rdzenia przedłużonego i mostu |
+| **CZĘŚĆ ŚRODKOWA** | | dół środkowy czaszki |
+| **9. odnogi mózgu** | *crura cerebri* | uwypuklają się tuż nad górną krawędzią mostu; są podstawą konarów mózgu (*pedunculi cerebri*) |
+| **10. dół międzykonarowy** | *fossa interpeduncularis* | między konarami mózgu |
+| > 11. istota dziurkowana tylna | *substantia perforata posterior* | blaszka wyścielająca dół; ma liczne otworki dla naczyń |
+| **12. ciała suteczkowate** | *corpora mamillaria* | parzyste; ograniczają dół międzykonarowy od przodu |
+| **13. guz popielaty** | *tuber cinereum* | przed dołem międzykonarowym |
+| > 14. lejek | *infundibulum* | wąski; odchodzi od guza popielatego |
+| > 15. przysadka | *hypophysis* | gruczoł wewnątrzwydzielniczy, umocowany na dolnym końcu lejka; spoczywa w siodle tureckim |
+| **16. skrzyżowanie wzrokowe** | *chiasma opticum* | blaszka istoty białej przed guzem popielatym |
+| > 17. nerwy wzrokowe | *nervi optici* | wychodzą z bocznych części skrzyżowania ku przodowi |
+| > 18. pasma wzrokowe | *tractus optici* | wychodzą z bocznych części skrzyżowania ku tyłowi; otaczają z boku guz popielaty i odnogi mózgu |
+| **19. płat skroniowy** | *lobus temporalis* | parzysty; bardziej z boku niż poprzednie twory |
+| **CZĘŚĆ PRZEDNIA** | | dół przedni czaszki |
+| **20. płaty czołowe** | *lobi frontales* | prawy i lewy |
+| **21. szczelina podłużna mózgu** | *fissura longitudinalis cerebri* | przedziela płaty czołowe |
+| **22. pasmo węchowe** | *tractus olfactorius* | po obu stronach szczeliny podłużnej, z boku od niej |
+| > 23. opuszka węchowa | *bulbus olfactorius* | przednie rozszerzenie pasma |
+| > 24. trójkąt węchowy | *trigonum olfactorium* | w niego przechodzi pasmo ku tyłowi |
+| **25. istota dziurkowana przednia** | *substantia perforata anterior* | pole z licznymi otworkami, bezpośrednio za trójkątem węchowym |
 
 @rycina podstawa-numery | Powierzchnia podstawna mózgowia (*encephalon*) widziana od dołu, podzielona na część tylną, środkową i przednią. Numery jak w tabeli.
   rodzaj: obraz
@@ -123,21 +136,24 @@ Nerw dodatkowy tworzą nie tylko korzenie czaszkowe, ale także **korzenie rdzen
 **XII. Nerw podjęzykowy** (*n. hypoglossus*) też wychodzi z rdzenia przedłużonego, ale między piramidą a oliwką, w bruździe bocznej przedniej. Jego nici korzeniowe skupiają się zwykle w dwie, rzadziej w trzy lub cztery wiązki. Dalej łączą się one we wspólny pień.
 
 @tabela Gdzie nerwy czaszkowe łączą się z mózgowiem
-| Nerw | Miejsce na mózgowiu |
-| **I. nerwy węchowe** | opuszka węchowa |
-| > nerw krańcowy | przyśrodkowo od trójkąta węchowego |
-| **II. nerw wzrokowy** | skrzyżowanie wzrokowe |
-| **III. nerw okoruchowy** | dół międzykonarowy, rowek przy przyśrodkowej stronie odnogi mózgu |
-| **IV. nerw bloczkowy** | strona grzbietowa, poniżej dolnych wzgórków blaszki pokrywy |
-| **V. nerw trójdzielny** | granica mostu i konaru środkowego móżdżku |
-| **VI. nerw odwodzący** | nad piramidą, na granicy mostu i rdzenia przedłużonego |
-| **VII. nerw twarzowy** | pogranicze mostu, rdzenia przedłużonego i konaru środkowego móżdżku |
-| > nerw pośredni | między nerwem twarzowym a przedsionkowo-ślimakowym |
-| **VIII. nerw przedsionkowo-ślimakowy** | nieco z boku od nerwu twarzowego, między konarem środkowym a dolnym móżdżku |
-| **IX. nerw językowo-gardłowy** | rdzeń przedłużony, bruzda boczna tylna |
-| **X. nerw błędny** | ta sama bruzda |
-| **XI. nerw dodatkowy** | korzenie czaszkowe: ta sama bruzda; korzenie rdzeniowe: część szyjna rdzenia kręgowego |
-| **XII. nerw podjęzykowy** | rdzeń przedłużony, bruzda boczna przednia |
+| Nerw | Nazwa łacińska | Miejsce na mózgowiu |
+| **I. nerwy węchowe** | *nn. olfactorii* | opuszka węchowa; wchodzą do niej jako liczne cienkie nici |
+| > nerw krańcowy | *n. terminalis* | wnika do mózgowia przyśrodkowo od trójkąta węchowego |
+| **II. nerw wzrokowy** | *n. opticus* | koniec mózgowy w skrzyżowaniu wzrokowym |
+| **III. nerw okoruchowy** | *n. oculomotorius* | dół międzykonarowy, rowek przy przyśrodkowej stronie odnogi mózgu |
+| **IV. nerw bloczkowy** | *n. trochlearis* | strona grzbietowa, poniżej dolnych wzgórków blaszki pokrywy |
+| **V. nerw trójdzielny** | *n. trigeminus* | granica mostu i konaru środkowego móżdżku |
+| > korzeń czuciowy | *radix sensoria* | większy, inaczej część większa (*portio major*); niżej i bardziej z boku |
+| > korzeń ruchowy | *radix motoria* | mniejszy, inaczej część mniejsza (*portio minor*); wyżej i bardziej przyśrodkowo |
+| **VI. nerw odwodzący** | *n. abducens* | nad piramidą, na granicy mostu i rdzenia przedłużonego |
+| **VII. nerw twarzowy** | *n. facialis* | pogranicze mostu, rdzenia przedłużonego i konaru środkowego móżdżku |
+| > nerw pośredni | *n. intermedius* | cienki; między nerwem twarzowym a przedsionkowo-ślimakowym |
+| **VIII. nerw przedsionkowo-ślimakowy** | *n. vestibulocochlearis* | nieco z boku od nerwu twarzowego, między konarem środkowym a dolnym móżdżku |
+| **IX. nerw językowo-gardłowy** | *n. glossopharyngeus* | rdzeń przedłużony, bocznie od oliwki, w bruździe bocznej tylnej (*sulcus lateralis posterior*) |
+| **X. nerw błędny** | *n. vagus* | ta sama bruzda, w jednym szeregu z IX |
+| **XI. nerw dodatkowy – korzenie czaszkowe** | *radices craniales n. accessorii* | ta sama bruzda, w jednym szeregu z IX i X |
+| > korzenie rdzeniowe | *radices spinales n. accessorii* | zaczynają się w części szyjnej rdzenia kręgowego |
+| **XII. nerw podjęzykowy** | *n. hypoglossus* | rdzeń przedłużony, bruzda boczna przednia – między piramidą a oliwką |
 
 @rycina wyjscia-nerwow | Miejsca wyjścia nerwów czaszkowych (*nervi craniales*) na powierzchni podstawnej mózgowia, od dołu.
   rodzaj: plansza
@@ -174,28 +190,28 @@ Ciało modzelowate tworzą włókna spoidłowe, które łączą ze sobą półku
 Przednią część przestrzeni między ciałem modzelowatym a sklepieniem zamyka cienka **przegroda przezroczysta** (*septum pellucidum*). Składa się z dwóch **blaszek** (*laminae septi pellucidi*), przeważnie zrośniętych ze sobą.
 
 @tabela Co widać na przekroju pośrodkowym, od dołu ku górze i do przodu
-| Twór | Nazwa łacińska |
-| **1. rdzeń przedłużony** | *medulla oblongata* |
-| **2. most** | *pons* |
-| **3. móżdżek** | *cerebellum* |
-| **4. komora czwarta** | *ventriculus quartus* |
-| > 5. zasłona rdzeniowa górna | *velum medullare superius* |
-| > 6. zasłona rdzeniowa dolna | *velum medullare inferius* |
-| **7. wodociąg mózgu** | *aqueductus cerebri* |
-| > 8. konary mózgu | *pedunculi cerebri* |
-| > 9. blaszka pokrywy | *lamina tecti* |
-| **10. komora trzecia** | *ventriculus tertius* |
-| > 11. bruzda podwzgórzowa | *sulcus hypothalamicus* |
-| > 12. zrost międzywzgórzowy | *adhesio interthalamica* |
-| > 13. spoidło tylne | *commissura posterior* |
-| > 14. spoidło uzdeczek | *commissura habenularum* |
-| > 15. szyszynka | *corpus pineale* |
-| > 16. blaszka krańcowa | *lamina terminalis* |
-| > 17. spoidło przednie | *commissura anterior* |
-| **18. sklepienie** | *fornix* |
-| > 19. otwór międzykomorowy | *foramen interventriculare* |
-| **20. ciało modzelowate** | *corpus callosum* |
-| **21. przegroda przezroczysta** | *septum pellucidum* |
+| Twór | Nazwa łacińska | Gdzie leży i co to jest |
+| **1. rdzeń przedłużony** | *medulla oblongata* | najniżej; ku górze przechodzi w most |
+| **2. most** | *pons* | **część brzuszna** (*pars ventralis pontis*) wypukla się ku przodowi, **grzbietowa** (*pars dorsalis pontis*) zwraca się do dna komory czwartej |
+| **3. móżdżek** | *cerebellum* | ku tyłowi od rdzenia przedłużonego i mostu; przecięty jest robak |
+| **4. komora czwarta** | *ventriculus quartus* | między mostem i rdzeniem przedłużonym a móżdżkiem |
+| > 5. zasłona rdzeniowa górna | *velum medullare superius* | cienka, nieparzysta blaszka w stropie komory, powyżej jego wierzchu |
+| > 6. zasłona rdzeniowa dolna | *velum medullare inferius* | parzysta; poniżej wierzchu, razem ze splotem naczyniówkowym |
+| **7. wodociąg mózgu** | *aqueductus cerebri* | wąskie przedłużenie komory czwartej ku górze |
+| > 8. konary mózgu | *pedunculi cerebri* | do przodu od wodociągu |
+| > 9. blaszka pokrywy | *lamina tecti* | ku tyłowi od wodociągu; tworzą ją dwie pary wzgórków: **wzgórki górne** (*colliculi superiores*) i **dolne** (*colliculi inferiores*) |
+| **10. komora trzecia** | *ventriculus tertius* | przechodzi w nią ku przodowi wodociąg |
+| > 11. bruzda podwzgórzowa | *sulcus hypothalamicus* | na ścianie bocznej, prawie pozioma; oddziela podwzgórze od leżącego nad nim **wzgórza** (*thalamus*) |
+| > 12. zrost międzywzgórzowy | *adhesio interthalamica* | powyżej bruzdy; owalny poprzeczny pomost istoty szarej między prawym a lewym wzgórzem |
+| > 13. spoidło tylne | *commissura posterior* | w ścianie tylnej |
+| > 14. spoidło uzdeczek | *commissura habenularum* | w ścianie tylnej |
+| > 15. szyszynka | *corpus pineale* | gruczoł za obydwoma spoidłami |
+| > 16. blaszka krańcowa | *lamina terminalis* | cienka; tworzy ścianę przednią |
+| > 17. spoidło przednie | *commissura anterior* | łączy się z nim u góry blaszka krańcowa |
+| **18. sklepienie** | *fornix* | przebiega łukowato nad komorą trzecią |
+| > 19. otwór międzykomorowy | *foramen interventriculare* | z przodu, między wklęsłym brzegiem sklepienia a wzgórzem; po każdej stronie łączy komorę trzecią z boczną |
+| **20. ciało modzelowate** | *corpus callosum* | nad komorą trzecią; włókna spoidłowe łączące półkule mózgu |
+| **21. przegroda przezroczysta** | *septum pellucidum* | cienka; rozpięta z przodu między ciałem modzelowatym a sklepieniem |
 
 @rycina posrodkowy-numery | Mózgowie (*encephalon*) przecięte w płaszczyźnie pośrodkowej, od strony przyśrodkowej. Numery jak w tabeli, od rdzenia przedłużonego do przegrody przezroczystej.
   rodzaj: obraz
@@ -206,6 +222,13 @@ Przednią część przestrzeni między ciałem modzelowatym a sklepieniem zamyka
 Na zewnątrz od ciała modzelowatego widać **powierzchnię przyśrodkową półkuli** (*facies medialis hemispherii*) z licznymi bruzdami i zakrętami. Najbardziej stały przebieg mają cztery bruzdy: ciała modzelowatego, obręczy, ciemieniowo-potyliczna i ostrogowa.
 
 **Bruzda ciała modzelowatego** (*sulcus corporis callosi*) otacza ciało modzelowate, leżąc tuż przy nim. **Bruzda obręczy** (*sulcus cinguli*) biegnie w pewnym oddaleniu od poprzedniej, mniej więcej równolegle do niej. **Bruzda ciemieniowo-potyliczna** (*sulcus parietooccipitalis*) przebiega skośnie i wcina się w górną krawędź półkuli. Oddziela płat ciemieniowy od potylicznego, a u dołu łączy się z **bruzdą ostrogową** (*sulcus calcarinus*), która biegnie bardziej poziomo.
+
+@tabela Bruzdy o najbardziej stałym przebiegu na powierzchni przyśrodkowej
+| Bruzda | Nazwa łacińska | Przebieg |
+| **1. ciała modzelowatego** | *sulcus corporis callosi* | otacza ciało modzelowate, tuż przy nim |
+| **2. obręczy** | *sulcus cinguli* | dalej od ciała modzelowatego, mniej więcej równolegle do poprzedniej |
+| **3. ciemieniowo-potyliczna** | *sulcus parietooccipitalis* | skośna; między płatem ciemieniowym a potylicznym |
+| **4. ostrogowa** | *sulcus calcarinus* | bardziej pozioma; łączy się z dolnym końcem poprzedniej |
 
 Zakręty między nimi opisuje [powierzchnia przyśrodkowa półkuli](28-polkule#przysrodkowa).
 
@@ -239,11 +262,29 @@ Komory są cztery: parzysta komora boczna oraz trzecia i czwarta. **Komory boczn
 
 **Komora czwarta** ma kształt piramidy. Jej podstawa zwraca się ku przodowi, a szczyt, czyli **wierzch** (*fastigium*), ku tyłowi. W części środkowej komora wysyła na boki i trochę do przodu dwa **zachyłki boczne** (*recessus laterales ventriculi quarti*), długie i wąskie. U dołu przedłuża ją **kanał środkowy** (*canalis centralis*) o częściowo zarośniętym świetle.
 
-@tabela Komory mózgowia: części i połączenia
-| Komora | W której części mózgowia | Części i zachyłki | Z czym się łączy |
-| **boczne** – prawa i lewa | półkule mózgu (kresomózgowie) | część środkowa; rogi: przedni, tylny, dolny | z trzecią – otworami międzykomorowymi |
-| **trzecia** | nieparzysta część kresomózgowia i międzymózgowie | zachyłki: wzrokowy, lejka, szyszynkowy, nadszyszynkowy, trójkątny | z bocznymi – otworami międzykomorowymi; z czwartą – wodociągiem mózgu |
-| **czwarta** | tyłomózgowie wtórne i rdzeniomózgowie | wierzch; zachyłki boczne, prawy i lewy | z trzecią – wodociągiem mózgu; ku dołowi z kanałem środkowym; otworami w stropie z jamą podpajęczynówkową |
+@tabela Części i zachyłki komór
+| Część | Nazwa łacińska | Gdzie leży |
+| **KOMORA BOCZNA** | | |
+| część środkowa | *pars centralis* | |
+| róg przedni | *cornu anterius* | w płacie czołowym |
+| róg tylny | *cornu posterius* | w płacie potylicznym |
+| róg dolny | *cornu inferius* | w płacie skroniowym |
+| **KOMORA TRZECIA** | | |
+| zachyłek wzrokowy | *recessus opticus* | w ścianie dolnej |
+| zachyłek lejka | *recessus infundibuli* | w ścianie dolnej |
+| zachyłek szyszynkowy | *recessus pinealis* | w ścianie tylnej |
+| zachyłek nadszyszynkowy | *recessus suprapinealis* | w ścianie tylnej |
+| zachyłek trójkątny | *recessus triangularis* | mały; na granicy ściany przedniej i górnej |
+| **KOMORA CZWARTA** | | |
+| wierzch | *fastigium* | szczyt piramidy, skierowany ku tyłowi; podstawa zwraca się ku przodowi |
+| zachyłki boczne | *recessus laterales ventriculi quarti* | długie i wąskie; uwypuklają się ze środkowej części komory w bok i nieco ku przodowi |
+
+@tabela Komory mózgowia: położenie i połączenia
+| Komora | W której części mózgowia | Z czym się łączy |
+| **boczne** – prawa i lewa | półkule mózgu (kresomózgowie) | z trzecią – każda swoim otworem międzykomorowym |
+| **trzecia** | nieparzysta część kresomózgowia i międzymózgowie | z bocznymi – otworami międzykomorowymi; z czwartą – wodociągiem mózgu |
+| > wodociąg mózgu – wąskie połączenie, nie komora | śródmózgowie | łączy komorę trzecią z czwartą |
+| **czwarta** | tyłomózgowie wtórne i rdzeniomózgowie | z trzecią – wodociągiem mózgu; ku dołowi z kanałem środkowym; trzema otworami w stropie z jamą podpajęczynówkową |
 
 ### Płyn w komorach (s. 132) {#plyn-komory}
 @pojecie splot naczyniówkowy | splotu naczyniówkowego, sploty naczyniówkowe, splotów naczyniówkowych, splotami naczyniówkowymi, splotem naczyniówkowym
