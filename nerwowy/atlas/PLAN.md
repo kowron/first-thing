@@ -792,3 +792,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Ustalenie: tablet użytkownika ma prawdopodobnie ok. 1660×840 px i atlas traktuje go jak komputer.
 - Zostaje: układ nazw po zatrzymaniu czasem 0,4 s; pierwsza połowa animacji otwarcia bez nazw; na telefonie w szybkim geście nazw chwilowo kilka; telefon poziomo bardzo blisko 9 nazw.
 - Siódma wysyłka na prywatną stronę roboczą w toku (pomocnik, średni wysiłek). Dalej bez rewizji kodu i bez notatek.
+
+### Siódma wysyłka na stronie roboczej – mechanika całej postaci (1 stycznia, wieczór)
+- Strona robocza (prywatna): wersja `1798818440-9274` (poprzednia `1798797407-99f5`); budowa z commitu `62d29bc`; wysłane 4 zmienione pliki; wiersz w `STAN.md` `ba1e555`.
+- Bramki: `scal` 0 błędów; 57/57 okolic na tablecie i telefonie; teksty i nazwiska czysto; obrót dobrze; `postac.mjs` – 16 nazw na tablecie poziomo, 14 w pionie, 12 na telefonie, szczypanie nie otwiera okolic; `wybor` 8 okolic, 366 wyborów, 0 uwag; spacer po uchu i noc dobrze.
+- Drobne: przy bardzo mocnym zbliżeniu długie linie do nazw (do ok. 580 px na dużym ekranie); w ruchu chwilowe minimum 4–5 nazw na telefonie i tablecie w pionie. Prawdziwe urządzenia nadal niesprawdzone – czekamy na odbiór użytkownika.
+- Stop: bez rewizji kodu, bez notatek.
