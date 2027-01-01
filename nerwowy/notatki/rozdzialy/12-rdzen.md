@@ -23,7 +23,7 @@ Jeszcze niżej, w przedłużeniu stożka, biegnie już tylko szczątkowy odcinek
 @rycina rdzen-caly | Cały rdzeń kręgowy (*medulla spinalis*) w kanale kręgowym, od tyłu; suwak zdejmuje kręgi.
   rodzaj: plansza
   okolica: o-rdzen-kregowy
-  widok: s-rdzen-w-calosci
+  widok: calosc
   suwak: warstwy
   kroki: kanal „w kanale”; bez „bez kręgów”; caly „cały rdzeń”
   nalezy: zewnatrz, ksztalt, krzywizny, segmenty
@@ -34,9 +34,9 @@ Jeszcze niżej, w przedłużeniu stożka, biegnie już tylko szczątkowy odcinek
 ### Kształt i zgrubienia (s. 59) {#ksztalt}
 Rdzeń kręgowy wygląda jak długi walec, lekko spłaszczony od przodu ku tyłowi. Nie wszędzie jest jednakowo gruby: w dwóch miejscach rozszerza się wrzecionowato, a między tymi rozszerzeniami ciągnie się długi, węższy odcinek piersiowy.
 
-| Zgrubienie | Gdzie leży | Gdzie jest najgrubsze | Co jest dalej |
-| **szyjne** (*intumescentia cervicalis*) | od III kręgu szyjnego do I piersiowego | na wysokości V i VI kręgu szyjnego | u góry rdzeń się zwęża i w otworze wielkim przechodzi w rdzeń przedłużony |
-| **lędźwiowe** (*intumescentia lumbalis*) | od X kręgu piersiowego do I lędźwiowego | na wysokości XII kręgu piersiowego | u dołu zwęża się w stożek rdzeniowy |
+**Zgrubienie szyjne** (*intumescentia cervicalis*) to wrzeciono spłaszczone od przodu ku tyłowi. Leży na wysokości od III kręgu szyjnego do I piersiowego, a najgrubsze jest przy V i VI kręgu szyjnym. Powyżej niego rdzeń na krótkim odcinku się zwęża i w otworze wielkim przechodzi w rdzeń przedłużony.
+
+**Zgrubienie lędźwiowe** (*intumescentia lumbalis*) leży niżej: zaczyna się przy X kręgu piersiowym, a kończy przy I lędźwiowym. Najgrubsze jest na wysokości XII kręgu piersiowego. U góry przechodzi w węższy odcinek piersiowy, u dołu zwęża się w stożek rdzeniowy.
 
 >? [Skąd się biorą zgrubienia] Z tych dwóch odcinków wychodzą nerwy kończyn, więc elementów nerwowych jest tam więcej niż gdzie indziej. U zarodka zgrubienia pojawiają się dopiero razem z zawiązkami kończyn, a kręgowce bez kończyn w ogóle ich nie mają.
 
@@ -58,34 +58,40 @@ Dolny, zwężony koniec rdzenia to **stożek rdzeniowy** (*conus medullaris*). P
 
 ### Bruzdy i sznury (s. 62–64) {#bruzdy}
 @pojecie sznur | sznura, sznury, sznurów, sznurze, sznurem, sznurach
-Wzdłuż rdzenia biegną bruzdy, które dzielą jego powierzchnię na sześć **sznurów**, po trzy w każdej połowie. Sznury ciągną się od rdzenia przedłużonego aż do stożka. Idąc od przodu ku tyłowi, w każdej połowie spotykamy kolejno:
+Wzdłuż rdzenia biegną bruzdy, które dzielą jego powierzchnię na sześć **sznurów**, po trzy w każdej połowie. Sznury ciągną się od rdzenia przedłużonego aż do stożka.
+
+**Z przodu** biegnie nieparzysta, wąska i głęboka **szczelina pośrodkowa przednia** (*fissura mediana anterior*). Wypełnia ją opona miękka. U dołu szczelina spłyca się i częściowo przechodzi na nić końcową, u góry łączy się z taką samą szczeliną rdzenia przedłużonego.
+
+Nieco z boku od szczeliny wychodzą z rdzenia pęczki włókien – nici korzeni brzusznych. Jedne leżą bliżej środka, inne bardziej z boku, dlatego miejsce ich wyjścia nie jest linią, lecz pasmem. To **pole korzeniowe przednie** (*area radicularis anterior*). Dawna nazwa „bruzda boczna przednia” (*sulcus lateralis anterior*) jest myląca, bo prawdziwego wgłębienia tam nie ma. Między szczeliną a bocznym brzegiem tego pola ciągnie się **sznur przedni** (*funiculus anterior*).
+
+**Z tyłu** szczelinie odpowiada **bruzda pośrodkowa tylna** (*sulcus medianus posterior*). Jest dość płytka, zwłaszcza w części piersiowej. Od niej w głąb rdzenia wnikają pasma gleju, które tworzą **przegrodę pośrodkową tylną** (*septum medianum posterius*). Bocznie od bruzdy wchodzą do rdzenia nici korzeni grzbietowych; to miejsce nazywa się **polem korzeniowym tylnym** (*area radicularis posterior*). Inaczej niż z przodu jest tu wyraźne wgłębienie – **bruzda boczna tylna** (*sulcus lateralis posterior*).
+
+Między bruzdą pośrodkową tylną a boczną tylną leży **sznur tylny** (*funiculus posterior*). W części szyjnej i górnych [segmentach](#segmenty) piersiowych biegnie po nim **bruzda pośrednia tylna** (*sulcus intermedius posterior*) i dzieli go na dwie części. Przyśrodkowo od niej leży **pęczek smukły** (*fasciculus gracilis*), a bocznie **pęczek klinowaty** (*fasciculus cuneatus*).
+
+**Sznur boczny** (*funiculus lateralis*) zajmuje miejsce z boku, między bruzdą boczną tylną a polem korzeniowym przednim.
 
 @tabela Powierzchnia jednej połowy rdzenia, od przodu ku tyłowi
-| Co | Nazwa łacińska | Co trzeba wiedzieć |
-| **szczelina pośrodkowa przednia** | *fissura mediana anterior* | nieparzysta, wąska i głęboka; wypełnia ją opona miękka; u dołu spłyca się i częściowo przechodzi na nić końcową, u góry łączy się z taką samą szczeliną rdzenia przedłużonego |
-| **sznur przedni** | *funiculus anterior* | między szczeliną a bocznym brzegiem pola korzeniowego przedniego; pole należy do sznura |
-| > pole korzeniowe przednie | *area radicularis anterior* | wychodzą tu nici korzeni brzusznych |
-| **sznur boczny** | *funiculus lateralis* | między polem korzeniowym przednim a bruzdą boczną tylną |
-| **bruzda boczna tylna** | *sulcus lateralis posterior* | wyraźne wgłębienie |
-| > pole korzeniowe tylne | *area radicularis posterior* | wchodzą tu nici korzeni grzbietowych |
-| **sznur tylny** | *funiculus posterior* | między bruzdą boczną tylną a bruzdą pośrodkową tylną |
-| > pęczek klinowaty | *fasciculus cuneatus* | bocznie od bruzdy pośredniej tylnej |
-| > ~ bruzda pośrednia tylna | *sulcus intermedius posterior* | tylko w części szyjnej i górnych [segmentach](#segmenty) piersiowych |
-| > pęczek smukły | *fasciculus gracilis* | przyśrodkowo od bruzdy pośredniej tylnej |
-| **bruzda pośrodkowa tylna** | *sulcus medianus posterior* | dość płytka, zwłaszcza w części piersiowej |
+| Co | Nazwa łacińska |
+| **szczelina pośrodkowa przednia** | *fissura mediana anterior* |
+| **sznur przedni** | *funiculus anterior* |
+| > pole korzeniowe przednie | *area radicularis anterior* |
+| **sznur boczny** | *funiculus lateralis* |
+| **bruzda boczna tylna** | *sulcus lateralis posterior* |
+| > pole korzeniowe tylne | *area radicularis posterior* |
+| **sznur tylny** | *funiculus posterior* |
+| > pęczek klinowaty | *fasciculus cuneatus* |
+| > bruzda pośrednia tylna | *sulcus intermedius posterior* |
+| > pęczek smukły | *fasciculus gracilis* |
+| **bruzda pośrodkowa tylna** | *sulcus medianus posterior* |
 
 @rycina rdzen-powierzchnia-numery | Odcinek rdzenia kręgowego (*medulla spinalis*) z przodu i z tyłu; numery w kolejności tabeli, od przodu ku tyłowi.
   rodzaj: obraz
-
-Oba pola korzeniowe wyglądają inaczej. Nici korzeni brzusznych nie wychodzą w jednej linii: część leży bliżej środka, część bardziej z boku, dlatego tworzą nie bruzdę, lecz pasmo. Dawna nazwa „bruzda boczna przednia” (*sulcus lateralis anterior*) jest myląca, bo prawdziwego wgłębienia tam nie ma. Z tyłu jest odwrotnie – miejsce wejścia korzeni grzbietowych naprawdę jest zagłębione.
 
 @rycina rdzen-powierzchnia | Odcinek rdzenia od tyłu: bruzdy, sznur tylny (*funiculus posterior*) i nici korzeni grzbietowych.
   rodzaj: plansza
   okolica: o-rdzen-kregowy
   widok: s-rdzen-powierzchnia
   nazwy: bruzda-posrodkowa-tylna-rdzenia-kregowego, bruzda-boczna-tylna, sznur-tylny, sznur-boczny
-
-Od bruzdy pośrodkowej tylnej w głąb rdzenia wnikają pasma gleju. Tworzą one **przegrodę pośrodkową tylną** (*septum medianum posterius*).
 
 ~ W głębi szczelina pośrodkowa przednia miejscami się rozszerza i tworzy boczne uwypuklenia. W części szyjnej także na sznurze przednim zaznacza się czasem podłużna bruzda pośrednia przednia. Szerokość sznurów nie jest stała: w części piersiowej są węższe niż w obu zgrubieniach.
 
@@ -156,26 +162,28 @@ Na przekroju poprzecznym widać, że w środku rdzenia leży matowa istota szara
 ### Istota szara – kształt i części (s. 69–71) {#istota-szara}
 @pojecie róg przedni | rogu przedniego, rogi przednie, rogów przednich, rogiem przednim, rogu przednim, rogach przednich
 @pojecie róg tylny | rogu tylnego, rogi tylne, rogów tylnych, rogiem tylnym, rogu tylnym
-Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery H. Krótkie ramię poziome łączy obie połowy rdzenia. Ramiona pionowe wyginają się na końcach do boku, więc w każdej połowie powstaje pole podobne do przecinka. Jego szerszy przód to róg przedni, a smuklejszy tył – róg tylny.
+Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery H. Krótkie ramię poziome łączy obie połowy rdzenia. Ramiona pionowe wyginają się na końcach do boku, więc w każdej połowie powstaje pole podobne do przecinka. Jego szerszy przód to **róg przedni** (*cornu anterius*), a smuklejszy tył – **róg tylny** (*cornu posterius*).
 
-@pojecie istota galaretowata | istoty galaretowatej, istocie galaretowatej, istotę galaretowatą
-@tabela Części istoty szarej rdzenia, od przodu ku tyłowi
-| Część | Nazwa łacińska | Co trzeba wiedzieć |
-| **róg przedni** | *cornu anterius* | ruchowy; gruby |
-| **istota szara pośrednia** | *substantia grisea intermedia* | między rogiem przednim a tylnym |
-| > istota pośrednia środkowa | *substantia intermedia centralis* | dookoła kanału środkowego, łączy obie połowy |
-| >> spoidło szare przednie | *commissura grisea anterior* | do przodu od kanału środkowego |
-| >> spoidło szare tylne | *commissura grisea posterior* | ku tyłowi od kanału środkowego |
-| > istota pośrednia boczna | *substantia intermedia lateralis* | bocznie od środkowej; zawiera komórki autonomiczne |
-| >> róg boczny | *cornu laterale* | uwypuklenie istoty pośredniej bocznej, głównie w części piersiowej |
-| **róg tylny** | *cornu posterius* | czuciowy; cieńszy |
-| > podstawa rogu tylnego | *basis cornus posterioris* | szerszy odcinek przy istocie pośredniej |
-| > szyjka rogu tylnego | *cervix cornus posterioris* | zwężenie |
-| > głowa rogu tylnego | *caput cornus posterioris* | część szersza, między szyjką a szczytem |
-| > szczyt rogu tylnego | *apex cornus posterioris* | zaostrzony koniec; leży w nim istota galaretowata (*substantia gelatinosa*) |
+Między rogami leży **istota szara pośrednia** (*substantia grisea intermedia*). Jej część przyśrodkowa to **istota pośrednia środkowa** (*substantia intermedia centralis*), a boczna – **istota pośrednia boczna** (*substantia intermedia lateralis*). W niektórych odcinkach rdzenia, zwłaszcza w piersiowym, istota pośrednia boczna jest silnie rozwinięta i tworzy uwypuklenie, czyli **róg boczny** (*cornu laterale*).
 
 @pojecie słup | słupa, słupy, słupów, słupami, słupem
 >? [Róg a słup] Rogi widać tylko na przekroju. W rzeczywistości są to długie, pionowe listwy istoty szarej, które ciągną się wzdłuż rdzenia i nazywają się **słupami** (*columnae*). Rogowi przedniemu odpowiada słup przedni (*columna anterior*), tylnemu – tylny (*columna posterior*), a bocznemu – boczny (*columna lateralis*).
+
+@pojecie istota galaretowata | istoty galaretowatej, istocie galaretowatej, istotę galaretowatą
+@tabela Części istoty szarej rdzenia, od przodu ku tyłowi
+| Część | Nazwa łacińska |
+| **róg przedni** | *cornu anterius* |
+| **istota szara pośrednia** | *substantia grisea intermedia* |
+| > istota pośrednia środkowa | *substantia intermedia centralis* |
+| >> spoidło szare przednie | *commissura grisea anterior* |
+| >> spoidło szare tylne | *commissura grisea posterior* |
+| > istota pośrednia boczna | *substantia intermedia lateralis* |
+| >> róg boczny | *cornu laterale* |
+| **róg tylny** | *cornu posterius* |
+| > podstawa rogu tylnego | *basis cornus posterioris* |
+| > szyjka rogu tylnego | *cervix cornus posterioris* |
+| > głowa rogu tylnego | *caput cornus posterioris* |
+| > szczyt rogu tylnego, a w nim istota galaretowata | *apex cornus posterioris*, *substantia gelatinosa* |
 
 @rycina przekroj-rdzenia | Przekrój poprzeczny rdzenia kręgowego: rogi istoty szarej (*substantia grisea*) i sznury istoty białej. Przód jest na dole.
   rodzaj: schemat
@@ -194,13 +202,13 @@ Istota szara (*substantia grisea*) ma na przekroju kształt zbliżony do litery 
 @rycina slupy | Słupy istoty szarej (*columnae*) w bryle; suwak zdejmuje istotę białą.
   rodzaj: plansza
   okolica: o-wnetrze-rdzenia
-  widok: slupy
+  widok: calosc
   suwak: warstwy
   kroki: klocek „z istotą białą”; szara „same słupy”
   nalezy: istota-szara, istota-posrednia
 
 ### Róg tylny (s. 70–71) {#rog-tylny}
-**Róg tylny**, zwany czuciowym, jest cieńszy od przedniego. Od istoty pośredniej biegnie skośnie ku tyłowi, w stronę bruzdy bocznej tylnej. Zaczyna się szerszą podstawą, zwęża w szyjkę, rozszerza w głowę i kończy zaostrzonym szczytem. Ma więc kształt wrzeciona. Najlepiej widać to w części szyjnej i piersiowej, gdzie szyjka jest wyraźnie węższa od głowy.
+**Róg tylny**, zwany czuciowym, jest cieńszy od przedniego. Od istoty pośredniej biegnie skośnie ku tyłowi, w stronę bruzdy bocznej tylnej. Zaczyna się szerszą **podstawą** (*basis cornus posterioris*), zwęża w **szyjkę** (*cervix cornus posterioris*), rozszerza w **głowę** (*caput cornus posterioris*) i kończy zaostrzonym **szczytem** (*apex cornus posterioris*). Ma więc kształt wrzeciona. Najlepiej widać to w części szyjnej i piersiowej, gdzie szyjka jest wyraźnie węższa od głowy.
 
 Szyjka i większa część głowy wyglądają jak zwykła istota szara. W szczycie i częściowo po obu stronach głowy leży natomiast jednolita, połyskliwa masa – **istota galaretowata** (*substantia gelatinosa*). Na przekroju przypomina półksiężyc albo odwróconą literę V i swoimi ramionami obejmuje głowę rogu. W zgrubieniach jest silnie rozwinięta i zajmuje znaczną część rogu tylnego. W części piersiowej to tylko wąskie pasmo, które otacza róg od tyłu i z boków.
 
@@ -213,22 +221,19 @@ Granice rogu tylnego:
 - **tylna**, przy szczycie – od powierzchni rdzenia oddziela go pionowe pasmo włókien, czyli **droga grzbietowo-boczna** (*tractus dorsolateralis*).
 
 ### Istota pośrednia i spoidła szare (s. 69–71) {#istota-posrednia}
-**Istota pośrednia środkowa** zajmuje środek rdzenia. Ze wszystkich stron otacza kanał środkowy i łączy istotę szarą obu połówek. Jej część przed kanałem to **spoidło szare przednie**, a część za kanałem – **spoidło szare tylne**. W części szyjnej i piersiowej jest wąską, poprzeczną listewką. Od części lędźwiowej w dół coraz bardziej grubieje. W dolnych segmentach krzyżowych jest już dłuższa od przodu ku tyłowi niż w poprzek.
+@baza 08-69
+**Istota pośrednia środkowa** zajmuje środek rdzenia. Ze wszystkich stron otacza kanał środkowy i łączy istotę szarą obu połówek. Jej część przed kanałem to **spoidło szare przednie** (*commissura grisea anterior*), a część za kanałem – **spoidło szare tylne** (*commissura grisea posterior*). W części szyjnej i piersiowej jest wąską, poprzeczną listewką. Od części lędźwiowej w dół coraz bardziej grubieje. W dolnych segmentach krzyżowych jest już dłuższa od przodu ku tyłowi niż w poprzek.
 
-**Istota pośrednia boczna** łączy się ze środkową bez wyraźnej granicy. Z przodu ma róg przedni, z tyłu róg tylny, przyśrodkowo istotę pośrednią środkową, a z boku sznur boczny istoty białej. Leżą w niej komórki układu autonomicznego. Najsilniej rozwija się w części piersiowej, gdzie wypukla się do sznura bocznego jako [róg boczny](#rog-boczny).
+**Istota pośrednia boczna** łączy się ze środkową bez wyraźnej granicy. Z przodu ma róg przedni, z tyłu róg tylny, przyśrodkowo istotę pośrednią środkową, a z boku sznur boczny istoty białej. Leżą w niej komórki układu autonomicznego. Najsilniej rozwija się w części piersiowej, gdzie wypukla się do sznura bocznego jako **róg boczny** (*cornu laterale*).
 
 ### Istota biała – sznury od środka (s. 71–72) {#istota-biala}
 Istota biała (*substantia alba*) tworzy po każdej stronie trzy sznury. Na powierzchni rozdzielają je [bruzdy](#bruzdy), a od wewnątrz słupy istoty szarej.
 
-@tabela Sznury na przekroju, od przodu ku tyłowi
-| Sznur | Między czym leży | Jak łączy się z sąsiadami |
-| **przedni** (*funiculus anterior*) | prawy i lewy leżą między słupami przednimi; rozdziela je szczelina pośrodkowa przednia | z drugą stroną łączy go tylko wąskie **spoidło białe** (*commissura alba*) |
-| **boczny** (*funiculus lateralis*) | między słupem przednim a tylnym | szeroką warstwą istoty białej przechodzi w sznur przedni |
-| **tylny** (*funiculus posterior*) | prawy i lewy leżą między słupami tylnymi; rozdzielają je bruzda i przegroda pośrodkowa tylna | od bocznego oddziela go przy szczycie rogu tylnego droga grzbietowo-boczna |
+**Sznury przednie** (*funiculi anteriores*), prawy i lewy, leżą między słupami przednimi. Rozdziela je szczelina pośrodkowa przednia. Łączy je ze sobą tylko wąskie pasmo istoty białej, czyli **spoidło białe** (*commissura alba*). Znajdziemy je zaraz za dnem szczeliny, do przodu od spoidła szarego przedniego.
 
-**Spoidło białe** znajdziemy zaraz za dnem szczeliny pośrodkowej przedniej, do przodu od spoidła szarego przedniego.
+**Sznur boczny** (*funiculus lateralis*) biegnie po każdej stronie między słupem przednim a tylnym. W sznur przedni przechodzi szeroką warstwą istoty białej. Przez tę warstwę idą ku powierzchni wiązki korzeni brzusznych, a za granicę między sznurami uważa się te włókna korzeni, które biegną najbardziej bocznie.
 
-Granica między sznurem bocznym a przednim jest umowna. Przez łączącą je warstwę istoty białej przechodzą ku powierzchni wiązki korzeni brzusznych – za granicę uważa się te włókna korzeni, które biegną najbardziej bocznie.
+**Sznury tylne** (*funiculi posteriores*) leżą między słupami tylnymi. Prawy od lewego oddziela bruzda i przegroda pośrodkowa tylna. Między sznurem tylnym a bocznym, przy szczycie rogu tylnego, znajduje się wąska droga grzbietowo-boczna.
 
 W części szyjnej i górnych segmentach piersiowych sznur tylny dzieli się na **pęczek smukły** (*fasciculus gracilis*) i **pęczek klinowaty** (*fasciculus cuneatus*). Oddziela je **przegroda szyjna pośrednia** (*septum cervicale intermedium*).
 
@@ -237,20 +242,20 @@ W części szyjnej i górnych segmentach piersiowych sznur tylny dzieli się na 
 ## Cztery odcinki na przekroju; kanał środkowy (s. 72–75) {#poziomy}
 Ilość istoty szarej i białej zmienia się wzdłuż rdzenia, a razem z nią wygląd przekroju.
 
-@tabela Przekrój rdzenia w czterech częściach, od góry ku dołowi
-| Część | Kształt przekroju | Istota szara i rogi | Istota biała |
-| **szyjna** | owalny, szerszy w poprzek | silnie rozwinięta; rogi przednie grube, tylne smukłe; wyraźny twór siatkowaty, zwłaszcza w górnych segmentach | bardzo dużo; w sznurach tylnych widać pęczek smukły i klinowaty |
-| **piersiowa** | zbliżony do okrągłego | mało, z wyjątkiem Th1; rogi przednie i tylne wąskie, tylne wrzecionowate z wyraźną szyjką; wyraźne rogi boczne | mniej niż w szyjnej, ale w porównaniu z istotą szarą bardzo dużo |
-| **lędźwiowa** | owalny, tylko trochę zbliżony do okrągłego | silnie rozwinięta; rogi przednie i tylne szerokie, podobnej grubości; rogów bocznych nie widać | nieco mniej niż w piersiowej |
-| **krzyżowa** | nieco zbliżony do czworoboku | stosunkowo silnie rozwinięta, najobficiej w S1–S3; rogi szerokie i krótkie, grube oba spoidła szare | cienka warstwa dookoła istoty szarej |
+**Istoty szarej** najwięcej jest tam, skąd wychodzą nerwy kończyn, czyli w obu zgrubieniach. W części piersiowej jest jej mało, a poniżej zgrubienia lędźwiowego znów szybko ubywa aż do końca stożka. Istota szara przypomina więc długi walec z dwoma wrzecionowatymi wypukleniami: górnym węższym i dolnym szerszym.
+
+**Istoty białej** przybywa stopniowo od dołu ku górze. Najwięcej jest jej w zgrubieniu szyjnym, a powyżej nieznacznie mniej. Na wysokości czwartego segmentu lędźwiowego obu istot jest mniej więcej tyle samo. Niżej przeważa szara, wyżej biała.
+
+Razem z ilością zmienia się układ obu istot, dlatego każda część rdzenia ma swój charakterystyczny przekrój.
+
+- **Część szyjna** jest na przekroju owalna, szersza w poprzek. Istota szara jest silnie rozwinięta. Grube rogi przednie wyraźnie różnią się od smukłych tylnych. Dobrze widać twór siatkowaty, zwłaszcza w górnych segmentach. Istoty białej jest bardzo dużo, a w sznurach tylnych zaznacza się podział na pęczek smukły i klinowaty.
+- **Część piersiowa** jest bardziej zbliżona do okrągłej. Istoty szarej, z wyjątkiem pierwszego segmentu (Th1), jest mało. Rogi przednie i tylne są wąskie; tylne mają kształt wrzeciona z wyraźną szyjką. Wyraźnie odgraniczone są rogi boczne. Istoty białej jest mniej niż w części szyjnej, ale w porównaniu z istotą szarą bardzo dużo.
+- **Część lędźwiowa** jest owalna, tylko trochę zbliżona do okrągłej. Istota szara jest silnie rozwinięta. Rogi przednie i tylne są szerokie i niewiele różnią się grubością, a rogów bocznych nie widać. Istota biała zajmuje nieco mniej miejsca niż w części piersiowej.
+- **Część krzyżowa** jest nieco zbliżona do czworoboku. Istota szara jest stosunkowo silnie rozwinięta, najobficiej w segmentach S1–S3. Rogi przednie i tylne są szerokie i krótkie, a oba spoidła szare grube. Istota biała otacza istotę szarą tylko cienką warstwą.
 
 @rycina cztery-poziomy | Rdzeń kręgowy (*medulla spinalis*) na czterech poziomach: szyjnym, piersiowym, lędźwiowym i krzyżowym.
   rodzaj: schemat
   schemat: s-rdzen-na-czterech-poziomach
-
-**Istoty szarej** najwięcej jest tam, skąd wychodzą nerwy kończyn, czyli w obu zgrubieniach. W części piersiowej jest jej mało, a poniżej zgrubienia lędźwiowego znów szybko ubywa aż do końca stożka. Istota szara przypomina więc długi walec z dwoma wrzecionowatymi wypukleniami: górnym węższym i dolnym szerszym.
-
-**Istoty białej** przybywa stopniowo od dołu ku górze. Najwięcej jest jej w zgrubieniu szyjnym, a powyżej nieznacznie mniej. Na wysokości czwartego segmentu lędźwiowego obu istot jest mniej więcej tyle samo. Niżej przeważa szara, wyżej biała.
 
 ~ Segmenty różnią się też w obrębie tej samej części. Najlepiej widać to w zgrubieniach, gdzie kształt rogu przedniego zmienia się zależnie od rozmieszczenia komórek ruchowych.
 
@@ -271,18 +276,53 @@ W stożku rdzeniowym kanał często przesuwa się ku tyłowi. Poniżej odejścia
 @pojecie komórka korzeniowa | komórki korzeniowe, komórek korzeniowych, komórkami korzeniowymi
 @pojecie komórka sznurowa | komórki sznurowe, komórek sznurowych, komórkami sznurowymi
 @pojecie komórka wewnętrzna | komórki wewnętrzne, komórek wewnętrznych
-Komórki nerwowe rdzenia dzieli się według tego, dokąd biegnie ich akson:
+Komórki nerwowe rdzenia dzieli się według tego, dokąd biegnie ich akson. Są trzy typy:
 
-@tabela Typy komórek nerwowych rdzenia
-| Typ | Dokąd biegnie akson | Gdzie leżą |
-| **1. korzeniowe** (*neurocyti radiculares*) | przez korzeń brzuszny poza rdzeń, do nerwów obwodowych | róg przedni (duże, do mięśni poprzecznie prążkowanych); istota pośrednia boczna (autonomiczne) |
-| **2. sznurowe** (*neurocyti funiculares*) | do sznurów istoty białej | cała istota szara, najliczniej w rogu tylnym i istocie pośredniej |
-| **3. wewnętrzne** (*neurocyti interni*) | rozgałęzia się w istocie szarej, najczęściej blisko ciała komórki | rogi i istota pośrednia |
+1. **Komórki korzeniowe** (*neurocyti radiculares*) mają długi akson, który przez korzeń brzuszny wychodzi z rdzenia do nerwów obwodowych. Część z nich, bardzo duża, leży w rogu przednim i unerwia mięśnie poprzecznie prążkowane. Inne leżą w istocie pośredniej bocznej i należą do układu autonomicznego.
+2. **Komórki sznurowe** (*neurocyti funiculares*) leżą w całej istocie szarej, najliczniej w rogu tylnym i w istocie pośredniej. Ich akson też jest długi i wchodzi do sznurów istoty białej. Są drobniejsze od korzeniowych i mają mniej dendrytów.
+3. **Komórki wewnętrzne** (*neurocyti interni*) mają akson, który rozgałęzia się w samej istocie szarej, najczęściej blisko ciała komórki. Jest ich dużo i w rogach, i w istocie pośredniej.
 
-**Komórki sznurowe** są drobniejsze od korzeniowych i mają mniej dendrytów. Po wejściu do istoty białej ich akson przeważnie rozwidla się jak litera Y: jedna gałąź idzie w górę, druga w dół. Jeśli akson jest krótszy i nie wychodzi poza rdzeń, komórka należy do **aparatu własnego rdzenia**. Długie aksony dochodzą do mózgowia jako drogi rdzeniowo-mózgowe. Akson może wejść do istoty białej po tej samej stronie albo po przeciwnej; w tym drugim przypadku komórkę nazywa się **spoidłową**. Są też komórki **wielosznurowe**: ich neuryt dzieli się na dwie lub trzy gałęzie do różnych sznurów jednej albo obu połówek rdzenia.
+Akson **komórki sznurowej** po wejściu do istoty białej przeważnie rozwidla się jak litera Y: jedna gałąź idzie w górę, druga w dół. Jeśli jest krótszy i nie wychodzi poza rdzeń, komórka należy do **aparatu własnego rdzenia**. Długie aksony dochodzą do mózgowia jako drogi rdzeniowo-mózgowe. Akson może wejść do istoty białej po tej samej stronie albo po przeciwnej; w tym drugim przypadku komórkę nazywa się **spoidłową**. Są też komórki **wielosznurowe**: ich neuryt dzieli się na dwie lub trzy gałęzie do różnych sznurów jednej albo obu połówek rdzenia.
 
-### Jądra rdzenia (s. 76–80) {#jadra-tabela}
-Komórki skupiają się w jądra, na ogół niewyraźnie odgraniczone. Wszystkie jądra rogu przedniego są ruchowe (*nuclei motorii*).
+### Jądra rogu przedniego (s. 76–78) {#jadra-rogu-przedniego}
+Najbardziej typowe dla rogu przedniego są duże **komórki ruchowe typu α**. Ich grube aksony biegną przez korzenie brzuszne do płytek ruchowych w mięśniach poprzecznie prążkowanych. Mniejsze **komórki typu γ** unerwiają włókna mięśniowe śródwrzecionkowe, czyli te, które leżą we [wrzecionkach](14-drogi-rdzenia#receptory). ~~Prawdopodobnie są jeszcze komórki typu β, które zaopatrują i włókna śródwrzecionkowe, i zwykłe, pozawrzecionkowe.~~ Komórek ruchowych jest więcej w zgrubieniach, a mniej w części piersiowej.
+
+Komórki ruchowe skupiają się w grupy, na ogół niewyraźnie odgraniczone. Tworzą one **jądra ruchowe** (*nuclei motorii*) rdzenia.
+
+1. **Grupa przyśrodkowa** ciągnie się wzdłuż przyśrodkowego brzegu rogu przedniego przez niemal cały rdzeń, bez niektórych segmentów lędźwiowych i krzyżowych. Jej większa, przednia część to **jądro przednio-przyśrodkowe** (*nucleus anteromedialis*), a mniejsza, tylna – **jądro tylno-przyśrodkowe** (*nucleus posteromedialis*). Unerwia mięśnie grzbietu, a prawdopodobnie też inne mięśnie tułowia.
+2. **Grupa boczna** jest znacznie większa. Wysyła aksony do wszystkich mięśni kończyn. W części piersiowej właściwie jej brak, a w zgrubieniu szyjnym i lędźwiowym ma dużo komórek ruchowych. Najważniejsze jej jądra to **przednio-boczne** (*nucleus anterolateralis*), **tylno-boczne** (*nucleus posterolateralis*) i **zatylno-boczne** (*nucleus retroposterolateralis*). Na jednym przekroju widać zwykle tylko niektóre.
+3. **Grupa środkowa**, czyli **jądro środkowe** (*nucleus centralis*), leży w głębi rogu przedniego i położeniem wiąże się z grupą boczną. Wyraźna jest tylko w niektórych odcinkach obu zgrubień. W części szyjnej unerwia przeponę; co unerwia w części lędźwiowo-krzyżowej, nie wiadomo.
+4. **Komórki części rdzeniowej nerwu dodatkowego** leżą w części szyjnej, wzdłuż brzegu rogu przedniego.
+
+>? [Porządek w grupie bocznej] Zakres unerwienia jej jąder nie jest ściśle udowodniony. Na ogół przyjmuje się, że komórki leżące z przodu unerwiają mięśnie bliższych (proksymalnych) części kończyn, a leżące z tyłu, bliżej istoty pośredniej bocznej – dalszych (dystalnych). Bardzo prawdopodobne jest też, że komórki dla mięśni strony grzbietowej kończyn leżą powierzchownie, przy ścianach rogu, a dla strony dłoniowej i podeszwowej głębiej.
+
+@pojecie wspólna droga końcowa | wspólnej drogi końcowej, wspólną drogą końcową
+Komórki ruchowe zbierają impulsy z różnych części układu ośrodkowego i przekazują je prosto do mięśni. Dlatego nazywa się je **„wspólną drogą końcową”**: to przez nie układ ośrodkowy wpływa na mięśnie szkieletowe.
+
+~ W rogu przednim są także komórki wewnętrzne i sznurowe. Sznurowych najwięcej jest w środkowej części rogu i wzdłuż jego brzegu przyśrodkowego, przy sznurze przednim.
+
+### Jądra rogu tylnego (s. 78–79) {#jadra-rogu-tylnego}
+W rogu tylnym leżą komórki sznurowe i wewnętrzne, ułożone w znacznej mierze warstwami. Idąc od podstawy ku tyłowi, mijamy kolejno:
+
+1. **jądro piersiowe** (*nucleus thoracicus*), czyli grzbietowe (*nucleus dorsalis*) – u podstawy, na granicy z istotą pośrednią środkową. Ciągnie się od C8 do L2 lub L3 i ma kształt różańca: największe jest w dolnych segmentach piersiowych i dwóch górnych lędźwiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład drogi rdzeniowo-móżdżkowej tylnej;
+2. **komórki szyjki** – leżą rzadziej niż w głowie, bo przechodzą tędy liczne włókna w różnych kierunkach; z boku przechodzą w komórki tworu siatkowatego;
+3. **jądro własne rogu tylnego** (*nucleus proprius cornus posterioris*) – w głowie. Występuje w całym rdzeniu, a najsilniejsze jest w części krzyżowej i lędźwiowej. Znaczna część aksonów zdąża do sznurów istoty białej; część przechodzi na drugą stronę i biegnie w górę jako drogi rdzeniowo-wzgórzowe;
+4. **istota galaretowata** (*substantia gelatinosa*) – dużo drobnych, gęsto ułożonych komórek. Ich aksony kończą się w niej samej i w warstwie brzeżnej, a znaczna część przechodzi do drogi grzbietowo-bocznej; niektóre dochodzą do głowy rogu;
+5. **warstwa brzeżna** (*zona marginalis*) – najbardziej z tyłu, bardzo cienka; od powierzchni rdzenia oddziela ją droga grzbietowo-boczna. Ma wygląd siatkowaty. Typowe są dla niej dość duże komórki z dendrytami sięgającymi do istoty galaretowatej. Ich aksony wnikają w znacznym stopniu do głowy rogu tylnego, a częściowo przez spoidła do sznura bocznego po drugiej stronie.
+
+Istota galaretowata i warstwa brzeżna mają ważny udział w mechanizmach czucia bólu.
+
+~ Pojedyncze komórki podobne do komórek jądra piersiowego spotyka się także w innych segmentach – w części szyjnej i krzyżowej.
+
+### Jądra istoty pośredniej (s. 79–80) {#jadra-istoty-posredniej}
+**Jądro pośrednio-boczne** (*nucleus intermediolateralis*) tworzą komórki korzeniowe istoty pośredniej bocznej; obok nich leżą tam liczne komórki sznurowe i wewnętrzne. Wychodzą z niego współczulne włókna przedzwojowe. U góry zaczyna się w ostatnim segmencie szyjnym (C8), a u dołu sięga do drugiego lub trzeciego lędźwiowego (L2–L3). ~~Niektórzy zaliczają do niego też podobne komórki w segmentach krzyżowych.~~
+
+**Jądro pośrednio-przyśrodkowe** (*nucleus intermediomedialis*) to komórki średnie i małe istoty pośredniej środkowej, które nie tworzą wyraźnie odgraniczonych jąder. Ma ono być ośrodkiem autonomicznym. Bardziej prawdopodobne jest jednak, że nie ma tu komórek korzeniowych, lecz tylko sznurowe i wewnętrzne.
+
+**Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży na pograniczu istoty pośredniej środkowej i rogu przedniego, w segmentach S2–S4. Jest niezbyt wyraźnie odgraniczone. Wychodzą z niego prawdopodobnie przywspółczulne włókna przedzwojowe do narządów miednicy i końcowej części przewodu pokarmowego. Dokładniej opisują je [ośrodki autonomiczne](#osrodki).
+
+### Jądra rdzenia – zestawienie (s. 76–80) {#jadra-tabela}
+W tabeli wszystkie jądra stoją razem, z segmentami, w których występują, i z tym, co unerwiają.
 
 @tabela Jądra rdzenia kręgowego, od rogu przedniego do tylnego
 | Jądro | Nazwa łacińska | W których segmentach | Zadanie, uwagi |
@@ -307,43 +347,8 @@ Komórki skupiają się w jądra, na ogół niewyraźnie odgraniczone. Wszystkie
   rodzaj: obraz
   nalezy: jadra, typy-komorek, jadra-rogu-przedniego, jadra-rogu-tylnego
 
-### Jądra rogu przedniego (s. 76–78) {#jadra-rogu-przedniego}
-Najbardziej typowe dla rogu przedniego są duże **komórki ruchowe typu α**. Ich grube aksony biegną przez korzenie brzuszne do płytek ruchowych w mięśniach poprzecznie prążkowanych. Mniejsze **komórki typu γ** unerwiają włókna mięśniowe śródwrzecionkowe, czyli te, które leżą we [wrzecionkach](14-drogi-rdzenia#receptory). ~~Prawdopodobnie są jeszcze komórki typu β, które zaopatrują i włókna śródwrzecionkowe, i zwykłe, pozawrzecionkowe.~~ Komórek ruchowych jest więcej w zgrubieniach, a mniej w części piersiowej.
-
-1. **Grupa przyśrodkowa** ciągnie się wzdłuż przyśrodkowego brzegu rogu przedniego.
-2. **Grupa boczna** jest znacznie większa. Jej trzy najważniejsze jądra są w tabeli. Na jednym przekroju widać zwykle tylko niektóre jej jądra.
-3. **Grupa środkowa** leży w głębi rogu przedniego i położeniem wiąże się z grupą boczną.
-4. **Komórki części rdzeniowej nerwu dodatkowego** leżą wzdłuż brzegu rogu przedniego.
-
->? [Porządek w grupie bocznej] Zakres unerwienia jej jąder nie jest ściśle udowodniony. Na ogół przyjmuje się, że komórki leżące z przodu unerwiają mięśnie bliższych (proksymalnych) części kończyn, a leżące z tyłu, bliżej istoty pośredniej bocznej – dalszych (dystalnych). Bardzo prawdopodobne jest też, że komórki dla mięśni strony grzbietowej kończyn leżą powierzchownie, przy ścianach rogu, a dla strony dłoniowej i podeszwowej głębiej.
-
-@pojecie wspólna droga końcowa | wspólnej drogi końcowej, wspólną drogą końcową
-Komórki ruchowe zbierają impulsy z różnych części układu ośrodkowego i przekazują je prosto do mięśni. Dlatego nazywa się je **„wspólną drogą końcową”**: to przez nie układ ośrodkowy wpływa na mięśnie szkieletowe.
-
-~ W rogu przednim są także komórki wewnętrzne i sznurowe. Sznurowych najwięcej jest w środkowej części rogu i wzdłuż jego brzegu przyśrodkowego, przy sznurze przednim.
-
-### Jądra rogu tylnego (s. 78–79) {#jadra-rogu-tylnego}
-W rogu tylnym leżą komórki sznurowe i wewnętrzne, ułożone w znacznej mierze warstwami. Idąc od podstawy ku tyłowi, mijamy kolejno:
-
-1. **jądro piersiowe** – u podstawy, na granicy z istotą pośrednią środkową. Ma kształt różańca: największe jest w dolnych segmentach piersiowych i dwóch górnych lędźwiowych. Aksony jego dużych komórek biegną najpierw ku przodowi, potem haczykowato zaginają się w bok. Dochodzą do powierzchownej warstwy sznura bocznego i wchodzą w skład drogi rdzeniowo-móżdżkowej tylnej;
-2. **komórki szyjki** – leżą rzadziej niż w głowie, bo przechodzą tędy liczne włókna w różnych kierunkach; z boku przechodzą w komórki tworu siatkowatego;
-3. **jądro własne rogu tylnego** – w głowie. Znaczna część aksonów zdąża do sznurów istoty białej; część przechodzi na drugą stronę i biegnie w górę jako drogi rdzeniowo-wzgórzowe;
-4. **istota galaretowata** – dużo drobnych, gęsto ułożonych komórek. Ich aksony kończą się w niej samej i w warstwie brzeżnej, a znaczna część przechodzi do drogi grzbietowo-bocznej; niektóre dochodzą do głowy rogu;
-5. **warstwa brzeżna** – najbardziej z tyłu, bardzo cienka; od powierzchni rdzenia oddziela ją droga grzbietowo-boczna. Ma wygląd siatkowaty. Typowe są dla niej dość duże komórki z dendrytami sięgającymi do istoty galaretowatej. Ich aksony wnikają w znacznym stopniu do głowy rogu tylnego, a częściowo przez spoidła do sznura bocznego po drugiej stronie.
-
-Istota galaretowata i warstwa brzeżna mają ważny udział w mechanizmach czucia bólu.
-
-~ Pojedyncze komórki podobne do komórek jądra piersiowego spotyka się także w innych segmentach – w części szyjnej i krzyżowej.
-
-### Jądra istoty pośredniej (s. 79–80) {#jadra-istoty-posredniej}
-**Jądro pośrednio-boczne** tworzą komórki korzeniowe istoty pośredniej bocznej; obok nich leżą tam liczne komórki sznurowe i wewnętrzne. **Jądro krzyżowe przywspółczulne** jest niezbyt wyraźnie odgraniczone. Oba opisuje podrozdział o [rogu bocznym](#rog-boczny). ~~Niektórzy do jądra pośrednio-bocznego zaliczają też podobne komórki w segmentach krzyżowych.~~
-
-**Jądro pośrednio-przyśrodkowe** to komórki średnie i małe istoty pośredniej środkowej, które nie tworzą wyraźnie odgraniczonych jąder. Ma ono być ośrodkiem autonomicznym. Bardziej prawdopodobne jest jednak, że nie ma tu komórek korzeniowych, lecz tylko sznurowe i wewnętrzne.
-
-## Róg boczny i ośrodki autonomiczne rdzenia (s. 69, 71, 79–80, 116–120) {#rog-boczny}
-@baza 08-69
-**Róg boczny** (*cornu laterale*) to uwypuklenie istoty pośredniej bocznej do sznura bocznego. Jest wyraźny zwłaszcza w części piersiowej rdzenia; w przestrzeni odpowiada mu **słup boczny** (*columna lateralis*). Leży w nim **jądro pośrednio-boczne** (*nucleus intermediolateralis*), w którym mieszczą się ośrodki współczulne rdzenia. Jądro zaczyna się u góry w ostatnim segmencie szyjnym (C8), a kończy w drugim lub trzecim lędźwiowym (L2–L3).
-
+## Ośrodki autonomiczne rdzenia (s. 116–120) {#rog-boczny}
+@baza-tez 08-69
 Układ autonomiczny ma dwie części: współczulną i przywspółczulną. Na wiele narządów działają przeciwnie – współczulna na przykład przyspiesza pracę serca, a przywspółczulna ją zwalnia – ale też ze sobą współdziałają. W rdzeniu leżą ośrodki obu części:
 
 - **współczulne** – w części piersiowej i w sąsiednich segmentach szyjnym i lędźwiowych;
@@ -354,6 +359,7 @@ Jedne i drugie kierują najprostszymi czynnościami, na przykład miejscowym wyd
 @rycina rog-boczny | Róg boczny (*cornu laterale*) na przekroju części piersiowej i włókna współczulne, które wychodzą z rdzenia do zwoju pnia współczulnego.
   rodzaj: schemat
   schemat: s-rog-boczny-rdzenia
+  nalezy: przedzwojowy, osrodki
 
 ### Neuron przedzwojowy i zazwojowy (s. 117) {#przedzwojowy}
 @pojecie neuron przedzwojowy | neuronu przedzwojowego, neurony przedzwojowe, neuronów przedzwojowych
@@ -368,33 +374,41 @@ Zwoje te leżą w pniu współczulnym, w splotach nerwowych albo w tkankach narz
 ~ Z narządów wewnętrznych biegną też włókna dośrodkowe, czyli czuciowe. Wchodzą one do rdzenia przez korzenie grzbietowe, tak samo jak włókna ze skóry i narządów ruchu, i niczym się od nich nie różnią budową. Dlatego do układu autonomicznego zalicza się zwykle tylko włókna odśrodkowe: **wisceromotoryczne** do mięśni gładkich, **wydzielnicze** do gruczołów i włókna do mięśnia sercowego.
 
 ### Ośrodki i ich segmenty (s. 117–120) {#osrodki}
-@tabela Ośrodki autonomiczne rdzenia kręgowego
-| Ośrodek | Segmenty | Czym kieruje |
-| **Współczulne** – jądro pośrednio-boczne | C8–L2 lub L3 | |
-| > ośrodki naczynioruchowe | wszystkie piersiowe i górne lędźwiowe | zwężają naczynia krwionośne |
-| >> dla głowy i szyi | Th1–Th2, prawdopodobnie też C8 | |
-| >> dla kończyn górnych | Th3–Th7 | |
-| >> dla kończyn dolnych | Th10–L2 | |
-| > ośrodki włosoruchowe | podobnie jak naczynioruchowe | mm. przywłosowe (*mm. arrectores pilorum*): jeżenie włosów, „gęsia skórka” |
-| > ośrodki wydzielnicze potu | podobnie jak naczynioruchowe | gruczoły potowe |
-| > ośrodek rzęskowo-rdzeniowy (*centrum ciliospinale*) | C8–Th2 | mięśnie gładkie oczodołu |
-| > ośrodki narządów wewnętrznych | cała długość jądra | |
-| >> serce | Th1–Th4 | |
-| >> tchawica i oskrzela | Th2–Th5 | |
-| >> brzuszna część przewodu pokarmowego | Th6–L2 | |
-| >> narządy moczowo-płciowe | Th9–L3 | |
-| **Przywspółczulne** – jądro krzyżowe przywspółczulne | część krzyżowa, najsilniej S2–S4 | końcowy odcinek przewodu pokarmowego, pęcherz moczowy, cewka moczowa, narządy płciowe |
-| > oddawanie moczu, oddawanie kału, wzwód | część krzyżowa | |
+**Ośrodki współczulne** leżą w jądrze pośrednio-bocznym. Kierują bardzo różnymi czynnościami.
 
-**Ośrodek rzęskowo-rdzeniowy** unerwia trzy rodzaje mięśni gładkich oczodołu: m. rozwieracz źrenicy (*m. dilatator pupillae*), mm. tarczkowe (*mm. tarsales*) i m. oczodołowy (*m. orbitalis*). Po ich pobudzeniu źrenica i szpara powiek rozszerzają się, a gałka oczna wysuwa się do przodu – po tej samej stronie.
+- **Ośrodki naczynioruchowe** zajmują wszystkie segmenty piersiowe i górne lędźwiowe. Ośrodki dla naczyń głowy i szyi leżą w Th1–Th2, a prawdopodobnie też w C8, dla kończyn górnych w Th3–Th7, dla kończyn dolnych w Th10–L2. Pobudzone napinają ściany tętnic i zwężają ich światło.
+- **Ośrodki włosoruchowe** zajmują podobny obszar. Kurczą mięśnie przywłosowe (*mm. arrectores pilorum*): włosy się jeżą i powstaje „gęsia skórka”.
+- **Ośrodki wydzielnicze potu** leżą podobnie jak dwa poprzednie i kierują gruczołami potowymi.
+- **Ośrodek rzęskowo-rdzeniowy** (*centrum ciliospinale*) leży w segmentach C8–Th2. Unerwia mięśnie gładkie oczodołu: m. rozwieracz źrenicy (*m. dilatator pupillae*), mm. tarczkowe (*mm. tarsales*) i m. oczodołowy (*m. orbitalis*). Po jego pobudzeniu źrenica i szpara powiek rozszerzają się, a gałka oczna wysuwa się do przodu – po tej samej stronie.
+- **Ośrodki narządów wewnętrznych** są rozmieszczone na całej długości jądra: dla serca w Th1–Th4, dla tchawicy i oskrzeli w Th2–Th5, dla brzusznej części przewodu pokarmowego w Th6–L2, a dla narządów moczowo-płciowych niżej, w Th9–L3. ~~Ich położenie nie jest dokładnie znane, a dane różnych badaczy się różnią.~~
 
-~ Położenie ośrodków dla narządów wewnętrznych nie jest dokładnie znane, a dane różnych badaczy się różnią.
+**Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Unerwiają końcowy odcinek przewodu pokarmowego, pęcherz moczowy, cewkę moczową i narządy płciowe.
 
 **Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży w istocie szarej pośredniej, między komórkami rogu przedniego a tylnego. Od strony przyśrodkowej przylega do kanału środkowego. W górnym odcinku przesuwa się do rogu przedniego, obok jego ściany przyśrodkowej. Aksony wychodzą przez korzenie brzuszne nerwów krzyżowych i przez nerwy trzewne miedniczne dochodzą do splotów autonomicznych miednicy.
 
 Część przywspółczulna działa na pęcherz przeciwnie niż współczulna: kurczy m. wypieracz moczu i rozluźnia m. zwieracz pęcherza, więc umożliwia oddanie moczu. Przy wzwodzie rozszerza naczynia prącia, a krew wypełnia ciało gąbczaste i ciała jamiste. Dlatego nerwy przywspółczulne z części krzyżowej nazywa się też **nerwami wzwodowymi** (*nervi erigentes*).
 
+W części krzyżowej leży też ośrodek oddawania kału.
+
 ~ Ośrodek wytrysku nasienia umieszcza się także w części krzyżowej, prawdopodobnie leży on jednak wyżej, w lędźwiowej. Niektórzy przypuszczają, że ośrodki przywspółczulne są również w innych odcinkach rdzenia.
+
+@tabela Ośrodki autonomiczne rdzenia kręgowego
+| Ośrodek | Segmenty |
+| **Współczulne** – jądro pośrednio-boczne | C8–L2 lub L3 |
+| > ośrodki naczynioruchowe | wszystkie piersiowe i górne lędźwiowe |
+| >> dla głowy i szyi | Th1–Th2, prawdopodobnie też C8 |
+| >> dla kończyn górnych | Th3–Th7 |
+| >> dla kończyn dolnych | Th10–L2 |
+| > ośrodki włosoruchowe | podobnie jak naczynioruchowe |
+| > ośrodki wydzielnicze potu | podobnie jak naczynioruchowe |
+| > ośrodek rzęskowo-rdzeniowy | C8–Th2 |
+| > ośrodki narządów wewnętrznych | cała długość jądra |
+| >> serce | Th1–Th4 |
+| >> tchawica i oskrzela | Th2–Th5 |
+| >> brzuszna część przewodu pokarmowego | Th6–L2 |
+| >> narządy moczowo-płciowe | Th9–L3 |
+| **Przywspółczulne** – jądro krzyżowe przywspółczulne | część krzyżowa, najsilniej S2–S4 |
+| > oddawanie moczu, oddawanie kału, wzwód | część krzyżowa |
 
 @male
 Nad ośrodkami rdzenia stoją wyższe piętra. Drogi z ośrodków autonomicznych pnia mózgu do komórek przedzwojowych biegną głównie w sznurze bocznym, skrzyżowane i nieskrzyżowane; nie wyklucza się ich także w sznurze przednim. Większość zaczyna się prawdopodobnie w tworze siatkowatym rdzenia przedłużonego i schodzi jako włókna siatkowo-rdzeniowe. Inne pochodzą z wyższych pięter mózgowia, przypuszczalnie także wprost z podwzgórza.
