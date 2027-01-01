@@ -43,7 +43,7 @@ Rdzeń dzieli się na odcinki nazwane tak jak nerwy, które z nich wychodzą. Z 
 Rdzeń rośnie wolniej niż kręgosłup, dlatego u dorosłego jest od niego krótszy. Korzenie dolnych nerwów muszą więc zejść w dół, zanim dojdą do swoich otworów. Pęczek tych korzeni poniżej stożka to **ogon koński** (*cauda equina*).
 
 ## Zgrubienia rdzenia (s. 4) {#zgrubienia}
-Ten podrozdział nie ma własnej ryciny: panel pokazuje pierwszą, która go wymienia na swojej liście. Zgrubienie powstaje tam, gdzie istoty szarej jest więcej, bo więcej jest komórek ruchowych dla mięśni kończyny.
+Ten podrozdział nie ma własnej ryciny: panel pokazuje najbliższą z tych, które mają go na swojej liście. Zgrubienie powstaje tam, gdzie istoty szarej jest więcej, bo więcej jest komórek ruchowych dla mięśni kończyny.
 
 Zgrubienie szyjne jest większe od lędźwiowego i bardziej spłaszczone. Na przekroju w tym miejscu rogi przednie są szerokie, a ich część boczna należy do mięśni ręki i przedramienia.
 

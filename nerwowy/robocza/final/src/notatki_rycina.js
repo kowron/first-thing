@@ -34,13 +34,15 @@ window.NERWOWY_RYCINY = (function () {
         const w = (q.widoki || []).find(x => x.id === (r.wid || (q.widoki[0] || {}).id)) || q, pod = w.pod, roz = q.rozsun, rs = q.rozsunStart; if (r.naz) w.pod = r.naz; if (r.su && r.su.r === 'rozsun' && r.su.b) { q.rozsun = {}; for (const k in r.su.b) for (const b of bryly(k)) q.rozsun[b] = r.su.b[k]; q.rozsunStart = 0; }
         this.cofnij = () => { w.pod = pod; q.rozsun = roz; q.rozsunStart = rs; };
       }
+      // zdjęcia przekrojów bierzemy tylko dla widoków tej ryciny (atlas dociągnąłby w tle wszystkie z okolicy); zdjZle – lista, której silnik nie pobiera
+      const widoki = [r.wid || ((q.widoki || [])[0] || {}).id, ...((r.su && r.su.k) || []).map(k => k.wid)], chce = new Set((q.widoki || []).filter(w => widoki.includes(w.id)).map(w => w.zdj).concat(q.obraz)); A.zdjZle = new Set(Object.keys(A.D.spis.paczki).filter(n => A.D.spis.paczki[n].typ === 'zdjecie' && !chce.has(n)));
       A.warstwy = {}; if (A.okol) A.ustOkolice(null); this.teraz = r; this.war = null; this.wid = r.wid || null; A.napisy.ustJezyk && A.napisy.ustJezyk('pl'); this.kadr(); if (r.war) A.glebokosc(r.war); if (r.su) this.suwak(r, 0, true);
       if (!await this.cisza(A, moja)) return false; if (r.wyb) { await A.wybierz(r.wyb, { lot: false, cicho: true, skad: 'model' }); if (!await this.cisza(A, moja)) return false; }
       A.oproznij(BUDZET); return true;
     },
     /** czeka, aż okolica ma wszystkie swoje paczki, a obraz stanie */
     async cisza(A, moja) { const t = performance.now(); let n = 0; while (n < 2 && performance.now() - t < 20000) { await klatka(); if (this.moja !== moja || A !== this.A) return false; n = A.wToku.size || (A.ukryty === false && !A.klatek) ? 0 : n + 1; } return true; },
-    kadr() { const A = this.A, r = this.teraz; if (!A || !r || A.ukryty || !this.el.clientWidth) return; A.lec(r.ok, { ...(r.kadr || {}), ...(this.wid || r.wid ? { widok: this.wid || r.wid } : {}), czas: 0 }); if (this.war || r.war) A.glebokosc(this.war || r.war); if (r.su && r.su.r === 'rozsun') A.rozsun(this.k || 0); },
+    kadr() { const A = this.A, r = this.teraz; if (!A || !r || A.ukryty || !this.el.clientWidth) return; A.napisy.zajete = this.el.closest('.pelna') ? [{ x: A.K.W - 76, y: 0, w: 76, h: 76 }] : [{ x: A.K.W - 40, y: A.K.H - 40, w: 40, h: 40 }]; /* róg ze znakiem powiększenia albo krzyżykiem jest bez nazw */ A.lec(r.ok, { ...(r.kadr || {}), ...(this.wid || r.wid ? { widok: this.wid || r.wid } : {}), czas: 0 }); if (this.war || r.war) A.glebokosc(this.war || r.war); if (r.su && r.su.r === 'rozsun') A.rozsun(this.k || 0); },
     /** k: 0–1 (rozsuwanie, krycie) albo numer przystanku (warstwy) */
     suwak(r, k, start) {
       const A = this.A; this.k = k; if (!A || this.teraz !== r) return; const s = r.su;

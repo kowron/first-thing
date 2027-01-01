@@ -1817,12 +1817,13 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
 .nt-scena, .nt-odbitka { border-radius: 0; } .nt-pole .an { position: absolute; } .nt-scena { transition: opacity .18s; } .nt-pole.zmienia .nt-scena { opacity: .35; } .nt-odbitka canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .nt-pole.jasna { background: #FBF9FE; }
 .nt-obraz { display: grid; place-items: center; padding: 10px; } .nt-obraz :is(svg, img) { width: 100%; height: 100%; min-height: 0; object-fit: contain; fill: #000; stroke: none; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: miter; font-family: var(--tekst); }
+.nt-nie-ma { padding: 18px 24px; border-radius: 16px; font: 500 17px/1.3 var(--tytuly); color: var(--wrzos); box-shadow: inset 0 0 0 2px var(--nitka); }
 .nt-sch { background: var(--n-rycina); contain: none !important; } .nt-sch .an-schemat { position: absolute; } .nt-ryc:not(.pelna) .sch-ster { display: none; }
 .nt-powieksz { position: absolute; inset: 0; z-index: 4; border-radius: 14px; cursor: zoom-in; } .nt-okno:has(.nt-suwak:not([hidden])) .nt-powieksz { bottom: 62px; }
 .nt-powieksz::after { content: ''; position: absolute; right: 3px; bottom: 3px; width: 32px; height: 32px; border-radius: 10px; opacity: .9; background: var(--ametyst); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8h6v6M14 24H8v-6M24 8l-7 7M8 24l7-7'/%3E%3C/svg%3E") center/100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8h6v6M14 24H8v-6M24 8l-7 7M8 24l7-7'/%3E%3C/svg%3E") center/100% no-repeat; }
 .nt-ryc footer { flex: none; display: flex; align-items: center; gap: 4px; height: calc(var(--stopka) - 7px); padding: 4px 6px 6px; }
 .nt-podpis { flex: 1; max-height: 100%; overflow: auto; margin: auto 0 !important; font-size: 15px; line-height: 1.32; text-align: center; text-wrap: pretty; scrollbar-width: none; } .nt-podpis i[lang=la] { font: italic 500 1.06em/1 var(--tytuly); color: var(--ametyst-ciemny); } .nt-lewa .nt-podpis::after { content: attr(data-nr); }
-.nt-strz { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 26px; color: var(--ametyst); background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); } .nt-strz svg { width: 11px; height: 18px; stroke-width: 2.3; } .nt-strz:disabled { opacity: .38; box-shadow: none; } .nt-strz.wroc { color: #fff; background: var(--ametyst-szklo); box-shadow: var(--ametyst-cien); }
+.nt-strz { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 26px; color: var(--ametyst); background: var(--jasny-guzik); box-shadow: var(--jasny-guzik-cien); } .nt-strz svg { width: 11px; height: 18px; stroke-width: 2.3; } .nt-strz:disabled { opacity: .38; box-shadow: none; } .nt-strz.nt-powrot { color: #fff; background: var(--ametyst-szklo); box-shadow: var(--ametyst-cien); }
 .nt-czeka { display: grid; place-items: center; padding: 20px; text-align: center; z-index: 3; } .nt-czeka .atlas-czeka { position: static; width: 190px; transform: none; }
 .nt-suwak { flex: none; height: 62px; padding: 0 22px 5px; position: relative; z-index: 5; } .nt-suwak input { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 36px; margin: 0; background: none; touch-action: none; cursor: pointer; }
 .nt-suwak input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--ametyst) calc(var(--k, 0) * 100%), var(--nitka) 0); } .nt-suwak input::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--ametyst) calc(var(--k, 0) * 100%), var(--nitka) 0); }
@@ -4777,13 +4778,15 @@ window.NERWOWY_RYCINY = (function () {
         const w = (q.widoki || []).find(x => x.id === (r.wid || (q.widoki[0] || {}).id)) || q, pod = w.pod, roz = q.rozsun, rs = q.rozsunStart; if (r.naz) w.pod = r.naz; if (r.su && r.su.r === 'rozsun' && r.su.b) { q.rozsun = {}; for (const k in r.su.b) for (const b of bryly(k)) q.rozsun[b] = r.su.b[k]; q.rozsunStart = 0; }
         this.cofnij = () => { w.pod = pod; q.rozsun = roz; q.rozsunStart = rs; };
       }
+      // zdjęcia przekrojów bierzemy tylko dla widoków tej ryciny (atlas dociągnąłby w tle wszystkie z okolicy); zdjZle – lista, której silnik nie pobiera
+      const widoki = [r.wid || ((q.widoki || [])[0] || {}).id, ...((r.su && r.su.k) || []).map(k => k.wid)], chce = new Set((q.widoki || []).filter(w => widoki.includes(w.id)).map(w => w.zdj).concat(q.obraz)); A.zdjZle = new Set(Object.keys(A.D.spis.paczki).filter(n => A.D.spis.paczki[n].typ === 'zdjecie' && !chce.has(n)));
       A.warstwy = {}; if (A.okol) A.ustOkolice(null); this.teraz = r; this.war = null; this.wid = r.wid || null; A.napisy.ustJezyk && A.napisy.ustJezyk('pl'); this.kadr(); if (r.war) A.glebokosc(r.war); if (r.su) this.suwak(r, 0, true);
       if (!await this.cisza(A, moja)) return false; if (r.wyb) { await A.wybierz(r.wyb, { lot: false, cicho: true, skad: 'model' }); if (!await this.cisza(A, moja)) return false; }
       A.oproznij(BUDZET); return true;
     },
     /** czeka, aż okolica ma wszystkie swoje paczki, a obraz stanie */
     async cisza(A, moja) { const t = performance.now(); let n = 0; while (n < 2 && performance.now() - t < 20000) { await klatka(); if (this.moja !== moja || A !== this.A) return false; n = A.wToku.size || (A.ukryty === false && !A.klatek) ? 0 : n + 1; } return true; },
-    kadr() { const A = this.A, r = this.teraz; if (!A || !r || A.ukryty || !this.el.clientWidth) return; A.lec(r.ok, { ...(r.kadr || {}), ...(this.wid || r.wid ? { widok: this.wid || r.wid } : {}), czas: 0 }); if (this.war || r.war) A.glebokosc(this.war || r.war); if (r.su && r.su.r === 'rozsun') A.rozsun(this.k || 0); },
+    kadr() { const A = this.A, r = this.teraz; if (!A || !r || A.ukryty || !this.el.clientWidth) return; A.napisy.zajete = this.el.closest('.pelna') ? [{ x: A.K.W - 76, y: 0, w: 76, h: 76 }] : [{ x: A.K.W - 40, y: A.K.H - 40, w: 40, h: 40 }]; /* róg ze znakiem powiększenia albo krzyżykiem jest bez nazw */ A.lec(r.ok, { ...(r.kadr || {}), ...(this.wid || r.wid ? { widok: this.wid || r.wid } : {}), czas: 0 }); if (this.war || r.war) A.glebokosc(this.war || r.war); if (r.su && r.su.r === 'rozsun') A.rozsun(this.k || 0); },
     /** k: 0–1 (rozsuwanie, krycie) albo numer przystanku (warstwy) */
     suwak(r, k, start) {
       const A = this.A; this.k = k; if (!A || this.teraz !== r) return; const s = r.su;
@@ -4832,7 +4835,7 @@ window.NERWOWY_RYCINY = (function () {
       try {
         if (r.r === 'plansza') { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(e => e.remove()); pole.classList.add('zmienia'); const jest = await Scena.ustaw(pole, r, motyw); if (!jest || moj !== nr) return false; pole.querySelectorAll('.nt-odbitka').forEach(e => e.remove()); }
         else {
-          let e; if (r.r === 'obraz') { e = h('div', 'nt-obraz', r.svg || ''); if (!r.svg) { const i = new Image(); i.alt = ''; i.src = 'notatki/' + r.plik; await i.decode(); e.append(i); } } else e = h('div', 'nt-sch an an-' + motyw);
+          let e; if (r.r === 'obraz') { e = h('div', 'nt-obraz', r.brak ? '<p class="nt-nie-ma">Ta rycina jest jeszcze rysowana.</p>' : r.svg || ''); if (!r.svg && !r.brak) { const i = new Image(); i.alt = ''; i.src = 'notatki/' + r.plik; await i.decode(); e.append(i); } } else e = h('div', 'nt-sch an an-' + motyw);
           if (moj !== nr) return false; if (r.r === 'schemat') { const S = await schematy(); if (moj !== nr) return false; sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(x => x.remove()); pole.append(e); const k = h('div', 'an-schemat'); e.append(k); const droga = !!r.wieza, E = ekran(pole.clientWidth, pole.clientHeight, pelna, droga); uloz(k, E); const x = await S.otworz(k, { id: r.id, wybrana: r.wyb || null, motyw, ekran: E.e, ruch: false, baza: 'atlas/schematy/', wersja: self.WERSJA_ATLASU, P: {} }); if (moj !== nr) { x.zwolnij(); e.remove(); return false; } sch = { x, k, droga }; }
           else { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(x => x.remove()); pole.append(e); }
         }
@@ -4938,8 +4941,8 @@ window.NERWOWY_RYCINY = (function () {
   const tematSek = id => { const i = R.sek.findIndex(s => s.id === id); for (let j = i; j >= 0; j--) if (R.sek[j].p === 2) return R.sek[j].id; return id; };
   /** ryciny pasujące do podrozdziału: stoją w nim albo mają go na swojej liście; gdy nie ma żadnej – te z podrozdziału nadrzędnego */
   function pasujace(id) { const z = s => R.kol.filter(r => R.ryc[r].nalezy.includes(s) || kotwice.some(k => k.id === r && k.sek === s)), L = z(id); return L.length ? L : z(tematSek(id)); }
-  /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza z pasujących */
-  function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; return r || (K[0] || {}).id || pasujace(id)[0] || null; }
+  /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza w nim; gdy podrozdział nie ma własnej – najbliższa wyżej, która ma go na liście */
+  function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; if (r || K[0]) return r || K[0].id; const L = pasujace(id); for (const k of kotwice) if (k.y <= y && L.includes(k.id)) r = k.id; return r || L[0] || null; }
 
   let raf = 0, tZap = 0; const naScroll = () => { if (czynna && R && !raf) raf = requestAnimationFrame(() => { raf = 0; krok(); }); };
   addEventListener('scroll', naScroll, { passive: true });
@@ -4965,7 +4968,7 @@ window.NERWOWY_RYCINY = (function () {
   /* ==== panel ryciny ==== */
   function pokaz(id) { if (!R.ryc[id]) return; clearTimeout(tPokaz); const zmiana = widac !== id; widac = id; const r = R.ryc[id]; el.podpis.innerHTML = `<span>${r.podpis}</span>`; el.podpis.scrollTop = 0; strzalki(); if (zmiana) O.pokaz(r); }
   /** strzałka w stronę ryciny pasującej do tekstu jest wypełniona, gdy automat stoi */
-  function strzalki() { const i = R.kol.indexOf(widac), c = R.kol.indexOf(cel); $$('[data-ryc]', el.ryc).forEach(b => { const d = +b.dataset.ryc; b.disabled = !R.kol[i + d]; b.classList.toggle('wroc', !auto && c >= 0 && Math.sign(c - i) === d); }); el.ryc.dataset.nr = i >= 0 ? `${i + 1} z ${R.kol.length}` : ''; el.ryc.dataset.auto = auto ? 1 : 0; }
+  function strzalki() { const i = R.kol.indexOf(widac), c = R.kol.indexOf(cel); $$('[data-ryc]', el.ryc).forEach(b => { const d = +b.dataset.ryc; b.disabled = !R.kol[i + d]; b.classList.toggle('nt-powrot', !auto && c >= 0 && Math.sign(c - i) === d); }); el.ryc.dataset.nr = i >= 0 ? `${i + 1} z ${R.kol.length}` : ''; el.ryc.dataset.auto = auto ? 1 : 0; }
   /** ręczne przełączenie: automat zostaje tylko wtedy, gdy nowa rycina też pasuje do czytanego podrozdziału */
   function przelacz(d) { const id = R.kol[R.kol.indexOf(widac) + d]; if (!id) return; auto = pasujace(miejsca[sek].id).includes(id); pokaz(id); }
 

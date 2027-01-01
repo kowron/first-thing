@@ -13,6 +13,7 @@ export const Pamiec = {
       P.zwolnij(); this.pakiB.splice(this.pakiB.indexOf(P), 1); this.gotowe.delete(P.nazwa); this.paczki.ob.delete(P.nazwa); suma -= P.nt; precz.push(P.nazwa);
     }
     for (const [n, Z] of this.zdjecia) if ((sp.paczki[n] || {}).ok !== this.okol) { this.gl.deleteTexture(Z.tex); this.zdjecia.delete(n); this.gotowe.delete(n); this.paczki.ob.delete(n); precz.push(n); }
-    if (precz.length) { this.przelicz(); this.glebia.nieaktualna(); this.brud = true; this.zadanie(); } return precz;
+    for (const [k, q] of this.napisy.M) if (q.B && !this.lodDla(q.B)) { q.el.remove(); this.napisy.M.delete(k); }                          // gasnące nazwy brył, których już nie ma
+    if (precz.length) { this.napisy.kolK = null; this.napisy.trzeba = true; this.przelicz(); this.glebia.nieaktualna(); this.brud = true; this.zadanie(); } return precz;
   },
 };

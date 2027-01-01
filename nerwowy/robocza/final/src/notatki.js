@@ -63,7 +63,7 @@
     el.tekst.innerHTML = `<header class="nt-tytul"><p>${DZIALY[S.dzial] || ''}${S.probny ? '<b class="nt-proba">treść próbna</b>' : ''}</p><h2>${bezp(S.t)}</h2>${S.sub ? `<p class="nt-pod">${bezp(S.sub)}</p>` : ''}${S.zrodlo ? `<small>${bezp(S.zrodlo)}</small>` : ''}</header>` +
       R.sek.map(s => `<section class="nt-sek p${s.p}${s.male ? ' male' : ''}" data-sek="${s.id}"><div class="nt-nagl"><h${s.p + 1}>${s.t}${s.s ? ` <small>${s.s}</small>` : ''}</h${s.p + 1}>${plakietka(s.baza)}</div>${s.html || ''}</section>`).join('') +
       (nast ? `<button type="button" class="przejdz nt-dalej" data-rozdz="${nast.id}"><span>Następny rozdział: <b>${bezp(nast.t)}</b></span>${STRZP}</button>` : '');
-    spis(); naTelefon(); mierz(); naMiejsce(doSek);
+    spis(); naTelefon(); mierz(); naMiejsce(doSek); const y = scrollY, z = zapis.m[id]; if (document.fonts) document.fonts.ready.then(() => { if (R && R.id === id && Math.abs(scrollY - y) < 3 && czynna) { if (z) zapis.m[id] = z; mierz(); naMiejsce(doSek); } });      // krój pisma mógł dojść po ustawieniu miejsca
   }
   function spis() {
     let dz = ''; el.lista.innerHTML = SPIS.r.map(r => { const tu = r.id === R.id, n = dz !== r.dzial ? `<h3>${DZIALY[dz = r.dzial] || ''}</h3>` : ''; return `${n}<div class="nt-rozdz${tu ? ' tu' : ''}"><button type="button" data-rozdz="${r.id}"${tu ? ' aria-expanded="true"' : ''}>${bezp(r.t)}${r.sub ? `<small>${bezp(r.sub)}</small>` : ''}</button>${tu ? `<ol>${r.sek.map(s => `<li class="p${s.p}${s.male ? ' male' : ''}"><button type="button" data-do="#${s.id}"><span>${bezp(s.t)}</span>${s.baza ? `<i class="kropla">${razem(s.baza)}×</i>` : ''}</button></li>`).join('')}</ol>` : ''}</div>`; }).join('');
@@ -81,8 +81,8 @@
   const tematSek = id => { const i = R.sek.findIndex(s => s.id === id); for (let j = i; j >= 0; j--) if (R.sek[j].p === 2) return R.sek[j].id; return id; };
   /** ryciny pasujące do podrozdziału: stoją w nim albo mają go na swojej liście; gdy nie ma żadnej – te z podrozdziału nadrzędnego */
   function pasujace(id) { const z = s => R.kol.filter(r => R.ryc[r].nalezy.includes(s) || kotwice.some(k => k.id === r && k.sek === s)), L = z(id); return L.length ? L : z(tematSek(id)); }
-  /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza z pasujących */
-  function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; return r || (K[0] || {}).id || pasujace(id)[0] || null; }
+  /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza w nim; gdy podrozdział nie ma własnej – najbliższa wyżej, która ma go na liście */
+  function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; if (r || K[0]) return r || K[0].id; const L = pasujace(id); for (const k of kotwice) if (k.y <= y && L.includes(k.id)) r = k.id; return r || L[0] || null; }
 
   let raf = 0, tZap = 0; const naScroll = () => { if (czynna && R && !raf) raf = requestAnimationFrame(() => { raf = 0; krok(); }); };
   addEventListener('scroll', naScroll, { passive: true });
@@ -108,7 +108,7 @@
   /* ==== panel ryciny ==== */
   function pokaz(id) { if (!R.ryc[id]) return; clearTimeout(tPokaz); const zmiana = widac !== id; widac = id; const r = R.ryc[id]; el.podpis.innerHTML = `<span>${r.podpis}</span>`; el.podpis.scrollTop = 0; strzalki(); if (zmiana) O.pokaz(r); }
   /** strzałka w stronę ryciny pasującej do tekstu jest wypełniona, gdy automat stoi */
-  function strzalki() { const i = R.kol.indexOf(widac), c = R.kol.indexOf(cel); $$('[data-ryc]', el.ryc).forEach(b => { const d = +b.dataset.ryc; b.disabled = !R.kol[i + d]; b.classList.toggle('wroc', !auto && c >= 0 && Math.sign(c - i) === d); }); el.ryc.dataset.nr = i >= 0 ? `${i + 1} z ${R.kol.length}` : ''; el.ryc.dataset.auto = auto ? 1 : 0; }
+  function strzalki() { const i = R.kol.indexOf(widac), c = R.kol.indexOf(cel); $$('[data-ryc]', el.ryc).forEach(b => { const d = +b.dataset.ryc; b.disabled = !R.kol[i + d]; b.classList.toggle('nt-powrot', !auto && c >= 0 && Math.sign(c - i) === d); }); el.ryc.dataset.nr = i >= 0 ? `${i + 1} z ${R.kol.length}` : ''; el.ryc.dataset.auto = auto ? 1 : 0; }
   /** ręczne przełączenie: automat zostaje tylko wtedy, gdy nowa rycina też pasuje do czytanego podrozdziału */
   function przelacz(d) { const id = R.kol[R.kol.indexOf(widac) + d]; if (!id) return; auto = pasujace(miejsca[sek].id).includes(id); pokaz(id); }
 

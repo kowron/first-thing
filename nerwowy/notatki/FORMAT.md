@@ -117,7 +117,7 @@ Rycinę opisuje się **w miejscu, przy którym ma się pokazać**: po akapicie, 
 
 - Pierwszy wiersz: id ryciny i podpis – po polsku, z łaciną głównej struktury; jedno–dwa zdania, co widać i skąd się patrzy. Bez lat i nazwisk.
 - Opis to wiersze `pole: wartość` z wcięciem 2 spacji, zaraz pod spodem.
-- `nalezy` – **lista podrozdziałów, do których rycina pasuje** (id z tego rozdziału). Podrozdział, w którym stoi, jest na liście zawsze, nie trzeba go wpisywać. Od tej listy zależy automat: w tych podrozdziałach rycina liczy się jako „pasująca do czytanego tekstu”. Podrozdział bez własnej ryciny dostaje pierwszą, która go wymienia.
+- `nalezy` – **lista podrozdziałów, do których rycina pasuje** (id z tego rozdziału). Podrozdział, w którym stoi, jest na liście zawsze, nie trzeba go wpisywać. Od tej listy zależy automat: w tych podrozdziałach rycina liczy się jako „pasująca do czytanego tekstu”. Podrozdział bez własnej ryciny dostaje najbliższą z tych, które go wymieniają i stoją wyżej, a gdy takiej nie ma – pierwszą niżej.
 - Ta sama rycina drugi raz w tym rozdziale: samo `@rycina rdzen-stozek` (bez podpisu i opisu). Panel do niej wraca, a na telefonie stoi krótki odnośnik.
 
 ### (a) `rodzaj: plansza` – gotowy widok atlasu 3D
