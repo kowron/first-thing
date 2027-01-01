@@ -31,7 +31,7 @@ for pl, p, r in (('brzeg przedni móżdżku', (30, -66, 1514), 4), ('brzeg tylny
 # ——— pola czucia somatycznego ———
 def pole(id, f, kol):
     q = W.przytnij(C_[0], C_[1], f(C_[0]), C_[2], 0.); u = np.clip(f(q[0])/1.3, 0, 1); i = 'mz-'+id; O.bryla(pl_(id), q[0][:, :3]+q[2][:, :3]*.07, q[1], n=q[2][:, :3], a=q[0][:, 3], w=u*u*(3-2*u), barwa=MZ, barwa2=kol, bryla_=i, mat='tkanka', strona='L+P', czesc=True, poziom=4); O.B[i]['n'] = MZ; return i
-P1 = pole('pole-czucia-somatycznego-i-mozdzku', lambda p: (lambda x, th, R: np.minimum(np.minimum((th-58)*dg*R, (granica('gorna-tylna', x)-3-th)*dg*R), 21-.12*(th-60)*.4-np.abs(x)))(*wsp(p)), '#BE8571'); P2 = pole('pole-czucia-somatycznego-ii-mozdzku', lambda p: (lambda x, th, R: np.minimum(np.minimum((th-197)*dg*R, (262-th)*dg*R), np.minimum(20-np.abs(x), 30-0*x)))(*wsp(p)), '#AC8A7C')
+P1 = pole('pole-czucia-somatycznego-i-mozdzku', lambda p: (lambda x, th, R: np.minimum(np.minimum((th-58)*dg*R, (granica('gorna-tylna', x)-3-th)*dg*R), 21-.12*(th-60)*.4-np.abs(x)))(*wsp(p)), '#BE8571'); P2 = pole('pole-czucia-somatycznego-ii-mozdzku', lambda p: (lambda x, th, R: np.minimum(np.minimum((th-197)*dg*R, (262-th)*dg*R), np.minimum(20-np.abs(x), 30-0*x)))(*wsp(p)), '#967668')
 # cały robak jako zamknięta bryła: zapala się dopiero po wskazaniu robaka (płaciki to tylko skorupki powierzchni)
 q = robak_caly(); O.dolacz('robak móżdżku', 'mz-robak-caly', q[0], q[1], n=q[2], a=q[3], mat='tkanka', strona='L+P', czesc=True); O.B['mz-robak-caly'].update(n=MZ, barwa=MZ)
 O.pola_ciecia = getattr(O, 'pola_ciecia', {}); PS = posrodek_wycinek(O, 'mz4-', CZWARTA, (-96, -8), (1462, 1550), .1); PSW = list(PS.values())          # przekrój pośrodkowy z otwartą komorą czwartą, ten sam co w okolicy komór
