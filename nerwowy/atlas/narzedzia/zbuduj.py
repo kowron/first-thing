@@ -22,7 +22,7 @@ from cialo import ATLAS, REPO, ROB, SCRATCH, dlugosci, na_osi
 from nerwy import GOTOWE, DANE, MOJE, lacina, odbicie, pliki_gotowe, skrot, slug, zapisz_plik
 
 PACZKI = WSPOLNE = ATLAS/'silnik/paczki'; PROBA = SCRATCH/'nerw/atlas/proba'; WYJSCIE = ATLAS/'silnik/wyjscie'
-PRZYCISK_POMIARU = True                                                    # „Pomiar płynności” na ekranie startowym: wydanie robocze. WERSJA KOŃCOWA: False (i zbudować od nowa)
+PRZYCISK_POMIARU = False                                                   # „Pomiar płynności” na ekranie startowym: wydanie robocze. WERSJA KOŃCOWA: False (i zbudować od nowa)
 KAT = None                                                                 # katalog autora okolicy; None = wspólne wyniki
 def gotowe(): return pliki_gotowe(KAT)
 KROK, KROK_R = .05, .04                                                    # zapis: mm na jednostkę (oś, promień) – tak samo w silnik/src/dane.js
