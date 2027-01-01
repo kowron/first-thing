@@ -722,3 +722,9 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Propozycje na później (nie robione): mniejsze obrazy nosa i skóry (po ok. 1 MB), lżejsze siatki języka, powiek i ucha, teksty kart dociągane po wejściu.
 - Dopiski: do pomocnika od wyboru – stara usterka „po krzyżyku” w Splocie ramiennym; do pomocnika od powłoki – czytelność napisów leżących na jasnej kości (centralnie).
 - Punkty: 6/7 (komory 2; wybór 2; powłoka–schematy, usterki danych po 1). Wolny punkt czeka na komory – wtedy grafik na ostatnie resztki wyglądu (nos i mięsień skroniowy w Twarzy, drogi długie, rdzeń).
+
+### 01.01 05:58 – usterki danych oddane; ruszył ostatni grafik
+- Usterki danych (`4a28c2b`): w Oczodole wiszący pęk to włókna prawego nerwu wzrokowego – preparat pokazuje lewy oczodół, więc `moje=1`; pień nerwu wydłużony, żeby nie sterczały włókna. Punkt 8 przeglądu 5B („Nerwy węchowe” podmieniają preparat) był błędem skryptu przeglądu – wybór z wnętrza nosa zostaje w preparacie. Komentarz w źródłach był już przepisany (`4af6a1c`), kontrola tekstu na źródłach 0.
+- Zgłoszone dalej: Podstawa czaszki – wachlarze włókien za końcami nerwu wzrokowego (do grafika); Twarz · mapa skóry – nerwy z listy leżą na wierzchu skóry (ten sam rodzaj co punkt 7, pomocnik od wyboru); struna bębenkowa w Szczęce nadal niewidoczna (pomocnik od wyboru).
+- Ostatni grafik (średni wysiłek, 2 pkt): mięśnie wyrazowe (nos, mięsień skroniowy), drogi długie, rdzeń i wnętrze rdzenia, wachlarze w Podstawie czaszki.
+- Punkty: 7/7 (komory 2; wybór 2; wygląd–resztki 2; powłoka–schematy 1). Po nich: wysyłka przedkońcowa i koniec.
