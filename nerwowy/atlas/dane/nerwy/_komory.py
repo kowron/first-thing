@@ -41,3 +41,12 @@ def posrodek4(O, przed, bez=()):
     for k in ('c-pokrywa', 'c-srodmozgowie', 'c-most', 'c-rdzen', 'c-zaslona-gorna', 's-komora-czwarta', 's-wodociag'): C[k] = B[k]
     for b in C.values(): b['u'] = np.asarray(b['u'])*a[2:]*a[:2]
     return posrodek(O, przed, bez, C)
+def posrodek_wycinek(O, przed, czesci, y, z, px=.08, jakosc=76):
+    """część przekroju pośrodkowego w okolicy, w której jest tylko jednym z widoków: obraz okolicy to wycinek (y od–do, z od–do w mm) o oczku px. Bryły są schowane, dopóki widok ich nie poda. Zwraca {część: identyfikator}"""
+    import io, numpy as np; from PIL import Image; I = Image.open(Path(__file__).parent/'bryly/komory_posrodek_obraz.webp').convert('RGBA'); W, H = I.size; B = wczytaj_tk('komory_posrodek'); SZ, WY = W*.08, H*.08
+    a, b = (-8-y[1])/SZ, (-8-y[0])/SZ; c, d = (z[0]-1461.5)/WY, (z[1]-1461.5)/WY; w = I.crop((int(round(a*W)), int(round((1-d)*H)), int(round(b*W)), int(round((1-c)*H)))); w = w.resize((int(w.width*.08/px), int(w.height*.08/px)), Image.LANCZOS) if px != .08 else w; f = io.BytesIO(); w.save(f, 'WEBP', quality=jakosc, alpha_quality=50, method=6, exact=True); O.obraz(f.getvalue(), .22); C = {k: B[k] for k in czesci}
+    for q in C.values(): u = np.asarray(q['u']); q['u'] = np.clip((u-[a, c])/[b-a, d-c], 0, 1)
+    R = posrodek(O, przed, (), C); O.widok['tlo'].update(dict.fromkeys(R.values(), 'brak')); return R
+# ściany komory zawsze razem z tym, co ją otacza: sam zarys jamy ze zrostem przypomina głowę zwierzęcia
+SRODEK3 = [*SCIANY3, 'c-zrost', 'c-cialo-modzelowate', 'c-przegroda', 'c-plat-przedni', 'c-plat-tylny', 'c-szypula', 'c-sklepienie', 's-velum', 'c-spoidlo-przednie', 'c-blaszka-krancowa', 'c-skrzyzowanie', 'c-dno', 's-sutkowate', 'c-spoidlo-uzdeczek', 'c-spoidlo-tylne', 'c-szyszynka', 'c-pokrywa', 'c-srodmozgowie', 'c-most', 'c-zaslona-gorna', 's-wodociag', 's-komora-czwarta']
+TAKZE3 = ['zrost-miedzywzgorzowy', 'cialo-modzelowate', 'przegroda-przezroczysta', 'plat-przedni-przysadki', 'plat-tylny-przysadki', 'szypula-przysadki', 'sklepienie', 'tkanka-naczyniowkowa-komory-trzeciej', 'spoidlo-przednie', 'blaszka-krancowa', 'skrzyzowanie-wzrokowe', 'guz-popielaty', 'ciala-suteczkowate', 'spoidlo-uzdeczek', 'spoidlo-tylne', 'szyszynka', 'zaslona-rdzeniowa-gorna']

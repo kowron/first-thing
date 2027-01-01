@@ -19,7 +19,7 @@ O = Okolica('miedzymozgowie', 'Międzymózgowie z zewnątrz', widok=dict(
 def b(pl, klucz, mat='jadro', strona='S', **kw): v, t, n = (B[klucz][k] for k in 'vtn'); return O.bryla(pl, v, t, n=n, mat=mat, strona=strona, **kw)
 def druga(pl, id, klucz, **kw): v, t, n = (B[klucz][k] for k in 'vtn'); O.dolacz(pl, id, v, t, n=n, **{'strona': 'L+P', 'mat': 'jadro', 'zr': 'allen', **kw}); O.B[id]['n'] = pl          # nazwa daje bryle naturalną barwę
 druga('wzgórze', 'wzgorze-z-zewnatrz', 'wzg-reszta', czesc=True, barwa='#D3AFA8'); druga('poduszka wzgórza', 'poduszka-z-zewnatrz', 'wzg-poduszka', czesc=True, barwa='#A9849A'); b('guzek przedni wzgórza', 'wzg-guzek', strona='L+P', czesc=True, zr='allen', barwa='#F1D6CC')
-druga('komora trzecia', 'komora-trzecia-odlew', 'komora-trzecia-odlew', strona='S', mat='plyn', zr='bp3d')
+druga('komora trzecia', 'komora-trzecia-odlew', 'komora-trzecia-odlew', strona='S', mat='plyn', zr='bp3d'); O.B['komora-trzecia-odlew'].update(n='#8AAAB3', barwa='#8AAAB3')          # odlew w barwie przejrzystej żywicy, jak w okolicy komór
 P = dict(zr='bp3d')
 b('zrost międzywzgórzowy', 'zrost', **P)
 b('prążek rdzenny wzgórza', 'prazek-rdzenny', 'wlokna', 'L+P', prazki='przod-tyl'); b('taśma wzgórza', 'tasma-wzgorza', 'wlokna', 'L+P', barwa='#D9A86C')
