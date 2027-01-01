@@ -80,7 +80,7 @@ Niektóre neuryty wychodzą z układu ośrodkowego: jedne tworzą nerwy ruchowe,
 
 Komórki samego rdzenia kręgowego dzieli się jeszcze inaczej – według tego, dokąd biegnie ich akson: na korzeniowe, sznurowe i wewnętrzne. Opisuje je podrozdział o [komórkach i jądrach rdzenia](12-rdzen#jadra).
 
-~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona miejsca między komórkami nerwowymi a ich wypustkami, tworzy dla nich zrąb i pośredniczy w wymianie materii między nimi a krwią. Jedna z odmian gleju, [wyściółka](12-rdzen#poziomy), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym.
+~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona przestrzenie, które zostają między komórkami nerwowymi i ich wypustkami, stanowi ich zrąb, a wymiana materii pomiędzy nimi a krwią odbywa się za jej pośrednictwem. Jedna z odmian gleju, [wyściółka](12-rdzen#poziomy), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym.
 
 ## Odruch i łuk odruchowy (s. 1–3) {#odruch}
 @pojecie receptor | receptora, receptory, receptorów, receptorem, receptorze, receptorami
@@ -102,7 +102,7 @@ Pod wpływem bodźca w receptorze i w komórkach nerwowych powstaje **impuls** �
 4. **neuron odśrodkowy** („ruchowy”) – pobudza narząd wykonawczy,
 5. **narząd wykonawczy** (efektor).
 
-U kręgowców łuk ma zasadniczo co najmniej dwa neurony: dośrodkowy i odśrodkowy. Na samych dwóch neuronach opierają się jednak tylko niektóre odruchy. Przeważnie między nie włącza się jeden neuron kojarzeniowy albo większa ich liczba, więc w odruchu biorą zwykle udział całe łańcuchy neuronów.
+U kręgowców łuk ma zasadniczo co najmniej dwa neurony: dośrodkowy i odśrodkowy. Na samych dwóch neuronach opierają się jednak tylko niektóre odruchy. Przeważnie między nie włącza się jeden neuron kojarzeniowy albo większa ich liczba, dlatego odruch angażuje na ogół całe łańcuchy neuronów.
 
 @rycina luk-odruchowy | Dwa łuki odruchowe: z dwóch neuronów (*neurocyti*) i z neuronem kojarzeniowym między dośrodkowym a odśrodkowym. Od receptora do narządu wykonawczego.
   rodzaj: schemat
