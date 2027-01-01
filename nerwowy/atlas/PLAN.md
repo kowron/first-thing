@@ -715,3 +715,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowy pomocnik (średni wysiłek, 1 pkt): trzy usterki danych – pęk włókien w Oczodole, „Nerwy węchowe” podmieniające preparat nosa, komentarz w źródłach.
 - Punkty: 7/7 (komory 2; wybór 2; waga, powłoka–schematy, usterki danych po 1).
 - Kolejka: grafik na wygląd (nos i mięsień skroniowy w Twarzy, drogi długie, rdzeń) po komorach; wysyłka przedkońcowa.
+
+### 01.01 04:52 – przegląd wagi oddany
+- `44e957e` (dawny lokalny `a90ec22`): niewyrosłe odcinki nerwów i druga strona ciała spoza kadru nie idą do karty graficznej. Na tablecie z 528 stanów ponad budżet było 10, został 1 (Tętnice mózgowia, „naczynia”: 472 tys.). Warstwa „mięśnie”: układ autonomiczny 581 → 404 tys., cała postać 556 → 376, tułów 543 → 434, szyja głęboka 479 → 329. Telefon: tułów „mięśnie” 640 → 484 (po przybliżeniu 520) – jedyne miejsce wyraźnie ponad budżet.
+- Obraz przed/po porównany w 100 stanach – bez widocznych różnic. Pomiary: `waga/pomiar-przed.md`, `waga/pomiar-po.md` (scratch).
+- Propozycje na później (nie robione): mniejsze obrazy nosa i skóry (po ok. 1 MB), lżejsze siatki języka, powiek i ucha, teksty kart dociągane po wejściu.
+- Dopiski: do pomocnika od wyboru – stara usterka „po krzyżyku” w Splocie ramiennym; do pomocnika od powłoki – czytelność napisów leżących na jasnej kości (centralnie).
+- Punkty: 6/7 (komory 2; wybór 2; powłoka–schematy, usterki danych po 1). Wolny punkt czeka na komory – wtedy grafik na ostatnie resztki wyglądu (nos i mięsień skroniowy w Twarzy, drogi długie, rdzeń).
