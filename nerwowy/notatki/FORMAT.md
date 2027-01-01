@@ -139,7 +139,7 @@ Suwak, trzy odmiany:
 | Zapis | Działanie |
 |---|---|
 | `suwak: rozsun` | złożone ↔ rozłożone. Okolice, które umieją to same, są oznaczone w `--okolice` słowem „rozsuwa”. Inne trzeba opisać: `rozsun: bryla=0,0,20; inna-bryla=15,0,0` (przesunięcie w mm: w lewo, do tyłu, w górę) |
-| `suwak: warstwy` + `kroki: kanal „w kanale”; bez „bez kręgów”; szyja „odcinek szyjny”` | kolejne przystanki: węzeł nici albo `widok/węzeł`, albo `widok/` (sam widok); 2–6 przystanków z krótką nazwą w cudzysłowie |
+| `suwak: warstwy` + `kroki: kanal „w kanale”; bez „bez kręgów”; szyja „odcinek szyjny”` | kolejne przystanki: węzeł nici albo `widok/węzeł`, albo `widok/` (sam widok); 2–6 przystanków z krótką nazwą w cudzysłowie. Widoki oznaczone w `--okolice` słowami „bez warstw” na węzły nie reagują – suwak byłby martwy (`sprawdz.py` to zgłasza) |
 | `suwak: krycie` + `kryte: opona-twarda, pajeczynowka` | płynne znikanie podanych struktur (brył), żeby odsłonić to, co pod nimi; `napisy: „z oponą” „bez opony”` – podpisy końców |
 
 ### (b) `rodzaj: schemat` – rysunek z atlasu

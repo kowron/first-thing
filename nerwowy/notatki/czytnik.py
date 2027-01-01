@@ -72,7 +72,7 @@ class Rozdzial:
         R.plik = Path(plik); R.id = R.plik.stem; R.probny = R.id.startswith('_'); R.bledy, R.uwagi = [], []; R.t = R.sub = R.zrodlo = R.dzial = ''; R.sek, R.ryc, R.kol, R.pojecia, R.odn, R.wiersze = [], {}, [], [], [], []; R.ids = {}; R.donikad = set()
         R.czytaj(R.plik.read_text(encoding='utf-8'))
     def blad(R, n, t): R.bledy.append((n, t))
-    def uwaga(R, n, t): R.uwagi.append((n, t))
+    def uwaga(R, n, t): (n, t) in R.uwagi or R.uwagi.append((n, t))
 
     def naglowek(R, t, n):
         m = re.search(r'\s*\{#([^}]*)\}\s*$', t); id = None
@@ -274,6 +274,8 @@ class Rozdzial:
             return True
         def sprG(x, k, v=None):
             W = [g['id'] for g in (wid.get(v) or {}).get('nic') or []] or wez
+            v = v or next(iter(wid), None); m = [a for a, w in wid.items() if w.get('gleb') is not False]
+            if (wid.get(v) or {}).get('gleb') is False: R.uwaga(P[k][1], f'rycina {id}: w widoku „{v}” warstwy nic nie zmieniają (suwak byłby martwy); działają w: {", ".join(m) or "żadnym"} – zmień pole widok albo daj krok „widok/warstwa”')
             if x not in W: B(f'okolica {ok} nie ma warstwy „{x}”; są: {", ".join(W) or "żadnej"}', k)
         if war('widok') and sprW(war('widok'), 'widok'): o['wid'] = war('widok')
         if war('warstwa'): o['war'] = war('warstwa'); sprG(o['war'], 'warstwa', o.get('wid'))

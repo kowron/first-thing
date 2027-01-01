@@ -14,6 +14,7 @@ Jak pisać źródła: `FORMAT.md`. Wymagania właściciela: `../UWAGI_DO_NOTATEK
 | `../robocza/final/src/notatki_rycina.js` | okienko ryciny: obraz, schemat, plansza; jedna scena 3D |
 | `../atlas/silnik/src/pamiec.js` | `atlas.oproznij(trójkąty)` – oddawanie paczek, których okolica nie potrzebuje |
 | `proby/zakladka.mjs` | próba całej zakładki na czterech ekranach i pamięci |
+| `proby/ryciny.mjs` | arkusz wszystkich rycin rozdziału tak, jak widać je w panelu – do kontroli treści |
 
 Kolejność: `python3 notatki/zbuduj.py` → `python3 robocza/final/zbuduj.py` → `python3 atlas/narzedzia/zbuduj.py wydanie` (bierze także katalog `notatki/`). Po zmianie samej treści wystarczy pierwsze polecenie i podmiana katalogu `notatki/`.
 

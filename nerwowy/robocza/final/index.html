@@ -4847,7 +4847,8 @@ window.NERWOWY_RYCINY = (function () {
     function rozmiar() { if (!sch || !pole.clientWidth) return; const E = ekran(pole.clientWidth, pole.clientHeight, pelna, sch.droga); uloz(sch.k, E); sch.x.rozmiar(E.e); }
     const ob = new ResizeObserver(rozmiar); ob.observe(pole);
     return {
-      pokaz, rozmiar, get teraz() { return akt; }, pole,
+      pokaz, rozmiar, przygotuj: narysujSuwak,      // przygotuj: suwak ma swoje miejsce, zanim rycina się wczyta
+       get teraz() { return akt; }, pole,
       pelna(t) { pelna = t; rozmiar(); },
       motyw(m) { motyw = m; if (sch) { sch.x.motyw && sch.x.motyw(m); const e = pole.querySelector('.nt-sch'); e.classList.toggle('an-noc', m === 'noc'); e.classList.toggle('an-dzien', m !== 'noc'); } if (Scena.czyja === pole && Scena.A) Scena.A.motyw(m); },
       schowaj() { nr++; if (akt && akt.r === 'plansza') Scena.odloz(pole); sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch, .nt-czeka').forEach(e => e.remove()); akt = null; },
@@ -4906,7 +4907,7 @@ window.NERWOWY_RYCINY = (function () {
       <button type="button" class="nt-tematy-otworz szklo mleko" data-nt="tematy">${IK.lista}<span>Tematy</span></button>
       <article class="nt-tekst tafla szklo" tabindex="-1"></article></div>`;
     el = { nt: $('.nt', panel), lewa: $('.nt-lewa', panel), tematy: $('.nt-tematy', panel), lista: $('.nt-lista', panel), ryc: $('.nt-ryc', panel), okno: $('.nt-okno', panel), podpis: $('.nt-podpis', panel), tekst: $('.nt-tekst', panel) };
-    O = RY.okienko(el.okno, { motyw: motyw() }); new ResizeObserver(() => { if (czynna) mierz(); }).observe(el.tekst); ustawUklad();
+    O = RY.okienko(el.okno, { motyw: motyw() }); new ResizeObserver(() => { if (!czynna || !R) return; mierz(); const o = otwarte; if (o && o.id === R.id && !ruszone && performance.now() - o.t < 2500) { if (o.z) zapis.m[o.id] = o.z; naMiejsce(o.doSek); } }).observe(el.tekst);      /* krój pisma bywa gotowy dopiero po ustawieniu miejsca */ ustawUklad();
   }
   function ustawUklad() {
     const u = ktoryUklad(); if (u === uklad || !el.nt) return; const byl = uklad; uklad = u; for (const k of ['bok', 'pion', 'tel']) el.nt.classList.toggle('nt-' + k, k === u); if (!byl) return;
@@ -4923,7 +4924,7 @@ window.NERWOWY_RYCINY = (function () {
     el.tekst.innerHTML = `<header class="nt-tytul"><p>${DZIALY[S.dzial] || ''}${S.probny ? '<b class="nt-proba">treść próbna</b>' : ''}</p><h2>${bezp(S.t)}</h2>${S.sub ? `<p class="nt-pod">${bezp(S.sub)}</p>` : ''}${S.zrodlo ? `<small>${bezp(S.zrodlo)}</small>` : ''}</header>` +
       R.sek.map(s => `<section class="nt-sek p${s.p}${s.male ? ' male' : ''}" data-sek="${s.id}"><div class="nt-nagl"><h${s.p + 1}>${s.t}${s.s ? ` <small>${s.s}</small>` : ''}</h${s.p + 1}>${plakietka(s.baza)}</div>${s.html || ''}</section>`).join('') +
       (nast ? `<button type="button" class="przejdz nt-dalej" data-rozdz="${nast.id}"><span>Następny rozdział: <b>${bezp(nast.t)}</b></span>${STRZP}</button>` : '');
-    spis(); naTelefon(); mierz(); naMiejsce(doSek);
+    spis(); naTelefon(); mierz(); naMiejsce(doSek); ruszone = false; otwarte = { id, doSek, z: zapis.m[id] && zapis.m[id].slice(), t: performance.now() };
   }
   function spis() {
     let dz = ''; el.lista.innerHTML = SPIS.r.map(r => { const tu = r.id === R.id, n = dz !== r.dzial ? `<h3>${DZIALY[dz = r.dzial] || ''}</h3>` : ''; return `${n}<div class="nt-rozdz${tu ? ' tu' : ''}"><button type="button" data-rozdz="${r.id}"${tu ? ' aria-expanded="true"' : ''}>${bezp(r.t)}${r.sub ? `<small>${bezp(r.sub)}</small>` : ''}</button>${tu ? `<ol>${r.sek.map(s => `<li class="p${s.p}${s.male ? ' male' : ''}"><button type="button" data-do="#${s.id}"><span>${bezp(s.t)}</span>${s.baza ? `<i class="kropla">${razem(s.baza)}×</i>` : ''}</button></li>`).join('')}</ol>` : ''}</div>`; }).join('');
@@ -4944,6 +4945,7 @@ window.NERWOWY_RYCINY = (function () {
   /** rycina dla tego miejsca: ostatnia, którą się minęło w tym podrozdziale, a przed pierwszą – pierwsza w nim; gdy podrozdział nie ma własnej – najbliższa wyżej, która ma go na liście */
   function rycinaDla(id, y) { const K = kotwice.filter(k => k.sek === id); let r = null; for (const k of K) if (k.y <= y) r = k.id; if (r || K[0]) return r || K[0].id; const L = pasujace(id); for (const k of kotwice) if (k.y <= y && L.includes(k.id)) r = k.id; return r || L[0] || null; }
 
+  let ruszone = false, otwarte = null; for (const n of ['touchmove', 'wheel', 'keydown', 'pointerdown']) addEventListener(n, () => { ruszone = true; }, { passive: true, capture: true });
   let raf = 0, tZap = 0; const naScroll = () => { if (czynna && R && !raf) raf = requestAnimationFrame(() => { raf = 0; krok(); }); };
   addEventListener('scroll', naScroll, { passive: true });
   function krok() {
@@ -4989,7 +4991,7 @@ window.NERWOWY_RYCINY = (function () {
     for (const kot of $$('.nt-kot', el.tekst)) {
       const id = kot.dataset.r, r = R.ryc[id]; if ('znow' in kot.dataset) { kot.innerHTML = `<button type="button" class="nt-znow" data-do-ryc="${id}">Zobacz rycinę wyżej: <span>${r.podpis.replace(/<\/?i[^>]*>/g, '')}</span></button>`; continue; }
       const w = r.wym ? r.wym[0] / r.wym[1] : r.r === 'schemat' ? (r.wieza ? .52 : .82) : 1.05; kot.innerHTML = `<div class="nt-ryc nt-wtek"><div class="nt-okno" style="--wsp:${w}"><button type="button" class="nt-powieksz" aria-label="Powiększ rycinę"></button></div><footer><p class="nt-podpis"><span>${r.podpis}</span></p></footer><button type="button" class="nt-guzik nt-x" data-nt="zamknij" aria-label="Zamknij powiększenie">${IK.x}</button></div>`;
-      okna.push({ id, r, kot, okno: RY.okienko($('.nt-okno', kot), { motyw: motyw(), zostaw: 1 }) });
+      okna.push({ id, r, kot, okno: RY.okienko($('.nt-okno', kot), { motyw: motyw(), zostaw: 1 }) }); okna.at(-1).okno.przygotuj(r);
     }
     // rysunki wczytują się tuż przed wejściem na ekran; scena 3D jest jedna, więc dostaje ją plansza najbliżej środka ekranu, gdy przewijanie stanie
     ogladane = new IntersectionObserver(W => { for (const w of W) { const o = okna.find(x => x.kot === w.target); o.blisko = w.isIntersecting; if (o.r.r !== 'plansza') { if (o.blisko) o.okno.pokaz(o.r); else if (o.r.r === 'schemat') o.okno.schowaj(); } } plansze(); }, { rootMargin: '300px 0px' }); okna.forEach(o => ogladane.observe(o.kot));

@@ -11,7 +11,7 @@ def sciaga(co, s):
     if co == '--okolice':
         for k, o in C.okolice().items():
             if not tr(k, o.get('n')): continue
-            print(f'\n{k}  {o.get("n")}' + ('  · rozsuwa' if o.get('rozsun') else '')); [print(f'    widok {w["id"]:<34} {w.get("n") or ""}') for w in o.get('widoki') or []]
+            print(f'\n{k}  {o.get("n")}' + ('  · rozsuwa' if o.get('rozsun') else '')); [print(f'    widok {w["id"]:<34} {w.get("n") or ""}' + ('  (bez warstw)' if w.get('gleb') is False else '')) for w in o.get('widoki') or []]
             if o.get('glebokosc'): print('    warstwy: ' + ' · '.join(f'{g["id"]} ({g.get("n")})' for g in o['glebokosc']))
             print('    nazwy: ' + ', '.join(o.get('pod') or []))
     elif co == '--schematy': [print(f'{k:<44} {q["tytul"]}  [{q["grupa"]}]') for k, q in C.schematy().items() if tr(k, q['tytul'], q['grupa'])]

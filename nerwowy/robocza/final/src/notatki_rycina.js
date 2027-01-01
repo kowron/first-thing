@@ -103,7 +103,8 @@ window.NERWOWY_RYCINY = (function () {
     function rozmiar() { if (!sch || !pole.clientWidth) return; const E = ekran(pole.clientWidth, pole.clientHeight, pelna, sch.droga); uloz(sch.k, E); sch.x.rozmiar(E.e); }
     const ob = new ResizeObserver(rozmiar); ob.observe(pole);
     return {
-      pokaz, rozmiar, get teraz() { return akt; }, pole,
+      pokaz, rozmiar, przygotuj: narysujSuwak,      // przygotuj: suwak ma swoje miejsce, zanim rycina się wczyta
+       get teraz() { return akt; }, pole,
       pelna(t) { pelna = t; rozmiar(); },
       motyw(m) { motyw = m; if (sch) { sch.x.motyw && sch.x.motyw(m); const e = pole.querySelector('.nt-sch'); e.classList.toggle('an-noc', m === 'noc'); e.classList.toggle('an-dzien', m !== 'noc'); } if (Scena.czyja === pole && Scena.A) Scena.A.motyw(m); },
       schowaj() { nr++; if (akt && akt.r === 'plansza') Scena.odloz(pole); sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch, .nt-czeka').forEach(e => e.remove()); akt = null; },
