@@ -396,7 +396,7 @@ Przez nakrywkę przebiegają, przeważnie podłużnie, drogi nerwowe. Należą d
 
 Obok niej biegną włókna **wstęgi rdzeniowej**, czyli drogi rdzeniowo-wzgórzowej, i **wstęgi trójdzielnej**, czyli drogi jądrowo-wzgórzowej. Trójdzielna w moście jest jeszcze odrębnym pęczkiem i dopiero w śródmózgowiu zbliża się do przyśrodkowej.
 
-**Wstęga boczna** zawiera głównie włókna drogi słuchowej. Już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Pozostałe włókna nie kończą się tu: ramieniem wzgórka dolnego zdążają aż do ciała kolankowatego przyśrodkowego.
+**Wstęga boczna** zawiera głównie włókna drogi słuchowej. Już od górnego odcinka mostu zagina się ku tyłowi. Stopniowo oddala się od wstęgi przyśrodkowej i kieruje do jądra wzgórka dolnego. Część jej włókien się tam kończy. Pozostałe włókna ramieniem wzgórka dolnego zdążają dalej, aż do ciała kolankowatego przyśrodkowego.
 
 ~ W śródmózgowiu dołącza do niej droga rdzeniowo-pokrywowa. Niżej jej włókna biegną razem z drogą rdzeniowo-wzgórzową.
 
