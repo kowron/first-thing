@@ -104,7 +104,7 @@ export const WYGLAD = {
   },
 
   // grubość nerwów na ekranie: z daleka co najmniej minPx (promień; ×2 = szerokość nici), z bliska prawdziwa
-  grubosc: { mnoznik: 1, minPx: { telefon: .92, tablet: 1, komputer: .95 }, poziomy: { 1: 1, 2: .8, 3: .62, 4: .55 }, wybrany: 1.16, przygaszony: .72 },
+  grubosc: { mnoznik: 1, minPx: { telefon: 1.8, tablet: 1, komputer: .95 }, poziomy: { 1: 1, 2: .8, 3: .62, 4: .55 }, wybrany: 1.16, przygaszony: .72 },
 
   // kiedy pojawia się struktura o danym poziomie (poziomy pochodzą z rejestru struktur): krotność przybliżenia (1 = cała postać), od której zaczyna wyrastać, i ile razy dalej jest w pełni
   // wOkolicy – to samo po wejściu w okolicę, licząc od jej kadru: 0 = od razu
@@ -112,14 +112,15 @@ export const WYGLAD = {
 
   // NAPISY (WIZJA, p. 6): ile naraz i jak
   napisy: {
-    ile: { telefon: [5, 4, 5], tablet: [9, 7, 8], komputer: [9, 10, 14] },                                        // cała postać / wejście do okolicy / po zbliżeniu i po wyborze
+    ile: { telefon: [7, 8, 8, 6], tablet: [9, 7, 8], komputer: [9, 10, 14] },                                     // cała postać / wejście do okolicy / po zbliżeniu i po wyborze (telefon: osobno po wyborze, bo karta zajmuje pół ekranu). Telefon ma tyle, ile atlas żył: 6–8
     calosc: 'okolice',                                                                                            // na całej postaci: 'okolice' – nazwy, które prowadzą w głąb (dane/nerwy/okolice.json); 'nerwy' – nazwy głównych nerwów z rejestru
-    rozmiar: { telefon: 14, tablet: 15.5, komputer: 15.5 }, okolice: { telefon: 17.5, tablet: 20, komputer: 20 }, wybrany: { telefon: 17, tablet: 19, komputer: 19 },
+    telefonStrony: { 'nerw-posrodkowy': [-1, [-230, -95, 921]], 'rdzen-kregowy': [1], 'pien-wspolczulny': [1] },      // cała postać na telefonie (do przybliżenia 1,2): strona nazwy (-1 lewa, 1 prawa) i miejsce kropki
+    rozmiar: { telefon: 13, tablet: 15.5, komputer: 15.5 }, okolice: { telefon: 16, tablet: 20, komputer: 20 }, wybrany: { telefon: 17, tablet: 19, komputer: 19 },
     lam: { telefon: 20, tablet: 29, komputer: 29 },                                                               // nazwa dłuższa niż tyle znaków łamie się na dwie równe linie
     brzeg: { telefon: 10, tablet: 24, komputer: 28 }, odTematu: { telefon: 24, tablet: 46, komputer: 56 },        // px: od krawędzi ekranu i od tego, na co wskazują
     gora: { telefon: 70, tablet: 84, komputer: 84 }, dol: { telefon: 16, tablet: 24, komputer: 24 }, odstep: { telefon: 5, tablet: 9, komputer: 9 },
     linia: 1.1, tasma: 3.4, kropka: 4, pierscien: 2,                                                              // px: linia, jasna taśma pod nią, promień kropki, grubość jej obwódki
-    wRuchu: .2, przejscie: 220,                                                                                   // w ruchu napisy bledną i stoją w miejscu; po zatrzymaniu układają się od nowa
+    wRuchu: { telefon: .6, tablet: .2, komputer: .2 }, przejscie: 220,                                                                                   // w ruchu napisy bledną i stoją w miejscu; po zatrzymaniu układają się od nowa
   },
 
   // co się dzieje po wybraniu nerwu: jego mięśnie (krycie szkła; powyżej podanej liczby nie pokazują się wcale, np. dla całego splotu), pozostałe nerwy ('glowne' – tylko główne pnie jako porcelanowe nici; 'wszystkie'; 'brak'),
