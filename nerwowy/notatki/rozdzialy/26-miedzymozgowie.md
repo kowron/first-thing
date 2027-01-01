@@ -707,7 +707,7 @@ Sięgają tu także przednie części dwóch jąder, które leżą zasadniczo w 
   rodzaj: schemat
   schemat: s-niskowzgorze
 
-~ **Granice.** Przyśrodkowo i z przodu graniczy z podwzgórzem, od góry z istotą szarą wzgórza, a od strony dolno-bocznej z torebką wewnętrzną. Ze względu na wspólne pochodzenie i czynność zalicza się tu także [gałkę bladą](34-jadra-istota-biala#podzial-jader), oddzieloną od reszty torebką wewnętrzną, oraz pętlę soczewkową i konarową.
+~ **Granice.** Przyśrodkowo i z przodu graniczy z podwzgórzem, u góry sąsiaduje z istotą szarą wzgórza, natomiast dolno-boczną jego stronę ogranicza torebka wewnętrzna. Ze względu na wspólne pochodzenie i czynność zalicza się tu także [gałkę bladą](34-jadra-istota-biala#podzial-jader), oddzieloną od reszty torebką wewnętrzną, oraz pętlę soczewkową i konarową.
 
 **1. Jądro niskowzgórzowe** (*nucleus subthalamicus*), inaczej jądro podwzgórzowe (*nucleus hypothalamicus*) albo ciało Luysa (*corpus subthalamicum seu Luysi*), ma kształt spłaszczonego wrzeciona. Na przekroju czołowym wygląda jak dwuwypukła soczewka. Zalicza się je zwykle do układu pozapiramidowego. Ma barwę czerwonawą lub jasnobrunatną, bo jest gęsto unaczynione, a jego komórki zawierają barwnik. Połączenia nie są jeszcze dokładnie zbadane. Na pewno istnieją włókna, które łączą je:
 
