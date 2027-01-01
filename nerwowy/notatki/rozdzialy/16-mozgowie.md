@@ -84,7 +84,7 @@ Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opi
 | > 5. bruzda podstawna | *sulcus basilaris* | płytka, w płaszczyźnie pośrodkowej mostu |
 | > 6. wyniosłości piramidowe | *eminentiae pyramidales* | podłużne, po bokach bruzdy podstawnej |
 | > 7. konar środkowy móżdżku | *pedunculus cerebellaris medius* | w niego most przechodzi z boku, zwężając się |
-| **8. móżdżek** | *cerebellum* | z boku i ku tyłowi od rdzenia przedłużonego i mostu |
+| **8. móżdżek** | *cerebellum* | w stosunku do mostu i rdzenia przedłużonego: bocznie i z tyłu |
 | **CZĘŚĆ ŚRODKOWA** | | dół środkowy czaszki |
 | **9. odnogi mózgu** | *crura cerebri* | uwypuklają się tuż nad górną krawędzią mostu; są podstawą konarów mózgu (*pedunculi cerebri*) |
 | **10. dół międzykonarowy** | *fossa interpeduncularis* | między konarami mózgu |
@@ -123,7 +123,7 @@ Nerwów czaszkowych jest 12 par. Miejsca wyjścia większości z nich widać na 
 
 **V. Nerw trójdzielny** (*n. trigeminus*) wychodzi tam, gdzie most graniczy z konarem środkowym móżdżku. Widać tu dwie jego części. **Korzeń czuciowy** (*radix sensoria*), czyli część większa (*portio major*), wchodzi niżej i bardziej z boku. **Korzeń ruchowy** (*radix motoria*), czyli część mniejsza (*portio minor*), leży wyżej i bardziej przyśrodkowo.
 
-**VI. Nerw odwodzący** (*n. abducens*) wychodzi nad piramidą, na granicy mostu i rdzenia przedłużonego.
+**VI. Nerw odwodzący** (*n. abducens*) opuszcza mózgowie tuż nad piramidą, tam, gdzie most graniczy z rdzeniem przedłużonym.
 
 **VII. Nerw twarzowy** (*n. facialis*) wychodzi tam, gdzie spotykają się most, rdzeń przedłużony i konar środkowy móżdżku.
 
@@ -145,7 +145,7 @@ Nerw dodatkowy tworzą nie tylko korzenie czaszkowe, ale także **korzenie rdzen
 | **V. nerw trójdzielny** | *n. trigeminus* | granica mostu i konaru środkowego móżdżku |
 | > korzeń czuciowy | *radix sensoria* | większy, inaczej część większa (*portio major*); niżej i bardziej z boku |
 | > korzeń ruchowy | *radix motoria* | mniejszy, inaczej część mniejsza (*portio minor*); wyżej i bardziej przyśrodkowo |
-| **VI. nerw odwodzący** | *n. abducens* | nad piramidą, na granicy mostu i rdzenia przedłużonego |
+| **VI. nerw odwodzący** | *n. abducens* | powyżej piramidy, tam, gdzie most graniczy z rdzeniem przedłużonym |
 | **VII. nerw twarzowy** | *n. facialis* | pogranicze mostu, rdzenia przedłużonego i konaru środkowego móżdżku |
 | > nerw pośredni | *n. intermedius* | cienki; między nerwem twarzowym a przedsionkowo-ślimakowym |
 | **VIII. nerw przedsionkowo-ślimakowy** | *n. vestibulocochlearis* | nieco z boku od nerwu twarzowego, między konarem środkowym a dolnym móżdżku |
@@ -171,12 +171,12 @@ Za nimi leży móżdżek. Przecięta jest jego nieparzysta część, czyli **rob
 
 Przestrzeń, która dzieli móżdżek od mostu i rdzenia przedłużonego, to **komora czwarta** (*ventriculus quartus*). Jej strop wcina się ku tyłowi, w stronę móżdżku, i tworzy tak zwany **wierzch** (*fastigium*). Nad wierzchem jest jedna cienka blaszka – **zasłona rdzeniowa górna** (*velum medullare superius*). Pod nim leżą zasłona parzysta, czyli **zasłona rdzeniowa dolna** (*velum medullare inferius*), i [splot naczyniówkowy](#plyn-komory) komory czwartej (*plexus choroideus ventriculi quarti*).
 
-Ku górze komorę czwartą przedłuża wąski **wodociąg mózgu** (*aqueductus cerebri*). Do przodu od niego leżą konary mózgu, a ku tyłowi **blaszka pokrywy** (*lamina tecti*). Składa się ona z parzystych **wzgórków górnych** (*colliculi superiores*) i **dolnych** (*colliculi inferiores*).
+Ku górze komorę czwartą przedłuża wąski **wodociąg mózgu** (*aqueductus cerebri*). Ma przed sobą konary mózgu, za sobą natomiast **blaszka pokrywy** (*lamina tecti*). Składa się ona z parzystych **wzgórków górnych** (*colliculi superiores*) i **dolnych** (*colliculi inferiores*).
 
 ### Komora trzecia i to, co nad nią (s. 128–130) {#pos-trzecia}
 Ku przodowi wodociąg mózgu przechodzi w **komorę trzecią** (*ventriculus tertius*). W jej ścianie dolnej leżą części podwzgórza opisane już na [powierzchni podstawnej](#podstawa-srodkowa): ciała suteczkowate, guz popielaty z lejkiem i skrzyżowanie wzrokowe.
 
-Na ścianie bocznej widać prawie poziomą **bruzdę podwzgórzową** (*sulcus hypothalamicus*). Oddziela ona podwzgórze od leżącego nad nim **wzgórza** (*thalamus*). Powyżej bruzdy znajduje się owalny poprzeczny pomost istoty szarej, który łączy prawe wzgórze z lewym – **zrost międzywzgórzowy** (*adhesio interthalamica*).
+Na ścianie bocznej widać prawie poziomą **bruzdę podwzgórzową** (*sulcus hypothalamicus*). Oddziela ona podwzgórze od leżącego nad nim **wzgórza** (*thalamus*). Nad bruzdą prawe wzgórze łączy się z lewym owalnym, poprzecznym pomostem z istoty szarej; jest to **zrost międzywzgórzowy** (*adhesio interthalamica*).
 
 W ścianie tylnej widać **spoidło tylne** (*commissura posterior*) i **spoidło uzdeczek** (*commissura habenularum*), a za nimi gruczoł zwany **szyszynką** (*corpus pineale*). Ścianę przednią tworzy cienka **blaszka krańcowa** (*lamina terminalis*). U góry łączy się ona ze **spoidłem przednim** (*commissura anterior*).
 
@@ -209,7 +209,7 @@ Przednią część przestrzeni między ciałem modzelowatym a sklepieniem zamyka
 | > 16. blaszka krańcowa | *lamina terminalis* | cienka; tworzy ścianę przednią |
 | > 17. spoidło przednie | *commissura anterior* | łączy się z nim u góry blaszka krańcowa |
 | **18. sklepienie** | *fornix* | przebiega łukowato nad komorą trzecią |
-| > 19. otwór międzykomorowy | *foramen interventriculare* | z przodu, między wklęsłym brzegiem sklepienia a wzgórzem; po każdej stronie łączy komorę trzecią z boczną |
+| > 19. otwór międzykomorowy | *foramen interventriculare* | z przodu, w przestrzeni ograniczonej przez wzgórze i wklęsły brzeg sklepienia; po każdej stronie łączy komorę trzecią z boczną |
 | **20. ciało modzelowate** | *corpus callosum* | nad komorą trzecią; włókna spoidłowe łączące półkule mózgu |
 | **21. przegroda przezroczysta** | *septum pellucidum* | cienka; rozpięta z przodu między ciałem modzelowatym a sklepieniem |
 
