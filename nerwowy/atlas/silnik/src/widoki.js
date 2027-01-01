@@ -47,6 +47,8 @@ export const Widoki = {
   /** widok, w którym widać strukturę: bieżący, jeśli się nadaje, potem widok podstawowy, potem przekrój, na którym jest */
   widokDla(L, o = {}) {
     const W = this.widokiOkolicy(), teraz = this.widokTeraz(), q = (this.sk && this.okolicaTeraz()) || {}; if (!teraz) return null;
+    // pole widokWyb={struktura: widok albo [widoki]}: okolica sama mówi, w którym widoku strukturę naprawdę widać (malowany przekrój pośrodkowy zasłania wszystko, co leży z boku); wybór z listy otwiera pierwszy z nich, chyba że już jesteśmy w jednym z pozostałych
+    const wW = q.widokWyb && !/^(model|napis|lupa)$/.test(o.skad || '') && (x => x && [].concat(x))(L.map(S => q.widokWyb[S.id]).filter(Boolean).pop()); if (wW) return wW.includes(teraz.id) || !W.some(w => w.id === wW[0]) ? null : wW[0];
     // pole dookola= (preparat, który się obchodzi): struktura wybrana ze spisu, a zasłonięta z tej strony albo ukryta w tym widoku, otwiera widok, który ma ją w podpisach (dla nazwy zbiorczej: najwięcej jej części), a gdy żaden – ten z dookola=
     const ma = w => w !== teraz && !w.ciecie && L.some(S => this.widacS(S, w)), ile = w => (w.pod || []).filter(i => L.some(S => S.id === i)).length;
     const najlepszy = () => ([...W.slice(1), W[0]].filter(w => ma(w) && ile(w)).sort((x, y) => ile(y) - ile(x))[0] || W.find(w => w.id === q.dookola && ma(w)) || {}).id ?? null;
