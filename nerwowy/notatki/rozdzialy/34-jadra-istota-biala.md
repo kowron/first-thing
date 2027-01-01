@@ -232,7 +232,7 @@ W ciele migdałowatym są dwie części, **korowo-przyśrodkowa** i **podstawno-
 
 Jądra te różnią się budową, substancjami przekaźnikowymi, połączeniami i znaczeniem. W szczególności rozmaicie wpływają na **napędy i emocje**.
 
-@rycina cialo-migdalowate | Ciało migdałowate (*corpus amygdaloideum*) na przekroju czołowym: jądra części korowo-przyśrodkowej i podstawno-bocznej. W powiększeniu strona przyśrodkowa jest po prawej; numery nie odpowiadają tabeli.
+@rycina cialo-migdalowate | Ciało migdałowate (*corpus amygdaloideum*) na przekroju czołowym i jego jądra w powiększeniu, strona przyśrodkowa po prawej. Numery inne niż w tabeli.
   rodzaj: schemat
   schemat: s-cialo-migdalowate
   nalezy: migdalowate

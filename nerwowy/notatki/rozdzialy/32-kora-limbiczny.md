@@ -58,7 +58,7 @@ Pierwsza warstwa ma mało komórek, a dużo włókien. Przez ich sieć spełnia 
 
 Komórki olbrzymie warstwy V to **komórki Betza**. Wychodzą z nich grube włókna drogi korowo-rdzeniowej i korowo-jądrowej. Głęboką część warstwy VI niektórzy wyróżniają jako siódmą warstwę, wrzecionowatą (*lamina fusiformis*), czyli najbliższą (*lamina intima*). Od istoty białej nie odgranicza się ona zbyt ostro.
 
-@rycina warstwy-kory | Warstwy kory nowej (*neocortex*), powierzchnia u góry: typowa kora sześciowarstwowa, obok kora ruchowa (bezziarnista) i czuciowa (ziarnista). Numery w kółkach nie są numerami warstw.
+@rycina warstwy-kory | Warstwy kory nowej (*neocortex*): kora typowa, ruchowa (bezziarnista) i czuciowa (ziarnista). Numery w kółkach nie są numerami warstw.
   rodzaj: schemat
   schemat: s-warstwy-kory
   nalezy: warstwy
@@ -304,33 +304,33 @@ Czynność obu ośrodków znana jest z tego, co dzieje się po ich uszkodzeniu. 
 - **afazja czuciowa** może powstać po uszkodzeniu ośrodka Wernickego. Chory słyszy, ale nie rozumie mowy. Sam mówić potrafi, popełnia jednak wiele błędów, bo trudno mu dobierać słowa i brakuje mu kontroli słuchowej.
 @/male
 
-@rycina osrodki-mowy | Ośrodek ruchowy i czuciowy mowy na półkuli lewej, z boku. Pierwszy leży w zakręcie czołowym dolnym (*gyrus frontalis inferior*), drugi w tylnej części zakrętu skroniowego górnego i środkowego.
+@rycina osrodki-mowy | Ośrodek ruchowy mowy w zakręcie czołowym dolnym (*gyrus frontalis inferior*) i ośrodek czuciowy w płacie skroniowym; półkula lewa z boku.
   rodzaj: plansza
   okolica: o-osrodki-korowe
   widok: s-osrodki-mowy
 
 ### Ośrodki korowe – zestawienie (s. 353–360, 366) {#osrodki-tabela}
 @tabela Ośrodki korowe płatami, od przodu ku tyłowi
-| Ośrodek | Płat | Gdzie dokładnie | Pole | Czynność |
-| **1. pierwotna kora ruchowa** (M I) | czołowy | zakręt przedśrodkowy i płacik okołośrodkowy, przy bruździe środkowej | 4 | ruchy poszczególnych grup mięśni przeciwległej połowy ciała |
-| **2. kora przedruchowa** | czołowy | przednia część kory ruchowej | 6 | także ruchy kompleksowe |
-| **3. dodatkowe pole ruchowe** (M II) | czołowy | powierzchnia przyśrodkowa | – | ruchy po stronie przeciwległej, często też po tej samej |
-| **4. korowy ośrodek spojrzenia w bok** | czołowy | zakręt czołowy środkowy | część 8 | zwrot gałek ocznych i głowy w stronę przeciwległą |
-| **5. ośrodek ruchowy mowy** (Broca) | czołowy | tylna część zakrętu czołowego dolnego półkuli dominującej | 44, częściowo 45 | skoordynowane ruchy potrzebne do mówienia |
-| **6. asocjacyjna kora czołowa** | czołowy | większa część płata, przed korą ruchową | – | łączona z najbardziej złożonymi czynnościami intelektualnymi i uczuciowością wyższą |
-| **7. pierwotna kora czuciowa** (S I) | ciemieniowy | zakręt zaśrodkowy i sąsiednia część płacika okołośrodkowego | 3, 1, 2 | czucie ze skóry i narządów ruchu przeciwległej połowy ciała |
-| **8. wtórna kora czuciowa** | ciemieniowy | tuż za korą pierwotną | 5, 7 i 40 | bardziej złożona analiza bodźców czuciowych |
-| **9. drugie przedstawicielstwo czuciowe** (S II) | wieczko czołowo-ciemieniowe | z przodu twarz, z tyłu kończyna dolna | – | czucie, z mniej wyraźnym podziałem na okolice ciała |
-| **10. kora smakowa** | wieczko czołowo-ciemieniowe | powierzchnia ukryta w bruździe bocznej, przedłużenie zakrętu zaśrodkowego | 43 | smak |
-| **11. pierwotna kora słuchowa** | skroniowy | zakręty skroniowe poprzeczne, głównie przedni | 41 | słuch |
-| **12. wtórne pole słuchowe** | skroniowy | | 22 i 42 | słuch |
-| **13. ośrodek czuciowy mowy** (Wernickego) | skroniowy | tylna część zakrętu skroniowego górnego i środkowego półkuli dominującej | – | rozumienie mowy |
-| **14. pierwotna kora wzrokowa** | potyliczny | ściany bruzdy ostrogowej, klinek i zakręt językowaty | 17 | wzrok |
-| **15. wtórne pola wzrokowe** | potyliczny | wokół pola 17 | 18, 19 | wzrok |
-| **16. kora węchowa** | [węchomózgowie](#kora-wechowa) | pierwotna: istota dziurkowana przednia, prążki węchowe, zakręt półksiężycowaty i część okalającego; wtórna: zakręt hipokampa | wtórna: 28 | węch |
-| ~ zakręt kątowy i większa część płata skroniowego | ciemieniowy i skroniowy | kora asocjacyjna półkuli dominującej | | całościowa interpretacja informacji wzrokowych, słuchowych i czuciowych; wzorce pamięciowe |
-| ~ zakończenie drogi z narządu równowagi (prawdopodobnie) | skroniowy albo ciemieniowy | sąsiedztwo kory słuchowej albo dolna część zakrętu zaśrodkowego | dolna część 2 | równowaga |
-| ~ [kora wyspy](28-polkule#wyspa) | wyspa | pod wieczkami | | ruchy i czucie narządów wewnętrznych |
+| Ośrodek | Gdzie leży | Pole | Czynność |
+| **1. pierwotna kora ruchowa** (M I) | **płat czołowy** – zakręt przedśrodkowy i płacik okołośrodkowy, przy bruździe środkowej | 4 | ruchy poszczególnych grup mięśni przeciwległej połowy ciała |
+| **2. kora przedruchowa** | **płat czołowy** – przednia część kory ruchowej | 6 | także ruchy kompleksowe |
+| **3. dodatkowe pole ruchowe** (M II) | **płat czołowy** – powierzchnia przyśrodkowa | – | ruchy po stronie przeciwległej, często też po tej samej |
+| **4. korowy ośrodek spojrzenia w bok** | **płat czołowy** – zakręt czołowy środkowy | część 8 | zwrot gałek ocznych i głowy w stronę przeciwległą |
+| **5. ośrodek ruchowy mowy** (Broca) | **płat czołowy** – tylna część zakrętu czołowego dolnego półkuli dominującej | 44, częściowo 45 | skoordynowane ruchy potrzebne do mówienia |
+| **6. asocjacyjna kora czołowa** | **płat czołowy** – większa część płata, przed korą ruchową | – | łączona z najbardziej złożonymi czynnościami intelektualnymi i uczuciowością wyższą |
+| **7. pierwotna kora czuciowa** (S I) | **płat ciemieniowy** – zakręt zaśrodkowy i sąsiednia część płacika okołośrodkowego | 3, 1, 2 | czucie ze skóry i narządów ruchu przeciwległej połowy ciała |
+| **8. wtórna kora czuciowa** | **płat ciemieniowy** – tuż za korą pierwotną | 5, 7 i 40 | bardziej złożona analiza bodźców czuciowych |
+| **9. drugie przedstawicielstwo czuciowe** (S II) | **wieczko czołowo-ciemieniowe** – z przodu twarz, z tyłu kończyna dolna | – | czucie, z mniej wyraźnym podziałem na okolice ciała |
+| **10. kora smakowa** | **wieczko czołowo-ciemieniowe** – powierzchnia ukryta w bruździe bocznej, przedłużenie zakrętu zaśrodkowego | 43 | smak |
+| **11. pierwotna kora słuchowa** | **płat skroniowy** – zakręty skroniowe poprzeczne, głównie przedni | 41 | słuch |
+| **12. wtórne pole słuchowe** | **płat skroniowy** | 22 i 42 | słuch |
+| **13. ośrodek czuciowy mowy** (Wernickego) | **płat skroniowy** – tylna część zakrętu skroniowego górnego i środkowego półkuli dominującej | – | rozumienie mowy |
+| **14. pierwotna kora wzrokowa** | **płat potyliczny** – ściany bruzdy ostrogowej, klinek i zakręt językowaty | 17 | wzrok |
+| **15. wtórne pola wzrokowe** | **płat potyliczny** – wokół pola 17 | 18, 19 | wzrok |
+| **16. kora węchowa** | [węchomózgowie](#kora-wechowa) – pierwotna: istota dziurkowana przednia, prążki węchowe, zakręt półksiężycowaty i część okalającego; wtórna: zakręt hipokampa | wtórna: 28 | węch |
+| ~ zakręt kątowy i większa część płata skroniowego | płaty ciemieniowy i skroniowy – kora asocjacyjna półkuli dominującej |  | całościowa interpretacja informacji wzrokowych, słuchowych i czuciowych; wzorce pamięciowe |
+| ~ zakończenie drogi z narządu równowagi (prawdopodobnie) | płat skroniowy albo ciemieniowy – sąsiedztwo kory słuchowej albo dolna część zakrętu zaśrodkowego | dolna część 2 | równowaga |
+| ~ [kora wyspy](28-polkule#wyspa) | wyspa – pod wieczkami |  | ruchy i czucie narządów wewnętrznych |
 
 ## Płat limbiczny, węchomózgowie i układ limbiczny – pojęcia (s. 360–361) {#pojecia}
 @baza-tez 08-22 08-23
