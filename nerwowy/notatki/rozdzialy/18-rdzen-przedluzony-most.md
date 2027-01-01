@@ -1,0 +1,497 @@
+# Rdzeń przedłużony i most
+@zrodlo t. IV, s. 137–165
+@dzial 08
+
+## ~ Kształt, położenie i granice (s. 137–138) {#polozenie}
+Rdzeń przedłużony (*medulla oblongata*), inaczej opuszka rdzenia kręgowego (*bulbus medullae spinalis*), i most (*pons*) tworzą jedną całość pod względem budowy wewnętrznej i czynności. Dlatego opisuje się je razem.
+
+**Kształt.** Rdzeń przedłużony wygląda jak stożek spłaszczony od przodu ku tyłowi. Podstawą zwraca się ku górze, do mostu, a ściętym końcem ku dołowi, do rdzenia kręgowego. Z powodu spłaszczenia wyróżnia się dwie powierzchnie: brzuszną, czyli przednią, i grzbietową, czyli tylną. Most przypomina nieregularny sześcian. Jego powierzchnia brzuszna silnie się uwypukla, grzbietowa jest bardziej płaska.
+
+>? [Skąd kształt stożka] Działają tu dwie przyczyny. W górnej części rdzenia przedłużonego gromadzi się dużo tkanki nerwowej. Poza tym wąski kanał środkowy, który leży w części dolnej, przechodzi wyżej w szeroką komorę czwartą.
+
+**Położenie.** Obie części leżą w tylnym dole czaszki, na stoku (*clivus*). Ich długa oś biegnie prawie pionowo, przy czym górny koniec jest wysunięty bardziej do przodu niż dolny.
+
+**Granice:**
+
+- z rdzeniem kręgowym – dolny kraniec skrzyżowania piramid albo najwyższe nici korzeniowe pierwszego nerwu szyjnego;
+- między rdzeniem przedłużonym a mostem – dolny brzeg mostu, bardzo wyraźny na powierzchni brzusznej;
+- między mostem a śródmózgowiem – górny brzeg mostu, równie wyraźny;
+- między mostem a konarem środkowym móżdżku – umowna linia łącząca miejsca wyjścia nerwu trójdzielnego i nerwu twarzowego.
+
+**Komora czwarta** leży ku tyłowi od mostu i rdzenia przedłużonego. Dno komory to [dół równoległoboczny](#dol).
+
+@rycina pien-przod | Pień mózgu (*truncus cerebri*) od przodu: rdzeń przedłużony, most i odnogi mózgu.
+  rodzaj: plansza
+  okolica: o-pien-mozgu
+  widok: s-pien-od-przodu
+  nalezy: rp-powierzchnia, rp-brzuszna, most-powierzchnie, most-brzuszna
+
+## Rdzeń przedłużony – powierzchnie (s. 138–141) {#rp-powierzchnia}
+@baza-tez 08-1
+Podłużne bruzdy i sznury rdzenia kręgowego przechodzą na obie powierzchnie rdzenia przedłużonego. Są tu więc te same bruzdy co w rdzeniu i twory, które odpowiadają jego sznurom.
+
+### Powierzchnia brzuszna (s. 138–140) {#rp-brzuszna}
+@tabela Powierzchnia brzuszna, od linii środkowej na boki
+| Twór | Nazwa łacińska | Co trzeba wiedzieć |
+| **szczelina pośrodkowa przednia** | *fissura mediana anterior* | nieparzysta |
+| > skrzyżowanie piramid | *decussatio pyramidum* | wypełnia dolny koniec szczeliny |
+| > otwór ślepy | *foramen cecum* | trójkątne rozszerzenie górnego końca szczeliny, przy dolnym brzegu mostu |
+| **piramida** | *pyramis* | parzysta; nieco rozszerza się ku górze |
+| **bruzda boczna przednia** | *sulcus lateralis anterior* | z boku od piramidy; wychodzi z niej nerw podjęzykowy (XII) |
+| **sznur boczny** | *funiculus lateralis* | przedłużenie sznura bocznego rdzenia kręgowego |
+| > oliwka | *oliva* | owalna wyniosłość w górnej części sznura bocznego |
+
+**Szczelina pośrodkowa przednia.** U dołu wypełniają ją, całkowicie albo w znacznej mierze, krzyżujące się wiązki włókien. Biegną one z rdzenia przedłużonego do sznurów bocznych rdzenia kręgowego i tworzą **skrzyżowanie piramid**. Powyżej skrzyżowania szczelina robi się głębsza.
+
+~ Czasem krzyżujące się wiązki leżą powierzchownie i prawie przykrywają szczelinę. Innym razem kryją się w jej głębi i z zewnątrz ledwie je widać.
+
+**Piramida** wygląda jak przedłużenie sznura przedniego, ale to tylko pozór. Większość jej włókien przechodzi do przeciwległego sznura bocznego rdzenia kręgowego. W sznurze przednim tej samej strony zostaje tylko pewna ich część.
+
+**Bruzda boczna przednia** sięga u góry do dolnego brzegu mostu. Tam odgina się w bok i przechodzi w charakterystyczne zagłębienie. Wychodzi z niej kilkanaście nici korzeniowych nerwu podjęzykowego (*n. hypoglossus*). ~~(Łączą się w dwie, rzadziej trzy lub cztery grubsze wiązki; wspólny pień powstaje dopiero przy wejściu do kanału nerwu podjęzykowego.)~~
+
+**Oliwka** ma od strony przyśrodkowej bruzdę boczną przednią. Za nią leży podłużne wgłębienie, które przechodzi w bruzdę boczną tylną. Jej górny biegun widać wyraźnie. Dolny przykrywają [włókna łukowate zewnętrzne](#rp-gorny) (*fibrae arcuatae externae*), biegnące skośnie lub poprzecznie.
+
+~ Włókna łukowate zewnętrzne pokrywają prawie całą powierzchnię brzuszną. Biegną poprzecznie od szczeliny pośrodkowej przedniej do konaru dolnego móżdżku, po piramidzie i oliwce.
+
+### Powierzchnia grzbietowa (s. 140–141) {#rp-grzbietowa}
+Składa się z dwóch różnych części, które oddziela [taśma komory czwartej](22-mozdzek#komora4) (*tenia ventriculi quarti*):
+
+- **część górno-przyśrodkowa** – trójkątna; wchodzi w skład [dołu równoległobocznego](#dol), czyli dna komory czwartej;
+- **część dolno-boczna** – przedłużenie powierzchni rdzenia kręgowego.
+
+@tabela Część dolno-boczna, od linii środkowej na boki
+| Twór | Nazwa łacińska | Co trzeba wiedzieć |
+| **bruzda pośrodkowa tylna** | *sulcus medianus posterior* | dzieli tę część na symetryczne połowy; u dołu przechodzi w taką samą bruzdę rdzenia |
+| **pęczek smukły** | *fasciculus gracilis* | przyśrodkowo od bruzdy pośredniej tylnej |
+| > guzek jądra smukłego | *tuberculum nuclei gracilis* | podłużna wyniosłość na górnym końcu pęczka; w środku jądro smukłe; inaczej guzek smukły (*tuberculum gracile*) albo buława (*clava*) |
+| **bruzda pośrednia tylna** | *sulcus intermedius posterior* | oddziela pęczek smukły od klinowatego; w górnej części zanika |
+| **pęczek klinowaty** | *fasciculus cuneatus* | z boku od bruzdy pośredniej tylnej |
+| > guzek jądra klinowatego | *tuberculum nuclei cuneati* | wzniesienie w górnym odcinku pęczka; w środku jądro klinowate; inaczej guzek klinowaty (*tuberculum cuneatum*) |
+| **guzek popielaty** | *tuberculum cinereum* | bocznie od guzka jądra klinowatego; wyraźny tylko u płodów i noworodków |
+| **bruzda boczna tylna** | *sulcus lateralis posterior* | parzysta, bardzo płytka; wychodzą z niej nerwy IX, X i XI |
+| **konar dolny móżdżku** | *pedunculus cerebellaris inferior* | w górnej części, w miejscu pęczków sznura tylnego; inaczej ciało powrózkowate (*corpus restiforme*) |
+
+@rycina pien-tyl | Pień mózgu (*truncus cerebri*) od tyłu, po usunięciu móżdżku: guzki jąder sznura tylnego, konary móżdżku i dół równoległoboczny.
+  rodzaj: plansza
+  okolica: o-pien-mozgu
+  widok: s-pien-od-tylu
+  nalezy: most-grzbietowa
+
+**Konary dolne móżdżku**, prawy i lewy, rozchodzą się pod kątem. Ograniczają w ten sposób z boku dolną część komory czwartej.
+
+**Guzek popielaty** powstaje tam, gdzie do powierzchni zbliża się istota szara – [jądro pasma rdzeniowego nerwu trójdzielnego](#rp-dolny) (*nucleus tractus spinalis n. trigemini*). To odpowiednik rogu tylnego rdzenia kręgowego. U płodów i noworodków przykrywa je tylko cienka warstwa istoty białej, więc uwypukla się na zewnątrz jako szarawa wyniosłość.
+
+~ U płodu z tyłu widać zatem wyraźnie trzy parzyste wzniesienia: guzek jądra smukłego, guzek jądra klinowatego i guzek popielaty. Z wiekiem stają się coraz mniej wypukłe i słabiej odcinają się od otoczenia.
+
+**Bruzda boczna tylna** jest prawdziwą bruzdą tylko w dolnej części rdzenia przedłużonego. Wyżej nazywa się tak wąski pasek, przez który wchodzą i wychodzą nici korzeniowe trzech nerwów. Od góry do dołu są to:
+
+1. **nerw językowo-gardłowy** (*n. glossopharyngeus*, IX) – nici górne, najbliżej mostu;
+2. **nerw błędny** (*n. vagus*, X) – nici środkowe, najliczniejsze;
+3. **korzenie czaszkowe nerwu dodatkowego** (*radices craniales n. accessorii*, XI) – nici dolne. Łączą się z korzeniami rdzeniowymi (*radices spinales n. accessorii*) we wspólny pień nerwu dodatkowego.
+
+~ Grupy te nie są od siebie wyraźnie oddzielone. Wszystkich nici jest 20–25, z tego 10–15 należy do nerwu błędnego, a po około 5 do każdego z dwóch pozostałych.
+
+## Most – powierzchnie (s. 142–143) {#most-powierzchnie}
+@baza 08-37
+@baza-tez 08-1
+Most ma dwie powierzchnie. **Brzuszna** jest silnie wypukła. **Grzbietowa** należy do dna komory czwartej.
+
+### Powierzchnia brzuszna (s. 142–143) {#most-brzuszna}
+Jest wypukła w obu kierunkach, poprzecznym i podłużnym. Mocno zaznaczony brzeg górny oddziela ją od konarów mózgu, a dolny od rdzenia przedłużonego. ~~(Brzeg górny jest po bokach wypukły, a pośrodku ma wyraźne wcięcie. Brzeg dolny biegnie równiej.)~~
+
+@tabela Powierzchnia brzuszna mostu, od linii środkowej na boki
+| Twór | Nazwa łacińska | Co trzeba wiedzieć |
+| **bruzda podstawna** | *sulcus basilaris* | podłużna, w płaszczyźnie pośrodkowej; biegnie w niej tętnica podstawna |
+| **wyniosłość piramidowa** | *eminentia pyramidalis* | parzysta, po obu stronach bruzdy; nazwa od dróg piramidowych, które w niej biegną |
+| ~ pęczek skośny | *fasciculus obliquus pontis* | włókna górnej części mostu zagięte ku dołowi; przykrywa wiązki dolne, biegnące poziomo |
+| **konar środkowy móżdżku** | *pedunculus cerebellaris medius* | boczne przedłużenie mostu; oba razem to inaczej ramiona mostu (*brachia pontis*) |
+
+~ Powierzchnię brzuszną pokrywają wiązki włókien i drobne bruzdy, w których często biegną małe tętniczki. W dolnej części mostu wiązki układają się na ogół poprzecznie, w górnej z boku bardziej skośnie. Skośny przebieg bierze się stąd, że most zwęża się na boki i przechodzi w konar środkowy.
+
+**Konary środkowe móżdżku** wyglądają jak okrągławe słupy istoty białej. Ich powierzchnia, inaczej niż powierzchnia mostu, jest gładka. Od przodu konar ma kształt trójkąta: podstawa przylega do bocznego brzegu mostu, a wierzchołek wchodzi między górne i dolne płaciki półkuli móżdżku.
+
+### Nerwy wychodzące przy moście (s. 142–143) {#most-nerwy}
+Wszystkie te nerwy wychodzą na pograniczu mostu i tworów sąsiednich.
+
+@tabela Nerwy na pograniczu mostu
+| Nerw | Nazwa łacińska | Gdzie wychodzi |
+| **trójdzielny (V)** | *n. trigeminus* | między mostem a konarem środkowym móżdżku |
+| > korzeń czuciowy, czyli część większa | *radix sensoria* | bardzo gruby; pole owalne, nieco niżej i bardziej z boku |
+| > korzeń ruchowy, czyli część mniejsza | *radix motoria* | tylko kilka wiązek; pole okrągłe |
+| **odwodzący (VI)** | *n. abducens* | między mostem a rdzeniem przedłużonym, powyżej bocznej części piramidy |
+| **twarzowy (VII)** | *n. facialis* | na styku mostu, konaru środkowego móżdżku i rdzenia przedłużonego |
+| > pośredni | *n. intermedius* | między nerwem VII a VIII; w kości skroniowej łączy się z nerwem twarzowym |
+| **przedsionkowo-ślimakowy (VIII)** | *n. vestibulocochlearis* | z boku od nerwu twarzowego, powyżej językowo-gardłowego, poniżej dolnego brzegu konaru środkowego |
+
+Korzeń czuciowy nerwu trójdzielnego w pewnej odległości od mózgowia przechodzi w zgrubienie. Tworzy je **zwój trójdzielny** (*ganglion trigeminale*), inaczej półksiężycowaty (*ganglion semilunare*). Korzeń ruchowy układa się po przyśrodkowej stronie tego zwoju.
+
+~ Korzenie nerwu odwodzącego skupiają się w 2–3 wiązki, a nerw twarzowy powstaje z 7–8 wiązek. W obu nerwach łączą się one potem we wspólny pień. Nerw przedsionkowo-ślimakowy tworzą wypustki dwóch zwojów: zwoju spiralnego ślimaka i zwoju przedsionkowego.
+
+### Powierzchnia grzbietowa (s. 143) {#most-grzbietowa}
+Powierzchnia grzbietowa mostu jest przednią, większą częścią [dołu równoległobocznego](#dol). Jej pola opisano tam razem z polami rdzenia przedłużonego.
+
+## Dół równoległoboczny (s. 143–146, 226) {#dol}
+@baza 08-18
+@baza-tez 08-1 08-20
+**Dół równoległoboczny** (*fossa rhomboidea*) to dno komory czwartej, nazwane tak od kształtu. Tworzą go razem cała powierzchnia grzbietowa mostu i górno-przyśrodkowa część powierzchni grzbietowej rdzenia przedłużonego. Widać go dopiero po usunięciu móżdżku i reszty stropu, czyli tylnej ściany komory.
+
+### Części i ograniczenia (s. 143) {#dol-granice}
+Dół składa się z dwóch trójkątów równoramiennych. Stykają się one podstawami na pograniczu mostu i rdzenia przedłużonego – tam dół jest najszerszy. Ku górze i ku dołowi stopniowo się zwęża i kończy ostrymi kątami.
+
+@tabela Co ogranicza dół równoległoboczny
+| Miejsce | Co tam jest |
+| **trójkąt górny** – większy, mostowy | tworzy go powierzchnia grzbietowa mostu; nad nim zbiegają się ku śródmózgowiu konary górne móżdżku, które należą już do stropu komory |
+| **trójkąt dolny** – mniejszy, należy do rdzenia przedłużonego | po bokach skośne konary dolne móżdżku |
+| **kąt górny** | połączenie z wodociągiem mózgu |
+| **kąty boczne** – prawy i lewy | zachyłek boczny komory czwartej (*recessus lateralis ventriculi quarti*); otacza konar dolny móżdżku i przechodzi łukiem na zewnętrzną powierzchnię rdzenia przedłużonego |
+| **kąt dolny** | wejście do kanału środkowego rdzenia przedłużonego (*canalis centralis medullae oblongatae*), przykryte [zasuwką](#dol-pola) |
+
+Dno ma na ogół odcień szarawy, bo przez cienką warstwę wyściółki prześwieca istota szara środkowa. Miejscami jest ciemniejsze, a miejscami przecinają je białe smugi. Powstają one z włókien nerwowych i gleju, które leżą powierzchownie.
+
+### Pola dna (s. 143–146) {#dol-pola}
+@tabela Dno dołu równoległobocznego, od linii środkowej na boki
+| Pole | Nazwa łacińska | Gdzie leży i jak wygląda | Co leży pod spodem |
+| **NA CAŁEJ DŁUGOŚCI** | | | |
+| **1. bruzda pośrodkowa** | *sulcus medianus* | dość głęboka; dzieli dół na symetryczne połowy | |
+| **2. wyniosłość przyśrodkowa** | *eminentia medialis* | podłużna, po obu stronach bruzdy pośrodkowej | |
+| **3. bruzda graniczna** | *sulcus limitans* | płytka; ogranicza wyniosłość przyśrodkową z boku | |
+| **4. pole przedsionkowe** | *area vestibularis* | trójkątne; bocznie od pól 2 i 15, sięga zachyłka bocznego | jądra części przedsionkowej nerwu VIII |
+| > ~ 5. guzek słuchowy | *tuberculum acusticum* | przy zachyłku bocznym; wyraźny tylko u płodów | jądro ślimakowe grzbietowe |
+| **NA GRANICY TRÓJKĄTÓW** | | | |
+| **6. prążki rdzenne komory czwartej** | *striae medullares ventriculi quarti* | białe, zwykle 2–3; biegną poprzecznie lub skośnie od zachyłka bocznego do bruzdy pośrodkowej | włókna nerwowe |
+| **TRÓJKĄT GÓRNY** | | | |
+| > 7. dołek pośrodkowy | *fovea mediana* | pogłębienie i rozszerzenie bruzdy pośrodkowej | |
+| **8. wzgórek nerwu twarzowego** | *colliculus facialis* | szersza część wyniosłości przyśrodkowej, powyżej prążków | włókna nerwu twarzowego owinięte dookoła jądra nerwu odwodzącego |
+| > 9. dołek górny | *fovea superior* | wgłębienie bruzdy granicznej, w górnym odcinku części mostowej | |
+| **10. miejsce sinawe** | *locus ceruleus* | niebieskawa plama w sąsiedztwie dołka górnego, niewyraźnie odgraniczona | komórki nerwowe z barwnikiem |
+| **TRÓJKĄT DOLNY** | | | |
+| **11. trójkąt nerwu podjęzykowego** | *trigonum n. hypoglossi* | zwężona ku dołowi wyniosłość przyśrodkowa, poniżej prążków | jądro nerwu podjęzykowego |
+| > ~ 12. pole przyśrodkowe | *area medialis trigoni n. hypoglossi* | wąskie | |
+| > ~ 13. pole piórkowate | *area pluriformis trigoni n. hypoglossi* | szare, bardziej z boku | |
+| > 14. dołek dolny | *fovea inferior* | wgłębienie bruzdy granicznej, z boku od górnej części trójkąta nerwu podjęzykowego | |
+| **15. trójkąt nerwu błędnego** | *trigonum n. vagi* | dość wąskie szarawe pole; poniżej dołka dolnego, z boku od trójkąta nerwu podjęzykowego | jądra nerwów językowo-gardłowego i błędnego |
+| > 16. sznur rozdzielający | *funiculus separans* | pasmo wzdłuż dolno-bocznego brzegu trójkąta nerwu błędnego | tkanka glejowa |
+| **17. pole najdalsze** | *area postrema* | wąski, lekko pofałdowany pasek, niżej i bardziej z boku niż sznur rozdzielający | istota szara |
+| > 18. zasuwka | *obex* | pasmo istoty białej nad wejściem do kanału środkowego; łączy pola najdalsze, prawe i lewe | |
+
+@rycina dol-numery | Dół równoległoboczny (*fossa rhomboidea*) od tyłu, po usunięciu móżdżku i stropu komory czwartej. Numery jak w tabeli.
+  rodzaj: obraz
+  nalezy: dol-granice
+
+**Wyniosłość przyśrodkowa** ciągnie się prawie przez całą długość dołu, ale zmienia kształt. W części mostowej jest szersza i tworzy **wzgórek nerwu twarzowego**. Wypuklają go wiązki włókien tego nerwu, które wewnątrz mostu okrążają jądro nerwu odwodzącego. Poniżej prążków rdzennych wyniosłość zwęża się w trójkątne pole – **trójkąt nerwu podjęzykowego**.
+
+~ W trójkącie nerwu podjęzykowego niekiedy odróżnia się dwa pola. Przyśrodkowe ma czasem nieznaczną wyniosłość. Piórkowate nazwano tak dlatego, że gęste rowki upodabniają je do ptasiego pióra. Jego dolny koniec jest zwykle jaśniejszy i przechodzi w przednią ścianę kanału środkowego.
+
+**Bruzda graniczna** zaczyna się u dołu w pobliżu ujścia kanału środkowego. Ku górze coraz bardziej oddala się od bruzdy pośrodkowej i najdalej od niej leży przy wzgórku nerwu twarzowego. Wyżej skręca łukiem ku górnemu kątowi komory. Najpłytsza jest tam, gdzie krzyżują ją prążki rdzenne. Poniżej i powyżej tego miejsca pogłębia się w **dołek dolny** i **dołek górny**.
+
+**Pole przedsionkowe** należy do obu trójkątów: dolną częścią leży w rdzeniu przedłużonym, górną w moście. Środkiem przechodzą przez nie prążki rdzenne. Inna nazwa to pole słuchowe (*area acustica*).
+
+@rycina dol-pod-dnem | Co leży pod dnem dołu równoległobocznego (*fossa rhomboidea*): jądra nerwów czaszkowych pod polami, które wypuklają.
+  rodzaj: plansza
+  okolica: o-dol-rownolegloboczny
+  widok: s-dol-co-pod-spodem
+  nalezy: dol
+
+**Miejsce sinawe** zawdzięcza barwę barwnikowi komórek, które leżą głębiej. Dlatego na niektórych mózgowiach widać je dopiero po ostrożnym zeskrobaniu powierzchownej warstwy.
+
+~ **Inne nazwy:** prążki rdzenne to prążki słuchowe (*striae acusticae*), a trójkąt nerwu błędnego – skrzydło popielate (*ala cinerea*). Prążki są bardzo zmienne: często nie dochodzą do płaszczyzny pośrodkowej, nad poprzecznymi bywają też skośne. Zasuwka nie zawsze jest wyraźnie zaznaczona.
+
+## Wnętrze rdzenia przedłużonego – odcinek podoliwkowy (s. 146–152) {#rp-dolny}
+@baza-tez 08-12
+Najbardziej charakterystycznym tworem rdzenia przedłużonego jest jądro oliwki. Według niego dzieli się wnętrze na dwa odcinki:
+
+- **podoliwkowy** – mniejszy, dolny, poniżej jądra oliwki;
+- **oliwkowy** – większy, górny.
+
+Odcinek podoliwkowy to jakby okolica przejściowa. U dołu układ istoty szarej i białej przypomina jeszcze rdzeń kręgowy, ale im wyżej, tym to podobieństwo jest mniejsze.
+
+@tabela Co dzieje się z częściami rdzenia kręgowego w odcinku podoliwkowym, od przodu ku tyłowi
+| Co było w rdzeniu kręgowym | Co jest w odcinku podoliwkowym |
+| **sznur przedni** | u dołu jeszcze istnieje; wyżej z przodu leżą piramidy |
+| **róg przedni** | włókna piramidowe przecinają go na część boczną i przyśrodkową |
+| **twór siatkowaty** | znacznie się powiększa |
+| **istota szara wokół kanału środkowego** | przechodzi w istotę szarą środkową z zaczątkami jąder nerwów czaszkowych |
+| **róg tylny** | zagina się w bok; jego głowa staje się jądrem pasma rdzeniowego nerwu trójdzielnego |
+| **sznur tylny** | włókien pęczków szybko ubywa, na ich miejsce wchodzą jądra smukłe i klinowate |
+
+@rycina z-rdzenia-do-opuszki | Jak układ rdzenia kręgowego zmienia się w budowę rdzenia przedłużonego (*medulla oblongata*): kolejne przekroje poprzeczne od dołu ku górze.
+  rodzaj: schemat
+  schemat: s-z-rdzenia-do-rdzenia-przedluzonego
+  nalezy: rpd-piramidy, rpd-rogi, rpd-jadra, rpd-wstegi, rpd-twor
+
+### Skrzyżowanie piramid (s. 147–148) {#rpd-piramidy}
+Na samym dole istota biała tworzy na obwodzie trzy pary sznurów, tak jak w rdzeniu kręgowym. Nowe jest **skrzyżowanie piramid** (*decussatio pyramidum*). Większa część włókien korowo-rdzeniowych przechodzi w nim z piramidy do sznura bocznego po przeciwnej stronie rdzenia. Skrzyżowanie leży tuż przed istotą szarą środkową, czyli tam, gdzie w rdzeniu kręgowym jest spoidło białe. W pewnym stopniu jest jego odpowiednikiem.
+
+Powyżej skrzyżowania wszystkie włókna korowo-rdzeniowe biegną podłużnie i tworzą z przodu parzystą **piramidę** (*pyramis*).
+
+~ Piramidę i sznury boczne otaczają włókna łukowate zewnętrzne, a wśród nich leżą jądra łukowate (*nuclei arcuati*). Zaraz za piramidą widać jądro dodatkowe przyśrodkowe oliwki. Na niektórych przekrojach jest też grzbietowe, położone bardziej z tyłu i z boku. Opisuje je [odcinek oliwkowy](#rp-gorny).
+
+### Róg przedni i róg tylny (s. 148–149) {#rpd-rogi}
+**Róg przedni.** Krzyżujące się włókna piramidowe odcinają jego główną część, boczną, od mniejszej, przyśrodkowej.
+
+- **Część boczna** zawiera dwa jądra. Z **jądra nadrdzeniowego** (*nucleus supraspinatus*) wychodzą włókna ruchowe do pierwszego nerwu szyjnego i prawdopodobnie do korzeni rdzeniowych nerwu dodatkowego. W **jądrze dwuznacznym** (*nucleus ambiguus*) zaczynają się przypuszczalnie jego korzenie czaszkowe. Wyżej część boczna stopniowo się rozdrabnia i wchodzi w skład tworu siatkowatego.
+- **Część przyśrodkowa** włącza się do **istoty szarej środkowej** (*substantia grisea centralis*). Pojawiają się w niej zaczątki trzech jąder nerwów czaszkowych: jądra nerwu podjęzykowego (*nucleus n. hypoglossi*), jądra grzbietowego nerwu błędnego (*nucleus dorsalis n. vagi*) i jądra pasma samotnego (*nucleus tractus solitarii*).
+
+**Róg tylny** jest silnie zagięty w bok, podobnie jak w górnych segmentach rdzenia. Jego szyjka zwęża się i wchodzi w skład tworu siatkowatego. Głowa razem z istotą galaretowatą jest natomiast dość duża. Jej komórki tworzą **jądro pasma rdzeniowego nerwu trójdzielnego** (*nucleus tractus spinalis n. trigemini*). Kończą się w nim włókna czuciowe głównie z obszaru twarzy. Schodzą one bardziej powierzchownie, w warstwie brzeżnej, jako **pasmo rdzeniowe nerwu trójdzielnego** (*tractus spinalis n. trigemini*).
+
+### Pęczki sznura tylnego i ich jądra (s. 149–151) {#rpd-jadra}
+Pęczek smukły i pęczek klinowaty przechodzą z rdzenia kręgowego bez wyraźnej granicy. Ich włókna stopniowo się kończą, a zamiast nich pojawiają się skupienia komórek – jądra. Razem z otaczającymi włóknami wypuklają one powierzchnię grzbietową jako [guzki](#rp-grzbietowa).
+
+@tabela Gdzie kończą się włókna sznura tylnego, od środka na boki
+| Włókna | Skąd pochodzą | Gdzie się kończą |
+| **pęczek smukły** | [dolne odcinki ciała](14-drogi-rdzenia#dwa-peczki) | jądro smukłe (*nucleus gracilis*) |
+| **pęczek klinowaty – część przyśrodkowa** | korzenie nerwów piersiowych i dolnych szyjnych | jądro klinowate (*nucleus cuneatus*) |
+| **pęczek klinowaty – część boczna** | korzenie górnych nerwów szyjnych | przeważnie jądro klinowate dodatkowe (*nucleus cuneatus accessorius*) |
+
+**Jądro smukłe** zaczyna się na wysokości skrzyżowania piramid. Największe jest na wysokości dolnego bieguna oliwki, gdzie na przekroju ma kształt czworoboku. Wyżej maleje i przesuwa się w bok, ponieważ między prawe i lewe jądro wsuwa się istota szara środkowa dna komory czwartej. Kończy się mniej więcej w połowie odcinka oliwkowego i przechodzi w jądro przedsionkowe przyśrodkowe.
+
+~ W odcinku oliwkowym jądro smukłe graniczy przyśrodkowo z jądrem pasma samotnego, z przodu i z boku z jądrami klinowatymi, a z tyłu z powierzchnią rdzenia przedłużonego.
+
+**Jądro klinowate** zaczyna się nieco wyżej niż smukłe, jako mały trójkątny wyrostek szyjki rogu tylnego. Na wysokości skrzyżowania wstęg też ma kształt czworoboku i z przodu łączy się jeszcze z istotą szarą środkową oraz z tworem siatkowatym. Wyżej traci łączność z istotą szarą środkową. W odcinku oliwkowym osiąga największe wymiary, potem szybko maleje. Zastępuje je jądro klinowate dodatkowe.
+
+~ **Inne nazwy:** jądro smukłe to jądro Golla, klinowate – jądro Burdacha, a klinowate dodatkowe – jądro Monakowa albo klinowate boczne (*nucleus cuneatus lateralis*).
+
+### Skrzyżowanie wstęg i wstęga przyśrodkowa (s. 151–152) {#rpd-wstegi}
+@pojecie włókna łukowate wewnętrzne | włókien łukowatych wewnętrznych, włóknami łukowatymi wewnętrznymi
+@pojecie wstęga przyśrodkowa | wstęgi przyśrodkowej, wstęgę przyśrodkową, wstędze przyśrodkowej, wstęgą przyśrodkową
+Od jądra smukłego i klinowatego zaczyna się drugi neuron drogi czucia głębokiego. Jego włókna biegną przeważnie do wzgórza strony przeciwnej. To **droga opuszkowo-wzgórzowa**, czyli **wstęga przyśrodkowa** (*lemniscus medialis*). Przebiegają kolejno:
+
+1. wychodzą z jąder sznura tylnego;
+2. okrążają łukiem istotę szarą środkową – tu nazywają się **włóknami łukowatymi wewnętrznymi**;
+3. za piramidami przechodzą na drugą stronę, tworząc **skrzyżowanie wstęg** (*decussatio lemniscorum*);
+4. po drugiej stronie skręcają ku górze i biegną w obrębie tworu siatkowatego.
+
+@tabela Dwa skrzyżowania rdzenia przedłużonego
+| | Skrzyżowanie piramid | Skrzyżowanie wstęg |
+| **Nazwa łacińska** | *decussatio pyramidum* | *decussatio lemniscorum* |
+| **Wysokość** | niżej, na granicy z rdzeniem kręgowym | wyżej, nieco poniżej dolnego bieguna jądra oliwki |
+| **Położenie** | przed istotą szarą środkową | za piramidami |
+| **Które włókna** | korowo-rdzeniowe, zstępujące | od jądra smukłego i klinowatego, wstępujące |
+| **Co przewodzą** | impulsy ruchowe | czucie głębokie, złożone formy dotyku i ucisku |
+| **Dokąd biegną dalej** | sznur boczny rdzenia kręgowego | wzgórze, jako wstęga przyśrodkowa |
+
+### Twór siatkowaty i włókna łukowate wewnętrzne (s. 152) {#rpd-twor}
+Twór siatkowaty rdzenia przedłużonego jest dalszym ciągiem tworu siatkowatego rdzenia kręgowego, ale znacznie od niego większym. Powiększają go rozproszone resztki rogu przedniego, istoty pośredniej bocznej i szyjki rogu tylnego. Na wysokości skrzyżowania wstęg zajmuje już znaczną część przekroju. W jego części bocznej leżą komórki jądra dwuznacznego i **jądra bocznego** (*nucleus lateralis*). ~~(Jądro boczne jest największe nieco wyżej, przy dolnym biegunie oliwki.)~~
+
+Przez twór siatkowaty biegną łukiem **włókna łukowate wewnętrzne** (*fibrae arcuatae internae*). Widać je w obu odcinkach rdzenia przedłużonego. Mają cztery grupy:
+
+1. włókna z jądra smukłego i klinowatego – przez skrzyżowanie wstęg do wstęgi przyśrodkowej drugiej strony;
+2. włókna z jąder czuciowych nerwów czaszkowych;
+3. włókna z jąder tworu siatkowatego;
+4. włókna oliwkowo-móżdżkowe.
+
+## Wnętrze rdzenia przedłużonego – odcinek oliwkowy (s. 152–159) {#rp-gorny}
+@pojecie część brzuszna | części brzusznej, częścią brzuszną
+@pojecie część grzbietowa | części grzbietowej, częścią grzbietową
+Odcinek oliwkowy jest znacznie większy od podoliwkowego i zbudowany zupełnie inaczej niż rdzeń kręgowy. Dzieli się na mniejszą **część brzuszną**, którą tworzą piramidy, i większą **część grzbietową**. Ta druga razem z częścią grzbietową mostu tworzy **nakrywkę tyłomózgowia** (*tegmentum rhombencephali*).
+
+@tabela Przekrój odcinka oliwkowego, od przodu ku tyłowi
+| Twór | Nazwa łacińska | Co trzeba wiedzieć |
+| **CZĘŚĆ BRZUSZNA** | | |
+| **piramida** | *pyramis* | podłużne włókna drogi korowo-rdzeniowej |
+| > ~ włókna łukowate zewnętrzne | *fibrae arcuatae externae* | pokrywają piramidę |
+| > ~ jądra łukowate | *nuclei arcuati* | leżą wśród tych włókien |
+| **CZĘŚĆ GRZBIETOWA** | | |
+| **1. jądro oliwki** | *nucleus olivaris* | pofałdowany woreczek otwarty przyśrodkowo |
+| **2. jądra dodatkowe oliwki** | *nucleus olivaris accessorius medialis et dorsalis* | przyśrodkowe i grzbietowe |
+| **3. twór siatkowaty** | *formatio reticularis* | szary z boku, biały przyśrodkowo |
+| > wstęga przyśrodkowa | *lemniscus medialis* | w tworze siatkowatym białym |
+| **4. istota biała z boku** | | dawny sznur boczny: wstęga rdzeniowa i drogi pozapiramidowe; z tyłu konar dolny móżdżku |
+| **5. istota szara środkowa** | *substantia grisea centralis* | pod dnem komory czwartej; leżą w niej jądra nerwów czaszkowych |
+
+@rycina przekroj-oliwki | Przekrój poprzeczny rdzenia przedłużonego (*medulla oblongata*) przez środek oliwek: z przodu piramidy, z tyłu dno komory czwartej.
+  rodzaj: schemat
+  schemat: s-przekroj-oliwki
+  nalezy: rpg-brzuszna, rpg-dodatkowe, rpg-biala, rpg-szara
+
+### ~ Część brzuszna – włókna i jądra łukowate (s. 152–154) {#rpg-brzuszna}
+**Włókna łukowate zewnętrzne** zaczynają się prawdopodobnie w jądrach tworu siatkowatego i w jądrach łukowatych. Z tworu siatkowatego wchodzą do **szwu** (*raphe*), który biegnie w płaszczyźnie pośrodkowej. Dalej szczeliną pośrodkową przednią wydostają się na powierzchnię piramidy. Większość okrąża potem rdzeń przedłużony i przez konar dolny wchodzi do móżdżku.
+
+Niektórzy nazywają je włóknami zewnętrznymi brzusznymi (*fibrae arcuatae externae ventrales*). Za włókna zewnętrzne grzbietowe (*fibrae arcuatae externae dorsales*) uważają połączenia jądra klinowatego dodatkowego z móżdżkiem.
+
+**Jądra łukowate** to skupienia komórek na powierzchni piramidy. Otaczają ją od strony przyśrodkowej i od przodu, a wyżej wnikają też za nią. Tam bez wyraźnej granicy przechodzą w jądra mostu. Ich włókna biegną prawdopodobnie do móżdżku.
+
+### Jądro oliwki (s. 154–156) {#rpg-oliwka}
+**Jądro oliwki** (*nucleus olivaris*), inaczej jądro dolne oliwki (*nucleus olivaris inferior*), ma kształt pofałdowanego woreczka, wydłużonego od góry ku dołowi. Po stronie przyśrodkowej woreczek jest otwarty – to **wnęka** (*hilus nuclei olivaris*). Ma dwa bieguny: dolny leży nieco powyżej skrzyżowania wstęg, górny tuż poniżej granicy z mostem.
+
+Na przekroju poprzecznym jądro wygląda jak silnie pofałdowane pasmo istoty szarej. Od przodu, z boku i z tyłu otacza ono istotę białą, która leży w środku. Przez wnękę ta istota biała łączy się z istotą białą na zewnątrz.
+
+~ Pasmo ma odnogę przednią i tylną, połączone ze sobą blisko powierzchni rdzenia przedłużonego. W dolnym odcinku tylna jest dużo dłuższa, a ku górze bardziej wydłuża się przednia. Wnęka nie dochodzi do żadnego bieguna. Dlatego na najwyższych i najniższych przekrojach istota szara tworzy zamknięty pierścień.
+
+Jądro otacza warstwa istoty białej – **torebka** (*capsula nuclei olivaris*), zwana też **płaszczem** (*amiculum*). ~~(Jej promieniste włókna wchodzą do jądra jako włókna strzępiaste, *fibrae fimbriatae*.)~~ Część włókien z wnętrza jądra wychodzi przez wnękę i tworzy **konar jądra oliwki** (*pedunculus nuclei olivaris*).
+
+@tabela Połączenia jądra oliwki
+| Droga | Skąd | Dokąd i którędy |
+| **DOPROWADZAJĄCE** | | |
+| **zstępujące krótkie** | przeważnie twór siatkowaty mostu i rdzenia przedłużonego | do jądra oliwki |
+| **zstępujące długie** | głównie śródmózgowie: jądro czerwienne, istota szara wokół wodociągu, twór siatkowaty nakrywki; część włókien z [gałki bladej](34-jadra-istota-biala#podzial-jader), wzgórza i kory mózgu | do jądra oliwki |
+| **rdzeniowo-oliwkowa** (*tractus spinoolivaris*) | część szyjna rdzenia kręgowego | do jądra oliwki |
+| ~ inne, prawdopodobne | móżdżek, jądro smukłe i klinowate | do jądra oliwki |
+| **ODPROWADZAJĄCE** | | |
+| **oliwkowo-móżdżkowa** (*tractus olivocerebellaris*) | jądro oliwki, przez wnękę | na stronę przeciwną jako włókna łukowate wewnętrzne, potem konarem dolnym do móżdżku |
+| **oliwkowo-rdzeniowa** (*tractus olivospinalis*) | jądro oliwki; włókna zbierają się w płaszczu po zewnętrznej stronie | do części szyjnej rdzenia kręgowego |
+
+Większość włókien zstępujących dochodzi do jądra oliwki [drogą środkową nakrywki](#most-cz-grzbietowa) (*tractus tegmentalis centralis*).
+
+@rycina oliwka-polaczenia | Jądro oliwki (*nucleus olivaris*) i jego połączenia: drogi doprowadzające oraz droga oliwkowo-móżdżkowa i oliwkowo-rdzeniowa.
+  rodzaj: schemat
+  schemat: s-oliwka
+
+~ Poszczególne odcinki jądra wysyłają włókna do ściśle określonych okolic móżdżku.
+
+**Czynność** jądra oliwki nie jest dobrze znana. Z połączeń wynika, że koordynuje ono pracę tworu siatkowatego i móżdżku, ma więc ważne zadanie w regulacji statyki i motoryki ciała.
+
+>? [Oliwka a jądra mostu] Jądro oliwki zalicza się do układu pozapiramidowego. Robi w nim to samo, co jądra mostu w układzie piramidowym. Oba ośrodki odbierają impulsy, które idą głównie z wyższych pięter układu nerwowego, i przekazują je móżdżkowi.
+
+### Jądra dodatkowe oliwki i twór siatkowaty (s. 157) {#rpg-dodatkowe}
+Obok głównego jądra oliwki leżą dwie mniejsze grupy komórek:
+
+- **jądro dodatkowe przyśrodkowe** (*nucleus olivaris accessorius medialis*) – blaszka zagięta w bok i ku tyłowi pod kątem rozwartym. ~~(Na przekroju ma dwie odnogi: przyśrodkową, z boku od wstęgi przyśrodkowej, i przednią, przy tylnej powierzchni piramidy.)~~
+- **jądro dodatkowe grzbietowe** (*nucleus olivaris accessorius dorsalis*) – dość wąska blaszka w płaszczyźnie czołowej, za jądrem oliwki. ~~(Na przekroju jest lekko esowato zgięta. Widać ją wyraźnie tylko w środkowej i górnej części oliwki.)~~
+
+Ich połączenia są podobne do połączeń jądra głównego. Większość włókien biegnie przez przeciwległy konar dolny do móżdżku jako **droga oliwkowo-móżdżkowa dodatkowa** (*tractus olivocerebellaris accessorius*).
+
+~ Jądra dodatkowe włączone są prawdopodobnie głównie do układów regulujących ruchy tułowia. Jądro główne wiąże się z bardziej złożonymi ruchami kończyn.
+
+**Twór siatkowaty** leży ku tyłowi od piramidy i jądra oliwki. Ma dwie części:
+
+@tabela Części tworu siatkowatego rdzenia przedłużonego
+| | Twór siatkowaty szary | Twór siatkowaty biały |
+| **Nazwa łacińska** | *formatio reticularis grisea* | *formatio reticularis alba* |
+| **Położenie** | z boku | przyśrodkowo od szarego i od jąder oliwki |
+| **Co przeważa** | komórki nerwowe | włókna nerwowe |
+| **Co zawiera** | jądro dwuznaczne – ruchowe dla nerwów IX, X i korzeni czaszkowych XI; jądro boczne | włókna wstęgi przyśrodkowej |
+
+### Istota szara środkowa (s. 158) {#rpg-szara}
+Istota szara środkowa pokrywa powierzchnię grzbietową, czyli dno komory czwartej. Leżą w niej jądra nerwów czaszkowych. Od linii środkowej na boki są to:
+
+1. **jądro nerwu podjęzykowego** (*nucleus n. hypoglossi*) – w pobliżu [pęczka podłużnego przyśrodkowego](24-srodmozgowie#peczki) (*fasciculus longitudinalis medialis*);
+2. ~ jądro wtrącone (*nucleus intercalatus*) – mała grupa komórek między jądrem poprzednim a następnym;
+3. **jądro grzbietowe nerwu błędnego** (*nucleus dorsalis n. vagi*);
+4. **jądro pasma samotnego** (*nucleus tractus solitarii*) – otacza **pasmo samotne** (*tractus solitarius*).
+
+Czynność tych jąder opisuje [rozdział o jądrach nerwów czaszkowych](20-jadra-pnia#uklad-jader).
+
+### Istota biała z boku i konar dolny móżdżku (s. 158–159) {#rpg-biala}
+Z boku od tworu siatkowatego leży istota biała sznura bocznego. Biegną w niej:
+
+- **drogi rdzeniowo-mózgowe**: rdzeniowo-wzgórzowe, rdzeniowo-pokrywowa, rdzeniowo-siatkowa i rdzeniowo-móżdżkowa przednia;
+- **drogi pozapiramidowe**.
+
+Drogi rdzeniowo-wzgórzowe mają w pniu mózgu wspólną nazwę – **wstęga rdzeniowa** (*lemniscus spinalis*). Jej włókna układają się zasadniczo somatotopowo. Najbardziej powierzchownie leżą włókna z kończyny dolnej, pośrodku z tułowia, a najgłębiej z kończyny górnej i szyi. ~~(Część najgłębsza sąsiaduje z jądrem dwuznacznym.)~~
+
+Bardziej z tyłu biegnie pasmo rdzeniowe nerwu trójdzielnego, tuż przy swoim jądrze. Z boku i ku tyłowi od niego uwypukla się **konar dolny móżdżku** (*pedunculus cerebellaris inferior*). Tworzą go:
+
+1. droga rdzeniowo-móżdżkowa tylna,
+2. włókna łukowate – głównie z jąder oliwki, jądra klinowatego dodatkowego, jąder łukowatych i jądra bocznego.
+
+**Jądro klinowate dodatkowe** (*nucleus cuneatus accessorius*) pojawia się na poziomie skrzyżowania wstęg lub nieco wyżej, zwykle z boku od jądra klinowatego. Największe jest w połowie odcinka oliwkowego, czyli tam, gdzie kończą się jądra smukłe i klinowate. Jego włókna biegną konarem dolnym do móżdżku.
+
+~ Leży bocznie od jądra przedsionkowego przyśrodkowego i ku tyłowi od jądra pasma rdzeniowego nerwu trójdzielnego. Kończy się tam, gdzie dolny brzeg zachyłka bocznego komory czwartej; przechodzi w jądro przedsionkowe dolne.
+
+@tabela Jądra nerwu przedsionkowo-ślimakowego przy konarze dolnym móżdżku
+| Jądra | Położenie | Które to jądra |
+| **przedsionkowe** (*nuclei vestibulares*) | przyśrodkowo od konaru; przedłużają ku górze jądra sznura tylnego | przyśrodkowe (*nucleus vestibularis medialis*), dolne (*nucleus vestibularis inferior*), boczne (*nucleus vestibularis lateralis*), górne (*nucleus vestibularis superior*) |
+| **ślimakowe** (*nuclei cochleares*) | po zewnętrznej stronie konaru | grzbietowe (*nucleus cochlearis dorsalis*) – tworzy guzek słuchowy; brzuszne (*nucleus cochlearis ventralis*) – bardziej z przodu, częściowo przy samej powierzchni |
+
+## Most – budowa wewnętrzna (s. 159–165) {#most-wnetrze}
+@baza-tez 08-37
+Most ma dwie zasadnicze części. **Brzuszna** leży z przodu i odpowiada piramidom rdzenia przedłużonego. **Grzbietowa** tworzy dno komory czwartej, a u dołu przechodzi w część grzbietową rdzenia przedłużonego.
+
+### Część brzuszna (s. 159–162) {#most-cz-brzuszna}
+**Część brzuszna** (*pars ventralis pontis*), czyli podstawna (*pars basilaris pontis*), składa się z włókien biegnących w dwóch kierunkach i z komórek między nimi.
+
+@tabela Część brzuszna mostu – trzy składniki
+| Składnik | Nazwa łacińska | Co trzeba wiedzieć |
+| **1. pęczki podłużne** | *fasciculi longitudinales* | włókna zstępujące z kory mózgu |
+| **2. włókna poprzeczne** | *fibrae transversae* | włókna mostowo-móżdżkowe; krzyżują pęczki podłużne i wchodzą do konarów środkowych móżdżku |
+| > 3. powierzchowne | | przed pęczkami podłużnymi |
+| > 4. głębokie | | między pęczkami podłużnymi albo za nimi |
+| **5. jądra mostu** | *nuclei pontis* | istota szara; komórki otaczają pęczki podłużne i wsuwają się między nie |
+
+@rycina most-blok | Most (*pons*) jako przecięty blok: pęczki podłużne przeplatają się z włóknami poprzecznymi, między nimi leżą jądra mostu, a z tyłu część grzbietowa. Numery jak w tabeli.
+  rodzaj: obraz
+  nalezy: most-wnetrze
+
+**Pęczki podłużne** zawierają cztery rodzaje włókien, które zaczynają się w korze mózgu:
+
+1. **korowo-rdzeniowe** – główny składnik; ciągną się przez cały most, a u dołu tworzą piramidę;
+2. **korowo-jądrowe** – mniej liczne; dochodzą do jąder ruchowych nerwów czaszkowych;
+3. **korowo-mostowe** – kończą się w jądrach mostu;
+4. **korowo-siatkowe** – dochodzą do jąder tworu siatkowatego tyłomózgowia.
+
+**Jądra mostu** u góry graniczą z [istotą czarną](24-srodmozgowie#istota-czarna) śródmózgowia. Pozornie tworzą z nią jedną całość. U dołu przechodzą w jądra łukowate rdzenia przedłużonego.
+
+~ Część komórek wnika do części grzbietowej. Po bokach wstęgi przyśrodkowej tworzą one dwa wyrostki: nakrywkowy boczny (*processus tegmentalis lateralis*) i przyśrodkowy, blisko szwu. Trzecia grupa leży za wstęgą i nazywa się wyrostkiem nadwstęgowym (*processus supralemniscalis*).
+
+**Połączenia.** Jądra mostu pośredniczą między korą mózgu a móżdżkiem.
+
+@tabela Połączenia jąder mostu
+| Droga | Skąd | Dokąd i którędy |
+| **DOPROWADZAJĄCE** | | |
+| **korowo-mostowe** (*tractus corticopontini*) | kora mózgu, cztery płaty | do różnych grup jąder mostu |
+| > czołowo-mostowa (*tractus frontopontinus*) | płat czołowy | |
+| > ciemieniowo-mostowa (*tractus parietopontinus*) | płat ciemieniowy | |
+| > potyliczno-mostowa (*tractus occipitopontinus*) | płat potyliczny | |
+| > skroniowo-mostowa (*tractus temporopontinus*) | płat skroniowy | |
+| ~ inne włókna | twór siatkowaty nakrywki, móżdżek, bocznice długich dróg z rdzenia kręgowego | do jąder mostu |
+| **ODPROWADZAJĄCE** | | |
+| **mostowo-móżdżkowa** (*tractus pontocerebellaris*) | jądra mostu | przez konar środkowy drugiej strony do móżdżku; włókna głównie skrzyżowane |
+
+@rycina jadra-mostu-droga | Droga z kory mózgu do móżdżku przez jądra mostu (*nuclei pontis*); włókna mostowo-móżdżkowe przechodzą na drugą stronę.
+  rodzaj: schemat
+  schemat: s-jadra-mostu
+
+~ Poszczególne jądra mostu wysyłają włókna prawdopodobnie do określonych okolic móżdżku.
+
+### Część grzbietowa (s. 162–165) {#most-cz-grzbietowa}
+**Część grzbietową** (*pars dorsalis pontis*) dzieli w płaszczyźnie pośrodkowej **szew** (*raphe*) na połowę prawą i lewą. W każdej połowie leżą te same twory.
+
+@tabela Część grzbietowa mostu, od przodu ku tyłowi
+| Twór | Nazwa łacińska | Co trzeba wiedzieć |
+| **1. wstęga przyśrodkowa** | *lemniscus medialis* | tuż za częścią brzuszną; czucie z kończyn i tułowia |
+| **2. wstęga rdzeniowa** | *lemniscus spinalis* | z boku od przyśrodkowej; głównie droga rdzeniowo-wzgórzowa |
+| **3. wstęga trójdzielna** | *lemniscus trigeminalis* | też z boku od przyśrodkowej; czucie z twarzy |
+| **4. ciało czworoboczne** | *corpus trapezoideum* | poprzeczne włókna drogi słuchowej; krzyżują wstęgę przyśrodkową |
+| > ~ jądra ciała czworobocznego | *nucleus anterior et posterior corporis trapezoidei* | przednie i tylne; w bocznej części nakrywki |
+| > ~ jądra oliwki górnej | *nuclei olivae superioris* | bocznie od poprzednich |
+| **5. wstęga boczna** | *lemniscus lateralis* | z boku od pozostałych wstęg; dalszy ciąg drogi słuchowej |
+| > ~ jądra wstęgi bocznej | *nuclei lemnisci lateralis* | dwie grupy komórek przy jej włóknach |
+| **6. twór siatkowaty** | *formatio reticularis* | główny składnik tej części |
+| > droga środkowa nakrywki | *tractus tegmentalis centralis* | podłużne włókna w jego części środkowej |
+| > jądro nerwu twarzowego | *nucleus n. facialis* | w części bocznej, odcinek dolny mostu |
+| > jądra nerwu trójdzielnego | | w części bocznej, głównie odcinek środkowy |
+| **7. pęczek podłużny przyśrodkowy** | *fasciculus longitudinalis medialis* | przed istotą szarą środkową |
+| > jądro nerwu odwodzącego | *nucleus n. abducentis* | tylno-bocznie od pęczka, odcinek dolny mostu |
+| **8. istota szara środkowa** | *substantia grisea centralis* | wyściela dno komory czwartej |
+| > pęczek podłużny grzbietowy | *fasciculus longitudinalis dorsalis* | wewnątrz istoty szarej środkowej |
+| **9. konar górny móżdżku** | *pedunculus cerebellaris superior* | wnika od tyłu w środkowym odcinku mostu |
+
+@rycina przekroj-mostu | Przekrój poprzeczny mostu (*pons*) na wysokości wzgórka nerwu twarzowego: z przodu część brzuszna, z tyłu część grzbietowa.
+  rodzaj: schemat
+  schemat: s-przekroj-mostu-dolny
+  nalezy: most-cz-grzbietowa
+
+#### Wstęgi i ciało czworoboczne
+**Wstęga przyśrodkowa** po przejściu z rdzenia przedłużonego do mostu całkowicie zmienia kształt. W rdzeniu przedłużonym leży w tworze siatkowatym białym, przy szwie. Na granicy z mostem jej włókna wsuwają się między piramidę a jądro oliwki. Wyżej tworzą wąskie pasmo, spłaszczone od przodu ku tyłowi. Zmienia się przy tym układ włókien:
+
+@tabela Układ włókien we wstędze przyśrodkowej
+| Włókna | Skąd przewodzą impulsy | W rdzeniu przedłużonym | W moście |
+| **z jądra klinowatego** | głównie z kończyn górnych i szyi | z przodu | z boku |
+| **z jądra smukłego** | z kończyn dolnych i częściowo z tułowia | z tyłu | przyśrodkowo |
+
+W obu miejscach wstęga zachowuje więc lokalizację somatotopową.
+
+**Wstęga rdzeniowa i trójdzielna** leżą bezpośrednio z boku od przyśrodkowej i niewyraźnie się od niej odgraniczają. Wstęgę trójdzielną tworzą aksony komórek jądra pasma rdzeniowego nerwu trójdzielnego. Przewodzi ona głównie ból, ciepło i zimno z przeciwległej połowy twarzy oraz z błon śluzowych: jamy nosowej, ustnej i spojówki.
+
+**Ciało czworoboczne** to poprzeczne, nieco łukowate pasma włókien drogi słuchowej, skrzyżowanych i nieskrzyżowanych. Większość wychodzi z jąder ślimakowych, jąder ciała czworobocznego i jąder oliwki górnej. ~~(Jądra oliwki górnej też należą do układu słuchowego; u człowieka większe jest tylko jądro przyśrodkowe.)~~
+
+**Wstęga boczna** powstaje, gdy włókna drogi słuchowej wychodzą z ciała czworobocznego i skręcają z kierunku poziomego w pionowy. Biegnąc ku górze, wstęga przesuwa się stopniowo w bok i ku tyłowi. Dochodzi do powierzchni mózgowia w [trójkącie wstęgi](24-srodmozgowie#powierzchnie).
+
+#### Jądra i pęczki
+**Twór siatkowaty** od tyłu graniczy z istotą szarą środkową, a od przodu z ciałem czworobocznym i wstęgami. Jego włókna biegną w różnych kierunkach, najgęściej w części środkowej. Te, które układają się podłużnie, tworzą **drogę środkową nakrywki**. W części bocznej leżą jądra dwóch nerwów czaszkowych:
+
+- **jądro nerwu twarzowego** – tylno-bocznie od jąder ciała czworobocznego. Włókna korzeniowe tego nerwu owijają się dookoła **jądra nerwu odwodzącego**;
+- **jądra nerwu trójdzielnego** – od dołu ku górze: jądro pasma rdzeniowego, jądro czuciowe główne (*nucleus sensorius principalis n. trigemini*) razem z ruchowym (*nucleus motorius n. trigemini*) i wąskie jądro pasma śródmózgowiowego (*nucleus tractus mesencephalici n. trigemini*). To ostatnie leży w górnym odcinku mostu, po przyśrodkowej stronie pasma śródmózgowiowego (*tractus mesencephalicus n. trigemini*).
+
+**Konary górne móżdżku** to grube pasma istoty białej. W moście biegną skośnie: ku przodowi, w stronę przyśrodkową i ku górze. W większości przechodzą na drugą stronę dopiero w śródmózgowiu.
