@@ -39,7 +39,7 @@ Liczba wypustek bywa różna. Na tej podstawie wyróżnia się komórki jedno-, 
 
 **Komórki jednobiegunowe** (*neurocyti unipolares*) mają tylko jedną wypustkę – neuryt. Leżą w [jądrze](#istota-szara-biala) śródmózgowiowym nerwu trójdzielnego.
 
-**Komórki dwubiegunowe** (*neurocyti bipolares*) mają dwie wypustki, często obie o cechach neurytów. Występują w siatkówce i w dwóch zwojach, przedsionkowym i ślimakowym, a u płodu i noworodka także w innych zwojach mózgowiowych i rdzeniowych.
+**Komórki dwubiegunowe** (*neurocyti bipolares*) mają dwie wypustki, często obie o cechach neurytów. Występują w siatkówce i w dwóch zwojach, przedsionkowym i ślimakowym.
 
 **Komórki pozornie jednobiegunowe** (*neurocyti pseudounipolares*) powstają z dwubiegunowych, gdy podstawy obu wypustek zrosną się w jedną. Z ciała komórki wychodzi więc jedna wypustka, która w pewnej odległości dzieli się na dwa neuryty. Neuryt dośrodkowy biegnie do rdzenia kręgowego albo do pnia mózgu. Neuryt obwodowy biegnie na obwód ciała i tworzy tam czuciowe zakończenia nerwowe (*terminatio nervi somatosensoria*). Takie komórki leżą w [zwojach rdzeniowych](12-rdzen#korzenie) i mózgowiowych.
 
@@ -59,7 +59,7 @@ Niektóre neuryty wychodzą z układu ośrodkowego: jedne tworzą nerwy ruchowe,
 
 Komórki samego rdzenia kręgowego dzieli się jeszcze inaczej – według tego, dokąd biegnie ich akson: na korzeniowe, sznurowe i wewnętrzne. Opisuje je podrozdział o [komórkach i jądrach rdzenia](12-rdzen#jadra).
 
-~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona miejsca między komórkami nerwowymi a ich wypustkami, tworzy dla nich zrąb i pośredniczy w wymianie materii między nimi a krwią. Jedna z odmian gleju, [wyściółka](12-rdzen#poziomy), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym. Tkanka łączna jest w układzie ośrodkowym tylko w oponach i przy naczyniach. W układzie obwodowym otacza zwoje i nerwy oraz wnika do ich wnętrza.
+~ Oprócz tkanki nerwowej układ ośrodkowy buduje **tkanka glejowa**, ściśle z nią powiązana. Wypełnia ona miejsca między komórkami nerwowymi a ich wypustkami, tworzy dla nich zrąb i pośredniczy w wymianie materii między nimi a krwią. Jedna z odmian gleju, [wyściółka](12-rdzen#poziomy), pokrywa od środka przestrzenie z płynem mózgowo-rdzeniowym.
 
 ## Odruch i łuk odruchowy (s. 1–3) {#odruch}
 @pojecie receptor | receptora, receptory, receptorów, receptorem, receptorze, receptorami
@@ -134,7 +134,7 @@ Drogi wstępujące i zstępujące mają wspólną nazwę: **drogi rzutowe** (pro
 
 ## Podział ontogenetyczny mózgowia (s. 24–26, 134) {#pecherzyki}
 @baza 08-41
-Podział ontogenetyczny mówi, **z którego pęcherzyka zarodkowego** pochodzi każda część mózgowia. Układ nerwowy rozwija się z rynienki nerwowej, która zamyka się w **cewę nerwową** (*tubus neuralis*). Jej przedni odcinek, mózgowiowy, jest szerszy od części rdzeniowej. Rośnie nierównomiernie: w jednych miejscach się zwęża, w innych rozdyma jak pęcherzyk.
+Podział ontogenetyczny mówi, **z którego pęcherzyka zarodkowego** pochodzi każda część mózgowia. Mózgowie powstaje z przedniego, szerszego odcinka **cewy nerwowej** (*tubus neuralis*). Odcinek ten rośnie na grubość nierównomiernie: w jednych miejscach się zwęża, w innych rozszerza jak pęcherzyk.
 
 @pojecie międzymózgowie | międzymózgowia, międzymózgowiu, międzymózgowiem
 @pojecie kresomózgowie | kresomózgowia, kresomózgowiu, kresomózgowiem
