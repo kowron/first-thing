@@ -692,3 +692,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
   - **Silnik – wybór, ciąg dalszy (1, 5, 6, 7)** – czeka na 2 pkt: struna bębenkowa niewidoczna w Szczęce, kadr niepodchodzący (małżowina, tkanka podskórna, podudzie, pień współczulny, jądro pośrednio-boczne), mózg-duch w Podstawie czaszki po wyborze nerwu bloczkowego/trójdzielnego, nerw przeponowy rysowany na nieprzezroczystej skórze; do tego uwagi z kadrów: zbliżenie ucinające przygaszony preparat, „cieśń trąbki słuchowej” bez podświetlenia, wnętrze rdzenia ucięte.
   - **Wygląd – resztki (2, 8, 11, 14, 15)** – czeka na 2 pkt: oderwany pęk włókien przy nerwie wzrokowym w Oczodole, „Nerwy węchowe” w Nosie podmieniające preparat na szklaną czaszkę, szaroniebieski nos w Twarzy (i płaski mięsień skroniowy), drogi długie jako cienkie kreski w ledwo widocznym mózgu, rdzeń – napisy na kościach, maleńkie Th/L, słupy jak patyczki.
 - Punkty: 7/7 (kość skroniowa–braki 2; komory 2; wysyłka, waga, powłoka–schematy po 1).
+
+### 01.01 04:24 – kość skroniowa kompletna; ruszył ciąg dalszy wyboru
+- Kość skroniowa (grafik / średni wysiłek): czubek `115156b`. Brakujących struktur 25 → 0; trzy nowe widoki z tej samej kości: ściana jamy bębenkowej (splot i nerw bębenkowy, nerw skalisty mniejszy, gałęzie), gałęzie nerwu VIII, dno przewodu słuchowego wewnętrznego. Zmiana w `wybor.js` (`2336f40`): wybór ze szukania struktury z innego widoku tej okolicy nie przeskakuje już do Błędnika. Próby: 96 + 69 + 69 wyborów, 0 uwag; waga widoków 111–210 tys. trójkątów, 2–5 poleceń.
+- Obejrzałem pierwszą połowę arkusza `wizja/zmysly-kosc-skroniowa-2-przed-po.jpg` – przyjęte, bardzo dobra jakość.
+- Zostaje drobne: nerw przewodu słuchowego zewnętrznego tylko po górnej ścianie; w pionie i na telefonie pojedyncze podpisy na kości; część ślimakowa w widoku gałęzi VIII mało widoczna.
+- Nowy pomocnik (grafik-programista / średni wysiłek, 2 pkt): wybór, ciąg dalszy – pełna próba wszystkich struktur we wszystkich okolicach na tablecie i telefonie pionowo, naprawa siedmiu znanych przypadków z przeglądu 5B i wszystkiego, co próba znajdzie.
+- Punkty: 7/7 (komory 2; wybór 2; wysyłka, waga, powłoka–schematy po 1).
+- Kolejka: wygląd – resztki z 5B (punkty 2, 8, 11, 14, 15); szósta wysyłka; dwóch recenzentów kodu; wydanie końcowe.
