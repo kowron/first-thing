@@ -38,4 +38,4 @@ Proza z przeróbki została. Listy, które powtarzałyby przywróconą tabelę, 
 - **14:** grubość włókien i szybkość przewodzenia, grupy A, B i C (IV 83), małą czcionką, bez wymiarów. Nie było ich w żadnej z dwóch porównywanych wersji.
 
 ## Zakres
-Na obrazach: IV 83, 239; V 375. Z rozpoznanego tekstu: V 370–374. Pozostałe komórki porównane z opisami w rozdziałach, które kontrole K1b i K3 sprawdziły z obrazami; stron nie otwierano ponownie. Pełnego porównania książki z rozdziałami zdanie po zdaniu nie powtórzono. Sprawdzone automatycznie: żadna nazwa łacińska z obu poprzednich wersji nie zniknęła.
+Na obrazach: IV 83, 239; V 375. Z rozpoznanego tekstu: V 370–374. Pozostałe komórki porównane z opisami w rozdziałach, które kontrole K1b i K3 sprawdziły z obrazami; stron nie otwierano ponownie. Rozdział 14 przejrzany dodatkowo z rozpoznanym tekstem IV 81–110: poza grubością włókien brakuje tylko kliniki, wymiarów, rozwoju i budowy mikroskopowej. Rozdziałów 10, 12, 24 i 26 nie porównywano od nowa z książką. Sprawdzone automatycznie: żadna nazwa łacińska z obu poprzednich wersji nie zniknęła.
