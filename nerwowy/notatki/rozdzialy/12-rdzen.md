@@ -265,7 +265,7 @@ Razem z ilością zmienia się układ obu istot, dlatego każda część rdzenia
 
 **Część lędźwiowa** jest owalna, tylko trochę zbliżona do okrągłej. Istota szara jest silnie rozwinięta. Rogi przednie i tylne są szerokie i niewiele różnią się grubością, a rogów bocznych nie widać. Istota biała zajmuje nieco mniej miejsca niż w części piersiowej, a przy tak silnie rozwiniętej istocie szarej wydaje się jej jeszcze mniej.
 
-**Część krzyżowa** jest nieco zbliżona do czworoboku. Istota szara jest stosunkowo silnie rozwinięta, najobficiej w segmentach S1–S3. Szerokość przy małej długości cechuje tu rogi przednie i tylne, grube są też oba spoidła szare. Istota biała otacza istotę szarą tylko cienką warstwą.
+**Część krzyżowa** jest nieco zbliżona do czworoboku. Istota szara jest stosunkowo silnie rozwinięta, najobficiej w segmentach S1–S3. Tutaj rogi przednie i tylne mają dużą szerokość, a niewielką długość; grube są też oba spoidła szare. Istota biała otacza istotę szarą tylko cienką warstwą.
 
 @tabela Przekrój rdzenia w czterech częściach, od góry ku dołowi
 | Część | Kształt przekroju | Istota szara i rogi | Istota biała |
