@@ -114,7 +114,7 @@ export const WYGLAD = {
   napisy: {
     ile: { telefon: [7, 8, 8, 6], tablet: [9, 7, 8], komputer: [9, 10, 14] },                                     // cała postać / wejście do okolicy / po zbliżeniu i po wyborze (telefon: osobno po wyborze, bo karta zajmuje pół ekranu). Telefon ma tyle, ile atlas żył: 6–8
     postac: { telefon: 12, pion: 14, poziom: 16 },                                                                // cała postać przy każdym zbliżeniu: tyle nazw naraz (jak w atlasie żył: 10–18, na telefonie 8–12)
-    obwod: { pion: [11, 12], poziom: [13, 14] },                                                                  // tablet, okolice ciała (poza mózgowiem i zmysłami): wejście / po zbliżeniu
+    obwod: { pion: [11, 12], poziom: [13, 14] },                                                                  // tablet, okolice ciała (lista natura.gdzie): wejście / po zbliżeniu
     calosc: 'okolice',                                                                                            // na całej postaci: 'okolice' – nazwy, które prowadzą w głąb (dane/nerwy/okolice.json); 'nerwy' – nazwy głównych nerwów z rejestru
     telefonStrony: { 'nerw-posrodkowy': [-1, [-230, -95, 921]], 'pien-wspolczulny': [1], 'nerw-udowy': [1] },      // cała postać na telefonie (do przybliżenia 1,2): strona nazwy (-1 lewa, 1 prawa) i miejsce kropki
     rozmiar: { telefon: 13, tablet: 15.5, komputer: 15.5 }, okolice: { telefon: 16, tablet: 20, komputer: 20 }, wybrany: { telefon: 17, tablet: 19, komputer: 19 },

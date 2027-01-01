@@ -166,7 +166,7 @@ Wszystko, co widać na płótnie, ustawia się w `silnik/src/wyglad.js`; każda 
 | `motywy.dzien`, `motywy.noc` | tło, barwy materiałów, nerwów, skóry, pól i napisów |
 | `grubosc` | grubość nerwów i najmniejsza grubość na ekranie |
 | `odkrywanie` | przy jakim zbliżeniu wyrastają kolejne poziomy |
-| `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu. Telefon pionowo ma tyle co atlas żył: 8 na całej postaci i w okolicy, 6 po wyborze (czwarta liczba w `ile`); `telefonStrony` – strona nazwy i miejsce kropki na całej postaci; `wRuchu` – jak mocno napisy bledną podczas ruchu |
+| `napisy` | ile nazw na każdym ekranie, łamanie, odstępy od tematu. `postac` – cała postać przy każdym zbliżeniu (tablet poziomo 16, pionowo 14, telefon 12); `obwod` – okolice z listy `natura.gdzie` na tablecie i komputerze (wejście / po zbliżeniu); `ile` – pozostałe okolice i stan po wyborze; `telefonStrony` – strona nazwy i miejsce kropki na całej postaci; `wRuchu` – krycie napisów w ruchu (1 – nie bledną) |
 | `grubosc.minPx` | najmniejsza grubość nerwu na ekranie (promień w px), osobno na telefon |
 | `poWyborze`, `ruch`, `kamera`, `jednaStrona`, `jakosc` | zachowanie po wyborze, czasy, widok wyjściowy, warstwy tylko po lewej, rozdzielczość |
 
@@ -188,6 +188,13 @@ Przyciski, karta i spis: `silnik/powloka/powloka.css`, barwy i kroje: `zmienne.c
 | **przekrój** | płaszczyzna tnie bryły, a przecięcia są domknięte barwą tkanki; nerwy mogą zostać całe | ok. 20 % |
 
 Atlas używa szkła, a w okolicach mózgowia także przekrojów – jako widoków na przełączniku. Okno jest poleceniem bez przycisku.
+
+### Cała postać pod palcami
+
+- **Zbliżanie niczego nie otwiera.** Całą postać ogląda się przy każdym powiększeniu, nerwy zostają złote i podpisane. Do okolicy prowadzą: nazwa okolicy na postaci, przycisk „Otwórz: …” (prawy dolny róg, gdy kadr stoi na okolicy; `okolicaPod`, zdarzenie `nadOkolica`) i przycisk na karcie nerwu (ekrany od 640 px wysokości). Dawne samoczynne wejście: `odkrywanie.samaOkolica: true`. Kto odjedzie od okolicy, wraca do całej postaci.
+- **Kolejność nazw**: pole `nazwy` w `dane/nerwy/okolice.json`. Wiersz z nazwą i okolicą to wejście do okolicy, wiersz `[null, "nerw-…"]` to zwykła nazwa nerwu. Od zbliżenia 1,4 do 1,9 raza lista łagodnie ustępuje temu, co akurat widać; nerw schowany za kością dostaje nazwę po widocznych.
+- **W ruchu** (`napisy.js`, `krok`) nazwy idą za swoimi punktami, a co 0,14–0,48 s układają się od nowa (2–4 ms liczenia, w dwóch klatkach). Zasłonięcia biorą się z ostatniej mapy głębi, rzutowanej jej własną kamerą (`glebia.zaslania`); po większym obrocie mapa liczy się także w ruchu. Nazwa, która zmienia stronę, gaśnie i zapala się po drugiej. Po zatrzymaniu: jeden układ z dokładną mapą, wliczający nerwy, które dopiero wyrastają.
+- **Próba**: `narzedzia/testy/postac.mjs KATALOG tabletApp|tabletDuzy|tablet|pion|telefon360 [zrzuty]` – liczy nazwy w każdej klatce, także w trakcie gestu; `DALEJ=1` dokłada przegląd 12 miejsc ciała w czterech zbliżeniach.
 
 ### Po wyborze struktury
 

@@ -182,5 +182,5 @@
 .an.an-noc :is(.an-karta .an-opis, .an-co :is(li, p)) { color: #DCD0F4; } .an.an-noc :is(.an-co, .an-szukane, .an-opcje) { border-color: #483672; } .an.an-noc .an-szukane input::placeholder { color: #9D8CC8; }
 .an.an-noc :is(.an-wynik:is(:hover, :focus-visible, .an-tu), .an-opcje button:hover, .an-wynik em:not(.an-rodzaj)) { background: #43317A; }
 /* telefon: „Otwórz: …” stoi w osobnym rzędzie nad „Schematy”, więc nazwa okolicy mieści się w całości, a nić głębokości zostaje na swoim miejscu */
-.an-tel .an-pod-kciuk:has(> .an-otworz) { flex-direction: column; align-items: flex-end; gap: 8px; } .an.an-tel .an-otworz { max-width: calc(100vw - 88px); } .an.an-tel .an-otworz.an-guzik { font-size: 14.5px; padding: 0 16px 0 12px; gap: 6px; }
+.an-tel .an-pod-kciuk:has(> .an-otworz) { flex-direction: column; align-items: flex-end; gap: 8px; } .an.an-tel .an-otworz { max-width: calc(100vw - 88px); } .an.an-tel .an-otworz span { white-space: normal; text-align: left; line-height: 1.12; } .an.an-tel .an-otworz.an-guzik { font-size: 14.5px; padding: 0 16px 0 12px; gap: 6px; }
 .an-tel.an-pion:has(> .an-pod-kciuk > .an-otworz) > .an-gleb { bottom: max(14px, env(safe-area-inset-bottom)); }
