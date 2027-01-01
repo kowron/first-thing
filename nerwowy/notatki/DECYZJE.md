@@ -19,3 +19,5 @@ Uzupełnia `nerwowy/UWAGI_DO_NOTATEK.md`. Zapisane przez koordynatora; sformuło
 ## Poprawka właściciela (1 stycznia, noc)
 
 Notatki są podręcznikiem, który ma uczyć, tylko trochę opartym na bazie – jak w Brzuszku. Nie pisze się podrozdziałów „będących odpowiedzią” na pytania: odpowiedzi są w Bazie. Baza i wiedza o zwyczajach odpytywania mają być używane (znacznik „N× w bazie”, wybór czcionki, rozłożenie akcentów), a nie rządzić układem tekstu. Błąd był w pierwszej wersji zlecenia piszącego („podrozdział ma sam odpowiadać na całe pytanie”) – usunięty; rozdziały 10–26 do przejrzenia pod tym kątem.
+
+Uzupełnienie: każdy dział ma swoją naturę i sposób nauki. Układ nerwowy (poza zmysłami) jest bardziej wymieniankowy niż Brzuszek, więc tabel będzie więcej; tekst i tak idzie zdanie w zdanie z książką.

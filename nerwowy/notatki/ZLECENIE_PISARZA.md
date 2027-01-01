@@ -118,3 +118,5 @@ Notatki Brzuszka prowadzi tekst ciągły; tabele są tam rzadsze. Tu wymieniania
 - Tabela jest tam, gdzie książka coś wylicza albo zestawia (gałęzie, jądra, części, ściany, drogi). Nie robi się tabeli z opisu, który w książce jest zwykłym tekstem (kształt, powierzchnie, brzegi, przebieg).
 - Jeśli po tabeli książka opisuje pozycje po kolei – opis zostaje prozą, w tej samej kolejności.
 Sprawdź się na wzorze: otwórz `brzuszek/data/notatka/nerka.md` albo `trzustka.md` i porównaj, ile tekstu stoi przed pierwszą tabelą i między tabelami.
+
+**Uzupełnienie właściciela (nadrzędne dla tego rozdziału):** każdy dział ma swoją naturę. Układ nerwowy jest dużo bardziej „wymieniankowy” niż Brzuszek, więc tabel i list będzie tu wyraźnie WIĘCEJ niż w Brzuszku – i tak ma być. Wszystko, co się wymienia (drogi i ich neurony, jądra, gałęzie, części, ściany, warstwy, zakręty, ośrodki), stoi w tabeli albo liście, kompletnie i po kolei. Nie zamieniaj takich wyliczeń na prozę. Na prozę wraca tylko to, co w książce jest zwykłym opisem, a zostało wciśnięte w tabelę zamiast opisu.
