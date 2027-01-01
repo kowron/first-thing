@@ -1,6 +1,6 @@
 # Niezgodności atlasu z książką znalezione przy notatkach
 
-Zebrane z `notatki/kontrola/K2–K5` i z notatek roboczych autorów rozdziałów. Atlas nie był zmieniany i **nic nie sprawdzono tu ponownie na planszach ani na stronach** – to spis zgłoszeń. Strony to miejsce w książce, którego dotyczy rzecz (gdzie zgłoszenie jej nie podało – zakres podrozdziału). Powtórzenia połączone.
+Zebrane z `notatki/kontrola/K2–K5` i z notatek roboczych autorów rozdziałów. Część 1 (pozycje 1–9) jest już sprawdzona z książką i załatwiona – wynik w wierszu „Stan”; arkusz `wizja/poprawki-z-notatek-1.jpg`. Części 2 i 3 to same zgłoszenia, **niesprawdzone ponownie na planszach ani na stronach**. Strony to miejsce w książce, którego dotyczy rzecz (gdzie zgłoszenie jej nie podało – zakres podrozdziału). Powtórzenia połączone.
 
 Razem **46**: błędy rzeczowe 9, brak podpisu lub elementu 16, drobiazgi 21.
 
@@ -13,56 +13,63 @@ Rozdział 40 nie miał w chwili spisu raportu kontrolera; zgłoszenia o nim poch
 - **Jest:** Droga korowo-jądrowa przyśrodkowa leży między czołowo-mostową a korowo-rdzeniową; boczna zajmuje całą grubość odnogi.
 - **Powinno być:** Przyśrodkowa na samym przyśrodkowym końcu odnogi (przyśrodkowo od czołowo-mostowej), boczna tylko przy tylnym brzegu, przy istocie czarnej. Tekst notatek mówi już inaczej niż schemat; wcześniejsza kontrola atlasu uznała go za zgodny.
 - **Książka:** IV, s. 239 (z ryciną) · **zgłosił:** autor T05, potwierdził K3
-- **Stan:** poprawione – sprawdzone na rycinie 156: przyśrodkowa na samym końcu, boczna tylko przy istocie czarnej.
+- **Stan:** poprawione (`c5b3e49`) – sprawdzone na rycinie 156: przyśrodkowa na samym końcu, boczna tylko przy istocie czarnej.
 
 ### 2. `s-osrodki-tworu-siatkowatego`
 
 - **Jest:** Część torująca narysowana w moście.
 - **Powinno być:** Głównie w śródmózgowiu, bardziej z tyłu i z boku. Notatki nie podpisują jej na planszy.
 - **Książka:** IV, s. 169–170 · **zgłosił:** K2
+- **Stan:** poprawione (`2fb0fbc`) – s. 169 i rycina 116: pole z tyłu, głównie w śródmózgowiu, dolnym końcem w moście.
 
 ### 3. `s-osrodki-tworu-siatkowatego`
 
 - **Jest:** Ośrodki snu i czuwania to jedno pole u góry.
 - **Powinno być:** Ośrodki snu niżej: dolna część mostu i rdzeń przedłużony.
 - **Książka:** IV, s. 171 · **zgłosił:** K2
+- **Stan:** poprawione (`2fb0fbc`) – s. 171: dwa pola pod jedną nazwą (most ze śródmózgowiem oraz dolna część mostu z rdzeniem przedłużonym); osobnych nazw rejestr nie ma.
 
 ### 4. `s-jadra-ix-x-xi`
 
 - **Jest:** Nerw dodatkowy nie ma włókien do jądra pasma samotnego.
 - **Powinno być:** Dorysować to połączenie.
 - **Książka:** IV, s. 178 · **zgłosił:** K2
-- **Stan:** poprawione – dodane włókna czuciowe nerwu dodatkowego do jądra pasma samotnego.
+- **Stan:** poprawione (`c7b1a24`) – dodane włókna czuciowe nerwu dodatkowego do jądra pasma samotnego.
 
 ### 5. `s-przegroda`
 
 - **Jest:** Jądra przegrody podpisane przy brzegu przegrody przezroczystej.
 - **Powinno być:** U człowieka leżą w zakręcie przykrańcowym.
 - **Książka:** IV, s. 368 · **zgłosił:** K4
+- **Stan:** poprawione (`2fb0fbc`) – oba jądra przeniesione w górną część zakrętu przykrańcowego.
 
 ### 6. `s-zatoki-uklad`
 
 - **Jest:** Zatoka skalista górna nie łączy się z jamistą; zatoki międzyjamiste narysowane jak dopływ; splot podstawny stoi osobno.
 - **Powinno być:** Skalista górna łączy się z jamistą; międzyjamiste spinają obie jamiste; splot podstawny łączy się z jamistą i skalistą dolną.
 - **Książka:** t. III, s. 471–473 · **zgłosił:** autor T11
+- **Stan:** poprawione (`565c75b`) – t. III, s. 471–473: jamista odpływa obiema skalistymi, międzyjamiste opisane jako połączenie obu jamistych, splot podstawny przy skalistej dolnej i jamistej oraz przy splotach kręgowych.
 
 ### 7. `s-platy-i-granice` (`o-polkule-z-zewnatrz`)
 
 - **Jest:** Kropka „bruzda boczna mózgu” stoi na płacie czołowym, a w samej bruździe stoi kropka „wyspa”.
 - **Powinno być:** Nazwa bruzdy przy bruździe; wyspa leży w głębi, pod wieczkami – kropka nie może udawać nazwy bruzdy.
 - **Książka:** IV, s. 123 · **zgłosił:** K2
+- **Stan:** poprawione (`2fb0fbc`) w planszy – na tablecie kropka stała dobrze, na telefonie w krótkiej gałęzi w płacie czołowym; teraz tylko przy gałęzi tylnej, a wyspa nie jest tu podpisywana.
 
 ### 8. `s-niskowzgorze`
 
 - **Jest:** Pole H podpisane na przekroju przednim.
 - **Powinno być:** Leży głównie z tyłu, ku przodowi zanika.
 - **Książka:** IV, s. 298 · **zgłosił:** K3
+- **Stan:** sprawdzone: atlas zgodny – s. 298 mówi, że w przedniej części, gdzie nie ma już jądra czerwiennego, pole H rozszerza się ku komorze trzeciej, a zanika dopiero jeszcze dalej ku przodowi; przekrój „z przodu” ma jeszcze jądro niskowzgórzowe, więc jest właśnie przed tym zanikiem.
 
 ### 9. `s-tetnice-mozgowia-drzewko`
 
 - **Jest:** Tętnica błędnika odchodzi tylko od dolnej przedniej móżdżku.
 - **Powinno być:** Może odchodzić od podstawnej albo od dolnej przedniej móżdżku.
 - **Książka:** IV, s. 424–425; t. III, s. 307 · **zgłosił:** K5
+- **Stan:** poprawione (`565c75b`) – oba początki narysowane i podpisane („albo”).
 
 ## 2. Brak podpisu lub elementu
 
