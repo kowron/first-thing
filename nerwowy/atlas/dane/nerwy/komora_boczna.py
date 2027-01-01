@@ -1,6 +1,7 @@
 """Komora boczna i splot naczyniówkowy (t. IV, s. 332–337, 399–402; ryc. 91, 92, 202–206). Półkula z odsłoniętym wnętrzem komory: cięcie schodzi stopniami od rogu przedniego do rogu dolnego, ściany komory są podzielone według tego, co pod nimi leży."""
 from _glab import *
 from scipy.spatial import cKDTree
+from _komory import splot, KLEBEK
 KOM = ('rog-przedni-komory-bocznej', 'czesc-srodkowa-komory-bocznej', 'trojkat-komory-bocznej', 'rog-tylny-komory-bocznej', 'rog-dolny-komory-bocznej')
 OBCE = bez('galka-blada-*', 'tasma-wzgorza', 'hipokamp', 'cialo-migdalowate', 'spoidlo-sklepienia', 'glowa-jadra-ogoniastego', 'trzon-jadra-ogoniastego', 'ogon-jadra-ogoniastego', 'prazek-krancowy', 'blaszka-przytwierdzona', 'strzepek-hipokampa', 'zakret-zebaty', 'promienistosc-*', 'obicie', 'kleszcze-*', 'zyla-wzgorzowo-prazkowiowa', 'splot-*', 'tkanka-*', 'polowa-*', 'guzek-migdalowaty', 'przegroda-blaszka', 'slup-sklepienia', 'zyla-wewnetrzna-mozgu', *MODZ, 'jadro-*-ciala-migdalowatego', 'jadra-*-ciala-migdalowatego', 'komora-czwarta', 'wodociag-mozgu')
 O = Okolica('komora_boczna', 'Komora boczna', widok=dict(podstawa=True, tkanka=True, kr='Komora boczna', nazwa='otwarta od góry', cel=(4, -78, 1546), szer=236, wys=154, az=158, el=52, poziom=4,
@@ -16,16 +17,8 @@ def lata_(pl, id, C, R, n_, z='strop-sciana-biala', **kw):
 lata_('trójkąt poboczny', 'trojkat-poboczny', (29.5, -50, 1545), (6, 6, 5), '#E3CDBB', poziom=4); lata_('wyniosłość poboczna', 'wynioslosc-poboczna', (32.5, -72, 1539), (3.4, 14, 4), '#DDC3B1', poziom=4); lata_('opuszka rogu tylnego', 'opuszka-rogu-tylnego', (22, -40, 1551), (5, 6, 3.4), '#EDDDCA', poziom=4)
 b = M.siatka('head of hippocampus', trojkaty=1500, gladko=1.); O.bryla('stopa hipokampa', b['v'], b['t'], n=b['n'], mat='jadro', strona='L+P', zr='allen', poziom=3); O.B['stopa-hipokampa']['n'] = '#D3AA99'
 SZ = [W.bulka((X0+20.5+2.6*i, -99.4+1.6*i, 1536.6-.2*i), (1.25, 3.0, 1.3), (.25, -.35, .9), nier=.08, rng=i, poziom=2) for i in range(4)]; q = W.zlacz(*SZ); O.bryla('szpony hipokampa', q[0], q[1], n=q[2], mat='jadro', strona='L+P', czesc=True, poziom=4); O.B['szpony-hipokampa']['n'] = '#D9B3A2'
-# ——— splot: kosmata taśma od otworu międzykomorowego przez trójkąt do rogu dolnego ———
-OS = krzywa(np.array([(3.2, -97, 1566.4), (5.4, -90, 1568), (6.6, -82, 1568.6), (9.6, -74, 1567.4), (14, -67.5, 1563.4), (19.5, -61, 1557), (25, -58, 1551.6), (28.6, -62, 1546), (30.6, -70, 1543), (31, -79, 1541.6), (29.4, -87, 1540.6), (27, -93.5, 1539.4)])+[X0, 0, 0], .6); los = np.random.default_rng(4); K_ = []
-for i, p in enumerate(OS):
-    u = i/len(OS); kl = np.exp(-((u-.60)/.075)**2)
-    for _ in range(7 if kl > .3 else 5): K_.append(W.bulka(p+los.normal(0, 1, 3)*[.7+1.3*kl, .5, .55+1.1*kl], tuple((.34+.22*kl)*los.uniform(.6, 1.7, 3)), tuple(los.normal(0, 1, 3)+[0, 0, .01]), nier=.35, rng=int(los.integers(1e6)), poziom=0))
-kl_ = [abs(np.asarray(q[0]).mean(0)[1]+59) < 5 and np.asarray(q[0]).mean(0)[0] > 20 for q in K_]
-for pl, id, L in (('splot naczyniówkowy komory bocznej', 'splot-kosmaty', [q for q, c in zip(K_, kl_) if not c]), ('kłębek naczyniówkowy', None, [q for q, c in zip(K_, kl_) if c])):
-    q = W.zlacz(*L)
-    if id: O.dolacz(pl, id, q[0], q[1], n=q[2], mat='tkanka', strona='L+P', czesc=True); O.B[id]['n'] = '#A8625A'
-    else: O.bryla(pl, q[0], q[1], n=q[2], mat='tkanka', strona='L+P', czesc=True, poziom=3); O.B[next(reversed(O.B))]['n'] = '#9E564F'
+# ——— splot: kosmkowata wstęga od otworu międzykomorowego przez trójkąt (kłębek) do rogu dolnego (_komory_robocze/licz_splot.py) ———
+splot(O, 'splot naczyniówkowy komory bocznej', 'splot-kosmaty', 'boczna'); splot(O, 'kłębek naczyniówkowy', 'klebek-naczyniowkowy', 'klebek', nowa=True, c=KLEBEK, poziom=3)
 # róg dolny otwarty z góry: na głowie hipokampa cztery szpony, obok niego wyniosłość poboczna i trójkąt (na powierzchni tego samego cięcia)
 RG = wczytaj_bryly('glab_rog', pelne=True); hv = np.asarray(RG['rog-hipokamp-gora']['v'], float); SZR = []
 for i in range(4):
@@ -46,6 +39,11 @@ NZW = ['splot naczyniówkowy komory bocznej', 'hipokamp', 'głowa jądra ogonias
 WN = {**CISZA, **OBCE, **bez(*KOM, *ROG), **tak(*CIE), 'splot-kosmaty': 'pelny', 'klebek-naczyniowkowy': 'pelny', **bez(*NACZ, 'stopa-hipokampa', 'szpony-hipokampa')}
 O.dodaj_widok('s-dno-komory-bocznej', 'dno komory', az=180, el=74, cel=(0, -78, 1552), szer=282, wys=186, tel=dict(cel=(18, -80, 1552), szer=66, wys=130), pion=dict(cel=(0, -78, 1552), szer=128, wys=150), gleb=False, tlo={**WN, 'splot-kosmaty': 'brak', 'klebek-naczyniowkowy': 'brak'}, podpisy=NZW[1:])
 O.dodaj_widok('rog-dolny', 'róg dolny z hipokampem', az=112, el=50, cel=(26, -78, 1546), szer=150, wys=98, pion=dict(cel=(26, -78, 1546), szer=134, wys=130), tel=dict(cel=(26, -78, 1546), szer=112, wys=130), gleb=False, prawa='brak', bok='L', tlo={**WN, **bez(*CIE), 'splot-kosmaty': 'brak', 'klebek-naczyniowkowy': 'brak', **tak(*ROG)}, podpisy=['hipokamp', 'szpony hipokampa', 'wyniosłość poboczna', 'trójkąt poboczny', 'ostroga ptasia', 'guzek migdałowaty', 'kresomózgowie'])
-O.dodaj_widok('s-splot-naczyniowkowy', 'splot i jego naczynia', az=126, el=32, cel=(14, -78, 1555), szer=104, wys=68, tel=dict(cel=(16, -78, 1555), szer=70, wys=104), gleb=False, prawa='brak', bok='L', tlo={**WN, **bez(*CIE), **tak('strop-wzgorze', *NACZ, 'hipokamp', 'wzgorze-wlasna', 'poduszka-wzgorza'), 'sklepienie': 'pelny'})
-O.dodaj_widok('s-komora-boczna-czesci', 'odlew komór', az=112, el=14, cel=(0, -78, 1560), szer=196, wys=130, tel=dict(cel=(0, -78, 1562), szer=172, wys=210), gleb=False, tlo={**CISZA, **OBCE, **bez(*CIE, *NACZ, 'splot-kosmaty', 'klebek-naczyniowkowy', 'stopa-hipokampa', 'szpony-hipokampa', 'wzgorze-wlasna', 'poduszka-wzgorza'), 'kora': .13, **tak(*KOM, 'komora-trzecia', 'komora-czwarta', 'wodociag-mozgu')}, barwy={**dict.fromkeys(KOM, '#D5EAF2'), 'komora-trzecia': '#BFD6E4', 'komora-czwarta': '#BFD6E4', 'wodociag-mozgu': '#BFD6E4'})
+O.dodaj_widok('s-splot-naczyniowkowy', 'splot i jego naczynia', az=126, el=32, cel=(14, -78, 1555), szer=104, wys=68, tel=dict(cel=(16, -78, 1555), szer=70, wys=104), gleb=False, prawa='brak', bok='L', tlo={**WN, **bez(*CIE), **tak('strop-wzgorze', *NACZ, 'hipokamp', 'wzgorze-wlasna', 'poduszka-wzgorza'), 'sklepienie': 'pelny'}, barwy={'wzgorze-wlasna': '#C98F6E', 'poduszka-wzgorza': '#C98F6E', 'hipokamp': '#CF9A7C'})
+# odlew: te same kształty co w okolicy komór i zbiorników, w barwie przejrzystej żywicy
+PO = wczytaj_bryly('mozgowie_podstawa', pelne=True); ODL = []
+for i, pl, c in (('rog-przedni-komory-bocznej', 'róg przedni komory bocznej', 0), ('czesc-srodkowa-komory-bocznej', 'część środkowa komory bocznej', 0), ('trojkat-komory-bocznej', 'trójkąt komory bocznej', 0), ('rog-tylny-komory-bocznej', 'róg tylny komory bocznej', 0), ('rog-dolny-komory-bocznej', 'róg dolny komory bocznej', 0), ('komora-trzecia', 'komora trzecia', 1), ('komora-czwarta', 'komora czwarta', 1), ('wodociag-mozgu', 'wodociąg mózgu', 2)):
+    b_, n_ = PO[i], ('#8CBDCC', '#7CB0C2', '#639CB2')[c]; O.dolacz(pl, 'kb-'+i, b_['v'], b_['t'], n=b_['n'], a=b_.get('a'), mat='tkanka', strona='S' if c else 'L+P', czesc=True); O.B['kb-'+i].update(n=n_, barwa=n_, gr='odlew-boczny'); ODL.append('kb-'+i)
+for w_ in (O.widok, *O.widok['widoki']): w_['tlo'].update(bez(*ODL))
+O.dodaj_widok('s-komora-boczna-czesci', 'odlew komór', az=112, el=14, cel=(0, -78, 1560), szer=196, wys=130, tel=dict(cel=(0, -78, 1562), szer=172, wys=210), gleb=False, tlo={**CISZA, **OBCE, **bez(*CIE, *NACZ, 'splot-kosmaty', 'klebek-naczyniowkowy', 'stopa-hipokampa', 'szpony-hipokampa', 'wzgorze-wlasna', 'poduszka-wzgorza'), 'kora': .13, **bez(*KOM, 'komora-trzecia', 'komora-czwarta', 'wodociag-mozgu'), **tak(*ODL)})
 if __name__ == '__main__': zapisz(O, 'szczelina-naczyniowkowa')
