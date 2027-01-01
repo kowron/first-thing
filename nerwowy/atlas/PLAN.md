@@ -652,3 +652,11 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Żeby zwolnić punkty, zatrzymałem piątą wysyłkę (dopiero startowała – pójdzie po poprawce telefonu, żeby ją objęła) i przegląd wagi (do wznowienia; jego kopia robocza `waga/repo` i notatki zostają w scratchu).
 - Dopiski do grafików kośćca i zmysłów: gałąź ma być w każdej chwili w stanie do pokazania (nowy kościec włączany jednym końcowym commitem).
 - Punkty: 7/7 (zmysły–wygląd 2; kościec 2; telefon 2; kadry 1).
+
+### 01.01 02:25 – wygląd zmysłów oddany; ruszyło uzupełnienie kości skroniowej
+- Grafik zmysłów (wysoki wysiłek) oddał trzy miejsca, ostatni commit `78d64ca`. Obejrzałem arkusze `wizja/zmysly-kosc-skroniowa-przed-po.jpg`, `zmysly-skora-przed-po.jpg` (pierwsza połowa), `zmysly-oczodol-nerwy-przed-po.jpg` – przyjęte, duża poprawa: kość skroniowa jako preparat z prawdziwej kości z otwartym kanałem nerwu twarzowego; skóra ze ścianami malowanymi jak preparat i ciałkami z blaszkami; w widoku „nerwy” oczodołu nerw wzrokowy widoczny na całej długości, prawdziwe mięśnie zamiast szkła. Składana gałka bez zmian.
+- Waga: kość skroniowa 232 tys. / 24 → 192 tys. / 3; skóra 148 tys. / 1.
+- Do uzupełnienia: w kości skroniowej kontrola liczy ok. 25 struktur z rejestru, których po przeróbce nie widać (splot i nerw bębenkowy, nerw skalisty mniejszy, gałęzie nerwu VIII) – nowy grafik (średni wysiłek, 2 pkt) dodaje drugi widok i zamyka braki. „Warstwy rozsunięte” skóry pod suwakiem – dopisek do pomocnika od kadrów.
+- Zatrzymany przegląd wagi: w kopii `waga/repo` (scratch) został lokalny, niewypchnięty commit `a90ec22` (mniej trójkątów bez zmiany obrazu) – do podjęcia przy wznowieniu.
+- Punkty: 7/7 (telefon 2; kościec 2; kość skroniowa–braki 2; kadry 1).
+- Kolejka: wygląd komór (czwarta, trzecia); wznowienie wagi; piąta wysyłka po poprawce telefonu; przegląd 5B; dwóch recenzentów kodu.
