@@ -638,3 +638,10 @@ Małe zadania, każde u osobnego Opusa na najwyższym wysiłku. Nie dawać jedne
 - Nowy pomocnik (grafik, średni wysiłek, 2 pkt): kościec w okolicach obwodowych w naturalnych barwach zamiast liliowego szkła, centralnie i z jednym ustawieniem cofającym; sylwetka ciała zostaje szklana.
 - Punkty: 7/7 (zmysły–wygląd 2; kościec 2; głowa–resztki, kadry, waga po 1).
 - Kolejka: wygląd komór (czwarta, trzecia); piąta wysyłka; przegląd 5B; dwóch recenzentów kodu.
+
+### 01.01 01:08 – głowa: resztki oddane; ruszyła piąta wysyłka
+- Głowa–resztki: ostatni commit `15075f9`. Kadry na telefon (`tel=`) i pion (`pion=`) w szczęce, nosie, mięśniach wyrazowych i mapie skóry; legenda mięśni twarzy na telefonie nie leży na kręgosłupie; nerw bloczkowy w kadrze oczodołu; `wybor.mjs` w pionie i na telefonie: 394 wybory, 0 uwag; `nerwy-ledzwiowe` dopisane do sceny `s-splot-krzyzowy`; punkt 9 kontroli anatomii był już załatwiony.
+- Zostaje (do przeglądu 5B): napisy na tkance w Twarzy „nerwy” na telefonie i w „otworze szyjnym”; nerw uszno-skroniowy wychodzi górą w Szczęce na tablecie poziomo; w nosie na telefonie poziomo po wyborze zwoju preparat wchodzi pod przełącznik (silnik); nić „skóra” w Twarzy bez napisów.
+- Arkusza `wizja/glowa-resztki-przed-po.jpg` nie oglądałem.
+- Piąta wysyłka (pomocnik / średni wysiłek, 1 pkt): budowa przypięta do `15075f9` – wszystko oddane do tej pory (głowa, zachowanie po wyborze, telefon poziomo, rdzeń, tułów, mózgowie–szyja–spacer, pierwsza poprawka kadrów międzymózgowia), bez trwających prac nad kośćcem, zmysłami i wagą.
+- Punkty: 7/7 (zmysły–wygląd 2; kościec 2; kadry, waga, wysyłka po 1).
