@@ -157,6 +157,8 @@ Plik `ryciny/<id>.svg` (albo `.webp` do 300 KB). Pole nieobowiązkowe: `noc: jas
 
 SVG: `viewBox` od zera, proporcje między 4:3 a 1:1 (panel na tablecie ma ok. 4:3, na telefonie pełną szerokość), napisy jako `<text>` o wielkości co najmniej 1/38 szerokości rysunku, bez `<script>`, bez odwołań na zewnątrz, bez `font-family` (krój daje strona), identyfikatory w `<defs>` zaczynają się od id ryciny. Barwy przez zmienne strony, żeby noc działała sama: `var(--r-linia)`, `--r-tekst`, `--r-tlo`, `--r-szara` (istota szara), `--r-biala`, `--r-ruch`, `--r-czucie`, `--r-wspol`, `--r-przyw`, `--r-tetnica`, `--r-zyla`, `--r-plyn`, `--r-opona`, `--r-kosc`, `--r-akcent`.
 
+**Ryciny w manierze Brzuszka** (od próby czterech: `rdzen-powierzchnia-numery`, `pecherzyki-mapa`, `trzy-czucia`, `podstawa-numery-a` i `-b`). `viewBox="0 0 380 wys"`, barwy tylko ze zmiennych `--fig-*` z wartością zapasową (`var(--fig-art,#b5443a)` itd.) i `currentColor`; tła się nie rysuje. Gdy w pliku jest `--fig-`, `zbuduj.py` sam podkłada rycinie jasną kartkę Brzuszka (stała `KARTKA`: papier i ciemny tusz), tę samą w dzień i w nocy – pola `noc:` się wtedy nie wpisuje. Cienie i błyski są liczone na jasny papier, po odwróceniu barw bryła robi się wklęsła. Skrypty, wspólne sylwetki i kontrola napisów w kroju strony: `ryciny/zrodla/` (`OPIS.md`). Wysokość najlepiej do ok. 400; wyższa rycina jest dobra na telefonie i na cały ekran, ale w panelu na tablecie robi się drobna.
+
 Nazwy na rycinie: po polsku; łacina – w podpisie albo pod nazwą, pochyła (`font-style="italic"`).
 
 ### Ile rycin

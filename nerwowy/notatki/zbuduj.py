@@ -6,8 +6,11 @@ import gzip, hashlib, json, re, shutil, sys
 import czytnik as C
 CEL = C.NERWOWY/'robocza/final/notatki'
 
+KARTKA = 'color:#1b2520;background:#fdfbf2;border-radius:14px;padding:6px;box-sizing:border-box'
+
 def svg(r, id):
     t = (C.RYCINY/r.ryc[id]['plik']).read_text(encoding='utf-8'); t = re.sub(r'<\?xml.*?\?>|<!--.*?-->|<!DOCTYPE[^>]*>', '', t, flags=re.S); t = re.sub(r'>\s+<', '><', t).strip()
+    if '--fig-' in t: t = t.replace('<svg', f'<svg style="{KARTKA}"', 1)                       # rycina w barwach Brzuszka: własna jasna kartka, ta sama w dzień i w nocy
     return re.sub(r'^<svg([^>]*?)\s(?:width|height)="[^"]*"', r'<svg\1', re.sub(r'^<svg([^>]*?)\s(?:width|height)="[^"]*"', r'<svg\1', t))
 
 def main(a):
