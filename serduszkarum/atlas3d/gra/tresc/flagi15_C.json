@@ -1,0 +1,139 @@
+{
+ "pokrycie_proc": 94.4,
+ "flagi": [
+  {
+   "id": "k-jc-komorki-m",
+   "co": "[błąd merytoryczny, ważne] miejsce.opis i swiat: „Płaska komórka na szczycie kopuły”. To samo w k-jc-malt swiat: „płaskie komórki M”. Podręcznik nie mówi, że komórki M są płaskie – w rozdz. 14 nazywa je dużymi. Usunąć „płaska/płaskie” (wpływa też na grafikę).",
+   "ksiazka": "Junqueira rozdz. 14 (przy ryc. 14-13): „duże nabłonkowe komórki M”, na powierzchni mikrofałdy zamiast rąbka; s. 340: kieszonka podstawno-boczna z limfocytami i makrofagami.",
+   "strona": "340 (i rozdz. 14)"
+  },
+  {
+   "id": "k-jc-sroodnablonkowe",
+   "co": "[błąd merytoryczny, ważne] wi: „Czuwają tuż przy granicy ze światłem jelita, więc jako pierwsze spotykają to, co płynie.” Wniosek dopisany i mylący: limfocyty śródnabłonkowe leżą między komórkami, pod ich połączeniami, i nie stykają się ze światłem. Usunąć zdanie.",
+   "ksiazka": "Junqueira ryc. 15-24: nabłonek zawiera komórki odpornościowe, np. limfocyty śródnabłonkowe; między enterocytami widać małe kuliste jądra limfocytów. Nic o kontakcie ze światłem; szczytowe części enterocytów są połączone.",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-dokrewne",
+   "co": "[błąd merytoryczny – uogólnienie] kr: „Między enterocytami stoją komórki-degustatorki. Wąskim szczytem sięgają światła…” – wynika z tego, że wszystkie komórki enteroendokrynowe są otwarte. Dopisać „wiele z nich” (w wi jest dobrze).",
+   "ksiazka": "Junqueira: „Wiele z nich jest typu otwartego” (są też zamknięte, s. 334).",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-macierzyste",
+   "co": "[błąd merytoryczny] kr: „Z nich powstają wszystkie rodzaje komórek nabłonka: wchłaniające, kubkowe i dokrewne.” Wyliczenie po „wszystkie” pomija komórki Panetha i M, które są w sąsiednich kartach. Np. „…wszystkie rodzaje komórek nabłonka, m.in. …” albo dodać Panetha.",
+   "ksiazka": "Junqueira: komórki macierzyste wszystkich rodzajów komórek nabłonka jelita cienkiego wymienionych niżej (enterocyty, kubkowe, Panetha, enteroendokrynowe, M); podpis ryc. 15-26 wylicza tylko trzy jako te, które wędrują w górę.",
+   "strona": "335, 340"
+  },
+  {
+   "id": "k-jc-tluszcze-ser",
+   "co": "[zła strona] str: „337, 339” – estryfikacja w SER i chylomikrony w Golgim są w tekście na s. 338, nie 337. Powinno być „338–339”. To samo w liście: J15-C050, C051 (str „337”).",
+   "ksiazka": "Zdanie „Lipidy te są powtórnie | estryfikowane do triglicerydów…” przechodzi z s. 337 na 338.",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-chylomikrony",
+   "co": "[zła strona] str: „337, 339” – uwalnianie chylomikronów i lakteal są na s. 338 (i 339). Powinno być „338–339”. To samo w liście: J15-C052, C053.",
+   "ksiazka": "s. 338, lewa szpalta u góry.",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-auerbach",
+   "co": "[zdanie przepisane] wi: „…należą głównie do autonomicznego układu nerwowego i razem tworzą rozbudowany jelitowy układ nerwowy” – zdanie z książki z jedną zamianą („wspólnie” → „razem”). Napisać własnymi słowami.",
+   "ksiazka": "„Neurony splotów nerwowych błony podśluzowej i błony mięśniowej należą głównie do autonomicznego układu nerwowego i wspólnie tworzą rozbudowany jelitowy układ nerwowy.”",
+   "strona": "342"
+  },
+  {
+   "id": "k-jc-komorki-m",
+   "co": "[zdanie bliskie przepisaniu, drobne] wi, 1. zdanie: „wyspecjalizowane w przenoszeniu patogenów i innych drobnoustrojów przez nabłonek jelita”. Przeformułować.",
+   "ksiazka": "„unikalnymi komórkami nabłonka wyspecjalizowanymi w transporcie patogenów i drobnoustrojów przez nabłonek jelita”.",
+   "strona": "340"
+  },
+  {
+   "id": "k-jc-kosmek-miesnie",
+   "co": "[informacja spoza źródła] wi: „Do kosmków docierają również włókna nerwowe, więc cała ta gimnastyka ma swoje sterowanie.” Książka nie łączy tych włókien ze sterowaniem ruchem kosmków. Zostawić samą obecność włókien nerwowych.",
+   "ksiazka": "Junqueira: blaszka właściwa wnosi do kosmka naczynia i włókna nerwowe; osobno: miocyty od blaszki mięśniowej poruszają kosmkami.",
+   "strona": "340–341"
+  },
+  {
+   "id": "k-jc-kosmek-miesnie",
+   "co": "[przekręcenie, drobne] kr: „a przy tym ruszają się całe fałdy”. W książce to lokalny ruch fałdów (w wi jest dobrze: „drobne, miejscowe ruchy”).",
+   "ksiazka": "„Włókna mięśniówki błony śluzowej powodują również lokalny ruch fałdów okrężnych”.",
+   "strona": "340"
+  },
+  {
+   "id": "k-jc-paneth",
+   "co": "[treść dopisana] wi: „regulują mikrośrodowisko wewnątrz krypty, czyli dbają, by nowo powstające komórki miały czyste sąsiedztwo” – objaśnienie po „czyli” jest wymyślone i zawęża sens. Usunąć po przecinku.",
+   "ksiazka": "„odgrywają ważną rolę w odporności wrodzonej oraz w regulowaniu mikrośrodowiska krypt jelitowych”.",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-crohn",
+   "co": "[przekręcenie, drobne] wi: „drobne krwawienia” – w książce „miejscowe” (klin ma dobrze). To samo w J15-C117.",
+   "ksiazka": "„powodując ból, miejscowe krwawienia, zaburzenia wchłaniania i biegunkę”.",
+   "strona": "342"
+  },
+  {
+   "id": "k-jc-kubkowe",
+   "co": "[wniosek spoza źródła, drobne] wi, ostatnie zdanie: „więc całą powierzchnię kosmka okrywa gładka warstwa węglowodanów i śluzu” – z tego, że obie rzeczy barwią się tą samą metodą, to nie wynika; „gładka” dopisane. Skreślić część po „więc”.",
+   "ksiazka": "Ryc. 15-24a: rąbek pokryty powłoką glikoprotein i komórki kubkowe wybarwione metodą na węglowodany.",
+   "strona": "338"
+  },
+  {
+   "id": "k-jc-tluszcze",
+   "co": "[skrót mylący, drobne] kr: „Sole żółciowe zbierają je w maleńkie micele” – „je” obejmuje glicerol; książka mówi, że sole żółciowe emulgują cząstki tłuszczu na micele, z których wnikają lipidy. Np. „Sole żółciowe rozdrabniają tłuszcz na maleńkie micele.”",
+   "ksiazka": "„Cząstki tłuszczu zawarte w pokarmie emulgowane są przez sole żółciowe na małe (2 nm) micele”.",
+   "strona": "337"
+  },
+  {
+   "id": "k-jc-blaszka",
+   "co": "[literówka] wi: „Przecisnij się” → „Przeciśnij się”.",
+   "ksiazka": "—",
+   "strona": "340"
+  },
+  {
+   "id": "k-jc-macierzyste",
+   "co": "[brak informacji / lista niezgodna z kartą] J15-C149 (wg podpisu ryc. 15-26a komórki macierzyste leżą w pobliżu ujścia krypt) ma w liście tę kartę, ale karta tego nie zawiera; podaje tylko wersję z tekstu (nad Panetha). Rozstrzygnąć: dopisać zdanie o rozbieżności albo dać karta:null z „dlaczego”.",
+   "ksiazka": "Tekst s. 338: Panetha poniżej komórek macierzystych; podpis ryc. 15-26: macierzyste w pobliżu ujścia krypt.",
+   "strona": "338, 340"
+  },
+  {
+   "id": "k-jc-paneth",
+   "co": "[brak informacji / lista niezgodna z kartą] J15-C155: karta nie mówi, że przy dnie krypty obok komórek Panetha widać komórkę enteroendokrynową typu otwartego i kubkową. Dopisać jedno zdanie.",
+   "ksiazka": "Podpis ryc. 15-26b.",
+   "strona": "340"
+  },
+  {
+   "id": "k-jc-* (pole la)",
+   "co": "[nazwy] W polu „la” stoją ułożone na potrzeby kart zwroty, które nie są nazwami anatomicznymi ani histologicznymi i nie ma ich w książce: „superficies absorptionis”, „digestio in glycocalyce”, „actio endocrina et paracrina”, „apex villi”, „mucus glandularum duodenalium”. Gracz może je wziąć za terminy do nauki – usunąć albo oznaczyć „~” jak w en.",
+   "ksiazka": "Brief: nazwy łac./ang. jak w atlasie.",
+   "strona": "335–343"
+  },
+  {
+   "id": "k-boch-jc-brodawka-mniejsza",
+   "co": "[błąd merytoryczny] kr: „Leży 2–3 cm powyżej brodawki większej…” – brzmi, jakby była zawsze. Dopisać „bardzo często obecna”.",
+   "ksiazka": "Bochenek t. III: „2—3 cm powyżej i nieco do przodu od brodawki większej znajduje się bardzo często druga podobna brodawka”.",
+   "strona": "III 252"
+  },
+  {
+   "id": "k-boch-jc-czcze",
+   "co": "[drobne przekręcenie] kr: „w okolicy pępka” – do jelita czczego należą pętle górnej części okolicy pępkowej.",
+   "ksiazka": "Bochenek t. III: „pętle położone po lewej stronie i pętle części górnej okolicy pępkowej należą do jelita czczego”.",
+   "strona": "III 255"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "J15-C149: komórki macierzyste w pobliżu ujścia krypt (podpis ryc. 15-26a) – w liście przypisane do k-jc-macierzyste, w karcie nie ma.",
+   "strona": "340"
+  },
+  {
+   "fakt": "J15-C155: przy dnie krypty obok komórek Panetha widać komórkę enteroendokrynową typu otwartego i kubkową (ryc. 15-26b) – w k-jc-paneth nie ma.",
+   "strona": "340"
+  },
+  {
+   "fakt": "Bez karty – dane techniczne zdjęć (nie wiedza o miejscu): J15-C058 (ryc. 15-25a), C129 (15-22d/e), C136 (15-23), C147 (15-24), C156 (15-26), C163 (15-27), C173 (15-29), C177 (15-30).",
+   "strona": "336–343"
+  }
+ ]
+}

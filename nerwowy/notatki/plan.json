@@ -1,0 +1,5490 @@
+{
+ "rozdzialy": [
+  {
+   "nr": 10,
+   "plik": "10-podstawy",
+   "tytul": "Układ nerwowy – podstawy i mapa całości",
+   "paczka": "T01",
+   "podrozdzialy": [
+    {
+     "id": "podzial",
+     "tytul": "Z czego składa się układ nerwowy",
+     "strony": "osr 3–4",
+     "slowa": 300,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Lista: ośrodkowy (rdzeń kręgowy, mózgowie: półkule, pień, móżdżek), obwodowy (31 par nerwów rdzeniowych, 12 par czaszkowych, zwoje), autonomiczny."
+    },
+    {
+     "id": "neuron",
+     "tytul": "Neuron i typy neuronów",
+     "strony": "osr 4–6, 75–76",
+     "slowa": 450,
+     "uklad": "T+O",
+     "baza": [
+      "08-73"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela typów (jedno-, dwu-, pozornie jedno-, wielobiegunowy z długim i z krótkim aksonem): kształt, gdzie jest. Typy komórek rdzenia (korzeniowa, sznurowa, wewnętrzna) tylko zapowiedziane odnośnikiem do 12-rdzen#jadra."
+    },
+    {
+     "id": "odruch",
+     "tytul": "Odruch i łuk odruchowy",
+     "strony": "osr 1–3",
+     "slowa": 250,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Pięć członów łuku jako lista numerowana. Rodzaje odruchów dopiero w 14."
+    },
+    {
+     "id": "osrodki-drogi",
+     "tytul": "Ośrodki i drogi nerwowe – słownik",
+     "strony": "osr 20–22",
+     "slowa": 450,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-21"
+     ],
+     "uwagi": "Istota szara, biała, jądro, pole, blaszka, pęczek, droga; tabela rodzajów dróg: rzutowe (wstępujące, zstępujące), kojarzeniowe, spoidłowe; skrzyżowanie a spoidło."
+    },
+    {
+     "id": "pecherzyki",
+     "tytul": "Podział ontogenetyczny mózgowia",
+     "strony": "osr 24–25, 134",
+     "slowa": 450,
+     "uklad": "T",
+     "baza": [
+      "08-41"
+     ],
+     "baza_tez": [],
+     "uwagi": "Jedyna tabela podziału w całych notatkach; zawiera też nazwy łacińskie i jamę (która komora). Rozwój tylko w potrzebnym zakresie: cewa → 3 pęcherzyki → 5 pęcherzyków."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "podzial-ukladu",
+     "nalezy": [
+      "podzial"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-podzial-ukladu-nerwowego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "typy-neuronow",
+     "nalezy": [
+      "neuron"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-typy-neuronow",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "luk-odruchowy",
+     "nalezy": [
+      "odruch"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-luk-odruchowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "slownik-drog",
+     "nalezy": [
+      "osrodki-drogi"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Jeden uproszczony przekrój czołowy mózgowia z rdzeniem i cztery barwy: włókno rzutowe wstępujące, zstępujące, kojarzeniowe, spoidłowe; osobno skrzyżowanie. Atlas ma te włókna na kilku różnych planszach, nigdzie razem.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "pecherzyki-mapa",
+     "nalezy": [
+      "pecherzyki"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Po lewej pięć pęcherzyków, po prawej dorosłe mózgowie przecięte pośrodku w tych samych pięciu barwach, z komorami. Schemat atlasu łączy tylko nazwy strzałkami i nie pokazuje miejsca.",
+     "fala": 1,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "plik": "12-rdzen",
+   "tytul": "Rdzeń kręgowy – budowa",
+   "paczka": "T01",
+   "podrozdzialy": [
+    {
+     "id": "polozenie",
+     "tytul": "Położenie i granice",
+     "strony": "osr 58–59",
+     "slowa": 220,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Poziomy kręgów zostają (to położenie, nie wymiar); długość i masa wypadają."
+    },
+    {
+     "id": "zewnatrz",
+     "tytul": "Budowa zewnętrzna",
+     "strony": "osr 59–66",
+     "slowa": 1000,
+     "uklad": "O+T",
+     "baza": [
+      "08-43"
+     ],
+     "baza_tez": [],
+     "uwagi": "Części ###: kształt i zgrubienia; krzywizny i nić końcowa; bruzdy i sznury (tabela od przodu ku tyłowi); korzenie nerwów i ogon koński. Dlaczego zgrubienia, dlaczego ogon koński – zachować przyczyny."
+    },
+    {
+     "id": "segmenty",
+     "tytul": "Segmenty rdzenia",
+     "strony": "osr 66–67",
+     "slowa": 380,
+     "uklad": "O+~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Segment (neuromer), 31 par, części rdzenia – zwykłą; przesunięcie względem kręgów – małą, w tabelce."
+    },
+    {
+     "id": "przekroj",
+     "tytul": "Budowa wewnętrzna – przekrój rdzenia",
+     "strony": "osr 68–72",
+     "slowa": 1150,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-43"
+     ],
+     "uwagi": "Części ###: istota szara (litera H, rogi i słupy); róg przedni; róg tylny (podstawa, szyjka, głowa, szczyt); istota pośrednia i spoidła; istota biała – sznury od środka. Jedna lista części istoty szarej na początku, potem opis po kolei."
+    },
+    {
+     "id": "poziomy",
+     "tytul": "Cztery odcinki na przekroju; kanał środkowy",
+     "strony": "osr 72–75",
+     "slowa": 500,
+     "uklad": "Z+~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Tabela: część szyjna, piersiowa, lędźwiowa, krzyżowa × kształt, rogi, istota biała. Kanał środkowy i komora końcowa – małą."
+    },
+    {
+     "id": "jadra",
+     "tytul": "Komórki i jądra rdzenia",
+     "strony": "osr 75–80",
+     "slowa": 900,
+     "uklad": "T+O",
+     "baza": [
+      "08-57"
+     ],
+     "baza_tez": [],
+     "uwagi": "Najpierw trzy typy komórek, potem JEDNA tabela jąder: róg przedni (grupa przyśrodkowa, boczna, środkowa), istota pośrednia, róg tylny – z zasięgiem segmentów i zadaniem. Wspólna droga końcowa wyjaśniona tutaj."
+    },
+    {
+     "id": "rog-boczny",
+     "tytul": "Róg boczny i ośrodki autonomiczne rdzenia",
+     "strony": "osr 69, 71, 80, 116–120",
+     "slowa": 520,
+     "uklad": "O+T",
+     "baza": [
+      "08-69"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela ośrodków współczulnych i przywspółczulnych z segmentami; pojęcie neuronu przed- i zazwojowego wyjaśnić tutaj (pierwsze użycie). Zespoły chorobowe wypadają."
+    },
+    {
+     "id": "blaszki",
+     "tytul": "Blaszki istoty szarej",
+     "strony": "osr 80–81",
+     "slowa": 200,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Dziesięć blaszek, lista numerowana."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "rdzen-caly",
+     "nalezy": [
+      "polozenie",
+      "zewnatrz",
+      "segmenty"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-rdzen-kregowy/s-rdzen-w-calosci | suwak: warstwy, kroki: kanal „w kanale”; bez „bez kręgów”; caly „cały rdzeń”",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "rdzen-powierzchnia-numery",
+     "nalezy": [
+      "zewnatrz"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-rdzen-kregowy/s-rdzen-powierzchnia",
+     "opis": "Odcinek rdzenia z przodu i z tyłu obok siebie, wszystkie bruzdy, pola korzeniowe i sznury z numerami w kolejności tabeli (od przodu ku tyłowi). Plansza atlasu podpisuje naraz tylko część i z jednej strony.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "ogon-konski-dlaczego",
+     "nalezy": [
+      "zewnatrz"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dwa etapy obok siebie: kręgosłup dłuższy od rdzenia, korzenie z poziomych robią się skośne, powstaje ogon koński. Mechanizm – w atlasie go nie ma.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "stozek",
+     "nalezy": [
+      "zewnatrz"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-rdzen-kregowy/stozek",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "segmenty-a-kregi",
+     "nalezy": [
+      "segmenty"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-rdzen-kregowy/s-neuromery-a-kregi",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przekroj-rdzenia",
+     "nalezy": [
+      "przekroj",
+      "blaszki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-przekroj-rdzenia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "slupy",
+     "nalezy": [
+      "przekroj"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-wnetrze-rdzenia/slupy | suwak: warstwy, kroki: klocek „z istotą białą”; szara „same słupy”",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "cztery-poziomy",
+     "nalezy": [
+      "poziomy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-rdzen-na-czterech-poziomach",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-segmenty",
+     "nalezy": [
+      "jadra"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Przekrój z numerowanymi jądrami, obok pionowe paski od C1 do Co: w których segmentach każde jądro występuje. Schemat atlasu pokazuje jądra na jednym poziomie, bez zasięgu.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "rog-boczny",
+     "nalezy": [
+      "rog-boczny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-rog-boczny-rdzenia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "blaszki",
+     "nalezy": [
+      "blaszki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-blaszki-istoty-szarej",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "plik": "14-drogi-rdzenia",
+   "tytul": "Drogi rdzenia kręgowego",
+   "paczka": "T02",
+   "podrozdzialy": [
+    {
+     "id": "korzenie",
+     "tytul": "Co wchodzi i co wychodzi korzeniami",
+     "strony": "osr 82–89",
+     "slowa": 600,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Korzeń brzuszny i grzbietowy, dwie wiązki korzenia grzbietowego i co którą idzie – klucz do zrozumienia dwóch różnych dróg czucia. Dermatomy tylko zapowiedziane (50-nerw-rdzeniowy)."
+    },
+    {
+     "id": "wlasne",
+     "tytul": "Drogi własne rdzenia i odruchy",
+     "strony": "osr 89–92",
+     "slowa": 600,
+     "uklad": "T+O",
+     "baza": [
+      "08-54"
+     ],
+     "baza_tez": [],
+     "uwagi": "Pęczki własne trzech sznurów w jednej liście; odruch własny mięśnia i odruch zgięcia obok siebie w tabelce."
+    },
+    {
+     "id": "podzial-drog",
+     "tytul": "Podział dróg i mapa przystanków",
+     "strony": "osr 21, 92, 112, 401",
+     "slowa": 450,
+     "uklad": "T+O",
+     "baza": [
+      "08-21"
+     ],
+     "baza_tez": [],
+     "uwagi": "Podział: własne; rdzeniowo-mózgowe (czuciowe); mózgowo-rdzeniowe (piramidowe, pozapiramidowe). Potem „mapa przystanków”: 8 miejsc mózgowia, przez które drogi przechodzą, po jednym zdaniu – żeby dalej nie padła żadna nieznana nazwa."
+    },
+    {
+     "id": "receptory",
+     "tytul": "Skąd bierze się czucie głębokie",
+     "strony": "obw 369–375",
+     "slowa": 330,
+     "uklad": "T+O",
+     "baza": [
+      "08-68"
+     ],
+     "baza_tez": [],
+     "uwagi": "Receptory mięśni, ścięgien, stawów i okostnej. Bez budowy mikroskopowej ponad to, co potrzebne do odróżnienia."
+    },
+    {
+     "id": "rdz-wzg",
+     "tytul": "Drogi rdzeniowo-wzgórzowe",
+     "strony": "osr 92–97, 401–402",
+     "slowa": 850,
+     "uklad": "O+T",
+     "baza": [
+      "08-6"
+     ],
+     "baza_tez": [],
+     "uwagi": "Boczna i przednia; układ włókien w drodze; trzy neurony. Drogi pomocnicze małą."
+    },
+    {
+     "id": "sznur-tylny",
+     "tytul": "Drogi rdzeniowo-opuszkowe",
+     "strony": "osr 97–101, 401–402",
+     "slowa": 800,
+     "uklad": "O+T",
+     "baza": [
+      "08-12",
+      "08-39"
+     ],
+     "baza_tez": [],
+     "uwagi": "Pęczek smukły i klinowaty. Część ### „Uszkodzenie sznurów tylnych – ataksja” {#ataksja} ma własne @baza 08-39."
+    },
+    {
+     "id": "rdz-mozdzk",
+     "tytul": "Drogi rdzeniowo-móżdżkowe",
+     "strony": "osr 101–104",
+     "slowa": 500,
+     "uklad": "O+T",
+     "baza": [
+      "08-17"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tylna i przednia w jednej tabeli porównawczej; rozbieżność co do skrzyżowania drogi przedniej podać tak ostrożnie jak książka."
+    },
+    {
+     "id": "czucie",
+     "tytul": "Rodzaje czucia i ich drogi – porównanie",
+     "strony": "osr 86–87, 100–101, 401–402",
+     "slowa": 380,
+     "uklad": "Z",
+     "baza": [
+      "08-36",
+      "08-53",
+      "08-47"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela: rodzaj czucia × uświadomione? × droga × neurony × skrzyżowanie. Część ### „Czucie epikrytyczne i protopatyczne” {#epikrytyczne} ma @baza 08-47."
+    },
+    {
+     "id": "piramidowa",
+     "tytul": "Droga korowo-rdzeniowa (piramidowa)",
+     "strony": "osr 104–109, 412–413",
+     "slowa": 950,
+     "uklad": "O+T",
+     "baza": [
+      "08-13",
+      "08-16",
+      "08-49"
+     ],
+     "baza_tez": [],
+     "uwagi": "Od zakrętu przedśrodkowego do płytki ruchowej; odsetki włókien skrzyżowanych i nieskrzyżowanych oraz miejsca zakończeń zostają (to nie wymiary). Ile neuronów; czym różni się „droga piramidowa” od „drogi ruchu dowolnego”."
+    },
+    {
+     "id": "pozapiramidowe",
+     "tytul": "Drogi pozapiramidowe rdzenia",
+     "strony": "osr 109–112, 78",
+     "slowa": 750,
+     "uklad": "T+O",
+     "baza": [
+      "08-25"
+     ],
+     "baza_tez": [
+      "08-2"
+     ],
+     "uwagi": "Jedna tabela: ze śródmózgowia i z tyłomózgowia × początek × skrzyżowanie × sznur × działanie; potem opis po kolei; na końcu wspólna droga końcowa."
+    },
+    {
+     "id": "zestawienie",
+     "tytul": "Wszystkie drogi rdzenia – zestawienie",
+     "strony": "osr 112–114",
+     "slowa": 520,
+     "uklad": "Z",
+     "baza": [
+      "08-35"
+     ],
+     "baza_tez": [
+      "08-21"
+     ],
+     "uwagi": "Pełna tabela sznur tylny / boczny / przedni, numeracja w obrębie sznura jak w książce; kolumny: grupa, droga, neurony, skrzyżowanie. Bez powtarzania opisów."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "korzen-grzbietowy",
+     "nalezy": [
+      "korzenie"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-wejscie-korzenia-grzbietowego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "drogi-wlasne",
+     "nalezy": [
+      "wlasne"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-drogi-wlasne",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "mapa-przystankow",
+     "nalezy": [
+      "podzial-drog"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Jedna sylwetka mózgowia z rdzeniem, osiem ponumerowanych przystanków dróg (kora, wieniec i torebka wewnętrzna, wzgórze, odnoga mózgu, most, rdzeń przedłużony, móżdżek, rdzeń kręgowy). Zastępuje wyjaśnianie nieznanych nazw; w atlasie brak.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "czucie-glebokie",
+     "nalezy": [
+      "receptory"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-czucie-glebokie",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "rdzeniowo-wzgorzowa",
+     "nalezy": [
+      "rdz-wzg"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-droga-rdzeniowo-wzgorzowa",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "rdzeniowo-opuszkowa",
+     "nalezy": [
+      "sznur-tylny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-drogi-rdzeniowo-opuszkowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "rdzeniowo-mozdzkowa",
+     "nalezy": [
+      "rdz-mozdzk"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-drogi-rdzeniowo-mozdzkowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "trzy-czucia",
+     "nalezy": [
+      "czucie"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Trzy drogi czucia w trzech kolumnach na tych samych piętrach: neuron I, II, III, miejsce skrzyżowania, koniec. Atlas pokazuje po jednej drodze.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "piramidowa",
+     "nalezy": [
+      "piramidowa"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-droga-korowo-rdzeniowa",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "skrzyzowanie-odsetki",
+     "nalezy": [
+      "piramidowa"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Zbliżenie skrzyżowania piramid: jaka część włókien przechodzi do sznura bocznego, jaka zostaje w przednim i gdzie się krzyżuje; na których odcinkach rdzenia się kończą. Pyta o to baza, a schemat drogi nie pokazuje proporcji.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "pozapiramidowe-piec",
+     "nalezy": [
+      "pozapiramidowe"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Wszystkie drogi pozapiramidowe na jednym rysunku pnia i rdzenia: początek, skrzyżowanie, sznur. W atlasie każda jest osobno.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "drogi-na-przekroju",
+     "nalezy": [
+      "zestawienie"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-drogi-rdzenia-na-przekroju",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "plik": "16-mozgowie",
+   "tytul": "Mózgowie – ogólny opis",
+   "paczka": "T03",
+   "podrozdzialy": [
+    {
+     "id": "czesci",
+     "tytul": "Części mózgowia i płaty półkul",
+     "strony": "osr 122–123",
+     "slowa": 260,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Tylko nazwy płatów i ich granice w jednym zdaniu; bruzdy dokładnie w 28."
+    },
+    {
+     "id": "podstawa",
+     "tytul": "Powierzchnia podstawna (dolna) mózgowia",
+     "strony": "osr 123–126",
+     "slowa": 650,
+     "uklad": "T+O",
+     "baza": [
+      "08-65"
+     ],
+     "baza_tez": [],
+     "uwagi": "Lista od tyłu ku przodowi trzema częściami. Ciąg dalszy (zakręty płata skroniowego i czołowego od spodu) w 28-polkule#dolna."
+    },
+    {
+     "id": "wyjscia",
+     "tytul": "Miejsca wyjścia nerwów czaszkowych",
+     "strony": "osr 126–127",
+     "slowa": 420,
+     "uklad": "T",
+     "baza": [
+      "08-61"
+     ],
+     "baza_tez": [],
+     "uwagi": "Jedna tabela I–XII z nerwem krańcowym i pośrednim: gdzie wychodzi, w jakiej bruździe. Otwory czaszki dopiero w 64."
+    },
+    {
+     "id": "posrodkowy",
+     "tytul": "Mózgowie przecięte pośrodku",
+     "strony": "osr 127–130",
+     "slowa": 520,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "08-29"
+     ],
+     "uwagi": "Wędrówka od rdzenia przedłużonego w górę i do przodu; lista numerowana jak na rycinie."
+    },
+    {
+     "id": "komory",
+     "tytul": "Komory mózgowia – przegląd",
+     "strony": "osr 130–133",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [
+      "08-9"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela: komora, w której części mózgowia, części, z czym się łączy. Ściany – w rozdziałach szczegółowych (odnośniki)."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "platy",
+     "nalezy": [
+      "czesci"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-polkule-z-zewnatrz/s-platy-i-granice",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "podstawa-numery",
+     "nalezy": [
+      "podstawa"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-podstawa-mozgowia/s-podstawa-mozgowia",
+     "opis": "Podstawa mózgowia podzielona na trzy części (tylną, środkową, przednią), wszystkie twory z numerami w kolejności listy. Plansza podpisuje naraz 6–9 nazw, a tu potrzeba około 20.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "wyjscia-nerwow",
+     "nalezy": [
+      "wyjscia"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-podstawa-czaszki/s-wyjscia-z-mozgowia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "posrodkowy-numery",
+     "nalezy": [
+      "posrodkowy"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-polkula-przysrodkowa/calosc",
+     "opis": "Cięcie pośrodkowe całego mózgowia z numerami w kolejności opisu, od rdzenia przedłużonego do przegrody przezroczystej.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "komory-uklad",
+     "nalezy": [
+      "komory"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-komory-i-zbiorniki/s-komory-uklad | suwak: warstwy, kroki: kora „w mózgowiu”; same „same komory”",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 18,
+   "plik": "18-rdzen-przedluzony-most",
+   "tytul": "Rdzeń przedłużony i most",
+   "paczka": "T03",
+   "podrozdzialy": [
+    {
+     "id": "polozenie",
+     "tytul": "Kształt, położenie i granice",
+     "strony": "osr 137–138",
+     "slowa": 220,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "rp-powierzchnia",
+     "tytul": "Rdzeń przedłużony – powierzchnie",
+     "strony": "osr 138–141",
+     "slowa": 800,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-1"
+     ],
+     "uwagi": "Części ###: brzuszna (szczelina, skrzyżowanie piramid, piramida, bruzda, oliwka, sznur boczny) i grzbietowa (część dolna i górna, guzki, konar dolny)."
+    },
+    {
+     "id": "most-powierzchnie",
+     "tytul": "Most – powierzchnie",
+     "strony": "osr 142–143",
+     "slowa": 350,
+     "uklad": "T+O",
+     "baza": [
+      "08-37"
+     ],
+     "baza_tez": [
+      "08-1"
+     ],
+     "uwagi": "Brzuszna i grzbietowa; które nerwy wychodzą i gdzie."
+    },
+    {
+     "id": "dol",
+     "tytul": "Dół równoległoboczny",
+     "strony": "osr 143–146",
+     "slowa": 650,
+     "uklad": "T+O",
+     "baza": [
+      "08-18"
+     ],
+     "baza_tez": [
+      "08-1",
+      "08-20"
+     ],
+     "uwagi": "Granice, potem JEDNA lista pól od linii środkowej na boki, osobno trójkąt górny i dolny; przy każdym polu: co leży pod spodem."
+    },
+    {
+     "id": "rp-dolny",
+     "tytul": "Wnętrze rdzenia przedłużonego – odcinek podoliwkowy",
+     "strony": "osr 146–152",
+     "slowa": 750,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-12"
+     ],
+     "uwagi": "Co dzieje się z literą H; skrzyżowanie piramid, skrzyżowanie wstęg – dwa skrzyżowania obok siebie w tabelce."
+    },
+    {
+     "id": "rp-gorny",
+     "tytul": "Wnętrze rdzenia przedłużonego – odcinek oliwkowy",
+     "strony": "osr 152–159",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Lista struktur przekroju, potem opis: piramidy, oliwka i jej połączenia, istota szara środkowa, konar dolny."
+    },
+    {
+     "id": "most-wnetrze",
+     "tytul": "Most – budowa wewnętrzna",
+     "strony": "osr 159–165",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-37"
+     ],
+     "uwagi": "Część brzuszna (pęczki podłużne, włókna poprzeczne, jądra mostu) i część grzbietowa (wstęgi, jądra, pęczki): lista struktur od przodu ku tyłowi, potem opis."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "pien-przod",
+     "nalezy": [
+      "polozenie",
+      "rp-powierzchnia",
+      "most-powierzchnie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-pien-mozgu/s-pien-od-przodu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pien-tyl",
+     "nalezy": [
+      "rp-powierzchnia",
+      "most-powierzchnie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-pien-mozgu/s-pien-od-tylu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "dol-numery",
+     "nalezy": [
+      "dol"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-dol-rownolegloboczny/s-dol-rownolegloboczny",
+     "opis": "Dół równoległoboczny na całą szerokość, ok. 18 pól, bruzd i trójkątów z numerami od linii środkowej na boki. Za dużo nazw na planszę w panelu.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "dol-pod-dnem",
+     "nalezy": [
+      "dol"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-dol-rownolegloboczny/s-dol-co-pod-spodem",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "z-rdzenia-do-opuszki",
+     "nalezy": [
+      "rp-dolny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-z-rdzenia-do-rdzenia-przedluzonego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przekroj-oliwki",
+     "nalezy": [
+      "rp-gorny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-przekroj-oliwki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "most-blok",
+     "nalezy": [
+      "most-wnetrze"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Most jako przecięty blok: pęczki podłużne, włókna poprzeczne i jądra mostu między nimi, za nimi część grzbietowa. Pokazuje, jak włókna się przeplatają – płaski przekrój tego nie daje.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "przekroj-mostu",
+     "nalezy": [
+      "most-wnetrze"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-przekroj-mostu-dolny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 20,
+   "plik": "20-jadra-pnia",
+   "tytul": "Twór siatkowaty i jądra nerwów czaszkowych",
+   "paczka": "T04",
+   "podrozdzialy": [
+    {
+     "id": "siatkowaty",
+     "tytul": "Twór siatkowaty",
+     "strony": "osr 165–171, 243–245",
+     "slowa": 850,
+     "uklad": "O+T",
+     "baza": [
+      "08-72"
+     ],
+     "baza_tez": [],
+     "uwagi": "Czym jest (cechy), gdzie leży, jądra w jednej liście, połączenia, czynność w punktach."
+    },
+    {
+     "id": "uklad-jader",
+     "tytul": "Jądra nerwów czaszkowych – układ",
+     "strony": "osr 171–174",
+     "slowa": 560,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "09-17"
+     ],
+     "uwagi": "Tabela zbiorcza wszystkich jąder pnia łącznie ze śródmózgowiem."
+    },
+    {
+     "id": "jadro-xii",
+     "tytul": "Jądro nerwu podjęzykowego",
+     "strony": "osr 175",
+     "slowa": 140,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "09-25"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "jadra-ix-xi",
+     "tytul": "Jądra nerwów językowo-gardłowego, błędnego i dodatkowego",
+     "strony": "osr 176–178",
+     "slowa": 480,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "09-1",
+      "09-4",
+      "09-17",
+      "09-23"
+     ],
+     "uwagi": "Jądro dwuznaczne, grzbietowe, pasma samotnego, ślinowe dolne – każde raz, z listą nerwów, którym służy."
+    },
+    {
+     "id": "jadra-viii",
+     "tytul": "Jądra nerwu przedsionkowo-ślimakowego",
+     "strony": "osr 179–182",
+     "slowa": 560,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Dwa ślimakowe, cztery przedsionkowe; drogi z jąder przedsionkowych w jednej liście."
+    },
+    {
+     "id": "jadra-vii-vi",
+     "tytul": "Jądra nerwów twarzowego i odwodzącego",
+     "strony": "osr 182–184",
+     "slowa": 380,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "09-3",
+      "09-24",
+      "09-35"
+     ],
+     "uwagi": "Kolanko nerwu twarzowego."
+    },
+    {
+     "id": "jadra-v",
+     "tytul": "Jądra nerwu trójdzielnego",
+     "strony": "osr 184–187",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-5"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "twor-siatkowaty",
+     "nalezy": [
+      "siatkowaty"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-wnetrze-pnia/s-twor-siatkowaty",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-mapa",
+     "nalezy": [
+      "uklad-jader",
+      "jadro-xii"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-jadra-nerwow-czaszkowych/s-jadra-nerwow-czaszkowych",
+     "opis": "Pień od tyłu, przezroczysty: po jednej stronie jądra ruchowe i autonomiczne, po drugiej czuciowe; numery jak w tabeli, rzymska cyfra nerwu przy jądrze. Plansza nie mieści wszystkich nazw.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "jadra-ix-x-xi",
+     "nalezy": [
+      "jadra-ix-xi",
+      "jadro-xii"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-jadra-ix-x-xi",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-przedsionkowe",
+     "nalezy": [
+      "jadra-viii"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-jadra-przedsionkowe-polaczenia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "kolanko-vii",
+     "nalezy": [
+      "jadra-vii-vi"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-kolano-nerwu-twarzowego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-trojdzielnego",
+     "nalezy": [
+      "jadra-v"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-jadra-nerwow-czaszkowych/s-jadra-nerwu-trojdzielnego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 22,
+   "plik": "22-mozdzek",
+   "tytul": "Móżdżek i komora czwarta",
+   "paczka": "T04",
+   "podrozdzialy": [
+    {
+     "id": "ksztalt",
+     "tytul": "Kształt, powierzchnie, robak i półkule",
+     "strony": "osr 195–198",
+     "slowa": 480,
+     "uklad": "O",
+     "baza": [
+      "08-38"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "placiki",
+     "tytul": "Płaciki i szczeliny",
+     "strony": "osr 198–202",
+     "slowa": 420,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-38"
+     ],
+     "uwagi": "Jedna tabela: płacik robaka – odpowiadający mu płacik półkuli – szczelina, która je oddziela; od przodu (góry) ku tyłowi i dołowi."
+    },
+    {
+     "id": "platy",
+     "tytul": "Płaty móżdżku",
+     "strony": "osr 202–204",
+     "slowa": 320,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Płaty i podział na móżdżek dawny, stary, nowy w jednej tabeli."
+    },
+    {
+     "id": "jadra",
+     "tytul": "Istota szara i biała; jądra móżdżku",
+     "strony": "osr 204–205, 215–218",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-38"
+     ],
+     "uwagi": "Jądra od boku ku linii środkowej: zębate, czopowate, kulkowate, wierzchu."
+    },
+    {
+     "id": "konary",
+     "tytul": "Konary i drogi móżdżku",
+     "strony": "osr 218–223",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-17"
+     ],
+     "uwagi": "Jedna tabela: konar (dolny, środkowy, górny) × drogi doprowadzające × odprowadzające; potem opis dróg."
+    },
+    {
+     "id": "czynnosc",
+     "tytul": "Czynność móżdżku",
+     "strony": "osr 223–225",
+     "slowa": 230,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "komora4",
+     "tytul": "Komora czwarta",
+     "strony": "osr 225–229",
+     "slowa": 950,
+     "uklad": "T+O",
+     "baza": [
+      "08-20"
+     ],
+     "baza_tez": [
+      "08-9",
+      "08-4"
+     ],
+     "uwagi": "Części ###: kształt i ściany (tabela: dno, strop – od góry do dołu, zachyłki, otwory); strop – część górna; strop – część dolna i splot naczyniówkowy; zachyłki i otwory. Dno = odnośnik do dołu równoległobocznego, bez powtarzania listy."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "mozdzek-z-gory",
+     "nalezy": [
+      "ksztalt"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-mozdzek/s-mozdzek-od-gory",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "placiki-rozwiniete",
+     "nalezy": [
+      "placiki"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Móżdżek rozwinięty na płasko jak mapa: środkiem płaciki robaka, po bokach odpowiadające im płaciki półkul, między nimi szczeliny. Kolejność od góry = kolejność tabeli; na bryle 3D nie widać wszystkich naraz.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "platy-mozdzku",
+     "nalezy": [
+      "platy"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-mozdzek/s-platy-mozdzku",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-mozdzku",
+     "nalezy": [
+      "jadra"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-jadra-mozdzku",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "konary-co-biegnie",
+     "nalezy": [
+      "konary",
+      "czynnosc"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Trzy konary jak trzy przewody z opisem pasm: co wchodzi, co wychodzi, skąd i dokąd. Atlas rozkłada to na trzy schematy.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "komora4-strop",
+     "nalezy": [
+      "komora4"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Strop komory czwartej w przecięciu pośrodkowym i od tyłu: kolejne części od góry do dołu z numerami, zachyłki i trzy otwory.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "komora4-zachylki",
+     "nalezy": [
+      "komora4"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-komora-czwarta/s-komora-czwarta-zachylki-otwory",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 24,
+   "plik": "24-srodmozgowie",
+   "tytul": "Śródmózgowie",
+   "paczka": "T05",
+   "podrozdzialy": [
+    {
+     "id": "czesci",
+     "tytul": "Części i granice",
+     "strony": "osr 233",
+     "slowa": 200,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Odnogi, nakrywka, pokrywa, konary – najczęstsze pomieszanie nazw wyjaśnić od razu."
+    },
+    {
+     "id": "powierzchnie",
+     "tytul": "Powierzchnia brzuszna i grzbietowa",
+     "strony": "osr 233–237",
+     "slowa": 600,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-1",
+      "08-24"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "pien-caly",
+     "tytul": "Cały pień mózgu z zewnątrz – zestawienie",
+     "strony": "osr 188–190, 233–237, 258–259",
+     "slowa": 480,
+     "uklad": "Z",
+     "baza": [
+      "08-1"
+     ],
+     "baza_tez": [],
+     "uwagi": "Dwie listy numerowane (od przodu; od tyłu), każda od góry do dołu: śródmózgowie, most, rdzeń przedłużony, z nerwami wychodzącymi. Same nazwy i po kilka słów; opisy są w rozdziałach."
+    },
+    {
+     "id": "przekroj",
+     "tytul": "Co widać na przekroju śródmózgowia",
+     "strony": "osr 237–240, 258–259",
+     "slowa": 450,
+     "uklad": "T+O",
+     "baza": [
+      "08-24"
+     ],
+     "baza_tez": [
+      "08-9"
+     ],
+     "uwagi": "Lista warstw od przodu ku tyłowi na poziomie wzgórków górnych i dolnych. Część ###: wodociąg (mała)."
+    },
+    {
+     "id": "odnogi",
+     "tytul": "Odnogi mózgu",
+     "strony": "osr 238–240",
+     "slowa": 300,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-13",
+      "08-48"
+     ],
+     "uwagi": "Kolejność dróg w odnodze od strony przyśrodkowej do bocznej."
+    },
+    {
+     "id": "istota-czarna",
+     "tytul": "Istota czarna i istota szara środkowa",
+     "strony": "osr 240–245",
+     "slowa": 500,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "08-2"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "jadro-czerwienne",
+     "tytul": "Jądro czerwienne",
+     "strony": "osr 245–247",
+     "slowa": 300,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-2"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "peczki",
+     "tytul": "Pęczki i wstęgi w nakrywce",
+     "strony": "osr 247–250",
+     "slowa": 560,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Tabela czterech wstęg: z czego, dokąd. Pęczek podłużny przyśrodkowy, skrzyżowania nakrywki."
+    },
+    {
+     "id": "pokrywa",
+     "tytul": "Pokrywa: wzgórki górne i dolne",
+     "strony": "osr 250–254",
+     "slowa": 520,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Wzgórki obok siebie w tabelce: wzrok – słuch; odruch źreniczny."
+    },
+    {
+     "id": "jadra-iii-iv",
+     "tytul": "Jądra nerwów okoruchowego, bloczkowego i śródmózgowiowe trójdzielnego",
+     "strony": "osr 254–258",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-33",
+      "09-22"
+     ],
+     "uwagi": "Grupy jądra okoruchowego z mięśniami."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "srodmozgowie-tyl",
+     "nalezy": [
+      "powierzchnie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-srodmozgowie/od-tylu",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "pien-przod-numery",
+     "nalezy": [
+      "pien-caly",
+      "powierzchnie"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-pien-mozgu/s-pien-od-przodu",
+     "opis": "Cały pień od przodu z numerami wszystkich tworów i nerwów, od góry do dołu, jak w zestawieniu. Najczęściej powtarzające się pytanie działu.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "pien-tyl-numery",
+     "nalezy": [
+      "pien-caly",
+      "powierzchnie"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-pien-mozgu/s-pien-od-tylu",
+     "opis": "To samo od tyłu, po usunięciu móżdżku.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "dwa-przekroje",
+     "nalezy": [
+      "czesci",
+      "przekroj",
+      "istota-czarna"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-srodmozgowie/przekroj-gorny + przekroj-dolny",
+     "opis": "Przekrój przez wzgórki górne i dolne obok siebie, te same numery dla tych samych struktur, trzy piętra (odnogi, nakrywka, pokrywa) oznaczone pasami.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "odnoga-drogi",
+     "nalezy": [
+      "odnogi"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-odnoga-mozgu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "istota-czarna",
+     "nalezy": [
+      "istota-czarna"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-istota-czarna",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "jadro-czerwienne",
+     "nalezy": [
+      "jadro-czerwienne"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-jadro-czerwienne",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wstegi",
+     "nalezy": [
+      "peczki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-wstegi",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wzgorki",
+     "nalezy": [
+      "pokrywa"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-wzgorki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jadra-okoruchowego",
+     "nalezy": [
+      "jadra-iii-iv"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-jadra-nerwow-czaszkowych/s-jadra-nerwu-okoruchowego",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 26,
+   "plik": "26-miedzymozgowie",
+   "tytul": "Międzymózgowie",
+   "paczka": "T06",
+   "podrozdzialy": [
+    {
+     "id": "podzial",
+     "tytul": "Podział i położenie",
+     "strony": "osr 263–264, 298–299",
+     "slowa": 300,
+     "uklad": "T",
+     "baza": [
+      "08-62"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "powierzchnie",
+     "tytul": "Powierzchnia brzuszna i grzbietowa",
+     "strony": "osr 264–267",
+     "slowa": 650,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-3",
+      "08-15"
+     ],
+     "uwagi": "Brzuszna: ciała suteczkowate, guz popielaty, lejek, przysadka, skrzyżowanie i pasmo wzrokowe. Grzbietowa: wzgórze, ciała kolankowate i ich ramiona."
+    },
+    {
+     "id": "komora3",
+     "tytul": "Komora trzecia",
+     "strony": "osr 268–272",
+     "slowa": 750,
+     "uklad": "T+O",
+     "baza": [
+      "08-8"
+     ],
+     "baza_tez": [
+      "08-9"
+     ],
+     "uwagi": "JEDNA tabela sześciu ścian; zachyłki w drugiej krótkiej liście. Baza wspomina „część środkową” – książka takiej części komory III nie wyróżnia (jest w komorze bocznej); nie tworzyć jej."
+    },
+    {
+     "id": "wzgorze",
+     "tytul": "Wzgórze – budowa",
+     "strony": "osr 272–275",
+     "slowa": 420,
+     "uklad": "O+T",
+     "baza": [
+      "08-15"
+     ],
+     "baza_tez": [],
+     "uwagi": "Powierzchnie, blaszki rdzenne, siedem grup jąder."
+    },
+    {
+     "id": "jadra-wzgorza",
+     "tytul": "Jądra wzgórza",
+     "strony": "osr 275–284",
+     "slowa": 1250,
+     "uklad": "T",
+     "baza": [
+      "08-56"
+     ],
+     "baza_tez": [
+      "08-15"
+     ],
+     "uwagi": "Tabela grupami: jądro – skąd dostaje włókna – dokąd wysyła – zadanie. Potem ### jądra specyficzne i niespecyficzne; ### konary wzgórza."
+    },
+    {
+     "id": "nadwzgorze",
+     "tytul": "Nadwzgórze i szyszynka",
+     "strony": "osr 267–268, 285–286; nacz 56–59",
+     "slowa": 550,
+     "uklad": "O+T",
+     "baza": [
+      "08-27"
+     ],
+     "baza_tez": [
+      "08-76"
+     ],
+     "uwagi": "Czynność szyszynki wyłącznie z tomu naczyniowego (nacz)."
+    },
+    {
+     "id": "podwzgorze",
+     "tytul": "Podwzgórze – położenie, części, jądra",
+     "strony": "osr 286–292",
+     "slowa": 900,
+     "uklad": "T+O",
+     "baza": [
+      "08-3"
+     ],
+     "baza_tez": [
+      "08-56"
+     ],
+     "uwagi": "Część przyśrodkowa i boczna; trzy odcinki od przodu ku tyłowi; jądra tabelą w tych odcinkach. Podział na jądra swoiste i nieswoiste (z pytania) w książce dotyczy wzgórza – napisać to jednym zdaniem z odnośnikiem."
+    },
+    {
+     "id": "podw-drogi",
+     "tytul": "Drogi podwzgórza",
+     "strony": "osr 292–294",
+     "slowa": 420,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-3"
+     ],
+     "uwagi": "Doprowadzające i odprowadzające – dwie listy w jednej tabeli."
+    },
+    {
+     "id": "przysadka",
+     "tytul": "Przysadka i jej związek z podwzgórzem",
+     "strony": "osr 265, 293–294; nacz 59–71",
+     "slowa": 800,
+     "uklad": "T+O",
+     "baza": [
+      "08-31"
+     ],
+     "baza_tez": [],
+     "uwagi": "Płaty i części; droga do płata tylnego; układ wrotny do płata przedniego; hormony w jednej tabeli (hormon – gdzie powstaje – co robi) wg książki."
+    },
+    {
+     "id": "rola",
+     "tytul": "Czynności wzgórza i podwzgórza",
+     "strony": "osr 285, 294–296",
+     "slowa": 550,
+     "uklad": "T+O",
+     "baza": [
+      "08-76"
+     ],
+     "baza_tez": [
+      "08-3",
+      "08-15"
+     ],
+     "uwagi": "Podwzgórze: siedem punktów w kolejności książki."
+    },
+    {
+     "id": "niskowzgorze",
+     "tytul": "Niskowzgórze",
+     "strony": "osr 296–298",
+     "slowa": 320,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "08-2"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "miedzymozgowie-suwak",
+     "nalezy": [
+      "podzial"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-miedzymozgowie/calosc | suwak: rozsun",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "miedzymozgowie-dol",
+     "nalezy": [
+      "powierzchnie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-miedzymozgowie/s-miedzymozgowie-od-dolu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "miedzymozgowie-gora",
+     "nalezy": [
+      "powierzchnie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-miedzymozgowie/s-miedzymozgowie-od-gory",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "komora3-numery",
+     "nalezy": [
+      "komora3"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-komora-trzecia/calosc",
+     "opis": "Komora trzecia od strony przyśrodkowej: sześć ścian kolorem obwódki, zachyłki numerami, w tej samej kolejności co tabela ścian. Jedna rycina na całe pytanie.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "wzgorze-blaszki",
+     "nalezy": [
+      "wzgorze"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-wzgorze-blaszki",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "wzgorze-suwak",
+     "nalezy": [
+      "wzgorze",
+      "jadra-wzgorza"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-wzgorze/s-wzgorze-jadra | suwak: rozsun",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wzgorze-kora",
+     "nalezy": [
+      "jadra-wzgorza"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Jądra wzgórza i kora w tych samych barwach: które jądro do której okolicy. Atlas ma widok „wzgórze i kora”, ale bez nazw wszystkich jąder i bez numerów tabeli.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "nadwzgorze",
+     "nalezy": [
+      "nadwzgorze"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-komora-trzecia/s-nadwzgorze",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "podwzgorze-jadra",
+     "nalezy": [
+      "podwzgorze"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-podwzgorze/s-podwzgorze-jadra",
+     "opis": "Ściana boczna komory trzeciej pod bruzdą podwzgórzową: trzy odcinki pasami, jądra z numerami z tabeli.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "podwzgorze-drogi",
+     "nalezy": [
+      "podw-drogi"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Drogi dochodzące z jednej strony, odprowadzające z drugiej, na jednym zarysie. Atlas ma dwa osobne schematy.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "uklad-wrotny",
+     "nalezy": [
+      "przysadka"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-uklad-wrotny-przysadki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przysadka-hormony",
+     "nalezy": [
+      "przysadka"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-przysadka-hormony",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "podwzgorze-czynnosci",
+     "nalezy": [
+      "rola"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-podwzgorze/s-podwzgorze-czynnosci",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "niskowzgorze",
+     "nalezy": [
+      "niskowzgorze"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-niskowzgorze",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 28,
+   "plik": "28-polkule",
+   "tytul": "Półkule mózgu – powierzchnia",
+   "paczka": "T07",
+   "podrozdzialy": [
+    {
+     "id": "kresom-srodkowe",
+     "tytul": "Kresomózgowie środkowe",
+     "strony": "osr 312–313",
+     "slowa": 320,
+     "uklad": "T",
+     "baza": [
+      "08-60"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "podzial",
+     "tytul": "Powierzchnie, brzegi, bieguny, płaty",
+     "strony": "osr 314–316",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-45"
+     ],
+     "uwagi": "Zakręt, bruzda, bruzdy I–III rzędu."
+    },
+    {
+     "id": "gorno-boczna",
+     "tytul": "Powierzchnia górno-boczna",
+     "strony": "osr 316–323",
+     "slowa": 1350,
+     "uklad": "T+O",
+     "baza": [
+      "08-28",
+      "08-77"
+     ],
+     "baza_tez": [
+      "08-66"
+     ],
+     "uwagi": "Części ###: bruzdy międzypłatowe; płat czołowy {#czolowy} z @baza 08-77 (zakręty czołowe i jednym zdaniem ośrodek każdego, z odnośnikiem do 32); płat ciemieniowy; płat skroniowy; płat potyliczny."
+    },
+    {
+     "id": "przysrodkowa",
+     "tytul": "Powierzchnia przyśrodkowa",
+     "strony": "osr 323–327",
+     "slowa": 700,
+     "uklad": "T+O",
+     "baza": [
+      "08-29"
+     ],
+     "baza_tez": [
+      "08-66"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "dolna",
+     "tytul": "Powierzchnia dolna półkuli",
+     "strony": "osr 327–331",
+     "slowa": 560,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-65"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "wyspa",
+     "tytul": "Wyspa",
+     "strony": "osr 331–332, 360",
+     "slowa": 280,
+     "uklad": "O+T",
+     "baza": [
+      "08-75"
+     ],
+     "baza_tez": [],
+     "uwagi": "Co ją przykrywa (trzy wieczka), co na niej widać; czynność kory wyspy."
+    },
+    {
+     "id": "zestawienie",
+     "tytul": "Bruzdy i zakręty – zestawienie",
+     "strony": "osr 314–331, 398–400",
+     "slowa": 300,
+     "uklad": "Z",
+     "baza": [
+      "08-44",
+      "08-66"
+     ],
+     "baza_tez": [],
+     "uwagi": "Jedna tabela: powierzchnia – płat – bruzdy – zakręty. Same nazwy."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "kresom-srodkowe",
+     "nalezy": [
+      "kresom-srodkowe"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-polkula-przysrodkowa/s-kresomozgowie-srodkowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "powierzchnie-brzegi",
+     "nalezy": [
+      "podzial"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-polkule-z-zewnatrz/s-powierzchnie-i-brzegi",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "gorno-boczna-numery",
+     "nalezy": [
+      "gorno-boczna",
+      "zestawienie"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-polkule-z-zewnatrz/s-powierzchnia-gorno-boczna",
+     "opis": "Wszystkie bruzdy (kreski) i zakręty (pola) z dwoma osobnymi numeracjami, jak w dwóch listach tekstu; płaty barwami.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "plat-czolowy",
+     "nalezy": [
+      "gorno-boczna"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-polkule-z-zewnatrz/s-plat-czolowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przysrodkowa-numery",
+     "nalezy": [
+      "przysrodkowa",
+      "zestawienie"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-polkula-przysrodkowa/s-powierzchnia-przysrodkowa",
+     "opis": "Jak wyżej, powierzchnia przyśrodkowa.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "dolna-numery",
+     "nalezy": [
+      "dolna",
+      "zestawienie"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-podstawa-mozgowia/s-powierzchnia-dolna-polkuli",
+     "opis": "Jak wyżej, powierzchnia dolna.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "wyspa-suwak",
+     "nalezy": [
+      "wyspa"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-wyspa/s-wyspa | suwak: rozsun",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 30,
+   "plik": "30-komora-boczna",
+   "tytul": "Komora boczna i sklepienie",
+   "paczka": "T07",
+   "podrozdzialy": [
+    {
+     "id": "komora",
+     "tytul": "Komora boczna – części i ściany",
+     "strony": "osr 332–341",
+     "slowa": 1650,
+     "uklad": "T+O",
+     "baza": [
+      "08-7",
+      "08-26"
+     ],
+     "baza_tez": [
+      "08-9"
+     ],
+     "uwagi": "Części ###: kształt i części (tabela ścian); róg przedni; część środkowa; róg dolny; róg tylny."
+    },
+    {
+     "id": "splot",
+     "tytul": "Splot naczyniówkowy komory bocznej",
+     "strony": "osr 334–338",
+     "slowa": 320,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "08-4"
+     ],
+     "uwagi": "Taśmy, szczelina naczyniówkowa, tkanka naczyniówkowa."
+    },
+    {
+     "id": "sklepienie",
+     "tytul": "Sklepienie",
+     "strony": "osr 338–340",
+     "slowa": 450,
+     "uklad": "T+O",
+     "baza": [
+      "08-70"
+     ],
+     "baza_tez": [
+      "08-22"
+     ],
+     "uwagi": "Odnogi, spoidło, trzon, słupy – kolejno wzdłuż przebiegu."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "komora-boczna-odlew",
+     "nalezy": [
+      "komora"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-komora-boczna/s-komora-boczna-czesci",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "komora-boczna-sciany",
+     "nalezy": [
+      "komora"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Cztery małe przekroje w jednym rzędzie (róg przedni, część środkowa, róg dolny, róg tylny), ściany oznaczone tak samo jak w tabeli. W atlasie to cztery osobne schematy; tu chodzi o porównanie.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "splot-komory-bocznej",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-komora-boczna/s-splot-naczyniowkowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "sklepienie-czesci",
+     "nalezy": [
+      "sklepienie"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Sklepienie z góry i z boku, części numerami wzdłuż przebiegu: strzępek, odnoga, spoidło, trzon, słup (część wolna i ukryta).",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "sklepienie-3d",
+     "nalezy": [
+      "sklepienie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-uklad-limbiczny/hipokamp-i-sklepienie",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    }
+   ]
+  },
+  {
+   "nr": 32,
+   "plik": "32-kora-limbiczny",
+   "tytul": "Kora mózgu, węchomózgowie, układ limbiczny",
+   "paczka": "T08",
+   "podrozdzialy": [
+    {
+     "id": "warstwy",
+     "tytul": "Rodzaje i warstwy kory",
+     "strony": "osr 342–350",
+     "slowa": 420,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Sześć warstw kory nowej – lista numerowana; kora dawna i stara."
+    },
+    {
+     "id": "pola",
+     "tytul": "Podział kory na pola",
+     "strony": "osr 350–353",
+     "slowa": 330,
+     "uklad": "T+O",
+     "baza": [
+      "08-64"
+     ],
+     "baza_tez": [],
+     "uwagi": "Kto i według jakiego kryterium (nazwiska twórców podziałów wolno – to eponimy naukowe z pytania); kryteria podziału mieloarchitektonicznego."
+    },
+    {
+     "id": "osrodki",
+     "tytul": "Ośrodki korowe – podział czynnościowy",
+     "strony": "osr 353–360",
+     "slowa": 1500,
+     "uklad": "T+O",
+     "baza": [
+      "08-10",
+      "08-19",
+      "08-59",
+      "08-58",
+      "08-63"
+     ],
+     "baza_tez": [],
+     "uwagi": "Najpierw pełna tabela, potem ###: kora ruchowa i czuciowa {#ruch-czucie} @baza 08-19; wzrokowa; słuchowa {#sluchowa} @baza 08-59; smakowa {#smakowa} @baza 08-58; kora kojarzeniowa; ośrodki mowy i skutki ich uszkodzenia {#mowa} @baza 08-63. Numer pola smakowego książka podaje niejednolicie (s. 353 i 359) – trzymać się opisu szczegółowego."
+    },
+    {
+     "id": "wechomozgowie",
+     "tytul": "Węchomózgowie",
+     "strony": "osr 360–366, 411–412",
+     "slowa": 750,
+     "uklad": "T+O",
+     "baza": [
+      "08-23"
+     ],
+     "baza_tez": [],
+     "uwagi": "Opuszka → pasmo → trójkąt → prążki (dokąd dochodzi każdy) → istota dziurkowana → kora węchowa. Droga węchowa (neurony) tutaj."
+    },
+    {
+     "id": "przegroda",
+     "tytul": "Przegroda kresomózgowia",
+     "strony": "osr 367–368",
+     "slowa": 300,
+     "uklad": "O+T",
+     "baza": [
+      "08-42"
+     ],
+     "baza_tez": [],
+     "uwagi": "Przegroda przezroczysta: brzegi i czym są ograniczone, dwie blaszki, jama."
+    },
+    {
+     "id": "plat-limbiczny",
+     "tytul": "Płat i układ limbiczny",
+     "strony": "osr 360–361, 368–375",
+     "slowa": 1000,
+     "uklad": "T+O",
+     "baza": [
+      "08-22"
+     ],
+     "baza_tez": [],
+     "uwagi": "Części ###: pojęcia; pas obwodowy i pas dośrodkowy (tabela); hipokamp; ośrodki podkorowe i czynność."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "warstwy-kory",
+     "nalezy": [
+      "warstwy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-warstwy-kory",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "prazki-kory",
+     "nalezy": [
+      "pola"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-prazki-kory",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "osrodki-mapa",
+     "nalezy": [
+      "osrodki"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-osrodki-korowe/calosc + s-osrodki-korowe",
+     "opis": "Obie powierzchnie półkuli obok siebie, każdy ośrodek z numerem wiersza tabeli i numerem pola. Jedna rycina na pytanie o podział czynnościowy.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "ruch-i-czucie",
+     "nalezy": [
+      "osrodki"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-osrodki-korowe/s-kora-ruchowa-i-czuciowa",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "osrodki-mowy",
+     "nalezy": [
+      "osrodki"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-osrodki-korowe/s-osrodki-mowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wechomozgowie-ciag",
+     "nalezy": [
+      "wechomozgowie"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Ciąg opuszka → pasmo → trójkąt → trzy prążki → miejsca zakończenia; każdy prążek z podpisanym końcem. Pytanie dotyczy właśnie „w co przechodzi” i „gdzie dochodzą”.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "wechomozgowie-3d",
+     "nalezy": [
+      "wechomozgowie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-podstawa-mozgowia/s-wechomozgowie",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "przegroda",
+     "nalezy": [
+      "przegroda"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-polkula-przysrodkowa/s-przegroda",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "limbiczny-pierscienie",
+     "nalezy": [
+      "plat-limbiczny"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dwa pierścienie płata limbicznego (obwodowy, dośrodkowy) i ośrodki podkorowe, numery z tabeli.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "uklad-limbiczny",
+     "nalezy": [
+      "plat-limbiczny"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-uklad-limbiczny/s-uklad-limbiczny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 34,
+   "plik": "34-jadra-istota-biala",
+   "tytul": "Jądra podstawne i istota biała półkul",
+   "paczka": "T09",
+   "podrozdzialy": [
+    {
+     "id": "podzial-jader",
+     "tytul": "Jądra podstawne – podział",
+     "strony": "osr 375–376",
+     "slowa": 280,
+     "uklad": "T",
+     "baza": [
+      "08-55"
+     ],
+     "baza_tez": [],
+     "uwagi": "Drzewko nazw: ciało prążkowane (jądro ogoniaste, jądro soczewkowate: skorupa i gałka blada), prążkowie, przedmurze, ciało migdałowate."
+    },
+    {
+     "id": "prazkowie",
+     "tytul": "Ciało prążkowane: jądro ogoniaste i soczewkowate",
+     "strony": "osr 376–382",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [
+      "08-32"
+     ],
+     "baza_tez": [
+      "08-55"
+     ],
+     "uwagi": "Nazwy łacińskie komplet."
+    },
+    {
+     "id": "polaczenia",
+     "tytul": "Połączenia prążkowia i gałki bladej",
+     "strony": "osr 382–384",
+     "slowa": 400,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-2"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "pozapiramidowy",
+     "tytul": "Układ pozapiramidowy",
+     "strony": "osr 384–385, 355–356, 392",
+     "slowa": 650,
+     "uklad": "T+O",
+     "baza": [
+      "08-2",
+      "08-33"
+     ],
+     "baza_tez": [],
+     "uwagi": "Człony: kora, jądra podkorowe, niskowzgórze, śródmózgowie, twór siatkowaty; czynność. Część ### „Układ piramidowy a pozapiramidowy” {#porownanie} @baza 08-33 – tabela."
+    },
+    {
+     "id": "przedmurze",
+     "tytul": "Przedmurze",
+     "strony": "osr 385–386",
+     "slowa": 170,
+     "uklad": "O",
+     "baza": [
+      "08-67"
+     ],
+     "baza_tez": [
+      "08-55"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "migdalowate",
+     "tytul": "Ciało migdałowate",
+     "strony": "osr 386–388",
+     "slowa": 350,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-55",
+      "08-22"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "istota-biala",
+     "tytul": "Istota biała półkul – trzy rodzaje włókien",
+     "strony": "osr 388, 394, 396",
+     "slowa": 300,
+     "uklad": "T",
+     "baza": [
+      "08-45"
+     ],
+     "baza_tez": [],
+     "uwagi": "Przegląd, środek półowalny; co jest w środku półkuli; odnośniki do 28-polkule#podzial i jąder."
+    },
+    {
+     "id": "torebka",
+     "tytul": "Torebka wewnętrzna i włókna rzutowe",
+     "strony": "osr 388–394",
+     "slowa": 900,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "08-13",
+      "08-48",
+      "08-45"
+     ],
+     "uwagi": "Jedna tabela: część torebki × drogi, które przez nią biegną, w kolejności od przodu; torebka zewnętrzna i ostatnia."
+    },
+    {
+     "id": "spoidla",
+     "tytul": "Ciało modzelowate i inne spoidła",
+     "strony": "osr 130, 312–313, 394–395",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [
+      "08-46"
+     ],
+     "baza_tez": [
+      "08-60"
+     ],
+     "uwagi": "Dziób, kolano, pień, płat; kleszcze mniejsze i większe."
+    },
+    {
+     "id": "kojarzeniowe",
+     "tytul": "Włókna kojarzeniowe",
+     "strony": "osr 396–398",
+     "slowa": 320,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-45"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "jadra-podstawne-suwak",
+     "nalezy": [
+      "podzial-jader",
+      "prazkowie"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-jadra-podstawne/calosc | suwak: rozsun",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przekroj-warstwy",
+     "nalezy": [
+      "prazkowie",
+      "przedmurze"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-jadra-podstawne/przekroj-poziomy + przekroj-czolowy",
+     "opis": "Przekrój poziomy i czołowy obok siebie: warstwy od wyspy do komory z numerami (torebka ostatnia, przedmurze, torebka zewnętrzna, skorupa, gałka blada, torebka wewnętrzna…).",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "polaczenia-prazkowia",
+     "nalezy": [
+      "polaczenia"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-polaczenia-prazkowia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pozapiramidowy",
+     "nalezy": [
+      "pozapiramidowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-uklad-pozapiramidowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "piramidowy-pozapiramidowy",
+     "nalezy": [
+      "pozapiramidowy"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dwa układy na dwóch połowach tego samego zarysu: ile pięter, gdzie się krzyżują, wspólny koniec w rogu przednim.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "cialo-migdalowate",
+     "nalezy": [
+      "migdalowate"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-cialo-migdalowate",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "trzy-rodzaje-wlokien",
+     "nalezy": [
+      "istota-biala"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-trzy-rodzaje-wlokien",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "torebka-czesci",
+     "nalezy": [
+      "torebka"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-jadra-podstawne/s-torebka-wewnetrzna-czesci",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "torebka-drogi",
+     "nalezy": [
+      "torebka"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Torebka wewnętrzna w przekroju poziomym, powiększona: części i drogi w kolejności od przodu, numery z tabeli; obok miejsce przekroju. Na schemacie atlasu drogi są bez kolejności do wymieniania.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "cialo-modzelowate",
+     "nalezy": [
+      "spoidla"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-wlokna-polkul/s-cialo-modzelowate + o-polkula-przysrodkowa/calosc",
+     "opis": "Części ciała modzelowatego w przecięciu pośrodkowym i te same części z góry z kleszczami; spoidło przednie i spoidło sklepienia obok.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "kojarzeniowe",
+     "nalezy": [
+      "kojarzeniowe"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-wlokna-polkul/s-peczki-kojarzeniowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 36,
+   "plik": "36-glowne-drogi",
+   "tytul": "Główne drogi – zestawienie",
+   "paczka": "T09",
+   "podrozdzialy": [
+    {
+     "id": "czucie-neurony",
+     "tytul": "Drogi czucia do kory – neurony",
+     "strony": "osr 401–402",
+     "slowa": 400,
+     "uklad": "Z",
+     "baza": [
+      "08-52"
+     ],
+     "baza_tez": [
+      "08-53",
+      "08-36"
+     ],
+     "uwagi": "Tułów i kończyny obok twarzy: neuron I, II, III."
+    },
+    {
+     "id": "korowo-jadrowa",
+     "tytul": "Droga korowo-jądrowa",
+     "strony": "osr 239–240, 391–392, 413–414",
+     "slowa": 350,
+     "uklad": "O+T",
+     "baza": [
+      "08-48"
+     ],
+     "baza_tez": [
+      "09-42"
+     ],
+     "uwagi": "Które jądra dostają włókna obustronnie, a które tylko z przeciwnej półkuli."
+    },
+    {
+     "id": "obok-siebie",
+     "tytul": "Droga piramidowa i drogi czucia obok siebie",
+     "strony": "osr 401–402, 412–414",
+     "slowa": 350,
+     "uklad": "Z",
+     "baza": [
+      "08-50",
+      "08-51"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela: korowo-rdzeniowa, korowo-jądrowa, rdzeniowo-wzgórzowa, rdzeniowo-opuszkowa × przystanki (rdzeń, rdzeń przedłużony, most, śródmózgowie, torebka, kora)."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "czucie-tulow-twarz",
+     "nalezy": [
+      "czucie-neurony"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Droga czucia z tułowia i z twarzy obok siebie, trzy neurony w tych samych rzędach.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "korowo-jadrowa",
+     "nalezy": [
+      "korowo-jadrowa"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-droga-korowo-jadrowa",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "drogi-obok-siebie",
+     "nalezy": [
+      "obok-siebie"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Cztery drogi jako cztery pionowe linie przez te same piętra, skrzyżowania zaznaczone. Podsumowanie całego ośrodkowego.",
+     "fala": 2,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 38,
+   "plik": "38-naczynia",
+   "tytul": "Naczynia ośrodkowego układu nerwowego",
+   "paczka": "T10",
+   "podrozdzialy": [
+    {
+     "id": "rdzen-naczynia",
+     "tytul": "Tętnice i żyły rdzenia kręgowego",
+     "strony": "osr 414–420",
+     "slowa": 620,
+     "uklad": "T+~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Tętnice w tabeli zwykłą; źródła gałęzi rdzeniowych odcinkami i żyły – małą."
+    },
+    {
+     "id": "cechy",
+     "tytul": "Tętnice mózgowia – cechy ogólne",
+     "strony": "osr 420–422",
+     "slowa": 280,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "08-14"
+     ],
+     "uwagi": "Które tętnice są końcowe anatomicznie, a które czynnościowo – sedno pytania."
+    },
+    {
+     "id": "kregowa",
+     "tytul": "Tętnica kręgowa i podstawna",
+     "strony": "osr 422–428",
+     "slowa": 850,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-14"
+     ],
+     "uwagi": "Razem z tętnicą tylną mózgu."
+    },
+    {
+     "id": "szyjna",
+     "tytul": "Gałęzie mózgowe tętnicy szyjnej wewnętrznej",
+     "strony": "osr 428–432",
+     "slowa": 850,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-14"
+     ],
+     "uwagi": "Przednia i środkowa mózgu: gałęzie środkowe, potem korowe."
+    },
+    {
+     "id": "kolo",
+     "tytul": "Koło tętnicze mózgu",
+     "strony": "osr 432–433",
+     "slowa": 280,
+     "uklad": "T+O",
+     "baza": [
+      "08-14"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "obszary",
+     "tytul": "Która tętnica do której części mózgowia",
+     "strony": "osr 433–438",
+     "slowa": 750,
+     "uklad": "Z+O",
+     "baza": [],
+     "baza_tez": [
+      "08-14"
+     ],
+     "uwagi": "Tabela od rdzenia przedłużonego do kory; kresomózgowie: obszar gałęzi środkowych i korowych."
+    },
+    {
+     "id": "zyly-glebokie",
+     "tytul": "Żyły głębokie i żyła wielka mózgu",
+     "strony": "osr 438–440",
+     "slowa": 420,
+     "uklad": "T+O",
+     "baza": [
+      "08-34"
+     ],
+     "baza_tez": [
+      "08-79"
+     ],
+     "uwagi": "Koniec zatoki prostej, do którego wpada żyła wielka, książka podaje niejednolicie (s. 440 i 445) – trzymać się opisu szczegółowego ze s. 440."
+    },
+    {
+     "id": "zyly-powierzchowne",
+     "tytul": "Żyły powierzchowne, podstawna i żyły móżdżku",
+     "strony": "osr 440–444",
+     "slowa": 480,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "08-34"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "tetnice-rdzenia",
+     "nalezy": [
+      "rdzen-naczynia"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-tetnice-rdzenia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "srodkowe-i-korowe",
+     "nalezy": [
+      "cechy",
+      "obszary"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-galezie-srodkowe-i-korowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "kregowa-podstawna",
+     "nalezy": [
+      "kregowa"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-tetnice-mozgowia/s-tetnice-pnia",
+     "opis": "Tętnica kręgowa i podstawna na pniu, gałęzie z numerami w kolejności odchodzenia, jak w tabeli.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "korowe-galezie",
+     "nalezy": [
+      "szyjna"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-tetnice-mozgowia/s-tetnica-srodkowa-mozgu + s-tetnica-przednia-mozgu",
+     "opis": "Gałęzie korowe tętnicy środkowej i przedniej mózgu na dwóch powierzchniach półkuli, numery z tabeli.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "tetnica-srodkowa",
+     "nalezy": [
+      "szyjna"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-tetnice-mozgowia/s-tetnica-srodkowa-mozgu",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "kolo-tetnicze",
+     "nalezy": [
+      "kolo"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-tetnice-mozgowia/s-kolo-tetnicze",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "kolo-schemat",
+     "nalezy": [
+      "kolo"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Koło jako wielobok: z czego składa się każdy bok, skąd przychodzi krew, co odchodzi. Do odtworzenia z pamięci.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "obszary-tetnic",
+     "nalezy": [
+      "obszary"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-tetnice-mozgowia/s-obszary-tetnic-mozgu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zyly-glebokie",
+     "nalezy": [
+      "zyly-glebokie"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zyly-glebokie",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zyly-powierzchowne",
+     "nalezy": [
+      "zyly-powierzchowne"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-zyly-mozgowia/s-zyly-powierzchowne",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 40,
+   "plik": "40-opony-plyn",
+   "tytul": "Opony, zatoki i płyn mózgowo-rdzeniowy",
+   "paczka": "T11",
+   "podrozdzialy": [
+    {
+     "id": "trzy-opony",
+     "tytul": "Trzy opony i przestrzenie między nimi",
+     "strony": "osr 445–448, 471–474",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [
+      "08-30"
+     ],
+     "baza_tez": [
+      "08-40"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "twarda",
+     "tytul": "Opona twarda rdzenia i mózgowia",
+     "strony": "osr 448–455, 458–460",
+     "slowa": 950,
+     "uklad": "O+T",
+     "baza": [
+      "08-40"
+     ],
+     "baza_tez": [],
+     "uwagi": "Części ###: rdzenia; mózgowia; różnice (jedna tabela); naczynia i nerwy (mała)."
+    },
+    {
+     "id": "wypustki",
+     "tytul": "Wypustki opony twardej",
+     "strony": "osr 455–458",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [
+      "08-71"
+     ],
+     "baza_tez": [],
+     "uwagi": "Sierp mózgu, namiot móżdżku, sierp móżdżku, przepona siodła × przyczepy × która zatoka."
+    },
+    {
+     "id": "zatoki",
+     "tytul": "Zatoki opony twardej",
+     "strony": "nacz 468–473",
+     "slowa": 1150,
+     "uklad": "T+O",
+     "baza": [
+      "08-11",
+      "08-79",
+      "08-78"
+     ],
+     "baza_tez": [],
+     "uwagi": "Podział i dwa punkty zbiorcze, pełna tabela 1–8 (numeracja książki): skąd – dokąd; potem ###: grupa górna; zatoka prosta {#prosta} @baza 08-79; spływ zatok; grupa dolna; zatoka jamista {#jamista} @baza 08-78."
+    },
+    {
+     "id": "pajeczynowka",
+     "tytul": "Pajęczynówka",
+     "strony": "osr 460–463",
+     "slowa": 380,
+     "uklad": "O",
+     "baza": [
+      "08-74"
+     ],
+     "baza_tez": [],
+     "uwagi": "Książka opisuje budowę (powierzchnia zewnętrzna, beleczki), a nie nazwane warstwy – opisać to, co jest, bez tworzenia warstw."
+    },
+    {
+     "id": "zbiorniki",
+     "tytul": "Zbiorniki podpajęczynówkowe",
+     "strony": "osr 463–465",
+     "slowa": 430,
+     "uklad": "T",
+     "baza": [
+      "08-5"
+     ],
+     "baza_tez": [
+      "08-30"
+     ],
+     "uwagi": "Zbiornik podstawny i jego części w jednej liście z wcięciami."
+    },
+    {
+     "id": "ziarnistosci",
+     "tytul": "Ziarnistości pajęczynówki",
+     "strony": "osr 465–466",
+     "slowa": 220,
+     "uklad": "O",
+     "baza": [
+      "08-80"
+     ],
+     "baza_tez": [
+      "08-5"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "miekka",
+     "tytul": "Opona miękka",
+     "strony": "osr 467–471",
+     "slowa": 450,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "08-40"
+     ],
+     "uwagi": "Więzadło ząbkowane, przegroda, tkanki naczyniówkowe."
+    },
+    {
+     "id": "plyn",
+     "tytul": "Płyn mózgowo-rdzeniowy",
+     "strony": "osr 466–467, 227–228, 334–338",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [
+      "08-4"
+     ],
+     "baza_tez": [
+      "08-5"
+     ],
+     "uwagi": "Droga krok po kroku jako lista numerowana: wytwarzanie – komory – otwory – zbiorniki – drogi odpływu."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "opony-mozgowia",
+     "nalezy": [
+      "trzy-opony"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-opony-mozgowia-przekroj",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "opony-obok-siebie",
+     "nalezy": [
+      "trzy-opony",
+      "twarda"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Opony mózgowia i rdzenia obok siebie, te same barwy warstw i przestrzeni: gdzie jest przestrzeń nadtwardówkowa, a gdzie blaszki są zrośnięte.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "opony-rdzenia",
+     "nalezy": [
+      "twarda"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-opony-rdzenia-przekroj",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wypustki",
+     "nalezy": [
+      "wypustki"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-zatoki-i-wypustki/s-wypustki-opony-twardej",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zatoki-numery",
+     "nalezy": [
+      "zatoki"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-zatoki-i-wypustki/calosc + s-zatoki-w-oponie",
+     "opis": "Zatoki z boku i na podstawie czaszki z góry, numery 1–8 z tabeli, dwie barwy dla grupy górnej i dolnej, strzałki do punktów zbiorczych i do otworu szyjnego.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "zatoki-uklad",
+     "nalezy": [
+      "zatoki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zatoki-uklad",
+     "opis": "",
+     "fala": 0,
+     "zapas": true
+    },
+    {
+     "id": "zatoka-jamista",
+     "nalezy": [
+      "zatoki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zatoka-jamista",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pajeczynowka-z-bliska",
+     "nalezy": [
+      "pajeczynowka",
+      "ziarnistosci"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Wycinek: powierzchnia zewnętrzna pajęczynówki, beleczki, płyn, opona miękka, a obok ziarnistość wchodząca do zatoki strzałkowej górnej.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "zbiorniki",
+     "nalezy": [
+      "zbiorniki"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zbiorniki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wiezadlo-zabkowane",
+     "nalezy": [
+      "miekka"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-opony-i-naczynia-rdzenia/s-wiezadlo-zabkowane",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "krazenie-plynu",
+     "nalezy": [
+      "plyn"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-krazenie-plynu",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 50,
+   "plik": "50-nerw-rdzeniowy",
+   "tytul": "Nerwy rdzeniowe",
+   "paczka": "T12",
+   "podrozdzialy": [
+    {
+     "id": "budowa-nerwu",
+     "tytul": "Jak zbudowany i jak przebiega nerw",
+     "strony": "obw 1–2, 8–9",
+     "slowa": 250,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Początek rzeczywisty i pozorny, gałęzie, zespolenia, splot."
+    },
+    {
+     "id": "nerw",
+     "tytul": "Nerw rdzeniowy",
+     "strony": "obw 10–18",
+     "slowa": 750,
+     "uklad": "T+O",
+     "baza": [
+      "09-37"
+     ],
+     "baza_tez": [],
+     "uwagi": "Korzenie, zwój, pień, cztery rodzaje gałęzi (oponowa, łączące, grzbietowa, brzuszna) – jedna lista."
+    },
+    {
+     "id": "grzbietowe",
+     "tytul": "Gałęzie grzbietowe",
+     "strony": "obw 18–23",
+     "slowa": 480,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Podpotyliczny, potyliczny większy i trzeci, skórne pośladków górne i środkowe."
+    },
+    {
+     "id": "sploty",
+     "tytul": "Gałęzie brzuszne i sploty – mapa",
+     "strony": "obw 23–24, 95",
+     "slowa": 200,
+     "uklad": "Z",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "dermatomy",
+     "tytul": "Dermatomy",
+     "strony": "obw 154–160",
+     "slowa": 330,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [
+      "09-41"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "nerw-rdzeniowy",
+     "nalezy": [
+      "budowa-nerwu",
+      "nerw"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-rdzeniowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "galezie-grzbietowe",
+     "nalezy": [
+      "grzbietowe"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-tulow/s-galezie-grzbietowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "mapa-splotow",
+     "nalezy": [
+      "sploty"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Kręgosłup z pięcioma barwnymi odcinkami: segmenty → splot → obszar ciała. Otwiera wszystkie rozdziały o splotach.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "dermatomy",
+     "nalezy": [
+      "dermatomy"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-cala-postac/s-dermatomy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 52,
+   "plik": "52-splot-szyjny",
+   "tytul": "Splot szyjny",
+   "paczka": "T12",
+   "podrozdzialy": [
+    {
+     "id": "splot",
+     "tytul": "Splot szyjny – powstawanie i gałęzie",
+     "strony": "obw 24–32, 36",
+     "slowa": 1100,
+     "uklad": "T+O",
+     "baza": [
+      "09-19"
+     ],
+     "baza_tez": [],
+     "uwagi": "Części ###: powstawanie i położenie; nerwy skórne; nerwy mięśniowe; pętla szyjna."
+    },
+    {
+     "id": "przeponowy",
+     "tytul": "Nerw przeponowy",
+     "strony": "obw 32–35",
+     "slowa": 520,
+     "uklad": "O+T",
+     "baza": [
+      "09-36"
+     ],
+     "baza_tez": [
+      "09-50"
+     ],
+     "uwagi": "Przebieg przystankami; różnica prawego i lewego w tabelce; co unerwia ruchowo, a co czuciowo."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "splot-szyjny",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-szyjny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "szyjny-skora",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-szyja-splot-szyjny",
+     "opis": "Cztery nerwy skórne wychodzące zza mięśnia mostkowo-obojczykowo-sutkowego i ich pola na skórze.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "petla-szyjna",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-petla-szyjna",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przeponowy",
+     "nalezy": [
+      "przeponowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-przeponowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 54,
+   "plik": "54-splot-ramienny",
+   "tytul": "Splot ramienny i jego nerwy krótkie",
+   "paczka": "T12",
+   "podrozdzialy": [
+    {
+     "id": "splot",
+     "tytul": "Splot ramienny – powstawanie i podział",
+     "strony": "obw 36–40",
+     "slowa": 700,
+     "uklad": "T+O",
+     "baza": [
+      "09-15"
+     ],
+     "baza_tez": [],
+     "uwagi": "Lista wszystkich gałęzi stoi tylko tutaj."
+    },
+    {
+     "id": "krotkie",
+     "tytul": "Nerwy krótkie",
+     "strony": "obw 40–46",
+     "slowa": 950,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-15"
+     ],
+     "uwagi": "Nerw – segmenty – przebieg – mięsień. Skutki porażenia wypadają."
+    },
+    {
+     "id": "pachowy",
+     "tytul": "Nerw pachowy",
+     "strony": "obw 45–46",
+     "slowa": 280,
+     "uklad": "O+T",
+     "baza": [
+      "09-34"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "splot-ramienny",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-ramienny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "splot-ramienny-pietra",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Pięć pięter splotu (gałęzie brzuszne, pnie, części, pęczki, nerwy) w pięciu kolumnach z numerami; do odtworzenia z pamięci. Schemat atlasu jest bogatszy i gęstszy.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "nerwy-krotkie",
+     "nalezy": [
+      "krotkie"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerwy-krotkie-ramienne",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pachowy",
+     "nalezy": [
+      "pachowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-pachowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 56,
+   "plik": "56-nerwy-konczyny-gornej",
+   "tytul": "Nerwy długie kończyny górnej",
+   "paczka": "T13",
+   "podrozdzialy": [
+    {
+     "id": "miesniowo-skorny",
+     "tytul": "Nerw mięśniowo-skórny",
+     "strony": "obw 46–51",
+     "slowa": 380,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-15"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "posrodkowy",
+     "tytul": "Nerw pośrodkowy",
+     "strony": "obw 51–61",
+     "slowa": 950,
+     "uklad": "T+O",
+     "baza": [
+      "09-26"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "lokciowy",
+     "tytul": "Nerw łokciowy",
+     "strony": "obw 62–68",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [
+      "09-12"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "skorne-przysrodkowe",
+     "tytul": "Nerwy skórne przyśrodkowe ramienia i przedramienia",
+     "strony": "obw 68–70",
+     "slowa": 260,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "09-53"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "promieniowy",
+     "tytul": "Nerw promieniowy",
+     "strony": "obw 70–82",
+     "slowa": 1000,
+     "uklad": "T+O",
+     "baza": [
+      "09-6"
+     ],
+     "baza_tez": [
+      "09-11"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "miesnie",
+     "tytul": "Mięśnie kończyny górnej – kto unerwia",
+     "strony": "obw 82–84",
+     "slowa": 420,
+     "uklad": "Z",
+     "baza": [
+      "09-28"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tabela grupami mięśni, w osobnej części przedramię."
+    },
+    {
+     "id": "skora",
+     "tytul": "Skóra kończyny górnej – kto unerwia",
+     "strony": "obw 85–86",
+     "slowa": 420,
+     "uklad": "Z",
+     "baza": [
+      "09-53",
+      "09-52"
+     ],
+     "baza_tez": [],
+     "uwagi": "Ramię, przedramię, ręka; część ### „Palec wskazujący i pozostałe palce” {#palce} @baza 09-52."
+    },
+    {
+     "id": "cala",
+     "tytul": "Unerwienie całej kończyny górnej",
+     "strony": "obw 82–89",
+     "slowa": 250,
+     "uklad": "Z",
+     "baza": [
+      "09-47"
+     ],
+     "baza_tez": [],
+     "uwagi": "Jedna tabela: nerw – mięśnie – skóra. Naczynia, stawy, kości – małą."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "miesniowo-skorny",
+     "nalezy": [
+      "miesniowo-skorny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-miesniowo-skorny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "posrodkowy",
+     "nalezy": [
+      "posrodkowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-posrodkowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "lokciowy",
+     "nalezy": [
+      "lokciowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-lokciowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "posrodkowy-lokciowy-droga",
+     "nalezy": [
+      "posrodkowy",
+      "lokciowy"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-ramie-i-przedramie",
+     "opis": "Oba nerwy na kończynie od przodu, przystanki z numerami jak w liście przebiegu.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "promieniowy",
+     "nalezy": [
+      "promieniowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-promieniowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "promieniowy-droga",
+     "nalezy": [
+      "promieniowy"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-ramie-i-przedramie",
+     "opis": "Kończyna od tyłu: bruzda nerwu promieniowego, przejście do przodu, podział, przejście przez odwracacz – numerami.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "miesnie-kg",
+     "nalezy": [
+      "miesnie",
+      "cala"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Przekroje ramienia, przedramienia i ręki; grupy mięśni w barwach nerwów. Odpowiedź na „kto unerwia” w jednym obrazie.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "skora-kg",
+     "nalezy": [
+      "skora",
+      "skorne-przysrodkowe"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-ramie-i-przedramie/s-skora-konczyny-gornej",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "skora-reki",
+     "nalezy": [
+      "skora",
+      "cala"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dłoń i grzbiet ręki obok siebie, pola trzech nerwów, osobno palec wskazujący.",
+     "fala": 1,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 58,
+   "plik": "58-nerwy-miedzyzebrowe",
+   "tytul": "Nerwy międzyżebrowe",
+   "paczka": "T14",
+   "podrozdzialy": [
+    {
+     "id": "przebieg",
+     "tytul": "Nerwy międzyżebrowe i podżebrowy",
+     "strony": "obw 89–95",
+     "slowa": 750,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "oplucna",
+     "tytul": "Unerwienie opłucnej",
+     "strony": "odd 156–157; obw 33–35, 92–94",
+     "slowa": 180,
+     "uklad": "T",
+     "baza": [
+      "09-50"
+     ],
+     "baza_tez": [],
+     "uwagi": "Opłucna ścienna częściami, opłucna płucna."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "miedzyzebrowe",
+     "nalezy": [
+      "przebieg"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerwy-miedzyzebrowe",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "miedzyzebrowe-gorne-dolne",
+     "nalezy": [
+      "przebieg"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Nerw górny i dolny obok siebie: między którymi warstwami biegnie i gdzie się kończy.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "oplucna",
+     "nalezy": [
+      "oplucna"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-przepona-oplucna-otrzewna",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 60,
+   "plik": "60-splot-ledzwiowy",
+   "tytul": "Splot lędźwiowy",
+   "paczka": "T14",
+   "podrozdzialy": [
+    {
+     "id": "splot",
+     "tytul": "Splot lędźwiowy – powstawanie, położenie, gałęzie",
+     "strony": "obw 95–99",
+     "slowa": 650,
+     "uklad": "T+O",
+     "baza": [
+      "09-8"
+     ],
+     "baza_tez": [],
+     "uwagi": "Najpierw dwa zdania o całym splocie lędźwiowo-krzyżowym."
+    },
+    {
+     "id": "gorne",
+     "tytul": "Nerwy biodrowo-podbrzuszny, biodrowo-pachwinowy, płciowo-udowy, skórny boczny uda",
+     "strony": "obw 99–105",
+     "slowa": 750,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "09-8",
+      "09-54"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "udowy",
+     "tytul": "Nerw udowy",
+     "strony": "obw 105–113, 154",
+     "slowa": 950,
+     "uklad": "T+O",
+     "baza": [
+      "09-11"
+     ],
+     "baza_tez": [
+      "09-29"
+     ],
+     "uwagi": "Z nerwem udowo-goleniowym. Na końcu tabelka „udowy a promieniowy”."
+    },
+    {
+     "id": "zaslonowy",
+     "tytul": "Nerw zasłonowy",
+     "strony": "obw 113–116",
+     "slowa": 420,
+     "uklad": "T+O",
+     "baza": [
+      "09-38"
+     ],
+     "baza_tez": [
+      "09-29"
+     ],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "splot-ledzwiowy",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-ledzwiowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "ledzwiowy-ktoredy",
+     "nalezy": [
+      "splot",
+      "gorne"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-splot-ledzwiowo-krzyzowy/calosc",
+     "opis": "Mięsień lędźwiowy większy i nerwy z numerami: który wychodzi bocznie, który przez mięsień, który przyśrodkowo.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "sciana-brzucha",
+     "nalezy": [
+      "gorne"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Warstwy ściany brzucha i kanał pachwinowy: którędy idą trzy górne nerwy.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "udowy",
+     "nalezy": [
+      "udowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-udowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zaslonowy",
+     "nalezy": [
+      "zaslonowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-zaslonowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 62,
+   "plik": "62-splot-krzyzowy-kulszowy",
+   "tytul": "Splot krzyżowy i nerw kulszowy",
+   "paczka": "T15",
+   "podrozdzialy": [
+    {
+     "id": "splot",
+     "tytul": "Splot krzyżowy – powstawanie, położenie, gałęzie",
+     "strony": "obw 116–118, 142, 145–146",
+     "slowa": 500,
+     "uklad": "T+O",
+     "baza": [
+      "09-18"
+     ],
+     "baza_tez": [],
+     "uwagi": "Gdzie leży w miednicy (piętro) zwykłą – pyta o to baza."
+    },
+    {
+     "id": "posladkowe",
+     "tytul": "Nerwy pośladkowe i skórny tylny uda",
+     "strony": "obw 118–121",
+     "slowa": 400,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-18",
+      "09-54"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "kulszowy",
+     "tytul": "Nerw kulszowy",
+     "strony": "obw 121–125, 126–142",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [
+      "09-2"
+     ],
+     "baza_tez": [],
+     "uwagi": "Przebieg, gałęzie na udzie, podział, zakres razem z gałęziami końcowymi."
+    },
+    {
+     "id": "piszczelowy",
+     "tytul": "Nerw piszczelowy",
+     "strony": "obw 126–134",
+     "slowa": 1050,
+     "uklad": "T+O",
+     "baza": [
+      "09-39"
+     ],
+     "baza_tez": [
+      "09-2",
+      "09-27"
+     ],
+     "uwagi": "Części ###: przebieg; gałęzie; nerw łydkowy {#lydkowy} @baza 09-39; nerwy podeszwowe."
+    },
+    {
+     "id": "strzalkowy",
+     "tytul": "Nerw strzałkowy wspólny",
+     "strony": "obw 134–142",
+     "slowa": 850,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-2",
+      "09-27"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "sromowy",
+     "tytul": "Nerw sromowy i guziczny",
+     "strony": "obw 142–146",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-18"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "miesnie",
+     "tytul": "Mięśnie kończyny dolnej – kto unerwia",
+     "strony": "obw 146–148",
+     "slowa": 450,
+     "uklad": "Z",
+     "baza": [
+      "09-29",
+      "09-27"
+     ],
+     "baza_tez": [],
+     "uwagi": "Części ###: udo grupami; podudzie {#podudzie} @baza 09-27; stopa."
+    },
+    {
+     "id": "skora",
+     "tytul": "Skóra kończyny dolnej – kto unerwia",
+     "strony": "obw 148–150",
+     "slowa": 420,
+     "uklad": "Z",
+     "baza": [
+      "09-54",
+      "09-32"
+     ],
+     "baza_tez": [],
+     "uwagi": "Część ### „Stopa: pięta, podeszwa, grzbiet” {#stopa} @baza 09-32."
+    },
+    {
+     "id": "cala",
+     "tytul": "Unerwienie całej kończyny dolnej",
+     "strony": "obw 146–154",
+     "slowa": 230,
+     "uklad": "Z",
+     "baza": [
+      "09-46"
+     ],
+     "baza_tez": [],
+     "uwagi": "Jedna tabela nerw – mięśnie – skóra."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "splot-krzyzowy",
+     "nalezy": [
+      "splot"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-krzyzowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "otwory-posladka",
+     "nalezy": [
+      "splot",
+      "posladkowe"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-splot-ledzwiowo-krzyzowy/s-posladek",
+     "opis": "Otwór nad- i podgruszkowy: co przez który, numerami od strony przyśrodkowej.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "kulszowy",
+     "nalezy": [
+      "kulszowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-kulszowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "piszczelowy",
+     "nalezy": [
+      "piszczelowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-piszczelowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "lydkowy",
+     "nalezy": [
+      "piszczelowy"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Z czego powstaje nerw łydkowy i co zaopatruje.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "strzalkowy",
+     "nalezy": [
+      "strzalkowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-strzalkowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "sromowy",
+     "nalezy": [
+      "sromowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-sromowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "miesnie-kd",
+     "nalezy": [
+      "miesnie",
+      "cala"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Przekroje uda, podudzia i stopy; grupy mięśni w barwach nerwów.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "skora-kd",
+     "nalezy": [
+      "skora",
+      "cala"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Udo z przodu i z tyłu, podudzie, grzbiet stopy, podeszwa z piętą – pola nerwów.",
+     "fala": 1,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 64,
+   "plik": "64-nerwy-czaszkowe-wstep",
+   "tytul": "Nerwy czaszkowe – przegląd; I, II, VIII; III, IV, VI",
+   "paczka": "T16",
+   "podrozdzialy": [
+    {
+     "id": "przeglad",
+     "tytul": "Nerwy czaszkowe – grupy i zasady",
+     "strony": "obw 161–165, 180–181",
+     "slowa": 520,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [
+      "09-40"
+     ],
+     "uwagi": "Trzy grupy; czym różnią się od rdzeniowych; co to zwój czuciowy i autonomiczny, neuron przed- i zazwojowy (przypomnienie jednym zdaniem)."
+    },
+    {
+     "id": "tabela",
+     "tytul": "Dwanaście nerwów w jednej tabeli",
+     "strony": "obw 244–246",
+     "slowa": 520,
+     "uklad": "Z",
+     "baza": [
+      "09-40"
+     ],
+     "baza_tez": [
+      "09-17"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "i-ii",
+     "tytul": "Nerwy węchowe i nerw wzrokowy",
+     "strony": "obw 166–170",
+     "slowa": 400,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Nerw wzrokowy krótko (odcinki); pełnia w zmysłach."
+    },
+    {
+     "id": "viii",
+     "tytul": "Nerw przedsionkowo-ślimakowy",
+     "strony": "obw 170–173",
+     "slowa": 360,
+     "uklad": "T+O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": "Zwoje i gałęzie; narząd – w zmysłach."
+    },
+    {
+     "id": "iii",
+     "tytul": "Nerw okoruchowy",
+     "strony": "obw 173–178, 275–277",
+     "slowa": 560,
+     "uklad": "T+O",
+     "baza": [
+      "09-33"
+     ],
+     "baza_tez": [],
+     "uwagi": "Gałąź górna i dolna z mięśniami."
+    },
+    {
+     "id": "iv",
+     "tytul": "Nerw bloczkowy",
+     "strony": "obw 178–179",
+     "slowa": 220,
+     "uklad": "O",
+     "baza": [
+      "09-22"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "vi",
+     "tytul": "Nerw odwodzący",
+     "strony": "obw 179–180",
+     "slowa": 200,
+     "uklad": "O",
+     "baza": [
+      "09-24"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "dwanascie-nerwow",
+     "nalezy": [
+      "przeglad",
+      "tabela"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dwanaście nerwów: po lewej miejsce wyjścia z mózgowia, po prawej otwór czaszki, połączone linią; numery rzymskie.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "otwory-czaszki",
+     "nalezy": [
+      "tabela"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-podstawa-czaszki/s-otwory-podstawy-czaszki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "nerw-wzrokowy",
+     "nalezy": [
+      "i-ii"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-wzrokowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "viii",
+     "nalezy": [
+      "viii"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-przedsionkowo-slimakowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "iii-iv-vi",
+     "nalezy": [
+      "iii",
+      "iv",
+      "vi"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerwy-galki-ocznej",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jamista-szczelina",
+     "nalezy": [
+      "iii",
+      "iv",
+      "vi"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Droga trzech nerwów: zatoka jamista → szczelina oczodołowa górna → mięśnie; kto w ścianie, kto w świetle, kto nad pierścieniem ścięgnistym.",
+     "fala": 2,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 66,
+   "plik": "66-nerw-trojdzielny",
+   "tytul": "Nerw trójdzielny",
+   "paczka": "T17",
+   "podrozdzialy": [
+    {
+     "id": "pien",
+     "tytul": "Nerw trójdzielny – jądra, zwój, podział",
+     "strony": "obw 181–185",
+     "slowa": 480,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "09-5"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "v1",
+     "tytul": "Nerw oczny",
+     "strony": "obw 185–188",
+     "slowa": 500,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "09-51",
+      "09-49"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "rzeskowy",
+     "tytul": "Zwój rzęskowy",
+     "strony": "obw 189, 275–276",
+     "slowa": 330,
+     "uklad": "T",
+     "baza": [
+      "09-14"
+     ],
+     "baza_tez": [
+      "09-30"
+     ],
+     "uwagi": "Trzy korzenie: skąd, jakie włókna, czy się przełączają; gałęzie; co i w jaki sposób unerwia."
+    },
+    {
+     "id": "v2",
+     "tytul": "Nerw szczękowy",
+     "strony": "obw 190–193",
+     "slowa": 550,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "09-49"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "skrzydlowo-podniebienny",
+     "tytul": "Zwój skrzydłowo-podniebienny",
+     "strony": "obw 193–198",
+     "slowa": 650,
+     "uklad": "T+O",
+     "baza": [
+      "09-31"
+     ],
+     "baza_tez": [
+      "09-13",
+      "09-49"
+     ],
+     "uwagi": "Korzenie, gałęzie."
+    },
+    {
+     "id": "v3",
+     "tytul": "Nerw żuchwowy",
+     "strony": "obw 198–205",
+     "slowa": 900,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "podzuchwowy",
+     "tytul": "Zwój podżuchwowy",
+     "strony": "obw 202–203",
+     "slowa": 220,
+     "uklad": "T",
+     "baza": [
+      "09-55"
+     ],
+     "baza_tez": [
+      "09-20"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "uszny",
+     "tytul": "Zwój uszny",
+     "strony": "obw 205–207",
+     "slowa": 260,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "09-20"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "zakres",
+     "tytul": "Co unerwia nerw trójdzielny",
+     "strony": "obw 207–212",
+     "slowa": 600,
+     "uklad": "Z",
+     "baza": [
+      "09-5"
+     ],
+     "baza_tez": [],
+     "uwagi": "Mięśnie, skóra (granice trzech pól), błona śluzowa, zęby i dziąsła."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "trojdzielny",
+     "nalezy": [
+      "pien"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-trojdzielny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "v1",
+     "nalezy": [
+      "v1"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-oczny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zwoj-rzeskowy",
+     "nalezy": [
+      "rzeskowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zwoj-rzeskowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "v2",
+     "nalezy": [
+      "v2"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-szczekowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zwoj-skrzydlowo-podniebienny",
+     "nalezy": [
+      "skrzydlowo-podniebienny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zwoj-skrzydlowo-podniebienny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "v3",
+     "nalezy": [
+      "v3"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-zuchwowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zwoj-podzuchwowy",
+     "nalezy": [
+      "podzuchwowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zwoj-podzuchwowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "zwoj-uszny",
+     "nalezy": [
+      "uszny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-zwoj-uszny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pola-trojdzielnego",
+     "nalezy": [
+      "zakres"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Skóra twarzy z trzema polami i granicami między nimi (zwykły zarys głowy z profilu, bez rysów).",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "zeby-dziasla",
+     "nalezy": [
+      "zakres"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Oba łuki zębowe: który nerw do których zębów i do którego odcinka dziąsła.",
+     "fala": 2,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 68,
+   "plik": "68-vii-ix",
+   "tytul": "Nerw twarzowy i nerw językowo-gardłowy",
+   "paczka": "T16",
+   "podrozdzialy": [
+    {
+     "id": "vii",
+     "tytul": "Nerw twarzowy – jądra, przebieg, gałęzie",
+     "strony": "obw 212–219",
+     "slowa": 1150,
+     "uklad": "T+O",
+     "baza": [
+      "09-35"
+     ],
+     "baza_tez": [
+      "09-3"
+     ],
+     "uwagi": "Części ###: jądra i wyjście; nerw pośredni {#posredni} @baza 09-35; kanał i kolanko; gałęzie w kości skroniowej; gałęzie po wyjściu z czaszki."
+    },
+    {
+     "id": "vii-zakres",
+     "tytul": "Co unerwia nerw twarzowy",
+     "strony": "obw 219–221",
+     "slowa": 420,
+     "uklad": "Z",
+     "baza": [
+      "09-3"
+     ],
+     "baza_tez": [
+      "09-13",
+      "09-20"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "vii-porazenie",
+     "tytul": "Porażenie nadjądrowe i podjądrowe",
+     "strony": "obw 219–220; osr 413–414",
+     "slowa": 220,
+     "uklad": "T",
+     "baza": [
+      "09-42"
+     ],
+     "baza_tez": [],
+     "uwagi": "Tylko różnica obrazu i jej przyczyna."
+    },
+    {
+     "id": "ix",
+     "tytul": "Nerw językowo-gardłowy",
+     "strony": "obw 221–227",
+     "slowa": 1100,
+     "uklad": "T+O",
+     "baza": [
+      "09-4",
+      "09-17"
+     ],
+     "baza_tez": [
+      "09-20"
+     ],
+     "uwagi": "Część ### „Jądra, wyjście z mózgowia i z czaszki” {#ix-wyjscie} @baza 09-17; zwoje; przebieg; gałęzie; zakres."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "vii-w-kosci",
+     "nalezy": [
+      "vii"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-kosc-skroniowa/calosc",
+     "opis": "Nerw twarzowy w kości skroniowej: odcinki, kolanko i trzy gałęzie w kolejności odchodzenia.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "vii-drzewko",
+     "nalezy": [
+      "vii",
+      "vii-zakres"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-twarzowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "cztery-drogi-posredniego",
+     "nalezy": [
+      "vii",
+      "vii-zakres"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Cztery łańcuszki włókien nerwu pośredniego: jądro → nerw → zwój → narząd.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "vii-porazenie",
+     "nalezy": [
+      "vii-porazenie"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-twarzowy-uszkodzenia",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "ix",
+     "nalezy": [
+      "ix"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-jezykowo-gardlowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 70,
+   "plik": "70-x-xi-xii",
+   "tytul": "Nerw błędny, dodatkowy i podjęzykowy",
+   "paczka": "T18",
+   "podrozdzialy": [
+    {
+     "id": "x",
+     "tytul": "Nerw błędny",
+     "strony": "obw 227–237",
+     "slowa": 2150,
+     "uklad": "T+O",
+     "baza": [
+      "09-1"
+     ],
+     "baza_tez": [
+      "09-48"
+     ],
+     "uwagi": "Części ###: jądra, wyjście, zwoje; przebieg – prawy i lewy; gałęzie głowowe; gałęzie szyjne (krtaniowy górny, wsteczny); gałęzie piersiowe; gałęzie brzuszne; zakres."
+    },
+    {
+     "id": "xi",
+     "tytul": "Nerw dodatkowy",
+     "strony": "obw 237–239",
+     "slowa": 380,
+     "uklad": "O+T",
+     "baza": [
+      "09-23"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "xii",
+     "tytul": "Nerw podjęzykowy",
+     "strony": "obw 239–242",
+     "slowa": 430,
+     "uklad": "O+T",
+     "baza": [
+      "09-25"
+     ],
+     "baza_tez": [],
+     "uwagi": "Co naprawdę należy do XII, a co do splotu szyjnego."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "x",
+     "nalezy": [
+      "x"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-bledny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "x-prawy-lewy",
+     "nalezy": [
+      "x"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Nerw błędny prawy i lewy obok siebie, z nerwami krtaniowymi wstecznymi i przejściem w pnie błędne.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "x-odcinkami",
+     "nalezy": [
+      "x"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Jedna oś z czterema odcinkami i gałęziami w kolejności listy – do wymieniania.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "nerwy-krtani",
+     "nalezy": [
+      "x"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerwy-krtani",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "xi",
+     "nalezy": [
+      "xi"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-dodatkowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "xii",
+     "nalezy": [
+      "xii"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nerw-podjezykowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 72,
+   "plik": "72-autonomiczny",
+   "tytul": "Układ autonomiczny – budowa i pień współczulny",
+   "paczka": "T19",
+   "podrozdzialy": [
+    {
+     "id": "zasada",
+     "tytul": "Co to jest układ autonomiczny; dwa neurony i zwoje",
+     "strony": "obw 248–253",
+     "slowa": 650,
+     "uklad": "O+T",
+     "baza": [],
+     "baza_tez": [
+      "09-21"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "porownanie",
+     "tytul": "Część współczulna a przywspółczulna",
+     "strony": "obw 253–256, 261–265, 299–301",
+     "slowa": 550,
+     "uklad": "Z",
+     "baza": [],
+     "baza_tez": [
+      "09-30"
+     ],
+     "uwagi": "Ośrodki, długość włókien, zwoje, działanie na narządy."
+    },
+    {
+     "id": "pien",
+     "tytul": "Pień współczulny",
+     "strony": "obw 256–261, 266–273, 278–281, 283–286, 290–291",
+     "slowa": 1900,
+     "uklad": "T+O",
+     "baza": [
+      "09-7"
+     ],
+     "baza_tez": [
+      "09-16"
+     ],
+     "uwagi": "Tabela odcinków: ile zwojów, które, jakie gałęzie. Części ###: zwoje i gałęzie łączące; część szyjna; piersiowa (nerwy trzewne); lędźwiowa; miedniczna."
+    },
+    {
+     "id": "zrenica",
+     "tytul": "Co unerwia część szyjna",
+     "strony": "obw 273–275",
+     "slowa": 200,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "glowowa",
+     "tytul": "Część przywspółczulna – nerwy III, VII, IX, X",
+     "strony": "obw 263–265, 275–277",
+     "slowa": 480,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [
+      "09-30",
+      "09-45"
+     ],
+     "uwagi": "Łańcuszki jądro → nerw → zwój → narząd."
+    },
+    {
+     "id": "srodscienna",
+     "tytul": "Część śródścienna",
+     "strony": "obw 265–266",
+     "slowa": 230,
+     "uklad": "O+T",
+     "baza": [
+      "09-21"
+     ],
+     "baza_tez": [],
+     "uwagi": "Po co jest; trzy sploty."
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "dwa-neurony",
+     "nalezy": [
+      "zasada"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-dwa-neurony",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "wspolczulny-przywspolczulny",
+     "nalezy": [
+      "porownanie"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Dwie kolumny: ośrodki, długość włókien przed- i zazwojowych, miejsce zwojów, działanie na te same narządy.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "galezie-laczace",
+     "nalezy": [
+      "pien"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-galezie-laczace",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pien-odcinki",
+     "nalezy": [
+      "pien"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Pień współczulny z zaznaczonymi odcinkami: ile zwojów w każdym, skąd gałęzie białe, dokąd idą gałęzie.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "szyja-glowa",
+     "nalezy": [
+      "pien",
+      "zrenica"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-wspolczulny-szyja-i-glowa",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "przywspolczulna-glowa",
+     "nalezy": [
+      "glowowa"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-czesc-przywspolczulna",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "srodscienna",
+     "nalezy": [
+      "srodscienna"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-czesc-srodscienna",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 74,
+   "plik": "74-sploty-autonomiczne",
+   "tytul": "Sploty autonomiczne",
+   "paczka": "T20",
+   "podrozdzialy": [
+    {
+     "id": "lista",
+     "tytul": "Sploty od góry do dołu",
+     "strony": "obw 260–261",
+     "slowa": 220,
+     "uklad": "T",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "sercowy",
+     "tytul": "Splot sercowy",
+     "strony": "obw 281–283, 270–272",
+     "slowa": 480,
+     "uklad": "T+O",
+     "baza": [
+      "09-10"
+     ],
+     "baza_tez": [],
+     "uwagi": "Część powierzchowna i głęboka: położenie i korzenie w tabelce."
+    },
+    {
+     "id": "klatka",
+     "tytul": "Sploty aortowy piersiowy i płucny",
+     "strony": "obw 283",
+     "slowa": 170,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "trzewny",
+     "tytul": "Splot trzewny",
+     "strony": "obw 286–289",
+     "slowa": 600,
+     "uklad": "T+O",
+     "baza": [
+      "09-16"
+     ],
+     "baza_tez": [],
+     "uwagi": "Sploty wtórne parzyste i nieparzyste w jednej liście."
+    },
+    {
+     "id": "krezkowy-gorny",
+     "tytul": "Splot krezkowy górny i sploty poniżej",
+     "strony": "obw 289–290",
+     "slowa": 330,
+     "uklad": "T",
+     "baza": [
+      "09-43"
+     ],
+     "baza_tez": [],
+     "uwagi": "Międzykrezkowy, krezkowy dolny, odbytniczy górny."
+    },
+    {
+     "id": "podbrzuszny-gorny",
+     "tytul": "Splot podbrzuszny górny",
+     "strony": "obw 290",
+     "slowa": 180,
+     "uklad": "O",
+     "baza": [
+      "09-44"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "trzewne-miedniczne",
+     "tytul": "Nerwy trzewne miedniczne",
+     "strony": "obw 291–292",
+     "slowa": 230,
+     "uklad": "O",
+     "baza": [],
+     "baza_tez": [
+      "09-9"
+     ],
+     "uwagi": ""
+    },
+    {
+     "id": "podbrzuszny-dolny",
+     "tytul": "Splot podbrzuszny dolny",
+     "strony": "obw 292–294",
+     "slowa": 550,
+     "uklad": "T+O",
+     "baza": [
+      "09-9"
+     ],
+     "baza_tez": [],
+     "uwagi": "Położenie względem przepony miednicy zwykłą – pyta o to baza."
+    },
+    {
+     "id": "odruchy",
+     "tytul": "Łuki odruchowe narządów",
+     "strony": "obw 295–297",
+     "slowa": 250,
+     "uklad": "~",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "heada",
+     "tytul": "Ból przeniesiony i pola Heada",
+     "strony": "obw 297–298",
+     "slowa": 280,
+     "uklad": "T+O",
+     "baza": [
+      "09-41"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "sploty-na-aorcie-numery",
+     "nalezy": [
+      "lista",
+      "krezkowy-gorny",
+      "podbrzuszny-gorny"
+     ],
+     "rodzaj": "NP",
+     "zrodlo": "o-jama-brzuszna/calosc",
+     "opis": "Aorta od przepony do podziału i miednica: wszystkie sploty z numerami od góry do dołu.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "sercowy",
+     "nalezy": [
+      "sercowy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-sercowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "sercowy-polozenie",
+     "nalezy": [
+      "sercowy"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Łuk aorty i pień płucny: gdzie leży część powierzchowna, a gdzie głęboka.",
+     "fala": 2,
+     "zapas": false
+    },
+    {
+     "id": "sploty-klatki",
+     "nalezy": [
+      "klatka"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-sploty-klatki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "trzewny",
+     "nalezy": [
+      "trzewny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-trzewny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "podbrzuszny-dolny",
+     "nalezy": [
+      "trzewne-miedniczne",
+      "podbrzuszny-dolny"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-splot-podbrzuszny-dolny",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pecherz-odruch",
+     "nalezy": [
+      "odruchy"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-pecherz-moczowy",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "pola-heada",
+     "nalezy": [
+      "heada"
+     ],
+     "rodzaj": "P",
+     "zrodlo": "o-tulow/s-pola-heada",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  },
+  {
+   "nr": 76,
+   "plik": "76-od-strony-narzadu",
+   "tytul": "Głowa i szyja od strony narządu",
+   "paczka": "T18",
+   "podrozdzialy": [
+    {
+     "id": "zwoje",
+     "tytul": "Zwoje autonomiczne głowy",
+     "strony": "obw 264, 275–277, 189–207",
+     "slowa": 330,
+     "uklad": "Z",
+     "baza": [
+      "09-30"
+     ],
+     "baza_tez": [],
+     "uwagi": "Cztery zwoje × korzeń przywspółczulny, współczulny, czuciowy × co unerwia."
+    },
+    {
+     "id": "lzowy",
+     "tytul": "Gruczoł łzowy",
+     "strony": "obw 186–187, 195–196, 221",
+     "slowa": 260,
+     "uklad": "T",
+     "baza": [
+      "09-13"
+     ],
+     "baza_tez": [],
+     "uwagi": "Droga wydzielnicza krok po kroku, obok – do ślinianki podżuchwowej."
+    },
+    {
+     "id": "gruczoly",
+     "tytul": "Gruczoły głowy",
+     "strony": "obw 202–207, 221, 264",
+     "slowa": 380,
+     "uklad": "Z",
+     "baza": [
+      "09-45",
+      "09-20"
+     ],
+     "baza_tez": [],
+     "uwagi": "Część ### „Ślinianki” {#slinianki} @baza 09-20."
+    },
+    {
+     "id": "krtan-gardlo",
+     "tytul": "Krtań i gardło",
+     "strony": "obw 224–235",
+     "slowa": 300,
+     "uklad": "T",
+     "baza": [
+      "09-48"
+     ],
+     "baza_tez": [],
+     "uwagi": "Mięśnie i błona śluzowa osobno."
+    },
+    {
+     "id": "nos",
+     "tytul": "Nos",
+     "strony": "obw 166–168, 187–196",
+     "slowa": 230,
+     "uklad": "T",
+     "baza": [
+      "09-49"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "oko",
+     "tytul": "Rogówka i spojówka",
+     "strony": "obw 187–188, 557–558, 564",
+     "slowa": 170,
+     "uklad": "T",
+     "baza": [
+      "09-51"
+     ],
+     "baza_tez": [],
+     "uwagi": ""
+    },
+    {
+     "id": "jezyk-zeby",
+     "tytul": "Język, podniebienie, zęby",
+     "strony": "obw 200–210, 224, 239–242, 376–377",
+     "slowa": 300,
+     "uklad": "Z",
+     "baza": [],
+     "baza_tez": [],
+     "uwagi": ""
+    }
+   ],
+   "ryciny": [
+    {
+     "id": "cztery-zwoje",
+     "nalezy": [
+      "zwoje"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-cztery-zwoje",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "gruczoly-glowy",
+     "nalezy": [
+      "lzowy",
+      "gruczoly"
+     ],
+     "rodzaj": "NR",
+     "zrodlo": "",
+     "opis": "Wszystkie gruczoły głowy na jednej planszy: jądro → nerw → zwój → nerw dochodzący → gruczoł.",
+     "fala": 1,
+     "zapas": false
+    },
+    {
+     "id": "gardlo",
+     "nalezy": [
+      "krtan-gardlo"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-gardlo-i-podniebienie",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "nos",
+     "nalezy": [
+      "nos"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-nos",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "oko",
+     "nalezy": [
+      "oko"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-oko-i-powieki",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    },
+    {
+     "id": "jezyk",
+     "nalezy": [
+      "jezyk-zeby"
+     ],
+     "rodzaj": "S",
+     "zrodlo": "s-jezyk",
+     "opis": "",
+     "fala": 0,
+     "zapas": false
+    }
+   ]
+  }
+ ],
+ "paczki_tekstu": [
+  {
+   "id": "T01",
+   "rozdzialy": [
+    "10-podstawy",
+    "12-rdzen"
+   ],
+   "slowa": 6770
+  },
+  {
+   "id": "T02",
+   "rozdzialy": [
+    "14-drogi-rdzenia"
+   ],
+   "slowa": 6730
+  },
+  {
+   "id": "T03",
+   "rozdzialy": [
+    "16-mozgowie",
+    "18-rdzen-przedluzony-most"
+   ],
+   "slowa": 6800
+  },
+  {
+   "id": "T04",
+   "rozdzialy": [
+    "20-jadra-pnia",
+    "22-mozdzek"
+   ],
+   "slowa": 7260
+  },
+  {
+   "id": "T05",
+   "rozdzialy": [
+    "24-srodmozgowie"
+   ],
+   "slowa": 4430
+  },
+  {
+   "id": "T06",
+   "rozdzialy": [
+    "26-miedzymozgowie"
+   ],
+   "slowa": 6910
+  },
+  {
+   "id": "T07",
+   "rozdzialy": [
+    "28-polkule",
+    "30-komora-boczna"
+   ],
+   "slowa": 6410
+  },
+  {
+   "id": "T08",
+   "rozdzialy": [
+    "32-kora-limbiczny"
+   ],
+   "slowa": 4300
+  },
+  {
+   "id": "T09",
+   "rozdzialy": [
+    "34-jadra-istota-biala",
+    "36-glowne-drogi"
+   ],
+   "slowa": 5840
+  },
+  {
+   "id": "T10",
+   "rozdzialy": [
+    "38-naczynia"
+   ],
+   "slowa": 4530
+  },
+  {
+   "id": "T11",
+   "rozdzialy": [
+    "40-opony-plyn"
+   ],
+   "slowa": 5020
+  },
+  {
+   "id": "T12",
+   "rozdzialy": [
+    "50-nerw-rdzeniowy",
+    "52-splot-szyjny",
+    "54-splot-ramienny"
+   ],
+   "slowa": 5560
+  },
+  {
+   "id": "T13",
+   "rozdzialy": [
+    "56-nerwy-konczyny-gornej"
+   ],
+   "slowa": 4530
+  },
+  {
+   "id": "T14",
+   "rozdzialy": [
+    "58-nerwy-miedzyzebrowe",
+    "60-splot-ledzwiowy"
+   ],
+   "slowa": 3700
+  },
+  {
+   "id": "T15",
+   "rozdzialy": [
+    "62-splot-krzyzowy-kulszowy"
+   ],
+   "slowa": 4940
+  },
+  {
+   "id": "T16",
+   "rozdzialy": [
+    "64-nerwy-czaszkowe-wstep",
+    "68-vii-ix"
+   ],
+   "slowa": 5670
+  },
+  {
+   "id": "T17",
+   "rozdzialy": [
+    "66-nerw-trojdzielny"
+   ],
+   "slowa": 4490
+  },
+  {
+   "id": "T18",
+   "rozdzialy": [
+    "70-x-xi-xii",
+    "76-od-strony-narzadu"
+   ],
+   "slowa": 4930
+  },
+  {
+   "id": "T19",
+   "rozdzialy": [
+    "72-autonomiczny"
+   ],
+   "slowa": 4010
+  },
+  {
+   "id": "T20",
+   "rozdzialy": [
+    "74-sploty-autonomiczne"
+   ],
+   "slowa": 3290
+  }
+ ],
+ "paczki_rycin": [
+  {
+   "id": "R01",
+   "fala": 1,
+   "ryciny": [
+    "podstawa-numery",
+    "dol-numery",
+    "pien-przod-numery",
+    "pien-tyl-numery",
+    "jadra-mapa",
+    "zatoki-numery"
+   ]
+  },
+  {
+   "id": "R02",
+   "fala": 1,
+   "ryciny": [
+    "gorno-boczna-numery",
+    "przysrodkowa-numery",
+    "dolna-numery",
+    "osrodki-mapa",
+    "przekroj-warstwy",
+    "komora3-numery",
+    "podwzgorze-jadra"
+   ]
+  },
+  {
+   "id": "R03",
+   "fala": 1,
+   "ryciny": [
+    "pecherzyki-mapa",
+    "mapa-przystankow",
+    "trzy-czucia",
+    "pozapiramidowe-piec",
+    "piramidowy-pozapiramidowy",
+    "konary-co-biegnie"
+   ]
+  },
+  {
+   "id": "R04",
+   "fala": 1,
+   "ryciny": [
+    "komora4-strop",
+    "komora-boczna-sciany",
+    "wechomozgowie-ciag",
+    "torebka-drogi",
+    "kolo-schemat",
+    "opony-obok-siebie"
+   ]
+  },
+  {
+   "id": "R05",
+   "fala": 2,
+   "ryciny": [
+    "rdzen-powierzchnia-numery",
+    "posrodkowy-numery",
+    "dwa-przekroje",
+    "cialo-modzelowate",
+    "kregowa-podstawna",
+    "korowe-galezie"
+   ]
+  },
+  {
+   "id": "R06",
+   "fala": 2,
+   "ryciny": [
+    "slownik-drog",
+    "ogon-konski-dlaczego",
+    "jadra-segmenty",
+    "skrzyzowanie-odsetki",
+    "czucie-tulow-twarz",
+    "drogi-obok-siebie"
+   ]
+  },
+  {
+   "id": "R07",
+   "fala": 2,
+   "ryciny": [
+    "most-blok",
+    "placiki-rozwiniete",
+    "wzgorze-kora",
+    "podwzgorze-drogi",
+    "sklepienie-czesci",
+    "limbiczny-pierscienie",
+    "pajeczynowka-z-bliska"
+   ]
+  },
+  {
+   "id": "R08",
+   "fala": 1,
+   "ryciny": [
+    "mapa-splotow",
+    "splot-ramienny-pietra",
+    "miesnie-kg",
+    "skora-reki",
+    "miesnie-kd",
+    "skora-kd"
+   ]
+  },
+  {
+   "id": "R09",
+   "fala": 1,
+   "ryciny": [
+    "ledzwiowy-ktoredy",
+    "otwory-posladka",
+    "dwanascie-nerwow",
+    "pola-trojdzielnego",
+    "vii-w-kosci"
+   ]
+  },
+  {
+   "id": "R10",
+   "fala": 1,
+   "ryciny": [
+    "x-prawy-lewy",
+    "x-odcinkami",
+    "wspolczulny-przywspolczulny",
+    "pien-odcinki",
+    "sploty-na-aorcie-numery",
+    "gruczoly-glowy"
+   ]
+  },
+  {
+   "id": "R11",
+   "fala": 2,
+   "ryciny": [
+    "szyjny-skora",
+    "posrodkowy-lokciowy-droga",
+    "promieniowy-droga",
+    "miedzyzebrowe-gorne-dolne",
+    "sciana-brzucha"
+   ]
+  },
+  {
+   "id": "R12",
+   "fala": 2,
+   "ryciny": [
+    "lydkowy",
+    "jamista-szczelina",
+    "zeby-dziasla",
+    "cztery-drogi-posredniego",
+    "sercowy-polozenie"
+   ]
+  }
+ ]
+}

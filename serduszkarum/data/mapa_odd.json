@@ -1,0 +1,4165 @@
+{
+ "v": 1,
+ "tytul": "Układ oddechowy",
+ "zrodlo": "Bochenek, Anatomia człowieka, t. IV",
+ "regiony": [
+  {
+   "id": "odd",
+   "n": "Układ oddechowy"
+  },
+  {
+   "id": "nos",
+   "n": "Nos zewnętrzny i jama nosowa"
+  },
+  {
+   "id": "krtan",
+   "n": "Krtań"
+  },
+  {
+   "id": "tchawica",
+   "n": "Tchawica i jej gałęzie"
+  },
+  {
+   "id": "pluca",
+   "n": "Płuca"
+  },
+  {
+   "id": "oplucna",
+   "n": "Opłucna"
+  },
+  {
+   "id": "srodpiersie",
+   "n": "Śródpiersie"
+  }
+ ],
+ "drzewo": {
+  "id": "o-uklad-oddechowy",
+  "n": "układ oddechowy",
+  "la": "systema respiratorium",
+  "i": "Narządy oddechowe: jama nosowa i gardło (z jamą ustną – drogi oddechowe górne), krtań, tchawica z oskrzelami i płuca (drogi oddechowe dolne) oraz opłucna. Ściany dróg oddechowych mają szkielet kostny lub chrzęstny – światło stale otwarte.",
+  "typ": "uklad",
+  "r": "odd",
+  "c": [
+   {
+    "id": "o-drogi-gorne",
+    "n": "drogi oddechowe górne",
+    "i": "Jama nosowa (z nosem zewnętrznym i zatokami) i gardło; przy oddychaniu przez usta także jama ustna. Prąd powietrza: nozdrza → grzbiet nosa → małżowiny → gardło (załamanie ku krtani).",
+    "typ": "droga",
+    "r": "nos",
+    "c": [
+     {
+      "id": "o-nos-zewnetrzny",
+      "n": "nos zewnętrzny",
+      "la": "nasus externus",
+      "i": "Pośrodku twarzy między policzkami, poniżej czoła i powyżej wargi górnej; kształt nieregularnej trójściennej piramidy, podstawa ku dołowi. 3 powierzchnie (2 boczne, tylna), 3 brzegi (2 boczne, przedni) i podstawa. Budowa: szkielet, warstwa mięśniowa, warstwa skórna zewnętrzna i wewnętrzna.",
+      "typ": "narzad",
+      "r": "nos",
+      "c": [
+       {
+        "id": "o-grzbiet-nosa",
+        "n": "grzbiet nosa",
+        "la": "dorsum nasi",
+        "i": "Brzeg przedni – połączenie obu powierzchni bocznych; prosty, wklęsły lub wypukły.",
+        "typ": "czesc",
+        "s": "5, 12"
+       },
+       {
+        "id": "o-powierzchnie-boczne-nosa",
+        "n": "powierzchnie boczne",
+        "i": "Dwie, trójkątne, pochylone ku policzkom, prawie równe; w części górnej nieruchome (na szkielecie kostnym), w dolnej silnie ruchome i wypukłe – skrzydła nosa.",
+        "typ": "powierzchnia",
+        "s": "4–5, 12"
+       },
+       {
+        "id": "o-brzegi-boczne-nosa",
+        "n": "brzegi boczne",
+        "i": "Tworzą z powierzchnią twarzy podłużny rowek, który dalej jako bruzda nosowo-skrzydłowa łączy się z rowkiem skrzydłowym.",
+        "typ": "brzeg",
+        "s": "4–5"
+       },
+       {
+        "id": "o-nasada-nosa",
+        "n": "nasada nosa",
+        "la": "radix nasi",
+        "i": "Górny koniec grzbietu łączący się z czołem; oddzielona zwykle od gładzizny wgłębieniem.",
+        "typ": "czesc",
+        "s": "5, 11"
+       },
+       {
+        "id": "o-koniec-nosa",
+        "n": "koniec nosa",
+        "la": "apex nasi",
+        "i": "Czyli wierzchołek nosa – dolny koniec grzbietu w przejściu w podstawę.",
+        "typ": "czesc",
+        "s": "5, 11"
+       },
+       {
+        "id": "o-skrzydla-nosa",
+        "n": "skrzydła nosa",
+        "la": "alae nasi",
+        "i": "Dolna, silnie ruchoma i wypuklona część powierzchni bocznych; zrąb – odnoga boczna chrząstki skrzydłowej większej.",
+        "typ": "czesc",
+        "s": "5, 7–9, 12"
+       },
+       {
+        "id": "o-rowek-skrzydlowy",
+        "n": "rowek skrzydłowy",
+        "la": "sulcus alaris",
+        "i": "Zwykle oddziela skrzydło nosa od górnej, nieruchomej części powierzchni bocznej.",
+        "typ": "linia",
+        "s": "5"
+       },
+       {
+        "id": "o-bruzda-nosowo-skrzydlowa",
+        "n": "bruzda nosowo-skrzydłowa",
+        "la": "sulcus nasoalaris",
+        "i": "Rowek brzegu bocznego nosa; łączy się z rowkiem skrzydłowym, ku dołowi przechodzi w bruzdę nosowo-wargową.",
+        "typ": "linia",
+        "s": "5"
+       },
+       {
+        "id": "o-bruzda-nosowo-wargowa",
+        "n": "bruzda nosowo-wargowa",
+        "i": "Przedłużenie ku dołowi rowka brzegu bocznego nosa i bruzdy nosowo-skrzydłowej.",
+        "typ": "linia",
+        "s": "5"
+       },
+       {
+        "id": "o-podstawa-nosa",
+        "n": "podstawa nosa",
+        "i": "Trójkątna; bocznie skrzydła nosa, pośrodku część błoniasta przegrody nosa; razem ograniczają nozdrza przednie.",
+        "typ": "czesc",
+        "s": "5, 12"
+       },
+       {
+        "id": "o-nozdrza-przednie",
+        "n": "nozdrza przednie",
+        "la": "nares",
+        "i": "Kształt zbliżony do elipsy, skierowane na ogół ku dołowi; otwarte dzięki haczykowato zagiętym chrząstkom skrzydłowym większym.",
+        "typ": "otwor",
+        "s": "5, 8, 11–12"
+       },
+       {
+        "id": "o-szkielet-nosa",
+        "n": "szkielet nosa",
+        "i": "Kości (nosowe, wyrostek czołowy szczęki, brzeg przyśrodkowy trzonu szczęki – ograniczają otwór gruszkowaty), chrząstki szkliste i łącząca je błona włóknista. Niestałe (nie rysowane): chrząstki nosowe dodatkowe – małe okrągławe płytki między chrząstką boczną a skrzydłową większą.",
+        "typ": "narzad",
+        "c": [
+         {
+          "id": "o-kosci-nosowe",
+          "n": "kości nosowe",
+          "i": "Wraz z wyrostkiem czołowym szczęki i brzegiem przyśrodkowym trzonu szczęki – szkielet kostny nosa; brzeg dolny ogranicza otwór gruszkowaty, łączy się z chrząstką boczną; obie kości nosowe łączy szew międzynosowy.",
+          "typ": "kosc",
+          "s": "6"
+         },
+         {
+          "id": "o-wyrostek-czolowy-szczeki",
+          "n": "wyrostek czołowy szczęki",
+          "la": "processus frontalis maxillae",
+          "i": "Część szkieletu kostnego nosa; jego brzeg przedni łączy się przeważnie z chrząstką boczną nosa.",
+          "typ": "kosc",
+          "s": "6"
+         },
+         {
+          "id": "o-wciecie-nosowe",
+          "n": "wcięcie nosowe",
+          "i": "Na brzegu przyśrodkowym trzonu szczęki; ogranicza otwór gruszkowaty.",
+          "typ": "kosc",
+          "s": "6"
+         },
+         {
+          "id": "o-kolec-nosowy-przedni",
+          "n": "kolec nosowy przedni",
+          "i": "Ogranicza od dołu otwór gruszkowaty; przyczep brzegu przednio-dolnego chrząstki przegrody; nad nim chrząstka przylemieszowa.",
+          "typ": "kosc",
+          "s": "6, 8"
+         },
+         {
+          "id": "o-otwor-gruszkowaty",
+          "n": "otwór gruszkowaty",
+          "i": "Ograniczony wcięciami nosowymi i kolcem nosowym przednim szczęk oraz dolnym brzegiem kości nosowych; wzdłuż jego brzegów można odciąć nos miękki i odchylić go (dostęp operacyjny).",
+          "typ": "otwor",
+          "s": "6, 8"
+         },
+         {
+          "id": "o-chrzastka-przegrody-nosa",
+          "n": "chrząstka przegrody nosa",
+          "la": "cartilago septi nasi",
+          "i": "Nieparzysta, czworoboczna płytka; część przednio-dolna przegrody między blaszką pionową kości sitowej a lemieszem. Brzeg przednio-górny odpowiada grzbietowi nosa; często wygięta, częściej w prawo.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-cpn-brzeg-tylno-gorny",
+            "n": "brzeg tylno-górny",
+            "i": "Łączy się z blaszką pionową kości sitowej.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-brzeg-tylno-dolny",
+            "n": "brzeg tylno-dolny",
+            "i": "Łączy się z rynienką lemiesza i z przednią częścią grzebienia nosowego obu szczęk.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-brzeg-przednio-gorny",
+            "n": "brzeg przednio-górny",
+            "i": "U góry przylega do szwu międzynosowego; odpowiada grzbietowi nosa; ku dołowi wsuwa się między chrząstki boczne nosa i zrasta się z nimi.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-brzeg-przednio-dolny",
+            "n": "brzeg przednio-dolny",
+            "i": "Z przodu górna granica części błoniastej przegrody; ku tyłowi schodzi niżej i przyczepia się do kolca nosowego przedniego.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-kat-przedni",
+            "n": "kąt przedni",
+            "i": "Mniej więcej prosty.",
+            "typ": "kat",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-kat-gorny",
+            "n": "kąt górny",
+            "i": "Mniej więcej prosty.",
+            "typ": "kat",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-kat-dolny",
+            "n": "kąt dolny",
+            "i": "Tępy.",
+            "typ": "kat",
+            "s": "6"
+           },
+           {
+            "id": "o-cpn-kat-tylny",
+            "n": "kąt tylny",
+            "i": "Ostry; w większości przypadków wydłuża się w wyrostek tylny.",
+            "typ": "kat",
+            "s": "6"
+           },
+           {
+            "id": "o-wyrostek-tylny",
+            "n": "wyrostek tylny",
+            "la": "processus posterior",
+            "i": "Przedłużenie kąta tylnego ku tyłowi i ku górze między blaszkę pionową kości sitowej a lemiesz; odpowiada mu grzebień przegrody.",
+            "typ": "czesc",
+            "s": "6, 14"
+           }
+          ],
+          "s": "6, 12–13"
+         },
+         {
+          "id": "o-chrzastka-boczna-nosa",
+          "n": "chrząstka boczna nosa",
+          "la": "cartilago nasi lateralis",
+          "i": "Cienka trójkątna płytka – zrąb części środkowej ściany bocznej; brzeg górny łączy się z kością nosową, przyśrodkowy na grzbiecie zlewa się z chrząstką przegrody.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-cbn-brzeg-gorny",
+            "n": "brzeg górny",
+            "i": "Łączy się bezpośrednio z brzegiem dolnym kości nosowej i przeważnie z brzegiem przednim wyrostka czołowego szczęki.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cbn-brzeg-dolny",
+            "n": "brzeg dolny",
+            "i": "Sięga częściowo aż do chrząstki skrzydłowej większej.",
+            "typ": "brzeg",
+            "s": "6"
+           },
+           {
+            "id": "o-cbn-brzeg-przysrodkowy",
+            "n": "brzeg przyśrodkowy",
+            "i": "Na grzbiecie nosa częściowo zlewa się z chrząstką przegrody nosa.",
+            "typ": "brzeg",
+            "s": "6"
+           }
+          ],
+          "s": "6, 12"
+         },
+         {
+          "id": "o-chrzastka-skrzydlowa-wieksza",
+          "n": "chrząstka skrzydłowa większa",
+          "la": "cartilago alaris major",
+          "i": "Bardzo cienka i zmienna; otacza nozdrze bocznie, przyśrodkowo i od przodu; 2 odnogi zagięte haczykowato na końcu nosa.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-odnoga-boczna",
+            "n": "odnoga boczna",
+            "la": "crus laterale",
+            "i": "Szersza; wytwarza skrzydło nosa; jej wypukły brzeg górny tworzy próg nosa.",
+            "typ": "czesc",
+            "s": "6–7, 9"
+           },
+           {
+            "id": "o-odnoga-przysrodkowa",
+            "n": "odnoga przyśrodkowa",
+            "la": "crus mediale",
+            "i": "Węższa; prawa i lewa odnoga przyśrodkowa tworzą chrzęstne podłoże przegrody błoniastej nosa; szczelinę między nimi wyczuwa się na wierzchołku nosa.",
+            "typ": "czesc",
+            "s": "7–8"
+           }
+          ],
+          "s": "6–8, 12"
+         },
+         {
+          "id": "o-chrzastki-skrzydlowe-mniejsze",
+          "n": "chrząstki skrzydłowe mniejsze",
+          "la": "cartilagines alares minores",
+          "i": "Małe nieregularne płytki (1–3) w tylnej części skrzydła nosa; oddzieliły się od odnogi bocznej chrząstki skrzydłowej większej.",
+          "typ": "chrzastka",
+          "s": "8"
+         },
+         {
+          "id": "o-chrzastka-przylemieszowa",
+          "n": "chrząstka przylemieszowa",
+          "la": "cartilago vomeronasalis",
+          "i": "Mała wydłużona blaszka tuż nad kolcem nosowym przednim, z obu stron chrząstki przegrody; osłona narządu przylemieszowego.",
+          "typ": "chrzastka",
+          "s": "8, 14"
+         },
+         {
+          "id": "o-blona-wloknista-nosa",
+          "n": "błona włóknista",
+          "i": "Łącznotkankowa, bardzo odporna; wypełnia przestrzenie między chrząstkami, łączy je z sobą i z kostnym podłożem; pochodzi z okostnej i ochrzęstnej.",
+          "typ": "blona",
+          "s": "5, 8"
+         }
+        ],
+        "s": "5–8"
+       },
+       {
+        "id": "o-warstwa-miesniowa-nosa",
+        "n": "warstwa mięśniowa",
+        "i": "Pokrywa szkielet nosa (opis w t. II). M. podłużny nosa pociąga skórę okolicy gładzizny ku dołowi; grę skrzydeł nosa powodują rozwieracz i zwieracz (m. nosowy – część poprzeczna i część skrzydłowa) oraz obniżacz przegrody i dźwigacz wargi górnej i skrzydła nosa.",
+        "typ": "warstwa",
+        "c": [
+         {
+          "id": "o-m-podluzny-nosa",
+          "n": "m. podłużny nosa",
+          "i": "Pociąga skórę okolicy gładzizny ku dołowi. Rysunek poglądowy: tom IV tylko wymienia ten mięsień i odsyła po opis do tomu II.",
+          "typ": "miesien",
+          "s": "8–9"
+         },
+         {
+          "id": "o-m-nosowy",
+          "n": "m. nosowy",
+          "i": "Rozwieracz i zwieracz nozdrzy: część poprzeczna i część skrzydłowa; porusza skrzydła nosa.",
+          "typ": "miesien",
+          "c": [
+           {
+            "id": "o-czesc-poprzeczna-mn",
+            "n": "część poprzeczna",
+            "i": "Część m. nosowego na bocznej powierzchni nosa, ku grzbietowi. Rysunek poglądowy: tom IV tylko wymienia ten mięsień i odsyła po opis do tomu II.",
+            "typ": "czesc",
+            "s": "9"
+           },
+           {
+            "id": "o-czesc-skrzydlowa-mn",
+            "n": "część skrzydłowa",
+            "i": "Część m. nosowego do skrzydła nosa. Rysunek poglądowy: tom IV tylko wymienia ten mięsień i odsyła po opis do tomu II.",
+            "typ": "czesc",
+            "s": "9"
+           }
+          ],
+          "s": "9"
+         },
+         {
+          "id": "o-obnizacz-przegrody",
+          "n": "obniżacz przegrody",
+          "i": "Porusza skrzydła nosa i część błoniastą przegrody (ku dołowi). Rysunek poglądowy: tom IV tylko wymienia ten mięsień i odsyła po opis do tomu II.",
+          "typ": "miesien",
+          "s": "9"
+         },
+         {
+          "id": "o-dzwigacz-wargi-skrzydla",
+          "n": "dźwigacz wargi górnej i skrzydła nosa",
+          "i": "Głowa kątowa m. czworobocznego wargi górnej; unosi skrzydło nosa. Rysunek poglądowy: tom IV tylko wymienia ten mięsień i odsyła po opis do tomu II.",
+          "typ": "miesien",
+          "s": "9"
+         }
+        ],
+        "s": "5, 8–9"
+       },
+       {
+        "id": "o-warstwa-skorna-zewnetrzna",
+        "n": "warstwa skórna zewnętrzna",
+        "i": "Na kostnym i chrzęstnym grzbiecie cienka, łatwo przesuwalna, bez tłuszczu; na skrzydłach i wierzchołku grubsza, ściśle zrośnięta z podłożem; gruczoły potowe i liczne duże gruczoły łojowe.",
+        "typ": "warstwa",
+        "s": "5, 9"
+       },
+       {
+        "id": "o-warstwa-skorna-wewnetrzna",
+        "n": "warstwa skórna wewnętrzna",
+        "i": "Przedłużenie skóry zewnętrznej przez nozdrza przednie do jamy nosowej; wyścieła przedsionek nosa aż do progu nosa; nabłonek wielowarstwowy płaski, gruczoły potowe i łojowe, włosy nozdrzy.",
+        "typ": "warstwa",
+        "s": "5, 9"
+       },
+       {
+        "id": "o-przedsionek-nosa",
+        "n": "przedsionek nosa",
+        "la": "vestibulum nasi",
+        "i": "Wysłany skórą wnikającą przez nozdrza (nabłonek wielowarstwowy płaski, gruczoły potowe i łojowe, włosy nozdrzy – vibrissae); ku górze sięga do progu nosa.",
+        "typ": "czesc",
+        "c": [
+         {
+          "id": "o-prog-nosa",
+          "n": "próg nosa",
+          "la": "limen nasi",
+          "i": "Fałd na ścianie bocznej – wypukły brzeg górny odnogi bocznej chrząstki skrzydłowej większej; granica przedsionka i właściwej jamy nosowej.",
+          "typ": "linia",
+          "s": "9, 12, 22"
+         },
+         {
+          "id": "o-zachylek-wierzcholka-nosa",
+          "n": "zachyłek wierzchołka nosa",
+          "la": "recessus apicis nasi",
+          "i": "Wypustka przedsionka ku przodowi w obręb wierzchołka nosa.",
+          "typ": "czesc",
+          "s": "9"
+         },
+         {
+          "id": "o-wlosy-nozdrzy",
+          "n": "włosy nozdrzy",
+          "la": "vibrissae",
+          "i": "Grube, krótkie włosy skóry przedsionka; jak siatka ochronna zatrzymują ciała obce powietrza wdechowego.",
+          "typ": "obszar",
+          "s": "9"
+         }
+        ],
+        "s": "9, 12, 22"
+       },
+       {
+        "id": "o-naczynia-nosa-zewnetrznego",
+        "n": "naczynia i nerwy nosa zewnętrznego",
+        "i": "Tętnice: z t. ocznej – t. grzbietu nosa; z t. twarzowej – t. kątowa (powierzchnia boczna; zespala się z t. grzbietu nosa) i przez t. wargową górną gałązki do części skórnej przegrody; drobne z t. podoczodołowej. Żyły: ż. nosowo-czołowa (gałąź początkowa ż. ocznej górnej, która uchodzi do zatoki jamistej) i ż. kątowa (do ż. twarzowej); obie się zespalają. Nerwy: ruchowe – n. twarzowy; czuciowe – n. sitowy przedni (V1) i n. podoczodołowy (V2). Naczynia chłonne (bogata sieć powierzchowna): górne – od poziomu nasady nosa do górnych węzłów przyuszniczych; środkowe – do dolnych węzłów przyuszniczych i do węzłów podżuchwowych; dolne, najliczniejsze – wzdłuż naczyń krwionośnych twarzy do węzłów podżuchwowych; dalsza stacja – węzły szyjne.",
+        "typ": "naczynia",
+        "x": [
+         "t-grzbietowa-nosa",
+         "t-katowa",
+         "t-twarzowa",
+         "t-wargowa-gorna",
+         "t-podoczodolowa",
+         "z-nosowo-czolowa",
+         "z-katowa",
+         "z-nosowe-zewnetrzne",
+         "z-oczna-gorna",
+         "z-twarzowa",
+         "t-oczna",
+         "z-zatoka-jamista"
+        ],
+        "s": "9–10"
+       }
+      ],
+      "s": "4–5, 12"
+     },
+     {
+      "id": "o-jama-nosowa",
+      "n": "jama nosowa",
+      "la": "cavum nasi",
+      "i": "Dł. ok. 6 cm, wys. ok. 4 cm (blaszka sitowa); szerokość dna każdej połowy 12–15 mm, szerokość sklepienia 2–3 mm. Do przodu przez przedsionek i nozdrza przednie, ku tyłowi nozdrzami tylnymi do części nosowej gardła; przegroda dzieli ją na połowę prawą i lewą; w każdej 4 ściany.",
+      "typ": "narzad",
+      "r": "nos",
+      "c": [
+       {
+        "id": "o-sciana-dolna",
+        "n": "ściana dolna",
+        "i": "Czyli dno: wklęsła poprzecznie, na ogół pozioma; przednie 3/4 – wyrostek podniebienny szczęki, tylna 1/4 – blaszka pozioma kości podniebiennej.",
+        "typ": "sciana",
+        "c": [
+         {
+          "id": "o-wyrostek-podniebienny-szczeki",
+          "n": "wyrostek podniebienny szczęki",
+          "i": "Tworzy przednie trzy czwarte dna jamy nosowej.",
+          "typ": "kosc",
+          "s": "13"
+         },
+         {
+          "id": "o-blaszka-pozioma",
+          "n": "blaszka pozioma kości podniebiennej",
+          "i": "Tworzy tylną czwartą część dna jamy nosowej.",
+          "typ": "kosc",
+          "s": "13"
+         },
+         {
+          "id": "o-przewody-przysieczne",
+          "n": "przewody przysieczne",
+          "la": "ductus incisivi",
+          "i": "Prawy i lewy; biegną w kanale przysiecznym z dna jamy nosowej do sklepienia jamy ustnej; w ścisłym związku z narządem przylemieszowym; rzadko drożne.",
+          "typ": "przewod",
+          "x": [
+           "tt-nosowe-tylne-przegrody",
+           "t-podniebienna-wieksza"
+          ],
+          "s": "14"
+         }
+        ],
+        "s": "4, 13"
+       },
+       {
+        "id": "o-sciana-gorna",
+        "n": "ściana górna",
+        "i": "Czyli sklepienie – wąskie; części czołowo-nosowa, sitowa i klinowa; najwyżej i najcieniej w części sitowej (blaszka sitowa).",
+        "typ": "sciana",
+        "c": [
+         {
+          "id": "o-czesc-czolowo-nosowa",
+          "n": "część czołowo-nosowa",
+          "i": "Przednia część sklepienia; zstępuje nieco ku dołowi i do przodu.",
+          "typ": "czesc",
+          "s": "13"
+         },
+         {
+          "id": "o-czesc-sitowa",
+          "n": "część sitowa",
+          "i": "Środkowa, na ogół pozioma; blaszka sitowa – najwyższa i najcieńsza część sklepienia (ostrożność przy zabiegach).",
+          "typ": "czesc",
+          "c": [
+           {
+            "id": "o-blaszka-sitowa",
+            "n": "blaszka sitowa kości sitowej",
+            "i": "Tworzy sklepienie jamy nosowej w części sitowej; tu sklepienie jest najcieńsze – wymaga dużej ostrożności podczas zabiegów operacyjnych.",
+            "typ": "kosc",
+            "s": "13"
+           }
+          ],
+          "s": "13"
+         },
+         {
+          "id": "o-czesc-klinowa",
+          "n": "część klinowa",
+          "i": "Tylna część sklepienia; opada ku dołowi i do tyłu.",
+          "typ": "czesc",
+          "s": "13"
+         }
+        ],
+        "s": "4, 13"
+       },
+       {
+        "id": "o-przegroda-nosa",
+        "n": "przegroda nosa",
+        "la": "septum nasi",
+        "i": "Ściana przyśrodkowa; dzieli jamę nosową na połowę prawą i lewą. Bardzo często wygięta (deviatio septi nasi), częściej w prawo; tylna część między nozdrzami tylnymi zwykle symetryczna. Błona śluzowa przegrody szczególnie bogato unaczyniona – 80% wszystkich krwotoków nosa pochodzi z przegrody.",
+        "typ": "sciana",
+        "c": [
+         {
+          "id": "o-czesc-kostna",
+          "n": "część kostna",
+          "la": "pars ossea",
+          "i": "Lemiesz i blaszka pionowa kości sitowej.",
+          "typ": "czesc",
+          "c": [
+           {
+            "id": "o-lemiesz",
+            "n": "lemiesz",
+            "i": "Kość okładzinowa; tylna i dolna część kostnej przegrody; część tylna i przegroda między nozdrzami tylnymi zachowują symetryczne położenie.",
+            "typ": "kosc",
+            "s": "6, 13–14"
+           },
+           {
+            "id": "o-blaszka-pionowa",
+            "n": "blaszka pionowa kości sitowej",
+            "la": "lamina perpendicularis ossis ethmoidalis",
+            "i": "Kość zastępcza; górna część kostnej przegrody; z nią łączy się brzeg tylno-górny chrząstki przegrody.",
+            "typ": "kosc",
+            "s": "6, 13–14"
+           }
+          ],
+          "s": "13–14, 24"
+         },
+         {
+          "id": "o-czesc-chrzestna",
+          "n": "część chrzęstna",
+          "la": "pars cartilaginea",
+          "i": "Chrząstka przegrody nosa.",
+          "typ": "czesc",
+          "s": "13"
+         },
+         {
+          "id": "o-czesc-bloniasta",
+          "n": "część błoniasta przegrody nosa",
+          "la": "pars membranacea septi nasi",
+          "i": "Albo skórna (część ruchoma): podwójna warstwa skóry między nozdrzami przednimi z odnogami przyśrodkowymi chrząstek skrzydłowych większych.",
+          "typ": "czesc",
+          "s": "5, 12–13"
+         },
+         {
+          "id": "o-grzebien-przegrody",
+          "n": "grzebień przegrody",
+          "la": "crista septi",
+          "i": "Skośna listewka na wypukłej stronie wygiętej przegrody (wyrostek tylny chrząstki); tu przegroda najgrubsza; część przednia zwrócona ku małżowinie dolnej, część tylna wstępuje do wysokości małżowiny środkowej.",
+          "typ": "linia",
+          "s": "14, 18"
+         },
+         {
+          "id": "o-narzad-przylemieszowy",
+          "n": "narząd przylemieszowy",
+          "la": "organon vomeronasale",
+          "i": "U człowieka szczątkowy: ślepy kanalik 2–9 mm otwierający się po obu stronach przedniego dolnego końca chrząstki przegrody; przylega chrząstka przylemieszowa.",
+          "typ": "czesc",
+          "s": "8, 14"
+         }
+        ],
+        "x": [
+         "t-sitowa-przednia",
+         "tt-nosowe-tylne-przegrody",
+         "t-podniebienna-wieksza"
+        ],
+        "s": "4, 13–15, 23–24"
+       },
+       {
+        "id": "o-sciana-boczna",
+        "n": "ściana boczna",
+        "i": "Wypuklona przez małżowiny nosowe: dolną, środkową i górną (często też najwyższą); pod nimi przewody nosowe. Niestałe (ok. 60%, nie rysowane): małżowina nosowa najwyższa i przewód nosowy najwyższy w górno-tylnej części ściany.",
+        "typ": "sciana",
+        "c": [
+         {
+          "id": "o-malzowina-dolna",
+          "n": "małżowina nosowa dolna",
+          "la": "concha nasalis inferior",
+          "i": "Najdłuższa; równoległa do dna, od progu nosa do rowka nosowo-gardłowego; koniec tylny ok. 1 cm przed brzegiem nozdrzy tylnych.",
+          "typ": "malzowina",
+          "c": [
+           {
+            "id": "o-md-koniec-przedni",
+            "n": "koniec przedni",
+            "i": "Ku tyłowi od nozdrzy przednich, na wysokości progu nosa.",
+            "typ": "czesc",
+            "s": "16"
+           },
+           {
+            "id": "o-md-koniec-tylny",
+            "n": "koniec tylny",
+            "i": "W połowie wysokości nozdrzy tylnych, ok. 1 cm przed ich brzegiem; sięga do rowka nosowo-gardłowego.",
+            "typ": "czesc",
+            "s": "16, 22"
+           },
+           {
+            "id": "o-md-wolny-brzeg",
+            "n": "wolny brzeg",
+            "i": "Leży tylko nieznacznie powyżej dna (u dziecka prawie przylega) – dojście do przewodu dolnego szczególnie wąskie.",
+            "typ": "brzeg",
+            "s": "16"
+           }
+          ],
+          "s": "15–17, 24"
+         },
+         {
+          "id": "o-przewod-dolny",
+          "n": "przewód nosowy dolny",
+          "la": "meatus nasi inferior",
+          "i": "Między przyczepem małżowiny dolnej a dnem; wejście wąskie, z tyłu obszerniejszy. Uchodzi do niego przewód nosowo-łzowy; w jego przedłużeniu ku tyłowi – ujście gardłowe trąbki słuchowej.",
+          "typ": "przewod",
+          "c": [
+           {
+            "id": "o-otwor-nosowo-lzowy",
+            "n": "otwór dolny przewodu nosowo-łzowego",
+            "i": "Ok. 2,5 cm ku tyłowi od nozdrzy przednich, pod małżowiną dolną; wąski, szczelinowaty, skierowany ku tyłowi; przykryty fałdem łzowym.",
+            "typ": "otwor",
+            "s": "16–17, 24"
+           },
+           {
+            "id": "o-przewod-nosowo-lzowy",
+            "n": "przewód nosowo-łzowy",
+            "la": "ductus nasolacrimalis",
+            "i": "Prowadzi do przewodu nosowego dolnego; jego koniec dolny skośnie przebija błonę śluzową, dlatego ujście przykrywa od strony przyśrodkowej fałd łzowy.",
+            "typ": "przewod",
+            "s": "16, 24"
+           },
+           {
+            "id": "o-fald-lzowy",
+            "n": "fałd łzowy",
+            "la": "plica lacrimalis",
+            "i": "Drobny fałd błony śluzowej przykrywający od strony przyśrodkowej ujście przewodu nosowo-łzowego.",
+            "typ": "czesc",
+            "s": "16–17"
+           }
+          ],
+          "s": "15–16, 24"
+         },
+         {
+          "id": "o-malzowina-srodkowa",
+          "n": "małżowina nosowa środkowa",
+          "la": "concha nasalis media",
+          "i": "Szeroka, krótsza od dolnej – zaczyna się 1–2 cm za jej przednim końcem; koniec tylny na poziomie górnego brzegu nozdrzy tylnych; trzon zawiera nieraz komórki sitowe.",
+          "typ": "malzowina",
+          "c": [
+           {
+            "id": "o-ms-brzeg-przedni",
+            "n": "brzeg przedni",
+            "i": "Ustawiony często pod kątem prostym do brzegu dolnego; zaczyna się 1–2 cm za przednim końcem małżowiny dolnej.",
+            "typ": "brzeg",
+            "s": "16"
+           },
+           {
+            "id": "o-ms-brzeg-dolny",
+            "n": "brzeg dolny",
+            "i": "Wolny brzeg małżowiny środkowej nad przewodem środkowym.",
+            "typ": "brzeg",
+            "s": "16"
+           },
+           {
+            "id": "o-ms-koniec-tylny",
+            "n": "koniec tylny",
+            "i": "Na poziomie górnego brzegu nozdrzy tylnych.",
+            "typ": "czesc",
+            "s": "16"
+           }
+          ],
+          "s": "15–17, 24"
+         },
+         {
+          "id": "o-grobla-nosa",
+          "n": "grobla nosa",
+          "la": "agger nasi",
+          "i": "Fałd biegnący łukowato ku dołowi w przedłużeniu przedniego końca nasady małżowiny środkowej; pozostałość odrębnej małżowiny.",
+          "typ": "czesc",
+          "s": "15"
+         },
+         {
+          "id": "o-przewod-srodkowy",
+          "n": "przewód nosowy środkowy",
+          "la": "meatus nasi medius",
+          "i": "Najobszerniejszy, łatwo dostępny przez nozdrza; część przednia (zachyłek przedni) i tylna. Uchodzą: zatoka szczękowa, czołowa i komórki sitowe przednie – przeważnie przez rozwór półksiężycowaty. Niestały (ok. 10%, nie rysowany): otwór dodatkowy zatoki szczękowej, częściej w ciemiączku tylnym.",
+          "typ": "przewod",
+          "c": [
+           {
+            "id": "o-zachylek-przedni",
+            "n": "zachyłek przedni",
+            "la": "recessus anterior",
+            "i": "Mniejsza, wstępująca część przednia przewodu środkowego; w połowie przypadków uchodzi tu samodzielnie zatoka czołowa; uchodzi tu również parę komórek sitowych przednich.",
+            "typ": "czesc",
+            "s": "16, 20"
+           },
+           {
+            "id": "o-przedsionek-przewodu-srodkowego",
+            "n": "przedsionek przewodu środkowego",
+            "la": "atrium meatus medii",
+            "i": "Wklęsłe pole pod groblą nosa do górnego brzegu małżowiny dolnej; ku tyłowi przechodzi w przewód środkowy.",
+            "typ": "obszar",
+            "s": "15"
+           },
+           {
+            "id": "o-puszka-sitowa",
+            "n": "puszka sitowa",
+            "la": "bulla ethmoidalis",
+            "i": "Wielka komórka pneumatyczna w ścianie bocznej części tylnej przewodu środkowego (widoczna po usunięciu małżowiny środkowej).",
+            "typ": "czesc",
+            "s": "16–17, 20"
+           },
+           {
+            "id": "o-wyrostek-haczykowaty",
+            "n": "wyrostek haczykowaty",
+            "la": "processus uncinatus",
+            "i": "Szablowato zagięty, do przodu i poniżej puszki sitowej; jego szerokość odpowiada głębokości lejka sitowego.",
+            "typ": "czesc",
+            "s": "16, 18"
+           },
+           {
+            "id": "o-rozwor-polksiezycowaty",
+            "n": "rozwór półksiężycowaty",
+            "la": "hiatus semilunaris",
+            "i": "Szczelina między puszką sitową a wyrostkiem haczykowatym; ujście nosowe lejka sitowego – główne ujście zatok przewodu środkowego.",
+            "typ": "otwor",
+            "s": "16–20, 24"
+           },
+           {
+            "id": "o-lejek-sitowy",
+            "n": "lejek sitowy",
+            "la": "infundibulum ethmoidale",
+            "i": "Lejkowata kieszonka błony śluzowej skierowana bocznie; przeważnie 3 otworki: dolny – zatoka szczękowa, środkowy – komórki sitowe przednie, przednio-górny (ok. połowa przypadków) – zatoka czołowa.",
+            "typ": "przewod",
+            "s": "16–20"
+           },
+           {
+            "id": "o-ciemiaczka-nosowe",
+            "n": "ciemiączka nosowe",
+            "i": "Miejsca rozworu szczękowego bez kości – błona śluzowa zatoki zrasta się z błoną jamy nosowej; mniejsze przednie i większe tylne; zwykle tylko w przewodzie środkowym.",
+            "typ": "obszar",
+            "c": [
+             {
+              "id": "o-ciemiaczko-przednie",
+              "n": "ciemiączko przednie",
+              "la": "fonticulus nasalis anterior",
+              "i": "Mniejsze; do przodu od połączenia wyrostka haczykowatego z wyrostkiem sitowym małżowiny dolnej; bez kości – błona śluzowa zatoki szczękowej zrasta się z błoną śluzową jamy nosowej.",
+              "typ": "obszar",
+              "s": "18"
+             },
+             {
+              "id": "o-ciemiaczko-tylne",
+              "n": "ciemiączko tylne",
+              "la": "fonticulus nasalis posterior",
+              "i": "Większe; do tyłu od tego połączenia, między częścią tylną wyrostka haczykowatego a przyczepem małżowiny dolnej.",
+              "typ": "obszar",
+              "s": "18, 20"
+             }
+            ],
+            "s": "18, 20"
+           }
+          ],
+          "s": "15–16, 18, 24"
+         },
+         {
+          "id": "o-malzowina-gorna",
+          "n": "małżowina nosowa górna",
+          "la": "concha nasalis superior",
+          "i": "Mniejsza od środkowej, przesunięta ku tyłowi; z przodu łączy się z małżowiną środkową.",
+          "typ": "malzowina",
+          "s": "15, 18–19, 24"
+         },
+         {
+          "id": "o-przewod-gorny",
+          "n": "przewód nosowy górny",
+          "la": "meatus nasi superior",
+          "i": "Wąski, ok. połowy długości środkowego; uchodzą do niego komórki sitowe tylne (1–2 otwory, czasem 4–5).",
+          "typ": "przewod",
+          "c": [
+           {
+            "id": "o-otwor-komorek-sitowych-tylnych",
+            "n": "otwór komórek sitowych tylnych",
+            "i": "Pojedynczy lub podwójny (czasem kilka otworków); prowadzi z komórek sitowych tylnych do przewodu nosowego górnego.",
+            "typ": "otwor",
+            "s": "19–20"
+           }
+          ],
+          "s": "15, 19–20, 24"
+         },
+         {
+          "id": "o-zachylek-klinowo-sitowy",
+          "n": "zachyłek klinowo-sitowy",
+          "la": "recessus sphenoethmoidalis",
+          "i": "Pod sklepieniem, powyżej i ku tyłowi od małżowiny górnej lub najwyższej, do przodu od trzonu kości klinowej; w jego tylnej ścianie otwór zatoki klinowej.",
+          "typ": "czesc",
+          "s": "15, 21, 24"
+         },
+         {
+          "id": "o-rowek-nosowo-gardlowy",
+          "n": "rowek nosowo-gardłowy",
+          "la": "sulcus nasopharyngeus",
+          "i": "Ogranicza bocznie przewód nosowo-gardłowy; do niego sięga tylny koniec małżowiny dolnej; do przodu od jego górnego końca otwór klinowo-podniebienny.",
+          "typ": "linia",
+          "s": "15–16"
+         },
+         {
+          "id": "o-rozwor-szczekowy",
+          "n": "rozwór szczękowy",
+          "la": "hiatus maxillaris",
+          "i": "Obszerny otwór kostny trzonu szczęki zwężony przylegającymi kośćmi; poniżej przyczepu małżowiny dolnej całkowicie przykryty (cienka blaszka małżowiny i kości podniebiennej).",
+          "typ": "otwor",
+          "s": "18"
+         },
+         {
+          "id": "o-otwor-klinowo-podniebienny",
+          "n": "otwór klinowo-podniebienny",
+          "la": "foramen sphenopalatinum",
+          "i": "Do przodu od górnego końca rowka nosowo-gardłowego, pod błoną śluzową; przez niego tylne naczynia i nerwy nosa (t. klinowo-podniebienna).",
+          "typ": "otwor",
+          "x": [
+           "t-klinowo-podniebienna",
+           "z-klinowo-podniebienna"
+          ],
+          "s": "15, 23"
+         },
+         {
+          "id": "o-rowek-wechowy",
+          "n": "rowek węchowy",
+          "la": "sulcus olfactorius",
+          "i": "Wąska rynienka do przodu od grobli nosa, wzdłuż wewnętrznej powierzchni grzbietu nosa od przedsionka do sklepienia.",
+          "typ": "linia",
+          "s": "15"
+         }
+        ],
+        "s": "4, 15, 17, 19"
+       },
+       {
+        "id": "o-przewod-wspolny",
+        "n": "przewód nosowy wspólny",
+        "la": "meatus nasi communis",
+        "i": "Przestrzeń między wolnymi powierzchniami małżowin a przegrodą nosa, w której łączą się wszystkie przewody nosowe.",
+        "typ": "przewod",
+        "s": "15, 24"
+       },
+       {
+        "id": "o-przewod-nosowo-gardlowy",
+        "n": "przewód nosowo-gardłowy",
+        "la": "meatus nasopharyngeus",
+        "i": "Do niego uchodzą ku tyłowi przewody nosowe i zachyłek klinowo-sitowy; przez nozdrza tylne łączy się z gardłem; bocznie rowek nosowo-gardłowy.",
+        "typ": "przewod",
+        "s": "15, 24"
+       },
+       {
+        "id": "o-nozdrza-tylne",
+        "n": "nozdrza tylne",
+        "la": "choanae",
+        "i": "Dwa czworoboczne otwory obok siebie: wys. ok. 30 mm, szer. ok. 15 mm; łączą jamę nosową z częścią nosową gardła.",
+        "typ": "otwor",
+        "s": "4, 13, 24"
+       },
+       {
+        "id": "o-blona-sluzowa-jamy-nosowej",
+        "n": "błona śluzowa jamy nosowej",
+        "i": "Wyścieła jamę nosową i zatoki; okolica oddechowa (większa) i węchowa (górny odcinek). Ruch migawek ku gardłu.",
+        "typ": "obszar",
+        "c": [
+         {
+          "id": "o-okolica-oddechowa",
+          "n": "okolica oddechowa",
+          "la": "regio respiratoria",
+          "i": "Większa część błony śluzowej: nabłonek oddechowy (wielorzędowy migawkowy z komórkami kubkowymi), gruczoły nosowe; ogrzewa, nawilża i oczyszcza powietrze. Na wypukłej powierzchni małżowiny środkowej i dolnej oraz na dolnych 2/3 przegrody bogato unaczyniona i wyposażona w gruczoły – czerwonawa i gruba; na dnie oraz w przewodzie nosowym środkowym i dolnym uboga w naczynia i gruczoły – blada i cienka.",
+          "typ": "obszar",
+          "c": [
+           {
+            "id": "o-nablonek-oddechowy",
+            "n": "nabłonek oddechowy",
+            "i": "Wielorzędowy migawkowy z licznymi komórkami kubkowymi; od progu nosa zastępuje nabłonek płaski; ruch migawek ku gardłu.",
+            "typ": "warstwa",
+            "s": "22, 24"
+           },
+           {
+            "id": "o-blaszka-wlasciwa-nosa",
+            "n": "blaszka właściwa",
+            "i": "Splot pęczków włókien klejodajnych i sprężystych z limfocytami; bez brodawek, odgraniczona grubą błoną podstawową; spoczywa na okostnej/ochrzęstnej.",
+            "typ": "warstwa",
+            "s": "21–22"
+           },
+           {
+            "id": "o-gruczoly-nosowe",
+            "n": "gruczoły nosowe",
+            "la": "glandulae nasales",
+            "i": "Liczne rozgałęzione gruczoły cewkowo-pęcherzykowe w głębi blaszki właściwej; śluz nosowy zwilża powietrze i wiąże pył; wspomagane przez komórki kubkowe.",
+            "typ": "gruczoly",
+            "s": "21–22"
+           },
+           {
+            "id": "o-sploty-jamiste",
+            "n": "sploty jamiste małżowin",
+            "la": "plexus cavernosi concharum",
+            "i": "Gęste sieci żylne blaszki właściwej, najsilniejsze na małżowinie dolnej; ogrzewają powietrze; przy wypełnieniu błona śluzowa grubieje do 3–5 mm.",
+            "typ": "obszar",
+            "s": "21"
+           }
+          ],
+          "s": "4, 21–22"
+         },
+         {
+          "id": "o-okolica-wechowa",
+          "n": "okolica węchowa",
+          "la": "regio olfactoria",
+          "i": "Niewielka: małżowina górna i najwyższa z przewodami, nieznaczny odcinek małżowiny środkowej i przeciwległa część przegrody; żółtawa; nabłonek węchowy (bez migawek); w blaszce właściwej drobne, cewkowe gruczoły węchowe (glandulae olfactoriae) wydzielające płyn surowiczy.",
+          "typ": "obszar",
+          "s": "4, 21, 23"
+         }
+        ],
+        "s": "4, 21–24"
+       },
+       {
+        "id": "o-naczynia-jamy-nosowej",
+        "n": "naczynia i nerwy jamy nosowej",
+        "i": "Tętnice: z t. ocznej – t. sitowa przednia (przednia część ściany bocznej i przegrody) i t. sitowa tylna (okolica małżowiny górnej); z t. szczękowej – t. klinowo-podniebienna przez otwór klinowo-podniebienny: tt. nosowe tylne boczne (małżowina środkowa i dolna) i tt. nosowe tylne przegrody (jedna przez kanał przysieczny do t. podniebiennej większej). Przegroda szczególnie unaczyniona – 80% krwotoków nosa. Żyły – jak tętnice: z przodu i góry żż. sitowe do ż. ocznej górnej, z tyłu i dołu do splotu skrzydłowego; u dziecka, rzadziej u dorosłego, żyłka przez otwór ślepy do zatoki strzałkowej górnej. Liczne zespolenia z tętnicami nosa zewnętrznego, twarzy i oczodołu. Naczynia chłonne: do węzłów pozagardłowych (do przodu od trzonu 2. kręgu) i do węzłów podżuchwowych; dalsza stacja – węzły chłonne szyjne głębokie górne. Nerwy okolicy oddechowej: przedni, mniejszy odcinek ściany bocznej i przegrody – gałęzie nosowe przednie z pierwszej gałęzi n. trójdzielnego (drogą n. nosowo-rzęskowego i sitowego przedniego); pozostała, większa część – gałęzie nosowe tylne z drugiej gałęzi (ze zwoju skrzydłowo-podniebiennego), najgrubszy z nich n. nosowo-podniebienny biegnie na przegrodzie do przodu i ku dołowi w kierunku otworu przysiecznego; nerwy te wiodą też włókna współczulne i przywspółczulne do naczyń i gruczołów. Okolica węchowa – włókna węchowe do nerwów węchowych, otrzymuje też włókna z n. trójdzielnego.",
+        "typ": "naczynia",
+        "x": [
+         "t-oczna",
+         "t-sitowa-przednia",
+         "t-sitowa-tylna",
+         "t-szczekowa",
+         "t-klinowo-podniebienna",
+         "tt-nosowe-tylne-boczne",
+         "tt-nosowe-tylne-przegrody",
+         "t-podniebienna-wieksza",
+         "z-sitowe",
+         "z-oczna-gorna",
+         "z-splot-skrzydlowy",
+         "z-klinowo-podniebienna"
+        ],
+        "s": "23–25"
+       }
+      ],
+      "s": "4, 13, 24"
+     },
+     {
+      "id": "o-zatoki-przynosowe",
+      "n": "zatoki przynosowe",
+      "la": "sinus paranasales",
+      "i": "Wypustki błony śluzowej wrastające w kości: czołowa, szczękowa, klinowa i sitowe (po każdej stronie). Pojemność wszystkich ok. 80 cm³ – 2× więcej niż jamy nosowej; błona śluzowa cieńsza, bledsza, uboga w gruczoły. Unerwienie błony śluzowej: zatoka szczękowa – włókna drugiej gałęzi n. trójdzielnego, pozostałe zatoki – włókna pierwszej gałęzi.",
+      "typ": "narzad",
+      "r": "nos",
+      "c": [
+       {
+        "id": "o-zatoka-szczekowa",
+        "n": "zatoka szczękowa",
+        "la": "sinus maxillaris",
+        "i": "W trzonie szczęki; największa. Uchodzi przez lejek sitowy do rozworu półksiężycowatego przewodu środkowego; ujście pod sklepieniem zatoki – odpływ niekorzystny. Dno odpowiada korzeniom zębów trzonowych i przedtrzonowych.",
+        "typ": "zatoka",
+        "c": [
+         {
+          "id": "o-otwor-zatoki-szczekowej",
+          "n": "otwór zatoki szczękowej",
+          "la": "apertura sinus maxillaris",
+          "i": "W najwyższym punkcie zatoki; prowadzi przez lejek sitowy do rozworu półksiężycowatego.",
+          "typ": "otwor",
+          "s": "16, 18–19"
+         }
+        ],
+        "s": "16, 19–20, 24"
+       },
+       {
+        "id": "o-zatoka-czolowa",
+        "n": "zatoka czołowa",
+        "la": "sinus frontalis",
+        "i": "W kości czołowej; bardzo zmienna, zwykle asymetryczna; wyjątkowo może jej nie być (obustronnie lub z jednej strony). Ujście na dnie zatoki – odpływ korzystny, ale ukryte.",
+        "typ": "zatoka",
+        "c": [
+         {
+          "id": "o-ujscie-zatoki-czolowej",
+          "n": "ujście zatoki czołowej",
+          "i": "W połowie przypadków przez lejek sitowy do rozworu półksiężycowatego, w połowie samodzielnie do zachyłka przedniego przewodu nosowego środkowego.",
+          "typ": "otwor",
+          "s": "16, 20"
+         }
+        ],
+        "s": "16, 20, 24"
+       },
+       {
+        "id": "o-zatoki-sitowe",
+        "n": "zatoki sitowe",
+        "la": "sinus ethmoidales",
+        "i": "Komórki sitowe (średnio 7–9, od 3 do 18) tworzą błędnik sitowy między oczodołem a górną częścią ściany bocznej jamy nosowej; granica grup – otwór sitowy przedni.",
+        "typ": "zatoka",
+        "c": [
+         {
+          "id": "o-komorki-sitowe-przednie",
+          "n": "komórki sitowe przednie",
+          "la": "cellulae ethmoidales anteriores",
+          "i": "2–8; uchodzą do przewodu nosowego środkowego: do zachyłka przedniego, lejka sitowego oraz do części tylnej przewodu – powyżej puszki sitowej lub na jej ścianie tylnej.",
+          "typ": "zatoka",
+          "s": "16, 20, 24"
+         },
+         {
+          "id": "o-komorki-sitowe-tylne",
+          "n": "komórki sitowe tylne",
+          "la": "cellulae ethmoidales posteriores",
+          "i": "1–7; uchodzą powyżej małżowiny środkowej do przewodu nosowego górnego, często także najwyższego.",
+          "typ": "zatoka",
+          "s": "19–20, 24"
+         }
+        ],
+        "s": "20"
+       },
+       {
+        "id": "o-zatoka-klinowa",
+        "n": "zatoka klinowa",
+        "la": "sinus sphenoidalis",
+        "i": "W trzonie kości klinowej; prawa i lewa przedzielone przegrodą, zwykle asymetryczne. Sąsiedztwo: t. szyjna wewnętrzna, n. wzrokowy, przysadka.",
+        "typ": "zatoka",
+        "c": [
+         {
+          "id": "o-otwor-zatoki-klinowej",
+          "n": "otwór zatoki klinowej",
+          "la": "apertura sinus sphenoidalis",
+          "i": "W ścianie przedniej, do zachyłka klinowo-sitowego; średnio 14 mm nad dnem zatoki – odpływ niekorzystny.",
+          "typ": "otwor",
+          "s": "15, 21"
+         }
+        ],
+        "s": "20–21, 24"
+       }
+      ],
+      "s": "19, 23–24"
+     },
+     {
+      "id": "o-gardlo",
+      "n": "gardło",
+      "i": "Wspólna droga pokarmowa i oddechowa. W części ustnej krzyżują się drogi: pokarmowa kieruje się ku tyłowi, oddechowa do przodu w obręb krtani; prąd powietrza w gardle załamuje się prawie pod kątem prostym ku wejściu do krtani.",
+      "typ": "narzad",
+      "r": "nos",
+      "c": [
+       {
+        "id": "o-czesc-nosowa-gardla",
+        "n": "część nosowa gardła",
+        "i": "Górna część gardła; prowadzą do niej nozdrza tylne; w ścianie bocznej z prawej i lewej strony ujście gardłowe trąbki słuchowej.",
+        "typ": "czesc",
+        "c": [
+         {
+          "id": "o-ujscie-gardlowe-trabki",
+          "n": "ujście gardłowe trąbki słuchowej",
+          "i": "W ścianie bocznej części nosowej gardła, w przedłużeniu przewodu nosowego dolnego ku tyłowi; przewietrza jamę bębenkową.",
+          "typ": "otwor",
+          "s": "2, 16–17"
+         }
+        ],
+        "s": "2, 13"
+       },
+       {
+        "id": "o-czesc-ustna-gardla",
+        "n": "część ustna gardła",
+        "i": "Środkowa część gardła; cieśnią gardła łączy się z jamą ustną; tu krzyżuje się droga oddechowa z drogą pokarmową.",
+        "typ": "czesc",
+        "s": "2"
+       },
+       {
+        "id": "o-czesc-krtaniowa-gardla",
+        "n": "część krtaniowa gardła",
+        "i": "Dolna część gardła, ku tyłowi od krtani – jej ściana przednia jest równocześnie ścianą tylną krtani; jej częścią składową jest zachyłek gruszkowaty.",
+        "typ": "czesc",
+        "r": "krtan",
+        "c": [
+         {
+          "id": "o-zachylek-gruszkowaty",
+          "n": "zachyłek gruszkowaty",
+          "la": "recessus piriformis",
+          "i": "Część dolnej części gardła bocznie od wejścia do krtani, objęta chrząstką tarczowatą. Gałąź wewnętrzna n. krtaniowego górnego (biegnąca z t. krtaniową górną) wytwarza w nim mały fałd błony śluzowej (plica nervi laryngei).",
+          "typ": "czesc",
+          "s": "45, 51, 66–67"
+         }
+        ],
+        "s": "28, 45"
+       }
+      ],
+      "s": "2–4"
+     }
+    ],
+    "s": "2–4"
+   },
+   {
+    "id": "o-drogi-dolne",
+    "n": "drogi oddechowe dolne",
+    "i": "Począwszy od wejścia do krtani: krtań, tchawica, oskrzela główne prawe i lewe oraz ich rozgałęzienia wewnątrz płuc prowadzące do powierzchni oddechowej; do dróg oddechowych dolnych zalicza się też płuca. Ściany usztywnione chrząstkami – światło stale otwarte.",
+    "typ": "droga",
+    "r": "krtan",
+    "c": [
+     {
+      "id": "o-krtan",
+      "n": "krtań",
+      "la": "larynx",
+      "i": "Górny odcinek dróg oddechowych dolnych, dł. 4–6 cm; narząd głosowy; trójścienna piramida podstawą ku górze. U dorosłego mężczyzny od C4 (brzeg górny nagłośni) do C7 (dolny brzeg chrząstki pierścieniowatej), wcięcie tarczowe górne – C5; u kobiet wyżej (C3–C6), u noworodka C2–C4. Z przodu blaszka przedtchawicza i blaszka powierzchowna powięzi szyi oraz skóra; powierzchnie przednio-boczne przykryte częściowo płatami bocznymi gruczołu tarczowego, mięśniami podgnykowymi i zwieraczem dolnym gardła; z tyłu część krtaniowa gardła; wzdłuż brzegów tylnych wielkie naczynia szyi i n. błędny. Umocowana przejściem w tchawicę i w gardło oraz mięśniami, błonami i więzadłami (z kością gnykową i nasadą języka oraz z klatką piersiową). Największy zakres ruchów ku górze 2–3 cm (łykanie, mowa, śpiew); ruchy boczne tylko bierne.",
+      "typ": "narzad",
+      "r": "krtan",
+      "c": [
+       {
+        "id": "o-szkielet-krtani",
+        "n": "szkielet krtani",
+        "i": "3 chrząstki nieparzyste (tarczowata, pierścieniowata, nagłośniowa) i 3 parzyste (nalewkowate, rożkowate, klinowate) oraz drobne trzeszczkowate. Tarczowata, pierścieniowata i nalewkowate są w ścisłym związku z aparatem głosowym; nagłośniowa, rożkowate i klinowate – podpora fałdów i wyniosłości u wejścia do krtani. Szkliste (tarczowata, pierścieniowata, większość nalewkowatych) kostnieją: u mężczyzn od ok. 20 r.ż., u kobiet później (ok. 22 r.ż.) i mniej kompletnie; najwcześniej tarczowata; sprężyste nie kostnieją. Niestałe: chrząstki klinowate oraz (nie rysowane) chrząstki trzeszczkowate (z wyjątkiem prawie stałych chrząstek ziarnowatych).",
+        "typ": "grupa-chrzastek",
+        "r": "krtan",
+        "c": [
+         {
+          "id": "o-chrzastka-tarczowata",
+          "n": "chrząstka tarczowata",
+          "la": "cartilago thyroidea",
+          "i": "Największa; 2 czworoboczne płytki połączone z przodu pod kątem otwartym ku tyłowi (mężczyzna ok. 90°, kobieta zwykle nie mniej niż 120°). Wzdłuż brzegu górnego – błona tarczowo-gnykowa, do brzegu dolnego – więzadło pierścienno-tarczowe. Niestały (ok. ¼ przypadków, nie rysowany): otwór tarczowy poniżej guzka górnego.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-plytka-tarczowatej",
+            "n": "płytka",
+            "la": "lamina",
+            "i": "Prawa i lewa, czworoboczne; powierzchnia zewnętrzna podzielona kresą skośną na pole przednie większe i tylne mniejsze.",
+            "typ": "czesc",
+            "s": "30–32, 66"
+           },
+           {
+            "id": "o-wyniosc-krtaniowa",
+            "n": "wyniosłość krtaniowa",
+            "la": "prominentia laryngea",
+            "i": "Kąt chrząstki z wcięciem tarczowym górnym; u mężczyzny wyraźna pod skórą (jabłko Adama), u kobiet bardzo nieznaczna.",
+            "typ": "czesc",
+            "s": "26, 28, 31"
+           },
+           {
+            "id": "o-wciecie-tarczowe-gorne",
+            "n": "wcięcie tarczowe górne",
+            "la": "incisura thyroidea superior",
+            "i": "Głębokie wcięcie między łukowato ściętymi narożnikami przednimi górnymi płytek; odpowiada części środkowej 5. kręgu szyjnego.",
+            "typ": "czesc",
+            "s": "28, 31"
+           },
+           {
+            "id": "o-kat-tarczowatej",
+            "n": "kąt",
+            "la": "angulus",
+            "i": "Połączenie przednich brzegów płytek wąskim pasmem chrząstkowym (cartilago intrathyroidea); otwarty ku tyłowi: mężczyzna ok. 90°, kobieta zwykle nie mniej niż 120°, dziecko – łagodny łuk.",
+            "typ": "kat",
+            "s": "30–32"
+           },
+           {
+            "id": "o-powierzchnia-zewnetrzna-tarcz",
+            "n": "powierzchnia zewnętrzna",
+            "i": "Każdej płytki; kresa skośna dzieli ją na pole przednie większe i tylne mniejsze.",
+            "typ": "powierzchnia",
+            "s": "31"
+           },
+           {
+            "id": "o-powierzchnia-wewnetrzna-tarcz",
+            "n": "powierzchnia wewnętrzna",
+            "i": "Gładka, u góry i z tyłu wklęsła, pokryta błoną śluzową; w kącie przyczepiają się: w górnej części więzadło tarczowo-nagłośniowe, poniżej po obu stronach więzadło kieszonki krtaniowej i więzadło głosowe oraz mięśnie: tarczowo-nalewkowy, tarczowo-nagłośniowy i m. głosowy.",
+            "typ": "powierzchnia",
+            "s": "31, 33"
+           },
+           {
+            "id": "o-brzeg-gorny-tarcz",
+            "n": "brzeg górny",
+            "i": "W przednim odcinku wypukły ku górze, w tylnym ku dołowi; wzdłuż całego brzegu przyczepia się błona tarczowo-gnykowa.",
+            "typ": "brzeg",
+            "s": "31"
+           },
+           {
+            "id": "o-brzeg-dolny-tarcz",
+            "n": "brzeg dolny",
+            "i": "Z przodu prosty i poziomy; obniża się do guzka tarczowego dolnego, za nim wcina się łukowato ku górze; pośrodku więzadło pierścienno-tarczowe.",
+            "typ": "brzeg",
+            "s": "31"
+           },
+           {
+            "id": "o-brzeg-tylny-tarcz",
+            "n": "brzeg tylny",
+            "i": "Zgrubiały, zaokrąglony, lekko wklęsły; przyczep m. podniebienno-gardłowego; przechodzi ku górze w róg górny, ku dołowi w róg dolny.",
+            "typ": "brzeg",
+            "s": "31"
+           },
+           {
+            "id": "o-kresa-skosna",
+            "n": "kresa skośna",
+            "la": "linea obliqua",
+            "i": "Skośnie ku dołowi i do przodu od guzka tarczowego górnego do dolnego; przyczep m. mostkowo-tarczowego, tarczowo-gnykowego i części tarczowo-gardłowej zwieracza dolnego gardła.",
+            "typ": "linia",
+            "s": "31"
+           },
+           {
+            "id": "o-guzek-tarczowy-gorny",
+            "n": "guzek tarczowy górny",
+            "la": "tuberculum thyroideum superius",
+            "i": "Górny koniec kresy skośnej.",
+            "typ": "czesc",
+            "s": "31"
+           },
+           {
+            "id": "o-guzek-tarczowy-dolny",
+            "n": "guzek tarczowy dolny",
+            "la": "tuberculum thyroideum inferius",
+            "i": "Dolny koniec kresy skośnej na brzegu dolnym; nieco mniejszy.",
+            "typ": "czesc",
+            "s": "31"
+           },
+           {
+            "id": "o-rog-gorny",
+            "n": "róg górny",
+            "la": "cornu superius",
+            "i": "Większy, ku górze; zakończenie – przyczep więzadła tarczowo-gnykowego bocznego.",
+            "typ": "czesc",
+            "s": "31, 66"
+           },
+           {
+            "id": "o-rog-dolny",
+            "n": "róg dolny",
+            "la": "cornu inferius",
+            "i": "Krótszy i grubszy, nieco przyśrodkowo; po stronie przyśrodkowej kończy się małą, okrągławą powierzchnią dla stawu pierścienno-tarczowego.",
+            "typ": "czesc",
+            "s": "31–32, 66"
+           }
+          ],
+          "s": "30–33, 66"
+         },
+         {
+          "id": "o-chrzastka-pierscieniowata",
+          "n": "chrząstka pierścieniowata",
+          "la": "cartilago cricoidea",
+          "i": "Pierścień sygnetowy: łuk z przodu, płytka z tyłu; mniejsza, ale grubsza i mocniejsza od tarczowatej. Brzeg dolny – więzadłem pierścienno-tchawiczym do 1. chrząstki tchawicy; łuk wyczuwalny pod skórą.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-luk-pierscieniowatej",
+            "n": "łuk",
+            "la": "arcus",
+            "i": "Węższa część przednia; z przodu niski, ku tyłowi coraz wyższy; do powierzchni bocznej przyczepia się m. pierścienno-tarczowy, ku tyłowi od niego część pierścienno-gardłowa zwieracza dolnego gardła.",
+            "typ": "czesc",
+            "s": "32, 34, 66"
+           },
+           {
+            "id": "o-plytka-pierscieniowatej",
+            "n": "płytka",
+            "la": "lamina",
+            "i": "Szersza część tylna, czworoboczna; z tyłu grzebień pośrodkowy (przyczep mięśniówki przełyku) i po bokach pola m. pierścienno-nalewkowego tylnego; na brzegu bocznym powierzchnia stawowa dla rogu dolnego chrząstki tarczowatej.",
+            "typ": "czesc",
+            "c": [
+             {
+              "id": "o-grzebien-posrodkowy",
+              "n": "grzebień pośrodkowy",
+              "i": "Na tylnej powierzchni płytki; przyczep włókien mięśniówki podłużnej przełyku; po bokach wklęsłe pola m. pierścienno-nalewkowego tylnego.",
+              "typ": "linia",
+              "s": "33"
+             },
+             {
+              "id": "o-powierzchnia-stawowa-nalewkowa",
+              "n": "powierzchnia stawowa nalewkowa",
+              "la": "facies articularis arytenoidea",
+              "i": "Owalna, wypukła, opada skośnie na zewnątrz na brzegu górnym płytki – staw pierścienno-nalewkowy.",
+              "typ": "czesc",
+              "s": "33–34"
+             }
+            ],
+            "s": "32–33, 66"
+           },
+           {
+            "id": "o-brzeg-gorny-pierscien",
+            "n": "brzeg górny",
+            "i": "Biegnie skośnie ku tyłowi i ku górze; pośrodku więzadło pierścienno-tarczowe, bocznie stożek sprężysty i m. pierścienno-nalewkowy boczny.",
+            "typ": "brzeg",
+            "s": "34"
+           },
+           {
+            "id": "o-brzeg-dolny-pierscien",
+            "n": "brzeg dolny",
+            "i": "Mniej więcej poziomy; więzadłem pierścienno-tchawiczym łączy się z górną chrząstką tchawicy.",
+            "typ": "brzeg",
+            "s": "34"
+           }
+          ],
+          "s": "32–34, 66"
+         },
+         {
+          "id": "o-chrzastki-nalewkowate",
+          "n": "chrząstki nalewkowate",
+          "la": "cartilagines arytenoideae",
+          "i": "Parzyste trójścienne ostrosłupy na brzegu górnym płytki chrząstki pierścieniowatej; podstawa, 3 powierzchnie i szczyt. Szkliste z wyjątkiem wyrostka głosowego i często szczytu.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-podstawa-nalewkowatej",
+            "n": "podstawa",
+            "i": "Położona nieco skośnie; owalna wklęsła powierzchnia (panewka) stawu pierścienno-nalewkowego; z tylnego bocznego kąta wyrostek mięśniowy, z przedniego – głosowy.",
+            "typ": "czesc",
+            "s": "35"
+           },
+           {
+            "id": "o-powierzchnia-tylna-nalewk",
+            "n": "powierzchnia tylna",
+            "la": "facies posterior",
+            "i": "Trójkątna i wklęsła; wzdłuż brzegu bocznego przyczepiają się mm. nalewkowe poprzeczny i skośny.",
+            "typ": "powierzchnia",
+            "s": "35"
+           },
+           {
+            "id": "o-powierzchnia-przysrodkowa-nalewk",
+            "n": "powierzchnia przyśrodkowa",
+            "la": "facies medialis",
+            "i": "Wąska, równa, ustawiona strzałkowo; boczna granica części międzychrząstkowej szpary głośni.",
+            "typ": "powierzchnia",
+            "s": "35"
+           },
+           {
+            "id": "o-powierzchnia-przednio-boczna",
+            "n": "powierzchnia przednio-boczna",
+            "i": "Ze wzgórkiem, grzebieniem łukowatym, dołkiem trójkątnym i dołkiem podłużnym.",
+            "typ": "powierzchnia",
+            "c": [
+             {
+              "id": "o-wzgorek",
+              "n": "wzgórek",
+              "la": "colliculus",
+              "i": "Mały guzek na powierzchni przednio-bocznej poniżej szczytu; początek grzebienia łukowatego.",
+              "typ": "czesc",
+              "s": "35"
+             },
+             {
+              "id": "o-grzebien-lukowaty",
+              "n": "grzebień łukowaty",
+              "la": "crista arcuata",
+              "i": "Listewka od wzgórka ku tyłowi, potem do przodu i do dołu do wyrostka głosowego; oddziela dołek trójkątny od podłużnego.",
+              "typ": "linia",
+              "s": "35"
+             },
+             {
+              "id": "o-dolek-trojkatny",
+              "n": "dołek trójkątny",
+              "la": "fovea triangularis",
+              "i": "Głęboki, wypełniony gruczołami śluzowymi; do jego brzegu przyśrodkowego przyczepia się więzadło kieszonki krtaniowej.",
+              "typ": "czesc",
+              "s": "35, 43, 49"
+             },
+             {
+              "id": "o-dolek-podluzny",
+              "n": "dołek podłużny",
+              "la": "fovea oblonga",
+              "i": "Większe, płytsze wgłębienie poniżej grzebienia łukowatego.",
+              "typ": "czesc",
+              "s": "35"
+             }
+            ],
+            "s": "35"
+           },
+           {
+            "id": "o-wyrostek-miesniowy",
+            "n": "wyrostek mięśniowy",
+            "la": "processus muscularis",
+            "i": "Krótki, szeroki, tępy; z tylnego bocznego kąta podstawy bocznie; z tyłu m. pierścienno-nalewkowy tylny, z przodu boczny.",
+            "typ": "czesc",
+            "s": "35"
+           },
+           {
+            "id": "o-wyrostek-glosowy",
+            "n": "wyrostek głosowy",
+            "la": "processus vocalis",
+            "i": "Ostry, dość długi, z przedniego kąta podstawy do przodu; sprężysty; przyczep więzadła głosowego.",
+            "typ": "czesc",
+            "s": "35, 37, 66"
+           },
+           {
+            "id": "o-szczyt-nalewkowatej",
+            "n": "szczyt",
+            "la": "apex",
+            "i": "Albo wierzchołek – zagięty ku tyłowi i przyśrodkowo; łączy się z chrząstką rożkowatą.",
+            "typ": "czesc",
+            "s": "35, 37"
+           }
+          ],
+          "s": "34–35, 37, 66"
+         },
+         {
+          "id": "o-chrzastki-rozkowate",
+          "n": "chrząstki rożkowate",
+          "la": "cartilagines corniculatae",
+          "i": "Dwie małe stożkowate grudki żółtawej chrząstki sprężystej na szczycie chrząstek nalewkowatych; wywołują guzek rożkowaty.",
+          "typ": "chrzastka",
+          "s": "35–37, 66"
+         },
+         {
+          "id": "o-chrzastka-klinowata",
+          "n": "chrząstki klinowate",
+          "la": "cartilagines cuneiformes",
+          "i": "Dwie małe, niestałe, wydłużone grudki chrząstki sprężystej do przodu od chrząstek rożkowatych; leżące na nich skupienie gruczołów wypukla fałd nalewkowo-nagłośniowy jako guzek klinowaty (guzek może być i bez chrząstki). Mogą się zlewać z rożkowatymi.",
+          "typ": "chrzastka",
+          "s": "36"
+         },
+         {
+          "id": "o-chrzastka-naglosniowa",
+          "n": "chrząstka nagłośniowa",
+          "la": "cartilago epiglottica",
+          "i": "Nieparzysta, sprężysta; kształt siodełka roweru; za nasadą języka, kością gnykową i błoną tarczowo-gnykową; wstępuje stromo, esowato wygięta. Podpora nagłośni.",
+          "typ": "chrzastka",
+          "c": [
+           {
+            "id": "o-powierzchnia-przednia-nagl",
+            "n": "powierzchnia przednia",
+            "i": "Językowa, lekko wypukła; na wysokości kości gnykowej odchodzi od niej więzadło gnykowo-nagłośniowe; część podgnykowa graniczy z ciałem tłuszczowym krtani.",
+            "typ": "powierzchnia",
+            "s": "36–37"
+           },
+           {
+            "id": "o-powierzchnia-tylna-nagl",
+            "n": "powierzchnia tylna",
+            "i": "Krtaniowa; poprzecznie wklęsła, strzałkowo u góry wklęsła, u dołu wypukła; usiana dołkami z gruczołami.",
+            "typ": "powierzchnia",
+            "s": "36–37"
+           },
+           {
+            "id": "o-brzegi-boczne-nagl",
+            "n": "brzegi boczne",
+            "i": "Cieńsze od części pośrodkowej, zwrócone nieco ku tyłowi; od nich fałdy nalewkowo-nagłośniowe i gardłowo-nagłośniowe.",
+            "typ": "brzeg",
+            "s": "36"
+           },
+           {
+            "id": "o-czesc-nadgnykowa",
+            "n": "część nadgnykowa",
+            "i": "Mniejsza górna część powyżej kości gnykowej; wnika do gardła, szeroko zaokrąglona ogranicza wejście do krtani z przodu i od góry.",
+            "typ": "czesc",
+            "s": "36"
+           },
+           {
+            "id": "o-czesc-podgnykowa",
+            "n": "część podgnykowa",
+            "i": "Większa dolna część za i poniżej kości gnykowej; zwęża się w szypułkę nagłośni.",
+            "typ": "czesc",
+            "s": "36–37"
+           },
+           {
+            "id": "o-szypulka-naglosni",
+            "n": "szypułka nagłośni",
+            "la": "petiolus epiglottidis",
+            "i": "Zwężony dolny koniec chrząstki; więzadłem tarczowo-nagłośniowym do tylnej powierzchni kąta chrząstki tarczowatej.",
+            "typ": "czesc",
+            "s": "36–37"
+           }
+          ],
+          "s": "36–37, 66"
+         },
+         {
+          "id": "o-chrzastka-ziarnowata",
+          "n": "chrząstka ziarnowata",
+          "la": "cartilago triticea",
+          "i": "Drobna, prawie stale w więzadle tarczowo-gnykowym bocznym; pozostałość chrzęstnego połączenia rogu górnego z rogiem większym kości gnykowej.",
+          "typ": "chrzastka",
+          "s": "37, 39"
+         }
+        ],
+        "s": "26, 30, 36–37, 66"
+       },
+       {
+        "id": "o-polaczenia-chrzastek-krtani",
+        "n": "połączenia chrząstek krtani",
+        "i": "Połączenia ścisłe i stawowe; połączenia błoniaste i więzadłowe z tworami sąsiednimi (kość gnykowa, nasada języka, gardło, tchawica) i wewnątrz krtani.",
+        "typ": "grupa-polaczen",
+        "r": "krtan",
+        "c": [
+         {
+          "id": "o-staw-pierscienno-nalewkowy",
+          "n": "staw pierścienno-nalewkowy",
+          "la": "articulatio cricoarytenoidea",
+          "i": "Główka na górnym bocznym kącie płytki chrząstki pierścieniowatej, panewka na podstawie chrząstki nalewkowatej; zbliżony do eliptycznego. Ruchy ślizgowe przywodzenia i odwodzenia oraz obrotowe; przywodzenie łączy się z obrotem do wewnątrz.",
+          "typ": "staw",
+          "c": [
+           {
+            "id": "o-wiezadlo-pierscienno-nalewkowe-tylne",
+            "n": "więzadło pierścienno-nalewkowe tylne",
+            "la": "ligamentum cricoarytenoideum posterius",
+            "i": "Sprężyste; wzmacnia ścianę tylną i przyśrodkową torebki; chroni przed ześlizgnięciem; sprowadza wyrostek głosowy w położenie pośrednie (spoczynkowe).",
+            "typ": "wiezadlo",
+            "s": "38"
+           }
+          ],
+          "s": "38, 66"
+         },
+         {
+          "id": "o-staw-pierscienno-tarczowy",
+          "n": "staw pierścienno-tarczowy",
+          "la": "articulatio cricothyroidea",
+          "i": "Rodzaj stawu kulistego: róg dolny chrząstki tarczowatej – brzeg boczny płytki chrząstki pierścieniowatej; torebka wzmocniona więzadłami rogowo-pierściennymi (przednim, bocznym i tylnym). Ruchy wokół wspólnej osi poprzecznej zmieniają odległość nalewkowatych od tarczowatej – napinają lub rozluźniają więzadła głosowe.",
+          "typ": "staw",
+          "c": [
+           {
+            "id": "o-wiezadlo-rogowo-pierscienne-przednie",
+            "n": "więzadło rogowo-pierścienne przednie",
+            "la": "ligamentum ceratocricoideum anterius",
+            "i": "Sprężyste wzmocnienie torebki stawu pierścienno-tarczowego (od przodu).",
+            "typ": "wiezadlo",
+            "s": "38, 41"
+           },
+           {
+            "id": "o-wiezadlo-rogowo-pierscienne-boczne",
+            "n": "więzadło rogowo-pierścienne boczne",
+            "la": "ligamentum ceratocricoideum laterale",
+            "i": "Sprężyste wzmocnienie torebki stawu pierścienno-tarczowego (z boku).",
+            "typ": "wiezadlo",
+            "s": "38, 41"
+           },
+           {
+            "id": "o-wiezadlo-rogowo-pierscienne-tylne",
+            "n": "więzadło rogowo-pierścienne tylne",
+            "la": "ligamentum ceratocricoideum posterius",
+            "i": "Sprężyste wzmocnienie torebki stawu pierścienno-tarczowego (od tyłu).",
+            "typ": "wiezadlo",
+            "s": "38, 41"
+           }
+          ],
+          "s": "38–39, 66"
+         },
+         {
+          "id": "o-wiezozrost-nalewkowo-rozkowy",
+          "n": "więzozrost nalewkowo-rożkowy",
+          "la": "syndesmosis arycorniculata",
+          "i": "Luźne połączenie wierzchołka chrząstki nalewkowatej z rożkowatą; bywa chrząstkowe lub stawowe.",
+          "typ": "wiezadlo",
+          "s": "37–38"
+         },
+         {
+          "id": "o-blona-tarczowo-gnykowa",
+          "n": "błona tarczowo-gnykowa",
+          "la": "membrana thyrohyoidea",
+          "i": "Między brzegiem tylnym trzonu i rogami większymi kości gnykowej a brzegiem górnym chrząstki tarczowatej; zawiesza krtań. Otwór, przez który przechodzą zwykle naczynia krtaniowe górne i gałąź wewnętrzna n. krtaniowego górnego. Między błoną, kością gnykową a przyczepami m. mostkowo-gnykowego i m. tarczowo-gnykowego prawie stale kaletki maziowe.",
+          "typ": "blona",
+          "c": [
+           {
+            "id": "o-wiezadlo-tarczowo-gnykowe-posrodkowe",
+            "n": "więzadło tarczowo-gnykowe pośrodkowe",
+            "la": "ligamentum thyrohyoideum medianum",
+            "i": "Sprężyste wzmocnienie pośrodkowej części błony; przednia ściana przestrzeni z ciałem tłuszczowym krtani.",
+            "typ": "wiezadlo",
+            "s": "31, 39–41"
+           },
+           {
+            "id": "o-wiezadlo-tarczowo-gnykowe-boczne",
+            "n": "więzadło tarczowo-gnykowe boczne",
+            "la": "ligamentum thyrohyoideum laterale",
+            "i": "Wzmocnienie brzegu bocznego błony między wierzchołkami rogu górnego chrząstki tarczowatej i rogu większego kości gnykowej; bardzo często zawiera małą chrząstkę ziarnowatą.",
+            "typ": "wiezadlo",
+            "s": "31, 39, 41"
+           },
+           {
+            "id": "o-otwor-naczyn-krtaniowych",
+            "n": "otwór dla naczyń krtaniowych górnych",
+            "i": "W błonie tarczowo-gnykowej; przechodzą zwykle naczynia krtaniowe górne i gałąź wewnętrzna n. krtaniowego górnego.",
+            "typ": "otwor",
+            "x": [
+             "t-krtaniowa-gorna",
+             "z-krtaniowa-gorna"
+            ],
+            "s": "39, 41"
+           }
+          ],
+          "s": "26, 31, 39, 66"
+         },
+         {
+          "id": "o-wiezadlo-gnykowo-naglosniowe",
+          "n": "więzadło gnykowo-nagłośniowe",
+          "la": "ligamentum hyoepiglotticum",
+          "i": "Szeroka sprężysta blaszka od powierzchni przedniej chrząstki nagłośniowej poziomo do trzonu kości gnykowej; górna granica przestrzeni z ciałem tłuszczowym krtani.",
+          "typ": "wiezadlo",
+          "s": "36, 39–40"
+         },
+         {
+          "id": "o-cialo-tluszczowe-krtani",
+          "n": "ciało tłuszczowe krtani",
+          "la": "corpus adiposum laryngis",
+          "i": "W trójkątnej przestrzeni: u góry więzadło gnykowo-nagłośniowe, z przodu więzadło tarczowo-gnykowe pośrodkowe, z tyłu nagłośnia; przy łykaniu mm. tarczowo-gnykowe pociągają chrząstkę tarczowatą ku kości gnykowej – ciało tłuszczowe skraca się i pogrubia, uciska na część podgnykową nagłośni i przesuwa ją ku tyłowi.",
+          "typ": "obszar",
+          "s": "37, 40"
+         },
+         {
+          "id": "o-wiezadlo-jezykowo-naglosniowe",
+          "n": "więzadło językowo-nagłośniowe",
+          "la": "ligamentum glossoepiglotticum",
+          "i": "Sprężyste pasmo powyżej więzadła gnykowo-nagłośniowego, od chrząstki nagłośniowej do nasady języka – w fałdzie językowo-nagłośniowym pośrodkowym.",
+          "typ": "wiezadlo",
+          "s": "40"
+         },
+         {
+          "id": "o-wiezadlo-pierscienno-tchawicze",
+          "n": "więzadło pierścienno-tchawicze",
+          "la": "ligamentum cricotracheale",
+          "i": "Krótka sprężysta błona o pionowych włóknach od dolnego brzegu chrząstki pierścieniowatej do 1. chrząstki tchawicy.",
+          "typ": "wiezadlo",
+          "s": "34, 40–41"
+         },
+         {
+          "id": "o-wiezadla-rozkowo-gardlowe",
+          "n": "więzadła rożkowo-gardłowe",
+          "la": "ligamenta corniculopharyngea",
+          "i": "Parzyste cienkie pasma sprężyste od wierzchołka chrząstki rożkowatej ku dołowi, do tyłu od mm. nalewkowych, do błony śluzowej przedniej ściany gardła.",
+          "typ": "wiezadlo",
+          "s": "40–41"
+         },
+         {
+          "id": "o-wiezadlo-pierscienno-gardlowe",
+          "n": "więzadło pierścienno-gardłowe",
+          "la": "ligamentum cricopharyngeum",
+          "i": "Cienkie nieparzyste pasmo sprężyste od górnego brzegu chrząstki pierścieniowatej do przedniej ściany gardła; zwykle z więzadłami rożkowo-gardłowymi tworzy więzadło kształtu litery Y.",
+          "typ": "wiezadlo",
+          "s": "40"
+         },
+         {
+          "id": "o-blona-wloknisto-sprezysta",
+          "n": "błona włóknisto-sprężysta krtani",
+          "la": "membrana fibroelastica laryngis",
+          "i": "Część dolna – stożek sprężysty, część górna – błona czworokątna; między nimi wejście do kieszonki krtaniowej.",
+          "typ": "blona",
+          "c": [
+           {
+            "id": "o-stozek-sprezysty",
+            "n": "stożek sprężysty",
+            "la": "conus elasticus",
+            "i": "Przedłużenie sprężystej cewy tchawicy: z dolnej połowy kąta chrząstki tarczowatej wzdłuż górnego brzegu chrząstki pierścieniowatej do wyrostka głosowego; wolny górny brzeg – więzadło głosowe.",
+            "typ": "blona",
+            "c": [
+             {
+              "id": "o-wiezadlo-pierscienno-tarczowe",
+              "n": "więzadło pierścienno-tarczowe",
+              "la": "ligamentum cricothyroideum",
+              "i": "Pośrodkowe wzmocnienie stożka między dolnym brzegiem chrząstki tarczowatej a łukiem pierścieniowatej; poszerza się ku dołowi, przebite naczyniami pierścienno-tarczowymi; hamuje zbyt rozległe ruchy chrząstki tarczowatej i pierścieniowatej względem siebie; leży tuż pod skórą – poprzeczne przecięcie (coniotomia) w niebezpieczeństwie uduszenia.",
+              "typ": "wiezadlo",
+              "x": [
+               "g-pierscienno-tarczowa"
+              ],
+              "s": "31, 34, 39, 42, 66"
+             },
+             {
+              "id": "o-wiezadlo-glosowe",
+              "n": "więzadło głosowe",
+              "la": "ligamentum vocale",
+              "i": "Zgrubiały, szczególnie sprężysty górny brzeg stożka: od powierzchni wewnętrznej kąta chrząstki tarczowatej (połowa wysokości) do szczytu i brzegu wyrostka głosowego; podłoże wargi głosowej.",
+              "typ": "wiezadlo",
+              "s": "26, 42–43, 66"
+             }
+            ],
+            "s": "40, 42–43, 66"
+           },
+           {
+            "id": "o-blona-czworokatna",
+            "n": "błona czworokątna",
+            "la": "membrana quadrangularis",
+            "i": "Cieńsza, mniej sprężysta górna część błony: od brzegów bocznych chrząstki nagłośniowej i kąta tarczowatej do brzegu przyśrodkowego nalewkowatej; brzeg górny – podłoże fałdu nalewkowo-nagłośniowego.",
+            "typ": "blona",
+            "c": [
+             {
+              "id": "o-wiezadlo-kieszonki",
+              "n": "więzadło kieszonki krtaniowej",
+              "la": "ligamentum ventriculare",
+              "i": "Dolny wolny brzeg błony czworokątnej („więzadło rzekome”); powyżej i bardziej bocznie od głosowego; od kąta tarczowatej do dołka trójkątnego nalewkowatej; podłoże fałdu kieszonki.",
+              "typ": "wiezadlo",
+              "s": "31, 43, 66"
+             }
+            ],
+            "s": "42–43, 66"
+           }
+          ],
+          "s": "43–44, 66"
+         },
+         {
+          "id": "o-wiezadlo-tarczowo-naglosniowe",
+          "n": "więzadło tarczowo-nagłośniowe",
+          "la": "ligamentum thyroepiglotticum",
+          "i": "Silne, sprężyste; łączy szypułkę nagłośni z tylną powierzchnią kąta chrząstki tarczowatej poniżej wcięcia górnego; wywołuje guzek nagłośniowy.",
+          "typ": "wiezadlo",
+          "s": "31, 36, 43"
+         }
+        ],
+        "s": "37–43"
+       },
+       {
+        "id": "o-jama-krtani",
+        "n": "jama krtani",
+        "la": "cavum laryngis",
+        "i": "Znacznie mniejsza od zarysu krtani; 3 piętra: przedsionek krtani, jama pośrednia (szpara głośni, kieszonki) i jama podgłośniowa. Bocznie od krtani – zachyłek gruszkowaty gardła. Ściana przednia: powierzchnia tylna chrząstki nagłośniowej, więzadło tarczowo-nagłośniowe, kąt chrząstki tarczowatej, więzadło pierścienno-tarczowe i łuk chrząstki pierścieniowatej. Ściany boczne: błona czworokątna i stożek sprężysty z chrząstkami klinowatą i rożkowatą, powierzchnia przyśrodkowa chrząstki nalewkowatej i łuk chrząstki pierścieniowatej. Ściana tylna: powierzchnia przednia m. nalewkowego i płytka chrząstki pierścieniowatej.",
+        "typ": "jama",
+        "r": "krtan",
+        "c": [
+         {
+          "id": "o-wejscie-do-krtani",
+          "n": "wejście do krtani",
+          "la": "aditus laryngis",
+          "i": "Górny otwór krtani, prawie pionowy, ku tylnej ścianie gardła; ograniczony nagłośnią (z przodu i u góry), fałdami nalewkowo-nagłośniowymi (z boków) i wcięciem międzynalewkowym (z tyłu).",
+          "typ": "otwor",
+          "c": [
+           {
+            "id": "o-naglosnia",
+            "n": "nagłośnia",
+            "la": "epiglottis",
+            "i": "Podparta chrząstką nagłośniową; część nadgnykowa w gardle, podgnykowa za kością gnykową; przy łykaniu przechyla się ku tyłowi i zamyka wejście do krtani.",
+            "typ": "czesc",
+            "s": "36–37, 40, 45, 53–54, 67"
+           },
+           {
+            "id": "o-dolek-naglosniowy",
+            "n": "dołek nagłośniowy",
+            "la": "vallecula epiglottica",
+            "i": "Po każdej stronie między fałdem językowo-nagłośniowym pośrodkowym a bocznym.",
+            "typ": "czesc",
+            "s": "36, 44, 50"
+           },
+           {
+            "id": "o-fald-jezykowo-naglosniowy-posrodkowy",
+            "n": "fałd językowo-nagłośniowy pośrodkowy",
+            "la": "plica glossoepiglottica mediana",
+            "i": "Z powierzchni przedniej nagłośni na nasadę języka; zawiera więzadło językowo-nagłośniowe.",
+            "typ": "czesc",
+            "s": "36, 40"
+           },
+           {
+            "id": "o-faldy-jezykowo-naglosniowe-boczne",
+            "n": "fałdy językowo-nagłośniowe boczne",
+            "la": "plicae glossoepiglotticae laterales",
+            "i": "Boczne fałdy między nagłośnią a nasadą języka.",
+            "typ": "czesc",
+            "s": "36"
+           },
+           {
+            "id": "o-faldy-gardlowo-naglosniowe",
+            "n": "fałdy gardłowo-nagłośniowe",
+            "la": "plicae pharyngoepiglotticae",
+            "i": "Od brzegów bocznych nagłośni bocznie do ściany bocznej gardła.",
+            "typ": "fald",
+            "s": "36"
+           },
+           {
+            "id": "o-fald-nalewkowo-naglosniowy",
+            "n": "fałd nalewkowo-nagłośniowy",
+            "la": "plica aryepiglottica",
+            "i": "Od brzegów bocznych nagłośni ku tyłowi, dołowi i przyśrodkowo do wierzchołka chrząstek nalewkowatych; wiotka tkanka podśluzowa – obrzęki.",
+            "typ": "czesc",
+            "s": "36, 45, 50, 67"
+           },
+           {
+            "id": "o-guzek-klinowaty",
+            "n": "guzek klinowaty",
+            "la": "tuberculum cuneiforme",
+            "i": "Wypuklenie fałdu nalewkowo-nagłośniowego przez (niestałą) chrząstkę klinowatą i skupienie gruczołów; może występować i bez chrząstki.",
+            "typ": "czesc",
+            "s": "36, 45, 50"
+           },
+           {
+            "id": "o-guzek-rozkowaty",
+            "n": "guzek rożkowaty",
+            "la": "tuberculum corniculatum",
+            "i": "Wywołany chrząstką rożkowatą; najbardziej ku tyłowi w fałdzie nalewkowo-nagłośniowym.",
+            "typ": "czesc",
+            "s": "36, 45, 50"
+           },
+           {
+            "id": "o-wciecie-miedzynalewkowe",
+            "n": "wcięcie międzynalewkowe",
+            "la": "incisura interarytenoidea",
+            "i": "Wcięcie błony śluzowej między chrząstkami nalewkowatymi; przy rozejściu się chrząstek zmienia się w poprzeczny fałd.",
+            "typ": "czesc",
+            "s": "45–46, 51"
+           }
+          ],
+          "s": "28, 45, 67"
+         },
+         {
+          "id": "o-przedsionek-krtani",
+          "n": "przedsionek krtani",
+          "la": "vestibulum laryngis",
+          "i": "Piętro górne (jama górna krtani): od wejścia do krtani do fałdów kieszonki krtaniowej; ściana przednia ponad 2× wyższa od tylnej.",
+          "typ": "czesc",
+          "c": [
+           {
+            "id": "o-guzek-naglosniowy",
+            "n": "guzek nagłośniowy",
+            "la": "tuberculum epiglotticum",
+            "i": "Występ na dolnej części tylnej powierzchni nagłośni (szypułka i więzadło tarczowo-nagłośniowe); punkt orientacyjny w laryngoskopii.",
+            "typ": "czesc",
+            "s": "37, 46, 51"
+           }
+          ],
+          "s": "44–46, 67"
+         },
+         {
+          "id": "o-jama-posrednia",
+          "n": "jama pośrednia krtani",
+          "la": "cavum laryngis intermedium",
+          "i": "Piętro środkowe, krótkie: między fałdami kieszonki krtaniowej a wargami głosowymi; najważniejsza okolica – szpara głośni.",
+          "typ": "czesc",
+          "c": [
+           {
+            "id": "o-fald-kieszonki",
+            "n": "fałd kieszonki krtaniowej",
+            "la": "plica ventricularis",
+            "i": "Zawiera dolną część błony czworokątnej z więzadłem kieszonki, m. kieszonki krtaniowej i gruczoły; czerwonawy; nie bierze udziału w wytwarzaniu głosu.",
+            "typ": "czesc",
+            "s": "43, 46–47, 67"
+           },
+           {
+            "id": "o-szpara-przedsionka",
+            "n": "szpara przedsionka",
+            "la": "rima vestibuli",
+            "i": "Przestrzeń między obu fałdami kieszonki krtaniowej; szersza od szpary głośni.",
+            "typ": "czesc",
+            "s": "46"
+           },
+           {
+            "id": "o-kieszonka-krtaniowa",
+            "n": "kieszonka krtaniowa",
+            "la": "ventriculus laryngis",
+            "i": "Podłużna boczna wypustka błony śluzowej; szczelinowate wejście między fałdem kieszonki a fałdem głosowym; od chrząstki tarczowatej do nalewkowatej.",
+            "typ": "czesc",
+            "c": [
+             {
+              "id": "o-woreczek-krtaniowy",
+              "n": "woreczek krtaniowy",
+              "la": "sacculus laryngis",
+              "i": "Częsty, bardzo zmiennej wielkości szczelinowaty zachyłek z przedniej połowy kieszonki pionowo ku górze, między fałdem kieszonki a płytką chrząstki tarczowatej; zwykle do górnego brzegu tej chrząstki.",
+              "typ": "czesc",
+              "s": "48"
+             }
+            ],
+            "s": "43, 46, 48, 67"
+           },
+           {
+            "id": "o-glosnia",
+            "n": "głośnia",
+            "la": "glottis",
+            "i": "Aparat wytwarzający dźwięki – obie wargi głosowe; pod wpływem wydechowego prądu powietrza wargi drgają jak piszczałka wargowa. Wysokość dźwięku zależy od napięcia, długości i grubości warg głosowych: wzrasta z napięciem (także z naporem powietrza wydechowego), zmniejsza się z grubością; krótsze wargi głosowe (dziecko, kobieta) – wyższe dźwięki.",
+            "typ": "czesc",
+            "c": [
+             {
+              "id": "o-wargi-glosowe",
+              "n": "wargi głosowe",
+              "la": "labia vocalia",
+              "i": "Trójkątne w przekroju czołowym; zawierają górną część stożka sprężystego z więzadłem głosowym i m. głosowy; bez gruczołów; nabłonek wielowarstwowy płaski.",
+              "typ": "czesc",
+              "s": "26, 46–48, 67"
+             },
+             {
+              "id": "o-fald-glosowy",
+              "n": "fałd głosowy",
+              "la": "plica vocalis",
+              "i": "Wolny ostry brzeg warg głosowych; przyśrodkowo od fałdu kieszonki; szarawobiały (słabiej ukrwiony).",
+              "typ": "czesc",
+              "c": [
+               {
+                "id": "o-przednia-plamka-zolta",
+                "n": "przednia plamka żółta",
+                "la": "macula flava",
+                "i": "W więzadle głosowym w pobliżu przedniego punktu przyczepu mała żółta chrząstka trzeszczkowata (nodulus elasticus) – sieć włókien sprężystych z rozsianymi komórkami chrzęstnymi; u osoby żywej prześwieca przez wargi głosowe.",
+                "typ": "obszar",
+                "s": "43"
+               },
+               {
+                "id": "o-tylna-plamka-zolta",
+                "n": "tylna plamka żółta",
+                "i": "Przeświecający sprężysty wyrostek głosowy; granica części międzybłoniastej i międzychrząstkowej szpary głośni.",
+                "typ": "obszar",
+                "s": "43, 48"
+               }
+              ],
+              "s": "26, 47, 51, 67"
+             },
+             {
+              "id": "o-szpara-glosni",
+              "n": "szpara głośni",
+              "la": "rima glottidis",
+              "i": "Między fałdami głosowymi a powierzchniami przyśrodkowymi chrząstek nalewkowatych; na zwłokach lancetowata – mierne rozwarcie: położenie w spokojnym wdechu, również położenie na zwłokach (składniki sprężyste w stanie równowagi). Długość u mężczyzny ok. 23 mm (największa szerokość przy maksymalnie rozwartym otworze mniej więcej tej samej wielkości), u kobiety ok. 17 mm; poszerza się przy każdym wdechu.",
+              "typ": "otwor",
+              "c": [
+               {
+                "id": "o-czesc-miedzybloniasta",
+                "n": "część międzybłoniasta",
+                "la": "pars intermembranacea",
+                "i": "Przednia, między fałdami głosowymi (ponad 2× dłuższa od tylnej).",
+                "typ": "czesc",
+                "s": "48, 67"
+               },
+               {
+                "id": "o-czesc-miedzychrzastkowa",
+                "n": "część międzychrząstkowa",
+                "la": "pars intercartilaginea",
+                "i": "Tylna, między chrząstkami nalewkowatymi; może być otwarta przy zamkniętej części międzybłoniastej. Granica – tylne plamki żółte (wierzchołki wyrostków głosowych).",
+                "typ": "czesc",
+                "s": "48, 67"
+               }
+              ],
+              "s": "26, 46, 48, 54, 57, 67"
+             }
+            ],
+            "s": "26, 46, 53"
+           }
+          ],
+          "s": "44, 46, 67"
+         },
+         {
+          "id": "o-jama-podglosniowa",
+          "n": "jama podgłośniowa",
+          "la": "cavum infraglotticum",
+          "i": "Czyli jama dolna krtani: od fałdów głosowych do początku tchawicy (granica chrząstki pierścieniowatej i 1. chrząstki tchawicy); kształt stożka sprężystego – u góry owalna, u dołu okrągła.",
+          "typ": "czesc",
+          "s": "44, 49, 67"
+         },
+         {
+          "id": "o-blona-sluzowa-krtani",
+          "n": "błona śluzowa krtani",
+          "la": "tunica mucosa laryngis",
+          "i": "Nabłonek wielorzędowy migawkowy (ruch ku gardłu) z dość licznymi komórkami kubkowymi; wielowarstwowy płaski: przy wejściu do krtani (powierzchnia przednia i brzegi boczne nagłośni, fałdy nalewkowo-nagłośniowe), na powierzchni przyśrodkowej chrząstek nalewkowatych i na fałdach głosowych; na powierzchni tylnej nagłośni rozsiane kubki smakowe. Błona śluzowa jamy dolnej aż do szpary głośni silnie i nieprzesuwalnie złączona z podłożem; powyżej wiotka (obrzęki), tylko na tylnej powierzchni nagłośni przylega znowu silniej. Czerwonawa z wyjątkiem szarawobiałych fałdów głosowych. Gruczoły krtaniowe – poza wargami głosowymi.",
+          "typ": "obszar",
+          "c": [
+           {
+            "id": "o-gruczoly-krtaniowe",
+            "n": "gruczoły krtaniowe",
+            "la": "glandulae laryngeae",
+            "i": "Bardzo liczne w całej błonie śluzowej z wyjątkiem warg głosowych; skupienia: górne (obie powierzchnie nagłośni, przedsionek), środkowe (fałd kieszonki krtaniowej, pobliże kieszonki krtaniowej, chrząstka klinowata, dołek trójkątny chrząstki nalewkowatej) i tylne (między chrząstkami nalewkowatymi i rożkowatymi).",
+            "typ": "gruczoly",
+            "s": "49"
+           }
+          ],
+          "s": "49–50, 67"
+         }
+        ],
+        "s": "43–45, 67"
+       },
+       {
+        "id": "o-miesnie-krtani",
+        "n": "mięśnie krtani",
+        "i": "Właściwe mięśnie krtani ustawiają chrząstki względem siebie: rozwieracz, zwieracze, mięśnie napinające wargi głosowe oraz mięśnie wejścia do krtani (mięśnie nagłośni). Wszystkie unerwia n. krtaniowy dolny z wyjątkiem m. pierścienno-tarczowego (gałąź zewnętrzna n. krtaniowego górnego). Mięśnie zewnętrzne poruszają całą krtań: ku górze i do przodu – mięśnie nadgnykowe, obniżanie – mięśnie podgnykowe, nieznaczny ruch ku tyłowi – włókna zwieracza dolnego gardła.",
+        "typ": "grupa-m",
+        "r": "krtan",
+        "c": [
+         {
+          "id": "o-rozwieracz-szpary-glosni",
+          "n": "rozwieracz szpary głośni",
+          "i": "Jedynym rozwieraczem jest m. pierścienno-nalewkowy tylny.",
+          "typ": "grupa-m",
+          "c": [
+           {
+            "id": "o-m-pierscienno-nalewkowy-tylny",
+            "n": "m. pierścienno-nalewkowy tylny",
+            "la": "m. cricoarytenoideus posterior",
+            "i": "Silny, trójkątny. Przyczepy: powierzchnia tylna płytki chrząstki pierścieniowatej po obu stronach grzebienia → tylny i boczny brzeg wyrostka mięśniowego. Powierzchnia tylna pod błoną śluzową gardła. Obustronne porażenie zamyka głośnię – grozi uduszeniem.",
+            "typ": "miesien",
+            "cz": "Jedyny rozwieracz szpary głośni: pociąga wyrostek mięśniowy ku tyłowi i do dołu, wyrostki głosowe obracają się bocznie i nieco ku górze – szpara głośni się poszerza; w silnym wdechu przyjmuje kształt rombu (położenie oddechowe).",
+            "s": "54, 67"
+           }
+          ],
+          "s": "54, 67"
+         },
+         {
+          "id": "o-zwieracze-szpary-glosni",
+          "n": "zwieracze szpary głośni",
+          "i": "M. pierścienno-nalewkowy boczny, m. tarczowo-nalewkowy i m. nalewkowy – wszystkie przyczepiają się do chrząstki nalewkowatej.",
+          "typ": "grupa-m",
+          "c": [
+           {
+            "id": "o-m-pierscienno-nalewkowy-boczny",
+            "n": "m. pierścienno-nalewkowy boczny",
+            "la": "m. cricoarytenoideus lateralis",
+            "i": "Trójkątny. Przyczepy: brzeg górny i górna część powierzchni zewnętrznej łuku chrząstki pierścieniowatej → brzeg przedni wyrostka mięśniowego i nieco powyżej sama chrząstka nalewkowata. W ścianie bocznej krtani na stożku sprężystym, pod płytką chrząstki tarczowatej.",
+            "typ": "miesien",
+            "cz": "Antagonista m. pierścienno-nalewkowego tylnego: pociąga wyrostek mięśniowy do przodu i nieco ku dołowi, chrząstka nalewkowata obraca się do wewnątrz, wyrostki głosowe stykają się i fałdy głosowe przylegają; część międzychrząstkowa pozostaje otwarta (mowa szeptem). Pracując synergistycznie z m. pierścienno-nalewkowym tylnym przy zamkniętej szparze głośni oddala chrząstki nalewkowate od siebie (przeważa praca silniejszego m. pierścienno-nalewkowego tylnego).",
+            "s": "55–56, 67"
+           },
+           {
+            "id": "o-m-tarczowo-nalewkowy",
+            "n": "m. tarczowo-nalewkowy",
+            "la": "m. thyroarytenoideus",
+            "i": "Parzysty; 3 części: m. tarczowo-nalewkowy zewnętrzny, m. głosowy (tarczowo-nalewkowy wewnętrzny) i m. kieszonki krtaniowej.",
+            "typ": "miesien",
+            "c": [
+             {
+              "id": "o-m-tarczowo-nalewkowy-zewnetrzny",
+              "n": "m. tarczowo-nalewkowy zewnętrzny",
+              "la": "m. thyroarytenoideus externus",
+              "i": "Cienki, czworokątny. Przyczepy: powierzchnia tylna chrząstki tarczowatej bocznie od m. głosowego → brzeg boczny i powierzchnia przednio-boczna chrząstki nalewkowatej (łączy się z m. nalewkowym). W ścianie bocznej krtani, pod płytką tarczowatej. Bardzo często (80%) drugi, znacznie słabszy, bardziej powierzchowny układ włókien zstępujący z wcięcia tarczowego górnego do wyrostka mięśniowego chrząstki nalewkowatej (część górna albo zstępująca).",
+              "typ": "miesien",
+              "cz": "Obraca chrząstkę nalewkowatą do wewnątrz; brzegi przednie chrząstek nalewkowatych przylegają do siebie i z mm. nalewkowymi zamyka szparę głośni (położenie fonacji).",
+              "s": "57–58, 67"
+             },
+             {
+              "id": "o-m-glosowy",
+              "n": "m. głosowy",
+              "la": "m. vocalis",
+              "i": "Czyli tarczowo-nalewkowy wewnętrzny; leży w wardze głosowej, przyśrodkowo przylega do więzadła głosowego i stożka sprężystego. Wg Goerttlera sieć krzyżujących się włókien kończących się na więzadle głosowym: część tylna – m. nalewkowo-głosowy, przednia – m. tarczowo-głosowy.",
+              "typ": "miesien",
+              "cz": "Właściwy mięsień głosu i śpiewu: napina więzadło głosowe (całe lub jego odcinek przedni albo tylny), unosi je, opuszcza i pociąga bocznie; precyzyjnie kształtuje część międzybłoniastą szpary głośni – zwęża ją lub poszerza.",
+              "c": [
+               {
+                "id": "o-m-nalewkowo-glosowy",
+                "n": "m. nalewkowo-głosowy",
+                "la": "m. aryvocalis",
+                "i": "Od brzegu dolnego chrząstki nalewkowatej (od wyrostka głosowego do mięśniowego) do więzadła głosowego – włókna przyśrodkowe do odcinka tylnego, boczne do przedniego.",
+                "typ": "miesien",
+                "s": "58–59"
+               },
+               {
+                "id": "o-m-tarczowo-glosowy",
+                "n": "m. tarczowo-głosowy",
+                "la": "m. thyrovocalis",
+                "i": "Dwoma pęczkami z powierzchni tylnej chrząstki tarczowatej (powyżej i poniżej przyczepu więzadła głosowego) do więzadła głosowego.",
+                "typ": "miesien",
+                "s": "58–59"
+               }
+              ],
+              "s": "58–61, 67"
+             },
+             {
+              "id": "o-m-kieszonki-krtaniowej",
+              "n": "m. kieszonki krtaniowej",
+              "la": "m. ventricularis",
+              "i": "Rozproszone włókna – niekompletna warstwa wewnętrzna m. tarczowo-nalewkowego powyżej warg głosowych, w fałdzie kieszonki krtaniowej.",
+              "typ": "miesien",
+              "cz": "Nie bierze udziału w wytwarzaniu głosu; zmienia charakter dźwięków, przypuszczalnie przytłumiając je.",
+              "s": "46, 61"
+             }
+            ],
+            "s": "55–57"
+           },
+           {
+            "id": "o-m-nalewkowy",
+            "n": "m. nalewkowy",
+            "la": "m. arytenoideus",
+            "i": "W ścianie tylnej krtani na tylnych powierzchniach chrząstek nalewkowatych; zamyka od tyłu okolicę międzynalewkową.",
+            "typ": "miesien",
+            "cz": "Zbliża do siebie chrząstki nalewkowate, zwierając część międzychrząstkową szpary głośni; z m. tarczowo-nalewkowym zewnętrznym tworzy silny zwieracz części międzybłoniastej i międzychrząstkowej.",
+            "c": [
+             {
+              "id": "o-m-nalewkowy-poprzeczny",
+              "n": "m. nalewkowy poprzeczny",
+              "la": "m. arytenoideus transversus",
+              "i": "Gruby, czworokątny, głębszy; jedyny nieparzysty mięsień krtani. Włókna poziomo między wyrostkami mięśniowymi i brzegami bocznymi obu chrząstek nalewkowatych.",
+              "typ": "miesien",
+              "s": "61–62"
+             },
+             {
+              "id": "o-m-nalewkowy-skosny",
+              "n": "m. nalewkowy skośny",
+              "la": "m. arytenoideus obliquus",
+              "i": "Dwa wąskie pasma krzyżujące się w płaszczyźnie pośrodkowej: od brzegu tylnego wyrostka mięśniowego do wierzchołka chrząstki nalewkowatej strony przeciwnej.",
+              "typ": "miesien",
+              "s": "62"
+             }
+            ],
+            "s": "61–62, 67"
+           }
+          ],
+          "s": "54–55, 67"
+         },
+         {
+          "id": "o-miesnie-napinajace",
+          "n": "mięśnie napinające wargi głosowe",
+          "i": "Napięcie warg głosowych regulują głównie dwa mięśnie: m. głosowy (opisany przy zwieraczach szpary głośni jako część m. tarczowo-nalewkowego) i m. pierścienno-tarczowy.",
+          "typ": "grupa-m",
+          "c": [
+           {
+            "id": "o-m-pierscienno-tarczowy",
+            "n": "m. pierścienno-tarczowy",
+            "la": "m. cricothyroideus",
+            "i": "Parzysty, czworokątny, u góry szerszy niż u dołu, na bocznej stronie krtani. Przyczepy: powierzchnia zewnętrzna łuku chrząstki pierścieniowatej → brzeg dolny płytki chrząstki tarczowatej aż do wierzchołka rogu dolnego, zachodzi na jej powierzchnię wewnętrzną; włókna wachlarzowato ku górze. Unerwiony przez gałąź zewnętrzną n. krtaniowego górnego. Przykryty częściowo przez gruczoł tarczowy oraz m. mostkowo-tarczowy i mostkowo-gnykowy; z przodu między mięśniami obu stron widoczne więzadło pierścienno-tarczowe; z tyłu przykrywają go zazwyczaj wiązki zwieracza dolnego gardła.",
+            "typ": "miesien",
+            "cz": "Przy ustalonej chrząstce tarczowatej unosi łuk chrząstki pierścieniowatej – płytka z chrząstkami nalewkowatymi przechyla się ku tyłowi; przy ustalonej pierścieniowatej przechyla tarczowatą do przodu. Wydłuża wargi głosowe i biernie je napina. Antagonista – m. mostkowo-tarczowy.",
+            "c": [
+             {
+              "id": "o-czesc-prosta",
+              "n": "część prosta",
+              "la": "pars recta",
+              "i": "Przedni, bardziej pionowy odcinek mięśnia.",
+              "typ": "miesien",
+              "s": "62–63"
+             },
+             {
+              "id": "o-czesc-skosna",
+              "n": "część skośna",
+              "la": "pars obliqua",
+              "i": "Tylny, bardziej pochyły odcinek mięśnia.",
+              "typ": "miesien",
+              "s": "62–63"
+             }
+            ],
+            "s": "62–64, 66–67"
+           }
+          ],
+          "s": "62, 67"
+         },
+         {
+          "id": "o-miesnie-wejscia-do-krtani",
+          "n": "mięśnie wejścia do krtani",
+          "i": "Czyli mięśnie nagłośni – ochrona drogi powietrza; zwieracze bez własnych rozwieraczy (wejście otwiera sprężystość chrząstki nagłośniowej).",
+          "typ": "grupa-m",
+          "c": [
+           {
+            "id": "o-m-tarczowo-naglosniowy",
+            "n": "m. tarczowo-nagłośniowy",
+            "la": "m. thyroepiglotticus",
+            "i": "Przedłużenie m. tarczowo-nalewkowego zewnętrznego ku górze: od kąta chrząstki tarczowatej łukowato do fałdu nalewkowo-nagłośniowego, błony czworokątnej i brzegu chrząstki nagłośniowej.",
+            "typ": "miesien",
+            "cz": "Przypuszczalnie pociąga górny brzeg nagłośni ku tyłowi i ku dołowi – udział w zamykaniu wejścia do krtani.",
+            "s": "53, 64, 67"
+           },
+           {
+            "id": "o-m-nalewkowo-naglosniowy",
+            "n": "m. nalewkowo-nagłośniowy",
+            "la": "m. aryepiglotticus",
+            "i": "Pochodny m. nalewkowego skośnego; w fałdzie nalewkowo-nagłośniowym od wierzchołka chrząstki nalewkowatej do błony czworokątnej i brzegu chrząstki nagłośniowej.",
+            "typ": "miesien",
+            "cz": "Przypuszczalnie przechyla nagłośnię ku tyłowi i do dołu; w całkowitym zamknięciu wejścia guzek nagłośniowy przylega do fałdów nalewkowo-nagłośniowych.",
+            "s": "53, 65, 67"
+           }
+          ],
+          "s": "53–54, 64–65, 67"
+         }
+        ],
+        "s": "51–54, 66–67"
+       },
+       {
+        "id": "o-naczynia-krtani",
+        "n": "naczynia i nerwy krtani",
+        "i": "Tętnice z 2 źródeł: z t. tarczowej górnej (od t. szyjnej zewnętrznej) – t. krtaniowa górna (przez otwór w błonie tarczowo-gnykowej, rzadziej w chrząstce tarczowatej; zaopatruje znaczną większość narządu) i g. pierścienno-tarczowa (przebija więzadło pierścienno-tarczowe); z t. tarczowej dolnej (od t. podobojczykowej) – t. krtaniowa dolna (od dołu na m. pierścienno-nalewkowym tylnym; ściana tylna). Tętnice każdej strony zespalają się. Żyły – sploty podśluzowe, dalej towarzyszą tętnicom. Naczynia chłonne – dwa układy: górny (towarzyszy t. krtaniowej górnej, przebija błonę tarczowo-gnykową, do górnych węzłów szyjnych głębokich) i dolny (przez więzadło pierścienno-tarczowe do węzłów na jego powierzchni przedniej lub na górnym odcinku tchawicy, przez więzadło pierścienno-tchawicze do węzłów z obu stron tchawicy; dalej do dolnych węzłów szyjnych głębokich); wargi głosowe należą do układu dolnego; limfa nagłośni – głównie do małych węzłów na powierzchni przedniej chrząstki tarczowatej i błony tarczowo-gnykowej. Nerwy z n. błędnego: n. krtaniowy górny – cieńsza gałąź zewnętrzna (m. pierścienno-tarczowy; gałązki czuciowe zwykle do przedniej części warg głosowych) i grubsza gałąź wewnętrzna, wyłącznie czuciowa (z t. krtaniową górną przez błonę tarczowo-gnykową; błona śluzowa aż do szpary głośni, nieraz niżej; jej porażenie znosi czucie krtani – zachłyśnięcie); n. krtaniowy dolny – mieszany, górna gałąź n. krtaniowego wstecznego, między tylnym brzegiem chrząstki tarczowatej a płytką chrząstki pierścieniowatej: wszystkie mięśnie krtani z wyjątkiem m. pierścienno-tarczowego i błona śluzowa ku dołowi od szpary głośni; gałązką tylną zespala się z gałęzią wewnętrzną n. krtaniowego górnego. Nerwy krtaniowe wiodą też włókna współczulne i przywspółczulne dla gruczołów krtaniowych i mięśniówki naczyń.",
+        "typ": "naczynia",
+        "x": [
+         "t-tarczowa-gorna",
+         "t-krtaniowa-gorna",
+         "g-pierscienno-tarczowa",
+         "t-tarczowa-dolna",
+         "t-krtaniowa-dolna",
+         "z-krtaniowa-gorna",
+         "z-tarczowe-gorne",
+         "z-tarczowa-dolna"
+        ],
+        "r": "krtan",
+        "s": "65–66"
+       }
+      ],
+      "s": "26, 28–30"
+     },
+     {
+      "id": "o-tchawica",
+      "n": "tchawica",
+      "la": "trachea",
+      "i": "Cewa sprężysta, niezróżnicowana, między krtanią a oskrzelami głównymi; na całej długości do przodu od przełyku, dolną częścią nieco w prawo. U dorosłego od C6–C7 do Th4–Th5 (u noworodka C3–C4 do Th3–Th4); dł. 10–12 cm; światło 13–22 mm (największe w części środkowej). Odległość od skóry: u górnego końca niespełna 2 cm, na poziomie górnego brzegu mostka 4–5 cm, u końca dolnego 6–7 cm.",
+      "typ": "narzad",
+      "r": "tchawica",
+      "c": [
+       {
+        "id": "o-czesc-szyjna",
+        "n": "część szyjna",
+        "i": "Do otworu górnego klatki. Z przodu cieśń tarczycy (chrząstki 2–4), splot tarczowy nieparzysty, bardziej powierzchownie (między blaszką powierzchowną a przedtchawiczą powięzi szyi) poprzeczny łuk żylny szyi łączący obie żyły szyjne przednie, mm. mostkowo-tarczowe i mostkowo-gnykowe; bocznie płaty tarczycy (do 5–6 chrząstki) i pęczek naczyniowo-nerwowy szyi; z tyłu przełyk; w kącie z przełykiem nn. krtaniowe wsteczne.",
+        "typ": "czesc",
+        "x": [
+         "z-splot-tarczowy",
+         "z-tarczowe-najnizsze",
+         "t-szyjna-wspolna",
+         "z-luk-zylny-szyi"
+        ],
+        "s": "77–78"
+       },
+       {
+        "id": "o-czesc-piersiowa",
+        "n": "część piersiowa",
+        "i": "W górnym odcinku jamy śródpiersiowej tylnej, głębiej. Z przodu ż. ramienno-głowowa lewa (bardziej powierzchownie grasica u dziecka lub odpowiadające jej ciało tłuszczowe u dorosłego), pień ramienno-głowowy i łuk aorty (wycisk aortowy); po lewej t. szyjna wspólna i podobojczykowa lewa; po prawej opłucna śródpiersiowa, n. błędny prawy, ż. główna górna, w kącie tchawiczo-oskrzelowym łuk ż. nieparzystej; z tyłu przełyk. W kącie między tchawicą a przełykiem po stronie lewej n. krtaniowy wsteczny lewy; wzdłuż bocznych brzegów tchawicy łańcuch węzłów chłonnych tchawiczych.",
+        "typ": "czesc",
+        "x": [
+         "z-ramienno-glowowa-lewa",
+         "pien-ramienno-glowowy",
+         "luk-aorty",
+         "t-szyjna-wspolna",
+         "t-podobojczykowa",
+         "z-glowna-gorna",
+         "z-nieparzysta"
+        ],
+        "s": "78–79"
+       },
+       {
+        "id": "o-chrzastki-tchawicze",
+        "n": "chrząstki tchawicze",
+        "la": "cartilagines tracheales",
+        "i": "16–20 podkowiastych pierścieni chrząstki szklistej otwartych ku tyłowi (2/3–3/4 obwodu); wys. 3–4 mm, grubość 1–2 mm; pierwsza bywa krótsza, ostatnia tworzy ostrogę.",
+        "typ": "chrzastka",
+        "s": "71–72"
+       },
+       {
+        "id": "o-wiezadla-obraczkowe",
+        "n": "więzadła obrączkowe",
+        "la": "ligamenta anularia",
+        "i": "Odcinki błony włóknistej bogate we włókna sprężyste między sąsiednimi chrząstkami; przy pociąganiu wydłużają tchawicę.",
+        "typ": "wiezadlo",
+        "s": "72, 81"
+       },
+       {
+        "id": "o-sciana-bloniasta",
+        "n": "ściana błoniasta",
+        "la": "paries membranaceus",
+        "i": "Spłaszczona ściana tylna bez chrząstek; zawiera mięsień tchawiczy; błona śluzowa w podłużnych fałdach.",
+        "typ": "sciana",
+        "c": [
+         {
+          "id": "o-miesien-tchawiczy",
+          "n": "mięsień tchawiczy",
+          "la": "m. trachealis",
+          "i": "Mięśniówka gładka, głównie poprzeczna, do wewnątrz od błony włóknistej, między końcami chrząstek; skurcz zwęża światło tchawicy.",
+          "typ": "miesien",
+          "s": "72–73"
+         }
+        ],
+        "s": "70–73, 81"
+       },
+       {
+        "id": "o-blona-sluzowa-tchawicy",
+        "n": "błona śluzowa",
+        "la": "tunica mucosa",
+        "i": "Warstwa wewnętrzna: wielorzędowy nabłonek migawkowy (ruch ku krtani) z komórkami kubkowymi; podłużne włókna sprężyste nadają żółtawy odcień.",
+        "typ": "blona",
+        "c": [
+         {
+          "id": "o-gruczoly-tchawicze",
+          "n": "gruczoły tchawicze",
+          "la": "glandulae tracheales",
+          "i": "Mieszane surowiczo-śluzowe w tkance podśluzowej, także w ścianie błoniastej i między chrząstkami.",
+          "typ": "obszar",
+          "s": "73–74"
+         }
+        ],
+        "s": "71, 73"
+       },
+       {
+        "id": "o-blona-wloknista-tchawicy",
+        "n": "błona włóknista",
+        "la": "tunica fibrosa",
+        "i": "Zewnętrzna cewa ściany z podłużnymi włóknami sprężystymi; obejmuje chrząstki dwiema blaszkami; u góry przechodzi w więzadło pierścienno-tchawicze, u dołu w błonę oskrzeli.",
+        "typ": "blona",
+        "s": "71–72"
+       },
+       {
+        "id": "o-blona-zewnetrzna-tchawicy",
+        "n": "błona zewnętrzna",
+        "la": "tunica adventitia",
+        "i": "Luźna tkanka łączna obejmująca błonę włóknistą; węzły chłonne, naczynia i nerwy tchawicy.",
+        "typ": "blona",
+        "s": "71, 81"
+       },
+       {
+        "id": "o-rozdwojenie-tchawicy",
+        "n": "rozdwojenie tchawicy",
+        "la": "bifurcatio tracheae",
+        "i": "Na wysokości Th4–Th5; w rzucie na przód klatki – 2. (wydech) lub 3. (wdech) przestrzeń międzyżebrowa; z tyłu – linia międzygrzebieniowa. Przy wdechu obniża się o ok. 1 kręg. Kąt rozdwojenia 50–100°. Nad lewym przedsionkiem, z przodu przykryte t. płucną prawą.",
+        "typ": "czesc",
+        "c": [
+         {
+          "id": "o-kat-rozdwojenia",
+          "n": "kąt rozdwojenia",
+          "i": "Między oskrzelami głównymi; 50–100°; zmniejsza się przy unoszeniu krtani i opuszczaniu przepony, zwiększa przy opuszczaniu krtani i unoszeniu przepony.",
+          "typ": "kat",
+          "s": "74–75"
+         },
+         {
+          "id": "o-blona-oskrzelowo-osierdziowa",
+          "n": "błona oskrzelowo-osierdziowa",
+          "la": "membrana bronchopericardiaca",
+          "i": "Blaszka łącznotkankowa: z powierzchni przedniej rozdwojenia tchawicy i obu oskrzeli głównych do powierzchni tylnej osierdzia, ku dołowi aż do przepony, bocznie do więzadła płucnego. Umocowuje ku dołowi rozdwojenie tchawicy i oskrzela główne oraz hamuje rozstępowanie się na boki przyśrodkowych powierzchni płuc w czasie wdechu.",
+          "typ": "blona",
+          "s": "70"
+         }
+        ],
+        "s": "68–70, 79"
+       },
+       {
+        "id": "o-ostroga-tchawicy",
+        "n": "ostroga tchawicy",
+        "la": "carina tracheae",
+        "i": "Strzałkowa listewka wpuklająca się do światła między wejściami do obu oskrzeli; podłoże – wygięta ostatnia chrząstka; nabłonek wielowarstwowy płaski; zwykle przesunięta nieco w lewo. Przechodząc w przednią i tylną ścianę tchawicy poszerza się w większy przedni i mniejszy tylny trójkąt tchawicy; z trójkąta tylnego i od oskrzela lewego biegną pasma mięśniowe gładkie do ściany przełyku – m. oskrzelowo-przełykowy (m. bronchooesophageus).",
+        "typ": "czesc",
+        "s": "72, 75"
+       },
+       {
+        "id": "o-naczynia-tchawicy",
+        "n": "naczynia i nerwy tchawicy i oskrzeli",
+        "i": "Tętnice: część szyjna – t. tarczowa dolna; część piersiowa i oskrzela – od tyłu gałęzie oskrzelowe aorty piersiowej, od przodu gałęzie oskrzelowe t. piersiowej wewnętrznej. Żyły: część szyjna – ze splotu tarczowego nieparzystego do żż. tarczowych dolnych i ż. tarczowej najniższej; część piersiowa i oskrzela – żż. oskrzelowe do układu żż. nieparzystych i do ż. piersiowej wewnętrznej. Nerwy: n. błędny, n. krtaniowy wsteczny, pień współczulny.",
+        "typ": "naczynia",
+        "x": [
+         "t-tarczowa-dolna",
+         "gg-oskrzelowe",
+         "t-piersiowa-wewn--gg-oskrzelowe",
+         "t-piersiowa-wewnetrzna",
+         "z-splot-tarczowy",
+         "z-tarczowa-dolna",
+         "z-tarczowe-najnizsze",
+         "z-oskrzelowe",
+         "z-rg--oskrzelowe",
+         "z-nieparzysta",
+         "z-piersiowe-wewnetrzne"
+        ],
+        "s": "80–81"
+       }
+      ],
+      "s": "67–70, 81"
+     },
+     {
+      "id": "o-oskrzela-glowne",
+      "n": "oskrzela główne",
+      "la": "bronchi principales",
+      "i": "Od rozdwojenia tchawicy do wnęki płuca, w jamie śródpiersiowej tylnej; ku dołowi, bocznie i nieco ku tyłowi, liniami śrubowatymi; budowa jak tchawica (chrząstki podkowiaste, ściana błoniasta z mięśniówką, gruczoły oskrzelowe). Razem szersze od tchawicy.",
+      "typ": "narzad",
+      "r": "tchawica",
+      "c": [
+       {
+        "id": "o-oskrzele-glowne-prawe",
+        "n": "oskrzele główne prawe",
+        "la": "bronchus principalis dexter",
+        "i": "Krótsze (1,5–2,5 cm do odejścia oskrzela płatowego górnego), szersze (12–16 mm), bardziej strome (20–45° od płaszczyzny pośrodkowej); 5–9 chrząstek. Trafia do niego 69–75% ciał obcych. Od góry krzyżuje je łuk ż. nieparzystej, z przodu ż. główna górna i t. płucna prawa, od dołu żż. płucne prawe; ku tyłowi od niego tylko n. błędny i ż. nieparzysta (od tyłu łatwiej dostępne).",
+        "typ": "oskrzele",
+        "x": [
+         "z-nieparzysta",
+         "z-glowna-gorna",
+         "z-plucna-gorna-prawa",
+         "z-plucna-dolna-prawa"
+        ],
+        "s": "76–77, 80"
+       },
+       {
+        "id": "o-oskrzele-glowne-lewe",
+        "n": "oskrzele główne lewe",
+        "la": "bronchus principalis sinister",
+        "i": "Dłuższe (4–5 cm), węższe (10–14 mm), bardziej poziome (30–55°); 9–12 chrząstek. Biegnie pod łukiem aorty („siedzi on okrakiem na lewym oskrzelu”); od przodu krzyżuje je t. płucna lewa, od dołu żż. płucne lewe, z tyłu przełyk, n. błędny i aorta zstępująca.",
+        "typ": "oskrzele",
+        "x": [
+         "luk-aorty",
+         "aorta-piersiowa",
+         "z-plucna-gorna-lewa",
+         "z-plucna-dolna-lewa"
+        ],
+        "s": "76–77, 80"
+       }
+      ],
+      "s": "74–77"
+     },
+     {
+      "id": "o-drzewo-oskrzelowe",
+      "n": "drzewo oskrzelowe",
+      "la": "arbor bronchialis",
+      "i": "Oskrzela główne → płatowe (3 prawe, 2 lewe) → segmentowe (po 10, numerowane 1–10) → podsegmentowe → małe oskrzela (1–1,5 mm, ostatnie z chrząstką; ok. 1000) → oskrzeliki → oskrzeliki końcowe → oddechowe → przewodziki i woreczki pęcherzykowe → pęcherzyki. Podział przez rozdwojenie; tętnice płucne towarzyszą oskrzelom. Budowa ściany – 3 typy: oskrzela wielkie (główne wraz z płatowym dolnym) jak tchawica – chrząstki podkowiaste, mięśniówka tylko w ścianie błoniastej; średnie (płatowe górne i środkowe, segmentowe i podsegmentowe) i małe – chrząstki w postaci różnokształtnych płytek dokoła całego obwodu (do oskrzeli o przekroju 1 mm), błona mięśniowa tworzy okrężną warstwę do wewnątrz od chrząstek (3 warstwy: błona włóknista z chrząstkami, błona mięśniowa, błona śluzowa); z zewnątrz tkanka łączna okołooskrzelowa.",
+      "typ": "drzewo",
+      "r": "pluca",
+      "c": [
+       {
+        "id": "o-oskrzela-platowe",
+        "n": "oskrzela płatowe",
+        "la": "bronchi lobares",
+        "i": "Po stronie prawej 3, po lewej 2 – po jednym dla każdego płata; wchodząc przez wnękę stają się oskrzelami wewnątrzpłucnymi. Tylko prawe górne jest nadtętnicze, pozostałe podtętnicze.",
+        "typ": "oskrzele",
+        "c": [
+         {
+          "id": "o-op-gorne-prawe",
+          "n": "oskrzele płatowe górne prawe",
+          "la": "bronchus lobaris superior dexter",
+          "i": "Oskrzele nadtętnicze (bronchus eparterialis): odchodzi 1,5–2,5 cm od rozdwojenia, zwykle przed wnęką, nad t. płucną prawą; średnica 8 mm. Po 1–1,5 cm dzieli się na 3 oskrzela segmentowe. Pozostałe oskrzela płatowe obu płuc – oskrzela podtętnicze (bronchi hyparteriales).",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-os1-p",
+            "n": "oskrzele szczytowe",
+            "la": "bronchus segmentalis apicalis",
+            "i": "Do szczytu płuca (1).",
+            "typ": "oskrzele-seg",
+            "nr": "1",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os2-p",
+            "n": "oskrzele tylne",
+            "la": "bronchus segmentalis posterior",
+            "i": "Do tylnej części płata górnego (2).",
+            "typ": "oskrzele-seg",
+            "nr": "2",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os3-p",
+            "n": "oskrzele przednie",
+            "la": "bronchus segmentalis anterior",
+            "i": "Do przedniej części płata górnego (3); dłuższa gałąź równolegle do górnego brzegu płata środkowego ku mostkowi.",
+            "typ": "oskrzele-seg",
+            "nr": "3",
+            "s": "102–105"
+           }
+          ],
+          "s": "77, 101, 103"
+         },
+         {
+          "id": "o-op-srodkowe",
+          "n": "oskrzele płatowe środkowe",
+          "la": "bronchus lobaris medius",
+          "i": "Tylko po stronie prawej; podtętnicze; z oskrzela do płata dolnego ok. 5 cm od rozdwojenia; 2 oskrzela segmentowe.",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-os4-p",
+            "n": "oskrzele boczne",
+            "la": "bronchus segmentalis lateralis",
+            "i": "Do segmentu bocznego płata środkowego (4); dzieli się na gałąź tylną i przednią.",
+            "typ": "oskrzele-seg",
+            "nr": "4",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os5-p",
+            "n": "oskrzele przyśrodkowe",
+            "la": "bronchus segmentalis medialis",
+            "i": "Do segmentu przyśrodkowego (5); kieruje się ku dołowi.",
+            "typ": "oskrzele-seg",
+            "nr": "5",
+            "s": "102–105"
+           }
+          ],
+          "s": "77, 101, 105"
+         },
+         {
+          "id": "o-op-dolne-prawe",
+          "n": "oskrzele płatowe dolne prawe",
+          "la": "bronchus lobaris inferior dexter",
+          "i": "Przedłużenie oskrzela głównego; oskrzele od rozdwojenia tchawicy do miejsca podziału oskrzela płatowego dolnego na gałęzie skierowane ku przeponie zwane jest oskrzelem pierwotnym (pniem oskrzelowym) – oba leżą w płucach ekscentrycznie, linią łukowatą wklęsłą przyśrodkowo; podtętnicze; oddaje kolejno 5 oskrzeli segmentowych; 9 i 10 przeważnie krótkim wspólnym pniem.",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-os6-p",
+            "n": "oskrzele górne",
+            "la": "bronchus segmentalis superior",
+            "i": "Najmniejsza gałąź, ok. 0,5 cm poniżej odejścia oskrzela płatowego środkowego, ku tyłowi; do odcinka tylno-górnego płata dolnego (6).",
+            "typ": "oskrzele-seg",
+            "nr": "6",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os7-p",
+            "n": "oskrzele podstawowe przyśrodkowe",
+            "la": "bronchus segmentalis basalis medialis",
+            "i": "Czyli sercowe (cardiacus); odchodzi samodzielnie 1–1,5 cm poniżej oskrzela płatowego środkowego, przednio-przyśrodkowo – do przodu od więzadła płucnego (7).",
+            "typ": "oskrzele-seg",
+            "nr": "7",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os8-p",
+            "n": "oskrzele podstawowe przednie",
+            "la": "bronchus segmentalis basalis anterior",
+            "i": "Jedno z 3 oskrzeli podstawowych odchodzących ok. 1 cm poniżej oskrzela sercowego (8).",
+            "typ": "oskrzele-seg",
+            "nr": "8",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os9-p",
+            "n": "oskrzele podstawowe boczne",
+            "la": "bronchus segmentalis basalis lateralis",
+            "i": "Z oskrzelem 10 przeważnie wspólnym krótkim pniem (9).",
+            "typ": "oskrzele-seg",
+            "nr": "9",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os10-p",
+            "n": "oskrzele podstawowe tylne",
+            "la": "bronchus segmentalis basalis posterior",
+            "i": "Gałąź końcowa oskrzela pierwotnego (10).",
+            "typ": "oskrzele-seg",
+            "nr": "10",
+            "s": "102–105"
+           }
+          ],
+          "s": "101, 105"
+         },
+         {
+          "id": "o-op-gorne-lewe",
+          "n": "oskrzele płatowe górne lewe",
+          "la": "bronchus lobaris superior sinister",
+          "i": "Największa regularność; podtętnicze (pod t. płucną lewą), 8–10 mm; odchodzi 4–5 cm od rozdwojenia; po ok. 1,5 cm dzieli się na gałąź górną i dolną.",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-galaz-gorna-l",
+            "n": "gałąź górna",
+            "la": "ramus superior",
+            "i": "Dzieli się na 3 oskrzela segmentowe: przednie (3) i gałąź wstępującą, która dzieli się na szczytowe (1) i tylne (2). Obraz jej rozgałęzienia odpowiada mniej więcej obrazowi rozgałęzienia prawego oskrzela płatowego górnego – bez wniosków co do homologii.",
+            "typ": "oskrzele",
+            "c": [
+             {
+              "id": "o-galaz-wstepujaca-l",
+              "n": "gałąź wstępująca",
+              "la": "bronchus segmentalis apicoposterior",
+              "i": "Krótki wspólny pień oskrzeli 1 i 2 (oskrzela lewe 1 i 2 odchodzą przeważnie wspólnym pniem); po krótkim przebiegu dzieli się na oskrzele szczytowe (1) i oskrzele tylne (2).",
+              "typ": "oskrzele",
+              "c": [
+               {
+                "id": "o-os1-l",
+                "n": "oskrzele szczytowe",
+                "la": "bronchus segmentalis apicalis",
+                "i": "Z gałęzi wstępującej, wspólnie z tylnym (2) krótkim pniem; do szczytu płuca (1).",
+                "typ": "oskrzele-seg",
+                "nr": "1",
+                "s": "102–105"
+               },
+               {
+                "id": "o-os2-l",
+                "n": "oskrzele tylne",
+                "la": "bronchus segmentalis posterior",
+                "i": "Z gałęzi wstępującej; zaopatruje także tylno-dolny odcinek szczytu (2).",
+                "typ": "oskrzele-seg",
+                "nr": "2",
+                "s": "102–105"
+               }
+              ],
+              "s": "102–103"
+             },
+             {
+              "id": "o-os3-l",
+              "n": "oskrzele przednie",
+              "la": "bronchus segmentalis anterior",
+              "i": "Odchodzi od gałęzi górnej obok gałęzi wstępującej (3).",
+              "typ": "oskrzele-seg",
+              "nr": "3",
+              "s": "102–105"
+             }
+            ],
+            "s": "102–103"
+           },
+           {
+            "id": "o-galaz-dolna-l",
+            "n": "gałąź dolna",
+            "la": "ramus inferior",
+            "i": "Gałąź języczkowa (lingularis); zaopatruje część płata odpowiadającą płatowi środkowemu prawemu; dzieli się na 2 oskrzela języczka.",
+            "typ": "oskrzele",
+            "c": [
+             {
+              "id": "o-os4-l",
+              "n": "oskrzele języczka górne",
+              "la": "bronchus segmentalis lingularis superior",
+              "i": "Do górnego segmentu języczka (4).",
+              "typ": "oskrzele-seg",
+              "nr": "4",
+              "s": "102–105"
+             },
+             {
+              "id": "o-os5-l",
+              "n": "oskrzele języczka dolne",
+              "la": "bronchus segmentalis lingularis inferior",
+              "i": "Do dolnego segmentu języczka (5).",
+              "typ": "oskrzele-seg",
+              "nr": "5",
+              "s": "102–105"
+             }
+            ],
+            "s": "103"
+           }
+          ],
+          "s": "101–103"
+         },
+         {
+          "id": "o-op-dolne-lewe",
+          "n": "oskrzele płatowe dolne lewe",
+          "la": "bronchus lobaris inferior sinister",
+          "i": "Przedłużenie oskrzela głównego lewego (razem z nim – oskrzele pierwotne, pień oskrzelowy); podtętnicze; 5 oskrzeli segmentowych. Różni się od prawego głównie oskrzelem przyśrodkowym (7), które odchodzi wspólnie z podstawowym przednim (8); 9 i 10 często wspólnym pniem; w rtg zwykle 3 oskrzela ku przeponie.",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-os6-l",
+            "n": "oskrzele górne",
+            "la": "bronchus segmentalis superior",
+            "i": "Do górnej, tylnej części płata dolnego (6).",
+            "typ": "oskrzele-seg",
+            "nr": "6",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os7-l",
+            "n": "oskrzele podstawowe przyśrodkowe",
+            "la": "bronchus segmentalis basalis medialis",
+            "i": "Sercowe (cardiacus); przeważnie nie samodzielnie, lecz wspólnie z oskrzelem 8, oddziela się po 1–1,5 cm; słabsze niż prawe (7).",
+            "typ": "oskrzele-seg",
+            "nr": "7",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os8-l",
+            "n": "oskrzele podstawowe przednie",
+            "la": "bronchus segmentalis basalis anterior",
+            "i": "Wspólny pień z oskrzelem przyśrodkowym (7); wkrótce dzieli się na 2 gałęzie (8).",
+            "typ": "oskrzele-seg",
+            "nr": "8",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os9-l",
+            "n": "oskrzele podstawowe boczne",
+            "la": "bronchus segmentalis basalis lateralis",
+            "i": "Z oskrzelem 10 często wspólnym krótkim pniem (9).",
+            "typ": "oskrzele-seg",
+            "nr": "9",
+            "s": "102–105"
+           },
+           {
+            "id": "o-os10-l",
+            "n": "oskrzele podstawowe tylne",
+            "la": "bronchus segmentalis basalis posterior",
+            "i": "Do tylnej części podstawy płata dolnego (10).",
+            "typ": "oskrzele-seg",
+            "nr": "10",
+            "s": "102–105"
+           }
+          ],
+          "s": "101, 105"
+         }
+        ],
+        "s": "77, 101"
+       },
+       {
+        "id": "o-oskrzeliki",
+        "n": "oskrzeliki",
+        "la": "bronchioli",
+        "i": "Z najmniejszych oskrzeli (1–1,5 mm) po 4–5 podziałach w obrębie zrazika; bez chrząstek, nabłonek migawkowy; światło 0,5–1 mm.",
+        "typ": "oskrzele",
+        "c": [
+         {
+          "id": "o-oskrzeliki-koncowe",
+          "n": "oskrzeliki końcowe",
+          "la": "bronchioli terminales",
+          "i": "Z ostatniego podziału oskrzelików; ok. 10 000 w obu płucach; każdy dzieli się dychotomicznie na 2 oskrzeliki oddechowe.",
+          "typ": "oskrzele",
+          "c": [
+           {
+            "id": "o-drzewo-pecherzykowe",
+            "n": "drzewo pęcherzykowe",
+            "la": "arbor alveolaris",
+            "i": "Rozgałęzienia oskrzelika końcowego wysłane pęcherzykami: oskrzeliki oddechowe, przewodziki i woreczki pęcherzykowe z pęcherzykami – tworzą grono.",
+            "typ": "drzewo",
+            "c": [
+             {
+              "id": "o-oskrzeliki-oddechowe",
+              "n": "oskrzeliki oddechowe",
+              "la": "bronchioli respiratorii",
+              "i": "Czyli pęcherzykowe; 0,3 mm; w ścianie pojedyncze pęcherzyki; dzielą się dwukrotnie (I, II, III rzędu); ok. 150 000 w obu płucach.",
+              "typ": "oskrzele",
+              "c": [
+               {
+                "id": "o-przewodziki-pecherzykowe",
+                "n": "przewodziki pęcherzykowe",
+                "la": "ductuli alveolares",
+                "i": "2–9 z każdego końcowego oskrzelika oddechowego; bez nabłonka migawkowego, ściany gęsto usiane pęcherzykami.",
+                "typ": "przewod",
+                "c": [
+                 {
+                  "id": "o-woreczki-pecherzykowe",
+                  "n": "woreczki pęcherzykowe",
+                  "la": "sacculi alveolares",
+                  "i": "Końcowe odcinki drogi oddechowej – rozdwojenia końców przewodzików; pęcherzyki na całej powierzchni.",
+                  "typ": "przewod",
+                  "c": [
+                   {
+                    "id": "o-pecherzyki-plucne",
+                    "n": "pęcherzyki płucne",
+                    "la": "alveoli pulmonis",
+                    "i": "Kształt zbliżony do półkuli, 150–250 µm; 300–400 mln (Hayek); powierzchnia oddechowa ok. 30 m² w wydechu do 100 m² w głębokim wdechu; ściana – gęsta sieć naczyń włosowatych, przegrody międzypęcherzykowe.",
+                    "typ": "obszar",
+                    "c": [
+                     {
+                      "id": "o-przegroda-miedzypecherzykowa",
+                      "n": "przegroda międzypęcherzykowa",
+                      "la": "septum interalveolare",
+                      "i": "Wspólna ściana sąsiednich pęcherzyków z siecią naczyń włosowatych.",
+                      "typ": "blona",
+                      "s": "100, 118"
+                     }
+                    ],
+                    "s": "82, 100, 118–119"
+                   }
+                  ],
+                  "s": "100, 118"
+                 }
+                ],
+                "s": "100, 118"
+               }
+              ],
+              "s": "100, 117"
+             }
+            ],
+            "s": "100, 115–116"
+           }
+          ],
+          "s": "100, 117"
+         }
+        ],
+        "s": "100, 116–117, 135"
+       }
+      ],
+      "s": "74, 82, 96, 98–105, 135"
+     }
+    ],
+    "s": "2–3"
+   },
+   {
+    "id": "o-pluca",
+    "n": "płuca",
+    "la": "pulmones",
+    "i": "W jamie klatki piersiowej, oddzielone śródpiersiem; razem kształt stożka obejmującego serce; zawieszone na korzeniu płuca. Wys. ok. 25 cm; masa obu ok. 1350 g (mężczyzna), 1050 g (kobieta). 2 powierzchnie, szczyt, podstawa, 3 brzegi; płaty → segmenty → zraziki → grona → pęcherzyki. Nerwy płuc: n. błędny (gałęzie oskrzelowe przednie i silniejsze tylne – na przedniej i tylnej ścianie oskrzela splot płucny przedni i splot płucny tylny), włókna współczulne (ze zwoju szyjno-piersiowego i części piersiowej pnia współczulnego) i przypuszczalnie n. przeponowy. N. błędny kurczy mięśniówkę oskrzeli i rozszerza naczynia, włókna współczulne działają antagonistycznie.",
+    "typ": "narzad",
+    "r": "pluca",
+    "c": [
+     {
+      "id": "o-pluco-prawe",
+      "n": "płuco prawe",
+      "i": "Większe i szersze (ok. 870 cm³), nieco niższe (wątroba); 3 płaty – szczelina skośna i pozioma; 10 segmentów. Na stronie śródpiersiowej bruzdy dla ż. głównej górnej, ż. ramienno-głowowej prawej, t. podobojczykowej prawej, ż. nieparzystej i przełyku oraz wgłębienie dla ż. głównej dolnej.",
+      "typ": "narzad",
+      "c": [
+       {
+        "id": "o-plat-gorny-p",
+        "n": "płat górny",
+        "la": "lobus superior",
+        "i": "Płuca prawego; powyżej szczeliny poziomej i skośnej; 3 segmenty (1–3); oskrzele nadtętnicze.",
+        "typ": "plat",
+        "c": [
+         {
+          "id": "o-s1-p",
+          "n": "segment szczytowy",
+          "la": "segmentum apicale",
+          "i": "Zajmuje szczyt płuca (1).",
+          "typ": "segment",
+          "nr": "1",
+          "s": "103, 112"
+         },
+         {
+          "id": "o-s2-p",
+          "n": "segment tylny",
+          "la": "segmentum posterius",
+          "i": "Tylna część płata górnego, od dołu szczelina skośna (2).",
+          "typ": "segment",
+          "nr": "2",
+          "s": "103, 112"
+         },
+         {
+          "id": "o-s3-p",
+          "n": "segment przedni",
+          "la": "segmentum anterius",
+          "i": "Poniżej 1 i do przodu od 2; od dołu odgranicza go szczelina pozioma (3).",
+          "typ": "segment",
+          "nr": "3",
+          "s": "103, 112"
+         }
+        ],
+        "s": "89, 106"
+       },
+       {
+        "id": "o-plat-srodkowy",
+        "n": "płat środkowy",
+        "la": "lobus medius",
+        "i": "Tylko w płucu prawym; najmniejszy; na powierzchni żebrowej trójkąt wierzchołkiem ku rozwidleniu szczelin; ok. 1/3 powierzchni przeponowej płuca prawego. Bardzo zmienny.",
+        "typ": "plat",
+        "c": [
+         {
+          "id": "o-s4-p",
+          "n": "segment boczny",
+          "la": "segmentum laterale",
+          "i": "Graniczy z przyśrodkowym linią mniej więcej pionową (4).",
+          "typ": "segment",
+          "nr": "4",
+          "s": "105, 112–113"
+         },
+         {
+          "id": "o-s5-p",
+          "n": "segment przyśrodkowy",
+          "la": "segmentum mediale",
+          "i": "Przyśrodkowa część płata środkowego (5).",
+          "typ": "segment",
+          "nr": "5",
+          "s": "105, 112–113"
+         }
+        ],
+        "s": "89, 106–107"
+       },
+       {
+        "id": "o-plat-dolny-p",
+        "n": "płat dolny",
+        "la": "lobus inferior",
+        "i": "Płuca prawego; największy; poniżej i ku tyłowi od szczeliny skośnej; ok. 2/3 powierzchni przeponowej; 5 segmentów (6–10).",
+        "typ": "plat",
+        "c": [
+         {
+          "id": "o-s6-p",
+          "n": "segment górny",
+          "la": "segmentum superius",
+          "i": "Bardzo zmienny; górny i tylny odcinek płata dolnego, od góry i przyśrodkowo szczelina skośna (6).",
+          "typ": "segment",
+          "nr": "6",
+          "s": "105, 113"
+         },
+         {
+          "id": "o-s7-p",
+          "n": "segment podstawowy przyśrodkowy",
+          "la": "segmentum basale mediale",
+          "i": "Zwany również sercowym (cardiacum); po prawej większy; nieraz odgraniczony szczeliną dodatkową (płat dodatkowy dolny) (7).",
+          "typ": "segment",
+          "nr": "7",
+          "s": "105, 113"
+         },
+         {
+          "id": "o-s8-p",
+          "n": "segment podstawowy przedni",
+          "la": "segmentum basale anterius",
+          "i": "Część podstawy płata dolnego z powierzchnią przeponową (8).",
+          "typ": "segment",
+          "nr": "8",
+          "s": "105, 114"
+         },
+         {
+          "id": "o-s9-p",
+          "n": "segment podstawowy boczny",
+          "la": "segmentum basale laterale",
+          "i": "Część podstawy płata dolnego z powierzchnią przeponową (9).",
+          "typ": "segment",
+          "nr": "9",
+          "s": "105, 114"
+         },
+         {
+          "id": "o-s10-p",
+          "n": "segment podstawowy tylny",
+          "la": "segmentum basale posterius",
+          "i": "Część podstawy płata dolnego z powierzchnią przeponową (10).",
+          "typ": "segment",
+          "nr": "10",
+          "s": "105, 114"
+         }
+        ],
+        "s": "89, 106"
+       },
+       {
+        "id": "o-szczelina-pozioma",
+        "n": "szczelina pozioma",
+        "la": "fissura horizontalis",
+        "i": "Tylko w płucu prawym, odgałęzienie szczeliny skośnej: od linii pachowej środkowej (4. przestrzeń międzyżebrowa) do przodu mniej więcej wzdłuż 4. żebra; przecina brzeg przedni na poziomie końca mostkowego 4. chrząstki żebrowej; na powierzchni śródpiersiowej do przedniego brzegu wnęki. Szczególnie zmienna.",
+        "typ": "linia",
+        "s": "89, 106, 108"
+       },
+       {
+        "id": "o-bruzda-zgg",
+        "n": "bruzda dla żyły głównej górnej",
+        "i": "Dość słaba i zmienna, ku górze od wycisku sercowego.",
+        "typ": "bruzda",
+        "x": [
+         "z-glowna-gorna"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-zrgp",
+        "n": "bruzda dla żyły ramienno-głowowej prawej",
+        "i": "Przedłużenie bruzdy dla ż. głównej górnej ku górze.",
+        "typ": "bruzda",
+        "x": [
+         "z-ramienno-glowowa-prawa"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-tpp",
+        "n": "bruzda dla tętnicy podobojczykowej prawej",
+        "i": "Ku tyłowi od bruzdy dla ż. ramienno-głowowej prawej, ku szczytowi.",
+        "typ": "bruzda",
+        "x": [
+         "t-podobojczykowa-prawa"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-znp",
+        "n": "bruzda dla żyły nieparzystej",
+        "i": "Łukowato tuż nad wnęką i ku tyłowi od niej.",
+        "typ": "bruzda",
+        "x": [
+         "z-nieparzysta"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-przelyk",
+        "n": "bruzda dla przełyku",
+        "i": "Pionowa, między bruzdą ż. nieparzystej a wnęką i więzadłem płucnym; stosunek przełyku do płuca prawego ściślejszy niż do lewego.",
+        "typ": "bruzda",
+        "s": "93"
+       },
+       {
+        "id": "o-wglebienie-zgd",
+        "n": "wgłębienie dla ż. głównej dolnej",
+        "i": "Do przodu od bruzdy przełykowej i od więzadła płucnego.",
+        "typ": "bruzda",
+        "x": [
+         "z-glowna-dolna"
+        ],
+        "s": "93"
+       }
+      ],
+      "s": "86, 89, 93, 106"
+     },
+     {
+      "id": "o-pluco-lewe",
+      "n": "płuco lewe",
+      "i": "Węższe (serce), nieco wyższe; ok. 740 cm³; 2 płaty – szczelina skośna; języczek i wcięcie sercowe; 10 segmentów. Na stronie śródpiersiowej bruzdy dla łuku aorty, t. podobojczykowej lewej, ż. ramienno-głowowej lewej i aorty zstępującej. Nieraz (nie rysowany): wycisk przełykowy do przodu od dolnego odcinka bruzdy dla aorty zstępującej.",
+      "typ": "narzad",
+      "c": [
+       {
+        "id": "o-plat-gorny-l",
+        "n": "płat górny",
+        "la": "lobus superior",
+        "i": "Płuca lewego; powyżej i do przodu od szczeliny skośnej: szczyt, brzeg przedni, znaczna część powierzchni żebrowej i śródpiersiowej; przednio-dolny odcinek – języczek; 5 segmentów (1–5).",
+        "typ": "plat",
+        "c": [
+         {
+          "id": "o-s1-l",
+          "n": "segment szczytowy",
+          "la": "segmentum apicale",
+          "i": "Zajmuje szczyt płuca; oskrzela 1 i 2 odchodzą po lewej przeważnie wspólnym pniem (1).",
+          "typ": "segment",
+          "nr": "1",
+          "s": "103, 112"
+         },
+         {
+          "id": "o-s2-l",
+          "n": "segment tylny",
+          "la": "segmentum posterius",
+          "i": "Tylna część płata górnego, od dołu szczelina skośna (2).",
+          "typ": "segment",
+          "nr": "2",
+          "s": "103, 112"
+         },
+         {
+          "id": "o-s3-l",
+          "n": "segment przedni",
+          "la": "segmentum anterius",
+          "i": "Poniżej 1 i do przodu od 2; po lewej przylega do górnego segmentu języczka (3).",
+          "typ": "segment",
+          "nr": "3",
+          "s": "103, 112"
+         },
+         {
+          "id": "o-jezyczek",
+          "n": "języczek",
+          "la": "lingula",
+          "i": "Przednio-dolna cienka wypustka płata górnego lewego (skośna szczelina, wcięcie sercowe), przeważnie do przepony („liże” przeponę); odpowiada płatowi środkowemu prawemu.",
+          "typ": "czesc",
+          "c": [
+           {
+            "id": "o-s4-l",
+            "n": "segment języczka górny",
+            "la": "segmentum lingulare superius",
+            "i": "Górny segment języczka (4); graniczy z dolnym linią mniej więcej poziomą.",
+            "typ": "segment",
+            "nr": "4",
+            "s": "103, 112"
+           },
+           {
+            "id": "o-s5-l",
+            "n": "segment języczka dolny",
+            "la": "segmentum lingulare inferius",
+            "i": "Dolny segment języczka (5).",
+            "typ": "segment",
+            "nr": "5",
+            "s": "103, 112"
+           }
+          ],
+          "s": "94, 106–107"
+         }
+        ],
+        "s": "89, 106"
+       },
+       {
+        "id": "o-plat-dolny-l",
+        "n": "płat dolny",
+        "la": "lobus inferior",
+        "i": "Płuca lewego; poniżej i ku tyłowi od szczeliny skośnej: prawie cała podstawa (bez języczka), część powierzchni żebrowej, większa część brzegu tylnego; 5 segmentów (6–10).",
+        "typ": "plat",
+        "c": [
+         {
+          "id": "o-s6-l",
+          "n": "segment górny",
+          "la": "segmentum superius",
+          "i": "Górny i tylny odcinek płata dolnego (6).",
+          "typ": "segment",
+          "nr": "6",
+          "s": "105, 113"
+         },
+         {
+          "id": "o-s7-l",
+          "n": "segment podstawowy przyśrodkowy",
+          "la": "segmentum basale mediale",
+          "i": "Sercowy; po lewej mniejszy (słabsze oskrzele 7); wg niektórych tylko odmiana (7).",
+          "typ": "segment",
+          "nr": "7",
+          "s": "105, 113"
+         },
+         {
+          "id": "o-s8-l",
+          "n": "segment podstawowy przedni",
+          "la": "segmentum basale anterius",
+          "i": "Część podstawy płata dolnego (8).",
+          "typ": "segment",
+          "nr": "8",
+          "s": "105, 114"
+         },
+         {
+          "id": "o-s9-l",
+          "n": "segment podstawowy boczny",
+          "la": "segmentum basale laterale",
+          "i": "Część podstawy płata dolnego (9).",
+          "typ": "segment",
+          "nr": "9",
+          "s": "105, 114"
+         },
+         {
+          "id": "o-s10-l",
+          "n": "segment podstawowy tylny",
+          "la": "segmentum basale posterius",
+          "i": "Część podstawy płata dolnego (10).",
+          "typ": "segment",
+          "nr": "10",
+          "s": "105, 114"
+         }
+        ],
+        "s": "89, 106"
+       },
+       {
+        "id": "o-wciecie-sercowe",
+        "n": "wcięcie sercowe",
+        "la": "incisura cardiaca",
+        "i": "Na brzegu przednim płuca lewego na wysokości 4.–5. przestrzeni międzychrzęstnej – brzeg odsunięty przez serce wypukla się w lewo.",
+        "typ": "linia",
+        "s": "95, 134, 153"
+       },
+       {
+        "id": "o-bruzda-luk-aorty",
+        "n": "bruzda dla łuku aorty",
+        "i": "Bardzo wyraźna, łukowato bezpośrednio nad wnęką.",
+        "typ": "bruzda",
+        "x": [
+         "luk-aorty"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-tpl",
+        "n": "bruzda dla tętnicy podobojczykowej lewej",
+        "i": "Od bruzdy łuku aorty ku szczytowi płuca.",
+        "typ": "bruzda",
+        "x": [
+         "t-podobojczykowa"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-zrgl",
+        "n": "bruzda dla żyły ramienno-głowowej lewej",
+        "la": "sulcus v. brachiocephalicae sinistrae",
+        "i": "Słaba, równolegle do bruzdy t. podobojczykowej i do przodu od niej.",
+        "typ": "bruzda",
+        "x": [
+         "z-ramienno-glowowa-lewa"
+        ],
+        "s": "93"
+       },
+       {
+        "id": "o-bruzda-aorty-zstepujacej",
+        "n": "bruzda dla aorty zstępującej",
+        "la": "sulcus aorticus",
+        "i": "Przedłużenie bruzdy łuku aorty pionowo ku dołowi, do tyłu od wnęki i więzadła płucnego.",
+        "typ": "bruzda",
+        "x": [
+         "aorta-piersiowa"
+        ],
+        "s": "93"
+       }
+      ],
+      "s": "86, 89, 93, 95, 106"
+     },
+     {
+      "id": "o-szczyt-pluca",
+      "n": "szczyt płuca",
+      "la": "apex pulmonis",
+      "i": "Zaokrąglony, tępy; wypełnia osklepek opłucnej w dole nadobojczykowym większym; z przodu 3–5 cm nad obojczykiem, z tyłu nie przekracza głowy I żebra. Sąsiedztwo: mm. pochyłe, t. i ż. podobojczykowa, splot ramienny; nad nim t. międzyżebrowa najwyższa.",
+      "typ": "czesc",
+      "x": [
+       "t-podobojczykowa",
+       "t-miedzyzebrowa-najwyzsza",
+       "t-piersiowa-wewnetrzna",
+       "t-podobojczykowa-prawa",
+       "z-podobojczykowa",
+       "z-podobojczykowa-prawa"
+      ],
+      "s": "93–94"
+     },
+     {
+      "id": "o-podstawa-pluca",
+      "n": "podstawa płuca",
+      "la": "basis pulmonis",
+      "i": "Albo powierzchnia przeponowa (facies diaphragmatica); silnie wklęsła, półksiężycowata. Prawa nad prawym płatem wątroby; lewa nad lewym płatem wątroby, dnem żołądka i śledzioną. Lewa – głównie płat dolny i języczek; prawa – płat środkowy z przodu, dolny z tyłu.",
+      "typ": "powierzchnia",
+      "s": "94"
+     },
+     {
+      "id": "o-powierzchnia-zebrowa",
+      "n": "powierzchnia żebrowa",
+      "la": "facies costalis",
+      "i": "Albo boczna; największa, wypukła, do przodu, bocznie i ku tyłowi; graniczy ze ścianą klatki przez opłucną płucną, jamę opłucnej i opłucną ścienną.",
+      "typ": "powierzchnia",
+      "s": "91–92"
+     },
+     {
+      "id": "o-powierzchnia-srodpiersiowa",
+      "n": "powierzchnia śródpiersiowa",
+      "la": "facies mediastinalis",
+      "i": "Albo przyśrodkowa; mniejsza, wklęsła; leży na niej wnęka; narządy śródpiersia żłobią bruzdy i wgłębienia (widoczne po utrwaleniu).",
+      "typ": "powierzchnia",
+      "c": [
+       {
+        "id": "o-czesc-kregowa",
+        "n": "część kręgowa",
+        "la": "pars vertebralis",
+        "i": "Tylna część powierzchni przyśrodkowej (do tyłu od wnęki i więzadła płucnego), przylega do kręgosłupa.",
+        "typ": "czesc",
+        "s": "92"
+       },
+       {
+        "id": "o-czesc-srodpiersiowa-pluca",
+        "n": "część śródpiersiowa",
+        "la": "pars mediastinalis",
+        "i": "Przednia część powierzchni przyśrodkowej z wyciskiem sercowym.",
+        "typ": "czesc",
+        "s": "92"
+       }
+      ],
+      "s": "92–93, 134"
+     },
+     {
+      "id": "o-brzeg-przedni",
+      "n": "brzeg przedni",
+      "la": "margo anterior",
+      "i": "Cienki, prawie ostry, krótki; po prawej prawie pionowy, po lewej z wcięciem sercowym. W rzucie (wydech): prawy – wzdłuż prawego brzegu mostka od 2. do 6. chrząstki żebrowej; lewy – nieco przyśrodkowo od brzegu mostka do 4. chrząstki, dalej wcięciem sercowym do 6. chrząstki. Podczas wdechu wypełnia zachyłek żebrowo-śródpiersiowy przedni (po lewej poniżej 4. żebra niecałkowicie).",
+      "typ": "linia",
+      "s": "95, 134, 152–154"
+     },
+     {
+      "id": "o-brzeg-tylny",
+      "n": "brzeg tylny",
+      "la": "margo posterior",
+      "i": "Gruby, zaokrąglony; wypełnia głęboką bruzdę płucną klatki po obu stronach kręgosłupa.",
+      "typ": "linia",
+      "s": "95, 134"
+     },
+     {
+      "id": "o-brzeg-dolny",
+      "n": "brzeg dolny",
+      "la": "margo inferior",
+      "i": "Ostry na wypukłości podstawy (wnika do zachyłka żebrowo-przeponowego), tępy przyśrodkowo. W rzucie (wydech): linia sutkowa – 6. chrząstka żebrowa, pachowa – 8. żebro, łopatkowa – 10. żebro, kręgosłup – wyrostek kolczysty Th10 (11); we wdechu o ok. 1 żebro niżej; po lewej nieco niżej.",
+      "typ": "linia",
+      "s": "95, 134, 154, 162"
+     },
+     {
+      "id": "o-wneka-pluca",
+      "n": "wnęka płuca",
+      "la": "hilus pulmonis",
+      "i": "Wgłębienie na powierzchni śródpiersiowej, bliżej brzegu tylnego, w połowie wysokości; ok. 5 × 4 cm, głęb. ok. 2 cm; węzły chłonne i twory korzenia płuca.",
+      "typ": "czesc",
+      "s": "92, 95"
+     },
+     {
+      "id": "o-korzen-pluca",
+      "n": "korzeń płuca",
+      "la": "radix pulmonis",
+      "i": "Oskrzela, t. płucna, 2 żż. płucne, gałęzie i żż. oskrzelowe, naczynia chłonne, splot płucny – objęte opłucną. Na wysokości Th5–Th7. Od przodu do tyłu (obie strony): ż. płucna górna, t. płucna, oskrzele. Od góry: po prawej – oskrzele nadtętnicze, t. płucna, oskrzele podtętnicze, ż. płucna dolna; po lewej – t. płucna, oskrzele, ż. płucna dolna. Do przodu n. przeponowy, do tyłu n. błędny; prawy za ż. główną górną, pod łukiem ż. nieparzystej; lewy pod łukiem aorty, do przodu od aorty zstępującej.",
+      "typ": "czesc",
+      "x": [
+       "z-plucna-gorna-prawa",
+       "z-plucna-dolna-prawa",
+       "z-plucna-gorna-lewa",
+       "z-plucna-dolna-lewa",
+       "gg-oskrzelowe",
+       "z-oskrzelowe",
+       "z-nieparzysta",
+       "luk-aorty",
+       "z-glowna-gorna",
+       "aorta-piersiowa"
+      ],
+      "s": "88, 95–96",
+      "c": [
+       {
+        "id": "o-splot-plucny",
+        "n": "splot płucny",
+        "la": "plexus pulmonalis",
+        "i": "Przedni i tylny, na przedniej i tylnej ścianie oskrzela; z gałęzi oskrzelowych nerwu błędnego i włókien współczulnych. Tylny jest silniejszy; sploty obu stron łączą się na rozdwojeniu tchawicy, a gałęzie wnikają wzdłuż oskrzeli aż do oskrzelików.",
+        "typ": "naczynia",
+        "s": "127"
+       }
+      ]
+     },
+     {
+      "id": "o-szczelina-skosna",
+      "n": "szczelina skośna",
+      "la": "fissura obliqua",
+      "i": "W obu płucach: z tyłu na wysokości wyrostka kolczystego Th3 – krzyżuje brzeg tylny ok. 6 cm poniżej szczytu (linia międzygrzebieniowa, wysokość rozdwojenia tchawicy), ku dołowi i do przodu do brzegu dolnego w linii przymostkowej na 6. żebrze; na powierzchni śródpiersiowej rozpoczyna się na górno-tylnym brzegu wnęki, a kończy na jej dolnym brzegu (opis płuca lewego; na prawym przebiega na ogół podobnie). W rzucie na klatkę: od wyrostka kolczystego Th3 wzdłuż 4. żebra, linia pachowa – 4. przestrzeń międzyżebrowa, linia sutkowa – 5. przestrzeń, linia przymostkowa – chrząstka 6. żebra.",
+      "typ": "linia",
+      "s": "88–89, 105–106"
+     },
+     {
+      "id": "o-powierzchnie-miedzyplatowe",
+      "n": "powierzchnie międzypłatowe",
+      "la": "facies interlobares",
+      "i": "Przylegające do siebie powierzchnie płatów wewnątrz szczelin, pokryte opłucną płucną – płaty przesuwają się względem siebie.",
+      "typ": "powierzchnia",
+      "s": "89"
+     },
+     {
+      "id": "o-wycisk-sercowy",
+      "n": "wycisk sercowy",
+      "la": "impressio cardiaca",
+      "i": "Głęboka wklęsłość do przodu od wnęki i więzadła płucnego – serce w osierdziu; znacznie głębszy na płucu lewym (komora lewa, uszko lewe), po prawej przedsionek prawy.",
+      "typ": "bruzda",
+      "s": "92–93, 134"
+     },
+     {
+      "id": "o-segmenty",
+      "n": "segmenty oskrzelowo-płucne",
+      "la": "segmenta bronchopulmonalia",
+      "i": "Części płatów zaopatrzone każda jednym oskrzelem segmentowym; po 10 w płucu, numerowane 1–10 jak ich oskrzela i tak samo nazwane. Stożki lub piramidy wierzchołkiem ku wnęce; częściowo przedzielone przegrodami międzysegmentowymi (w nich większe żyły); granice uwidacznia nastrzyknięcie lub podwiązanie oskrzela segmentowego.",
+      "typ": "linia",
+      "s": "89, 112–114"
+     },
+     {
+      "id": "o-zraziki-plucne",
+      "n": "zraziki płucne",
+      "la": "lobuli pulmonis",
+      "i": "Małe odcinki miąższu odgraniczone przegrodami międzyzrazikowymi; zewnętrzne gruszkowate lub piramidowe, podstawą pod opłucną (zarys oczek barwnika płucnego); na powierzchni żebrowej ok. 1 × 1,5–2 cm.",
+      "typ": "obszar",
+      "c": [
+       {
+        "id": "o-grona",
+        "n": "grona",
+        "la": "acini",
+        "i": "Podstawowa jednostka anatomiczna i czynnościowa płuca: rozgałęzienia obu oskrzelików oddechowych jednego oskrzelika końcowego; spłaszczony stożek ok. 2 mm wysokości.",
+        "typ": "obszar",
+        "s": "82, 90, 100, 115–116"
+       }
+      ],
+      "s": "89, 114–115"
+     },
+     {
+      "id": "o-przegrody-miedzyzrazikowe",
+      "n": "przegrody międzyzrazikowe",
+      "la": "septa interlobularia",
+      "i": "Z wiotkiej tkanki łącznej, wcinają się niecałkowicie; w nich żyły i naczynia chłonne; umożliwiają przesuwanie się zrazików.",
+      "typ": "linia",
+      "s": "89–90, 116"
+     },
+     {
+      "id": "o-naczynia-pluc",
+      "n": "naczynia płuc",
+      "i": "Dwa układy: naczynia płucne (krew czynnościowa – vasa publica) i naczynia oskrzelowe (krew odżywcza – vasa privata); oba się zespalają.",
+      "typ": "naczynia",
+      "c": [
+       {
+        "id": "o-naczynia-plucne",
+        "n": "naczynia płucne",
+        "la": "vasa publica",
+        "i": "Pień płucny i żyły płucne przeprowadzają przez płuca krew czynnościową dla całego ustroju – oddaje ona bezwodnik kwasu węglowego i zaopatruje się w tlen; także aparat podporowy płuca.",
+        "typ": "naczynia",
+        "c": [
+         {
+          "id": "o-pien-plucny",
+          "n": "pień płucny",
+          "la": "truncus pulmonalis",
+          "i": "Z prawej komory prowadzi krew „zużytą”; po lewej stronie aorty wstępującej skośnie ku górze, w lewo i ku tyłowi; pod łukiem aorty dzieli się na t. płucną prawą i lewą; średnica 30 mm.",
+          "typ": "tetnica",
+          "s": "120"
+         },
+         {
+          "id": "o-t-plucna-prawa",
+          "n": "tętnica płucna prawa",
+          "la": "a. pulmonalis dextra",
+          "i": "24 mm; prawie poziomo w prawo, ku tyłowi od aorty wstępującej i ż. głównej górnej, do przodu od oskrzela prawego; między łukiem aorty a tchawicą przykrywa rozdwojenie; krzyżuje oskrzele główne poniżej oskrzela płatowego górnego.",
+          "typ": "tetnica",
+          "c": [
+           {
+            "id": "o-czesc-miedzyplatowa-p",
+            "n": "część międzypłatowa",
+            "la": "pars interlobaris",
+            "i": "Odcinek t. płucnej prawej w okolicy szczelin aż do odejścia gałęzi płata dolnego; z niej słabsze gałęzie tylne płata górnego i gałąź płata środkowego.",
+            "typ": "czesc",
+            "s": "120–121"
+           }
+          ],
+          "s": "77, 79–80, 95, 120–121"
+         },
+         {
+          "id": "o-t-plucna-lewa",
+          "n": "tętnica płucna lewa",
+          "la": "a. pulmonalis sinistra",
+          "i": "20 mm; ku górze, ku tyłowi i w lewo, do przodu od oskrzela lewego i aorty zstępującej; krzyżuje od góry oskrzele główne lewe – oskrzele płatowe górne lewe przechodzi pod tętnicą (bronchus hyparterialis).",
+          "typ": "tetnica",
+          "c": [
+           {
+            "id": "o-czesc-miedzyplatowa-l",
+            "n": "część międzypłatowa",
+            "la": "pars interlobaris",
+            "i": "Odcinek t. płucnej lewej aż do miejsca odejścia odgałęzień do płata dolnego; z niej tętnice tylne płata górnego i gałęzie płata dolnego.",
+            "typ": "czesc",
+            "s": "120–121"
+           }
+          ],
+          "s": "77, 80, 95, 120–121"
+         },
+         {
+          "id": "o-tt-segmentowe",
+          "n": "tętnice segmentowe",
+          "i": "Odpowiadają oskrzelom segmentowym, te same nazwy; biegną wzdłuż oskrzeli: przy wstępujących przyśrodkowo, przy poziomych wzdłuż górnego brzegu, przy zstępujących bocznie; tętnice końcowe. Typ drzewiasty lub krzaczasty.",
+          "typ": "tetnica",
+          "c": [
+           {
+            "id": "o-tt-plata-gornego-prawego",
+            "n": "tętnice prawego płata górnego",
+            "i": "Z przedniego (silniejsze, przy wnęce) i tylnego obwodu (z części międzypłatowej) t. płucnej prawej; często wspólny pień przednich.",
+            "typ": "grupa-t",
+            "c": [
+             {
+              "id": "o-tps-szczytowa-p",
+              "n": "gałąź szczytowa",
+              "la": "ramus apicalis",
+              "i": "Wzdłuż oskrzela segmentowego szczytowego (1) do segmentu szczytowego.",
+              "typ": "tetnica",
+              "s": "122"
+             },
+             {
+              "id": "o-tps-przednia-p",
+              "n": "gałąź przednia",
+              "la": "ramus anterior",
+              "i": "Wzdłuż oskrzela segmentowego przedniego (3).",
+              "typ": "tetnica",
+              "s": "122"
+             },
+             {
+              "id": "o-tps-tylna-gorna-p",
+              "n": "gałąź tylna górna",
+              "la": "ramus posterior superior",
+              "i": "Jedna z dwóch oddzielnych gałęzi segmentu tylnego (2).",
+              "typ": "tetnica",
+              "s": "122"
+             },
+             {
+              "id": "o-tps-tylna-dolna-p",
+              "n": "gałąź tylna dolna",
+              "la": "ramus posterior inferior",
+              "i": "Druga gałąź segmentu tylnego (2), z części międzypłatowej.",
+              "typ": "tetnica",
+              "s": "122"
+             }
+            ],
+            "s": "122"
+           },
+           {
+            "id": "o-tt-plata-srodkowego",
+            "n": "tętnice płata środkowego",
+            "i": "Zwykle jedna tętnica z przedniego obwodu części międzypłatowej t. płucnej prawej.",
+            "typ": "grupa-t",
+            "c": [
+             {
+              "id": "o-tps-plata-srodkowego",
+              "n": "gałąź płata środkowego",
+              "la": "ramus lobi medii",
+              "i": "Dzieli się na gałąź boczną i przyśrodkową (czasem odchodzą samodzielnie).",
+              "typ": "tetnica",
+              "c": [
+               {
+                "id": "o-tps-boczna",
+                "n": "gałąź boczna",
+                "la": "ramus lateralis",
+                "i": "Do segmentu bocznego (4).",
+                "typ": "tetnica",
+                "s": "123"
+               },
+               {
+                "id": "o-tps-przysrodkowa",
+                "n": "gałąź przyśrodkowa",
+                "la": "ramus medialis",
+                "i": "Do segmentu przyśrodkowego (5).",
+                "typ": "tetnica",
+                "s": "123"
+               }
+              ],
+              "s": "123"
+             }
+            ],
+            "s": "123"
+           },
+           {
+            "id": "o-tt-plata-gornego-lewego",
+            "n": "tętnice lewego płata górnego",
+            "i": "Większa liczba mniejszych tętnic (4–8) z przodu przy wnęce i z tyłu z części międzypłatowej t. płucnej lewej; liczba i przebieg bardzo zmienne.",
+            "typ": "grupa-t",
+            "c": [
+             {
+              "id": "o-tps-szczytowa-l",
+              "n": "gałąź szczytowa",
+              "la": "ramus apicalis",
+              "i": "Do szczytowej części płata górnego lewego.",
+              "typ": "tetnica",
+              "s": "122"
+             },
+             {
+              "id": "o-tps-tylna-l",
+              "n": "gałąź tylna",
+              "la": "ramus posterior",
+              "i": "Do segmentu tylnego.",
+              "typ": "tetnica",
+              "s": "122"
+             },
+             {
+              "id": "o-tps-przednia-zstepujaca",
+              "n": "gałąź przednia zstępująca",
+              "la": "ramus anterior descendens",
+              "i": "Do segmentu przedniego.",
+              "typ": "tetnica",
+              "s": "122–123"
+             },
+             {
+              "id": "o-tps-przednia-boczna",
+              "n": "gałąź przednia boczna",
+              "la": "ramus anterior lateralis",
+              "i": "Do segmentu przedniego.",
+              "typ": "tetnica",
+              "s": "122–123"
+             },
+             {
+              "id": "o-tps-jezyczka-gorna",
+              "n": "gałąź języczka górna",
+              "la": "ramus lingularis superior",
+              "i": "Do segmentu języczka górnego (4).",
+              "typ": "tetnica",
+              "s": "123"
+             },
+             {
+              "id": "o-tps-jezyczka-dolna",
+              "n": "gałąź języczka dolna",
+              "la": "ramus lingularis inferior",
+              "i": "Do segmentu języczka dolnego (5).",
+              "typ": "tetnica",
+              "s": "123"
+             }
+            ],
+            "s": "122–123"
+           },
+           {
+            "id": "o-tt-platow-dolnych",
+            "n": "tętnice prawego i lewego płata dolnego",
+            "i": "Mniej zmienne niż tętnice płata górnego; obustronnie 5 tętnic segmentowych o tych samych nazwach co oskrzela.",
+            "typ": "grupa-t",
+            "c": [
+             {
+              "id": "o-tps-gorna-pd",
+              "n": "gałąź górna",
+              "la": "ramus superior lobi inferioris",
+              "i": "Do segmentu górnego (6) płata dolnego.",
+              "typ": "tetnica",
+              "s": "123"
+             },
+             {
+              "id": "o-tps-podst-przysrodkowa",
+              "n": "gałąź podstawowa przyśrodkowa",
+              "la": "ramus basalis medialis",
+              "i": "Czyli sercowa – do segmentu podstawowego przyśrodkowego (7).",
+              "typ": "tetnica",
+              "s": "123"
+             },
+             {
+              "id": "o-tps-podst-przednia",
+              "n": "gałąź podstawowa przednia",
+              "la": "ramus basalis anterior",
+              "i": "Do segmentu podstawowego przedniego (8).",
+              "typ": "tetnica",
+              "s": "123"
+             },
+             {
+              "id": "o-tps-podst-boczna",
+              "n": "gałąź podstawowa boczna",
+              "la": "ramus basalis lateralis",
+              "i": "Do segmentu podstawowego bocznego (9).",
+              "typ": "tetnica",
+              "s": "123"
+             },
+             {
+              "id": "o-tps-podst-tylna",
+              "n": "gałąź podstawowa tylna",
+              "la": "ramus basalis posterior",
+              "i": "Do segmentu podstawowego tylnego (10).",
+              "typ": "tetnica",
+              "s": "123"
+             }
+            ],
+            "s": "123"
+           }
+          ],
+          "s": "122–123"
+         },
+         {
+          "id": "o-zz-plucne",
+          "n": "żyły płucne",
+          "la": "vv. pulmonales",
+          "i": "Prawa i lewa: po 2 żyły do lewego przedsionka (krew utlenowana); biegną promieniście ku wnęce, między segmentami i zrazikami – nie wzdłuż oskrzeli.",
+          "typ": "zyla",
+          "x": [
+           "z-plucna-gorna-prawa",
+           "z-plucna-dolna-prawa",
+           "z-plucna-gorna-lewa",
+           "z-plucna-dolna-lewa"
+          ],
+          "c": [
+           {
+            "id": "o-z-plucna-gorna",
+            "n": "ż. płucna górna",
+            "la": "v. pulmonalis superior",
+            "i": "Lewa – z płata górnego, prawa – z płata górnego i środkowego; we wnęce najbardziej do przodu, do przodu od tętnicy.",
+            "typ": "zyla",
+            "x": [
+             "z-plucna-gorna-prawa",
+             "z-plucna-gorna-lewa"
+            ],
+            "s": "95–96, 123"
+           },
+           {
+            "id": "o-z-plucna-dolna",
+            "n": "ż. płucna dolna",
+            "la": "v. pulmonalis inferior",
+            "i": "Z płata dolnego; we wnęce najniżej, ku dołowi od oskrzela; pień górny i dolny.",
+            "typ": "zyla",
+            "x": [
+             "z-plucna-dolna-prawa",
+             "z-plucna-dolna-lewa"
+            ],
+            "c": [
+             {
+              "id": "o-zpd-pien-gorny",
+              "n": "pień górny",
+              "i": "Głównie żyła biegnąca poziomo wzdłuż dolnej granicy segmentu górnego (6), z dopływami z tego i sąsiednich segmentów.",
+              "typ": "zyla",
+              "s": "124"
+             },
+             {
+              "id": "o-zpd-pien-dolny",
+              "n": "pień dolny",
+              "i": "Z większej żyły międzysegmentowej (przegroda między segmentem 7 a 10) i żył części podstawowej płata dolnego.",
+              "typ": "zyla",
+              "s": "124"
+             }
+            ],
+            "s": "95, 123–124"
+           },
+           {
+            "id": "o-zz-miedzysegmentowe",
+            "n": "żyły międzysegmentowe",
+            "la": "vv. intersegmentales",
+            "i": "Większe żyły między sąsiednimi segmentami (w przegrodach międzysegmentowych); każda zbiera krew z obszaru 2 tętnic.",
+            "typ": "zyla",
+            "c": [
+             {
+              "id": "o-zms-gorne",
+              "n": "żyły międzysegmentowe górne",
+              "la": "vv. intersegmentales superiores",
+              "i": "Obustronnie z płata górnego (głębokie, przeważnie 2) – do ż. płucnej górnej.",
+              "typ": "zyla",
+              "s": "123–124"
+             },
+             {
+              "id": "o-zms-plata-srodkowego",
+              "n": "żyły międzysegmentowe płata środkowego",
+              "la": "vv. intersegmentales lobi medii",
+              "i": "Po stronie prawej; do ż. płucnej górnej prawej.",
+              "typ": "zyla",
+              "s": "123–124"
+             },
+             {
+              "id": "o-zms-jezyczka",
+              "n": "żyły międzysegmentowe języczka",
+              "la": "vv. intersegmentales lingulares",
+              "i": "Po stronie lewej; do ż. płucnej górnej lewej.",
+              "typ": "zyla",
+              "s": "123–124"
+             },
+             {
+              "id": "o-zms-dolne",
+              "n": "żyły międzysegmentowe dolne",
+              "la": "vv. intersegmentales inferiores",
+              "i": "Żyły płata dolnego obustronnie – do ż. płucnej dolnej.",
+              "typ": "zyla",
+              "s": "124"
+             }
+            ],
+            "s": "112, 123–124"
+           },
+           {
+            "id": "o-zz-miedzyzrazikowe",
+            "n": "żyły międzyzrazikowe",
+            "la": "vv. interlobulares",
+            "i": "Mniejsze żyły biegnące między zrazikami (w przegrodach międzyzrazikowych); przyjmują najdrobniejsze żyłki spomiędzy gron.",
+            "typ": "zyla",
+            "s": "89, 115, 123"
+           }
+          ],
+          "s": "123"
+         }
+        ],
+        "s": "120"
+       },
+       {
+        "id": "o-naczynia-oskrzelowe",
+        "n": "naczynia oskrzelowe",
+        "la": "vasa privata",
+        "i": "Krew odżywcza do ścian oskrzeli i naczyń, węzłów chłonnych, tkanki łącznej i opłucnej płucnej; zespolenia z gałązkami t. płucnej powiększają się przy zatorze.",
+        "typ": "naczynia",
+        "c": [
+         {
+          "id": "o-gg-oskrzelowe",
+          "n": "gałęzie oskrzelowe",
+          "la": "rami bronchiales",
+          "i": "Tylne – przeważnie 2 dla oskrzela lewego i 1 dla prawego z części początkowej aorty piersiowej (prawa często z t. międzyżebrowej tylnej); przednie – po 1 z t. piersiowej wewnętrznej (lub t. osierdziowo-przeponowej). Towarzyszą oskrzelom aż do oskrzelików.",
+          "typ": "tetnica",
+          "x": [
+           "gg-oskrzelowe",
+           "t-piersiowa-wewn--gg-oskrzelowe",
+           "aorta-piersiowa",
+           "t-piersiowa-wewnetrzna",
+           "tt-miedzyzebrowe-tylne",
+           "t-osierdziowo-przeponowa"
+          ],
+          "c": [
+           {
+            "id": "o-gg-oskrzelowe-tylne",
+            "n": "gałęzie oskrzelowe tylne",
+            "i": "Przeważnie 2 dla oskrzela lewego i 1 dla prawego, z części początkowej aorty piersiowej (zwykle wspólny pień przy górnym brzegu lewego oskrzela; prawa często z prawej t. międzyżebrowej tylnej).",
+            "typ": "tetnica",
+            "x": [
+             "aorta-piersiowa",
+             "gg-oskrzelowe",
+             "tt-miedzyzebrowe-tylne"
+            ],
+            "s": "80, 124–125"
+           },
+           {
+            "id": "o-gg-oskrzelowe-przednie",
+            "n": "gałęzie oskrzelowe przednie",
+            "i": "Po jednej dla każdego oskrzela z t. piersiowej wewnętrznej lub jej gałęzi – t. osierdziowo-przeponowej.",
+            "typ": "tetnica",
+            "x": [
+             "t-piersiowa-wewn--gg-oskrzelowe",
+             "t-piersiowa-wewnetrzna",
+             "t-osierdziowo-przeponowa"
+            ],
+            "s": "80, 124–125"
+           }
+          ],
+          "s": "80, 124–125"
+         },
+         {
+          "id": "o-zz-oskrzelowe",
+          "n": "żyły oskrzelowe",
+          "la": "vv. bronchiales",
+          "i": "Przy wnęce: po prawej do ż. nieparzystej (tylne) i ż. ramienno-głowowej prawej (przednie), po lewej do ż. nieparzystej krótkiej (tylne) i ż. ramienno-głowowej lewej (przednie); dalsze od wnęki – do żż. płucnych.",
+          "typ": "zyla",
+          "x": [
+           "z-oskrzelowe",
+           "z-rg--oskrzelowe",
+           "z-nieparzysta",
+           "z-nieparzysta-krotka",
+           "z-ramienno-glowowa-prawa",
+           "z-ramienno-glowowa-lewa"
+          ],
+          "s": "81, 125"
+         }
+        ],
+        "s": "120, 124–125"
+       }
+      ],
+      "s": "120"
+     },
+     {
+      "id": "o-naczynia-chlonne-pluc",
+      "n": "naczynia i węzły chłonne",
+      "i": "Droga chłonki z płuc głównie wzdłuż drzewa oskrzelowo-tchawiczego, poza tym przez węzły śródpiersiowe tylne, węzły więzadła płucnego i pod przeponą; sieć powierzchowna (podopłucnowa) i głęboka. Główny odpływ: przez górne węzły tchawiczo-oskrzelowe (częściowo przez węzły tchawicze) i pnie oskrzelowo-śródpiersiowe do kąta żylnego; przeważnie obustronnie dwa pnie – przedni (od przodu do kąta żylnego) i tylny (prawy zazwyczaj do przewodu chłonnego prawego, lewy do przewodu piersiowego).",
+      "typ": "naczynia",
+      "c": [
+       {
+        "id": "o-wezly-oskrzelowo-plucne",
+        "n": "węzły chłonne oskrzelowo-płucne",
+        "la": "nodi lymphatici bronchopulmonales",
+        "i": "Czyli węzły wnękowe – w miejscach odejścia oskrzeli płatowych i ich gałęzi (do grupy tej zalicza się również węzły położone w okolicy rozdwojenia tchawicy); powiększone (np. w gruźlicy) widoczne w rentgenogramie.",
+        "typ": "wezly",
+        "s": "125, 127"
+       },
+       {
+        "id": "o-wezly-plucne",
+        "n": "węzły chłonne płucne",
+        "la": "nodi lymphatici pulmonales",
+        "i": "Głębiej w płucu, w kątach podziału oskrzeli; niektórzy (Hayek) uważają je tylko za skupienia barwnika płucnego, nie za prawdziwe węzły.",
+        "typ": "wezly",
+        "s": "125"
+       },
+       {
+        "id": "o-wezly-tchawiczo-oskrzelowe-gorne",
+        "n": "węzły chłonne tchawiczo-oskrzelowe górne",
+        "la": "nodi lymphatici tracheobronchiales superiores",
+        "i": "Obustronnie w kątach między tchawicą a oskrzelem.",
+        "typ": "wezly",
+        "s": "125–127"
+       },
+       {
+        "id": "o-wezly-tchawiczo-oskrzelowe-dolne",
+        "n": "węzły chłonne tchawiczo-oskrzelowe dolne",
+        "la": "nodi lymphatici tracheobronchiales inferiores",
+        "i": "W kącie rozdwojenia tchawicy.",
+        "typ": "wezly",
+        "s": "125–127"
+       },
+       {
+        "id": "o-wezly-tchawicze",
+        "n": "węzły tchawicze",
+        "la": "nodi lymphatici tracheales",
+        "i": "Ku górze od górnych węzłów tchawiczo-oskrzelowych, obustronnie wzdłuż bocznego obwodu tchawicy.",
+        "typ": "wezly",
+        "s": "126–127"
+       },
+       {
+        "id": "o-wezly-wiezadla-plucnego",
+        "n": "węzły chłonne więzadła płucnego",
+        "i": "Drobne, w więzadle płucnym; zaliczane do węzłów śródpiersiowych tylnych.",
+        "typ": "wezly",
+        "s": "125–127"
+       }
+      ],
+      "s": "125–127"
+     }
+    ],
+    "s": "81–82, 86–88, 91, 127–128"
+   },
+   {
+    "id": "o-oplucna",
+    "n": "opłucna",
+    "la": "pleura",
+    "i": "Błona surowicza – dla każdego płuca zamknięty worek (prawy i lewy niezależne); blaszka ścienna i płucna, między nimi jama opłucnej. Tętnice: opłucna żebrowa – tt. międzyżebrowe tylne i gg. międzyżebrowe przednie; śródpiersiowa – t. osierdziowo-przeponowa, gg. śródpiersiowe i przełykowe; przeponowa – tt. przeponowe górne i t. mięśniowo-przeponowa; płucna – gałęzie oskrzelowe. Żyły towarzyszą tętnicom. Naczynia chłonne: tkanka podopłucnowa opłucnej ściennej bogata w naczynia chłonne; opłucna płucna – naczynia sieci powierzchownej płuca. Nerwy: opłucna płucna – włókna układu współczulnego; opłucna ścienna – włókna czuciowe: opłucna żebrowa – gałązki opłucnowe 2.–10. n. międzyżebrowego, osklepek, opłucna śródpiersiowa i przeponowa – gałązki n. przeponowego (podrażnienie opłucnej przeponowej – bóle promieniujące do barku).",
+    "typ": "narzad",
+    "r": "oplucna",
+    "c": [
+     {
+      "id": "o-oplucna-plucna",
+      "n": "opłucna płucna",
+      "la": "pleura pulmonalis",
+      "i": "Albo trzewna (pleura visceralis); ściśle obejmuje płuco z wyjątkiem wnęki; wnika do szczelin międzypłatowych. Wolną powierzchnię pokrywa pojedyncza warstwa płaskich komórek (mesothelium); ma drobniutkie, cylindryczne wypustki ok. 1 mm długości – kosmki płucne (villi pulmonales), zwłaszcza na brzegach płata dolnego.",
+      "typ": "blona",
+      "x": [
+       "gg-oskrzelowe"
+      ],
+      "s": "137, 142, 155–156"
+     },
+     {
+      "id": "o-oplucna-scienna",
+      "n": "opłucna ścienna",
+      "la": "pleura parietalis",
+      "i": "Wyścieła komorę płuca; części: żebrowa, przeponowa, śródpiersiowa i osklepek; przechodzi w płucną przy wnęce i w więzadle płucnym.",
+      "typ": "blona",
+      "c": [
+       {
+        "id": "o-powiez-wewnatrzpiersiowa",
+        "n": "powięź wewnątrzpiersiowa",
+        "la": "fascia endothoracica",
+        "i": "Najgłębsza warstwa łącznotkankowa opłucnej ściennej – tkanka podopłucnowa (albo podsurowicza) – w ścianie klatki piersiowej nosi nazwę powięzi wewnątrzpiersiowej.",
+        "typ": "powiez",
+        "s": "136, 138, 156"
+       },
+       {
+        "id": "o-oplucna-zebrowa",
+        "n": "opłucna żebrowa",
+        "la": "pleura costalis",
+        "i": "Przez powięź wewnątrzpiersiową na mostku, żebrach, mm. międzyżebrowych i bocznie na trzonach kręgów (opłucna kręgowa); do wewnętrznej powierzchni żeber przytwierdzona luźniej, mocniej do głów żeber, bocznej powierzchni trzonów kręgów i powięzi mięśni międzyżebrowych.",
+        "typ": "blona",
+        "x": [
+         "tt-miedzyzebrowe-tylne",
+         "gg-miedzyzebrowe-przednie"
+        ],
+        "c": [
+         {
+          "id": "o-oplucna-kregowa",
+          "n": "opłucna kręgowa",
+          "la": "pleura vertebralis",
+          "i": "Tylna część opłucnej żebrowej na bocznej powierzchni trzonów kręgów piersiowych i więzadłach żebrowo-kręgowych; przechodzi w opłucną śródpiersiową.",
+          "typ": "czesc",
+          "s": "138, 147"
+         }
+        ],
+        "s": "138"
+       },
+       {
+        "id": "o-oplucna-przeponowa",
+        "n": "opłucna przeponowa",
+        "la": "pleura diaphragmatica",
+        "i": "Pokrywa kopuły przepony prawie do jej przyczepów; pole środkowe przepony pod osierdziem nie jest pokryte; bardzo cienka.",
+        "typ": "blona",
+        "x": [
+         "tt-przeponowe-gorne",
+         "t-miesniowo-przeponowa"
+        ],
+        "c": [
+         {
+          "id": "o-powiez-przeponowo-oplucnowa",
+          "n": "powięź przeponowo-opłucnowa",
+          "la": "fascia phrenicopleuralis",
+          "i": "Uboga warstwa tkanki podopłucnowej (część powięzi wewnątrzpiersiowej), którą bardzo cienka opłucna przeponowa skleja się z przeponą.",
+          "typ": "powiez",
+          "s": "138"
+         }
+        ],
+        "s": "138"
+       },
+       {
+        "id": "o-oplucna-srodpiersiowa",
+        "n": "opłucna śródpiersiowa",
+        "la": "pleura mediastinalis",
+        "i": "Między kręgosłupem a mostkiem – ściana boczna śródpiersia; część na osierdziu – opłucna osierdziowa (pod nią n. przeponowy). Prawa pokrywa m.in. przełyk, tchawicę, ż. nieparzystą, ż. główną górną; lewa – aortę, t. podobojczykową lewą, przełyk.",
+        "typ": "blona",
+        "x": [
+         "t-osierdziowo-przeponowa",
+         "gg-srodpiersiowe",
+         "gg-przelykowe",
+         "z-nieparzysta",
+         "z-glowna-gorna",
+         "z-glowna-dolna",
+         "z-ramienno-glowowa-prawa",
+         "aorta-piersiowa",
+         "luk-aorty",
+         "t-podobojczykowa",
+         "t-szyjna-wspolna",
+         "z-ramienno-glowowa-lewa"
+        ],
+        "s": "138–140"
+       },
+       {
+        "id": "o-osklepek-oplucnej",
+        "n": "osklepek opłucnej",
+        "la": "cupula pleurae",
+        "i": "Górna część worka ściennego nad otworem górnym klatki w podstawie szyi; z tyłu na wysokości głowy I żebra, z przodu kilka cm nad otworem górnym; więzadło kręgowo-opłucnowe i żebrowo-opłucnowe, błona nadopłucnowa; nad nim łukowato t. międzyżebrowa najwyższa.",
+        "typ": "blona",
+        "x": [
+         "t-miedzyzebrowa-najwyzsza",
+         "t-podobojczykowa",
+         "t-piersiowa-wewnetrzna"
+        ],
+        "c": [
+         {
+          "id": "o-blona-nadoplucnowa",
+          "n": "błona nadopłucnowa",
+          "la": "membrana suprapleuralis",
+          "i": "Wg N.A.P. – łącznotkankowe osłonki mięśni, naczyń i nerwów wraz z więzadłami wzmacniające cienką błonę osklepka opłucnej.",
+          "typ": "blona",
+          "s": "140"
+         }
+        ],
+        "s": "93, 138, 140–141"
+       },
+       {
+        "id": "o-kat-zebrowo-przeponowy",
+        "n": "kąt żebrowo-przeponowy",
+        "la": "angulus costodiaphragmaticus",
+        "i": "Kąt przejścia opłucnej żebrowej w przeponową; za nim zachyłek żebrowo-przeponowy.",
+        "typ": "kat",
+        "s": "141"
+       },
+       {
+        "id": "o-kat-przeponowo-srodpiersiowy",
+        "n": "kąt przeponowo-śródpiersiowy",
+        "la": "angulus phrenicomediastinalis",
+        "i": "Między opłucną śródpiersiową a przeponową; z tyłu (za sercem) prosty lub rozwarty, z przodu ostry.",
+        "typ": "kat",
+        "s": "141, 148"
+       },
+       {
+        "id": "o-kat-zebrowo-srodpiersiowy-przedni",
+        "n": "kąt żebrowo-śródpiersiowy przedni",
+        "la": "angulus costomediastinalis anterior",
+        "i": "Przejście opłucnej żebrowej w śródpiersiową za mostkiem; za nim zachyłek żebrowo-śródpiersiowy przedni.",
+        "typ": "kat",
+        "s": "141, 143"
+       },
+       {
+        "id": "o-kat-zebrowo-srodpiersiowy-tylny",
+        "n": "kąt żebrowo-śródpiersiowy tylny",
+        "la": "angulus costomediastinalis posterior",
+        "i": "Przejście opłucnej żebrowej (kręgowej) w śródpiersiową przy kręgosłupie.",
+        "typ": "kat",
+        "s": "141, 147"
+       }
+      ],
+      "s": "137–138, 156"
+     },
+     {
+      "id": "o-jama-oplucnej",
+      "n": "jama opłucnej",
+      "la": "cavum pleurae",
+      "i": "Włosowata szczelina ślizgowa z niewielką ilością płynu surowiczego; ciśnienie ujemne (wydech ok. 5, wdech ok. 30 mm Hg); powietrze w niej – odma opłucna, płuco się zapada.",
+      "typ": "jama",
+      "s": "88, 128, 136–137, 162"
+     },
+     {
+      "id": "o-zachylki-oplucnowe",
+      "n": "zachyłki opłucnowe",
+      "la": "recessus pleurales",
+      "i": "Miejsca przejścia jednej części opłucnej ściennej w drugą – często szczelinowate; we wdechu płuco wsuwa się w nie brzegami (przestrzenie dopełniające). N.A.P.: zatoki opłucnej (sinus pleurae). Często wytwarzają się w nich skupiska tłuszczu – fałdy tłuszczowe (plicae adiposae) opłucnej ściennej.",
+      "typ": "zachylek",
+      "c": [
+       {
+        "id": "o-zachylek-zebrowo-przeponowy",
+        "n": "zachyłek żebrowo-przeponowy",
+        "la": "recessus costodiaphragmaticus",
+        "i": "Sierpowata szczelina między opłucną żebrową a przeponową od nasady wyrostka mieczykowatego do Th12; najgłębszy (ok. 8–9 cm) nieco ku tyłowi od linii pachowej; dno – dolna granica opłucnej; nawet w głębokim wdechu zwykle niecałkowicie wypełniony. Głębokość zmniejsza się do przodu i ku tyłowi (w linii przymostkowej ok. 2 cm, przy kręgosłupie ok. 3 cm). Dwie części: górna – przestrzeń dopełniająca, w którą płuco wsuwa się we wdechu; dolna – opłucna przeponowa i żebrowa stykają się, przedzielone tylko włosowatą szczeliną, w którą płuco przeważnie nie zstępuje.",
+        "typ": "zachylek",
+        "s": "142–143"
+       },
+       {
+        "id": "o-zachylek-zebrowo-srodpiersiowy-przedni",
+        "n": "zachyłek żebrowo-śródpiersiowy przedni",
+        "la": "recessus costomediastinalis anterior",
+        "i": "Za mostkiem i chrząstkami żebrowymi; oba worki zbliżają się do siebie na wysokości środka mostka; po lewej przy wcięciu sercowym (4.–5. przestrzeń) głębszy – nawet w głębokim wdechu niewypełniony.",
+        "typ": "zachylek",
+        "s": "143, 146–147"
+       },
+       {
+        "id": "o-zachylek-zebrowo-srodpiersiowy-tylny",
+        "n": "zachyłek żebrowo-śródpiersiowy tylny",
+        "la": "recessus costomediastinalis posterior",
+        "i": "Przejście opłucnej kręgowej w śródpiersiową; po lewej łukowate bez zachyłka; po prawej (od Th3–4) zachyłek śródpiersiowo-kręgowy między kręgosłupem (ż. nieparzystą) a przełykiem.",
+        "typ": "zachylek",
+        "s": "147–148"
+       },
+       {
+        "id": "o-zachylek-przeponowo-srodpiersiowy",
+        "n": "zachyłek przeponowo-śródpiersiowy",
+        "la": "recessus phrenicomediastinalis",
+        "i": "Przejście opłucnej przeponowej w śródpiersiową wzdłuż pola śródpiersiowego przepony (Th12 – otwór ż. głównej dolnej / rozwór aortowy i przełykowy – przyczep osierdzia – koniec mostka); krótka szczelina między osierdziem a przeponą.",
+        "typ": "zachylek",
+        "s": "148"
+       }
+      ],
+      "s": "141–142, 162"
+     },
+     {
+      "id": "o-przestrzenie-dopelniajace",
+      "n": "przestrzenie dopełniające",
+      "i": "Czyli zapasowe – części zachyłków, w które płuco wsuwa się brzegami podczas wdechu (przednia – w zachyłku żebrowo-śródpiersiowym przednim, dolna – w żebrowo-przeponowym).",
+      "typ": "obszar",
+      "s": "142–143, 147"
+     },
+     {
+      "id": "o-krezka-pluca",
+      "n": "krezka płuca",
+      "la": "mesopneumonium",
+      "i": "Przejście opłucnej śródpiersiowej w płucną: obejmuje korzeń płuca jak niski kołnierz otwarty ku dołowi, granica wnęki; dolna część – więzadło płucne. Ustawiona czołowo; na przekroju strzałkowym kształt maczugi.",
+      "typ": "blona",
+      "c": [
+       {
+        "id": "o-wiezadlo-plucne",
+        "n": "więzadło płucne",
+        "la": "ligamentum pulmonale",
+        "i": "Podwójna blaszka trójkątna ustawiona prawie czołowo: od dolnej części korzenia prawie do przepony; zawiera kilka żył, węzły i naczynia chłonne; hamuje rozstępowanie się powierzchni śródpiersiowych we wdechu.",
+        "typ": "wiezadlo",
+        "s": "92, 95, 148–149"
+       }
+      ],
+      "s": "92, 95, 139–140, 148"
+     }
+    ],
+    "s": "136–142, 155–157"
+   },
+   {
+    "id": "o-granice-oplucnej",
+    "n": "granice opłucnej",
+    "i": "Linie graniczne – rzut dna zachyłków żebrowo-śródpiersiowego przedniego i żebrowo-przeponowego na ścianę klatki piersiowej; wraz z brzegami płuc (położenie wydechu i wdechu) i szczelinami mają duże znaczenie przy opukiwaniu.",
+    "typ": "grupa-linii",
+    "r": "oplucna",
+    "c": [
+     {
+      "id": "o-przednia-linia-graniczna",
+      "n": "przednia linia graniczna",
+      "la": "limes anterior pleurae",
+      "i": "Od tylnej strony stawu mostkowo-obojczykowego zbieżnie do granicy rękojeści i trzonu mostka (stykają się nieco w lewo od linii pośrodkowej), równolegle do końców mostkowych 4. chrząstki żebrowej; dalej prawa do 6. chrząstki żebrowej, lewa łukiem bocznie przez 4. i 5. przestrzeń międzyżebrową do 6. chrząstki. Asymetryczna i bardzo zmienna.",
+      "typ": "linia",
+      "s": "149–152"
+     },
+     {
+      "id": "o-dolna-linia-graniczna",
+      "n": "dolna linia graniczna",
+      "la": "limes inferior pleurae",
+      "i": "Od przyczepu mostkowego 6. chrząstki żebrowej (po lewej nieco bardziej bocznie). W linii sutkowej – 7. przestrzeń międzyżebrowa, w linii pachowej – 9. przestrzeń (10. żebro), w linii łopatkowej – 11. żebro, do kręgosłupa na wysokości Th12; po lewej nieco niżej. Z tyłu krzyżuje 11. i 12. żebro.",
+      "typ": "linia",
+      "s": "150, 152"
+     },
+     {
+      "id": "o-trojkat-grasiczy",
+      "n": "trójkąt grasiczy",
+      "la": "trigonum thymicum",
+      "i": "Pole nad zbiegiem przednich linii granicznych za rękojeścią mostka nie pokryte opłucną; grasica (u dorosłego ciało tłuszczowe).",
+      "typ": "obszar",
+      "s": "146, 151"
+     },
+     {
+      "id": "o-trojkat-osierdziowy",
+      "n": "trójkąt osierdziowy",
+      "la": "trigonum pericardiacum",
+      "i": "Pole poniżej rozejścia się linii (od 4. chrząstki), większe, za mostkiem i końcami 4.–5. przestrzeni po lewej; osierdzie przylega do ściany klatki – bezwzględne stłumienie serca.",
+      "typ": "obszar",
+      "s": "146–147, 151"
+     },
+     {
+      "id": "o-linia-przymostkowa",
+      "n": "linia przymostkowa",
+      "la": "linea parasternalis",
+      "i": "Linia orientacyjna; w jej przecięciu z 6. żebrem szczelina skośna dochodzi do brzegu dolnego płuca.",
+      "typ": "linia-or",
+      "s": "106, 143, 150, 155"
+     },
+     {
+      "id": "o-linia-sutkowa",
+      "n": "linia sutkowa",
+      "la": "linea mamillaris",
+      "i": "Linia orientacyjna: brzeg dolny płuca – 6. chrząstka żebrowa (wdech 7.), granica opłucnej – 7. przestrzeń międzyżebrowa.",
+      "typ": "linia-or",
+      "s": "150, 152, 154–155"
+     },
+     {
+      "id": "o-linia-pachowa",
+      "n": "linia pachowa",
+      "la": "linea axillaris media",
+      "i": "Środkowa; brzeg dolny płuca – 8. żebro (wdech 8. przestrzeń), granica opłucnej – 9. przestrzeń; tu zaczyna się szczelina pozioma.",
+      "typ": "linia-or",
+      "s": "106, 143, 151–152, 154–155"
+     },
+     {
+      "id": "o-linia-lopatkowa",
+      "n": "linia łopatkowa",
+      "i": "Linia orientacyjna z tyłu: brzeg dolny płuca – 10. żebro (wdech 10. przestrzeń), granica opłucnej – 11. żebro.",
+      "typ": "linia-or",
+      "s": "152–154"
+     },
+     {
+      "id": "o-linia-miedzygrzebieniowa",
+      "n": "linia międzygrzebieniowa",
+      "la": "linea interspinalis",
+      "i": "Łączy początki obu grzebieni łopatki; odpowiada rozdwojeniu tchawicy; tu szczelina skośna krzyżuje brzeg tylny płuca.",
+      "typ": "linia-or",
+      "s": "69, 105, 155"
+     }
+    ],
+    "s": "149–155"
+   },
+   {
+    "id": "o-srodpiersie",
+    "n": "śródpiersie",
+    "la": "mediastinum",
+    "i": "Pośrodkowa przestrzeń między workami opłucnej, kręgosłupem piersiowym a mostkiem; ku górze przechodzi w szyję, od dołu przepona; boki pokrywa opłucna śródpiersiowa. Podział płaszczyzną czołową przez korzeń i więzadło płucne na jamę przednią i tylną. Nierzadko stosowany jest podział na cztery części: jama śródpiersiowa górna (cavum mediastinale superius) – powyżej płaszczyzny biegnącej od chrząstkozrostu między rękojeścią a trzonem mostka do dolnej części trzonu Th4 – oraz część dolna: jama śródpiersiowa przednia, środkowa i tylna (cavum mediastinale anterius, medium et posterius).",
+    "typ": "jama",
+    "r": "srodpiersie",
+    "c": [
+     {
+      "id": "o-jama-srodpiersiowa-przednia",
+      "n": "jama śródpiersiowa przednia",
+      "la": "cavum mediastinale anterius",
+      "i": "Serce z osierdziem, grasica (ciało tłuszczowe), ż. główna górna i dolna, aorta wstępująca z łukiem i jej gałęziami, naczynia płucne, nn. przeponowe z naczyniami osierdziowo-przeponowymi.",
+      "typ": "jama",
+      "x": [
+       "aorta-wstepujaca",
+       "luk-aorty",
+       "z-glowna-gorna",
+       "z-glowna-dolna",
+       "t-osierdziowo-przeponowa",
+       "z-osierdziowo-przeponowe"
+      ],
+      "s": "157–158"
+     },
+     {
+      "id": "o-jama-srodpiersiowa-tylna",
+      "n": "jama śródpiersiowa tylna",
+      "la": "cavum mediastinale posterius",
+      "i": "Aorta zstępująca, ż. nieparzysta i nieparzysta krótka, przełyk, tchawica z rozdwojeniem i oskrzela główne, nn. błędne z n. krtaniowym wstecznym lewym, częściowo nn. trzewne, przewód piersiowy.",
+      "typ": "jama",
+      "x": [
+       "aorta-piersiowa",
+       "z-nieparzysta",
+       "z-nieparzysta-krotka"
+      ],
+      "s": "157–158"
+     },
+     {
+      "id": "o-przegroda-srodpiersiowa",
+      "n": "przegroda śródpiersiowa",
+      "la": "septum mediastinale",
+      "i": "Najwęższe miejsce śródpiersia tuż za mostkiem (3.–4. żebro), gdzie zlepiają się oba zachyłki żebrowo-śródpiersiowe przednie. Drugie wąskie miejsce leży ku tyłowi od przełyku: worki opłucnej zbliżają się do siebie (po stronie prawej zachyłek śródpiersiowo-kręgowy) i tworzą rodzaj krezki przełyku.",
+      "typ": "obszar",
+      "s": "139, 157–158"
+     }
+    ],
+    "s": "157–158, 162"
+   }
+  ],
+  "s": "2–3"
+ }
+}

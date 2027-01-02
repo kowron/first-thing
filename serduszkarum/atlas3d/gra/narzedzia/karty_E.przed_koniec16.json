@@ -1,0 +1,981 @@
+[
+ {
+  "id": "b-przewod-przyuszniczy",
+  "zr": "B",
+  "kraina": "przewod-przyuszny",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Na początku przewodu ślinianki przyusznej",
+   "swiat": "sl-przyuszny",
+   "u": 0.86
+  },
+  "t": "Przewód przyuszniczy – gdzie jesteś",
+  "la": "ductus parotideus",
+  "en": "Parotid duct",
+  "kr": "Biegnie po mięśniu żwaczu, przebija mięsień policzkowy i uchodzi na brodawce w policzku na wysokości drugiego górnego zęba trzonowego.",
+  "str": "III 87–88"
+ },
+ {
+  "id": "k-16-glowne-gruczoly-slinowe",
+  "zr": "J",
+  "kraina": "przewod-przyuszny",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Środkowy odcinek przewodu przyusznicy",
+   "swiat": "sl-przyuszny",
+   "u": 0.62
+  },
+  "t": "Ślina w liczbach i nabłonek przy ujściu",
+  "la": "glandulae salivariae majores; epithelium stratificatum squamosum noncornificatum",
+  "en": "Major salivary glands: share of saliva and duct openings",
+  "kr": "Ślinianki oddają razem ok. 0,75–1,5 litra śliny na dobę. Trzy duże pary dostarczają ok. 90% tej objętości, gruczoły drobne ok. 10%. Tuż przed ujściem główny przewód wyściela nabłonek wielowarstwowy płaski nierogowaciejący.",
+  "wi": "## Ile tego jest\nPłyniesz końcowym odcinkiem przewodu dużej ślinianki, niedaleko jamy ustnej. Przez dobę wszystkie ślinianki, duże i drobne razem, produkują od trzech czwartych litra do półtora litra śliny. Właśnie tędy trafia ona do ust, więc od przewodu zależy, co znajdzie się na języku.\n\n## Kto ile daje\nLwia część pochodzi z trzech par dużych: przyusznych, podżuchwowych i podjęzykowych, które łącznie odpowiadają za mniej więcej 90% płynu. Drobne gruczoły rozsiane w śluzówce dokładają około jednej dziesiątej. Wśród dużych wyróżniają się podżuchwowe, bo one same dają aż dwie trzecie całej śliny.\n\n## Nabłonek po drodze\nWyściółka zmienia się z każdym piętrem. Wstawka tuż za pęcherzykiem ma niskie kostki, przewód prążkowany jedną warstwę walców, a przewody między płacikami mieszankę różnych typów. Na samym końcu, przed wylotem do ust, przewód główny każdej z dużych ślinianek ma wiele warstw komórek, z płaskimi na wierzchu i bez warstwy rogowej. Łatwo to ułożyć w pamięć: im dalej od pęcherzyka, tym wyściółka bardziej złożona, aż przy samym wylocie przypomina śluzówkę ust.\n\n## Szczegóły na kolokwium\nNie odwracaj proporcji: duże 90%, drobne 10%. Liczba 0,75–1,5 l to suma na dobę z dużych i drobnych razem. Dwie trzecie dotyczy tylko podżuchwowych. Nabłonek ostatniego odcinka jest wielowarstwowy płaski nierogowaciejący, a nie rogowaciejący i nie jednowarstwowy.",
+  "punkty": [
+   "0,75–1,5 l śliny na dobę",
+   "trzy duże pary: ok. 90%",
+   "gruczoły drobne: ok. 10%",
+   "podżuchwowe: dwie trzecie całej śliny",
+   "przed ujściem: wielowarstwowy płaski nierogowaciejący"
+  ],
+  "tab": [
+   [
+    "Odcinek drogi",
+    "Nabłonek"
+   ],
+   [
+    "wstawka",
+    "niski sześcienny"
+   ],
+   [
+    "przewód prążkowany",
+    "jednowarstwowy walcowaty"
+   ],
+   [
+    "przewód międzypłacikowy",
+    "różne typy bez wzoru"
+   ],
+   [
+    "tuż przed ujściem",
+    "wielowarstwowy płaski bez rogowacenia"
+   ]
+  ],
+  "klin": null,
+  "str": "351–354, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-slina-sklad",
+   "k-16-male-slinianki",
+   "k-16-przewody-slinianek"
+  ],
+  "swiat": "Długi, jasny przewód o podłużnie pofałdowanej ścianie, ze strużką śliny płynącą ku ujściu; w głębi coraz węższa i ciemniejsza droga do gruczołu.",
+  "zast": [
+   "k-16-glowne-gruczoly-slinowe",
+   "k-16-nablonek-ujscia"
+  ]
+ },
+ {
+  "id": "k-16-slina-czynnosc",
+  "zr": "J",
+  "kraina": "przewod-przyuszny",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Głębsza część przewodu, strumień śliny płynie naprzeciw",
+   "swiat": "sl-przyuszny",
+   "u": 0.36
+  },
+  "t": "Ślina: pH 6,5–6,9, lipaza i laktoferyna",
+  "la": "saliva; lipasis; lactoferrinum",
+  "en": "Saliva: pH, lipase and lactoferrin",
+  "kr": "Obok znanej amylazy i lizozymu ślina niesie lipazę, która rozpoczyna trawienie lipidów, oraz laktoferynę, nieswoisty składnik odporności. Prawidłowe pH wynosi 6,5–6,9 i dzięki temu ślina działa jak bufor.",
+  "wi": "## Coś ponad szkołę\nWiesz, że ślina zwilża kęs, tnie skrobię amylazą i niszczy bakterie lizozymem. Do tego zestawu trzeba dorzucić trzy rzeczy, które łatwo przeoczyć: enzym od tłuszczów, drugie białko obronne i konkretną liczbę opisującą odczyn.\n\n## Dwa enzymy trawienne\nTrawienie w ustach ma dwóch wykonawców. Amylaza bierze się za węglowodany, a lipaza za lipidy. Oba procesy tylko się tu zaczynają, na długo przed tym, zanim pokarm dotrze do jelita. Wytwarzane są w gruczołach, a do akcji wchodzą w jamie ustnej, gdzie pokarm dopiero się miesza ze śliną.\n\n## Obrona bez celowania\nLizozym i laktoferyna to czynniki nieswoiste: działają szeroko i nie potrzebują rozpoznawać konkretnego gatunku bakterii. Celowaną obronę dają przeciwciała IgA, o których mówi karta przy pęcherzykach.\n\n## Odczyn i bufor\nZdrowa ślina ma pH w wąskim przedziale od 6,5 do 6,9, czyli nieco poniżej obojętnego. Dzięki temu może pełnić funkcję bufora (tłumić wahania odczynu w jamie ustnej). Trzymanie tego przedziału ma znaczenie, bo ślina opływa całą śluzówkę ust.\n\n## Szczegóły na kolokwium\nW ustach rusza trawienie węglowodanów i lipidów, nie jednego z nich. Zakres 6,5–6,9 dotyczy śliny, a sok trzustkowy jest zasadowy. Laktoferynę i lizozym zalicza się do obrony nieswoistej, natomiast IgA do swoistej, przeciw określonym patogenom. Typowa pułapka to podanie odczynu 7,4 zamiast 6,5–6,9 albo nazwanie laktoferyny enzymem trawiącym.",
+  "punkty": [
+   "pH śliny: 6,5–6,9",
+   "ślina pełni rolę buforu",
+   "lipaza: początek trawienia lipidów",
+   "laktoferyna i lizozym: obrona nieswoista"
+  ],
+  "tab": [
+   [
+    "Składnik śliny",
+    "Co robi"
+   ],
+   [
+    "amylaza",
+    "zaczyna trawić węglowodany"
+   ],
+   [
+    "lipaza",
+    "zaczyna trawić lipidy"
+   ],
+   [
+    "lizozym",
+    "nieswoisty, rozkłada ściany bakterii"
+   ],
+   [
+    "laktoferyna",
+    "nieswoisty składnik odporności"
+   ]
+  ],
+  "klin": null,
+  "str": "351, 354",
+  "preparat": null,
+  "polacz": [
+   "k-16-iga-slina",
+   "k-16-suchosc-w-ustach"
+  ],
+  "swiat": "Przezroczysty, perlisty strumień płynie naprzeciw maskotki, niosąc jasne drobiny enzymów i obrońców; ściany lśnią wilgocią.",
+  "zast": [
+   "k-16-slina-czynnosc",
+   "k-16-narzady-towarzyszace"
+  ]
+ },
+ {
+  "id": "k-16-przewody-slinianek",
+  "zr": "J",
+  "kraina": "przewod-slinowy-miedzyplacikowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przewód międzypłacikowy przyusznicy, gruba ściana z tkanki łącznej",
+   "swiat": "gr-przyuszny",
+   "u": 0.45
+  },
+  "t": "Przewody międzypłacikowe: nabłonek bez wzoru",
+  "la": "ductus interlobulares; ductus excretorii",
+  "en": "Interlobular and excretory ducts",
+  "kr": "Przewody z płacików wpadają do międzypłacikowych, coraz szerszych i o grubszej ścianie łącznotkankowej. Nabłonek jest tu nietypowy: jedno- i wielowarstwowy (sześcienny lub walcowaty) oraz wielorzędowy, bez regularnego układu.",
+  "wi": "## Coraz szerzej\nDrobne drogi z poszczególnych płacików zlewają się w przewody biegnące między płacikami. Im bliżej wylotu, tym większa średnica i tym grubszy płaszcz tkanki łącznej wokół ściany. Na preparacie właśnie ta oprawa odróżnia je od maleńkich rurek schowanych wśród pęcherzyków.\n\n## Wyściółka bez reguły\nTu nabłonek nie trzyma się jednego planu. Spotkasz jednowarstwowy sześcienny albo walcowaty, wielowarstwowy sześcienny albo walcowaty i wielorzędowy (jądra na różnej wysokości), przemieszane bez porządku. Być może stoją za tym różne zadania komórek w ścianie.\n\n## Mieszkańcy ściany\nJedne komórki czynnie odbierają jony, inne dokładają mucyny i pozostałe białka. Są też komórki enteroendokrynne (pojedyncze dokrewne w nabłonku) oraz leżące przy podstawie komórki macierzyste, czyli zapas na nowe komórki. Cały ten zestaw spotyka się w mocno rozgałęzionych przewodach o niewielkiej średnicy. Ściana nie jest więc biernym korytem, lecz miejscem, gdzie skład śliny nadal się zmienia.\n\n## Szczegóły na kolokwium\nKolejność od pęcherzyka: wstawka, przewód prążkowany, międzypłacikowy, wewnątrzpłatowy, międzypłatowy i wreszcie końcowe przewody wydzielnicze. Uwaga na pary słów „płacikowy” i „płatowy”. Wielowarstwowe nabłonki należą do przewodów wyższych rzędów, nie do wstawek. Wstawki mają tylko jedną warstwę niskich komórek, więc obraz piętrowy od razu je wyklucza.",
+  "punkty": [
+   "z płacików do przewodów międzypłacikowych",
+   "coraz szersze, więcej tkanki łącznej",
+   "nabłonki jedno-, wielowarstwowe i wielorzędowe bez wzoru",
+   "jony, mucyny, komórki enteroendokrynne i macierzyste",
+   "potem przewody płatowe i końcowe"
+  ],
+  "tab": [
+   [
+    "Komórki w ścianie",
+    "Zadanie"
+   ],
+   [
+    "resorbujące",
+    "czynnie odbierają jony"
+   ],
+   [
+    "wydzielnicze",
+    "dodają mucyny i inne białka"
+   ],
+   [
+    "enteroendokrynne",
+    "dokrewne, pojedyncze"
+   ],
+   [
+    "podstawne macierzyste",
+    "zapas nowych komórek"
+   ]
+  ],
+  "klin": null,
+  "str": "353–354, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-przewody-prazkowane",
+   "k-16-glowne-gruczoly-slinowe"
+  ],
+  "swiat": "Szeroka rura o grubym, włóknistym płaszczu, do której schodzi się kilka węższych odnóg z wyższych pięter; nurt śliny płynie w stronę ujścia.",
+  "zast": [
+   "k-16-przewody-slinianek",
+   "k-16-nablonek-przewodow"
+  ]
+ },
+ {
+  "id": "k-16-przewody-prazkowane",
+  "zr": "J",
+  "kraina": "przewod-prazkowany",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przewód prążkowany, wysokie komórki z prążkami u podstaw",
+   "swiat": "gr-przyuszny",
+   "u": 0.32
+  },
+  "t": "Przewód prążkowany przerabia ślinę pierwotną",
+  "la": "ductus striatus; saliva primaria",
+  "en": "Striated duct and modification of primary saliva",
+  "kr": "Przewód prążkowany, wyścielony jedną warstwą walcowatych komórek, zabiera ze śliny pierwotnej duże ilości Na+ i Cl−. Komórki przewodów dorzucają za to niektóre czynniki wzrostu i enzymy trawienne.",
+  "wi": "## Ślina pierwotna\nPłyn, który właśnie opuścił części wydzielnicze, jest jeszcze surowym produktem, nazywanym śliną pierwotną. Zanim dotrze do ust, przewody go poprawiają. Przewód prążkowany ma ścianę z jednej warstwy walców i właśnie on wykonuje dużą część tej pracy. Sama nazwa mówi o wyglądzie podstaw jego komórek, gdzie biegną prążki.\n\n## Co zabiera, co dodaje\nZ wydzieliny ubywa dużo jonów, przede wszystkim sodu Na+ i chlorków Cl−. W przeciwnym kierunku, do światła, trafiają niektóre czynniki wzrostu oraz enzymy trawienne. Skład śliny u wylotu różni się więc od tego, który powstał w pęcherzykach i cewkach. Pomyśl o tym jak o wymianie towaru: elektrolity wracają do organizmu, a do płynu dochodzą białka działające dalej, już w ustach.\n\n## Gdy przewody zostaną zniszczone\nJeśli proces zapalny w śliniance uszkodzi przewody prążkowane, gruczoł traci miejsce odzyskiwania sodu. Ucierpi więc przede wszystkim wchłanianie Na+ ze śliny pierwotnej, bo to właśnie ten odcinek go resorbuje. Tak można rozumować w zadaniu klinicznym o zniszczonej śliniance: najpierw pytaj, co ten odcinek normalnie zabiera z płynu.\n\n## Szczegóły na kolokwium\nNa+ i Cl− są resorbowane, a nie dodawane. Dodawane są czynniki wzrostu i enzymy trawienne. Nabłonek przewodu prążkowanego to jednowarstwowy walcowaty, a wstawki to niski sześcienny. Po tej przeróbce ślina staje się lekko hipotoniczna. Zmiana dotyczy przede wszystkim sodu, więc to jego resorpcja rozstrzyga w zadaniach.",
+  "punkty": [
+   "jedna warstwa walcowatych komórek",
+   "resorpcja dużych ilości Na+ i Cl−",
+   "dodawane czynniki wzrostu i enzymy",
+   "zniszczenie przewodów: gorsze wchłanianie Na+"
+  ],
+  "tab": [
+   [
+    "Kierunek",
+    "Co się przemieszcza"
+   ],
+   [
+    "ze śliny do komórek",
+    "Na+ i Cl−"
+   ],
+   [
+    "z komórek do śliny",
+    "czynniki wzrostu, enzymy trawienne"
+   ]
+  ],
+  "klin": null,
+  "str": "351, 354, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorka-prazkowana",
+   "k-16-mitochondria-prazkow",
+   "k-16-wstawka-slinianki"
+  ],
+  "swiat": "Rura z wysokich, różowych komórek z jasnymi promienistymi prążkami u podstawy; jony odrywają się od strumienia i wnikają w ścianę; w jednym miejscu wejście do komórki.",
+  "zast": [
+   "k-16-przewody-prazkowane",
+   "k-16-resorpcja-sodu",
+   "k-16-slina-modyfikacja"
+  ]
+ },
+ {
+  "id": "k-16-wstawka-slinianki",
+  "zr": "J",
+  "kraina": "wstawka-slinianki",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Wąski przewód tuż za pęcherzykiem",
+   "swiat": "gr-przyuszny",
+   "u": 0.5
+  },
+  "t": "Wstawka: niska rurka za pęcherzykiem",
+  "la": "ductus intercalatus",
+  "en": "Intercalated duct",
+  "kr": "Wstawka to krótki, wąski przewód o niskim nabłonku sześciennym, do którego oddają wydzielinę pęcherzyki surowicze i cewki śluzowe. Kilka wstawek łączy się w przewód prążkowany z wyższych, walcowatych komórek.",
+  "wi": "## Pierwszy odcinek dróg\nŚwieżo wytworzona ślina z pęcherzyków surowiczych i cewek śluzowych trafia najpierw do wstawki. To króciutka rurka z jedną warstwą niskich komórek w kształcie kostek. Na bliższe odcinki przewodów sięgają jeszcze kurczliwe wypustki komórek mioepitelialnych, więc coś pomaga popychać płyn także tutaj. Na przekroju wygląda jak drobne kółko z małym otworem, o wiele mniejsze niż przewód z paskami.\n\n## Co dalej\nKilka takich rurek zlewa się i dopiero wtedy powstaje przewód prążkowany z wyższymi, walcowatymi komórkami. Od tego piętra zaczyna się mocne odbieranie sodu z płynu. Zmienia się też wysokość komórek: z niskich robią się wyraźnie walcowate.\n\n## Które to piętro\nSzukaj drobnego kółka z kilku niskich komórek w pobliżu pęcherzyków. Jeśli komórki są wysokie, a ich dolna część pasiasta, patrzysz już na następny odcinek. Na jednym skrawku można zobaczyć obie rurki naraz, dlatego porównuj wysokość komórek i ich podstawy.\n\n## Szczegóły na kolokwium\nWstawka ma nabłonek niski sześcienny, a przewód prążkowany walcowaty. Kolejność: najpierw wstawka, potem prążkowany, nigdy odwrotnie. Do wstawek uchodzą zarówno pęcherzyki, jak i cewki śluzowe. Prążki u podstawy komórek świadczą o przewodzie prążkowanym, nie o wstawce. Zdanie o „wstawce z prążkami” jest więc zawsze fałszywe.",
+  "punkty": [
+   "niski nabłonek sześcienny",
+   "odbiera wydzielinę z pęcherzyków i cewek",
+   "kilka wstawek tworzy przewód prążkowany",
+   "bliższe odcinki oplata mioepitelium"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Wstawka",
+    "Przewód prążkowany"
+   ],
+   [
+    "komórki",
+    "niskie, sześcienne",
+    "wyższe, walcowate"
+   ],
+   [
+    "położenie",
+    "tuż za częścią wydzielniczą",
+    "po połączeniu kilku wstawek"
+   ],
+   [
+    "prążki u podstawy",
+    "brak",
+    "są"
+   ]
+  ],
+  "klin": null,
+  "str": "352–354",
+  "preparat": null,
+  "polacz": [
+   "k-16-przewody-prazkowane",
+   "k-16-wstawka-trzustki"
+  ],
+  "swiat": "Wąziutki tunel z małych, bladych komórek z okrągłymi jądrami; od zewnątrz cienkie wypustki komórek mioepitelialnych, które napinają się w rytmie wyrzutu.",
+  "zast": [
+   "k-16-wstawka-slinianki"
+  ]
+ },
+ {
+  "id": "k-16-komorki-surowicze",
+  "zr": "J",
+  "kraina": "pecherzyk-surowiczy",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Przy bocznej ścianie pęcherzyka, przekrój komórki od podstawy do szczytu",
+   "swiat": "gr-przyuszny",
+   "s": 15
+  },
+  "t": "Komórka surowicza: piramida z ziarnami u szczytu",
+  "la": "serocytus; acinus serosus",
+  "en": "Serous cell and serous acinus",
+  "kr": "Komórka surowicza to spolaryzowana, zwykle piramidalna wytwórnia białek: okrągłe jądro, dobrze barwiąca się szorstka siateczka i ziarnistości pod szczytem. Kilka takich komórek tworzy kulisty pęcherzyk o bardzo małym świetle.",
+  "wi": "## Wygląd\nMa dwa wyraźne bieguny: szeroką podstawę i węższy wierzchołek zwrócony do środka grupy. Jądro jest okrągłe. Cytoplazmę wypełnia szorstka siateczka śródplazmatyczna (RER), która dobrze łapie barwnik, a tuż pod szczytem czekają ziarnistości wydzielnicze. W mikroskopie elektronowym te ziarna są drobne i gęste (nie przepuszczają elektronów).\n\n## Jak tworzy pęcherzyk\nSąsiadki układają się w okrągłe skupisko, zwane pęcherzykiem albo acinusem. Światło w jego środku jest tak małe, że komórki prawie się stykają wierzchołkami. To właśnie stąd płyn z enzymami i innymi białkami rusza dalej do wstawki. Na preparacie pęcherzyk wygląda jak ciemna rozetka klinów, a jego otwór trudno wypatrzyć.\n\n## Uszczelnienie przy świetle\nSzczyty komórek spinają ze sobą dwa rodzaje połączeń: obwódki zamykające (uszczelniający pas) i obwódki zwierające (pas trzymający). Oba pasy leżą wysoko, tuż przy świetle pęcherzyka.\n\n## Szczegóły na kolokwium\nSurowicze tworzą zwykle pęcherzyki, a śluzowe cewki. Przy wierzchołkach wymienia się obwódki zamykające i zwierające. Jądro surowiczej jest okrągłe, a śluzowej spłaszczone przy podstawie. Światło pęcherzyka surowiczego jest bardzo małe. Ziarna leżą u szczytu, czyli po stronie światła, a jądro po przeciwnej, przy podstawie.",
+  "punkty": [
+   "spolaryzowana, piramidalna, białkowa",
+   "okrągłe jądro, wyraźna RER",
+   "ziarnistości przy wierzchołku, w EM drobne i gęste",
+   "obwódki zamykające i zwierające",
+   "pęcherzyk (acinus) z maleńkim światłem"
+  ],
+  "klin": null,
+  "str": "351–354, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorki-sluzowe",
+   "k-16-slinianka-przyuszna"
+  ],
+  "swiat": "Wokół maskotki piramidalne komórki: okrągłe jądra, pofałdowana siateczka przy podstawie, bliżej światła gromady ziaren, które co chwilę otwierają się i wyrzucają zawartość.",
+  "zast": [
+   "k-16-komorki-surowicze",
+   "k-16-amylaza"
+  ]
+ },
+ {
+  "id": "k-16-slinianka-przyuszna",
+  "zr": "J",
+  "kraina": "pecherzyk-surowiczy",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Głęboko w gruczole: same pęcherzyki surowicze",
+   "swiat": "gr-przyuszny",
+   "s": 9
+  },
+  "t": "Przyusznica: wyłącznie pęcherzyki surowicze",
+  "la": "glandula parotidea",
+  "en": "Parotid gland",
+  "kr": "Przyusznica to rozgałęziony gruczoł złożony wyłącznie z pęcherzyków surowiczych, dlatego daje ślinę wodnistą. Jej komórki obficie wydzielają α-amylazę oraz bogate w prolinę białka o działaniu przeciwdrobnoustrojowym.",
+  "wi": "## Czysto surowicza\nCały wydzielniczy miąższ tego gruczołu to pęcherzyki surowicze. Nie ma w nim ani jednej cewki śluzowej, a rozgałęziony system przewodów zbiera z nich rzadki, wodnisty płyn. Dla rozpoznania liczy się tu nie wielkość gruczołu, lecz jednorodność jego budowy.\n\n## Co produkuje\nKomórki pęcherzyków obficie uwalniają α-amylazę, która zapoczątkowuje rozkład węglowodanów. Dokładają też białka bogate w prolinę, działające przeciwko drobnoustrojom. Zapas tych cząsteczek czeka w ziarnistościach przy szczycie komórek. Enzym rusza do pracy już w ustach, razem z kęsem.\n\n## Jak ją poznać\nPęcherzyki są gęsto upakowane i wszystkie tego samego rodzaju. Na skrawku nie znajdziesz więc jasnych cewek ani półksiężyców. W komórkach widać za to wyraźnie ziarnistości z zapasem białek. Podobna do przyusznicy jest trzustka, a jak je rozróżnić, mówi osobna karta w trzustce.\n\n## Szczegóły na kolokwium\nPrzyuszna składa się „tylko” z pęcherzyków surowiczych, a nie „głównie”. Jej ślina jest wodnista, nie śluzowa. Amylaza rozkłada węglowodany, nie lipidy. Białka bogate w prolinę działają przeciw drobnoustrojom, a nie trawią pokarmu. Lizozym wymienia się w rozdziale przy komórkach podżuchwowej i podjęzykowej. Zestawienie wszystkich trzech ślinianek jest na karcie podjęzykowej.",
+  "punkty": [
+   "rozgałęziony gruczoł czysto surowiczy",
+   "ślina wodnista",
+   "α-amylaza i białka bogate w prolinę",
+   "amylaza czeka w ziarnistościach"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Przyusznica"
+   ],
+   [
+    "typ",
+    "rozgałęziony gruczoł surowiczy"
+   ],
+   [
+    "części wydzielnicze",
+    "wyłącznie pęcherzyki"
+   ],
+   [
+    "enzym",
+    "α-amylaza, obficie"
+   ],
+   [
+    "białka ochronne",
+    "bogate w prolinę"
+   ]
+  ],
+  "klin": null,
+  "str": "351, 353–354",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorki-surowicze",
+   "k-16-trzustka-mieszana"
+  ],
+  "swiat": "Ciasny świat fioletowych, kulistych komór pełnych drobnych ziaren; między nimi beżowe przegrody z pojedynczymi wielkimi kroplami tłuszczu; żadnych bladych cewek.",
+  "zast": [
+   "k-16-slinianka-przyuszna",
+   "k-16-kanaliki-miedzykomorkowe"
+  ]
+ },
+ {
+  "id": "k-16-mioepitelialne",
+  "zr": "J",
+  "kraina": "okolica-pecherzyka",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Na zewnętrznej powierzchni pęcherzyka, przy błonie podstawnej",
+   "swiat": "okolica",
+   "s": 18
+  },
+  "t": "Komórki mioepitelialne: kurczliwy koszyk",
+  "la": "myoepitheliocyti",
+  "en": "Myoepithelial cells",
+  "kr": "Małe, spłaszczone komórki z kilkoma kurczliwymi wypustkami obejmują pęcherzyki, cewki i początki przewodów. Leżą wewnątrz błony podstawnej, a ich skurcz pomaga przesuwać wydzielinę do przewodów i przez nie.",
+  "wi": "## Trzeci typ komórki\nW części wydzielniczej ślinianki obok komórek surowiczych i śluzowych jest trzeci rodzaj: mioepitelialne. Są małe i spłaszczone, a zamiast magazynować wydzielinę wysyłają kilka długich, kurczliwych wypustek. To komórki nabłonkowe, a nie mięśniowe, choć zachowują się jak maleńkie mięśnie.\n\n## Gdzie dokładnie\nMieszczą się po wewnętrznej stronie błony podstawnej, czyli między nią a komórkami, które otaczają. Ich wypustki oplatają pęcherzyki, cewki śluzowe, a także bliższe odcinki dróg odprowadzających. Wokół pęcherzyka surowiczego tworzą coś w rodzaju luźnego koszyka. Sama błona podstawna otacza z kolei całą jednostkę od zewnątrz.\n\n## Po co kurczliwość\nŚciskając jednostkę, pomagają wypchnąć produkt do przewodu, a potem dalej w jego świetle. Ich aktywność jest więc ważna tam, gdzie wydzielina musi się przesuwać. Skurcz liczy się zarówno w samych jednostkach, jak i w przewodach, które za nimi leżą.\n\n## Szczegóły na kolokwium\nPołożenie: wewnątrz błony podstawnej, nie na zewnątrz niej. Otaczają i jednostki wydzielnicze, i początkowe odcinki przewodów. Ich znaczenie to transport wydzieliny, nie jej wytwarzanie. W razie wątpliwości przypomnij sobie zdanie: komórka „wewnątrz błony”, która „pcha”, a nie „produkuje”.",
+  "punkty": [
+   "małe, spłaszczone, z wypustkami",
+   "wewnątrz błony podstawnej",
+   "pęcherzyki, cewki, początki przewodów",
+   "skurcz przesuwa wydzielinę"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Komórki mioepitelialne"
+   ],
+   [
+    "kształt",
+    "małe, spłaszczone"
+   ],
+   [
+    "wypustki",
+    "kilka, kurczliwe"
+   ],
+   [
+    "położenie",
+    "wewnątrz błony podstawnej"
+   ],
+   [
+    "rola",
+    "przesuwanie wydzieliny"
+   ]
+  ],
+  "klin": null,
+  "str": "352–353",
+  "preparat": null,
+  "polacz": [
+   "k-16-slina-sklad",
+   "k-16-pecherzyk-trzustkowy"
+  ],
+  "swiat": "Gwiaździste, różowe komórki z długimi wypustkami oplatają kuliste pęcherzyki; co chwilę napinają się razem i pęcherzyk się spłaszcza, wyrzucając ślinę.",
+  "zast": [
+   "k-16-mioepitelialne"
+  ]
+ },
+ {
+  "id": "k-16-iga-slina",
+  "zr": "J",
+  "kraina": "okolica-pecherzyka",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Tkanka łączna z komórkami plazmatycznymi, przy małych przewodach",
+   "swiat": "okolica",
+   "s": 37
+  },
+  "t": "IgA w ślinie: dwie fabryki, jeden kompleks",
+  "la": "immunoglobulinum A; componens secretorius",
+  "en": "Secretory IgA in saliva",
+  "kr": "Plazmocyty przy drobnych przewodach wewnątrzpłacikowych wypuszczają IgA. Nabłonek pęcherzyków surowiczych i przewodów dodaje komponentę sekrecyjną i przenosi kompleks do śliny, gdzie broni przed określonymi patogenami.",
+  "wi": "## Dwóch wspólników\nPrzeciwciało i towarzyszące mu białko powstają w dwóch różnych miejscach. IgA wytwarzają komórki plazmatyczne w tkance łącznej otaczającej małe przewody w płaciku. Komponentę sekrecyjną (białko dołączane do przeciwciała) produkuje nabłonek. Dlatego mówimy o dwóch fabrykach pracujących obok siebie.\n\n## Droga do śliny\nPlazmocyt uwalnia IgA do tkanki łącznej. Tam, przy komórkach nabłonka, przeciwciało łączy się z komponentą. Powstały kompleks zostaje przeniesiony w poprzek komórki (transcytoza) i wypuszczony do światła. To same komórki nabłonka wiozą go od strony tkanki łącznej ku światłu.\n\n## Celowana obrona\nW ustach taki kompleks chroni przed określonymi drobnoustrojami. To inna logika niż u lizozymu czy laktoferyny, które działają nieswoiście. Plazmocyty uwalniające IgA siedzą również w drobnych gruczołach ślinowych. Taka straż działa więc w samej jamie ustnej, gdzie trafia pokarm.\n\n## Szczegóły na kolokwium\nKomponentę sekrecyjną tworzą komórki pęcherzyków surowiczych i przewodów wewnątrzpłacikowych, a nie plazmocyty. Plazmocyty leżą w tkance łącznej, nie w nabłonku. Mowa o IgA, nie o innych klasach przeciwciał. Chronione są przed nią określone patogeny, a nie wszystkie drobnoustroje. Jedna komórka daje przeciwciało, a druga je uzupełnia i przewozi.",
+  "punkty": [
+   "IgA: plazmocyty tkanki łącznej",
+   "komponenta: nabłonek pęcherzyków i przewodów",
+   "kompleks przenoszony do śliny",
+   "obrona swoista przed wybranymi patogenami"
+  ],
+  "tab": [
+   [
+    "Element",
+    "Kto go tworzy"
+   ],
+   [
+    "IgA",
+    "plazmocyty tkanki łącznej"
+   ],
+   [
+    "komponenta sekrecyjna",
+    "komórki pęcherzyków surowiczych i przewodów wewnątrzpłacikowych"
+   ]
+  ],
+  "klin": null,
+  "str": "354–355",
+  "preparat": null,
+  "polacz": [
+   "k-16-slina-czynnosc",
+   "k-16-male-slinianki"
+  ],
+  "swiat": "Okrągłe plazmocyty wyrzucają złote, rozwidlone cząsteczki, które płyną ku ścianom przewodu, znikają w komórkach i wynurzają się po drugiej stronie w parze z drugim białkiem.",
+  "zast": [
+   "k-16-iga-slina"
+  ]
+ },
+ {
+  "id": "k-16-unerwienie-slinianek",
+  "zr": "J",
+  "kraina": "okolica-pecherzyka",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Nerw w przegrodzie z gałązkami do komórek",
+   "swiat": "okolica",
+   "s": 58
+  },
+  "t": "Przywspółczulny: dużo płynu, mało związków organicznych",
+  "la": "innervatio glandularum salivariarum",
+  "en": "Autonomic control of salivary secretion",
+  "kr": "Płyn do śliny dostarczają włośniczki wokół jednostek wydzielniczych. Pobudzenie przywspółczulne daje ślinę obfitą i wodnistą, o stosunkowo małej zawartości składników organicznych, a współczulne to wydzielanie hamuje.",
+  "wi": "## Skąd płyn\nSama komórka wydzielnicza nie zrobi śliny z niczego. Potrzebną wodę przynoszą naczynia włosowate otaczające pęcherzyki i cewki. Stoisz w gęstej sieci tych naczyń i włókien nerwowych, która oplata płaciki. Ślinienie zaczyna się więc od krwi, a kończy w przewodzie.\n\n## Kto puszcza strumień\nWydzielanie pobudza układ autonomiczny. Zapach albo smak jedzenia uruchamia zwykle jego część przywspółczulną i wtedy płynie dużo rzadkiej śliny. Rośnie przede wszystkim objętość, a udział związków organicznych (białek, także mucyn) jest w niej niski. Stąd „cieknie ślinka” na sam zapach obiadu, zanim cokolwiek trafi do ust.\n\n## Hamulec\nDruga część układu, współczulna, takie obfite wydzielanie powstrzymuje. Dlatego w lęku lub niepokoju usta stają się suche. To tłumaczy, czemu przed egzaminem może ci zaschnąć w ustach, mimo że gruczoły są zdrowe.\n\n## Szczegóły na kolokwium\nPo stymulacji przywspółczulnej nasila się objętość wydzieliny, nie zawartość śluzu ani innych składników organicznych. Ślina jest wtedy wodnista, a nie gęsta. Dwie cechy idą razem: dużo płynu i mało związków organicznych, więc „obfita, bogata w białka” to opis fałszywy. Współczulna działa przeciwnie, hamując. Płyn dostarczają włośniczki przy częściach wydzielniczych.",
+  "punkty": [
+   "włośniczki dostarczają płyn",
+   "przywspółczulny: ślina obfita, wodnista",
+   "mało składników organicznych",
+   "współczulny hamuje: suchość w lęku"
+  ],
+  "tab": [
+   [
+    "Układ",
+    "Wpływ na ślinę"
+   ],
+   [
+    "przywspółczulny",
+    "duża objętość, mało składników organicznych"
+   ],
+   [
+    "współczulny",
+    "hamuje obfite wydzielanie"
+   ]
+  ],
+  "klin": null,
+  "str": "354",
+  "preparat": null,
+  "polacz": [
+   "k-16-suchosc-w-ustach",
+   "k-16-slina-czynnosc"
+  ],
+  "swiat": "Cienki złocisty nerw biegnie w przegrodzie; gdy przychodzi „zapach jedzenia”, błysk mknie po nerwie i pęcherzyki zaczynają się kurczyć; przy stresie gasną i strumień wysycha.",
+  "zast": [
+   "k-16-unerwienie-slinianek",
+   "k-16-naczynia-slinianek"
+  ]
+ },
+ {
+  "id": "k-16-komorka-prazkowana",
+  "zr": "J",
+  "kraina": "komorka-prazkowana",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Od szczytu komórki, przy świetle przewodu",
+   "swiat": "prazki",
+   "s": 11
+  },
+  "t": "Komórka prążkowana: labirynt fałdów błony",
+  "la": "cellula ductus striati; plicae basolaterales",
+  "en": "Striated duct cell: basolateral infoldings",
+  "kr": "Walcowata, wyższa niż we wstawce komórka transportująca jony ma wiele fałdów błony podstawno-bocznej, najsilniejszych u podstawy i zazębionych z sąsiadkami. Duża powierzchnia z transporterami przyspiesza odzyskiwanie elektrolitów.",
+  "wi": "## Wyższa niż sąsiedzi\nŚciana przewodu prążkowanego składa się z walców wyraźnie wyższych niż kostki wstawki. To typowe komórki transportujące jony, czyli wyspecjalizowane w odzyskiwaniu elektrolitów z płynącej obok wydzieliny. Stoisz przy niej: widać, jak jest wysoka i wąska w porównaniu z niską kostką wstawki.\n\n## Fałdy\nBłona na dole i po bokach komórki jest głęboko pofałdowana, a najsilniej w części podstawnej. Fałdy jednej komórki wchodzą między fałdy sąsiadki, co widać w mikroskopie skaningowym po usunięciu błony podstawnej. Przy maleńkim świetle szczytowe końce również trzymają się splecionymi wypustkami błon. Przez to sąsiadki są ze sobą zazębione jak dwie szczotki wciśnięte włosiem w siebie.\n\n## Po co tyle błony\nW tych fałdach siedzą przenośniki jonów. Ogromna powierzchnia pozwala jonom szybko przemieszczać się przez komórkę, czyli ułatwia ich transcytozę (przenoszenie w poprzek). Im więcej fałdów, tym więcej miejsca na przenośniki, a tym sprawniejsze odzyskiwanie soli.\n\n## Szczegóły na kolokwium\nFałdy należą do domeny podstawno-bocznej, a nie szczytowej. Są najlepiej rozwinięte u podstawy. Komórki prążkowane są bardziej walcowate niż komórki wstawki. Ich zadanie to resorpcja elektrolitów, a nie magazynowanie enzymów. Gdy widzisz słowo „transcytoza jonów”, myśl właśnie o tych komórkach, a nie o komórkach śluzowych.",
+  "punkty": [
+   "komórka walcowata, transportująca jony",
+   "fałdy błony podstawno-bocznej",
+   "najbogatsze przy podstawie",
+   "zazębiają się z sąsiednimi",
+   "duża powierzchnia: szybka transcytoza jonów"
+  ],
+  "klin": null,
+  "str": "352, 354, 356, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-mitochondria-prazkow",
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "Wysoka komora: jądro wisi w środku, niżej rzędy fałdów; ku dnu płyną złote i zielone kulki, a ku szczytowi suną paczuszki z IgA.",
+  "zast": [
+   "k-16-komorka-prazkowana",
+   "k-16-faldy-podstawne"
+  ]
+ },
+ {
+  "id": "k-16-mitochondria-prazkow",
+  "zr": "J",
+  "kraina": "komorka-prazkowana",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Rzędy mitochondriów w korytarzach między fałdami",
+   "swiat": "prazki",
+   "s": 56
+  },
+  "t": "Skąd prążki i czemu ślina jest hipotoniczna",
+  "la": "mitochondria cellulae striatae; saliva hypotonica",
+  "en": "Basal striations and hypotonic saliva",
+  "kr": "Delikatne prążki u podstawy komórek to szeregi mitochondriów w fałdach błony, biegnące promieniście ku jądrom. Gdy przewód odzyska sód, ślina płynąca dalej staje się lekko hipotoniczna.",
+  "wi": "## Obraz w mikroskopie świetlnym\nU dołu walcowatych komórek biegną cienkie kreski skierowane promieniście w stronę jąder. Od nich wzięła się nazwa przewodu: prążkowany. Widać je nawet bez mikroskopu elektronowego, choć dopiero on pokazuje, z czego są zbudowane.\n\n## Obraz dokładniejszy\nPojedyncza kreska to nie włókno ani szczelina, lecz rząd mitochondriów ustawionych jeden za drugim. Mieszczą się one w głębokich fałdach błony podstawno-bocznej, najliczniejszych właśnie w dolnej części komórki. Układ fałd, rząd mitochondriów, fałd powtarza się obok siebie wiele razy.\n\n## Skutek dla śliny\nPrzewód odbiera z pierwotnej wydzieliny sód. Płyn, który płynie dalej ku ustom, jest przez to lekko hipotoniczny, czyli ma mniej rozpuszczonych cząstek niż płyny tkankowe. To, co opuściło pęcherzyk, nie jest więc tym samym, co trafia na język. Na preparacie ta dolna część komórki wygląda jak uczesana w cienkie pasemka.\n\n## Szczegóły na kolokwium\nPrążki tworzą mitochondria ułożone w fałdach błony, leżące w dolnej części komórki. Chodzi o błonę podstawno-boczną, nie szczytową. Ślina z przewodów prążkowanych jest lekko hipotoniczna, nie hipertoniczna i nie izotoniczna. Jeśli gdzieś przeczytasz, że prążki to po prostu włókna, odrzuć to zdanie.",
+  "punkty": [
+   "prążki to rzędy mitochondriów",
+   "w fałdach błony podstawno-bocznej",
+   "promieniście ku jądrom",
+   "ślina lekko hipotoniczna"
+  ],
+  "tab": [
+   [
+    "Mikroskop",
+    "Co widać u podstawy"
+   ],
+   [
+    "świetlny",
+    "cienkie, promieniste prążki"
+   ],
+   [
+    "elektronowy",
+    "fałdy błony i szeregi mitochondriów"
+   ]
+  ],
+  "klin": null,
+  "str": "354, 356, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorka-prazkowana",
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "W korytarzach między fałdami stoją rzędy pomarańczowoczerwonych, prążkowanych mitochondriów, które lekko błyskają od pracy.",
+  "zast": [
+   "k-16-mitochondria-prazkow",
+   "k-16-slina-hipotoniczna"
+  ]
+ },
+ {
+  "id": "b-przewod-podszczekowy",
+  "zr": "B",
+  "kraina": "przewod-podszczekowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Na początku przewodu ślinianki podszczękowej",
+   "swiat": "sl-podszczekowy",
+   "u": 0.88
+  },
+  "t": "Przewód podszczękowy – gdzie jesteś",
+  "la": "ductus submandibularis",
+  "en": "Submandibular duct",
+  "kr": "Biegnie nad mięśniem żuchwowo-gnykowym ku przodowi i uchodzi na mięsku podjęzykowym, na dnie jamy ustnej za dolnym przyśrodkowym siekaczem.",
+  "str": "III 91"
+ },
+ {
+  "id": "k-16-suchosc-w-ustach",
+  "zr": "J",
+  "kraina": "przewod-podszczekowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Środkowy odcinek przewodu podszczękowej, strumień słabnie",
+   "swiat": "sl-podszczekowy",
+   "u": 0.5
+  },
+  "t": "Za mało i za dużo śliny",
+  "la": "xerostomia; ptyalismus",
+  "en": "Xerostomia and hypersalivation",
+  "kr": "Kserostomię, czyli suchość w ustach, powodują między innymi świnka, napromieniowanie ślinianek i leki przeciwhistaminowe. Odwrotny kłopot, nadmierne wytwarzanie śliny (ślinotok), towarzyszy nudnościom, zapaleniom jamy ustnej i wściekliźnie.",
+  "wi": "## Kserostomia\nGdy duże ślinianki produkują zbyt mało płynu, pojawia się suchość w ustach, nazywana kserostomią. Szukać przyczyny trzeba wśród czynników, które uderzają w same gruczoły albo w ich pracę. Żeby się nie pomylić, najpierw zapytaj, czy śliny jest za mało, czy za dużo.\n\n## Trzy przyczyny\nPierwsza to zakażenie wirusem świnki. Druga to promieniowanie, które trafia w gruczoły. Trzecia to skutek uboczny niektórych leków, przykładowo przeciwhistaminowych (stosowanych przy alergii). Chwilową suchość daje też lęk, bo układ współczulny hamuje wydzielanie. Wszystkie trzy przyczyny uderzają w duże gruczoły ślinowe.\n\n## Ślinotok\nBywa też odwrotnie: śliny robi się za dużo. Ślinotok towarzyszy nudnościom, stanom zapalnym w obrębie jamy ustnej i zakażeniu wirusem wścieklizny. Każdy z tych dwóch objawów ma własny, krótki zestaw przyczyn.\n\n## Szczegóły na kolokwium\nŚwinka wiąże się z suchością, a wścieklizna ze ślinotokiem: to najłatwiejsza zamiana. Zapalenie w jamie ustnej daje ślinotok, nie kserostomię. Leki przeciwhistaminowe należą do przyczyn suchości. Napromieniowanie gruczołów również ją wywołuje. W pytaniu sprawdzaj kierunek: czy chodzi o niedobór, czy o nadmiar, a dopiero potem o przyczynę.",
+  "punkty": [
+   "kserostomia: świnka, promieniowanie, leki",
+   "lek przykładowy: przeciwhistaminowy",
+   "ślinotok: nudności, zapalenie, wścieklizna",
+   "lęk: chwilowa suchość"
+  ],
+  "tab": [
+   [
+    "Objaw",
+    "Przy czym"
+   ],
+   [
+    "kserostomia",
+    "świnka, napromieniowanie, leki przeciwhistaminowe"
+   ],
+   [
+    "ślinotok",
+    "nudności, zapalenie jamy ustnej, wścieklizna"
+   ]
+  ],
+  "klin": "Suchość w ustach: świnka, napromieniowanie, leki przeciwhistaminowe. Ślinotok: nudności, zapalenia jamy ustnej, wścieklizna.",
+  "str": "351, 353–354",
+  "preparat": null,
+  "polacz": [
+   "k-16-unerwienie-slinianek",
+   "k-16-slina-czynnosc"
+  ],
+  "swiat": "Strumień śliny stopniowo wysycha, posadzka matowieje i pęka w drobne, suche łuski; maskotka trochę ślizga się po suchym dnie.",
+  "zast": [
+   "k-16-suchosc-w-ustach"
+  ]
+ },
+ {
+  "id": "k-16-slina-sklad",
+  "zr": "J",
+  "kraina": "cewka-mieszana",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Mieszana jednostka, gdzie stykają się komórki śluzowe i surowicze",
+   "swiat": "gr-podszczekowy",
+   "s": 50
+  },
+  "t": "Surowicza, śluzowa, mieszana: rozstrzyga mucyna",
+  "la": "secretio serosa, mucosa, seromucosa",
+  "en": "Serous, mucous and seromucous secretion",
+  "kr": "O rodzaju wydzieliny decyduje zawartość mucyny. Podżuchwowe i podjęzykowe dają śluzowo-surowiczą, drobne gruczoły głównie śluzową. Surowicze komórki tworzą pęcherzyki, śluzowe cewki, a mioepitelialne je obejmują.",
+  "wi": "## Jedno kryterium\nTo, czy gruczoł daje płyn surowiczy, śluzowo-surowiczy czy śluzowy, zależy od tego, ile zawiera on mucyny, czyli glikoproteiny (białka z doczepionymi cukrami). Im jej więcej, tym bardziej śluzowa jest wydzielina. Gdy chcesz odgadnąć rodzaj wydzieliny, patrz na to, co przeważa w gruczole. Nazwa wydzieliny opisuje więc proporcję śluzu do rzadkiego płynu z białkami.\n\n## Trzy rodzaje klocków\nCzęści wydzielnicze składają się z trzech typów komórek nabłonka. Surowicze zwykle ustawiają się w okrągłe lub owalne pęcherzyki. Śluzowe budują wydłużone cewki. Mioepitelialne obejmują jedne i drugie, a ich rola to kurczenie się. Wspólne światło jednostki zbiera oba produkty jeszcze przed pierwszą wstawką.\n\n## Gruczoł mieszany\nGdy w tym samym gruczole leżą i surowicze, i śluzowe części, mówimy o jednostkach cewkowo-pęcherzykowych, dających oba rodzaje produktu. Właśnie w takiej jednostce teraz stoisz. Podżuchwowa i podjęzykowa należą do mieszanych. Dokładne zestawienie trzech dużych par jest na karcie podjęzykowej.\n\n## Szczegóły na kolokwium\nDecyduje mucyna, nie amylaza. Śluzowo-surowiczą wydzielinę dają podżuchwowe i podjęzykowe, czyli dwie pary. Drobne gruczoły dają głównie, choć nie wyłącznie, śluz. Ślinowe jednostki tworzą trzy, a nie dwa, typy komórek.",
+  "punkty": [
+   "o typie wydzieliny decyduje mucyna",
+   "surowicze: pęcherzyki; śluzowe: cewki",
+   "trzy typy komórek, w tym mioepitelialne",
+   "podżuchwowa i podjęzykowa: śluzowo-surowicze",
+   "drobne: głównie śluzowe"
+  ],
+  "tab": [
+   [
+    "Komórki",
+    "Układ"
+   ],
+   [
+    "surowicze",
+    "okrągłe lub owalne pęcherzyki"
+   ],
+   [
+    "śluzowe",
+    "wydłużone cewki"
+   ],
+   [
+    "mioepitelialne",
+    "obejmują pęcherzyki i cewki"
+   ]
+  ],
+  "klin": null,
+  "str": "351, 353, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorki-surowicze",
+   "k-16-komorki-sluzowe",
+   "k-16-mioepitelialne"
+  ],
+  "swiat": "Obok jasnych, bursztynowych cewek ciągną się kleiste nitki śluzu, a z malinowego półksiężyca płynie rzadka, przejrzysta ciecz; w świetle widać, jak się mieszają.",
+  "zast": [
+   "k-16-slina-sklad"
+  ]
+ },
+ {
+  "id": "k-16-slinianka-podszczekowa",
+  "zr": "J",
+  "kraina": "cewka-mieszana",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Mieszana jednostka, przewaga pęcherzyków surowiczych w tle",
+   "swiat": "gr-podszczekowy",
+   "s": 38
+  },
+  "t": "Podżuchwowa: półksiężyce, lizozym, dwie trzecie śliny",
+  "la": "glandula submandibularis; semiluna serosa",
+  "en": "Submandibular gland and serous demilune",
+  "kr": "Rozgałęziony gruczoł cewkowo-pęcherzykowy, mieszany z przewagą części surowiczych, daje dwie trzecie śliny. Na końcach cewek śluzowych siedzą surowicze półksiężyce. Komórki surowicze wydzielają też lizozym, niszczący ściany bakterii.",
+  "wi": "## Główny producent\nTa ślinianka odpowiada za dwie trzecie objętości całej śliny. Jest rozgałęziona, cewkowo-pęcherzykowa i mieszana. Przeważają pęcherzyki surowicze, ale obok nich jest wiele jednostek łączących oba typy komórek. Na preparacie zobaczysz więc dużo ciemnych pól, a między nimi jaśniejsze rurki.\n\n## Półksiężyc\nW jednostce mieszanej komórki surowicze leżą na dalszym, ślepym końcu krótkiej cewki śluzowej i często układają się w sierp, nazywany półksiężycem surowiczym. Przynajmniej częściowo to jednak artefakt: przy przygotowaniu skrawka śluzowe komórki pęcznieją nierówno i spychają sąsiadki na obwód. Na schemacie płacika sierp siedzi jak czapka na końcu jasnej cewki.\n\n## Co wydziela\nKomórki surowicze dają α-amylazę, białka bogate w prolinę i lizozym. Ten ostatni to enzym rozkładający (hydrolizujący) ściany bakteryjne. W małych przewodach w płaciku zbiera się to razem ze śluzem. Śluzowe komórki w tych samych jednostkach dokładają mucyny.\n\n## Szczegóły na kolokwium\nDwie trzecie śliny, a nie 90%, to udział tej pary. Przeważają komórki surowicze, choć gruczoł jest mieszany. Półksiężyc leży na końcu cewki śluzowej, a zbudowany jest z komórek surowiczych. Jest częściowo sztucznym obrazem. Nazwa „mieszana” nie znaczy, że proporcje są pół na pół.",
+  "punkty": [
+   "dwie trzecie całej śliny",
+   "cewkowo-pęcherzykowa, głównie surowicza",
+   "półksiężyc: surowicze na końcu cewki",
+   "częściowo artefakt preparowania",
+   "α-amylaza, białka prolinowe, lizozym"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Podżuchwowa"
+   ],
+   [
+    "udział w ślinie",
+    "dwie trzecie"
+   ],
+   [
+    "przeważają",
+    "pęcherzyki surowicze"
+   ],
+   [
+    "jednostki mieszane",
+    "cewka śluzowa z półksiężycem"
+   ],
+   [
+    "komórki surowicze dają",
+    "amylazę, białka z proliną, lizozym"
+   ]
+  ],
+  "klin": null,
+  "str": "354–355",
+  "preparat": null,
+  "polacz": [
+   "k-16-slinianka-podjezykowa",
+   "k-16-slinianka-przyuszna"
+  ],
+  "swiat": "Przeplatają się malinowe, kuliste pęcherzyki i jasne bursztynowe cewki, z przewagą tych pierwszych; wydzielina z obu miesza się w świetle.",
+  "zast": [
+   "k-16-slinianka-podszczekowa",
+   "k-16-polksiezyc",
+   "k-16-lizozym-slina"
+  ]
+ },
+ {
+  "id": "k-16-komorki-sluzowe",
+  "zr": "J",
+  "kraina": "cewka-mieszana",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana cewki śluzowej: komórki przy podstawie",
+   "swiat": "gr-podszczekowy",
+   "s": 27
+  },
+  "t": "Komórka śluzowa: płaskie jądro i blada plama",
+  "la": "mucocytus; tubulus mucosus",
+  "en": "Mucous cell and mucous tubule",
+  "kr": "Trochę bardziej walcowata od surowiczej, z mocniej spłaszczonym jądrem przy podstawie. Pod szczytem trzyma ziarnistości z hydrofilnymi mucynami, przez co w rutynowym preparacie barwi się słabo. Najczęściej tworzy cewki.",
+  "wi": "## Kształt i jądro\nKomórka śluzowa jest nieco wyższa i bardziej przypomina walec niż surowicza. Jej jądro zostało przyciśnięte do podstawy i wygląda na spłaszczone. Widać ją w ścianie cewek, obok których często trafiają się surowicze sierpy.\n\n## Zapas mucyn\nW wierzchołkowej części leżą ziarnistości wypełnione mucynami lubiącymi wodę (hydrofilnymi). To one nadają ślinie właściwości smarujące. W mikroskopie elektronowym te ziarnistości są duże i podobne do magazynów komórek kubkowych, czyli zupełnie inne niż drobne, gęste ziarna sąsiadki surowiczej. Śluz z takich ziarnistości pomaga też przesuwać kęs.\n\n## Słabe barwienie\nTen sam ładunek mucyn utrudnia pracę oglądającemu: po rutynowym przygotowaniu skrawka śluzowe komórki wybarwiają się blado i wyglądają jak puste okienka. Dzięki temu łatwo je znaleźć wśród ciemnych pęcherzyków. Na zwykłym preparacie właśnie to odróżnia gniazda śluzowe od surowiczych.\n\n## Szczegóły na kolokwium\nŚluzowe komórki układają się najczęściej w walcowate cewki, a nie w kuliste pęcherzyki. Ich jądro jest płaskie, a surowiczej okrągłe. Słabe barwienie wynika z mucyn, nie z braku organelli. Ziarna śluzowe są duże i hydrofilne. Mylący bywa opis „jądro w środku komórki”: u śluzowej leży ono nisko i jest przygniecione.",
+  "punkty": [
+   "nieco bardziej walcowata od surowiczej",
+   "płaskie jądro przy podstawie",
+   "ziarnistości z hydrofilnymi mucynami",
+   "słabe barwienie w rutynowym preparacie",
+   "układ w cewki, nie pęcherzyki"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Śluzowa",
+    "Surowicza"
+   ],
+   [
+    "jądro",
+    "płaskie, przy podstawie",
+    "okrągłe"
+   ],
+   [
+    "ziarnistości",
+    "duże, hydrofilne",
+    "drobne, gęste w EM"
+   ],
+   [
+    "barwienie",
+    "blade",
+    "dobre"
+   ],
+   [
+    "układ",
+    "cewka",
+    "pęcherzyk"
+   ]
+  ],
+  "klin": null,
+  "str": "353–354",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorki-surowicze",
+   "k-16-slina-sklad"
+  ],
+  "swiat": "Wysokie komórki w barwie jasnego bursztynu pękają od dużych kropel; jądra jak cienkie sierpy przy samym dnie; krople co chwilę wypływają do światła.",
+  "zast": [
+   "k-16-komorki-sluzowe"
+  ]
+ },
+ {
+  "id": "b-przewod-podjezykowy",
+  "zr": "B",
+  "kraina": "przewod-podjezykowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Na początku przewodu podjęzykowego większego",
+   "swiat": "sl-podjezykowy",
+   "u": 0.75
+  },
+  "t": "Przewód podjęzykowy większy – gdzie jesteś",
+  "la": "ductus sublingualis major",
+  "en": "Major sublingual duct",
+  "kr": "Uchodzi na mięsku podjęzykowym na dnie jamy ustnej, razem z przewodem podszczękowym albo tuż obok niego.",
+  "str": "III 93"
+ },
+ {
+  "id": "k-16-male-slinianki",
+  "zr": "J",
+  "kraina": "cewka-sluzowa",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Widok na drobne gruczołki z krótkimi przewodami",
+   "swiat": "gr-podjezykowy",
+   "s": 40
+  },
+  "t": "Drobne ślinianki i surowiczy wyjątek",
+  "la": "glandulae salivariae minores",
+  "en": "Minor salivary glands",
+  "kr": "Liczne drobne gruczoły bez torebki, o krótkich przewodach, leżą w błonie śluzowej i podśluzowej całej jamy ustnej. Są zwykle śluzowe, poza małymi surowiczymi u podstawy brodawek okolonych.",
+  "wi": "## Rozsiane wszędzie\nOprócz trzech par dużych ślinianek w całej jamie ustnej rozmieszczone są liczne małe gruczoły. Tkwią w błonie śluzowej i podśluzowej, a ich produkt trafia do ust krótkimi przewodami. Stoisz w miejscu, gdzie ich ujścia widać jak drobne otworki w ścianie.\n\n## Bez płaszcza\nOd dużych różnią się tym, że nie ma wokół nich torebki z tkanki łącznej. Nie tworzą więc wyodrębnionego narządu, tylko drobne gniazda komórek wydzielniczych pod nabłonkiem, które razem dają około jednej dziesiątej śliny. Na skrawku nie szukaj więc wspólnego płaszcza, jak przy przyusznicy.\n\n## Śluzowe z wyjątkiem\nPrzeważnie wytwarzają śluz. Wyjątkiem są niewielkie gruczoły surowicze u podstawy brodawek okolonych, na grzbiecie języka. W drobnych gruczołach siedzą też komórki plazmatyczne uwalniające przeciwciała IgA, czyli lokalną obronę tam, gdzie same leżą. Nie myl ich z dużymi śliniankami, które mają torebkę.\n\n## Szczegóły na kolokwium\nBez torebki, krótkie przewody, błona śluzowa i podśluzowa. Są zwykle śluzowe, a nie zwykle surowicze. Surowiczy wyjątek dotyczy brodawek okolonych, nie nitkowatych czy grzybowatych. Plazmocyty z IgA są także w tych małych gruczołach, nie tylko w dużych. Zapamiętaj też, że drobnych gruczołów jest dużo, lecz dają niewielką część całej śliny.",
+  "punkty": [
+   "bez torebki, krótkie przewody",
+   "błona śluzowa i podśluzowa",
+   "zwykle śluzowe",
+   "wyjątek: surowicze przy brodawkach okolonych",
+   "plazmocyty z IgA"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Drobne",
+    "Duże"
+   ],
+   [
+    "torebka",
+    "brak",
+    "jest"
+   ],
+   [
+    "typ",
+    "zwykle śluzowy",
+    "surowiczy lub mieszany"
+   ],
+   [
+    "udział w ślinie",
+    "ok. 10%",
+    "ok. 90%"
+   ]
+  ],
+  "klin": null,
+  "str": "351, 355",
+  "preparat": null,
+  "polacz": [
+   "k-16-glowne-gruczoly-slinowe",
+   "k-16-iga-slina"
+  ],
+  "swiat": "W ścianie małe otwory, z każdego kropla śluzu; przy jednej z brodawek okolonych cienki, przejrzysty strumyk z surowiczego gruczołu.",
+  "zast": [
+   "k-16-male-slinianki"
+  ]
+ },
+ {
+  "id": "k-16-slinianka-podjezykowa",
+  "zr": "J",
+  "kraina": "cewka-sluzowa",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Głęboko w gruczole: szerokie, jasne cewki",
+   "swiat": "gr-podjezykowy",
+   "s": 12
+  },
+  "t": "Podjęzykowa: najmniejsza z dużych, głównie śluzowa",
+  "la": "glandula sublingualis",
+  "en": "Sublingual gland",
+  "kr": "Najmniejsza z trzech dużych, rozgałęziona, cewkowo-pęcherzykowa. Dominują w niej cewki śluzowe, więc daje głównie śluz. Nieliczne komórki surowicze, czasem w półksiężycach, dodają amylazę i lizozym.",
+  "wi": "## Najmniejsza z trójki\nŚlinianka podjęzykowa jest mniejsza od przyusznej i podżuchwowej. Uważa się ją, podobnie jak podżuchwową, za rozgałęziony gruczoł cewkowo-pęcherzykowy, jednak proporcje w środku są odwrócone. Jej wydzielina pochodzi głównie z cewek, a w mniejszej części z komórek surowiczych.\n\n## Królują cewki\nWiększość jej części wydzielniczych to cewki z komórek śluzowych. Główną pozycją w produkcie jest więc śluz, a na skrawku całe pole wygląda jasno. Niektóre cewki mają na końcach surowicze półksiężyce.\n\n## Skromna porcja enzymów\nKomórek surowiczych jest niewiele. To one dodają do śluzu amylazę i lizozym, więc wydzielina nie jest całkiem pozbawiona enzymów. Gruczoł pozostaje mimo to mieszany. Amylazę ma więc wspólną z przyuszną, choć dostarcza ją tu tylko garstka komórek. Lizozym z tej wydzieliny rozkłada ściany bakterii, tak jak w śliniance podżuchwowej.\n\n## Szczegóły na kolokwium\nPodżuchwowa ma głównie pęcherzyki surowicze, a podjęzykowa głównie cewki śluzowe: nie pomyl tych dwóch mieszanych. Nieliczne surowicze podjęzykowej wydzielają amylazę i lizozym. Żadna z nich nie jest czysto śluzowa, a czysto surowicza jest tylko przyuszna. Pełne hasło do zapamiętania: mieszana, najmniejsza z trójki, lecz przede wszystkim śluzowa.",
+  "punkty": [
+   "najmniejsza z dużych",
+   "cewkowo-pęcherzykowa, mieszana",
+   "głównie cewki śluzowe",
+   "nieliczne surowicze: amylaza i lizozym",
+   "bywają półksiężyce surowicze"
+  ],
+  "tab": [
+   [
+    "Ślinianka",
+    "Części wydzielnicze",
+    "Wydzielina"
+   ],
+   [
+    "przyuszna",
+    "tylko pęcherzyki surowicze",
+    "surowicza, wodnista"
+   ],
+   [
+    "podżuchwowa",
+    "głównie pęcherzyki surowicze",
+    "śluzowo-surowicza"
+   ],
+   [
+    "podjęzykowa",
+    "głównie cewki śluzowe",
+    "śluzowo-surowicza, przewaga śluzu"
+   ]
+  ],
+  "klin": null,
+  "str": "354–355, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-slinianka-podszczekowa",
+   "k-16-komorki-sluzowe"
+  ],
+  "swiat": "Szerokie, perłowe cewki pełne kleistych kropel, gęsta, ciągnąca się wydzielina; za ścianą czerwone, prążkowane pęczki mięśni języka.",
+  "zast": [
+   "k-16-slinianka-podjezykowa"
+  ]
+ }
+]

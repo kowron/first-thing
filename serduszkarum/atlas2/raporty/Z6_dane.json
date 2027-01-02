@@ -1,0 +1,52 @@
+[
+ {
+  "id": "gg-podlopatkowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Drobne i zmienne tętniczki ze środkowego odcinka t. pachowej (za m. piersiowym mniejszym); do m. podłopatkowego oraz tkanki łącznej, tłuszczowej i węzłów chłonnych jamy pachowej.",
+  "strona": "324"
+ },
+ {
+  "id": "t-gleboka-ramienia--g-naramienna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi w pobliżu początku t. głębokiej ramienia (albo z t. ramiennej lub t. pobocznej łokciowej górnej). Pod m. kruczo-ramiennym i dwugłowym biegnie poprzecznie w bok, krzyżując od przodu kość ramienną; do m. naramiennego i ramiennego.",
+  "strona": "336"
+ },
+ {
+  "id": "t-odzywcza-kosci-ramiennej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Cienka; z t. głębokiej ramienia na wysokości górnej połowy trzonu (czasem z t. ramiennej lub gałązki mięśniowej). Wnika do kanału odżywczego: trzon kości i szpik. Często są dwie.",
+  "strona": "336"
+ },
+ {
+  "id": "t-powierzchowna-faldu-lokciowego",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Z końcowego odcinka t. ramiennej ku dołowi na zginacze przedramienia. Według niektórych pozostałość silnej t. powierzchownej przedniej przedramienia niższych ssaków.",
+  "strona": "338"
+ },
+ {
+  "id": "t-posrodkowa",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Cienka, różnej długości; z t. międzykostnej przedniej, czasem z międzykostnej wspólnej lub t. łokciowej. Towarzyszy n. pośrodkowemu: najpierw po jego łokciowej stronie, potem do przodu od niego. Często tylko gałąź mięśniowa dla zginacza powierzchownego palców; czasem (10–15%) sięga dłoni i łączy się z łukiem dłoniowym powierzchownym.",
+  "strona": "349"
+ },
+ {
+  "id": "z-pachowa",
+  "pole": "s",
+  "jest": "491",
+  "ma_byc": "323, 331, 491",
+  "strona": "323, 331, 491",
+  "uwaga": "położenie względem tętnicy (przyśrodkowo i nieco do przodu) jest na s. 323 i 331; opis bez zmian"
+ },
+ {
+  "id": "z-posrodkowa-lokcia",
+  "pole": "i",
+  "jest": "Najobszerniejsza żyła zgięcia łokciowego; skośnie łączy ż. odpromieniową z odłokciową; …",
+  "ma_byc": "dopisać na końcu: „Pod tą nazwą w typie N (8%); w typach M (60%) i Y (30%) jej miejsce zajmuje ż. pośrodkowa odłokciowa.”",
+  "strona": "499–500"
+ }
+]

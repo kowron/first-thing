@@ -1,0 +1,4400 @@
+[
+ {
+  "id": "p-s2-usta-1",
+  "karta": "k-zab-pochodzenie",
+  "karty": [
+   "k-zab-pochodzenie",
+   "k-zab-ameloblasty",
+   "k-zab-odontoblasty",
+   "k-zab-cement"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Komórki zęba: skąd pochodzą i co się z nimi dzieje. Które zdanie jest poprawne?",
+  "odp": [
+   "Ameloblasty pochodzą z ektodermy i giną przy wyrzynaniu zęba.",
+   "Odontoblasty pochodzą z mezodermy i zostają w miazdze do końca życia.",
+   "Odontoblasty pochodzą z grzebienia nerwowego i giną przy wyrzynaniu zęba.",
+   "Komórki cementu pochodzą z ektodermy, tak jak ameloblasty."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: dlatego dorosły ząb nie dostaje już nowego szkliwa.",
+   "Los się zgadza, ale pochodzenie nie: wywodzą się z grzebienia nerwowego.",
+   "Pochodzenie się zgadza, ale to ameloblasty giną, a odontoblasty zostają.",
+   "Rodzą się z mezenchymy wokół narządu szkliwotwórczego.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "321, 324",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-2",
+  "karta": "k-zab-szkliwo",
+  "karty": [
+   "k-zab-szkliwo",
+   "k-zab-zebina",
+   "k-zab-cement"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Porównaj szkliwo, zębinę i cement. Które zdanie jest poprawne?",
+  "odp": [
+   "Zębina ma 96% hydroksyapatytu, a szkliwo 70% i więcej kolagenu.",
+   "W cemencie żyją komórki, a w szkliwie nie ma ich wcale.",
+   "Szkliwo ma 96% hydroksyapatytu, zębina 70%, a obie zawierają kolagen typu I.",
+   "Cement ma własne naczynia, dlatego przebudowuje się szybciej niż kość."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Procenty są zamienione, a szkliwo nie ma kolagenu wcale.",
+   "Prawda: w jamkach cementu siedzą cementocyty, a szkliwo jest bezkomórkowe.",
+   "Liczby są dobre, ale w szkliwie nie ma włókien kolagenowych.",
+   "Cement nie ma naczyń i jest stabilniejszy od kości.",
+   "Nie: zdania A i C zawierają błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "320–321, 324, 348",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-3",
+  "karta": "k-zab-odontoblasty",
+  "karty": [
+   "k-zab-odontoblasty",
+   "k-zab-rozwoj-warstwy",
+   "k-zab-ameloblasty",
+   "k-zab-cement"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Co nadal dzieje się w zębie dorosłego człowieka?",
+  "odp": [
+   "Odontoblasty dokładają prezębinę i komora zęba powoli się zmniejsza.",
+   "Odontoblasty wydzielają prezębinę całą powierzchnią, także od strony miazgi.",
+   "Ameloblasty dokładają cienkie warstwy szkliwa na koronie.",
+   "Cementocyty regulują macierz wokół siebie i cement powoli się przebudowuje."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: robią to przez całe życie, także przy uszkodzeniu zęba.",
+   "Wydzielają ją wyłącznie szczytami, w stronę zębiny.",
+   "Warstwa ameloblastów ginie przy wyrzynaniu, więc szkliwa nie przybywa.",
+   "Prawda: cement jest stabilniejszy od kości, ale też się przebudowuje.",
+   "Tak: oba te zdania są prawdziwe, a B i C zawierają błąd.",
+   "Nie: zdania A i D są prawdziwe."
+  ],
+  "str": "321–324",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-4",
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "karty": [
+   "k-usta-sluzowka-wyscielajaca",
+   "k-usta-nablonek",
+   "k-usta-czerwien",
+   "k-zab-szczelina"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Miejsce w jamie ustnej, jego nabłonek i to, co leży pod nim. Które zdanie jest poprawne?",
+  "odp": [
+   "Podniebienie miękkie: nabłonek głównie nierogowaciejący, a pod nim od razu okostna.",
+   "Czerwień wargowa: nabłonek bardzo cienki i nierogowaciejący, bez gruczołów.",
+   "Podniebienie twarde: nabłonek rogowaciejący na grubej podśluzówce z gruczołami.",
+   "Dziąsło od strony szczeliny: nabłonek rogowaciejący, związany z okostną."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Pod spodem jest gruba podśluzówka z małymi gruczołami ślinowymi.",
+   "Jest bardzo cienki i bez gruczołów, ale rogowacieje.",
+   "Nabłonek się zgadza, ale blaszka właściwa leży tu wprost na okostnej.",
+   "Dziąsło rogowacieje od strony jamy ustnej, a od strony szczeliny nie.",
+   "Zdania B i C też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "317, 325",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-5",
+  "karta": "k-jezyk-nitkowate",
+  "karty": [
+   "k-jezyk-nitkowate",
+   "k-jezyk-kapelusze",
+   "k-jezyk-okolone",
+   "k-gardlo-migdalek-jezykowy"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Porównaj brodawki języka. Które zdanie jest poprawne?",
+  "odp": [
+   "Nitkowate są najliczniejsze i mają najwięcej kubków smakowych.",
+   "Liściaste leżą za bruzdą graniczną, między migdałkami językowymi.",
+   "Okolone są największe, a najwięcej jest nitkowatych.",
+   "Grzybowate tworzą równoległe grzbiety na bokach języka."
+  ],
+  "ef": [
+   "tylko A i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Są najliczniejsze, ale kubków nie mają wcale.",
+   "Leżą na bokach języka, przed bruzdą; na korzeniu brodawek nie ma.",
+   "Prawda: okolonych jest zwykle tylko 8–12.",
+   "To opis brodawek liściastych; grzybowate są rozsiane wśród nitkowatych.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie C."
+  ],
+  "str": "318–319",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-6",
+  "karta": "k-jezyk-okolone",
+  "karty": [
+   "k-jezyk-okolone",
+   "k-jezyk-komorki"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Czego dotyczą liczby z budowy języka? Wskaż poprawne zdanie.",
+  "odp": [
+   "7–10 to liczba dni życia komórek macierzystych kubka.",
+   "50–100 to liczba kubków na jednej brodawce okolonej.",
+   "250 to przybliżona liczba kubków smakowych na całym języku.",
+   "8–12 to liczba brodawek okolonych przed bruzdą graniczną."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Tyle żyją komórki zmysłowe, a macierzyste uzupełniają ich zapas.",
+   "To liczba komórek w jednym kubku; na brodawce jest ok. 250 kubków.",
+   "To liczba kubków na jednej brodawce okolonej.",
+   "Prawda: stoją w jednym rzędzie tuż przed bruzdą.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "318–320",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-7",
+  "karta": "k-jezyk-smaki",
+  "karty": [
+   "k-jezyk-smaki",
+   "k-jezyk-komorki",
+   "k-jezyk-kubek"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Droga od cząsteczki smakowej do nerwu. Które zdanie jest poprawne?",
+  "odp": [
+   "Kwas glutaminowy pobudza komórkę zmysłową, wpływając do niej przez kanał jonowy.",
+   "Jony wodorowe z kwasów wiążą się z receptorem sprzężonym z białkiem G.",
+   "Cukier działa przez receptor sprzężony z białkiem G, a sód przez kanał jonowy.",
+   "Włókna czuciowe wchodzą do kubka przez por smakowy i tam tworzą synapsy."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Umami działa przez receptor sprzężony z białkiem G.",
+   "Smak kwaśny powstaje przez ruch jonów wodorowych w kanałach jonowych.",
+   "Prawda: słodki, gorzki i umami idą przez białko G, słony i kwaśny przez kanały.",
+   "Wchodzą od dołu, przez błonę podstawną; w porze są mikrokosmki.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "319–320",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-8",
+  "karta": "k-zab-czucie",
+  "karty": [
+   "k-zab-czucie",
+   "k-zab-miazga",
+   "k-zab-wypustki"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Miazga i ból zęba. Które zdanie jest poprawne?",
+  "odp": [
+   "Włókna nerwowe w kanalikach mają grubą osłonkę mielinową.",
+   "Naczynia i nerwy miazgi wchodzą przez szczelinę dziąsłową przy szyjce.",
+   "Zimno działa na płyn w kanalikach zębiny, a ten pobudza włókna nerwowe.",
+   "Naczynia i nerwy miazgi przechodzą przez otwór wierzchołkowy korzenia."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Do kanalików wchodzą włókna niemielinowe.",
+   "Wchodzą przez otwór wierzchołkowy na końcu korzenia.",
+   "Prawda: tak samo działają ciepło i kwas.",
+   "Prawda: to koniec kanału korzenia, najdalej od korony.",
+   "Tak: oba te zdania są prawdziwe, a A i B zawierają błąd.",
+   "Nie: zdania A i B zawierają błąd."
+  ],
+  "str": "320–321, 323",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-9",
+  "karta": "k-jezyk-zakazenia",
+  "karty": [
+   "k-jezyk-zakazenia",
+   "k-gardlo-migdalek-jezykowy"
+  ],
+  "swiat": "usta",
+  "typ": "kolokwium",
+  "p": "Pierwszy pacjent ma białe naloty po bokach języka, drugi białe plamki jak zsiadłe mleko na jego grzbiecie. Kto je wywołał?",
+  "odp": [
+   "Pierwszy: Candida albicans, drugi: wirus Epsteina-Barr.",
+   "Pierwszy: wirus Epsteina-Barr, drugi: Candida albicans.",
+   "Pierwszy: wirus Epsteina-Barr, drugi: Streptococcus pyogenes.",
+   "Pierwszy: Herpes simplex 1, drugi: Candida albicans."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Sprawcy są zamienieni miejscami.",
+   "Prawda: leukoplakia po bokach i pleśniawki na grzbiecie.",
+   "Paciorkowiec powoduje zapalenie gardła i migdałków.",
+   "Herpes daje bolesne pęcherzyki i nadżerki, a nie białe naloty.",
+   "Nie: zdania C i D zawierają błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "317, 321",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-10",
+  "karta": "k-zab-rozwoj-dzwon",
+  "karty": [
+   "k-zab-rozwoj-dzwon",
+   "k-zab-rozwoj-warstwy",
+   "k-zab-ameloblasty"
+  ],
+  "swiat": "usta",
+  "typ": "kolejnosc",
+  "p": "Ułóż etapy powstawania zęba od najwcześniejszego.",
+  "odp": [
+   "nabłonek z ektodermy wpukla się w mezenchymę szczęk",
+   "powstaje narząd szkliwotwórczy o kształcie dzwonu",
+   "odontoblasty wydzielają pierwszą prezębinę",
+   "ameloblasty zaczynają wydzielać pryzmaty szkliwa",
+   "warstwa ameloblastów zostaje utracona"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Od tego zaczyna się każdy zawiązek.",
+   "Mnożące się komórki nabłonka układają się w dzwon na listewce zębowej.",
+   "To one ruszają jako pierwsze i warstwy się rozsuwają.",
+   "Uruchamia je dopiero zetknięcie z zębiną.",
+   "Ginie przy wyrzynaniu zęba i szkliwa już nie przybywa."
+  ],
+  "str": "321, 323–324",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-11",
+  "karta": "k-zab-wypustki",
+  "karty": [
+   "k-zab-wypustki",
+   "k-zab-ameloblasty",
+   "k-zab-zebina"
+  ],
+  "swiat": "usta",
+  "typ": "roznica",
+  "p": "Nazwisko Tomesa noszą dwie wypustki. O której mowa?",
+  "odp": [
+   "nie ma jej w zębie dorosłego",
+   "wychodzi ze szczytowego bieguna komórki",
+   "bierze udział w wydzielaniu macierzy z kolagenem typu I",
+   "leży w kanaliku wypełnionym płynem",
+   "zawiera ziarnistości z białkami macierzy szkliwa"
+  ],
+  "z": [
+   "wypustka odontoblastu",
+   "wypustka ameloblastu"
+  ],
+  "ok": [
+   1,
+   2,
+   0,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Ameloblasty giną przy wyrzynaniu zęba.",
+   "Obie wyrastają ze szczytu wysokiej, spolaryzowanej komórki.",
+   "Kolagen typu I jest w zębinie, w macierzy szkliwa go nie ma.",
+   "To włókno Tomesa w kanaliku zębinowym.",
+   "Szczytowa wypustka ameloblastu wydziela szkliwo."
+  ],
+  "str": "321–323",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-usta-12",
+  "karta": "k-zab-szczelina",
+  "karty": [
+   "k-zab-szczelina",
+   "k-zab-ozebna",
+   "k-zab-cement"
+  ],
+  "swiat": "usta",
+  "typ": "ocen",
+  "p": "Co trzyma ząb na miejscu i co go rozchwiewa.",
+  "odp": [
+   "Więzadło ozębnej ma więcej komórek, naczyń i nerwów niż typowe więzadło.",
+   "Włókna Sharpeya jednym końcem tkwią w cemencie, a drugim w kości zębodołu.",
+   "Nabłonek łączący trzyma się grubej błony podstawnej na szkliwie hemidesmosomami.",
+   "Zapalenie dziąseł osłabia więzadła ozębnej, więc zęby się chwieją."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: dlatego też odżywia ząb i pełni funkcje czuciowe.",
+   "Prawda: to pęczki kolagenu więzadła ozębnej.",
+   "Prawda: ta błona podstawna należy do oszkliwia.",
+   "Fałsz: robi to długo trwające zapalenie przyzębia; zapalenie dziąseł nie sięga głębiej."
+  ],
+  "str": "321, 324–325",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-1",
+  "karta": "k-16-slinianka-podjezykowa",
+  "karty": [
+   "k-16-slinianka-podjezykowa",
+   "k-16-slinianka-podszczekowa",
+   "k-16-slinianka-przyuszna"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Porównaj trzy pary dużych ślinianek. Które zdanie jest poprawne?",
+  "odp": [
+   "Podjęzykowa ma wyłącznie cewki śluzowe, więc nie wydziela lizozymu.",
+   "Przyuszna ma głównie pęcherzyki surowicze i nieliczne cewki śluzowe.",
+   "Podżuchwowa ma głównie cewki śluzowe i daje dwie trzecie całej śliny.",
+   "Podjęzykowa ma głównie cewki śluzowe, a mimo to wydziela też amylazę."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Nie „wyłącznie”: ma też komórki surowicze, które dają lizozym.",
+   "Nie „głównie”: składa się wyłącznie z pęcherzyków surowiczych.",
+   "Udział się zgadza, ale przeważają w niej pęcherzyki surowicze.",
+   "Prawda: amylazę i lizozym dodają nieliczne komórki surowicze.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "354–355",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-2",
+  "karta": "k-16-komorki-sluzowe",
+  "karty": [
+   "k-16-komorki-sluzowe",
+   "k-16-komorki-surowicze"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Porównaj komórkę śluzową i surowiczą ślinianki. Które zdanie jest poprawne?",
+  "odp": [
+   "Śluzowa barwi się blado, bo prawie nie ma ziarnistości wydzielniczych.",
+   "Śluzowa ma spłaszczone jądro przy podstawie i duże ziarnistości z mucynami.",
+   "Surowicza ma okrągłe jądro i dobrze barwiącą się szorstką siateczkę.",
+   "Surowicza ma ziarnistości przy podstawie, a jądro tuż pod szczytem."
+  ],
+  "ef": [
+   "tylko B i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Barwi się blado właśnie przez mucyny, które wypełniają ziarnistości.",
+   "Prawda: to hydrofilne mucyny wypełniają część szczytową.",
+   "Prawda: typowa komórka wydzielająca białka.",
+   "Jest odwrotnie: ziarnistości leżą pod szczytem, od strony światła.",
+   "Tak: oba te zdania są prawdziwe, a A i D zawierają błąd.",
+   "Nie: zdania A i D zawierają błąd."
+  ],
+  "str": "352–354",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-3",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "karty": [
+   "k-16-glowne-gruczoly-slinowe",
+   "k-16-wstawka-slinianki",
+   "k-16-przewody-slinianek",
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Nabłonek w kolejnych odcinkach dróg ślinowych. Które zdanie jest poprawne?",
+  "odp": [
+   "Przewód główny tuż przed ujściem: wielowarstwowy płaski nierogowaciejący.",
+   "Przewód prążkowany: wielorzędowy, z jądrami na różnej wysokości.",
+   "Przewody międzypłacikowe: na całej długości tylko jednowarstwowy sześcienny.",
+   "Wstawka: niski sześcienny, z prążkami u podstawy komórek."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: przy wylocie przypomina nabłonek jamy ustnej.",
+   "To jedna warstwa komórek walcowatych.",
+   "Występują tu różne nabłonki, bez regularnego układu.",
+   "Nabłonek się zgadza, ale prążki ma dopiero przewód prążkowany.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "351–354",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-4",
+  "karta": "k-16-przewody-prazkowane",
+  "karty": [
+   "k-16-przewody-prazkowane",
+   "k-16-komorka-prazkowana",
+   "k-16-mitochondria-prazkow"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Co przewód prążkowany robi ze śliną i skąd ma prążki?",
+  "odp": [
+   "Oddaje do śliny Na+ i Cl−, a zabiera z niej czynniki wzrostu.",
+   "Prążki to mitochondria leżące w fałdach błony szczytowej.",
+   "Zabiera Na+ i Cl−, więc ślina staje się lekko hipotoniczna.",
+   "Prążki to pęczki kurczliwych włókien, które przesuwają wydzielinę."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Kierunki są odwrócone: sód i chlorki wracają, czynniki wzrostu dochodzą.",
+   "Mitochondria tak, ale w fałdach błony podstawno-bocznej.",
+   "Prawda: ma potem mniej rozpuszczonych cząstek niż płyny tkankowe.",
+   "Prążki to szeregi mitochondriów; kurczą się komórki mioepitelialne.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "351, 354, 356",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-5",
+  "karta": "k-16-przypadek-slinianka",
+  "karty": [
+   "k-16-przypadek-slinianka",
+   "k-16-slinianka-przyuszna",
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Zapalenie zniszczyło w przyusznicy pęcherzyki i przewody prążkowane. Jaki będzie skutek?",
+  "odp": [
+   "Mniej wodnistej śliny i przede wszystkim słabsze odzyskiwanie HCO3−.",
+   "Mniej wodnistej śliny z amylazą i słabsze odzyskiwanie Na+.",
+   "Mniej śluzowej śliny i słabsze odzyskiwanie Na+.",
+   "Więcej rzadkiej śliny, bo przewody przestają zabierać z niej wodę."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Przewody prążkowane odzyskują głównie sód i chlorki.",
+   "Prawda: płyn dają pęcherzyki, a sód odzyskują przewody prążkowane.",
+   "Przyusznica nie ma cewek śluzowych, jej ślina jest wodnista.",
+   "Śliny jest za mało, a przewody odbierają głównie jony.",
+   "Nie: zdania A i D zawierają błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "351, 354, 372",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-6",
+  "karta": "k-16-suchosc-w-ustach",
+  "karty": [
+   "k-16-suchosc-w-ustach",
+   "k-16-unerwienie-slinianek"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Suchość w ustach czy ślinotok? Wskaż poprawne zdanie.",
+  "odp": [
+   "Lęk i nudności dają suchość, bo oba pobudzają układ współczulny.",
+   "Zapalenie jamy ustnej i leki przeciwhistaminowe dają ślinotok.",
+   "Zakażenie wirusem świnki i wirusem wścieklizny daje suchość w ustach.",
+   "Lęk i napromieniowanie ślinianek dają suchość, a nudności ślinotok."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Lęk tak, ale nudności towarzyszą ślinotokowi.",
+   "Zapalenie tak, ale leki przeciwhistaminowe dają suchość.",
+   "Świnka tak, ale wścieklizna wiąże się ze ślinotokiem.",
+   "Prawda: w lęku wydzielanie hamuje układ współczulny.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "351, 353–354",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-7",
+  "karta": "k-16-iga-slina",
+  "karty": [
+   "k-16-iga-slina",
+   "k-16-slina-czynnosc",
+   "k-16-male-slinianki"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Obrona w ślinie. Które zdanie jest poprawne?",
+  "odp": [
+   "IgA z komponentą sekrecyjną przechodzi przez komórkę nabłonka drogą transcytozy.",
+   "Plazmocyty z IgA leżą w dużych śliniankach, a w drobnych gruczołach nie ma ich wcale.",
+   "IgA wytwarza nabłonek pęcherzyków, a komponentę sekrecyjną plazmocyty.",
+   "Laktoferyna i lizozym działają swoiście, a IgA nieswoiście."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: nabłonek wiezie cały kompleks do światła.",
+   "Plazmocyty uwalniające IgA leżą też w drobnych gruczołach.",
+   "Jest odwrotnie: IgA dają plazmocyty, a komponentę nabłonek.",
+   "Jest odwrotnie: celowaną obronę dają przeciwciała IgA.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "351, 354–355",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-8",
+  "karta": "k-16-unerwienie-slinianek",
+  "karty": [
+   "k-16-unerwienie-slinianek",
+   "k-16-mioepitelialne"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Skąd bierze się płyn śliny i co go porusza? Które zdanie jest poprawne?",
+  "odp": [
+   "Pobudzenie przywspółczulne zwiększa objętość śliny, a udział białek jest w niej niski.",
+   "Układ współczulny hamuje obfite wydzielanie śliny.",
+   "Wodę do śliny dostarczają włośniczki otaczające pęcherzyki i cewki.",
+   "Komórki mioepitelialne leżą wewnątrz błony podstawnej i mają kurczliwe wypustki."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: płynie dużo rzadkiej śliny.",
+   "Prawda: dlatego w lęku zasycha w ustach.",
+   "Prawda: płyn śliny pochodzi z krwi.",
+   "Prawda: obejmują pęcherzyki, cewki i bliższe odcinki przewodów.",
+   "Nie „tylko”: zdania A i B też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "352–354",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-9",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "karty": [
+   "k-16-glowne-gruczoly-slinowe",
+   "k-16-slinianka-podszczekowa",
+   "k-16-slina-czynnosc",
+   "k-16-male-slinianki"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolokwium",
+  "p": "Ślina w liczbach. Które zdanie jest poprawne?",
+  "odp": [
+   "Duże ślinianki dają 0,75–1,5 l śliny na dobę, a drobne drugie tyle.",
+   "Podżuchwowe dają dwie trzecie śliny, a wszystkie drobne gruczoły razem ok. 10%.",
+   "Trzy duże pary dają ok. 90% śliny, a same przyuszne dwie trzecie całej objętości.",
+   "Prawidłowe pH śliny wynosi 7,2–7,4, więc jest lekko zasadowe."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "0,75–1,5 l to suma z dużych i drobnych gruczołów.",
+   "Prawda: pozostałe dwie duże pary dają resztę.",
+   "Pierwsza liczba jest dobra, ale dwie trzecie śliny dają podżuchwowe.",
+   "Prawidłowe pH to 6,5–6,9, nieco poniżej obojętnego.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "351, 354–355",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-10",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "karty": [
+   "k-16-glowne-gruczoly-slinowe",
+   "k-16-wstawka-slinianki",
+   "k-16-przewody-prazkowane",
+   "k-16-przewody-slinianek"
+  ],
+  "swiat": "slinianki",
+  "typ": "kolejnosc",
+  "p": "Jakie nabłonki mija kolejno ślina płynąca z pęcherzyka do ust?",
+  "odp": [
+   "niski sześcienny, bez prążków u podstawy",
+   "jednowarstwowy walcowaty z fałdami błony u podstawy",
+   "różne nabłonki bez regularnego układu",
+   "wielowarstwowy płaski nierogowaciejący"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "To wstawka, pierwszy odcinek za pęcherzykiem.",
+   "To przewód prążkowany, powstały z kilku wstawek.",
+   "To przewody międzypłacikowe.",
+   "To koniec przewodu głównego, tuż przed ujściem."
+  ],
+  "str": "351–354",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-11",
+  "karta": "k-16-slina-czynnosc",
+  "karty": [
+   "k-16-slina-czynnosc",
+   "k-16-iga-slina",
+   "k-16-slinianka-podszczekowa"
+  ],
+  "swiat": "slinianki",
+  "typ": "roznica",
+  "p": "Składnik śliny: obrona nieswoista czy swoista?",
+  "odp": [
+   "enzym rozkładający ściany bakterii",
+   "przeciwciała IgA",
+   "składnik wymagający komponenty sekrecyjnej",
+   "laktoferyna"
+  ],
+  "z": [
+   "nieswoista",
+   "swoista"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "To lizozym z komórek surowiczych.",
+   "Chronią przed określonymi patogenami.",
+   "Komponenta łączy się z IgA i umożliwia transport przez nabłonek.",
+   "Działa szeroko, bez rozpoznawania konkretnego patogenu."
+  ],
+  "str": "351, 354–355",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-slinianki-12",
+  "karta": "k-16-male-slinianki",
+  "karty": [
+   "k-16-male-slinianki",
+   "k-16-glowne-gruczoly-slinowe"
+  ],
+  "swiat": "slinianki",
+  "typ": "ocen",
+  "p": "Drobne gruczoły ślinowe na tle dużych.",
+  "odp": [
+   "Wszystkie wydzielają śluz, bez wyjątku.",
+   "Jest ich dużo, więc dostarczają większość śliny.",
+   "Łączą się w jeden długi przewód, tak jak płaciki dużych ślinianek.",
+   "W odróżnieniu od dużych nie mają torebki łącznotkankowej."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Fałsz: surowicze są małe gruczoły u podstawy brodawek okolonych.",
+   "Fałsz: mimo dużej liczby dają tylko ok. 10%.",
+   "Fałsz: mają krótkie przewody, rozsiane po całej jamie ustnej.",
+   "Prawda: tworzą drobne gniazda pod nabłonkiem."
+  ],
+  "str": "351, 355",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-1",
+  "karta": "k-przelyk-polykanie",
+  "karty": [
+   "k-przelyk-polykanie",
+   "k-ogol-surowicza",
+   "k-przelyk-gruczoly"
+  ],
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Błona mięśniowa i zewnętrzna osłona przełyku: porównaj górę i dół. Które zdanie jest poprawne?",
+  "odp": [
+   "Góra ma tylko mięśnie szkieletowe i przydankę, a koniec dolny surowiczą.",
+   "Góra ma głównie mięśnie szkieletowe z domieszką gładkich, dół tylko gładkie.",
+   "Góra ma mięśnie gładkie, a dół szkieletowe, zależne od woli.",
+   "Góra ma tylko mięśnie szkieletowe i surowiczą, a koniec dolny przydankę."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: surowiczą ma tylko 1–2 cm w jamie otrzewnej.",
+   "Nie „głównie”: w górnej jednej trzeciej są wyłącznie szkieletowe.",
+   "Jest odwrotnie: na dole zostają tylko mięśnie gładkie.",
+   "Mięśnie się zgadzają, ale osłony są zamienione miejscami.",
+   "Nie: zdania B i D zawierają błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "325–327",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-2",
+  "karta": "k-przelyk-gruczoly",
+  "karty": [
+   "k-przelyk-gruczoly",
+   "k-gruczoly-wpustowe",
+   "k-wpust-granica"
+  ],
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Gruczoły przełyku i gruczoły wpustowe żołądka. Które zdanie jest poprawne?",
+  "odp": [
+   "Przełykowe wydzielają śluz, a przełykowe wpustowe kwaśny sok.",
+   "Wpustowe żołądka to krótkie, proste cewki bez dołków.",
+   "Przełykowe leżą w podśluzówce, a przełykowe wpustowe skupiają się przy żołądku.",
+   "Wpustowe żołądka dają śluz i lizozym i nie mają komórek okładzinowych."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Oba wydzielają śluz; kwaśny sok daje dno i trzon żołądka.",
+   "Mają długi dołek oraz rozgałęzioną, spiralną część wydzielniczą.",
+   "Prawda: oba rodzaje wydzielają śluz.",
+   "Prawda: nie mają też komórek głównych.",
+   "Tak: oba te zdania są prawdziwe, a A i B zawierają błąd.",
+   "Nie: zdania A i B zawierają błąd."
+  ],
+  "str": "325–328, 334–335, 347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-3",
+  "karta": "k-przelyk-refluks",
+  "karty": [
+   "k-przelyk-refluks",
+   "k-wpust-granica"
+  ],
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Granica przełyku z żołądkiem i przełyk Barretta. Które zdanie jest poprawne?",
+  "odp": [
+   "W przełyku Barretta zamianie na inny ulega nabłonek walcowaty przełyku.",
+   "Na granicy nabłonek walcowaty przełyku przechodzi w płaski żołądka.",
+   "Na granicy nabłonek zmienia się stopniowo na odcinku 1,5–3 cm.",
+   "Przełyk Barretta to zwykłe połączenie przełyku z żołądkiem, obecne u każdego."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Zamianie ulega nabłonek wielowarstwowy płaski, bo taki ma przełyk.",
+   "Kierunek jest odwrotny: płaski przełyku ustępuje walcowatemu.",
+   "Zmienia się nagle; 1,5–3 cm to szerokość wpustu.",
+   "To zmiana po nieleczonym refluksie; samo połączenie z żołądkiem ma każdy.",
+   "Zdania A i C też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "325–328",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-4",
+  "karta": "k-przelyk-refluks",
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Chory od lat ma zgagę, a w śluzówce przełyku nadżerki. Jak to wyjaśnić?",
+  "odp": [
+   "To GERD, w której kwas uszkadza głównie śluzówkę żołądka, poniżej zwieracza.",
+   "To GERD wywołana nadmiarem śluzu z gruczołów przełykowych.",
+   "To przełyk Barretta, bo każda zgaga oznacza metaplazję nabłonka.",
+   "To choroba refluksowa (GERD) z niewydolnym dolnym zwieraczem przełyku."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Nazwa się zgadza, ale uszkadzany jest przełyk, powyżej zwieracza.",
+   "Śluz chroni, tylko słabo; przyczyną jest cofanie się treści.",
+   "Sama zgaga to jeszcze nie Barrett; metaplazja przychodzi bez leczenia.",
+   "Prawda: treść żołądka długo i często się cofa.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "325",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-5",
+  "karta": "k-ogol-sluzowka",
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Śluzówka i podśluzówka. Które zdanie jest poprawne?",
+  "odp": [
+   "Splot Meissnera leży w blaszce właściwej, tuż pod nabłonkiem.",
+   "Blaszka mięśniowa jest częścią błony mięśniowej.",
+   "Gruczoły i limfocyty mogą leżeć po obu stronach blaszki mięśniowej.",
+   "Podśluzówka ma luźniejszą tkankę łączną i mniejsze naczynia niż blaszka właściwa."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Leży głębiej, w podśluzówce.",
+   "Należy do śluzówki i oddziela ją od podśluzówki.",
+   "Prawda: dlatego nie rozstrzygają, w której warstwie jesteś.",
+   "Jest odwrotnie: włókna podśluzówki leżą gęściej.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "314, 316",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-6",
+  "karta": "k-ogol-surowicza",
+  "karty": [
+   "k-ogol-surowicza",
+   "k-przelyk-gruczoly"
+  ],
+  "swiat": "przelyk",
+  "typ": "kolokwium",
+  "p": "Zewnętrzna osłona przewodu pokarmowego. Które zdanie jest poprawne?",
+  "odp": [
+   "Krezka jest z obu stron pokryta nabłonkiem surowiczym.",
+   "Przydanka przełyku płynnie przechodzi w tkanki śródpiersia.",
+   "Błona surowicza to luźna tkanka łączna pokryta mezotelium.",
+   "Mezotelium to nabłonek jednowarstwowy płaski z mezodermy."
+  ],
+  "ef": [
+   "tylko B i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: zawiesza jelita na tylnej ścianie brzucha.",
+   "Prawda: przełyk nie wisi swobodnie jak jelito.",
+   "Prawda: przydanka mezotelium nie ma.",
+   "Prawda: wyściela też jamę brzuszną.",
+   "Nie „tylko”: zdania A i D też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "315–316, 326, 348",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-7",
+  "karta": "k-ogol-surowicza",
+  "karty": [
+   "k-ogol-surowicza",
+   "k-przelyk-gruczoly",
+   "k-przelyk-polykanie"
+  ],
+  "swiat": "przelyk",
+  "typ": "roznica",
+  "p": "Przełyk w klatce piersiowej czy jego krótki koniec w jamie brzusznej?",
+  "odp": [
+   "komplet czterech warstw ściany",
+   "wyścielony nabłonkiem wielowarstwowym płaskim",
+   "cała jego błona mięśniowa to mięśnie gładkie",
+   "pokryty cienką warstwą mezotelium",
+   "zrośnięty z sąsiadami przydanką"
+  ],
+  "z": [
+   "w klatce piersiowej",
+   "koniec w jamie brzusznej"
+  ],
+  "ok": [
+   2,
+   2,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Ściana przełyku nigdzie nie jest uproszczona.",
+   "Zmienia się dopiero na granicy z żołądkiem.",
+   "Odcinek piersiowy ma u góry włókna szkieletowe, a niżej mieszane.",
+   "Błonę surowiczą ma tylko dolny koniec.",
+   "Na większości długości przełyk ma przydankę."
+  ],
+  "str": "315–316, 325–327",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-przelyk-8",
+  "karta": "k-przelyk-polykanie",
+  "karty": [
+   "k-przelyk-polykanie",
+   "k-przelyk-refluks"
+  ],
+  "swiat": "przelyk",
+  "typ": "ocen",
+  "p": "Połykanie i ochrona przełyku.",
+  "odp": [
+   "Falą perystaltyczną w dolnym odcinku kieruje wola.",
+   "Przewlekły refluks może zmienić typ nabłonka przełyku.",
+   "W środkowym odcinku włókna prążkowane i gładkie leżą obok siebie.",
+   "Śluz przełyku chroni przed kwasem równie dobrze jak śluz żołądka."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: prowadzi ją układ autonomiczny.",
+   "Prawda: to metaplazja, czyli przełyk Barretta.",
+   "Prawda: ta mieszanka jest znakiem rozpoznawczym środka przełyku.",
+   "Fałsz: przed kwasem chroni tylko słabo."
+  ],
+  "str": "325–327",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-1",
+  "karta": "k-kwas-etapy",
+  "karty": [
+   "k-kwas-etapy",
+   "k-wymiennik"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Jony po obu stronach komórki okładzinowej. Które zdanie jest poprawne?",
+  "odp": [
+   "Szczytem wychodzi HCO3−, a podstawą H+ w zamian za K+.",
+   "Szczytem wychodzi H+ w zamian za K+, a podstawą Cl− w zamian za HCO3−.",
+   "Szczytem wychodzą H+ i Cl−, a podstawą HCO3− w zamian za Cl−.",
+   "Szczytem wychodzi H+ w zamian za Na+, a podstawą HCO3− w zamian za Cl−."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Strony są zamienione: protony opuszczają komórkę szczytem.",
+   "Przy podstawie jest odwrotnie: wychodzi HCO3−, a wchodzi Cl−.",
+   "Prawda: proton idzie ku światłu, wodorowęglan ku krwi.",
+   "Pompa szczytowa wymienia proton na potas, nie na sód.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "330, 332",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-2",
+  "karta": "k-okladzinowa",
+  "karty": [
+   "k-okladzinowa",
+   "k-glowna",
+   "k-czynnik-wewnetrzny"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Porównaj komórkę okładzinową i główną. Które zdanie jest poprawne?",
+  "odp": [
+   "Okładzinowa jest kwasochłonna dzięki mitochondriom i ma jądro pośrodku.",
+   "Główna przeważa w szyjce gruczołu, a okładzinowa przy jego dnie.",
+   "Główna jest zasadochłonna dzięki szorstkiej siateczce i ma jądro przy podstawie.",
+   "Okładzinowa daje kwas solny i pepsynogen, a główna czynnik wewnętrzny."
+  ],
+  "ef": [
+   "tylko A i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: trafiają się też komórki z dwoma jądrami.",
+   "Główne przeważają w dolnej połowie, okładzinowych jest tam mniej.",
+   "Prawda: to typowa komórka produkująca białka na eksport.",
+   "Pepsynogen daje komórka główna, a czynnik wewnętrzny okładzinowa.",
+   "Tak: oba te zdania są prawdziwe, a B i D zawierają błąd.",
+   "Nie: zdania B i D zawierają błąd."
+  ],
+  "str": "330, 332–333",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-3",
+  "karta": "k-gruczoly-dna",
+  "karty": [
+   "k-gruczoly-dna",
+   "k-gruczoly-odzwiernikowe",
+   "k-czynnik-wewnetrzny"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Porównaj gruczoły różnych części żołądka. Które zdanie jest poprawne?",
+  "odp": [
+   "Gruczoły dna i trzonu przebijają blaszkę mięśniową i sięgają podśluzówki.",
+   "Spiralnie skręcone cewki występują tylko w odźwierniku.",
+   "Dno i trzon odróżnisz po komórkach głównych, których w dnie nie ma.",
+   "Odźwiernik i wpust mają komórki okładzinowe, ale nie mają głównych."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Sięgają przez grubość blaszki właściwej, a do podśluzówki nie schodzą.",
+   "W dnie i trzonie cewki też są skręcone, tylko dłuższe.",
+   "Dno i trzon mają identyczną budowę mikroskopową.",
+   "Nie mają ani okładzinowych, ani głównych.",
+   "Zdania B i D też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "326–327, 329–330, 334–335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-4",
+  "karta": "k-czynnik-wewnetrzny",
+  "karty": [
+   "k-czynnik-wewnetrzny",
+   "k-okladzinowa",
+   "k-gruczoly-odzwiernikowe"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Przeciwciała pacjenta niszczą komórki okładzinowe. Jakie będą zmiany i skutki?",
+  "odp": [
+   "Zmiany w dnie i trzonie oraz wolniejsze podziały erytroblastów.",
+   "Zmiany w odźwierniku i mało gastryny.",
+   "Zmiany w dnie i trzonie oraz gorsze wchłanianie witaminy B12 w żołądku.",
+   "Zmiany w dnie i trzonie, a w soku brak pepsynogenu."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: bez czynnika brakuje B12, potrzebnej do budowy DNA.",
+   "Gastrynę dają komórki G, a okładzinowych w odźwierniku nie ma.",
+   "Czynnik powstaje w żołądku, ale B12 wchłania się w jelicie cienkim.",
+   "Miejsce się zgadza, ale pepsynogen dają komórki główne.",
+   "Nie: zdania C i D zawierają błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "326, 332",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-5",
+  "karta": "k-pobudzenie",
+  "karty": [
+   "k-pobudzenie",
+   "k-dokrewne-g"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Co włącza, a co hamuje wydzielanie kwasu solnego?",
+  "odp": [
+   "Hamują je cholecystokinina, GIP i histamina.",
+   "Hamuje je gastryna z komórek D, a włącza somatostatyna z komórek G.",
+   "Włączają je nerwy przywspółczulne, gastryna i sekretyna.",
+   "Włączają je nerwy przywspółczulne, histamina i gastryna."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "CCK i GIP hamują, ale histamina pobudza komórki okładzinowe.",
+   "Gastryna pochodzi z komórek G i pobudza, somatostatyna z D i hamuje.",
+   "Sekretyna obniża wydzielanie kwasu, a trzecim włącznikiem jest histamina.",
+   "Prawda: histamina i gastryna działają z bliska, parakrynnie.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "330, 332–334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-6",
+  "karta": "k-zoladek-ciesn",
+  "karty": [
+   "k-zoladek-ciesn",
+   "k-szyjka-sluzowe",
+   "k-dolki-zoladkowe"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Odnowa nabłonka żołądka. Które zdanie jest poprawne?",
+  "odp": [
+   "Komórki macierzyste leżą w dnie gruczołu i stamtąd wędrują tylko w górę.",
+   "Komórki macierzyste leżą w cieśni, a ich podział jest asymetryczny.",
+   "Komórki powierzchniowe schodzą w głąb gruczołu i stają się komórkami głównymi.",
+   "Komórki okładzinowe i główne żyją 4–7 dni, a powierzchniowe znacznie dłużej."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Leżą w cieśni, a potomstwo idzie w obie strony.",
+   "Prawda: potomstwo odnawia powierzchnię, dołki i gruczoły.",
+   "W głąb idą komórki progenitorowe z cieśni, a nie dojrzałe powierzchniowe.",
+   "Jest odwrotnie: 4–7 dni żyją powierzchniowe komórki śluzowe.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "327, 329–330, 348",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-7",
+  "karta": "k-zoladek-nablonek",
+  "karty": [
+   "k-zoladek-nablonek",
+   "k-szyjka-sluzowe",
+   "k-wymiennik"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Śluz, który chroni żołądek. Które zdanie jest poprawne?",
+  "odp": [
+   "Część wodorowęglanów w śluzie pochodzi z komórek okładzinowych.",
+   "Śluz powierzchniowy jest rzadki, dlatego łatwo spływa z nabłonka do dołków.",
+   "Komórki szyjki są wyższe i dojrzalsze niż komórki powierzchniowe.",
+   "Śluz komórek szyjki jest mniej zasadowy niż śluz komórek powierzchniowych."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: oddają je podstawą, a przejmują komórki powierzchniowe.",
+   "Jest gruby, lepki i mocno przylega do komórek.",
+   "Są niższe i niedojrzałe, dopiero zmieniają się w powierzchniowe.",
+   "Prawda: dojrzałe komórki powierzchniowe dają śluz bardziej zasadowy.",
+   "Tak: oba te zdania są prawdziwe, a B i C zawierają błąd.",
+   "Nie: zdania B i C zawierają błąd."
+  ],
+  "str": "327, 329–330, 332",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-8",
+  "karta": "k-kwas-etapy",
+  "karty": [
+   "k-kwas-etapy",
+   "k-glowna"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Gdzie powstaje gotowy kwas solny i gotowa pepsyna?",
+  "odp": [
+   "Kwas w świetle gruczołu, a pepsyna w ziarnistościach komórki głównej.",
+   "Obie substancje wewnątrz komórek, a do światła trafiają gotowe.",
+   "Obie substancje poza komórką: kwas z H+ i Cl−, pepsyna z pepsynogenu.",
+   "Kwas w cytoplazmie komórki okładzinowej, a pepsyna w świetle żołądka."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "W ziarnistościach czeka nieczynny pepsynogen.",
+   "Do światła trafiają osobno jony i nieczynny pepsynogen.",
+   "Prawda: komórka nie magazynuje gotowego kwasu ani czynnej pepsyny.",
+   "Kwas też powstaje poza komórką, w świetle gruczołu.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "330, 332–333",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-9",
+  "karta": "k-zoladek-miesniowka",
+  "karty": [
+   "k-zoladek-miesniowka",
+   "k-zoladek-podsluzowka"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolokwium",
+  "p": "Ściana żołądka. Które zdanie jest poprawne?",
+  "odp": [
+   "Mięśniówka ma na zewnątrz warstwę skośną, a najgłębiej podłużną.",
+   "Fałdy pustego żołądka tworzą wszystkie warstwy, razem z mięśniówką.",
+   "Zwieracz odźwiernika to pogrubiona wewnętrzna, skośna warstwa mięśniówki.",
+   "Zwieracz odźwiernika to pogrubiona środkowa, okrężna warstwa mięśniówki."
+  ],
+  "ef": [
+   "tylko B i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Od zewnątrz jest podłużna, potem okrężna i skośna.",
+   "Tworzą je tylko śluzówka i podśluzówka.",
+   "Grubieje warstwa środkowa, okrężna.",
+   "Prawda: nie jest to dodatkowy mięsień.",
+   "Nie: zdania B i C zawierają błąd.",
+   "Nie: prawdziwe jest tylko zdanie D."
+  ],
+  "str": "326, 334–335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-10",
+  "karta": "k-zoladek-wrzody",
+  "karty": [
+   "k-zoladek-wrzody",
+   "k-zoladek-miesniowka"
+  ],
+  "swiat": "zoladek",
+  "typ": "ocen",
+  "p": "Wrzody i mięśniaki żołądka.",
+  "odp": [
+   "Wrzody mogą powstać od dolnego przełyku aż po jelito kręte.",
+   "Wrzód zawsze sięga przez całą ścianę do błony surowiczej.",
+   "Mięśniaki gładkokomórkowe żołądka to częste, łagodne guzy.",
+   "Do wrzodu może prowadzić nadmiar pepsyny, a nie tylko kwasu solnego."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nie tylko w żołądku i dwunastnicy.",
+   "Fałsz: to ubytek śluzówki, który tylko może wejść głębiej.",
+   "Prawda: mogą jednak urosnąć bardzo duże.",
+   "Prawda: szkodzą też NLPZ i Helicobacter pylori."
+  ],
+  "str": "327, 335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-11",
+  "karta": "k-pobudzenie",
+  "karty": [
+   "k-pobudzenie",
+   "k-spoczynek-okladzinowej",
+   "k-kanalik",
+   "k-kwas-etapy",
+   "k-glowna"
+  ],
+  "swiat": "zoladek",
+  "typ": "kolejnosc",
+  "p": "Od sygnału do trawienia białek: ułóż zdarzenia w dnie żołądka.",
+  "odp": [
+   "histamina lub gastryna pobudza komórkę okładzinową",
+   "wydłużone pęcherzyki zlewają się z błoną szczytową",
+   "pompa wyrzuca protony do kanalika w zamian za potas",
+   "H+ i Cl− łączą się w kwas solny",
+   "pepsynogen zmienia się w czynną pepsynę"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "To sygnał do pracy, obok włókien przywspółczulnych.",
+   "Rosną kanaliki i przybywa mikrokosmków.",
+   "Większa błona mieści pracujące pompy.",
+   "Dzieje się to dopiero w świetle, poza cytoplazmą.",
+   "Potrzebuje do tego kwaśnego otoczenia."
+  ],
+  "str": "330–333",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zoladek-12",
+  "karta": "k-gruczoly-dna",
+  "karty": [
+   "k-gruczoly-dna",
+   "k-gruczoly-odzwiernikowe",
+   "k-dokrewne-g"
+  ],
+  "swiat": "zoladek",
+  "typ": "roznica",
+  "p": "Gruczoły dna i trzonu czy gruczoły odźwiernikowe?",
+  "odp": [
+   "cewki rozgałęzione i spiralnie skręcone",
+   "komórki z serotoniną siedzące u podstawy gruczołu",
+   "gastryna z komórek sięgających światła gruczołu",
+   "krótkie cewki pod głębokimi dołkami",
+   "komórki główne w dolnej połowie"
+  ],
+  "z": [
+   "dna i trzonu",
+   "odźwiernikowe"
+  ],
+  "ok": [
+   2,
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Sama spirala nie odróżnia tych części.",
+   "Tak wyglądają komórki dokrewne w dnie żołądka.",
+   "To komórki G, typowe dla odźwiernika.",
+   "W dnie i trzonie cewki są długie.",
+   "W odźwierniku nie ma ich wcale."
+  ],
+  "str": "326–327, 333–335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-1",
+  "karta": "k-jc-faldy",
+  "karty": [
+   "k-jc-faldy",
+   "k-jc-brunner"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Fałd, kosmek, krypta i gruczoł Brunnera. Które zdanie jest poprawne?",
+  "odp": [
+   "Fałdy okrężne są najsilniej rozbudowane w dwunastnicy, a w jelicie czczym zanikają.",
+   "Fałd okrężny tworzą śluzówka i podśluzówka, a kosmek tylko śluzówka.",
+   "Kosmek tworzą śluzówka i podśluzówka, a fałd okrężny tylko śluzówka.",
+   "Krypta to rozgałęziona cewka sięgająca podśluzówki."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Najsilniej rozbudowane są właśnie w jelicie czczym.",
+   "Prawda: rdzeń kosmka to blaszka właściwa.",
+   "Jest odwrotnie: podśluzówka wchodzi w skład fałdu.",
+   "Krypta to krótka, prosta cewka w śluzówce; rozgałęziony jest gruczoł Brunnera.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "335–337, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-2",
+  "karta": "k-jc-brunner",
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Wydzielina gruczołów Brunnera. Które zdanie jest poprawne?",
+  "odp": [
+   "Jest śluzowa i zobojętnia kwaśną treść, zanim zadziałają enzymy trzustki.",
+   "Jest śluzowa i ma pH 8,1–9,3, najlepsze dla enzymów żołądka.",
+   "Jest śluzowa i uchodzi wyłącznie do krypt jelitowych, a nigdy wprost do światła jelita.",
+   "Jest śluzowo-surowicza i ma pH 8,1–9,3, bo zawiera też enzymy."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: ma odczyn zasadowy i ustawia pH dobre dla trzustki.",
+   "Taki odczyn sprzyja enzymom trzustki, nie żołądka.",
+   "Przewody uchodzą do krypt albo wprost do światła, między kryptami.",
+   "Odczyn się zgadza, ale gruczoły są w całości śluzowe.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-3",
+  "karta": "k-dokrewne-is",
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Porównaj cholecystokininę (CCK) i sekretynę. Które zdanie jest poprawne?",
+  "odp": [
+   "CCK z komórek S pobudza trzustkę do wydzielania enzymów.",
+   "Sekretyna z komórek S pobudza pęcherzyk żółciowy do skurczu.",
+   "CCK z komórek I hamuje enzymy trzustki, a pobudza wydzielanie kwasu w żołądku.",
+   "Sekretyna z komórek S zwalnia opróżnianie żołądka i hamuje kwas."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Działanie się zgadza, ale CCK pochodzi z komórek I.",
+   "Skurcz pęcherzyka wywołuje CCK.",
+   "CCK pobudza enzymy trzustki, a hamuje wydzielanie kwasu.",
+   "Prawda: poza tym pobudza wydzielanie wody i HCO3−.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-4",
+  "karta": "k-dokrewne-typy",
+  "karty": [
+   "k-dokrewne-typy",
+   "k-jc-dokrewne"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Komórki enteroendokrynowe typu otwartego i zamkniętego. Które zdanie jest poprawne?",
+  "odp": [
+   "Komórka otwarta oddaje swój hormon do światła jelita.",
+   "Droga parakrynna oznacza, że hormon płynie z krwią do innego narządu.",
+   "Komórka otwarta ma czujniki na szczycie, a hormon uwalnia z dolnej części.",
+   "Hormon komórki zamkniętej może działać przez krew, choć nie styka się ona ze światłem."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Oddaje go podstawą, ku tkance; do światła wydziela komórka kubkowa.",
+   "To droga endokrynna; parakrynna działa tuż obok.",
+   "Prawda: bada światło, a odpowiada w stronę naczyń i sąsiadów.",
+   "Prawda: dostęp do światła to inna cecha niż droga hormonu.",
+   "Tak: oba te zdania są prawdziwe, a A i B zawierają błąd.",
+   "Nie: zdania A i B zawierają błąd."
+  ],
+  "str": "333–334, 338, 341",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-5",
+  "karta": "k-dokrewne-ec",
+  "karty": [
+   "k-dokrewne-ec",
+   "k-dokrewne-typy"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Komórki EC. Które zdanie jest poprawne?",
+  "odp": [
+   "Wydzielają serotoninę i somatostatynę, które hamują ruchy jelit.",
+   "Występują w jelicie cienkim i grubym, a w żołądku ich nie ma.",
+   "W dnie żołądka sięgają szczytem do światła gruczołu.",
+   "Wydzielają substancję P, która hamuje wydzielanie kwasu solnego."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Wydzielają serotoninę i substancję P, a ruchy jelit nasilają.",
+   "W żołądku też są, na przykład w dnie.",
+   "Zajmują tam najgłębsze, podstawne części gruczołów.",
+   "Substancja P i serotonina wpływają na motorykę, nie na kwas.",
+   "Zdania B i C też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "333–334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-6",
+  "karta": "k-dokrewne-typy",
+  "karty": [
+   "k-dokrewne-typy",
+   "k-dokrewne-ec"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Skąd biorą się nazwy komórek dokrewnych przewodu pokarmowego? Które zdanie jest poprawne?",
+  "odp": [
+   "Skrót EC oznacza też osobny typ komórek z serotoniną i substancją P.",
+   "Litera w nazwie, na przykład S, pochodzi od głównego hormonu.",
+   "„Chromatofilne” to nazwa od soli chromu, a „argentofilne” od srebra.",
+   "Komórki APUD pobierają prekursor aminy i go dekarboksylują."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: w rozdziale ma dwa znaczenia.",
+   "Prawda: S to sekretyna, G to gastryna.",
+   "Prawda: te sole uwidaczniają komórki w mikroskopie elektronowym.",
+   "Prawda: skrót opisuje przeróbkę amin.",
+   "Nie „tylko”: zdania A i B też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "333–334, 348",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-7",
+  "karta": "k-jc-dokrewne",
+  "karty": [
+   "k-jc-dokrewne",
+   "k-dokrewne-is",
+   "k-jc-brunner"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Dokąd trafia wydzielina? Wskaż poprawne zdanie.",
+  "odp": [
+   "CCK trafia do światła dwunastnicy i z treścią płynie do trzustki.",
+   "Śluz gruczołów Brunnera trafia do krwi włośniczek blaszki właściwej.",
+   "Mucyny komórki kubkowej trafiają do światła, a hormony ku tkance.",
+   "Mucyny komórki kubkowej i hormony trafiają razem do światła krypty."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Hormon opuszcza komórkę podstawą i dociera z krwią.",
+   "Płynie przewodami do krypt albo wprost do światła.",
+   "Prawda: kierunki wydzielania są przeciwne.",
+   "Hormony wychodzą podstawno-bocznie, do płynu zewnątrzkomórkowego.",
+   "Nie: zdania A i D zawierają błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "334, 338, 340–342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-8",
+  "karta": "k-jc-faldy",
+  "karty": [
+   "k-jc-faldy",
+   "k-jc-brunner"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "roznica",
+  "p": "Krypta jelitowa czy gruczoł Brunnera?",
+  "odp": [
+   "płaciki leżące głównie w podśluzówce",
+   "wydzielina trafia w końcu do światła jelita",
+   "typowy dla początku dwunastnicy",
+   "krótka, prosta cewka",
+   "nabłonek bez przerwy przechodzi w nabłonek kosmka"
+  ],
+  "z": [
+   "krypta jelitowa",
+   "gruczoł Brunnera"
+  ],
+  "ok": [
+   1,
+   2,
+   1,
+   0,
+   0
+  ],
+  "dlaczego": [
+   "Tylko niektóre przechodzą przez blaszkę mięśniową do śluzówki.",
+   "Obie struktury są otwarte ku światłu.",
+   "Krypty są w całym jelicie cienkim.",
+   "Krypta się nie rozgałęzia.",
+   "Krypty otwierają się u nasady kosmków."
+  ],
+  "str": "336–337, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-9",
+  "karta": "k-jc-dokrewne",
+  "karty": [
+   "k-jc-dokrewne",
+   "k-dokrewne-typy"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolejnosc",
+  "p": "Jak cukier w jelicie wywołuje uczucie sytości drogą endokrynną? Ułóż etapy.",
+  "odp": [
+   "receptory na mikrokosmkach wiążą cząsteczki cukru",
+   "komórka uwalnia peptyd przez błonę podstawno-boczną",
+   "peptyd rozchodzi się w płynie zewnątrzkomórkowym",
+   "peptyd wnika do naczyń włosowatych",
+   "sygnał dociera do mózgu"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Zaczyna się na szczycie komórki otwartej.",
+   "Wydzielanie odbywa się po stronie tkanki.",
+   "Tu jeszcze może działać także na sąsiadów.",
+   "Od tej chwili jest to droga endokrynna.",
+   "Tam powstaje uczucie sytości."
+  ],
+  "str": "333–334, 338, 341",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-10",
+  "karta": "k-jc-brunner",
+  "karty": [
+   "k-jc-brunner",
+   "k-jc-faldy"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "ocen",
+  "p": "Po czym poznasz w preparacie początkowy odcinek dwunastnicy?",
+  "odp": [
+   "Po gruczołach śluzowych, które miejscami przechodzą przez blaszkę mięśniową do śluzówki.",
+   "Po najsilniej rozbudowanych fałdach okrężnych w całym jelicie.",
+   "Po surowiczych pęcherzykach między cewkami śluzowymi.",
+   "Po licznych płacikach gruczołów śluzowych w podśluzówce."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to gruczoły Brunnera; większość leży jednak w podśluzówce.",
+   "Fałsz: pod tym względem przoduje jelito czcze.",
+   "Fałsz: gruczoły Brunnera są w całości śluzowe.",
+   "Prawda: to najpewniejsza wizytówka tego odcinka."
+  ],
+  "str": "335–336, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-dwunastnica-11",
+  "karta": "k-jc-brunner",
+  "karty": [
+   "k-jc-brunner",
+   "k-dokrewne-is",
+   "k-dokrewne-ec"
+  ],
+  "swiat": "dwunastnica",
+  "typ": "kolokwium",
+  "p": "Co w dwunastnicy działa przeciw kwasowi z żołądka? Wskaż poprawne zdanie.",
+  "odp": [
+   "Zasadowy śluz gruczołów Brunnera i CCK, która pobudza wydzielanie HCl.",
+   "Zasadowy śluz gruczołów Brunnera i sekretyna, która hamuje wydzielanie HCl.",
+   "Surowicza wydzielina gruczołów Brunnera i sekretyna, która przyspiesza opróżnianie żołądka.",
+   "Zasadowy śluz gruczołów Brunnera i serotonina, która hamuje wydzielanie HCl."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Śluz się zgadza, ale CCK hamuje wydzielanie kwasu.",
+   "Prawda: jedno zobojętnia kwas, drugie zmniejsza jego produkcję.",
+   "Gruczoły są śluzowe, a sekretyna zwalnia opróżnianie żołądka.",
+   "Śluz się zgadza, ale serotonina nasila ruchy jelit.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "333–334, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-1",
+  "karta": "k-16-placik",
+  "karty": [
+   "k-16-placik",
+   "k-16-placik-wrotny",
+   "k-16-gronko"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Trzy sposoby podziału miąższu wątroby. Które zdanie jest poprawne?",
+  "odp": [
+   "Płacik wrotny to trójkąt wokół przestrzeni wrotnej, pokazuje wydzielanie żółci.",
+   "Płacik wrotny to trójkąt rozpięty między trzema triadami.",
+   "Gronko to romb od dwóch triad do dwóch żył środkowych, pokazuje wydzielanie żółci.",
+   "Płacik klasyczny to wielobok wokół żyły środkowej, pokazuje wydzielanie żółci."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: w środku leży przewód żółciowy triady.",
+   "Triada jest w środku, a w narożach leżą trzy żyły środkowe.",
+   "Kształt się zgadza, ale gronko pokazuje gradient tlenu.",
+   "Kształt się zgadza, ale pokazuje wydzielanie do krwi.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "360, 367–368",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-2",
+  "karta": "k-16-wymiana",
+  "karty": [
+   "k-16-wymiana",
+   "k-16-kanalik-zolciowy",
+   "k-16-przypadek-zoltaczka",
+   "k-16-srodblonek-okienka"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Hepatocyt ma dwie różne powierzchnie. Które zdanie jest poprawne?",
+  "odp": [
+   "Bilirubinę z albuminą hepatocyt pobiera szczytem, a oddaje podstawą.",
+   "Białka osocza wychodzą stroną zatokową, a żółć stroną szczytową.",
+   "Obwódki zamykające uszczelniają przestrzeń Dissego od strony krwi.",
+   "Szczytowa jest większa i zwrócona ku zatoce."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Pobiera ją od strony zatoki, a oddaje szczytem do kanalika.",
+   "Prawda: dzięki temu żółć nie miesza się z osoczem.",
+   "Uszczelniają kanalik żółciowy, a zatoka jest porowata.",
+   "Szczytowa jest mniejsza i przylega do sąsiedniego hepatocytu.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "361–363, 365, 367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-3",
+  "karta": "k-16-krew-watroby",
+  "karty": [
+   "k-16-krew-watroby",
+   "k-16-zatoki",
+   "k-16-sklad-zolci"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Krew i żółć w płaciku. Które zdanie jest poprawne?",
+  "odp": [
+   "Żółć płynie od środka płacika ku obwodowi, przeciwnie niż krew.",
+   "Krew wrotna i tętnicza mieszają się już w sinusoidach.",
+   "Żółć płynie sinusoidami, tylko w stronę przeciwną niż krew.",
+   "Ok. 75% krwi dostarcza tętnica wątrobowa, bo niesie tlen."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: krew płynie od triad do żyły środkowej.",
+   "Prawda: do żyły środkowej dociera gotowa mieszanina.",
+   "Żółć ma własną drogę: kanaliki wewnątrz blaszek.",
+   "Tlen niesie tętnica, ale 75% krwi dostarcza żyła wrotna.",
+   "Tak: oba te zdania są prawdziwe, a C i D zawierają błąd.",
+   "Nie: zdania C i D zawierają błąd."
+  ],
+  "str": "360–363",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-4",
+  "karta": "k-16-gwiazdziste",
+  "karty": [
+   "k-16-gwiazdziste",
+   "k-16-kupffer",
+   "k-16-zatoki"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Komórki wokół zatoki wątrobowej. Które zdanie jest poprawne?",
+  "odp": [
+   "Po uszkodzeniu wątroby komórki Kupffera zmieniają się w miofibroblasty.",
+   "Komórki Ito leżą w wyściółce zatoki, a Kupffera w przestrzeni Dissego.",
+   "Witaminę A gromadzą komórki Kupffera, a żelazo głównie komórki Ito.",
+   "Witaminę A gromadzą komórki Ito, a żelazo głównie komórki Kupffera."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "W miofibroblasty zmieniają się komórki Ito.",
+   "Jest odwrotnie: w wyściółce tkwią makrofagi Kupffera.",
+   "Magazyny są zamienione miejscami.",
+   "Prawda: glikogen i triglicerydy magazynują hepatocyty.",
+   "Nie: zdania B i C zawierają błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "360–362, 365, 367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-5",
+  "karta": "k-16-zoltaczka-noworodka",
+  "karty": [
+   "k-16-zoltaczka-noworodka",
+   "k-16-przypadek-zoltaczka",
+   "k-16-bilirubina"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Porównaj żółtaczkę noworodka i żółtaczkę przy zwłóknieniu wątroby. Które zdanie jest poprawne?",
+  "odp": [
+   "Fotoizomer bilirubiny musi zostać sprzężony, zanim opuści organizm.",
+   "U noworodka zawodzi siateczka szorstka, a przy zwłóknieniu sprzęganie w siateczce gładkiej.",
+   "U noworodka zawodzi sprzęganie, a przy zwłóknieniu ustawienie hepatocytów.",
+   "Niebieskie światło przyłącza do bilirubiny glukuronian."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Jest rozpuszczalny i nerki wydalają go bez sprzęgania.",
+   "U noworodka niedojrzała jest siateczka gładka, a przy zwłóknieniu komórki tracą ustawienie.",
+   "Prawda: objaw jest ten sam, przyczyna inna.",
+   "Powstaje fotoizomer, bez przyłączania glukuronianu.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "362, 365–367, 372",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-6",
+  "karta": "k-16-mitochondria",
+  "karty": [
+   "k-16-mitochondria",
+   "k-16-ser",
+   "k-16-bilirubina",
+   "k-16-przypadek-gierke"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Organella hepatocytu i ich zadania. Które zdanie jest poprawne?",
+  "odp": [
+   "Peroksysomy zamieniają nadmiar puryn w kwas moczowy.",
+   "Siateczka szorstka rozrasta się przy wieloletnim przyjmowaniu barbituranów.",
+   "Brak katalazy powoduje gromadzenie glikogenu w chorobie von Gierkego.",
+   "Peroksysomy sprzęgają bilirubinę z glukuronianem."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: utleniają też nadmiar kwasów tłuszczowych.",
+   "Rozrasta się siateczka gładka, która przerabia leki.",
+   "Brakuje tam glukozo-6-fosfatazy; katalaza rozkłada nadtlenek wodoru.",
+   "Robią to transferazy glukuronylowe siateczki gładkiej.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "365–367, 372",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-7",
+  "karta": "k-16-bilirubina",
+  "karty": [
+   "k-16-bilirubina",
+   "k-16-bilirubina-droga",
+   "k-16-kupffer"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Losy bilirubiny. Które zdanie jest poprawne?",
+  "odp": [
+   "Większość dostarczają makrofagi śledziony, a część komórki Kupffera.",
+   "Przed sprzężeniem płynie we krwi związana z albuminą.",
+   "Po połączeniu z glukuronianem jest rozpuszczalna i trafia do żółci.",
+   "Część barwników wytworzonych przez bakterie jelitowe wraca do wątroby."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: barwnik powstaje z hemu starych erytrocytów.",
+   "Prawda: sama nie rozpuszcza się w wodzie.",
+   "Prawda: sprzęganie zachodzi w siateczce gładkiej.",
+   "Prawda: to krążenie jelitowo-wątrobowe, resztę usuwają nerki.",
+   "Nie „tylko”: zdania C i D też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "365–367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-8",
+  "karta": "k-16-hering",
+  "karty": [
+   "k-16-hering",
+   "k-16-triada",
+   "k-16-kanalik-zolciowy"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Pierwsze odcinki dróg żółciowych. Które zdanie jest poprawne?",
+  "odp": [
+   "Triadę tworzą żyła, tętnica i kanalik Heringa.",
+   "Ścianę kanalika żółciowego tworzą sześcienne cholangiocyty.",
+   "Kanalik Heringa ma sześcienne cholangiocyty i leży przy obwodzie płacika.",
+   "Kanaliki Heringa uchodzą do kanalików żółciowych w pobliżu żyły środkowej."
+  ],
+  "ef": [
+   "tylko B i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Trzecim elementem są 1–2 przewody żółciowe międzypłacikowe.",
+   "Kanalik nie ma własnych komórek, tworzą go błony hepatocytów.",
+   "Prawda: tu żółć po raz pierwszy dostaje własny nabłonek.",
+   "Jest odwrotnie: kanaliki żółciowe uchodzą do Heringa, przy obwodzie.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie C."
+  ],
+  "str": "360–364",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-9",
+  "karta": "k-16-marskosc",
+  "karty": [
+   "k-16-marskosc",
+   "k-16-wymiana",
+   "k-16-przestrzen-wrotna",
+   "k-16-gwiazdziste"
+  ],
+  "swiat": "watroba",
+  "typ": "kolokwium",
+  "p": "Chory ma marskość wątroby. Które wyjaśnienie zmian jest poprawne?",
+  "odp": [
+   "Namnażają się głównie hepatocyty i komórki Kupffera.",
+   "O chorobie świadczy już zbita tkanka łączna w przestrzeni wrotnej.",
+   "To wczesny etap choroby, ograniczony do przestrzeni wrotnych.",
+   "Włókna w przestrzeni Dissego utrudniają oddawanie albumin do krwi."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Namnażają się fibroblasty i komórki gwiaździste.",
+   "Tam zbita tkanka łączna jest też w zdrowej wątrobie.",
+   "To etap późny, a włóknienie wychodzi poza przestrzenie wrotne.",
+   "Prawda: grożą hipoalbuminemia i zaburzenia krzepnięcia.",
+   "Nie: zdania B i C zawierają błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "360, 362, 365",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-10",
+  "karta": "k-16-strefa-1",
+  "karty": [
+   "k-16-strefa-1",
+   "k-16-strefa-trzecia",
+   "k-16-krew-watroby"
+  ],
+  "swiat": "watroba",
+  "typ": "roznica",
+  "p": "Hepatocyty strefy I czy strefy III gronka?",
+  "odp": [
+   "pierwsze ulegają martwicy niedokrwiennej",
+   "najżywiej wytwarzają białka",
+   "pierwsze gromadzą tłuszcz w chorobie",
+   "głównie przekształcają leki i tworzą lipidy",
+   "pierwsze spotykają toksyny wchłonięte w jelicie"
+  ],
+  "z": [
+   "strefa I",
+   "strefa III"
+  ],
+  "ok": [
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Mają najmniej tlenu już w zdrowej wątrobie.",
+   "Ta synteza wymaga dużo tlenu.",
+   "Stłuszczenie zaczyna się w strefie III.",
+   "To typowe zajęcia komórek przy żyle środkowej.",
+   "Krew z żyły wrotnej dociera najpierw do obwodu płacika."
+  ],
+  "str": "360, 362, 367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-11",
+  "karta": "k-16-krew-watroby",
+  "karty": [
+   "k-16-krew-watroby",
+   "k-16-triada",
+   "k-16-strefa-1",
+   "k-16-strefa-trzecia",
+   "k-16-zyla-srodkowa"
+  ],
+  "swiat": "watroba",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę krwi z jelita przez wątrobę.",
+  "odp": [
+   "żyła międzypłacikowa w triadzie",
+   "zatoka przy hepatocytach strefy I",
+   "zatoka przy hepatocytach strefy III",
+   "żyła środkowa",
+   "żyła wątrobowa"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "To gałązka żyły wrotnej na obwodzie płacika.",
+   "Tu krew ma najwięcej tlenu i składników.",
+   "Tu dociera krew uboga w tlen.",
+   "Zbiera krew ze wszystkich zatok płacika.",
+   "Powstaje z połączenia żył środkowych."
+  ],
+  "str": "360–363, 367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-watroba-12",
+  "karta": "k-16-hepatocyt-wnetrze",
+  "karty": [
+   "k-16-hepatocyt-wnetrze",
+   "k-16-rer",
+   "k-16-regeneracja"
+  ],
+  "swiat": "watroba",
+  "typ": "ocen",
+  "p": "Cechy hepatocytu i odnowa wątroby.",
+  "odp": [
+   "Około połowa hepatocytów jest poliploidalna.",
+   "Zasadochłonność cytoplazmy jest zwykle najsilniejsza przy żyle środkowej.",
+   "Hepatocyty na co dzień odnawiają się szybko, dlatego wątroba tak dobrze odrasta.",
+   "Komórka poliploidalna to inaczej komórka z dwoma jądrami."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: mają 2–8 razy więcej chromosomów.",
+   "Fałsz: często jest silniejsza przy przestrzeniach wrotnych.",
+   "Fałsz: zwykle odnawiają się powoli; mitozy nasila dopiero utrata komórek.",
+   "Fałsz: poliploidalność dotyczy liczby chromosomów, nie jąder."
+  ],
+  "str": "360, 363, 365–367",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-1",
+  "karta": "k-16-przewod-zolciowy",
+  "karty": [
+   "k-16-przewod-zolciowy",
+   "k-16-pecherzyk-sciana"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Porównaj ścianę pęcherzyka i przewodów żółciowych poza wątrobą. Które zdanie jest poprawne?",
+  "odp": [
+   "Mięśniówka przewodów jest najgrubsza przy wątrobie.",
+   "Przewody mają cienką podśluzówkę, a pęcherzyk nie ma jej wcale.",
+   "Pęcherzyk ma cienką podśluzówkę, a przewody nie mają jej wcale.",
+   "Mięśniówkę pęcherzyka tworzą dwie warstwy, okrężna i podłużna."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Grubieje w stronę dwunastnicy.",
+   "Prawda: w pęcherzyku pod śluzówką leży od razu mięśniówka.",
+   "Jest odwrotnie: podśluzówki brakuje w pęcherzyku.",
+   "Jej pęczki biegną w różnych kierunkach.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "368–371",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-2",
+  "karta": "k-16-cholangiocyty",
+  "karty": [
+   "k-16-cholangiocyty",
+   "k-16-miedzyplacikowe"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Cholangiocyty na drodze żółci. Które zdanie jest poprawne?",
+  "odp": [
+   "W przewodach międzypłacikowych otacza je pochewka tkanki łącznej.",
+   "W kanalikach Heringa są płaskie, a w pęcherzyku walcowate.",
+   "W przewodach międzypłacikowych tworzą nabłonek wielowarstwowy sześcienny.",
+   "Wyściełają wszystkie drogi żółci, także kanaliki żółciowe."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: takiej pochewki nie ma kanalik żółciowy.",
+   "W kanalikach Heringa są sześcienne; płaskich tu nie ma.",
+   "Wszędzie tworzą tylko jedną warstwę.",
+   "Kanaliki żółciowe to wyjątek: ograniczają je hepatocyty.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "364, 368–369",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-3",
+  "karta": "k-16-pompy-sodowe",
+  "karty": [
+   "k-16-pompy-sodowe",
+   "k-16-zageszczanie",
+   "k-16-pecherzyk-sciana"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Jak pęcherzyk zagęszcza żółć? Które zdanie jest poprawne?",
+  "odp": [
+   "Komórki czynnie pompują wodę, a Na+ podąża za nią biernie.",
+   "Utrata wody zagęszcza też cholesterol, co sprzyja powstawaniu kamieni.",
+   "Wodę odbierają naczynia mięśniówki i przydanki.",
+   "Komórki czynnie usuwają Na+, a woda podąża za nim biernie."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Jest odwrotnie: czynny jest transport sodu.",
+   "Prawda: w pęcherzyku zagęszczają się wszystkie składniki żółci.",
+   "Odbierają ją włośniczki blaszki właściwej, tuż pod nabłonkiem.",
+   "Prawda: pompy są w błonie podstawno-bocznej.",
+   "Tak: oba te zdania są prawdziwe, a A i C zawierają błąd.",
+   "Nie: zdania B i D są prawdziwe."
+  ],
+  "str": "369–370",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-4",
+  "karta": "k-16-pecherzyk",
+  "karty": [
+   "k-16-pecherzyk",
+   "k-16-banka"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Tłuszcz dotarł do dwunastnicy. Co dzieje się dalej?",
+  "odp": [
+   "Komórki S uwalniają sekretynę, która kurczy pęcherzyk.",
+   "Nabłonek pęcherzyka uwalnia hormon, który kurczy mięśniówkę.",
+   "Komórki I uwalniają cholecystokininę, która hamuje enzymy trzustki.",
+   "Komórki I uwalniają cholecystokininę, która kurczy pęcherzyk."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Sekretyna wzmaga wydzielanie wody i HCO3−, a skurcz wywołuje CCK.",
+   "Hormon pochodzi z komórek nabłonka jelita cienkiego.",
+   "CCK pobudza trzustkę do wydzielania enzymów.",
+   "Prawda: porcja żółci płynie do dwunastnicy.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "334, 369",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-5",
+  "karta": "k-16-zageszczanie",
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Pacjent z anemią sierpowatą ma przewlekłą hemolizę. Jakie kamienie żółciowe mu grożą?",
+  "odp": [
+   "Pigmentowe, bo to najczęstszy rodzaj kamieni żółciowych.",
+   "Cholesterolowe, bo z rozpadłych krwinek uwalnia się cholesterol.",
+   "Pigmentowe, z nadmiaru bilirubiny niesprzężonej.",
+   "Pigmentowe, z nadmiaru bilirubiny sprzężonej z glukuronianem."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Najczęstsze są cholesterolowe; tu przyczyną jest hemoliza.",
+   "Hemoliza zwiększa ilość bilirubiny, a nie cholesterolu.",
+   "Prawda: są brązowe lub czarne.",
+   "Rodzaj się zgadza, ale chodzi o bilirubinę niesprzężoną.",
+   "Nie: zdania A i D zawierają błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "370",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-6",
+  "karta": "k-16-watroba",
+  "karty": [
+   "k-16-watroba",
+   "k-16-przewody-lacza-sie",
+   "k-16-przewod-zolciowy"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Wrota wątroby i duże przewody. Które zdanie jest poprawne?",
+  "odp": [
+   "Przewód pęcherzykowy łączy się z lewym przewodem wątrobowym.",
+   "Torebka wątroby jest najcieńsza we wrotach.",
+   "Przewód wątrobowy wspólny powstaje z prawego i pęcherzykowego.",
+   "Przez wrota wchodzi żyła wrotna, a wychodzi tętnica wątrobowa."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Łączy się z przewodem wątrobowym wspólnym.",
+   "We wrotach torebka właśnie grubieje.",
+   "Powstaje z prawego i lewego przewodu wątrobowego.",
+   "Oba te naczynia wchodzą; wychodzą chłonka i żółć.",
+   "Zdania B i D też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "360, 364, 368",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-7",
+  "karta": "k-16-banka",
+  "karty": [
+   "k-16-banka",
+   "k-16-przewod-zolciowy"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Ujście dróg żółciowych do dwunastnicy. Które zdanie jest poprawne?",
+  "odp": [
+   "Żółć i sok trzustkowy spotykają się w bańce, jeszcze przed jelitem.",
+   "Zwieracz w brodawce tworzą mięśnie szkieletowe, zależne od woli.",
+   "Dodatkowy przewód trzustkowy uchodzi do bańki razem z żółciowym.",
+   "Mięśniówka przewodu żółciowego grubieje już przed brodawką."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: bańka uchodzi na brodawce większej.",
+   "Tworzą go mięśnie gładkie.",
+   "Otwiera się osobno, na brodawce mniejszej.",
+   "Prawda: im bliżej dwunastnicy, tym jest grubsza.",
+   "Tak: oba te zdania są prawdziwe, a B i C zawierają błąd.",
+   "Nie: zdania B i C zawierają błąd."
+  ],
+  "str": "357, 368–369",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-8",
+  "karta": "k-16-komorki-macierzyste",
+  "karty": [
+   "k-16-komorki-macierzyste",
+   "k-16-przewody-lacza-sie"
+  ],
+  "swiat": "zolc",
+  "typ": "kolokwium",
+  "p": "Komórki macierzyste i nowotwory wątroby. Które zdanie jest poprawne?",
+  "odp": [
+   "Komórki owalne dają progenitory hepatocytów i cholangiocytów.",
+   "Większość złośliwych nowotworów wątroby wyrasta z komórek Kupffera.",
+   "Odbudowa wątroby zawsze zależy od komórek owalnych.",
+   "Komórki owalne dają wyłącznie progenitory cholangiocytów."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: leżą w kanalikach Heringa.",
+   "Wyrasta z hepatocytów albo cholangiocytów.",
+   "Ich udział pokazano tylko w niektórych modelach doświadczalnych.",
+   "Dają dwie linie: także progenitory hepatocytów.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "364, 367–368",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-9",
+  "karta": "k-16-przewod-zolciowy",
+  "karty": [
+   "k-16-przewod-zolciowy",
+   "k-16-pecherzyk-sciana"
+  ],
+  "swiat": "zolc",
+  "typ": "roznica",
+  "p": "Przewód pęcherzykowy czy pęcherzyk żółciowy?",
+  "odp": [
+   "przydanka od strony wątroby, dalej surowicza",
+   "jednowarstwowy walcowaty nabłonek z cholangiocytów",
+   "śluzówka w licznych fałdach, zagęszczająca żółć",
+   "gruczoły śluzowe w niektórych obszarach",
+   "pęczki mięśni biegnące w różnych kierunkach"
+  ],
+  "z": [
+   "przewód pęcherzykowy",
+   "pęcherzyk żółciowy"
+  ],
+  "ok": [
+   1,
+   2,
+   1,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Okrywa pęcherzyka zależy od sąsiedztwa.",
+   "Taki nabłonek mają obie struktury.",
+   "Fałdy powiększają powierzchnię pobierania wody.",
+   "Z dużych dróg żółciowych książka wymienia je tylko tutaj.",
+   "Dzięki temu skurcz ściska worek ze wszystkich stron."
+  ],
+  "str": "368–371",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-10",
+  "karta": "k-16-zageszczanie",
+  "karty": [
+   "k-16-zageszczanie",
+   "k-16-pecherzyk-sciana"
+  ],
+  "swiat": "zolc",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę od choroby krwi do zapalenia pęcherzyka.",
+  "odp": [
+   "przewlekła hemoliza, na przykład w anemii sierpowatej",
+   "nadmiar bilirubiny niesprzężonej w żółci",
+   "zagęszczenie żółci przez pobranie wody",
+   "wytrącenie kamieni pigmentowych",
+   "zapalenie pęcherzyka (cholecystitis)"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Długotrwały rozpad krwinek uwalnia dużo hemu.",
+   "Żółć jest przeładowana jednym ze składników.",
+   "Robi to nabłonek pęcherzyka.",
+   "Są brązowe lub czarne.",
+   "To częstszy skutek kamieni niż niedrożność dróg."
+  ],
+  "str": "369–370",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-zolc-11",
+  "karta": "k-16-pecherzyk",
+  "karty": [
+   "k-16-pecherzyk",
+   "k-16-zageszczanie"
+  ],
+  "swiat": "zolc",
+  "typ": "ocen",
+  "p": "Rola i choroby pęcherzyka żółciowego.",
+  "odp": [
+   "Po usunięciu pęcherzyka żółć płynie z wątroby wprost do jelit.",
+   "Kamienie częściej zatykają drogi żółciowe, niż wywołują zapalenie pęcherzyka.",
+   "Pęcherzyk wytwarza 30–50 ml żółci na dobę.",
+   "Sekretyna wzmaga w nim wydzielanie wody i jonów HCO3−."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nie ma wtedy zapasu na posiłek.",
+   "Fałsz: częściej dochodzi do zapalenia.",
+   "Fałsz: 30–50 ml to pojemność; żółć wytwarzają hepatocyty.",
+   "Prawda: tak samo działa na trzustkę."
+  ],
+  "str": "334, 369–370",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-1",
+  "karta": "k-16-trzustka-mieszana",
+  "karty": [
+   "k-16-trzustka-mieszana",
+   "k-16-pecherzyk-trzustkowy"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Porównaj preparat trzustki i ślinianki przyusznej. Które zdanie jest poprawne?",
+  "odp": [
+   "Pęcherzyki surowicze ma przyusznica, a trzustka cewki śluzowe.",
+   "Mioepitelium i przewody prążkowane ma przyusznica, a trzustka nie.",
+   "Oba narządy mają przewody prążkowane, a wyspy i mioepitelium ma tylko trzustka.",
+   "Oba mają komórki śródpęcherzykowe, a wyspy ma tylko trzustka."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Oba narządy mają pęcherzyki surowicze.",
+   "Prawda: trzustkę zdradzają za to wyspy i komórki śródpęcherzykowe.",
+   "Wyspy się zgadzają, ale mioepitelium i przewody prążkowane ma tylko przyusznica.",
+   "Komórki śródpęcherzykowe występują wyłącznie w trzustce.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "355–358",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-2",
+  "karta": "k-16-trzustka-regulacja",
+  "karty": [
+   "k-16-trzustka-regulacja",
+   "k-16-sekretyna",
+   "k-16-droga-bialka"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Co pobudza trzustkę do wydzielania? Które zdanie jest poprawne?",
+  "odp": [
+   "Włókna przywspółczulne pobudzają i pęcherzyki, i przewody.",
+   "CCK działa na wstawki, które wydzielają wodę i HCO3−.",
+   "CCK powstaje w wyspach i dociera do sąsiednich pęcherzyków.",
+   "Sekretyna pobudza egzocytozę ziaren zymogenu."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: nerwy nie rozdzielają ról tak jak hormony.",
+   "Tak działa sekretyna; CCK działa na komórki pęcherzykowe.",
+   "CCK wytwarzają komórki I jelita cienkiego.",
+   "Egzocytozę pobudza CCK, a sekretyna wydzielanie płynu.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "334, 356, 358–359",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-3",
+  "karta": "k-16-ochrona-samotrawienie",
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Dlaczego trzustka nie trawi sama siebie? Które zdanie jest poprawne?",
+  "odp": [
+   "Jony HCO3− podnoszą pH soku i pomagają utrzymać enzymy w uśpieniu.",
+   "Inhibitor trypsyny czeka w ziarnach razem z trypsynogenem.",
+   "Proteazy włączają się już w przewodzie głównym, tuż przed ujściem.",
+   "Komórki pęcherzykowe zakwaszają sok, a niskie pH usypia enzymy."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: dają je komórki śródpęcherzykowe i wstawek.",
+   "Prawda: zatrzyma trypsynę, gdyby powstała za wcześnie.",
+   "Aktywacja jest ograniczona do dwunastnicy.",
+   "Enzymy pozostają uśpione przy wyższym pH, nie niższym.",
+   "Tak: oba te zdania są prawdziwe, a C i D zawierają błąd.",
+   "Nie: zdania A i B są prawdziwe."
+  ],
+  "str": "357",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-4",
+  "karta": "k-16-enzymy-trzustkowe",
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Enzymy trzustki i ich aktywacja. Które zdanie jest poprawne?",
+  "odp": [
+   "Trypsyna przecina trypsynogen w ziarnach, zanim trafi on do jelita.",
+   "Enteropeptydaza bezpośrednio aktywuje wszystkie proteazy trzustki.",
+   "Proelastaza i kalikreinogen to nieczynne nukleazy.",
+   "Trzustka magazynuje α-amylazę jako zymogen, a proteazy jako czynne enzymy."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Trypsyna powstaje w dwunastnicy dzięki enteropeptydazie.",
+   "Przecina trypsynogen; pozostałe proteazy aktywuje trypsyna.",
+   "To zymogeny proteaz; nukleazy to DNA-aza i RNA-aza.",
+   "Zymogenami są właśnie proteazy.",
+   "Zdania B i C też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "356–357",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-5",
+  "karta": "k-16-wstawka-trzustki",
+  "karty": [
+   "k-16-wstawka-trzustki",
+   "k-16-przewody-wewnatrzplacikowe",
+   "k-16-przewod-trzustkowy"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Przewody trzustki od pęcherzyka do głównego. Które zdanie jest poprawne?",
+  "odp": [
+   "Za wstawką leży przewód prążkowany, a za nim międzypłacikowy.",
+   "Wstawka ma nabłonek walcowaty, a przewód międzypłacikowy już tylko płaski lub niski sześcienny.",
+   "Wstawka opróżnia kilka płacików i uchodzi wprost do przewodu głównego.",
+   "Wstawka ma nabłonek płaski lub niski sześcienny, a potem komórki są coraz wyższe."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Za wstawką jest przewód wewnątrzpłacikowy; prążkowanych tu nie ma.",
+   "Jest odwrotnie: nabłonek staje się wyższy z biegiem soku.",
+   "Każdy pęcherzyk opróżnia jedna krótka wstawka, a po niej idą dalsze przewody.",
+   "Prawda: rosną aż do przewodu głównego.",
+   "Nie: zdania B i C zawierają błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "356–358",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-6",
+  "karta": "k-16-komorka-pecherzykowa",
+  "karty": [
+   "k-16-komorka-pecherzykowa",
+   "k-16-droga-bialka"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Budowa komórki pęcherzykowej trzustki. Które zdanie jest poprawne?",
+  "odp": [
+   "Ziarna zymogenu gromadzą się w wąskim szczycie, przy świetle.",
+   "Duże, okrągłe jądro leży u podstawy, wśród szorstkiej siateczki.",
+   "Liczne kompleksy Golgiego leżą po szczytowej stronie jądra.",
+   "Wakuole zagęszczające są związane z aparatem Golgiego."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: światło pęcherzyka jest bardzo małe.",
+   "Prawda: tu powstają białka na eksport.",
+   "Prawda: nie jest to jeden duży aparat.",
+   "Prawda: skupia się w nich wydzielina.",
+   "Nie „tylko”: zdania C i D też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "356, 359, 371",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-7",
+  "karta": "k-16-zapalenie-trzustki",
+  "karty": [
+   "k-16-zapalenie-trzustki",
+   "k-16-ochrona-samotrawienie"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Ostre i przewlekłe zapalenie trzustki. Które zdanie jest poprawne?",
+  "odp": [
+   "W przewlekłym enzymy aktywują się dopiero w dwunastnicy, co niszczy jelito.",
+   "W ostrym miąższ zastępuje powoli tkanka włóknista.",
+   "W ostrym proenzymy aktywują się już w gruczole i mogą go trawić.",
+   "Ostre wywołuje wyłącznie alkoholizm, a przewlekłe kamienie żółciowe."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Aktywacja w dwunastnicy jest prawidłowa; przewlekłe to włóknienie gruczołu.",
+   "To obraz zapalenia przewlekłego.",
+   "Prawda: zawodzą wtedy zabezpieczenia przed samotrawieniem.",
+   "Przyczyn ostrego jest kilka, wśród nich kamienie żółciowe i uraz.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "357, 359",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-8",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "karty": [
+   "k-16-pecherzyk-trzustkowy",
+   "k-16-wstawka-trzustki",
+   "k-16-trzustka"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Małe, blade komórki w środku pęcherzyka trzustki. Które zdanie jest poprawne?",
+  "odp": [
+   "Należą do pęcherzyka i wydzielają zymogeny.",
+   "Należą do wstawki i wydzielają płyn bogaty w HCO3−.",
+   "Występują też w śliniankach, w pęcherzykach surowiczych.",
+   "Należą do wysp Langerhansa i wydzielają hormony."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Enzymy dają duże komórki pęcherzykowe, otaczające światło.",
+   "Prawda: wstawka zaczyna się już we wnętrzu pęcherzyka.",
+   "Są swoiste dla trzustki.",
+   "Wyspy to osobne skupiska poza pęcherzykami.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "356–358",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-9",
+  "karta": "k-16-trzustka",
+  "karty": [
+   "k-16-trzustka",
+   "k-16-przewod-trzustkowy"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolokwium",
+  "p": "Trzustka jako całość. Które zdanie jest poprawne?",
+  "odp": [
+   "Komórki D w wyspach pobudzają sąsiednie komórki somatostatyną.",
+   "Większość masy to wyspy, a soku powstaje ok. 1,5 l na dobę.",
+   "Większość masy to część wytwarzająca sok, ok. 1,5 l na dobę.",
+   "Leży wewnątrzotrzewnowo i wydziela na dobę ok. 1,5 l kwaśnego soku."
+  ],
+  "ef": [
+   "tylko A i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Somatostatyna hamuje pobliskie komórki dokrewne.",
+   "Objętość się zgadza, ale przeważa część zewnątrzwydzielnicza.",
+   "Prawda: wyspy stanowią mniejszość.",
+   "Leży zaotrzewnowo, a jej sok jest zasadowy.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie C."
+  ],
+  "str": "334, 355–357, 371",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-10",
+  "karta": "k-16-trzustka-regulacja",
+  "karty": [
+   "k-16-trzustka-regulacja",
+   "k-16-droga-bialka",
+   "k-16-enzymy-trzustkowe"
+  ],
+  "swiat": "trzustka",
+  "typ": "kolejnosc",
+  "p": "Od posiłku do trawienia białek: ułóż zdarzenia.",
+  "odp": [
+   "treść z żołądka dociera do dwunastnicy",
+   "komórki I uwalniają cholecystokininę",
+   "komórki pęcherzykowe opróżniają ziarna zymogenu",
+   "enteropeptydaza przecina trypsynogen",
+   "trypsyna aktywuje pozostałe proteazy"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Tu zaczyna się sygnał dla trzustki.",
+   "To komórki dokrewne nabłonka jelita.",
+   "CCK pobudza egzocytozę.",
+   "Dzieje się to dopiero w dwunastnicy.",
+   "To kaskada: wystarczy jeden włączony enzym."
+  ],
+  "str": "356–357, 359",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-11",
+  "karta": "k-16-komorka-pecherzykowa",
+  "karty": [
+   "k-16-komorka-pecherzykowa",
+   "k-16-wstawka-trzustki",
+   "k-16-trzustka-regulacja",
+   "k-16-sekretyna"
+  ],
+  "swiat": "trzustka",
+  "typ": "roznica",
+  "p": "Komórka pęcherzykowa czy komórka wstawki trzustki?",
+  "odp": [
+   "głównym sygnałem jest dla niej CCK",
+   "głównym sygnałem jest dla niej sekretyna",
+   "daje sokowi dużą część objętości i zasadowy odczyn",
+   "obfita szorstka siateczka wokół jądra",
+   "pobudzają ją włókna przywspółczulne"
+  ],
+  "z": [
+   "komórka pęcherzykowa",
+   "komórka wstawki"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "CCK pobudza wydzielanie enzymów.",
+   "Sekretyna pobudza wydzielanie wody i HCO3−.",
+   "To płyn bogaty w wodorowęglany.",
+   "Służy produkcji enzymów.",
+   "Nerwy działają na oba rodzaje komórek."
+  ],
+  "str": "356–359",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-trzustka-12",
+  "karta": "k-16-rak-trzustki",
+  "swiat": "trzustka",
+  "typ": "ocen",
+  "p": "Rak trzustki.",
+  "odp": [
+   "Zwykle wywodzi się z komórek przewodów, a nie pęcherzyków.",
+   "Gruba tkanka łączna wokół przewodów ułatwia mu przerzuty.",
+   "Najczęściej powstaje w ogonie, daleko od dwunastnicy.",
+   "Długo nie daje objawów, dlatego rzadko wykrywa się go wcześnie."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: może powstać w każdej części gruczołu.",
+   "Fałsz: przerzutom sprzyja skąpa tkanka łączna.",
+   "Fałsz: najczęściej w głowie.",
+   "Prawda: stąd duża śmiertelność."
+  ],
+  "str": "356",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-1",
+  "karta": "k-jc-cukry-bialka",
+  "karty": [
+   "k-jc-cukry-bialka",
+   "k-jc-tluszcze"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Jak enterocyt pobiera składniki pokarmu? Które zdanie jest poprawne?",
+  "odp": [
+   "Dwucukry tną tuż przy błonie enzymy pochodzące z trzustki.",
+   "Cukry i aminokwasy pobiera aktywnie, a lipidy dyfundują przez błonę biernie.",
+   "Dwupeptydy wnikają do komórki w całości i rozpadają się w siateczce gładkiej.",
+   "Cukry i aminokwasy pobiera biernie, a lipidy aktywnie."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Miejsce się zgadza, ale disacharydazy wytwarza sam enterocyt.",
+   "Prawda: lipidom pomaga dodatkowo transport błonowy.",
+   "Tną je peptydazy w glikokaliksie, przed wejściem do komórki.",
+   "Jest odwrotnie: cukry i aminokwasy wchodzą aktywnie, a lipidy dyfuzją bierną.",
+   "Nie: zdania A i C zawierają błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "337–339",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-2",
+  "karta": "k-jc-tluszcze",
+  "karty": [
+   "k-jc-tluszcze",
+   "k-jc-chylomikrony",
+   "k-jc-dwie-drogi"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Tłuszcz w enterocycie. Które zdanie jest poprawne?",
+  "odp": [
+   "Wszystkie produkty trawienia tłuszczu odpływają z chłonką.",
+   "Chylomikron opuszcza komórkę przez błonę boczną, a nie przez szczyt.",
+   "Chylomikron powstaje w świetle jelita z udziałem soli żółciowych.",
+   "Triglicerydy składa siateczka gładka, a białka otoczki szorstka."
+  ],
+  "ef": [
+   "tylko B i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Glicerol i krótsze kwasy tłuszczowe odpływają z krwią.",
+   "Prawda: egzocytozą trafia między komórki.",
+   "W świetle powstaje micela; chylomikron tworzy enterocyt.",
+   "Prawda: pakowanie kończy aparat Golgiego.",
+   "Tak: oba te zdania są prawdziwe, a A i C zawierają błąd.",
+   "Nie: zdania A i C zawierają błąd."
+  ],
+  "str": "337–339",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-3",
+  "karta": "k-ogol-uklad-jelitowy",
+  "karty": [
+   "k-ogol-uklad-jelitowy",
+   "k-jc-blaszka"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Porównaj dwa sploty jelitowe. Które zdanie jest poprawne?",
+  "odp": [
+   "Kosmkami porusza gruba błona mięśniowa pod kontrolą splotu Meissnera.",
+   "Splot Auerbacha leży w podśluzówce i steruje perystaltyką.",
+   "Splot Meissnera leży w podśluzówce i steruje perystaltyką.",
+   "Splot Meissnera steruje ruchem kosmków i pomaga w odpływie chłonki."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Splot się zgadza, ale rusza nimi mięśniówka samej śluzówki.",
+   "Działanie się zgadza, ale leży między warstwami błony mięśniowej.",
+   "Miejsce się zgadza, ale perystaltyką steruje splot Auerbacha.",
+   "Prawda: działa przez mięśniówkę śluzówki.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "314–315, 340, 348",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-4",
+  "karta": "k-jc-mikrokosmki",
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Powiększanie powierzchni jelita cienkiego w liczbach. Które zdanie jest poprawne?",
+  "odp": [
+   "Fałdy zwiększają ją 3 razy, kosmki 20 razy, a mikrokosmki 10 razy.",
+   "Jeden enterocyt ma ok. 200 milionów mikrokosmków.",
+   "Na 1 mm² śluzówki przypada ok. 3000 mikrokosmków.",
+   "Kosmek to wypustka błony komórkowej z filamentami aktynowymi w środku."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Kosmki 10 razy, a mikrokosmki 20 razy.",
+   "Ma ich ok. 3000; 200 milionów przypada na 1 mm² śluzówki.",
+   "Tyle ma jeden enterocyt; na 1 mm² jest ich ok. 200 milionów.",
+   "To opis mikrokosmka; kosmek jest wypustką błony śluzowej.",
+   "Zdania C i D też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "336–337",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-5",
+  "karta": "k-jc-paneth",
+  "karty": [
+   "k-jc-paneth",
+   "k-jc-macierzyste",
+   "k-jc-enterocyt"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Komórki krypty i kosmka. Które zdanie jest poprawne?",
+  "odp": [
+   "Komórki Panetha pochodzą z tych samych komórek macierzystych co enterocyty.",
+   "Komórki macierzyste leżą na samym dnie krypty, pod komórkami Panetha.",
+   "Komórki Panetha wędrują na kosmek i po tygodniu złuszczają się razem z enterocytami.",
+   "Enterocyty dzielą się na szczycie kosmka i schodzą do krypty."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: tyle że zostają na dnie krypty.",
+   "Jest odwrotnie: Panetha leżą niżej niż macierzyste.",
+   "Tak robią enterocyty i kubkowe; Panetha zostają na dnie krypty.",
+   "Podziały są w kryptach, a złuszczanie na szczycie kosmka.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "335, 338, 340",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-6",
+  "karta": "k-d-tab-cienkie",
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Preparat jelita cienkiego: który to odcinek? Wskaż poprawne zdanie.",
+  "odp": [
+   "Obecność komórek Panetha w kryptach wskazuje na jelito czcze.",
+   "Gruba błona mięśniowa odróżnia dwunastnicę od jelita czczego i krętego.",
+   "Okazałe fałdy bez gruczołów Brunnera i kępek Peyera wskazują na czcze.",
+   "Brak kępek Peyera na skrawku wyklucza jelito kręte."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Komórki Panetha mają wszystkie trzy odcinki.",
+   "Mięśniówka nie różnicuje odcinków jelita cienkiego.",
+   "Prawda: czcze wyróżnia fałd, nie gruczoł.",
+   "Kępki są w nim możliwe, ale nie na każdym skrawku.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "335, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-7",
+  "karta": "k-ogol-hirschsprung",
+  "karty": [
+   "k-ogol-hirschsprung",
+   "k-ogol-uklad-jelitowy"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Choroba Hirschsprunga i choroba Chagasa. Które zdanie jest poprawne?",
+  "odp": [
+   "W obu brakuje splotów jelitowych albo są one ciężko uszkodzone.",
+   "W chorobie Hirschsprunga poszerza się okrężnica.",
+   "Przewód poszerza się powyżej uszkodzonego odcinka.",
+   "Pierwsza jest wrodzona, a drugą wywołuje pasożyt."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: to wspólny mechanizm obu chorób.",
+   "Prawda: dotyczy ona unerwienia jelita grubego.",
+   "Prawda: treść zalega, bo motoryka zawodzi.",
+   "Prawda: tym pasożytem jest Trypanosoma cruzi.",
+   "Nie „tylko”: zdania B i C też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "314–315, 317",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-8",
+  "karta": "k-dokrewne-kmo",
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Hormony komórek K i Mo. Które zdanie jest poprawne?",
+  "odp": [
+   "GIP z komórek K pobudza insulinę, a hamuje kwas żołądkowy.",
+   "GIP z komórek K hamuje insulinę, a pobudza kwas żołądkowy.",
+   "Motylina z komórek Mo hamuje ruchy jelit i kwas żołądkowy.",
+   "Motylina z komórek K nasila ruchy jelit i wydzielanie insuliny."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: działa na trzustkę i na żołądek.",
+   "Oba działania są odwrócone.",
+   "Motylina nasila ruchy jelit.",
+   "Motylinę dają komórki Mo; insulinę pobudza GIP.",
+   "Nie: zdania C i D zawierają błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-9",
+  "karta": "k-jc-kosmek-naczynia",
+  "karty": [
+   "k-jc-kosmek-naczynia",
+   "k-jc-dwie-drogi"
+  ],
+  "swiat": "czcze",
+  "typ": "kolokwium",
+  "p": "Naczynia w rdzeniu kosmka i ich ładunek. Które zdanie jest poprawne?",
+  "odp": [
+   "Włośniczki zbierają tylko cukry i aminokwasy, a cały tłuszcz odpływa laktealem.",
+   "Lakteal zbiera cukry i aminokwasy, a włośniczki chylomikrony.",
+   "Lakteal to porowate naczynie krwionośne, które zbiera cukry.",
+   "Krótsze kwasy tłuszczowe zbiera krew, a chylomikrony głównie lakteal."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Do krwi trafiają też glicerol i krótsze kwasy tłuszczowe.",
+   "Ładunki są zamienione miejscami.",
+   "Lakteal to naczynie chłonne, a cukry zbiera krew.",
+   "Prawda: tłuszcz z posiłku odpływa dwiema drogami.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "335–339",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-10",
+  "karta": "k-jc-macierzyste",
+  "karty": [
+   "k-jc-macierzyste",
+   "k-jc-paneth"
+  ],
+  "swiat": "czcze",
+  "typ": "kolejnosc",
+  "p": "Kogo mijasz po drodze od dna krypty na szczyt kosmka? Ułóż kolejność.",
+  "odp": [
+   "komórki z ziarnami lizozymu i defensyn",
+   "pluripotentne komórki macierzyste",
+   "młode komórki, które właśnie wychodzą z krypty",
+   "gotowe enterocyty i komórki kubkowe kosmka",
+   "komórki złuszczające się do światła"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "To komórki Panetha na samym dnie.",
+   "Leżą tuż nad komórkami Panetha.",
+   "Potomstwo powoli wysuwa się z krypty.",
+   "Tu odbywa się wchłanianie.",
+   "Odpadają na wierzchołku w ciągu tygodnia."
+  ],
+  "str": "335, 338, 340",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-11",
+  "karta": "k-jc-tluszcze",
+  "karty": [
+   "k-jc-tluszcze",
+   "k-jc-chylomikrony"
+  ],
+  "swiat": "czcze",
+  "typ": "roznica",
+  "p": "Micela czy chylomikron?",
+  "odp": [
+   "przenosi produkty trawienia tłuszczu lub złożony z nich tłuszcz",
+   "opuszcza enterocyt drogą egzocytozy",
+   "powstaje w świetle jelita",
+   "zawiera apoproteiny",
+   "tworzy się dzięki solom żółciowym"
+  ],
+  "z": [
+   "micela",
+   "chylomikron"
+  ],
+  "ok": [
+   2,
+   1,
+   0,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Różnią się miejscem powstania i składem, nie rodzajem ładunku.",
+   "Wychodzi z pęcherzyków przez błonę boczną.",
+   "Tam sole żółciowe emulgują tłuszcz.",
+   "Łączą się z triglicerydami w enterocycie.",
+   "Emulgowanie to jeszcze nie trawienie."
+  ],
+  "str": "337–339",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-czcze-12",
+  "karta": "k-jc-paneth",
+  "karty": [
+   "k-jc-paneth",
+   "k-jc-enterocyt",
+   "k-jc-macierzyste"
+  ],
+  "swiat": "czcze",
+  "typ": "ocen",
+  "p": "Co się stanie, gdy zawiedzie jeden rodzaj komórek?",
+  "odp": [
+   "Gdy podziały w kryptach zwolnią, na kosmkach ubędzie nabłonka walcowatego.",
+   "Gdy ubędzie limfocytów śródnabłonkowych, osłabnie wchłanianie cukrów.",
+   "Gdy ubędzie komórek Panetha, osłabnie trawienie tłuszczów.",
+   "Gdy ubędzie komórek kubkowych, nabłonek straci część osłony śluzowej."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nowe komórki nie zastąpią złuszczonych.",
+   "Fałsz: to komórki obronne; cukry wchłaniają enterocyty.",
+   "Fałsz: osłabnie obrona i przybędzie bakterii; tłuszcze tną lipazy.",
+   "Prawda: ich mucyny uwadniają się w świetle i tworzą śluz."
+  ],
+  "str": "335, 338, 340, 348–349",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-1",
+  "karta": "k-jc-crohn",
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Porównaj celiakię i chorobę Crohna. Które zdanie jest poprawne?",
+  "odp": [
+   "Celiakia nie ma znanego wyzwalacza, a chorobę Crohna wywołuje gluten.",
+   "Celiakia uszkadza kosmki, a choroba Crohna może zająć wszystkie warstwy ściany.",
+   "Celiakia obejmuje całą grubość ściany, a choroba Crohna tylko kosmki.",
+   "Celiakia uszkadza kosmki, a choroba Crohna występuje wyłącznie w jelicie krętym."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Jest odwrotnie: gluten wywołuje celiakię.",
+   "Prawda: obie mogą upośledzić wchłanianie.",
+   "Jest odwrotnie: kosmki niszczy celiakia.",
+   "Nie „wyłącznie”: Crohn może objąć dowolny odcinek przewodu.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "335, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-2",
+  "karta": "k-dokrewne-ln",
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Hormony komórek L i N. Które zdanie jest poprawne?",
+  "odp": [
+   "Neurotensyna z komórek N pobudza kwas żołądkowy.",
+   "GLP-1, peptyd YY i neurotensyna pochodzą z komórek L.",
+   "GLP-1 pobudza insulinę, a hamuje głód i kwas żołądkowy.",
+   "Peptyd YY pobudza insulinę i wchłanianie wody w jelicie grubym."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Neurotensyna zmniejsza wydzielanie kwasu.",
+   "Neurotensynę wytwarzają komórki N.",
+   "Prawda: insulina w górę, a głód i kwas w dół.",
+   "Woda się zgadza, ale insulinę pobudza GLP-1.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-3",
+  "karta": "k-jc-malt",
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Komórka M jelita krętego. Które zdanie jest poprawne?",
+  "odp": [
+   "Należy do grudki chłonnej i przepycha się między enterocyty.",
+   "Ma od strony światła kieszeń, w której gromadzi bakterie.",
+   "Jej podstawno-boczna kieszeń mieści limfocyty i makrofagi.",
+   "Należy do nabłonka i leży nad grudkami chłonnymi."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Należy do nabłonka, a nie do grudki.",
+   "Kieszeń jest po stronie podstawno-bocznej.",
+   "Prawda: do nich trafiają przeniesione drobnoustroje.",
+   "Prawda: pokrywa kępki Peyera od strony światła.",
+   "Tak: oba te zdania są prawdziwe, a A i B zawierają błąd.",
+   "Nie: zdania C i D są prawdziwe."
+  ],
+  "str": "340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-4",
+  "karta": "k-ogol-malt",
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Przeciwciała IgA w ścianie jelita. Które zdanie jest poprawne?",
+  "odp": [
+   "Enzymy trawienne szybko rozkładają IgA związane z białkiem nabłonka.",
+   "IgA wytwarza komórka nabłonka, a wiążące je białko limfocyt.",
+   "IgA wiąże się z białkiem dopiero w świetle jelita.",
+   "IgA przeciska się do światła między komórkami nabłonka."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Kompleks jest odporny na enzymy trawienne.",
+   "Jest odwrotnie: IgA daje limfocyt, białko nabłonek.",
+   "Wiąże się przed transportem przez komórkę nabłonka.",
+   "Przechodzi przez komórkę, drogą transcytozy.",
+   "Zdania B i D też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "316",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-5",
+  "karta": "k-ogol-malt",
+  "karty": [
+   "k-ogol-malt",
+   "k-jc-malt"
+  ],
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Kierunek transportu przez nabłonek jelita krętego. Które zdanie jest poprawne?",
+  "odp": [
+   "IgA i drobnoustroje trafiają przez komórki M prosto do naczyń krwionośnych śluzówki.",
+   "Komórka M przenosi limfocyty z kieszeni do światła jelita.",
+   "Komórka M przenosi drobnoustroje i IgA ze światła ku tkance.",
+   "Komórka M przenosi drobnoustroje ku tkance, a IgA trafia do światła."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Drobnoustroje trafiają do kieszeni, a IgA do światła.",
+   "Limfocyty czekają w kieszeni, a do światła trafia IgA.",
+   "IgA jest przenoszone w drugą stronę, do światła.",
+   "Prawda: próbki idą w głąb, przeciwciała na zewnątrz.",
+   "Nie: zdania B i C zawierają błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "316, 340",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-6",
+  "karta": "k-jc-crohn",
+  "swiat": "krete",
+  "typ": "kolokwium",
+  "p": "Choroba Leśniowskiego-Crohna. Które zdanie jest poprawne?",
+  "odp": [
+   "Współdziałają w niej geny, środowisko i odporność.",
+   "Najczęściej zajmuje żołądek i dwunastnicę.",
+   "Limfocyty są w niej nieliczne i słabo pobudzone.",
+   "Zapalenie nigdy nie wychodzi poza błonę śluzową."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: jednej dobrze poznanej przyczyny nie ma.",
+   "Najczęściej zajmuje jelito kręte lub okrężnicę.",
+   "Limfocyty są nadmiernie pobudzone.",
+   "Może zająć jedną warstwę ściany albo wszystkie.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-7",
+  "karta": "k-dokrewne-ln",
+  "swiat": "krete",
+  "typ": "roznica",
+  "p": "Komórka L czy komórka N?",
+  "odp": [
+   "tłumi poczucie głodu",
+   "pobudza wchłanianie wody i jonów w jelicie grubym",
+   "wytwarza dwa hormony",
+   "jej hormony hamują kwas żołądkowy",
+   "wytwarza neurotensynę"
+  ],
+  "z": [
+   "komórka L",
+   "komórka N"
+  ],
+  "ok": [
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "Tak działa GLP-1.",
+   "Tak działa peptyd YY.",
+   "Są to GLP-1 i peptyd YY.",
+   "Robią to wszystkie trzy hormony.",
+   "To jej jedyny hormon w tabeli."
+  ],
+  "str": "334",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-krete-8",
+  "karta": "k-ogol-malt",
+  "karty": [
+   "k-ogol-malt",
+   "k-jc-malt",
+   "k-jc-crohn"
+  ],
+  "swiat": "krete",
+  "typ": "ocen",
+  "p": "Odporność jelita krętego w zdrowiu i chorobie.",
+  "odp": [
+   "W celiakii układ odpornościowy reaguje na białka zbóż.",
+   "Kępki Peyera leżą w blaszce właściwej i w podśluzówce.",
+   "Komórki M znajdują się wyłącznie w jelicie krętym.",
+   "IgA chroni zarówno przed określonymi bakteriami, jak i wirusami."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: zapalenie uszkadza enterocyty i kosmki.",
+   "Prawda: to duże zbiorowiska grudek chłonnych.",
+   "Fałsz: głównie, ale nie wyłącznie.",
+   "Prawda: jej kompleks opiera się enzymom trawiennym."
+  ],
+  "str": "316, 335, 340, 342",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-1",
+  "karta": "k-d-sluzowka",
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Porównaj śluzówkę jelita cienkiego i grubego. Które zdanie jest poprawne?",
+  "odp": [
+   "Grube nie ma kosmków ani gruczołów, dlatego jest gładkie.",
+   "Grube nie ma kosmków, a większe fałdy ma tylko w odbytnicy.",
+   "Grube ma niskie kosmki, które zanikają dopiero w odbytnicy.",
+   "Grube nie ma kosmków, ale ma stałe fałdy okrężne na całej długości."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Gruczołów są miliony i zajmują prawie całą śluzówkę.",
+   "Prawda: w kątnicy i okrężnicy fałdy są co najwyżej płytkie.",
+   "Kosmków nie ma w całym jelicie grubym.",
+   "Większe fałdy pojawiają się dopiero w odbytnicy.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "342, 344–345",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-2",
+  "karta": "k-rakowiak",
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Skąd się bierze rakowiak i jak działa? Które zdanie jest poprawne?",
+  "odp": [
+   "Długotrwały nadmiar jego hormonu może kurczyć naczynia śluzówki.",
+   "Wyrasta z komórek G i rozszerza naczynia nadmiarem serotoniny.",
+   "Wyrasta z komórek EC i nasila ruchy jelit nadmiarem serotoniny.",
+   "Wyrasta z komórek EC i nasila ruchy jelit nadmiarem gastryny."
+  ],
+  "ef": [
+   "tylko A i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: grozi to uszkodzeniem tkanek.",
+   "Wyrasta z komórek EC, a naczynia się kurczą.",
+   "Prawda: to skutek zwykłego działania tego hormonu.",
+   "Komórki się zgadzają, ale hormonem jest serotonina.",
+   "Tak: oba te zdania są prawdziwe, a B i D zawierają błąd.",
+   "Nie: zdania B i D zawierają błąd."
+  ],
+  "str": "333, 335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-3",
+  "karta": "k-d-malt",
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Tkanka limfatyczna jelita grubego. Które zdanie jest poprawne?",
+  "odp": [
+   "Limfocyty leżą w blaszce właściwej, a w nabłonku nie ma ich nigdy.",
+   "Najważniejszym składnikiem są tu kępki Peyera pod komórkami M.",
+   "Grudki chłonne nie przekraczają blaszki mięśniowej śluzówki.",
+   "Jest jej tak dużo, bo w świetle żyje bardzo wiele bakterii."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Pojedyncze limfocyty wchodzą też do nabłonka gruczołów.",
+   "Kępki Peyera i komórki M kojarz z jelitem krętym.",
+   "Często sięgają aż do podśluzówki.",
+   "Prawda: nabłonek dzieli mikroby od rozbudowanej tkanki MALT.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "343, 346",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-4",
+  "karta": "k-d-sluzowka",
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Gruczoły jelita grubego. Które zdanie jest poprawne?",
+  "odp": [
+   "Są proste i otwierają się u nasady kosmków.",
+   "Są rozgałęzione i zajmują większość podśluzówki.",
+   "Są proste i przebijają blaszkę mięśniową śluzówki.",
+   "Są proste, nieliczne i leżą daleko od siebie."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Kosmków tu nie ma; ujścia leżą na równej powierzchni.",
+   "Są proste i mieszczą się w śluzówce.",
+   "Schodzą tylko do blaszki mięśniowej.",
+   "Są ich miliony i stoją gęsto obok siebie.",
+   "Zdania A i C też zawierają błąd.",
+   "Tak: w każdym z czterech zdań jest błąd."
+  ],
+  "str": "342, 345, 349",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-5",
+  "karta": "k-d-malt",
+  "karty": [
+   "k-d-malt",
+   "k-d-sluzowka"
+  ],
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Czym wyróżnia się wyrostek robaczkowy?",
+  "odp": [
+   "Wchłania najwięcej wody i elektrolitów z całego jelita grubego.",
+   "Jako jedyny w jelicie grubym ma kosmki i kępki Peyera.",
+   "Wchłania minimalnie, ale jest istotną częścią tkanki MALT.",
+   "Wchłania minimalnie i nie ma znaczenia dla odporności."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Wchłania minimalnie.",
+   "Kosmków nie ma w całym jelicie grubym.",
+   "Prawda: liczy się jego rola w odporności.",
+   "Wchłanianie się zgadza, ale wyrostek jest ważną częścią MALT.",
+   "Nie: zdania A i B zawierają błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "343",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-6",
+  "karta": "k-rakowiak",
+  "swiat": "katnica",
+  "typ": "kolokwium",
+  "p": "Porównaj rakowiaka i mięśniaka gładkokomórkowego. Które zdanie jest poprawne?",
+  "odp": [
+   "Rakowiak wyrasta z komórek dokrewnych, a mięśniak z mięśni gładkich.",
+   "Rakowiak wyrasta z mięśni gładkich, a mięśniak z komórek EC.",
+   "Rakowiak jest najczęstszym guzem żołądka i jelita cienkiego, częstszym niż mięśniak.",
+   "Mięśniak jest złośliwy i wydziela nadmiar serotoniny."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: objawy rakowiaka wynikają z nadmiaru hormonu.",
+   "Pochodzenie jest zamienione.",
+   "Najczęstszy jest mięśniak.",
+   "Mięśniak jest łagodny; serotoninę wydziela rakowiak.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "333, 335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-7",
+  "karta": "k-d-sluzowka",
+  "karty": [
+   "k-d-sluzowka",
+   "k-d-malt"
+  ],
+  "swiat": "katnica",
+  "typ": "roznica",
+  "p": "Jelito cienkie czy jelito grube?",
+  "odp": [
+   "gruczoły jelitowe w śluzówce",
+   "kosmki sterczące do światła",
+   "stałe fałdy okrężne",
+   "krótsze, ale o większej średnicy",
+   "równa powierzchnia z ujściami gruczołów"
+  ],
+  "z": [
+   "jelito cienkie",
+   "jelito grube"
+  ],
+  "ok": [
+   2,
+   0,
+   0,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "W cienkim to krypty między kosmkami, w grubym gęste cewki.",
+   "W jelicie grubym nie ma ich nigdzie.",
+   "W grubym większe fałdy ma tylko odbytnica.",
+   "Ma mniej niż jedną trzecią długości cienkiego.",
+   "Tak wygląda śluzówka bez kosmków."
+  ],
+  "str": "342–346",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-katnica-8",
+  "karta": "k-rakowiak",
+  "swiat": "katnica",
+  "typ": "ocen",
+  "p": "Komórki EC i serotonina w zdrowiu i chorobie.",
+  "odp": [
+   "Serotonina jest zarówno hormonem, jak i neuroprzekaźnikiem.",
+   "Nadmiar serotoniny rozszerza naczynia śluzówki i zwalnia ruchy jelit.",
+   "Rakowiak wydziela związek, którego zdrowe komórki EC nie wytwarzają.",
+   "Komórki EC oprócz serotoniny wydzielają substancję P."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: przenosi też sygnały nerwowe.",
+   "Fałsz: naczynia się kurczą, a ruchy jelit nasilają.",
+   "Fałsz: to zwykły hormon, tylko w nadmiarze.",
+   "Prawda: leżą w żołądku i w obu jelitach."
+  ],
+  "str": "333, 335",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-1",
+  "karta": "k-d-tasmy",
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Taśmy okrężnicy. Które zdanie jest poprawne?",
+  "odp": [
+   "To pasma tłuszczu zwisające z błony surowiczej.",
+   "To trzy pasma podłużnych mięśni gładkich, które przesuwają kał.",
+   "To trzy pasma podłużnych mięśni prążkowanych, zależnych od woli.",
+   "To trzy pasma okrężnej, wewnętrznej warstwy mięśni gładkich."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Tłuszczowe są przyczepki sieciowe.",
+   "Prawda: wytwarzają falę perystaltyczną.",
+   "Przebieg się zgadza, ale są to mięśnie gładkie.",
+   "To włókna podłużne z warstwy zewnętrznej.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "343–345, 349",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-2",
+  "karta": "k-d-kolonocyt",
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Porównaj kolonocyt i enterocyt. Które zdanie jest poprawne?",
+  "odp": [
+   "Kolonocyt ma krótkie, nieregularne mikrokosmki, a enterocyt gęsty rąbek.",
+   "Kolonocyt pompuje sód przez szczyt, a enterocyt przez boki komórki.",
+   "Kolonocyt aktywnie transportuje sód, a woda podąża za nim biernie.",
+   "Kolonocyt aktywnie pompuje wodę, a sód podąża za nią biernie."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: rąbek z enzymami to znak enterocytu.",
+   "Kolonocyt pompuje sód przez powierzchnię boczno-podstawną.",
+   "Prawda: sód wychodzi przez boki i podstawę komórki.",
+   "Jest odwrotnie: aktywny jest transport sodu.",
+   "Tak: oba te zdania są prawdziwe, a B i D zawierają błąd.",
+   "Nie: zdania A i C są prawdziwe."
+  ],
+  "str": "337, 342, 346",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-3",
+  "karta": "k-d-gruczoly",
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Komórki gruczołów okrężnicy. Które zdanie jest poprawne?",
+  "odp": [
+   "Macierzyste leżą w dolnej trzeciej, a kubkowych ubywa ku odbytnicy.",
+   "Macierzyste leżą przy ujściu gruczołu, a kubkowych ubywa ku odbytnicy.",
+   "Macierzyste leżą w dolnej trzeciej, a kubkowych przybywa ku odbytnicy.",
+   "Enteroendokrynowe są najliczniejsze, a kubkowe zdarzają się rzadko."
+  ],
+  "ef": [
+   "tylko B i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Macierzyste się zgadzają, ale kubkowych przybywa.",
+   "Oba stwierdzenia są odwrócone.",
+   "Prawda: dużo jest ich także w samej odbytnicy.",
+   "Enteroendokrynowych jest niewiele, a przeważają kubkowe i absorpcyjne.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie C."
+  ],
+  "str": "342–343, 346",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-4",
+  "karta": "k-d-uchylki",
+  "karty": [
+   "k-d-uchylki",
+   "k-d-tasmy",
+   "k-d-rak"
+  ],
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Haustra, uchyłki i polipy. Które zdanie jest poprawne?",
+  "odp": [
+   "Haustra to przepukliny ściany, które powstają przy zaparciach.",
+   "Polip to przepuklina ściany wciśnięta między taśmy.",
+   "Uchyłkowatość to stan zapalny woreczka ściany, w którym utkwił kał.",
+   "Uchyłki to przepukliny, które wciskają się między taśmy okrężnicy."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Haustra są prawidłowe; zaparcia sprzyjają uchyłkom.",
+   "Polip wyrasta w nabłonku; przepukliną jest uchyłek.",
+   "To zapalenie uchyłków; uchyłkowatość to sama ich obecność.",
+   "Prawda: sprzyjają im wysokie ciśnienie i zaparcia.",
+   "Nie: zdania A i C zawierają błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "343, 345",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-5",
+  "karta": "k-d-rak",
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Rak jelita grubego. Które zdanie jest poprawne?",
+  "odp": [
+   "To gruczolakorak, który może powstać z łagodnego polipa.",
+   "To gruczolakorak, a typowe polipy leżą w kątnicy.",
+   "To gruczolakorak, a jego rozwojowi sprzyja dieta bogata w błonnik.",
+   "To rak płaskonabłonkowy, który powstaje z łagodnego polipa."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: zaczyna się w nabłonku błony śluzowej.",
+   "Polipy zwykle leżą w odbytnicy, esicy i końcu zstępnicy.",
+   "Sprzyja mu dieta uboga w błonnik.",
+   "Punkt wyjścia się zgadza, ale to gruczolakorak.",
+   "Nie: zdanie C zawiera błąd.",
+   "Nie: zdanie A jest prawdziwe."
+  ],
+  "str": "343",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-6",
+  "karta": "k-d-tasmy",
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Ściana okrężnicy od środka na zewnątrz. Które zdanie jest poprawne?",
+  "odp": [
+   "Przyczepki sieciowe to końce taśm przebijające błonę surowiczą.",
+   "Przyczepki sieciowe to grudki tłuszczu zwisające z błony surowiczej.",
+   "Haustra powstają, bo warstwa podłużna otacza jelito równym płaszczem.",
+   "Podśluzówkę rozpoznasz po licznych gruczołach śluzowych."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "To uszypułowane grudki tłuszczu.",
+   "Prawda: taśmy leżą głębiej, w błonie mięśniowej.",
+   "Właśnie nie: włókna podłużne zebrane są w trzy taśmy.",
+   "Nie ma szczególnych cech; takie gruczoły ma dwunastnica.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "343–345, 347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-7",
+  "karta": "k-d-kolonocyt",
+  "karty": [
+   "k-d-kolonocyt",
+   "k-d-gruczoly",
+   "k-d-tasmy"
+  ],
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Praca okrężnicy. Które zdanie jest poprawne?",
+  "odp": [
+   "Taśmy okrężnicy wytwarzają falę perystaltyczną.",
+   "Poszerzone szczeliny między komórkami to ślad transportu płynu.",
+   "Śluz komórek kubkowych powleka i zwilża powierzchnię śluzówki.",
+   "Gdy okrężnica nie odbiera wody z kału, pojawia się biegunka."
+  ],
+  "ef": [
+   "tylko C i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: przesuwa ona kał do odbytnicy.",
+   "Prawda: wsuwają się w nie palczaste wypustki błon bocznych.",
+   "Prawda: komórek kubkowych przybywa ku końcowi.",
+   "Prawda: woda powinna podążać za sodem.",
+   "Nie „tylko”: zdania A i B też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "342–343, 346, 349",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-8",
+  "karta": "k-d-rak",
+  "swiat": "okreznica",
+  "typ": "kolejnosc",
+  "p": "Ułóż rozwój choroby, którą wykrył test na krew utajoną.",
+  "odp": [
+   "dieta uboga w błonnik, mało mas kałowych",
+   "śluzówka długo styka się z toksynami",
+   "w nabłonku wyrasta łagodny polip gruczolakowaty",
+   "z polipa powstaje gruczolakorak",
+   "naciekający guz krwawi do światła"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Tak zaczyna się dłuższy kontakt z toksynami.",
+   "Sprzyja to powstawaniu polipów.",
+   "Zwykle w odbytnicy, esicy lub końcu zstępnicy.",
+   "To złośliwy nowotwór nabłonka gruczołowego.",
+   "Test wykrywa ślad krwi w stolcu."
+  ],
+  "str": "343",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-9",
+  "karta": "k-d-tasmy",
+  "karty": [
+   "k-d-tasmy",
+   "k-d-uchylki"
+  ],
+  "swiat": "okreznica",
+  "typ": "roznica",
+  "p": "Haustra czy uchyłki?",
+  "odp": [
+   "prawidłowy kształt ściany okrężnicy",
+   "uwięziony w nich kał wywołuje zapalenie",
+   "mogą mieć związek z wadą budowy ściany",
+   "sprzyjają im przewlekłe zaparcia"
+  ],
+  "z": [
+   "haustra",
+   "uchyłki"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "Nadają go taśmy.",
+   "To zapalenie uchyłków, czyli powikłanie.",
+   "To jedna z trzech możliwych przyczyn.",
+   "Podobnie działa wysokie ciśnienie w świetle."
+  ],
+  "str": "343–345",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-10",
+  "karta": "k-d-gruczoly",
+  "karty": [
+   "k-d-gruczoly",
+   "k-d-kolonocyt",
+   "k-d-rak"
+  ],
+  "swiat": "okreznica",
+  "typ": "ocen",
+  "p": "Okrężnica: budowa i badania.",
+  "odp": [
+   "W pobieraniu wody najważniejszy jest jon potasu.",
+   "Polipy częściej leżą w esicy niż na początku jelita grubego.",
+   "Komórki kubkowe i absorpcyjne wyściełają i gruczoły, i powierzchnię śluzówki.",
+   "Test na krew utajoną potwierdza obecność polipów."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: woda podąża za sodem.",
+   "Prawda: typowe są końcowe odcinki i odbytnica.",
+   "Prawda: są tam też nieliczne komórki enteroendokrynowe.",
+   "Fałsz: polipy potwierdza wziernikowanie, test wykrywa ślad krwi."
+  ],
+  "str": "342–343, 346",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-okreznica-11",
+  "karta": "k-d-uchylki",
+  "karty": [
+   "k-d-uchylki",
+   "k-d-tasmy",
+   "k-d-rak"
+  ],
+  "swiat": "okreznica",
+  "typ": "kolokwium",
+  "p": "Pacjent od lat ma zaparcia, a między taśmami okrężnicy widać u niego woreczki. Co to jest?",
+  "odp": [
+   "Uchyłkowatość, a zapalenie grozi, gdy w woreczku utkwi kał.",
+   "Zapalenie uchyłków, bo każdy uchyłek oznacza stan zapalny ściany.",
+   "Haustra, czyli prawidłowe wypuklenia, które kształtują taśmy.",
+   "Polipy gruczolakowate, z których może powstać gruczolakorak."
+  ],
+  "ef": [
+   "tylko A i B są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: zapalenie uchyłków to dopiero powikłanie.",
+   "Uchyłek to przepuklina; zapalenie pojawia się dopiero jako powikłanie.",
+   "Haustra mają też zdrowi; zaparcia sprzyjają uchyłkom.",
+   "Polip wyrasta w nabłonku, nie jest przepukliną ściany.",
+   "Nie: zdanie B zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "343, 345",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-1",
+  "karta": "k-d-odbytnica",
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Porównaj odbytnicę i kanał odbytu. Które zdanie jest poprawne?",
+  "odp": [
+   "Odbytnica: nabłonek wielowarstwowy płaski; kanał: jednowarstwowy walcowaty.",
+   "Odbytnica: nabłonek walcowaty i większe fałdy; kanał: nabłonek płaski i słupy.",
+   "Odbytnica: nabłonek walcowaty i kosmki; kanał: nabłonek płaski i słupy.",
+   "Odbytnica: nabłonek walcowaty i słupy; kanał: nabłonek płaski i większe fałdy."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Jest odwrotnie: płaski zaczyna się w kanale odbytu.",
+   "Prawda: zmiana nabłonka jest tu nagła.",
+   "Kanał się zgadza, ale kosmków odbytnica nie ma.",
+   "Nabłonki się zgadzają, ale słupy ma kanał, a większe fałdy odbytnica.",
+   "Nie: zdania A i C zawierają błąd.",
+   "Nie: zdanie B jest prawdziwe."
+  ],
+  "str": "342, 345–347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-2",
+  "karta": "k-d-slupy",
+  "karty": [
+   "k-d-slupy",
+   "k-d-odbytnica"
+  ],
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Dwa zwieracze odbytu. Które zdanie jest poprawne?",
+  "odp": [
+   "Wewnętrzny to pogrubiała podłużna warstwa błony mięśniowej.",
+   "Zewnętrzny to pogrubiała okrężna warstwa błony mięśniowej.",
+   "O chwili defekacji decyduje wola za sprawą zwieracza wewnętrznego.",
+   "Wewnętrzny to mięśniówka okrężna, a zewnętrzny mięśnie szkieletowe."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Powstaje z warstwy okrężnej.",
+   "To opis wewnętrznego; zewnętrzny tworzą mięśnie szkieletowe.",
+   "Decyduje wola, ale za sprawą zwieracza zewnętrznego.",
+   "Prawda: dlatego tylko zewnętrzny zależy od woli.",
+   "Nie: zdanie A zawiera błąd.",
+   "Nie: zdanie D jest prawdziwe."
+  ],
+  "str": "344–347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-3",
+  "karta": "k-d-slupy",
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Żylaki odbytu. Które zdanie jest poprawne?",
+  "odp": [
+   "Sprzyja im długie siedzenie i dieta z małą ilością błonnika.",
+   "To przepełnione krwią naczynia śluzówki lub podśluzówki.",
+   "Powstają, gdy ciśnienie w naczyniach kanału odbytu spada.",
+   "To przepełnione krwią naczynia w mięśniach obu zwieraczy."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: także zaparcia i silne parcie.",
+   "Prawda: bywają też źródłem krwawienia.",
+   "Czynniki ryzyka podnoszą to ciśnienie.",
+   "Dotyczą naczyń śluzówki i podśluzówki, a nie mięśni.",
+   "Tak: oba te zdania są prawdziwe, a C i D zawierają błąd.",
+   "Nie: zdania A i B są prawdziwe."
+  ],
+  "str": "345",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-4",
+  "karta": "k-d-odbytnica",
+  "karty": [
+   "k-d-odbytnica",
+   "k-d-slupy"
+  ],
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Połączenie odbytniczo-odbytowe. Które zdanie jest poprawne?",
+  "odp": [
+   "Poniżej granicy przydankę zastępuje błona surowicza.",
+   "Powyżej granicy leżą słupy, a poniżej większe fałdy śluzówki.",
+   "Gruczoły jelitowe i nabłonek walcowaty kończą się tu raptownie.",
+   "Nabłonek walcowaty przechodzi tu w płaski stopniowo, przez strefę mieszaną."
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Odbytnica i kanał odbytu mają przydankę.",
+   "Jest odwrotnie: słupy leżą w kanale odbytu.",
+   "Prawda: dalej jest nabłonek wielowarstwowy płaski.",
+   "Zmiana jest nagła, nie stopniowa.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: zdanie C jest prawdziwe."
+  ],
+  "str": "345–347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-5",
+  "karta": "k-d-odbytnica",
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Czym odbytnica różni się od okrężnicy? Wskaż poprawne zdanie.",
+  "odp": [
+   "Ma większe fałdy, a z zewnątrz przydankę zamiast surowiczej.",
+   "Ma większe fałdy, a z zewnątrz surowiczą zamiast przydanki.",
+   "Prawie nie ma komórek kubkowych.",
+   "Jako jedyna w jelicie grubym ma kosmki."
+  ],
+  "ef": [
+   "tylko A i D są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: okrężnicę kryje w większości błona surowicza.",
+   "Fałdy się zgadzają, ale osłony są zamienione.",
+   "Komórek kubkowych jest w niej dużo.",
+   "Kosmków nie ma w całym jelicie grubym.",
+   "Nie: zdanie D zawiera błąd.",
+   "Nie: prawdziwe jest tylko zdanie A."
+  ],
+  "str": "342, 345–347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-6",
+  "karta": "k-d-slupy",
+  "swiat": "odbyt",
+  "typ": "kolokwium",
+  "p": "Słupy odbytu i ich otoczenie. Które zdanie jest poprawne?",
+  "odp": [
+   "Słupy to podłużne fałdy śluzówki razem z podśluzówką.",
+   "Pokrywa je nabłonek wielowarstwowy płaski.",
+   "Między słupami leżą żylne zatoki odbytu.",
+   "Zatoki splotu żylnego są w blaszce właściwej i w podśluzówce."
+  ],
+  "ef": [
+   "tylko A i C są poprawne",
+   "wszystkie są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: mięśniówka ich nie tworzy.",
+   "Prawda: taki nabłonek ma cały kanał odbytu.",
+   "Prawda: łączą się ze splotem żylnym.",
+   "Prawda: z tych naczyń powstają żylaki.",
+   "Nie „tylko”: zdania B i D też są prawdziwe.",
+   "Tak: każde z czterech zdań zgadza się z książką."
+  ],
+  "str": "344–345, 347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-7",
+  "karta": "k-d-odbytnica",
+  "karty": [
+   "k-d-odbytnica",
+   "k-d-slupy"
+  ],
+  "swiat": "odbyt",
+  "typ": "roznica",
+  "p": "Większe fałdy odbytnicy czy słupy odbytu?",
+  "odp": [
+   "pokryte jednowarstwowym nabłonkiem walcowatym",
+   "pokryte nabłonkiem wielowarstwowym płaskim",
+   "zawierają gruczoły jelitowe",
+   "między nimi leżą zatoki żylne",
+   "nie mają kosmków"
+  ],
+  "z": [
+   "fałdy odbytnicy",
+   "słupy odbytu"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Taki nabłonek ma jeszcze odbytnica.",
+   "Zaczyna się nagle na granicy z kanałem.",
+   "Gruczoły kończą się przed kanałem odbytu.",
+   "To żylne zatoki odbytu.",
+   "W całym jelicie grubym kosmków nie ma."
+  ],
+  "str": "344–347",
+  "trud": 3
+ },
+ {
+  "id": "p-s2-odbyt-8",
+  "karta": "k-d-odbytnica",
+  "karty": [
+   "k-d-odbytnica",
+   "k-d-slupy"
+  ],
+  "swiat": "odbyt",
+  "typ": "ocen",
+  "p": "Końcowy odcinek przewodu pokarmowego.",
+  "odp": [
+   "Gruczoły jelitowe wyściełają cały kanał odbytu.",
+   "W wydalaniu kału uczestniczą oba zwieracze.",
+   "Zwieracz zewnętrzny leży wyżej niż wewnętrzny.",
+   "Kanał odbytu z zewnątrz pokrywa błona surowicza."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: kończą się nagle na granicy z odbytnicą.",
+   "Prawda: o chwili decyduje jednak zewnętrzny.",
+   "Fałsz: zewnętrzny leży w dalszej części kanału.",
+   "Fałsz: pokrywa go przydanka."
+  ],
+  "str": "342, 344–347, 349",
+  "trud": 3
+ }
+]

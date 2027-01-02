@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 432" role="img" aria-label="Gałęzie aorty brzusznej w grupach">
+<title>Gałęzie aorty brzusznej w grupach</title>
+<path d="M10 40L370 40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 318L370 318" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M170 12L170 318" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 84C162.3 91.7 156.8 98 146 98L136 98" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 108C156.8 121.2 156.8 138 146 138L136 138" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 240C157.9 252.1 156.8 262 146 262L136 262" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 66C177.7 73.7 183.2 80 194 80L204 80" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 134C183.2 147.2 183.2 160 194 160L204 160" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 170C182.1 182.1 183.2 192 194 192L204 192" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 318C170 338 112 340 112 370" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 318C170 338 228 340 228 370" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M186 72C190 92 194 110 204 110" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 182C182 192 188 212 190 226C192 236 196 238 204 238" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 262L186 262" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 276L186 276" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 290L186 290" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 304L186 304" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M170 318L170 380" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M16.9 83.9L12.9 83.9L12.9 278.4L16.9 278.4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M367 68L371 68L371 118" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6"/>
+<path d="M371 118L371 270" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".35" stroke-dasharray="2 4"/>
+<path d="M371 270L371 306L367 306" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6"/>
+<path d="M358 146L362 146L362 246L358 246" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 403L40 408L300 408L300 403" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158" y="28" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">aorta brzuszna</text>
+<text x="370" y="34" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">przepona, Th12</text>
+<text x="130" y="95.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="130">pień trzewny –</tspan><tspan x="130" dy="14">Th12/L1</tspan></text>
+<text x="130" y="135.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="130">t. krezkowa górna</tspan><tspan x="130" dy="14">– L1</tspan></text>
+<text x="130" y="259.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="130">t. krezkowa dolna</tspan><tspan x="130" dy="14">– L3</tspan></text>
+<text x="10.9" y="64" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8">trzewne nieparzyste (3)</text>
+<text x="210" y="77.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="210">t. przeponowa dolna –</tspan><tspan x="210" dy="14">Th12</tspan><tspan dx="6" font-size="11" font-weight="700" fill-opacity=".8">×2</tspan></text>
+<text x="210" y="114.4" font-size="12.5" font-weight="500" fill="currentColor">t. nadnerczowa górna</text>
+<text x="210" y="157.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="210">t. nadnerczowa</tspan><tspan x="210" dy="14">środkowa</tspan><tspan dx="6" font-size="11" font-weight="700" fill-opacity=".8">×2</tspan></text>
+<text x="210" y="196.4" font-size="12.5" font-weight="500" fill="currentColor">t. nerkowa – L1/L2<tspan dx="6" font-size="11" font-weight="700" fill-opacity=".8">×2</tspan></text>
+<text x="210" y="235.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="210">t. jądrowa / jajnikowa –</tspan><tspan x="210" dy="14">L2–L3</tspan><tspan dx="6" font-size="11" font-weight="700" fill-opacity=".8">×2</tspan></text>
+<text x="194" y="287" font-size="12.5" font-weight="500" fill="currentColor">tt. lędźwiowe I–IV (×2)</text>
+<text x="372" y="58" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">ścienne parzyste (2)</text>
+<text x="363" y="136" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">trzewne parzyste (3)</text>
+<text x="14" y="312" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">L4 – podział</text>
+<text x="106" y="367.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="106">t. biodrowa</tspan><tspan x="106" dy="14">wspólna prawa</tspan></text>
+<text x="234" y="367.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="234">t. biodrowa</tspan><tspan x="234" dy="14">wspólna lewa</tspan></text>
+<text x="170" y="398" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">t. krzyżowa pośrodkowa</text>
+<text x="170" y="424" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle" fill-opacity=".8">końcowe</text>
+</svg>

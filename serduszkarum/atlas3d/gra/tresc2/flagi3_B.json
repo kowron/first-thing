@@ -1,0 +1,219 @@
+{
+ "kart": 42,
+ "pytan": 93,
+ "faktow_w_ksiazce": 240,
+ "faktow_w_kartach": 187,
+ "uwagi": "Liczby faktów: spis fakty_B.json (187 w kartach, 52 pominięte celowo, 1 dopisany w tej kontroli), bez 19 faktów innej części. 30 kart z Junqueiry + 12 tabliczek z Bochenka. Zdań spoza rozdz. 15/16 w kartach z Junqueiry nie znalazłem; dosłownych przepisań (7+ słów) brak; klucze odpowiedzi A–F zgodne z książką.",
+ "flagi": [
+  {
+   "id": "k-gruczoly-odzwiernikowe",
+   "rodzaj": "blad",
+   "co": "Tabela karty przeciwstawia cewki odźwiernikowe („krótkie, spiralne”) cewkom dna i trzonu („długie, rozgałęzione”). Wynika z tego, że odźwiernikowe nie są rozgałęzione, a dna i trzonu nie są spiralne. Oba wnioski są fałszywe i przeczą karcie k-gruczoly-wpustowe. Poprawka: odźwiernikowe „krótkie, rozgałęzione, spiralnie zwinięte”, dna i trzonu „długie, rozgałęzione, spiralnie skręcone”. Słowa o spirali gruczołów dna i trzonu nie ma w żadnej karcie B (jest też w fiszce 151429).",
+   "ksiazka": "Gruczoły wpustowe i odźwiernikowe są rozgałęzione w spiralnie zwiniętą część wydzielniczą (s. 334); gruczoły dna i trzonu są długie i spiralnie skręcone (ryc. 15-16b, 15-17a).",
+   "strona": "329, 330, 334"
+  },
+  {
+   "id": "k-wpust-granica",
+   "rodzaj": "niejasne",
+   "co": "Sprzeczność z k-przelyk-gruczoly. Tu gruczoły „określane jako wpustowe” leżą „poniżej blaszki mięśniowej błony śluzowej” i stoją zaraz po gruczołach żołądka, więc student weźmie je za wpustowe żołądka; tam „przełykowe wpustowe” leżą w błonie śluzowej, „a nie w podśluzowej”. Poprawka: napisać, że na ryc. 15-14b to gruczoły wpustowe PRZEŁYKU, i zaznaczyć, że podpis ryciny umieszcza je głębiej niż tekst ze s. 325, albo usunąć to zdanie.",
+   "ksiazka": "s. 325: błona śluzowa przełyku zawiera skupiska gruczołów wpustowych; ryc. 15-14b: ECG (esophageal cardiac gland) poniżej LP i MM.",
+   "strona": "325, 328"
+  },
+  {
+   "id": "k-czynnik-wewnetrzny",
+   "rodzaj": "blad",
+   "co": "„Autoprzeciwciała przeciw komórkom żołądka wskazują na trzon lub dno, nie na odźwiernik czy wpust” – za szeroko: komórki odźwiernika (np. G) też są komórkami żołądka. Ma być „przeciw komórkom okładzinowym”.",
+   "ksiazka": "Uszkodzenie komórek okładzinowych daje niedobór czynnika wewnętrznego (s. 326); test 10: autoprzeciwciała przeciw jednemu rodzajowi komórek, odpowiedź: trzon.",
+   "strona": "326, 350"
+  },
+  {
+   "id": "p-B-przelyk-refluks-1",
+   "rodzaj": "blad",
+   "co": "Kolejność C „metaplazja nabłonka płaskiego” → D „przełyk Barretta” jest sztuczna: to jedno i to samo, nie dwa etapy, więc układanie C przed D nie ma sensu. Połączyć w jeden krok (metaplazja = przełyk Barretta).",
+   "ksiazka": "Nieleczony GERD może powodować zmiany metaplastyczne nabłonka, co jest nazywane przełykiem Barretta.",
+   "strona": "325"
+  },
+  {
+   "id": "p-B-zoladek-miesniowka-2",
+   "rodzaj": "blad",
+   "co": "Wyjaśnienie do odpowiedzi D („Z blaszki mięśniowej błony śluzowej”) brzmi „To warstwa błony mięśniowej.” – nic nie tłumaczy i sugeruje, że blaszka mięśniowa jest warstwą błony mięśniowej. Ma być: „Zwieracz powstaje z błony mięśniowej, nie z blaszki mięśniowej śluzówki”.",
+   "ksiazka": "Środkowa warstwa błony mięśniowej pogrubia się w zwieracz odźwiernika.",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-wymiennik-1",
+   "rodzaj": "blad",
+   "co": "Literówka w odpowiedzi C: „błaszkę właściwą” → „blaszkę właściwą”.",
+   "ksiazka": "blaszka właściwa",
+   "strona": "332"
+  },
+  {
+   "id": "k-szyjka-sluzowe",
+   "rodzaj": "brak-faktu",
+   "co": "Brak informacji ze schematu 15-17d: komórka śluzowa szyjki wydziela KWAŚNY płyn ze śluzem, a powierzchniowa ZASADOWY. Karta ma tylko „mniej zasadowy” z tekstu, więc student może odrzucić prawdziwe zdanie „wydziela kwaśny płyn”. Dopisać oba sformułowania. Temat odłożono jako „podpisy rycin”, a to opis funkcji komórki.",
+   "ksiazka": "Ryc. 15-17d: powierzchniowa – zasadowy płyn zawierający śluz; szyjki – kwaśny płyn zawierający śluz. Tekst s. 330: śluz szyjki mniej alkaliczny.",
+   "strona": "330"
+  },
+  {
+   "id": "k-dokrewne-g",
+   "rodzaj": "brak-faktu",
+   "co": "Brak: komórka G wydziela gastrynę DO KRWI (ryc. 15-17d). Karta k-pobudzenie mówi tylko o działaniu parakrynnym gastryny (tekst s. 332), więc warto podać oba ujęcia.",
+   "ksiazka": "Komórka G (enteroendokrynowa, która wydziela do krwi gastrynę).",
+   "strona": "330, 332"
+  },
+  {
+   "id": "k-dokrewne-typy",
+   "rodzaj": "brak-faktu",
+   "co": "Brak (temat pominięty celowo, ale jest w fiszce 151709 i to zwykłe pytanie o nazwy): komórki enteroendokrynowe uwidacznia się w TEM solami chromu lub srebra, stąd nazwy chromatofilne (EC) i argentofilne (srebrochłonne); nazwy literowe pochodzą od pierwszej litery głównego hormonu. Karta k-dokrewne-ec mówi tylko „EC od enterochromafinowe”.",
+   "ksiazka": "s. 333: sole chromu lub srebra; chromatofilne (EC) albo argentofilne; nazwy od początkowej litery hormonu.",
+   "strona": "333"
+  },
+  {
+   "id": "k-glowna",
+   "rodzaj": "brak-faktu",
+   "co": "Drobiazg: nie ma słów, że pepsyna to GŁÓWNA proteaza soku żołądkowego (fiszka 151031).",
+   "ksiazka": "Pepsynogen po aktywacji przy niskim pH przekształca się w główną proteazę, pepsynę.",
+   "strona": "330, 348"
+  },
+  {
+   "id": "k-gruczoly-wpustowe",
+   "rodzaj": "brak-faktu",
+   "co": "Brak lizozymu przy gruczołach wpustowych; karty przypisują go tylko odźwiernikowym.",
+   "ksiazka": "Podpis ryc. 15-21: gruczoły wpustowe są podobne do odźwiernikowych; komórki tych gruczołów wydzielają głównie śluz i lizozym.",
+   "strona": "335"
+  },
+  {
+   "id": "k-dwie-drogi",
+   "rodzaj": "powtorzenie",
+   "co": "Prawie cała karta powtarza k-dokrewne-typy (endokrynnie/parakrynnie, ruchy, wydzielanie) i jest na poziomie zwykłego liceum (dwie drogi hormonu). Zdania „Bodźcem do wyrzutu jest pobudzenie komórki” nic nie uczą. Scalić z k-dokrewne-typy, zostawiając tylko peptydy i sytość.",
+   "ksiazka": "Jeden akapit s. 334 o DNES.",
+   "strona": "334, 348"
+  },
+  {
+   "id": "k-dokrewne-typy",
+   "rodzaj": "powtorzenie",
+   "co": "Typ otwarty i chemoreceptory opisane drugi raz w k-jc-dokrewne (karty_C). Przy scalaniu zostawić w jednej karcie pełny opis, w drugiej najwyżej pół zdania.",
+   "ksiazka": "Jeden opis typu otwartego i zamkniętego.",
+   "strona": "334"
+  },
+  {
+   "id": "k-pobudzenie",
+   "rodzaj": "powtorzenie",
+   "co": "Lista hormonów hamujących HCl (CCK, sekretyna, GIP, GLP-1, PYY, neurotensyna) wraca potem w k-dokrewne-is, -kmo i -ln, razem ze zdaniami „GLP-1 też…”, „GIP też…”. Zostawić listę w k-pobudzenie, z pozostałych usunąć zdania porównawcze.",
+   "ksiazka": "Tab. 15-1.",
+   "strona": "334"
+  },
+  {
+   "id": "k-dokrewne-is",
+   "rodzaj": "niejasne",
+   "co": "„CCK wiąże się z enzymami trzustki i skurczem pęcherzyka” – brzmi, jakby CCK łączyła się z enzymami. Ma być: „CCK pobudza wydzielanie enzymów trzustki i skurcz pęcherzyka żółciowego, sekretyna – wydzielanie wody i HCO3-”.",
+   "ksiazka": "Tab. 15-1, komórki I i S.",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-dokrewne-g-3",
+   "rodzaj": "niejasne",
+   "co": "Niezrozumiałe polecenie „Gdzie głównie nie występują komórki D?”. Ma być np. „Które miejsce NIE jest wymienione jako główne miejsce komórek D?”.",
+   "ksiazka": "Tab. 15-1: odźwiernik, dwunastnica, wyspy trzustkowe.",
+   "strona": "334"
+  },
+  {
+   "id": "k-boch-przelyk-brzuszny",
+   "rodzaj": "niejasne",
+   "co": "Tabliczka z Bochenka: część brzuszna „1–3 cm”, a karta z Junqueiry: odcinek z błoną surowiczą „1–2 cm”. Dwie bliskie liczby obok siebie; dopisać na tabliczce, że na kolokwium liczy się 1–2 cm z Junqueiry, albo usunąć liczbę.",
+   "ksiazka": "Dystalna część przełyku w jamie otrzewnej ma 1–2 cm.",
+   "strona": "326"
+  },
+  {
+   "id": "p-B-dwie-drogi-1",
+   "rodzaj": "pytanie",
+   "co": "P1–P2 i za łatwe: odpowiedzi „przewodem do światła”, „tylko przez nerwy” odpadają bez wiedzy. To samo p-B-dwie-drogi-2 (parakrynna/endokrynna – gimnazjalne) i -3 (absurdalny dystraktor „synteza DNA w erytroblastach”). Usunąć całą trójkę lub zastąpić pytaniem o typ otwarty/zamknięty albo o konkretne hormony.",
+   "ksiazka": "s. 334",
+   "strona": "333–334"
+  },
+  {
+   "id": "p-B-przelyk-gruczoly-1",
+   "rodzaj": "pytanie",
+   "co": "Złe odpowiedzi widać bez wiedzy („wydzielają kwas solny”, „śluz trawi białka”) i A–D nie różnią się jednym szczegółem. Dać warianty: przełykowe/wpustowe × błona śluzowa/podśluzowa.",
+   "ksiazka": "Przełykowe – błona podśluzowa; przełykowe wpustowe – błona śluzowa; oba śluz.",
+   "strona": "325"
+  },
+  {
+   "id": "p-B-przelyk-refluks-2",
+   "rodzaj": "pytanie",
+   "co": "Za łatwe: „w pełni chroni”, „przemiana mięśni gładkich”, „tylko w leczonym GERD” odpadają od razu. Zamieniać po jednym szczególe (dolny/górny zwieracz, nabłonek płaski/walcowaty, słabą/silną).",
+   "ksiazka": "Ramka kliniczna o GERD.",
+   "strona": "325"
+  },
+  {
+   "id": "p-B-przelyk-polykanie-3",
+   "rodzaj": "pytanie",
+   "co": "Zdania A i B to P2 (perystaltyka przełyku niezależna od woli), na dodatek lustrzane – jedno zdradza drugie. Zastąpić faktami o odcinkach.",
+   "ksiazka": "Połykanie kończy perystaltyka autonomiczna.",
+   "strona": "325–326"
+  },
+  {
+   "id": "p-B-czynnik-wewnetrzny-2",
+   "rodzaj": "pytanie",
+   "co": "P2 (czynnik wewnętrzny z komórek okładzinowych i B12 to liceum), a dystraktory („witamina”, „brak zwiększa wchłanianie”) odpadają bez wiedzy. Oprzeć na łańcuchu do niedokrwistości megaloblastycznej lub na częściach żołądka.",
+   "ksiazka": "s. 326, 332",
+   "strona": "326, 332"
+  },
+  {
+   "id": "p-B-dokrewne-ln-3",
+   "rodzaj": "pytanie",
+   "co": "P2 i za łatwe: uczeń wie, że gastryna pobudza kwas. Lepiej: który z hormonów hamuje też głód / pochodzi z komórek N.",
+   "ksiazka": "Tab. 15-1",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-zoladek-miesniowka-1",
+   "rodzaj": "pytanie",
+   "co": "P2: kolejność surowicza – podłużna – okrężna – skośna (granica: „trzy warstwy mięśni” to liceum). Usunąć.",
+   "ksiazka": "s. 334",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-dokrewne-is-2",
+   "rodzaj": "pytanie",
+   "co": "Poprawna odpowiedź D (sekretyna → woda i HCO3-) i dystraktor A (enzymy, pęcherzyk = CCK) to wiedza licealna. Pytać o nowe: komórki I/S, hamowanie HCl, opróżnianie żołądka. p-B-dokrewne-is-3 za łatwe: A i B to przeciwieństwa.",
+   "ksiazka": "Tab. 15-1",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-zoladek-podsluzowka-3",
+   "rodzaj": "pytanie",
+   "co": "Za łatwe: „komórki okładzinowe” w podśluzówce odpadają od razu. W p-B-zoladek-podsluzowka-2 wszystkie cztery zdania prawdziwe i ogólne (duże naczynia, tkanka łączna) – poziom liceum, dodać choć jedno fałszywe o jeden szczegół.",
+   "ksiazka": "s. 334",
+   "strona": "334"
+  },
+  {
+   "id": "p-B-dolki-zoladkowe-3",
+   "rodzaj": "pytanie",
+   "co": "Za łatwe (miliony / kilkadziesiąt / około tysiąca / cztery) – dystraktor „cztery, po jednym na część” jest absurdalny. Usunąć.",
+   "ksiazka": "miliony dołków",
+   "strona": "327"
+  },
+  {
+   "id": "p-B-zoladek-nablonek-3",
+   "rodzaj": "pytanie",
+   "co": "Za łatwe: „wodnista, rzadka” przy śluzie ochronnym widać bez wiedzy (i przeczy odpowiedzi A). Podobnie p-B-zoladek-wrzody-1 („nadmiar śluzu i wodorowęglanów” jako przyczyna wrzodu) i zdanie D w p-B-zoladek-wrzody-3.",
+   "ksiazka": "s. 327",
+   "strona": "327"
+  },
+  {
+   "id": "p-B-gruczoly-odzwiernikowe-3",
+   "rodzaj": "pytanie",
+   "co": "Za łatwe i częściowo ogólnoszkolne (lejek, ujście do jelita). To samo zdanie A w p-B-gruczoly-odzwiernikowe-2. Pytać o lizozym, MALT, głębokie dołki, komórki G, brak okładzinowych i głównych w wariantach różniących się jednym szczegółem.",
+   "ksiazka": "s. 326, 334, ryc. 15-21",
+   "strona": "326, 334–335"
+  },
+  {
+   "id": "p-B-spoczynek-okladzinowej-1",
+   "rodzaj": "pytanie",
+   "co": "Żadne z trzech pytań tej karty (-1, -2, -3) nie sprawdza jej treści o spoczynku: wydłużone pęcherzyki pod błoną szczytową, mało mikrokosmków, fuzja z błoną po pobudzeniu. Zastąpić co najmniej jedno.",
+   "ksiazka": "Ryc. 15-18b.",
+   "strona": "331"
+  }
+ ]
+}

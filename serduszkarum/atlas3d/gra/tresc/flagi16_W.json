@@ -1,0 +1,93 @@
+{
+ "pokrycie_proc": 95.5,
+ "jak_liczone": "Lista 89 pozycji sprawdzona ze skanami s. 457–459: 85 w kartach, 4 techniczne (barwienia i powiększenia zdjęć ryc. 20-17a–d) bez karty. 85/89 = 95,5%; merytoryczne 85/85. s. 455–456 to nadnercza, bez faktów o wyspach.",
+ "flagi": [
+  {
+   "id": "k-20-krew-z-wyspy",
+   "co": "[błąd logiczny, średni] kr: „Krew z wyspy płynie najpierw do pęcherzyków dokoła. Hormony wyspy wpływają przez to na inne komórki wyspy i na sąsiadów robiących enzymy.” Z „przez to” wynika, że krew odpływająca do pęcherzyków działa na komórki wyspy. Poprawić np.: „Dzięki temu miejscowemu obiegowi hormony wyspy wpływają na inne komórki wyspy, a po wyjściu z niej także na pęcherzyki”.",
+   "ksiazka": "Podpis ryc. 20-17b: cały lokalny układ naczyń (tętniczki, włośniczki w wyspie, odpływ do pęcherzyków) pozwala niektórym hormonom współsterować innymi komórkami wyspy i sąsiednimi pęcherzykami.",
+   "strona": "458"
+  },
+  {
+   "id": "k-20-okienka",
+   "co": "[dwuznaczność wprowadzająca w błąd, średni] wi: po zdaniach o okienkach „To one przedzielają pasma komórek wyspy… Widać je także na zwykłym preparacie HE”. Czytelnik zrozumie, że w HE widać okienka. Poprawić: „Same włośniczki widać także na zwykłym preparacie HE”.",
+   "ksiazka": "Ryc. 20-17c: w barwieniu HE widoczne są naczynia włosowate; o widoczności okienek nie ma nic.",
+   "strona": "458"
+  },
+  {
+   "id": "k-20-komorki-b",
+   "co": "[błąd merytoryczny przeniesiony z książki, średni; dotyczy też J16-W076] wi: insulina to „dwa łańcuchy, α i β”. Łańcuchy insuliny to A i B (wiedza spoza Junqueiry); α i β to tu nazwy komórek, więc łatwo je pomylić. Do rozstrzygnięcia: napisać „dwa łańcuchy spięte mostkami” bez liter albo „A i B”.",
+   "ksiazka": "Tab. 20-4, wiersz β: dimer z dwóch łańcuchów α i β połączonych mostkami dwusiarczkowymi (karta wiernie za książką).",
+   "strona": "459"
+  },
+  {
+   "id": "k-20-komorki-d, k-20-komorki-pp, k-20-komorki-b",
+   "co": "[barwa z gry podana jak cecha komórki, średni] kr: „Rozsiane pomarańczowe komórki D”, „Rzadkie zielone komórki PP”, „Fioletowy środek wyspy”. To umowne barwy schematu, a wi karty B mówi, że ziarna B po fuksynie aldehydowej są brązowopomarańczowe, więc „pomarańczowe = D” może mylić na egzaminie. Dodać raz np. „(tu barwy jak na schemacie w książce)” albo usunąć barwy z kr.",
+   "ksiazka": "Ryc. 20-17e: barwy tylko na schemacie; ryc. 20-17d: ziarna A brązowopurpurowe, B brązowopomarańczowe; 20-17c: w HE wszystkie podobne.",
+   "strona": "458"
+  },
+  {
+   "id": "k-20-komorki-d, k-20-komorki-pp",
+   "co": "[miejsce niezgodne/bez źródła, niski] miejsce.opis i kraina: „Obwód wyspy” (świat: wyspa-obwod). Dla D książka mówi, że są rozproszone; dla PP nie podaje położenia w obrębie wyspy. Na obwodzie lokalizuje tylko komórki A. Zmienić opis np. na „Rozsiane pojedyncze komórki” (położenie w świecie może zostać).",
+   "ksiazka": "Wyliczenie: A zwykle obwodowo, B głównie centralnie, D rozproszone i znacznie mniej liczne; PP częściej w wyspach głowy trzustki.",
+   "strona": "457"
+  },
+  {
+   "id": "k-20-cukrzyca",
+   "co": "[zdanie prawie przepisane, niski] wi, ostatnie zdanie: „…a w jego zapoczątkowaniu dużą rolę odgrywają słabo jeszcze poznane, złożone czynniki genetyczne” powtarza budowę zdania książki z podmienionymi pojedynczymi słowami. Przebudować, np. „Skąd się bierze? Swoje dokładają geny, i to wiele naraz, choć ich udział nie jest jeszcze dobrze wyjaśniony”.",
+   "ksiazka": "Ramka „Aspekty kliniczne”, ostatnie zdanie o zapoczątkowaniu cukrzycy typu 2.",
+   "strona": "457"
+  },
+  {
+   "id": "k-20-komorki-pp",
+   "co": "[zdanie prawie przepisane, niski] wi: „Podobne siedzą też w pęcherzykach i przewodach trzustki i wydzielają dalsze hormony wpływające na trawienie” to zdanie książki z podmienionymi słowami. Sformułować od nowa.",
+   "ksiazka": "Akapit o komórkach PP: komórki enteroendokrynowe rozproszone także w pęcherzykach i przewodach, wydzielają inne hormony działające na układ pokarmowy.",
+   "strona": "457"
+  },
+  {
+   "id": "k-20-komorki-pp, k-20-hormony-wyspy",
+   "co": "[skrót gubiący sens, niski] kr PP: „hamuje żółć, soki trzustki”; tab: „pobudza komórki główne; hamuje żółć, soki trzustki i ruchy jelit”. Brakuje „wydzielanie”, w tab także „żołądka”, a „soki trzustki” zastępuje wodorowęglany i enzymy. Proponowane w tab: „pobudza komórki główne żołądka; hamuje wydzielanie żółci, wodorowęglanów i enzymów trzustki oraz ruchy jelit”.",
+   "ksiazka": "Tab. 20-4, wiersz PP.",
+   "strona": "459"
+  },
+  {
+   "id": "k-20-komorki-a",
+   "co": "[nieścisłość, niski] kr: „To ok. 20% wyspy”. Chodzi o 20% komórek wyspy, nie jej objętości. Poprawić: „ok. 20% komórek wyspy”. To samo w wi karty D („5–10% wyspy”).",
+   "ksiazka": "Tab. 20-4, kolumna „Ilość komórek (%)”.",
+   "strona": "459"
+  },
+  {
+   "id": "k-20-hormony-wyspy",
+   "co": "[liczba z książki do świadomej decyzji, niski] kr i wi: prawidłowa glukoza na czczo „70 mg/dl”, a w kr „powyżej normy (70 mg/dl na czczo): wychodzi insulina”. Karta zgodna z książką, ale w praktyce normą jest przedział ok. 70–99 mg/dl (wiedza spoza Junqueiry), więc student może uznać np. 90 za za dużo. Rozważyć zapis „punkt odniesienia wg Junqueiry: 70 mg/dl”, bez słowa „norma”.",
+   "ksiazka": "Akapit o regulacji: wartość prawidłowa na czczo 70 mg/dl.",
+   "strona": "457"
+  },
+  {
+   "id": "k-20-komorki-d",
+   "co": "[dopowiedzenie spoza książki, niski] wi: „Sięga też daleko. Hamuje uwalnianie… TSH w gruczołowej części przysadki”. Książka przypisuje somatostatynie takie działanie, ale nie mówi, że somatostatyna z wysp dociera do przysadki. Lepiej: „Ten sam hormon hamuje też…” bez „sięga daleko”.",
+   "ksiazka": "Tab. 20-4, wiersz δ: funkcja hormonu (hamowanie GH, TSH i HCl), bez wzmianki o drodze z trzustki do przysadki.",
+   "strona": "459"
+  },
+  {
+   "id": "k-20-komorki-pp",
+   "co": "[dopowiedzenie, niski] swiat: zielone komórki „w wyspach głowy wyraźnie częściej niż w ogonie” – książka mówi tylko „częściej w głowie”, bez „wyraźnie” i bez porównania z ogonem. Tytuł „goście z jelita” może sugerować, że te komórki przywędrowały z jelita; książka mówi, że są takie same jak jelitowe.",
+   "ksiazka": "Akapit o komórkach PP i enteroendokrynowych.",
+   "strona": "457"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "Barwienia i powiększenia zdjęć ryc. 20-17a–d (J16-W055, W061, W064, W069) – techniczne, bez karty; nie trzeba dodawać.",
+   "strona": "458"
+  },
+  {
+   "fakt": "Drobne, częściowe: karta k-20-hormony-wyspy nie mówi wprost, że zakończenia nerwowe mogą być częścią układu sterującego wydzielaniem insuliny i glukagonu (J16-W041); wynika to tylko z „Głos mają też nerwy”.",
+   "strona": "457"
+  },
+  {
+   "fakt": "Drobne, częściowe: metoda z ryc. 20-17d to zmodyfikowana fuksyna aldehydowa; karty A, B i okienka pomijają „zmodyfikowana”.",
+   "strona": "458"
+  }
+ ],
+ "sprawdzone_bez_uwag": "11 kart = spis z USTALENIA.md 18:26 (8–12 spełnione); id, kraina i s zgodne z swiat/wyspa.js; kr 17–28 słów, wi 78–104; wszystkie polacz istnieją; liczby z tab. 20-4 i tekstu zgodne; znacznik J wszędzie, strony zgodne (356–358 = rozdz. 16, sprawdzone); automat nie znalazł dłuższych dosłownych kopii (warstwa OCR). k-20-wyspy-gdzie i k-20-wyspa są też w karty16_F (starsze wersje) – przy scalaniu karty16_W musi wejść później."
+}

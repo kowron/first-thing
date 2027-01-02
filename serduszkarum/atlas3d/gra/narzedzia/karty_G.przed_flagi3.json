@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "k-16-boch-watroba",
+  "zr": "B",
+  "kraina": "przewod-watrobowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "U wejścia do wątroby",
+   "swiat": "zolc",
+   "u": 0.55
+  },
+  "t": "Wątroba – gdzie jesteś",
+  "la": "hepar",
+  "en": "Liver",
+  "kr": "Wątroba leży pod przeponą, w przeważnej części po prawej stronie, ponad żołądkiem i jelitami.",
+  "str": "III 299–300"
+ },
+ {
+  "id": "k-16-boch-watroba-wneka",
+  "zr": "B",
+  "kraina": "przewod-watrobowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "U wrót wątroby",
+   "swiat": "zolc",
+   "u": 0.36
+  },
+  "t": "Wrota (wnęka) wątroby",
+  "la": "porta hepatis",
+  "en": "Porta hepatis",
+  "kr": "Wrota to głęboka, poprzeczna szczelina na dolnej powierzchni wątroby, między płatem czworobocznym i ogoniastym.",
+  "str": "III 303"
+ },
+ {
+  "id": "k-16-watroba",
+  "zr": "J",
+  "kraina": "przewod-watrobowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Przewód wątrobowy wspólny, przy wejściu do miąższu",
+   "swiat": "zolc",
+   "u": 0.45
+  },
+  "t": "Torebka i wrota wątroby",
+  "la": "hepar, porta hepatis",
+  "en": "Liver and porta hepatis",
+  "kr": "Wątrobę okrywa cienka torebka i mezotelium, grubsza we wrotach. Tam wnikają żyła wrotna i tętnica wątrobowa, więc narząd ma dwa dopływy krwi. Waży około 1,5 kg.",
+  "wi": "## Z zewnątrz\nU dorosłego człowieka ten narząd waży przeciętnie około 1,5 kg, co odpowiada mniej więcej 2% masy ciała. Płaty powleka delikatna torebka z tkanki łącznej, a na niej leży mezotelium (jednowarstwowy nabłonek błony surowiczej) należące do otrzewnej trzewnej. Ważne jest zastrzeżenie: okrywa obejmuje większość powierzchni płatów, a nie ich całość.\n\n## Wrota i dwa dopływy\nNa dolnej stronie znajduje się wnęka, nazywana też wrotami, po łacinie porta hepatis. Do środka wchodzą tędy dwa naczynia: żyła wrotna oraz tętnica wątrobowa. Dlatego mówi się o podwójnym ukrwieniu. Krew trafia do miąższu z dwóch niezależnych źródeł, o różnym składzie. Udziały nie są równe: żyła wnosi około trzech czwartych dopływającej krwi, a tętnica pozostałą ćwiartkę, za to bogatą w tlen.\n\n## Szczegóły na kolokwium\nW tym miejscu torebka grubieje. W przeciwną stronę opuszczają tędy narząd trzy struktury: żyła wątrobowa, naczynia limfatyczne oraz przewód wątrobowy wspólny, który niesie żółć. Nie zamień kierunków: żyła wrotna i tętnica wchodzą, a chłonka i żółć wychodzą. Wrota leżą na powierzchni dolnej, nie górnej. Cienka torebka i jej zgrubienie to dwie cechy, o które łatwo zapytać razem.",
+  "punkty": [
+   "ok. 1,5 kg, czyli ok. 2% masy ciała",
+   "cienka torebka i mezotelium otrzewnej trzewnej (większość płatów)",
+   "wrota (porta hepatis) na dolnej stronie, torebka grubsza",
+   "wchodzą: żyła wrotna i tętnica wątrobowa"
+  ],
+  "tab": [
+   [
+    "Przez wrota",
+    "Co"
+   ],
+   [
+    "wchodzą",
+    "żyła wrotna, tętnica wątrobowa"
+   ],
+   [
+    "wychodzą",
+    "żyła wątrobowa, naczynia limfatyczne, przewód wątrobowy wspólny"
+   ]
+  ],
+  "str": "360",
+  "polacz": [
+   "k-16-krew-watroby",
+   "k-16-przestrzen-wrotna",
+   "k-16-drogi-zolciowe"
+  ],
+  "swiat": "Za plecami maskotki złocisty przewód z żółcią; z przodu ściana otwiera się ku ogromnemu, ciemnobrązowemu wnętrzu o lekko połyskującej, gładkiej torebce; rytmiczne, powolne pulsowanie jak oddech przepony.",
+  "zast": [
+   "k-16-watroba",
+   "k-16-watroba-wneka"
+  ]
+ },
+ {
+  "id": "k-16-przewody-lacza-sie",
+  "zr": "J",
+  "kraina": "przewody-wewnatrz",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Miejsce, gdzie cienkie przewody zbiegają się w grubsze",
+   "swiat": "zolc",
+   "u": 0.72
+  },
+  "t": "Przewody w głębi wątroby i dwa źródła raka",
+  "la": "ductus hepaticus, carcinoma hepatocellulare",
+  "en": "Hepatic ducts and liver cancers",
+  "kr": "Małe przewody żółciowe zlewają się w coraz szersze, aż powstają prawy i lewy wątrobowy. Złośliwe guzy wątroby w większości wyrastają z hepatocytów albo z cholangiocytów tych przewodów.",
+  "wi": "## Ku wyjściu\nIdąc z nurtem żółci, mijasz kolejne połączenia. Przewody biegnące między płacikami stopniowo się ze sobą zlewają, a każdy następny jest większy od poprzednich. Na końcu tej drogi powstają dwa pnie: prawy i lewy przewód wątrobowy. Dopiero one opuszczają narząd.\n\n## Czym są wyścielone\nOd środka takie przewody pokrywa jedna warstwa cholangiocytów, czyli komórek nabłonka dróg żółciowych. Mają kształt sześcienny albo walcowaty. Jedyny fragment drogi żółci pozbawiony takiej wyściółki to najdrobniejsze kanaliki między hepatocytami.\n\n## Dwa źródła raka\nWiększość nowotworów złośliwych tego narządu bierze początek z jednego z dwóch rodzajów komórek: z hepatocytów albo z cholangiocytów przewodów wątrobowych. Rak wywodzący się z komórek miąższu to rak wątrobowokomórkowy. Jego rozwój wiąże się z zaburzeniami nabytymi w ciągu życia, takimi jak te, o których uczysz się w szkole: wirusowe zapalenie wątroby i marskość.\n\n## Szczegóły na kolokwium\nZwróć uwagę na słowo „większość”: nie każdy guz złośliwy wątroby pochodzi z tych dwóch typów. Jeśli odpowiedź wskazuje jako typowe źródło komórki Kupffera, komórki Ito albo śródbłonek, jest fałszywa. Nie myl też przewodów wątrobowych prawego i lewego z przewodem wątrobowym wspólnym, który powstaje dopiero z ich połączenia.",
+  "punkty": [
+   "małe przewody → coraz większe → prawy i lewy wątrobowy",
+   "wyściółka: jedna warstwa cholangiocytów",
+   "większość raków: z hepatocytów lub cholangiocytów",
+   "rak wątrobowokomórkowy ma tło nabyte"
+  ],
+  "str": "364, 368, 371",
+  "polacz": [
+   "k-16-cholangiocyty",
+   "k-16-drogi-zolciowe",
+   "k-16-marskosc"
+  ],
+  "swiat": "Rozwidlenia korytarza; z każdej odnogi sączy się strużka złocistego płynu i zlewa w jeden nurt na dnie; ściany zwężają się krok po kroku, płyn płynie w stronę maskotki.",
+  "zast": [
+   "k-16-przewody-lacza-sie",
+   "k-16-rak-watroby"
+  ]
+ },
+ {
+  "id": "k-16-miedzyplacikowe",
+  "zr": "J",
+  "kraina": "przewodzik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przewód międzypłacikowy w tkance łącznej wokół płacika",
+   "swiat": "przewodzik",
+   "u": 0.62
+  },
+  "t": "Przewód międzypłacikowy i jego pochewka",
+  "la": "ductus bilifer interlobularis, cholangiocytus",
+  "en": "Interlobular bile duct",
+  "kr": "Przewód międzypłacikowy wyścielają sześcienne lub walcowate cholangiocyty, a wokół leży wyraźna pochewka tkanki łącznej. Przyjmuje żółć z kanalików Heringa i przekazuje ją do coraz większych dróg.",
+  "wi": "## Gdzie jesteś\nKanaliki Heringa są krótkie i szybko oddają żółć dalej. Po drodze są przewody okołopłacikowe, czyli biegnące tuż wokół płacika, a następnie międzypłacikowe, położone między sąsiednimi płacikami, w przestrzeniach wrotnych. Stąd żółć płynie drogami wyższego rzędu w stronę wyjścia z narządu.\n\n## Jak wygląda ściana\nŚwiatło otacza pojedynczy rząd cholangiocytów. Te komórki mogą być sześcienne albo walcowate. Na zewnątrz nabłonka leży wyraźna pochewka z tkanki łącznej, rodzaj kołnierza z włókien oddzielającego rurkę od miąższu. W jednej przestrzeni wrotnej leży zwykle jeden albo dwa takie przewody, obok gałązki żyły wrotnej i tętnicy wątrobowej.\n\n## Czym różni się od kanalika\nPrzewód ma dwie rzeczy, których brakuje kanalikowi żółciowemu: własny nabłonek i łącznotkankową otoczkę. Kanalik jest tylko szczeliną w błonach dwóch hepatocytów, zamkniętą obwódkami zamykającymi. Zapamiętaj parę: przewód to własny nabłonek i włókna, a kanalik to same błony komórek miąższu.\n\n## Szczegóły na kolokwium\nPrzy triadzie mowa o nabłonku sześciennym, a opisując przewody za kanalikami Heringa, dopuszcza się cholangiocyty sześcienne lub walcowate. Żadna z tych wersji nie jest więc błędem, natomiast nabłonek wielowarstwowy płaski czy przejściowy nie wchodzą w grę. Kolejność do zapamiętania: kanalik żółciowy, Hering, okołopłacikowy, międzypłacikowy, wyższy rząd.",
+  "punkty": [
+   "nabłonek: cholangiocyty sześcienne lub walcowate",
+   "wyraźna pochewka łącznotkankowa",
+   "Hering → okołopłacikowe → międzypłacikowe → wyższego rzędu"
+  ],
+  "tab": [
+   [
+    "Odcinek",
+    "Ściana"
+   ],
+   [
+    "kanalik żółciowy",
+    "błony dwóch hepatocytów"
+   ],
+   [
+    "kanalik Heringa",
+    "cholangiocyty sześcienne"
+   ],
+   [
+    "przewód międzypłacikowy",
+    "cholangiocyty sześcienne lub walcowate i pochewka"
+   ]
+  ],
+  "str": "360, 364, 371",
+  "polacz": [
+   "k-16-hering",
+   "k-16-triada",
+   "k-16-cholangiocyty"
+  ],
+  "swiat": "Kanał z wypukłych komórek o dużych jądrach, przez szpary widać jaśniejszą, włóknistą pochewkę; na dnie płynie złota żółć; komórki większe od maskotki.",
+  "zast": [
+   "k-16-miedzyplacikowe"
+  ]
+ },
+ {
+  "id": "k-16-komorki-macierzyste",
+  "zr": "J",
+  "kraina": "przewodzik",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Nisza przy przejściu kanalika Heringa w przewód",
+   "swiat": "przewodzik",
+   "u": 0.3
+  },
+  "t": "Komórki owalne: wątrobowa rezerwa",
+  "la": "cellulae ovales",
+  "en": "Liver stem (oval) cells",
+  "kr": "W kanalikach Heringa, między cholangiocytami, siedzą komórki macierzyste wątroby, zwane owalnymi. Dają progenitory hepatocytów i cholangiocytów; ich udział w regeneracji pokazano w niektórych modelach doświadczalnych.",
+  "wi": "## Drugie źródło odnowy\nZwykle ubytek miąższu uzupełniają podziały dojrzałych hepatocytów. Istnieje jednak dodatkowa rezerwa: komórki macierzyste wątroby. Komórka macierzysta potrafi się dzielić i dawać początek wyspecjalizowanym potomkom. Te tutaj często nazywa się komórkami owalnymi. Uaktywnienie takiej rezerwy to coś innego niż zwykły podział gotowych komórek miąższu.\n\n## Gdzie mieszkają\nLeżą pomiędzy cholangiocytami kanalików żółciowych w pobliżu przestrzeni wrotnych, czyli w kanalikach Heringa. To obwód płacika, miejsce, w którym żółć przechodzi ze szczelin między hepatocytami do rurek z własnym nabłonkiem.\n\n## Co z nich powstaje\nWytwarzają komórki progenitorowe, to znaczy pośrednie, już ukierunkowane. Powstają one dla dwóch linii: hepatocytów i cholangiocytów. Jedno źródło może więc zasilić zarówno miąższ, jak i nabłonek dróg żółciowych. Progenitor to szczebel pomiędzy komórką macierzystą a gotową komórką, która potem pracuje w blaszce albo wyściela przewód.\n\n## Szczegóły na kolokwium\nRolę tych komórek w regeneracji wykazano tylko w części modeli doświadczalnych, dlatego zdanie, że odbudowa wątroby zawsze od nich zależy, jest fałszywe. Podstawą pozostaje rozrost kompensacyjny dojrzałych hepatocytów. Komórek owalnych nie szukaj w przestrzeni Dissego ani w wyściółce zatok. Dają dwa rodzaje potomstwa nabłonkowego, a nie makrofagi czy komórki gwiaździste.",
+  "punkty": [
+   "nisza: między cholangiocytami kanalików Heringa",
+   "blisko przestrzeni wrotnych",
+   "progenitory hepatocytów i cholangiocytów",
+   "udział pokazany w niektórych modelach"
+  ],
+  "str": "367–368",
+  "polacz": [
+   "k-16-hering",
+   "k-16-regeneracja"
+  ],
+  "swiat": "Między wypukłymi cholangiocytami kilka mniejszych, jasnych, owalnych komórek w zagłębieniu; co chwilę jedna dzieli się, a potomne odpływają w dwóch kierunkach, jedna na złoto, druga na różowo.",
+  "zast": [
+   "k-16-komorki-macierzyste"
+  ]
+ },
+ {
+  "id": "k-16-hering",
+  "zr": "J",
+  "kraina": "kanalik-heringa",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Kanalik żółcionośny Heringa, zaraz za kanalikiem żółciowym",
+   "swiat": "kanalik",
+   "u": 0.45
+  },
+  "t": "Kanalik Heringa: pierwszy nabłonek drogi żółci",
+  "la": "ductuli biliferi (canales Heringi)",
+  "en": "Canals of Hering",
+  "kr": "Kanaliki żółciowe uchodzą przy obwodzie płacika do znacznie szerszych kanalików Heringa. Mają one sześcienne cholangiocyty, są krótkie i w przestrzeniach wrotnych łączą się z przewodami żółciowymi.",
+  "wi": "## Przejście\nCienkie szczeliny biegnące między hepatocytami w pobliżu przestrzeni wrotnych wpadają do krótkich rurek zwanych kanalikami Heringa. Są one dużo obszerniejsze niż szczeliny, z których zbierają, i jedna taka rurka odbiera żółć z wielu kanalików.\n\n## Własna ściana\nW tym miejscu droga żółci po raz pierwszy dostaje osobny nabłonek. Tworzą go sześcienne komórki zwane cholangiocytami. Wcześniej ścianą były wyłącznie fragmenty błon sąsiadujących hepatocytów. To najłatwiejsza cecha, po której odróżnisz oba piętra.\n\n## Dokąd dalej\nTen odcinek jest krótki. W tkance łącznej wokół płacika łączy się z przewodami żółciowymi, które dalej przechodzą w międzypłacikowe. Żółć płynie więc z wnętrza płacika ku jego brzegom, a potem poza jego obręb. Kolejne przewody łączą się ze sobą i rosną, aż żółć opuści wątrobę.\n\n## Szczegóły na kolokwium\nNie myl dwóch podobnych nazw. Kanalik żółciowy nie ma komórek własnych i leży w blaszce hepatocytów. Kanalik żółcionośny Heringa ma nabłonek sześcienny, jest dużo większy i leży przy obwodzie. Zdanie o nabłonku walcowatym albo płaskim w tym odcinku jest fałszywe. Do kanalików Heringa uchodzą kanaliki, a nie odwrotnie.",
+  "punkty": [
+   "kanaliki żółciowe → dużo większe kanaliki Heringa",
+   "nabłonek: sześcienne cholangiocyty",
+   "krótkie; dalej przewody okołopłacikowe",
+   "leżą przy obwodzie płacika"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Kanalik żółciowy",
+    "Kanalik Heringa"
+   ],
+   [
+    "ściana",
+    "błony dwóch hepatocytów",
+    "sześcienne cholangiocyty"
+   ],
+   [
+    "położenie",
+    "w blaszce",
+    "przy obwodzie płacika"
+   ],
+   [
+    "wielkość",
+    "bardzo wąski",
+    "dużo większy"
+   ]
+  ],
+  "str": "363–364, 366, 371",
+  "polacz": [
+   "k-16-kanalik-zolciowy",
+   "k-16-miedzyplacikowe",
+   "k-16-komorki-macierzyste"
+  ],
+  "swiat": "Wąska szczelina rozszerza się w okrągły korytarz; po bokach pojawiają się pierwsze sześcienne komórki z okrągłymi jądrami, przybywa ich z każdym krokiem; strumień żółci przyspiesza.",
+  "zast": [
+   "k-16-hering"
+  ]
+ },
+ {
+  "id": "k-16-przestrzen-wrotna",
+  "zr": "J",
+  "kraina": "przestrzen-wrotna",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Wejście do przestrzeni wrotnej: łąka z włókien",
+   "swiat": "wrotna",
+   "s": 13
+  },
+  "t": "Przestrzeń wrotna: tkanka łączna na rogu płacika",
+  "la": "spatium portale, vasa lymphatica",
+  "en": "Portal space",
+  "kr": "Na obwodzie płacika leży od 3 do 6 przestrzeni wrotnych. W zdrowej wątrobie tu skupia się większość zbitej tkanki łącznej, a obok triady biegną zwykle naczynia limfatyczne i nerwy.",
+  "wi": "## Gdzie\nNa brzegu przekrojonego płacika widać kilka skupisk włóknistej tkanki łącznej: od trzech do sześciu. To przestrzenie wrotne, nazywane też bramno-żółciowymi. Powstają w punktach, gdzie spotykają się trzy sąsiednie płaciki.\n\n## Co zawierają\nWłókna otulają drobne naczynia i przewody żółciowe biegnące między płacikami, czyli triadę. Poza tymi trzema elementami większość przestrzeni mieści jeszcze naczynka limfatyczne oraz włókna nerwowe. Nie każda jednak musi je mieć. Druga nazwa, „bramno-żółciowa”, przypomina główną zawartość: naczynie żyły wrotnej i przewód z żółcią.\n\n## Kolagen zdrowej wątroby\nW prawidłowym narządzie zbita tkanka łączna występuje w przeważającej ilości właśnie tutaj. Wokół płacika jest jej bardzo niewiele, a w jego wnętrzu zostaje tylko delikatne rusztowanie podtrzymujące komórki.\n\n## Szczegóły na kolokwium\nU świni i niektórych innych zwierząt cienkie przegrody z włókien otaczają każdy płacik dookoła, dlatego granice widać wyraźnie. U człowieka tkanki łącznej jest tam znacznie mniej i płaciki trudniej od siebie odróżnić. Liczba 3–6 dotyczy przestrzeni wrotnych na obwodzie, nie żył środkowych, z których każdy płacik ma jedną. Trójka to z kolei liczba płacików spotykających się w jednym rogu.",
+  "punkty": [
+   "3–6 na obwodzie płacika",
+   "zetknięcie trzech płacików",
+   "tu większość zbitej tkanki łącznej",
+   "zwykle też naczynia limfatyczne i włókna nerwowe",
+   "świnia: granice wyraźne; człowiek: słabe"
+  ],
+  "tab": [
+   [
+    "Gatunek",
+    "Granice płacików"
+   ],
+   [
+    "świnia",
+    "tkanka łączna dookoła, wyraźne"
+   ],
+   [
+    "człowiek",
+    "mało tkanki łącznej, słabo widoczne"
+   ]
+  ],
+  "str": "360, 371",
+  "polacz": [
+   "k-16-triada",
+   "k-16-siateczkowe",
+   "k-16-marskosc"
+  ],
+  "swiat": "Jasna komora z gęstym splotem włókien i wrzecionowatymi fibroblastami; trzy naczynia tworzą ściany: fioletowa żyłka, czerwona tętniczka i przewodzik z sześciennych komórek; w tle w oddali łagodny trójkąt wejść do zatok.",
+  "zast": [
+   "k-16-przestrzen-wrotna",
+   "k-16-chlonka"
+  ]
+ },
+ {
+  "id": "k-16-triada",
+  "zr": "J",
+  "kraina": "przestrzen-wrotna",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Miejsce, gdzie widać jednocześnie trzy rurki",
+   "swiat": "wrotna",
+   "s": 26
+  },
+  "t": "Triada: żyłka, tętniczka i przewodzik",
+  "la": "trias hepatica",
+  "en": "Portal triad",
+  "kr": "Triadę w przestrzeni wrotnej tworzą struktury międzypłacikowe: gałąź żyły wrotnej (składniki, mało tlenu), gałąź tętnicy wątrobowej (tlen) i 1–2 przewody żółciowe z nabłonkiem sześciennym, które odprowadzają żółć.",
+  "wi": "## Trzy rurki\nW każdej przestrzeni wrotnej biegną razem trzy rodzaje struktur: gałązka żyły wrotnej, gałązka tętnicy wątrobowej i przewód żółciowy. Wszystkie dostają przymiotnik „międzypłacikowy”, bo przebiegają pomiędzy płacikami. Łatwo je uporządkować według układu, z którego pochodzą: dwie należą do krążenia, a trzecia do dróg żółciowych. Razem leżą w tkance łącznej na obwodzie płacika.\n\n## Dwa dopływy\nŻyłka doprowadza krew bogatą w składniki odżywcze, lecz słabo natlenioną. Tętniczka dostarcza tlen. Obie przekazują swoją zawartość do zatok płacika za pośrednictwem krótkich odgałęzień, więc ich ładunki spotykają się dopiero wewnątrz płacika.\n\n## Jeden odpływ\nTrzeci element działa w przeciwną stronę: nie zaopatruje płacika, tylko zabiera z niego żółć. Jest gałęzią układu przewodów odprowadzających, a jego ścianę tworzy nabłonek sześcienny.\n\n## Szczegóły na kolokwium\nPrzewodzików bywa jeden albo dwa, więc „triada” może mieć więcej niż trzy światła. Wąskie kanaliki między hepatocytami do niej nie należą; liczy się dopiero przewód międzypłacikowy. Naczynka limfatyczne i włókna nerwowe też leżą w tym miejscu, lecz do triady się ich nie zalicza. Żyła środkowa w sercu płacika również nie wchodzi w jej skład.",
+  "punkty": [
+   "żyła międzypłacikowa: gałąź żyły wrotnej",
+   "tętnica międzypłacikowa: gałąź tętnicy wątrobowej",
+   "1–2 przewody żółciowe, nabłonek sześcienny",
+   "krew do zatok, żółć na zewnątrz"
+  ],
+  "tab": [
+   [
+    "Element",
+    "Pochodzenie",
+    "Niesie"
+   ],
+   [
+    "żyła międzypłacikowa",
+    "gałąź żyły wrotnej",
+    "składniki odżywcze, mało tlenu"
+   ],
+   [
+    "tętnica międzypłacikowa",
+    "gałąź tętnicy wątrobowej",
+    "tlen"
+   ],
+   [
+    "przewód międzypłacikowy",
+    "drogi żółciowe",
+    "żółć (z płacika)"
+   ]
+  ],
+  "str": "360–361",
+  "polacz": [
+   "k-16-przestrzen-wrotna",
+   "k-16-krew-watroby",
+   "k-16-miedzyplacikowe"
+  ],
+  "swiat": "Trzy rurki obok siebie biegną w głąb, każda w swoim rytmie: żyłka płynie spokojnie, tętniczka pulsuje, a w przewodziku płynie złoty blask w przeciwnym kierunku.",
+  "zast": [
+   "k-16-triada",
+   "k-16-przewod-zolciowy-mp"
+  ]
+ },
+ {
+  "id": "k-16-krew-watroby",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Szeroka zatoka przy obwodzie, z mieszaną krwią",
+   "swiat": "zrazik"
+  },
+  "t": "75% i 25%: skąd płynie krew",
+  "la": "vena portae, arteria hepatica",
+  "en": "Dual blood supply and flow",
+  "kr": "Około 75% krwi daje żyła wrotna, zbierająca ją z żołądka, jelit i śledziony, a 25% tętnica wątrobowa, która niesie tlen. W płaciku nurt biegnie zawsze od obwodu do środka.",
+  "wi": "## Dwa źródła\nTrzy czwarte krwi dopływającej do wątroby niesie żyła wrotna. Powstaje ona z naczyń odprowadzających krew z żołądka, jelit i śledziony. Ze szkoły wiesz, że jest to krew z pokarmem, ale uboga w tlen. Pozostałą ćwiartkę dostarcza tętnica wątrobowa i to ona jest źródłem tlenu.\n\n## Kierunek\nW płaciku prąd biegnie zawsze w jedną stronę: z obrzeża, od przestrzeni wrotnych, ku żyle położonej w środku. Nie ma tu ruchu w przeciwną stronę. Oba dopływy łączą się po drodze w naczyniach zatokowych, więc dalej płynie już ich mieszanina, obmywając kolejne komórki blaszek.\n\n## Kto dostaje pierwszy\nWszystko, co płynie z krwią, najpierw spotyka komórki obwodowe: tlen, metabolity oraz substancje wchłonięte w jelitach, zarówno nietoksyczne, jak i trujące. Dopiero potem dociera to do hepatocytów bliżej środka płacika.\n\n## Szczegóły na kolokwium\nLiczby łatwo zamienić: 75% przypada na żyłę, 25% na tętnicę. Śledzionę przypisz do dorzecza żyły wrotnej. Komórki przy przestrzeniach wrotnych nazywa się periportalnymi (okołowrotnymi), a przy żyle środkowej centrolobularnymi. Obie grupy różnią się właściwościami i zadaniami, a kierunek przepływu wyjaśnia te różnice tylko częściowo.",
+  "punkty": [
+   "ok. 75%: żyła wrotna (żołądek, jelita, śledziona)",
+   "ok. 25%: tętnica wątrobowa, tlen",
+   "zawsze: obwód → żyła środkowa",
+   "obwodowe hepatocyty dostają wszystko pierwsze"
+  ],
+  "tab": [
+   [
+    "Dopływ",
+    "Udział",
+    "Główny wkład"
+   ],
+   [
+    "żyła wrotna",
+    "ok. 75%",
+    "substancje z przewodu pokarmowego"
+   ],
+   [
+    "tętnica wątrobowa",
+    "ok. 25%",
+    "tlen"
+   ]
+  ],
+  "str": "360, 362",
+  "polacz": [
+   "k-16-zatoki",
+   "k-16-strefa-1",
+   "k-16-triada"
+  ],
+  "swiat": "Szeroki korytarz: ciemniejsze krwinki z jedną stroną i jaśniejsze z drugiej płyną razem, mieszając się; wśród nich błyszczące drobiny pokarmu.",
+  "zast": [
+   "k-16-krew-watroby",
+   "k-16-kierunek-krwi"
+  ]
+ },
+ {
+  "id": "k-16-zatoki",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Sieć korytarzy między blaszkami komórek",
+   "swiat": "zrazik"
+  },
+  "t": "Sinusoidy: korytarze z mieszaną krwią",
+  "la": "vasa sinusoidea hepatis",
+  "en": "Hepatic sinusoids",
+  "kr": "Sinusoidy to zatokowe włośniczki między blaszkami hepatocytów. Startują z odnóg żyłki i tętniczki międzypłacikowej, mieszają krew żylną z tętniczą i zbiegają do żyły środkowej płacika.",
+  "wi": "## Czym są\nSinusoid to naczynie włosowate typu zatokowego, o nieregularnym przebiegu, wciśnięte między blaszki hepatocytów. Poszczególne korytarze łączą się ze sobą, tworząc sieć przenikającą cały płacik. Ich ściana jest nieciągła i porowata, dzięki czemu osocze może przedostawać się w stronę komórek miąższu.\n\n## Od wlotu do ujścia\nZaczynają się przy brzegu płacika, od krótkich odnóg międzypłacikowej żyłki i tętniczki. Krew z obu naczyń miesza się tu i płynie dalej jednym strumieniem, aby zebrać się w żyle środkowej. Uchodzą do niej z wielu kierunków. Po drodze mijają kolejne hepatocyty, które pobierają z tej krwi składniki i oddają jej własne produkty.\n\n## Kto siedzi przy ścianie\nPoza śródbłonkiem spotkasz tu dwa ważne rodzaje komórek: makrofagi Kupffera oraz komórki gwiaździste, zwane komórkami Ito. Pierwsze tkwią w samej wyściółce zatoki, drugie po jej zewnętrznej stronie, w przestrzeni okołozatokowej.\n\n## Szczegóły na kolokwium\nMieszanie krwi żylnej z tętniczą następuje już w sinusoidach, a nie dopiero w żyle środkowej. Sinusoidy biegną pomiędzy blaszkami, natomiast kanaliki żółciowe wewnątrz blaszek, między sąsiednimi hepatocytami. Krew i żółć mają więc osobne drogi i płyną w przeciwnych kierunkach.",
+  "punkty": [
+   "zatokowe naczynia włosowate między blaszkami",
+   "początek: odgałęzienia obu naczyń triady",
+   "mieszanie krwi żylnej i tętniczej",
+   "koniec: żyła środkowa",
+   "przy ścianie: komórki Kupffera i Ito"
+  ],
+  "str": "360–362",
+  "polacz": [
+   "k-16-srodblonek-okienka",
+   "k-16-kupffer",
+   "k-16-zyla-srodkowa"
+  ],
+  "swiat": "Splątane, szerokie korytarze o miękkich ścianach, w których płyną krwinki; po bokach równo ułożone, duże komórki z jądrami, a między nimi zielonozłote nitki żółci.",
+  "zast": [
+   "k-16-zatoki",
+   "k-16-zyla-wrotna-mp"
+  ]
+ },
+ {
+  "id": "k-16-hepatocyty",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Blaszki komórek po obu stronach korytarza",
+   "swiat": "zrazik"
+  },
+  "t": "Hepatocyt w blaszce",
+  "la": "hepatocytus",
+  "en": "Hepatocyte",
+  "kr": "Hepatocyt to duża, sześcienna lub wielościenna komórka nabłonkowa. Takie komórki tworzą setki nieregularnych blaszek biegnących promieniście ku żyle środkowej, a między blaszkami ciągną się zatoki.",
+  "wi": "## Kształt\nJest to duża komórka nabłonkowa o kształcie kostki albo wielościanu. W środku widać okrągłe jądro, a dookoła obfitą cytoplazmę. Należy do najbardziej wszechstronnych komórek organizmu, co wiesz już ze szkoły.\n\n## Blaszki\nHepatocyty nie leżą luzem. Układają się w setki nieregularnych płytek, które na przekroju biegną promieniście od obwodu płacika do małej żyłki w jego centrum. Pomiędzy płytkami znajdują się sinusoidy, czyli naczynia zatokowe. Delikatny zrąb włókien siateczkowych podtrzymuje te płytki razem z naczyniami.\n\n## Dwie strony\nDzięki takiemu układowi każda komórka styka się z krwią i jednocześnie z sąsiadką w tej samej blaszce. Od strony zatoki pobiera i oddaje substancje do osocza, a na styku z drugim hepatocytem wydziela żółć. Powierzchnia zwrócona ku krwi jest wyraźnie większa niż ta, która uczestniczy w tworzeniu kanalika.\n\n## Szczegóły na kolokwium\nTrzy słowa opisują te płytki: nieregularne, rozgałęzione i promieniste. Nie są to równe, prostoliniowe rzędy. Ich centrum wyznacza żyła środkowa, a brzeg przestrzenie wrotne. Komórka jest nabłonkowa, więc odpowiedź, że to komórka łącznotkankowa lub mezenchymalna, jest błędna; mezenchymalne są sąsiadujące z nią komórki Ito.",
+  "punkty": [
+   "duża, sześcienna lub wielościenna",
+   "nabłonkowa",
+   "blaszki promieniste, nieregularne",
+   "między blaszkami sinusoidy"
+  ],
+  "str": "360, 362",
+  "polacz": [
+   "k-16-hepatocyt-wnetrze",
+   "k-16-zatoki",
+   "k-16-wymiana"
+  ],
+  "swiat": "Dwie ściany z wielkich, miękko zaokrąglonych komórek ułożonych jak kostki; w każdej jedno lub dwa okrągłe jądra w głębi, drobne ziarenka i cienka linia granic.",
+  "zast": [
+   "k-16-hepatocyty"
+  ]
+ },
+ {
+  "id": "k-16-placik",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "ostroga rozwidlenia dwóch żył"
+  },
+  "t": "Płacik klasyczny: widok od strony krwi",
+  "la": "lobulus hepatis",
+  "en": "Classic hepatic lobule",
+  "kr": "Płacik klasyczny, zwany też anatomicznym, ma w środku żyłę środkową, a w narożach przestrzenie wrotne. Rysuje się go według biegu krwi i pokazuje on wydzielanie hepatocytów do krwi.",
+  "wi": "## Trzy spojrzenia\nHepatocyty oddają białka do krwi, produkują żółć i wyłapują z krwi drobne związki. Dlatego ten sam miąższ opisuje się na trzy sposoby, a każdy z nich wydobywa inną stronę pracy komórek. Płacik klasyczny jest pierwszym z tych sposobów.\n\n## Jak się go rysuje\nPodstawą jest droga krwi: od przestrzeni wrotnych na obrzeżu do żyły w centrum, wzdłuż blaszek hepatocytów. W przekroju wychodzi wielobok z żyłą środkową pośrodku i przestrzeniami wrotnymi w narożnikach. Takich narożników z triadami bywa od trzech do sześciu, a cały płacik uznaje się za podstawową jednostkę czynnościową narządu.\n\n## Co pokazuje\nTen model najlepiej oddaje czynność wewnątrzwydzielniczą (endokrynną). Produkty, które komórki przekazują do płynącego obok osocza, odpływają z krwią przez żyłę środkową i dalej rozchodzą się po całym organizmie. Widać też na nim, że wszystko wchłonięte w jelicie mija po drodze kolejne komórki miąższu.\n\n## Szczegóły na kolokwium\nTrzy określenia oznaczają tę samą figurę: klasyczny, anatomiczny i wątrobowy. Jego środek to naczynie żylne, nie przewód żółciowy. Jeśli pytanie dotyczy wydzielania żółci, właściwy jest płacik czynnościowy, a jeśli zaopatrzenia w tlen, gronko wątrobowe.",
+  "punkty": [
+   "inaczej: anatomiczny, wątrobowy",
+   "środek: żyła środkowa",
+   "naroża: przestrzenie wrotne",
+   "kryterium: przepływ krwi",
+   "pokazuje czynność endokrynną"
+  ],
+  "tab": [
+   [
+    "Model",
+    "Według czego",
+    "Kształt i granice"
+   ],
+   [
+    "klasyczny",
+    "bieg krwi",
+    "wielobok wokół żyły środkowej"
+   ],
+   [
+    "czynnościowy",
+    "bieg żółci",
+    "trójkąt wokół przestrzeni wrotnej"
+   ],
+   [
+    "gronko",
+    "tlen i składniki",
+    "romb: od triad do żył środkowych"
+   ]
+  ],
+  "str": "360, 367",
+  "polacz": [
+   "k-16-placik-wrotny",
+   "k-16-gronko"
+  ],
+  "swiat": "Na podłodze świecący sześciokąt z fioletowymi punktami w rogach i niebieskim punktem w środku; czerwone smugi krwi płyną od rogów ku środkowi.",
+  "zast": [
+   "k-16-placik"
+  ],
+  "kraina_stara": "zrazik"
+ },
+ {
+  "id": "k-16-placik-wrotny",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "ostroga rozwidlenia dwóch żył"
+  },
+  "t": "Płacik czynnościowy: widok od strony żółci",
+  "la": "lobulus portalis",
+  "en": "Portal lobule",
+  "kr": "Płacik czynnościowy, zwany wrotnym, ma w środku przewód żółciowy przestrzeni wrotnej. Jest z grubsza trójkątny, rozpięty między trzema żyłami środkowymi, i pokazuje wydzielanie żółci, a nie substancji do krwi.",
+  "wi": "## Zmiana środka\nJeśli śledzić nie krew, lecz żółć, wygodniej przesunąć środek figury. Staje się nim przestrzeń wrotna z przewodem żółciowym, do którego spływa wydzielina ze wszystkich pobliskich hepatocytów. Płynie ona w stronę przeciwną niż krew. Takie spojrzenie jest wygodne, bo kanaliki z całej okolicy kierują zawartość właśnie do tego jednego przewodu, wyścielonego cholangiocytami.\n\n## Kształt\nObszar odprowadzający żółć do jednego takiego przewodu przypomina z grubsza trójkąt. Wyznaczają go żyły środkowe trzech sąsiednich płacików klasycznych, więc w jego skład wchodzą fragmenty każdego z nich. Środkowy przewód jest jednym z elementów triady.\n\n## Do czego służy\nModel ten uwydatnia zewnątrzwydzielniczą (egzokrynną) czynność komórek, czyli wytwarzanie i odprowadzanie żółci. Te same hepatocyty można więc liczyć do płacika klasycznego albo czynnościowego, zależnie od tego, o co pytamy. W tym układzie krew płynie od środka figury ku jej rogom, a żółć w przeciwną stronę.\n\n## Szczegóły na kolokwium\nDruga nazwa to płacik wrotny. Figura jest trójkątna, a nie wieloboczna jak klasyczna ani rombowata jak gronko. W porównaniu z modelem anatomicznym role się odwracają: tutaj żyły środkowe leżą na obrzeżu, a triada w centrum. Określenie „endokrynny” w tym miejscu byłoby błędem.",
+  "punkty": [
+   "inaczej: płacik wrotny",
+   "środek: przewód żółciowy przestrzeni wrotnej",
+   "trójkąt między 3 żyłami środkowymi",
+   "pokazuje czynność egzokrynną (żółć)"
+  ],
+  "str": "367–368",
+  "polacz": [
+   "k-16-placik",
+   "k-16-gronko",
+   "k-16-sklad-zolci"
+  ],
+  "zast": [
+   "k-16-placik-czynnosciowy"
+  ]
+ },
+ {
+  "id": "k-16-gronko",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "ostroga rozwidlenia dwóch żył"
+  },
+  "t": "Gronko wątrobowe: widok od strony tlenu",
+  "la": "acinus hepatis",
+  "en": "Hepatic acinus",
+  "kr": "Gronko to owalny lub romboidalny obszar od dwóch triad do dwóch najbliższych żył środkowych. Pokazuje spadek tlenu i składników we krwi, od którego zależą zadania i choroby hepatocytów.",
+  "wi": "## O co pyta ten model\nNie chodzi w nim o kształt płacika ani o żółć, tylko o to, jakiej jakości krew dochodzi do danej komórki. Podkreśla znaczenie składu tej krwi i gradient tlenu, rozciągnięty od gałązki tętniczej aż do środka płacika. Jest to zatem spojrzenie od strony naczyń doprowadzających.\n\n## Kształt i zasięg\nGronko ma zarys nieregularnego owalu albo rombu. Rozciąga się od dwóch triad do dwóch najbliższych żył środkowych. Krew z jednej przestrzeni wrotnej zaopatruje dzięki temu komórki należące co najmniej do dwóch płacików klasycznych.\n\n## Komórka się dostosowuje\nTo, czym zajmuje się dany hepatocyt, wynika w głównej mierze z jego przystosowania do mikrośrodowiska. O tym środowisku decyduje zawartość krwi, z którą komórka się styka. Dwie komórki o podobnym wyglądzie mogą więc pracować inaczej. Dlatego w jednym płaciku istnieją pasy hepatocytów o różnych specjalnościach.\n\n## Szczegóły na kolokwium\nZ gronkiem kojarz trzy hasła: gradient, strefy od I do III oraz patologia. Wiele zmian chorobowych w wątrobie najłatwiej zrozumieć właśnie na tym modelu. Narożniki to dwie triady i dwie żyły środkowe, a nie sześć przestrzeni wrotnych ani trzy żyły, jak w figurach pozostałych.",
+  "punkty": [
+   "kryterium: skład krwi i tlen",
+   "owal lub romb: 2 triady i 2 żyły środkowe",
+   "jedna przestrzeń wrotna zaopatruje co najmniej 2 płaciki",
+   "rola komórki zależy od mikrośrodowiska"
+  ],
+  "str": "367–368",
+  "polacz": [
+   "k-16-strefa-1",
+   "k-16-strefa-trzecia",
+   "k-16-placik"
+  ],
+  "swiat": "Romboidalna plama światła w trzech pasach: ciepły pośrodku, między dwiema triadami, pośredni dalej i chłodny przy obu końcach, przy żyłach środkowych.",
+  "zast": [
+   "k-16-gronko",
+   "k-16-strefa-2"
+  ],
+  "kraina_stara": "zrazik"
+ },
+ {
+  "id": "k-16-strefa-1",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Ściana korytarza przy obwodzie: ciepła, jasna barwa",
+   "swiat": "zrazik"
+  },
+  "t": "Strefy I i II: lepiej zaopatrzone",
+  "la": "zona periportalis",
+  "en": "Periportal zone",
+  "kr": "Strefa I leży przy przestrzeniach wrotnych: ma najwięcej tlenu i składników, więc najłatwiej prowadzi przemiany tlenowe i syntezę białek. Strefa II ma cechy pośrednie między I i III.",
+  "wi": "## Strefa I\nNależą do niej hepatocyty okołowrotne, położone najbliżej międzypłacikowej gałązki tętniczej. Krew dociera do nich najpierw, dlatego mają do dyspozycji najwięcej tlenu i substancji odżywczych. To także pierwszy przystanek dla wszystkiego, co wchłonęło jelito, więc substancje odżywcze i toksyny trafiają tu przed innymi miejscami.\n\n## Co z tym robią\nStać je na przemiany wymagające tlenu. Przykładem jest wytwarzanie białek, które w tych komórkach często idzie żywiej niż u sąsiadów z głębi płacika. Mogą w pełni korzystać z metabolizmu tlenowego. Często właśnie tutaj cytoplazma jest wyraźniej zasadochłonna, bo szorstkiej siateczki jest więcej.\n\n## Strefa II\nŚrodkowy pas gronka znajduje się w warunkach pośrednich. Także zakres jego czynności metabolicznych wypada pomiędzy tym, co robią hepatocyty strefy pierwszej i trzeciej. Położenie komórki na drodze krwi decyduje więc o tym, czym się głównie zajmuje.\n\n## Szczegóły na kolokwium\nNumeracja biegnie od przestrzeni wrotnej w stronę żyły środkowej: I to strefa okołowrotna, II pośrednia, III wokół żyły. Słowo „periportalny” oznacza położenie przy przestrzeni wrotnej, a „pericentralny” lub „centrolobularny” przy środku płacika. Zdanie, że najwięcej tlenu dostają komórki okołożylne, jest fałszywe.",
+  "punkty": [
+   "I: okołowrotna, przy tętniczce",
+   "I: najwięcej tlenu i składników",
+   "I: synteza białek, przemiany tlenowe",
+   "II: funkcje pośrednie"
+  ],
+  "tab": [
+   [
+    "Strefa",
+    "Położenie",
+    "Zaopatrzenie"
+   ],
+   [
+    "I",
+    "okołowrotnie",
+    "najlepsze"
+   ],
+   [
+    "II",
+    "pośrodku",
+    "pośrednie"
+   ],
+   [
+    "III",
+    "przy żyle środkowej",
+    "najsłabsze"
+   ]
+  ],
+  "str": "362, 367",
+  "polacz": [
+   "k-16-strefa-trzecia",
+   "k-16-gronko",
+   "k-16-rer"
+  ],
+  "swiat": "Ściany w ciepłym, pomarańczowym świetle; komórki z gęstymi fioletowymi płatami siateczki szorstkiej; na granicy strefy jeden świetlisty pas na podłodze.",
+  "zast": [
+   "k-16-strefa-1"
+  ]
+ },
+ {
+  "id": "k-16-strefa-trzecia",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "zatoczka między dwoma ujściami zatok"
+  },
+  "t": "Strefa III: ostatnia w kolejce",
+  "la": "zona III acini hepatis",
+  "en": "Zone III of the hepatic acinus",
+  "kr": "Strefa III otacza żyłę środkową i dostaje najmniej tlenu. Prowadzi glikolizę, syntezę lipidów i przemiany leków, a w chorobie pierwsza gromadzi tłuszcz i ulega martwicy niedokrwiennej.",
+  "wi": "## Położenie\nTe hepatocyty leżą wokół żyły środkowej, na samym końcu drogi krwi przez płacik. Zanim krew do nich dopłynie, komórki z obwodu zdążą z niej pobrać sporo tlenu i substancji odżywczych, więc tutaj dociera ich najmniej. Adres tej strefy wyznacza zatem odległość od dopływu, a nie inny rodzaj komórek.\n\n## Specjalność\nKomórki tej strefy chętnie prowadzą glikolizę, czyli rozkład glukozy, syntetyzują lipidy i przeprowadzają biotransformację leków. W porównaniu z okołowrotnymi mocniej angażują się też w odtruwanie oraz w przemiany glikogenu.\n\n## W chorobie\nSą najbardziej wrażliwe. W stanach patologicznych to u nich jako pierwszych odkłada się tłuszcz. One też najwcześniej ulegają martwicy niedokrwiennej, to znaczy obumierają z powodu niedostatecznego dopływu krwi. Model gronka pozwala to przewidzieć: szkody z niedotlenienia zaczynają się tam, gdzie tlenu od początku było najmniej.\n\n## Szczegóły na kolokwium\nSłowo „pierwsze” dotyczy tu dwóch zjawisk: stłuszczenia i martwicy z niedokrwienia. Biotransformacja leków i tworzenie lipidów przypadają głównie strefie III, a nie I. Odwrotnie jest z syntezą białek, która potrzebuje tlenu i kojarzy się ze strefą I. Sąsiedztwo żyły środkowej, nie triady, to adres tej strefy.",
+  "punkty": [
+   "wokół żyły środkowej",
+   "najmniej tlenu i składników",
+   "glikoliza, lipidy, leki, glikogen",
+   "pierwsza: tłuszcz i martwica niedokrwienna"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Strefa I",
+    "Strefa III"
+   ],
+   [
+    "tlen",
+    "najwięcej",
+    "najmniej"
+   ],
+   [
+    "typowe zajęcie",
+    "synteza białek",
+    "glikoliza, lipidy, leki"
+   ],
+   [
+    "sąsiedztwo",
+    "przestrzeń wrotna",
+    "żyła środkowa"
+   ]
+  ],
+  "str": "362, 367",
+  "polacz": [
+   "k-16-strefa-1",
+   "k-16-glikogen",
+   "k-16-zyla-srodkowa"
+  ],
+  "zast": [
+   "k-16-strefa-3"
+  ]
+ },
+ {
+  "id": "k-16-zyla-srodkowa",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "zatoczka między dwoma ujściami zatok"
+  },
+  "t": "Żyła środkowa i żyły wątrobowe",
+  "la": "vena centralis, venae hepaticae",
+  "en": "Central and hepatic veins",
+  "kr": "Żyła środkowa ma śródbłonek na bardzo cienkiej warstwie tkanki łącznej, z większą ilością kolagenu niż zatoki. Takie żyły łączą się, tworząc co najmniej dwie duże żyły wątrobowe.",
+  "wi": "## Meta płacika\nPośrodku każdego płacika biegnie jedna mała żyła. Sinusoidy wpadają do niej ze wszystkich stron, dlatego na przekroju blaszki hepatocytów rozbiegają się od niej jak szprychy od piasty koła. To tutaj kończy się wspólna wędrówka krwi żylnej i tętniczej przez płacik.\n\n## Ściana\nZbudowana jest bardzo oszczędnie: śródbłonek, a pod nim jedynie bardzo cienka warstewka włóknistej tkanki łącznej. Mimo to kolagenu jest tu więcej niż przy zatokach, które do niej uchodzą.\n\n## Dalsza droga\nŻyły środkowe z kolejnych płacików zbiegają się w coraz większe naczynia. Ostatecznie powstają z nich duże żyły wątrobowe, a te odprowadzają krew do żyły głównej dolnej, co pamiętasz ze szkoły. Tą drogą wątrobę opuszczają też białka osocza i inne produkty, które hepatocyty oddały wcześniej do sinusoidów. Krew dopływa więc do tych naczyń już po obróbce w komórkach.\n\n## Szczegóły na kolokwium\nDużych żył wątrobowych jest co najmniej dwie, więc odpowiedź o jednej wspólnej żyle jest błędna. Żyła środkowa nie ma przy sobie tętniczki ani przewodzika, bo triada leży na obwodzie. To do niej płynie krew, natomiast żółć oddala się od niej, ku brzegom płacika. Grubej, mięśniowej ściany nie ma.",
+  "punkty": [
+   "w centrum płacika, bez triady",
+   "śródbłonek na bardzo cienkiej warstwie włókien",
+   "więcej kolagenu niż w sinusoidach",
+   "→ co najmniej 2 żyły wątrobowe"
+  ],
+  "str": "362–363",
+  "polacz": [
+   "k-16-zatoki",
+   "k-16-strefa-trzecia",
+   "k-16-placik"
+  ],
+  "swiat": "Okrągła, fioletowa komora z gładką ścianą i delikatnymi włóknami, z wielu stron dopływają strumienie krwi; na górze otwiera się większy kanał odpływowy.",
+  "zast": [
+   "k-16-zyla-srodkowa"
+  ],
+  "kraina_stara": "zrazik"
+ },
+ {
+  "id": "k-16-siateczkowe",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Delikatna siatka nitek wzdłuż ściany",
+   "swiat": "zrazik"
+  },
+  "t": "Włókna siateczkowe: rusztowanie płacika",
+  "la": "fibrae reticulares",
+  "en": "Reticular fibres",
+  "kr": "Blaszki hepatocytów i zatoki podpiera delikatny zrąb włókien siateczkowych z kolagenu typu III. Grubsza tkanka łączna wątroby leży głównie w przegrodach i przestrzeniach wrotnych narządu.",
+  "wi": "## Po co rusztowanie\nW obrębie płacika nie ma grubych przegród, które dzieliłyby miąższ. Płytki komórek i biegnące obok nich naczynia zatokowe trzyma za to lekka siatka cieniutkich włókien, nazywanych siateczkowymi albo retikulinowymi.\n\n## Z czego\nSą one zbudowane z kolagenu typu III. Biegną wzdłuż blaszek hepatocytów i podpierają zarówno same komórki, jak i sinusoidy leżące pomiędzy nimi. Otaczają przy tym od zewnątrz śródbłonek zatok. Delikatność tych nitek odróżnia zrąb płacika od zbitej tkanki łącznej, która otacza naczynia i przewody międzypłacikowe.\n\n## Gdzie gruby kolagen\nMasywniejsza tkanka łączna tego narządu znajduje się gdzie indziej: w przegrodach oraz w przestrzeniach wrotnych. We wnętrzu płacika pozostaje więc tylko delikatny zrąb, który nie utrudnia kontaktu krwi z komórkami. W zdrowej wątrobie ta zbita tkanka prawie nie wchodzi w głąb miąższu. Swój udział w budowaniu otoczenia zatok mają też komórki gwiaździste, które wytwarzają składniki macierzy pozakomórkowej.\n\n## Szczegóły na kolokwium\nLiczy się numer typu: trzeci, a nie pierwszy ani czwarty. Słowa „siateczkowe” i „siateczka śródplazmatyczna” nie mają ze sobą nic wspólnego: pierwsze to włókna na zewnątrz komórek, drugie to błony w ich cytoplazmie. Odpowiedź, że blaszki podtrzymuje tkanka łączna zbita, jest fałszywa.",
+  "punkty": [
+   "delikatny zrąb pod blaszkami",
+   "kolagen typu III",
+   "podpiera hepatocyty i sinusoidy",
+   "gruba tkanka łączna: przegrody i przestrzenie wrotne"
+  ],
+  "str": "360–361, 363",
+  "polacz": [
+   "k-16-przestrzen-wrotna",
+   "k-16-srodblonek-okienka"
+  ],
+  "swiat": "Cienkie, ciemne nitki tworzące kratownicę wokół ścian korytarza, w świetle od tyłu przypominające pajęczynę; maskotka może się po niej wspinać.",
+  "zast": [
+   "k-16-siateczkowe"
+  ]
+ },
+ {
+  "id": "k-16-regeneracja",
+  "zr": "J",
+  "kraina": "zyly-watrobowe",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "kopuła na końcu żyły wątrobowej"
+  },
+  "t": "Regeneracja: rozrost kompensacyjny",
+  "la": "regeneratio hepatis",
+  "en": "Liver regeneration",
+  "kr": "Wątroba odnawia się zwykle powoli, ale po utracie komórek intensywnie je uzupełnia przez mitozy hepatocytów. To rozrost kompensacyjny, dzięki któremu można przeszczepić jeden płat od żywego krewnego.",
+  "wi": "## Wyjątkowa zdolność\nNa co dzień komórki tego narządu wymieniają się powoli. Po stracie części miąższu potrafią jednak bardzo skutecznie nadrobić ubytek. Pod tym względem wątroba wyraźnie przewyższa ślinianki i trzustkę. Ma to duże znaczenie w chirurgii i przy przeszczepach.\n\n## Jak to przebiega\nGdy substancje toksyczne zniszczą część hepatocytów, ocalałe zdrowe komórki zaczynają się dzielić. Ten proces nazywa się rozrostem kompensacyjnym, czyli wyrównującym, i pozwala utrzymać pierwotną masę tkanki. W niektórych modelach doświadczalnych pomagają w tym również komórki macierzyste z kanalików Heringa, zwane owalnymi.\n\n## Po operacji\nTak samo dzieje się po chirurgicznym wycięciu fragmentu: hepatocyty w pozostawionych płatach odpowiadają podziałami. Odbudowany miąższ jest zwykle dobrze zorganizowany, ma typowy układ płacików i przejmuje zadania utraconej tkanki. Dzięki temu duży zabieg nie musi oznaczać trwałej utraty czynności narządu.\n\n## Szczegóły na kolokwium\nOd żyjącego krewnego można pobrać jeden główny płat do przeszczepu, a pełną czynność narządu odzyskują potem zarówno dawca, jak i biorca. Słowo „zwykle” przy prawidłowej architekturze jest istotne. Silna regeneracja nie oznacza szybkiej codziennej odnowy: te dwie cechy łatwo pomylić w pytaniu.",
+  "punkty": [
+   "na co dzień odnowa powolna",
+   "po ubytku: mitozy hepatocytów",
+   "silniejsza niż w śliniankach i trzustce",
+   "zwykle typowy układ płacików",
+   "przeszczep płata od żywego krewnego"
+  ],
+  "str": "367",
+  "polacz": [
+   "k-16-komorki-macierzyste",
+   "k-16-marskosc"
+  ],
+  "swiat": "Jedna z komórek w ścianie dzieli się na dwie z małym, radosnym błyskiem; obok puste miejsce w blaszce, które po chwili się zapełnia.",
+  "zast": [
+   "k-16-regeneracja"
+  ],
+  "kraina_stara": "zrazik"
+ },
+ {
+  "id": "k-16-marskosc",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Fragment ściany z nadmiarem włókien",
+   "swiat": "zrazik"
+  },
+  "t": "Marskość: włókna poza swoim miejscem",
+  "la": "cirrhosis hepatis",
+  "en": "Liver cirrhosis",
+  "kr": "Marskość to późny etap przewlekłej choroby wątroby. Fibroblasty i komórki gwiaździste mnożą się, a włóknienie wychodzi poza przestrzenie wrotne, co może zburzyć architekturę i czynność narządu.",
+  "wi": "## Kiedy\nRozwija się późno w przebiegu długotrwałej choroby wątroby. Nie jest to więc pierwsza reakcja na uszkodzenie, lecz skutek procesu, który toczy się od dawna.\n\n## Co się dzieje\nTkanka łączna przestaje trzymać się swoich zwykłych miejsc. Zachodzi włóknienie, a jednocześnie namnażają się fibroblasty i wątrobowe komórki gwiaździste. Wszystko to sięga poza przestrzenie wrotne, w głąb płacików, gdzie normalnie zbitych włókien prawie nie ma. Komórki gwiaździste, które w zdrowiu przechowują witaminę A, po uszkodzeniu przemieniają się w miofibroblasty i dokładają macierzy.\n\n## Skutek\nNadmiar tkanki łącznej potrafi zakłócić prawidłowy plan budowy: układ blaszek, naczyń i płacików. Ponieważ praca wątroby opiera się na precyzyjnym sąsiedztwie komórek i krwi, zaburzenie architektury odbija się na jej czynności. Gdy tkanka łączna wypełnia przestrzeń okołozatokową, słabnie również wymiana między krwią a hepatocytami.\n\n## Szczegóły na kolokwium\nNamnażają się dwie grupy komórek: fibroblasty i komórki gwiaździste, a nie hepatocyty czy makrofagi Kupffera. Najważniejsze słowo to „poza”: sama obecność włókien w przestrzeniach wrotnych jest prawidłowa. Chorobowe staje się dopiero ich rozprzestrzenienie dalej. Odpowiedź, że marskość pojawia się wcześnie, jest błędna.",
+  "punkty": [
+   "późno w przewlekłej chorobie",
+   "włóknienie poza przestrzeniami wrotnymi",
+   "mnożą się fibroblasty i komórki gwiaździste",
+   "zburzona budowa → zaburzona czynność"
+  ],
+  "str": "360",
+  "polacz": [
+   "k-16-gwiazdziste",
+   "k-16-wymiana",
+   "k-16-przestrzen-wrotna"
+  ],
+  "swiat": "Sieć grubych, jasnych włókien oplata i ściska korytarz; krew przeciska się z trudem; obok dla porównania zdrowy fragment o lekkiej siateczce.",
+  "zast": [
+   "k-16-marskosc"
+  ]
+ },
+ {
+  "id": "k-16-kupffer",
+  "zr": "J",
+  "kraina": "zrazik",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Duża komórka żerna rozpięta w świetle zatoki",
+   "swiat": "zrazik"
+  },
+  "t": "Komórki Kupffera: makrofagi zatok",
+  "la": "macrophagocytus stellatus",
+  "en": "Kupffer cell",
+  "kr": "Komórki Kupffera to makrofagi w wyściółce zatok wątrobowych. Pochłaniają stare erytrocyty, odzyskują hem i żelazo, prezentują antygeny, a skupiska ferrytyny, czyli hemosyderyny, mają głównie one.",
+  "wi": "## Gdzie i kim są\nTo wyspecjalizowane makrofagi, czyli komórki żerne, nazywane też komórkami Browicza-Kupffera. Tkwią w wyściółce sinusoidów, dzięki czemu mają przepływającą krew bezpośrednio przed sobą. Obok nich wyściółkę tworzą komórki śródbłonka, a za nią, w przestrzeni Dissego, leży drugi ważny typ: komórki gwiaździste.\n\n## Stare krwinki\nRozpoznają zużyte erytrocyty i je fagocytują (pochłaniają). Przy ich rozkładzie uwalniają hem i żelazo, które mogą zostać wykorzystane ponownie albo odłożone na zapas. Uwolnione żelazo i bilirubinę wychwytują następnie hepatocyty. Hem staje się źródłem bilirubiny, choć większą część tego barwnika wytwarzają makrofagi śledziony.\n\n## Żelazo na zapas\nW mikroskopie elektronowym widać w nich bardzo małe, ciemne (elektronowo gęste) kompleksy ferrytyny, określane także jako hemosyderyna. Uczestniczą w magazynowaniu żelaza i występują przede wszystkim właśnie w tych komórkach. Stanowią więc ważne ogniwo gospodarki żelazem całego ustroju.\n\n## Szczegóły na kolokwium\nOprócz sprzątania pełnią rolę obronną: należą do komórek prezentujących antygeny, czyli pokazujących układowi odpornościowemu fragmenty obcego materiału. Usuwają też z krwi wrotnej bakterie, co znasz ze szkoły. Przy ferrytynie słowo „głównie” nie znaczy „wyłącznie”. Nie leżą w przestrzeni Dissego jak komórki Ito.",
+  "punkty": [
+   "w wyściółce sinusoidów",
+   "fagocytują stare erytrocyty",
+   "hem i żelazo do ponownego użycia lub zapasu",
+   "prezentują antygeny",
+   "ferrytyna (hemosyderyna) głównie tutaj"
+  ],
+  "str": "361–362, 367, 371",
+  "polacz": [
+   "k-16-bilirubina",
+   "k-16-zatoki",
+   "k-16-gwiazdziste"
+  ],
+  "swiat": "Gwiaździsta komórka przyczepiona do ściany, wypustkami łapie zużytą czerwoną krwinkę i ją wciąga; w środku błyskają rdzawe ziarenka żelaza; spowalnia maskotkę przechodzącą obok.",
+  "zast": [
+   "k-16-kupffer"
+  ]
+ },
+ {
+  "id": "k-16-srodblonek-okienka",
+  "zr": "J",
+  "kraina": "przestrzen-okolozatokowa",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Pod dachem śródbłonka z okienkami",
+   "swiat": "zatoka",
+   "s": 14
+  },
+  "t": "Okienkowaty śródbłonek i przestrzeń Dissego",
+  "la": "endothelium fenestratum, spatium perisinusoideum",
+  "en": "Fenestrated endothelium, space of Disse",
+  "kr": "Nieciągły śródbłonek zatok ma okienka, a u człowieka brakuje pod nim błony podstawnej. Osocze przechodzi do przestrzeni Dissego i obmywa mikrokosmki hepatocytów, co ułatwia wymianę.",
+  "wi": "## Dziurawa ściana\nWyściółka sinusoidu jest cienka i nieciągła. Tworzą ją komórki śródbłonka z okienkami, czyli drobnymi porami w cytoplazmie. Taka ściana jest porowata i nie stanowi szczelnej przegrody dla płynu. Otworki pozwalają płynnej części krwi przechodzić na drugą stronę, ku komórkom miąższu.\n\n## Co jest za nią\nPrzez pory i przerwy osocze wypełnia wąską przestrzeń okołozatokową, nazywaną przestrzenią Dissego. Leży ona pomiędzy śródbłonkiem a hepatocytami. Wnikają do niej liczne, nieregularne mikrokosmki, palczaste wypustki błony komórek miąższu.\n\n## Po co\nHepatocyt ma dzięki temu bezpośredni dostęp do płynnej części krwi. Łatwiej pobiera składniki odżywcze i możliwe toksyny oraz oddaje to, co sam wytworzył, na przykład białka. W tej szparze zachodzi wymiana między komórką a osoczem. Ten bezpośredni kontakt ułatwia większość najważniejszych zadań hepatocytu związanych z pobieraniem i uwalnianiem substancji.\n\n## Szczegóły na kolokwium\nNa zewnątrz śródbłonka leżą włókna siateczkowe i tylko skąpa błona podstawna, przy czym u ludzi błony podstawnej w ścianie zatok wątroby w ogóle brak. W przestrzeni Dissego znajduje się osocze, a nie żółć. Jest ona wąska, nie szeroka. Obok mikrokosmków mieszczą się w niej komórki gwiaździste.",
+  "punkty": [
+   "śródbłonek cienki, nieciągły, z okienkami",
+   "u człowieka brak błony podstawnej",
+   "Dissego: między śródbłonkiem a hepatocytami",
+   "mikrokosmki w osoczu",
+   "bezpośredni kontakt ułatwia wymianę"
+  ],
+  "tab": [
+   [
+    "Element",
+    "Cecha"
+   ],
+   [
+    "śródbłonek",
+    "okienkowaty, nieciągły"
+   ],
+   [
+    "błona podstawna",
+    "skąpa; u człowieka brak"
+   ],
+   [
+    "przestrzeń Dissego",
+    "osocze, mikrokosmki, komórki Ito"
+   ]
+  ],
+  "str": "361, 371",
+  "polacz": [
+   "k-16-wymiana",
+   "k-16-gwiazdziste",
+   "k-16-zatoki"
+  ],
+  "swiat": "Cienki, lekko przezroczysty sufit z grupkami okrągłych otworków, przez które wpada ciepłe światło i przesuwają się cienie krwinek; maskotka może przejść przez większe okienko.",
+  "zast": [
+   "k-16-srodblonek-okienka",
+   "k-16-przestrzen-dissego"
+  ]
+ },
+ {
+  "id": "k-16-gwiazdziste",
+  "zr": "J",
+  "kraina": "przestrzen-okolozatokowa",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Przy ciele komórki gwiaździstej z długimi wypustkami",
+   "swiat": "zatoka",
+   "s": 51
+  },
+  "t": "Komórki Ito: witamina A i włóknienie",
+  "la": "cellula perisinusoidalis (Ito), vitaminum A",
+  "en": "Hepatic stellate (Ito) cell",
+  "kr": "Komórki gwiaździste (Ito) leżą w przestrzeni okołozatokowej i w kroplach lipidów trzymają witaminę A. Wytwarzają macierz i cytokiny, a po uszkodzeniu wątroby stają się miofibroblastami.",
+  "wi": "## Gdzie\nSiedzą w przestrzeni Dissego, po drugiej stronie śródbłonka niż płynąca krew. Są pochodzenia mezenchymalnego, to znaczy wywodzą się z zarodkowej tkanki łącznej. W rutynowo barwionym preparacie trudno je dostrzec. Mimo niepozornego wyglądu pełnią więc kilka ważnych ról naraz.\n\n## Magazyn\nIch znakiem rozpoznawczym są drobne krople lipidowe. Przechowują w nich witaminę A, także w postaci estrów, oraz inne witaminy rozpuszczalne w tłuszczach. W jednej komórce takich kropelek jest zwykle wiele i są one niewielkie.\n\n## Macierz i sygnały\nWytwarzają składniki macierzy pozakomórkowej. Wydzielają także cytokiny, czyli białkowe sygnały, którymi sterują pracą makrofagów zatokowych i samych hepatocytów. Po uszkodzeniu wątroby przemieniają się w miofibroblasty. Włókna, które po uszkodzeniu gromadzą się w nadmiarze, mogą wypełnić przestrzeń okołozatokową i utrudnić wymianę z krwią.\n\n## Szczegóły na kolokwium\nRozdziel magazyny: witamina A należy do komórek Ito, żelazo w ferrytynie głównie do komórek Kupffera, a glikogen i triglicerydy do hepatocytów. Przemiana w miofibroblast następuje po urazie, nie w zdrowym narządzie. Te komórki nie są makrofagami i nie mają pochodzenia z nabłonka. Właśnie one namnażają się w marskości.",
+  "punkty": [
+   "przestrzeń okołozatokowa",
+   "mezenchymalne, słabo widoczne w barwieniu",
+   "krople lipidów: witamina A i jej estry",
+   "macierz i cytokiny",
+   "po urazie → miofibroblast"
+  ],
+  "tab": [
+   [
+    "Stan",
+    "Co robią"
+   ],
+   [
+    "zdrowa wątroba",
+    "magazyn witamin, macierz, cytokiny"
+   ],
+   [
+    "po uszkodzeniu",
+    "przemiana w miofibroblasty"
+   ]
+  ],
+  "str": "360, 362",
+  "polacz": [
+   "k-16-srodblonek-okienka",
+   "k-16-marskosc",
+   "k-16-kupffer"
+  ],
+  "swiat": "Niezbyt duże ciało komórki z długimi, rozgałęzionymi wypustkami obejmującymi zatokę jak ramiona; wypustki delikatnie pulsują; w środku złote krople.",
+  "zast": [
+   "k-16-gwiazdziste",
+   "k-16-witamina-a"
+  ]
+ },
+ {
+  "id": "k-16-wymiana",
+  "zr": "J",
+  "kraina": "przestrzen-okolozatokowa",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Przy domenie podstawno-bocznej hepatocytu",
+   "swiat": "zatoka",
+   "s": 82
+  },
+  "t": "Dwie powierzchnie hepatocytu",
+  "la": "superficies sinusoidalis et apicalis",
+  "en": "Surfaces of the hepatocyte",
+  "kr": "Od strony zatoki hepatocyt pobiera składniki i oddaje białka, a mniejszą, szczytową powierzchnią wydziela żółć. Włókna w przestrzeni Dissego blokują wymianę: cierpi krzepnięcie i spada poziom albumin.",
+  "wi": "## Strona od krwi\nPowierzchnię zwróconą ku zatoce nazywa się sinusoidalną albo podstawno-boczną. Tędy komórka przejmuje z osocza substancje odżywcze i inne składniki krwi, przetwarza je, a oddaje z powrotem między innymi białka osocza. Pomagają w tym liczne mikrokosmki sterczące do przestrzeni Dissego i obmywane osoczem.\n\n## Strona żółciowa\nDruga, szczytowa powierzchnia jest wyraźnie mniejsza. Przylega do takiej samej powierzchni sąsiedniego hepatocytu i razem z nią tworzy kanalik żółciowy. Tutaj żółć jest wytwarzana i opuszcza komórkę. Kanalik uszczelniają obwódki zamykające, więc żółć nie miesza się z osoczem po drugiej stronie komórki.\n\n## Gdy włókna zajmą miejsce\nW przebiegu marskości typowe jest zwłóknienie, czyli nadmierne wytwarzanie tkanki łącznej. Może ona wypełnić przestrzeń okołozatokową. Między hepatocytem a naczyniem wyrasta wtedy przeszkoda i wymiana metaboliczna zostaje zakłócona. Cierpią wtedy przede wszystkim funkcje, które polegają na wysyłaniu produktów do osocza.\n\n## Szczegóły na kolokwium\nGdy komórka nie może oddawać swoich produktów do krwi, mogą pojawić się zaburzenia krzepnięcia oraz hipoalbuminemia, czyli za mało albumin w osoczu, a także inne schorzenia. Większa powierzchnia zwrócona jest do krwi, mniejsza do sąsiada, więc nie zamień ich miejscami. Określenie „podstawno-boczna” oznacza tę samą stronę co „sinusoidalna”.",
+  "punkty": [
+   "sinusoidalna = podstawno-boczna: wymiana z osoczem",
+   "szczytowa, mniejsza: kanalik i żółć",
+   "włókna w przestrzeni Dissego blokują wymianę",
+   "skutki: krzepnięcie, hipoalbuminemia"
+  ],
+  "tab": [
+   [
+    "Powierzchnia",
+    "Ku czemu",
+    "Zadanie"
+   ],
+   [
+    "sinusoidalna",
+    "zatoka",
+    "pobieranie, białka do krwi"
+   ],
+   [
+    "szczytowa (mniejsza)",
+    "drugi hepatocyt",
+    "żółć do kanalika"
+   ]
+  ],
+  "str": "362, 365",
+  "polacz": [
+   "k-16-kanalik-zolciowy",
+   "k-16-srodblonek-okienka",
+   "k-16-marskosc"
+  ],
+  "swiat": "Strzałki cząstek w obie strony: jasne kuleczki białek unoszą się z komórki w górę, ciemniejsze drobiny z osocza wnikają w dół między mikrokosmki.",
+  "zast": [
+   "k-16-wymiana",
+   "k-16-zwloknienie"
+  ]
+ },
+ {
+  "id": "k-16-hepatocyt-wnetrze",
+  "zr": "J",
+  "kraina": "hepatocyt",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Wielka hala: wnętrze jednej komórki",
+   "swiat": "hepatocyt",
+   "s": 8
+  },
+  "t": "Jądra hepatocytu i jego cytoplazma",
+  "la": "hepatocytus, nucleus",
+  "en": "Hepatocyte nuclei and cytoplasm",
+  "kr": "Hepatocyt ma duże, okrągłe jądro pośrodku, często dwa jądra, a około połowa tych komórek jest poliploidalna, z 2–8 razy większą liczbą chromosomów. Cytoplazma jest kwasochłonna i pełna mitochondriów.",
+  "wi": "## Jądro\nJest duże, kuliste i usadowione w środku komórki. W wielu hepatocytach widać nie jedno, lecz dwa jądra. Komórka, w której leży, jest duża i ma kształt wielościanu, więc wokół jądra zostaje sporo cytoplazmy. Oba jądra w komórce dwujądrzastej leżą w tej samej cytoplazmie.\n\n## Zwielokrotnione chromosomy\nMniej więcej połowa tych komórek to komórki poliploidalne, czyli o zwielokrotnionej liczbie chromosomów. Jest ona zwiększona od dwóch do ośmiu razy. To cecha prawidłowa dla tego narządu.\n\n## Cytoplazma\nW rutynowym barwieniu jest kwasochłonna, to znaczy przyjmuje kwaśny barwnik i wychodzi różowa. Zawdzięcza to licznym mitochondriom. Mieści się w niej także cały zestaw innych organelli: obie siateczki, wiele aparatów Golgiego, peroksysomy, ziarna glikogenu i krople lipidów. Te liczne mitochondria dostarczają energii do syntezy, wydzielania i odtruwania.\n\n## Szczegóły na kolokwium\nLiczba „połowa” dotyczy poliploidalności, a o dwóch jądrach mówi się, że zdarzają się często. To dwie różne cechy: pierwsza opisuje liczbę chromosomów, druga liczbę jąder. Jądro leży centralnie, inaczej niż w komórkach pęcherzyka trzustki, gdzie znajduje się u podstawy. Kwasochłonność nie jest tym samym co zasadochłonność od siateczki szorstkiej.",
+  "punkty": [
+   "jądro duże, okrągłe, centralne",
+   "często dwa jądra",
+   "ok. połowa poliploidalna (2–8×)",
+   "cytoplazma kwasochłonna, bogata w mitochondria"
+  ],
+  "str": "360, 366–367, 371",
+  "polacz": [
+   "k-16-rer",
+   "k-16-hepatocyty",
+   "k-16-mitochondria"
+  ],
+  "swiat": "Ogromna, ciepło oświetlona komora z siecią cienkich włókien pod błoną; pośrodku wielkie jądro, dookoła stosy błon, rurki, owale mitochondriów i kolorowe kuleczki, wszystko w powolnym ruchu.",
+  "zast": [
+   "k-16-hepatocyt-wnetrze",
+   "k-16-jadra"
+  ]
+ },
+ {
+  "id": "k-16-rer",
+  "zr": "J",
+  "kraina": "hepatocyt",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Stosy zakrzywionych błon usianych rybosomami",
+   "swiat": "hepatocyt",
+   "s": 15
+  },
+  "t": "Siateczka szorstka i Golgi: białka dla krwi",
+  "la": "reticulum endoplasmicum granulosum, apparatus golgiensis",
+  "en": "Rough ER and Golgi",
+  "kr": "Obfita siateczka szorstka wytwarza białka osocza, między innymi apolipoproteiny i transferynę, i nadaje cytoplazmie zasadochłonność, silniejszą przy przestrzeniach wrotnych. Pomagają jej liczne kompleksy aparatu Golgiego.",
+  "wi": "## Fabryka\nSzorstka siateczka śródplazmatyczna, obsadzona rybosomami, jest w hepatocycie rozbudowana. Skupia się na produkcji białek osocza, czyli tych, które mają być wydzielone do krwi i krążyć po organizmie. To przykład czynności wewnątrzwydzielniczej: wytworzony produkt trafia do krwi, a nie do przewodu.\n\n## Co powstaje\nZnane ze szkoły albuminy i fibrynogen to nie cała lista. Z tej linii pochodzą też apolipoproteiny, czyli białkowe składniki lipoprotein, transferyna przenosząca żelazo oraz wiele innych białek. Wszystkie opuszczają komórkę po stronie zatoki. Dlatego gdy to wydzielanie zawodzi, może brakować we krwi na przykład albumin.\n\n## Obróbka\nW cytoplazmie leżą liczne kompleksy Golgiego, a nie jeden duży. Uczestniczą one w powstawaniu białek osocza, zanim te trafią do przestrzeni okołozatokowej, skąd porywa je krew. Te same kompleksy uczestniczą w syntezie składników żółci, obsługują więc oba kierunki wysyłki.\n\n## Szczegóły na kolokwium\nObfite skupiska siateczki szorstkiej nadają cytoplazmie zasadochłonność, czyli skłonność do wiązania barwnika zasadowego. Widać to często wyraźniej w komórkach w pobliżu przestrzeni wrotnych, a nie przy żyle środkowej. Słowo „często” oznacza, że nie jest to reguła bez wyjątków. Białka na eksport powstają tu, nie w siateczce gładkiej.",
+  "punkty": [
+   "RER: synteza białek osocza",
+   "apolipoproteiny, transferyna i inne",
+   "zasadochłonność, często silniejsza okołowrotnie",
+   "wiele kompleksów Golgiego"
+  ],
+  "str": "360, 365, 367",
+  "polacz": [
+   "k-16-ser",
+   "k-16-strefa-1",
+   "k-16-hepatocyt-wnetrze"
+  ],
+  "swiat": "Zakrzywione, grubawe blaszki ułożone warstwami, pokryte kropkami rybosomów, z których wysuwają się świecące nitki białek i odpływają w pęcherzykach ku ścianie.",
+  "zast": [
+   "k-16-rer",
+   "k-16-golgi"
+  ]
+ },
+ {
+  "id": "k-16-glikogen",
+  "zr": "J",
+  "kraina": "hepatocyt",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Duże krople tłuszczu w cytoplazmie",
+   "swiat": "hepatocyt",
+   "s": 17
+  },
+  "t": "Stłuszczenie: gdy krople tłuszczu rosną",
+  "la": "steatosis hepatis",
+  "en": "Fatty liver",
+  "kr": "Stłuszczenie to odwracalne gromadzenie dużych kropli triglicerydów w hepatocytach, najczęściej przy alkoholizmie lub otyłości. Nagromadzony tłuszcz może jednak wywołać postępujące stłuszczeniowe zapalenie wątroby, czyli steatohepatitis.",
+  "wi": "## Norma i nadmiar\nMałe kropelki lipidów w hepatocycie to zwykły, czasowy magazyn, o którym wiesz ze szkoły. Chorobą staje się sytuacja, w której pojawiają się duże krople wypełnione triglicerydami i gromadzą się w komórkach nieprawidłowo. Same drobne kropelki są więc potrzebne i nie oznaczają choroby.\n\n## Nazwa i rokowanie\nTaki stan nazywa się stłuszczeniem, po łacinie steatosis. Jest odwracalny, więc komórki mogą wrócić do prawidłowego wyglądu. Nie oznacza jeszcze trwałego zniszczenia narządu. Duża wielkość kropli odróżnia ten obraz od prawidłowego, w którym w cytoplazmie leżą tylko drobne kropelki.\n\n## Przyczyny\nStłuszczenie może mieć wiele powodów. Na czele listy stoją jednak dwa: alkoholizm oraz otyłość. To właśnie u takich osób spotyka się je najczęściej. W pytaniu o najczęstsze przyczyny warto więc wskazać obie, a nie tylko alkohol.\n\n## Szczegóły na kolokwium\nNagromadzenie tłuszczu w hepatocytach może doprowadzić do postępującego stanu zapalnego, nazywanego stłuszczeniowym zapaleniem wątroby (steatohepatitis). Zwróć uwagę na słowa: samo stłuszczenie jest odwracalne, a zapalenie opisuje się jako postępujące. W uszkodzeniu tłuszcz odkłada się najpierw w hepatocytach strefy III. Krople zawierają triglicerydy, nie glikogen ani cholesterol.",
+  "punkty": [
+   "duże krople triglicerydów w hepatocytach",
+   "stan odwracalny",
+   "najczęściej: alkoholizm, otyłość",
+   "powikłanie: steatohepatitis"
+  ],
+  "tab": [
+   [
+    "Obraz",
+    "Znaczenie"
+   ],
+   [
+    "małe kropelki",
+    "zwykły zapas"
+   ],
+   [
+    "duże krople",
+    "stłuszczenie, odwracalne"
+   ],
+   [
+    "dołączone zapalenie",
+    "steatohepatitis, postępujące"
+   ]
+  ],
+  "str": "367",
+  "polacz": [
+   "k-16-strefa-trzecia",
+   "k-16-przypadek-gierke"
+  ],
+  "swiat": "Grona małych, różowych rozetek i kilka dużych, gładkich kropel; co jakiś czas część rozetek rozpada się na świecące punkty, które uciekają ku ścianie przy zatoce.",
+  "zast": [
+   "k-16-glikogen",
+   "k-16-stluszczenie"
+  ]
+ },
+ {
+  "id": "k-16-ser",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "rozdroże trzech rurek przed komorą odtruwania"
+  },
+  "t": "Siateczka gładka: warsztat odtruwania",
+  "la": "reticulum endoplasmicum nongranulosum",
+  "en": "Smooth endoplasmic reticulum",
+  "kr": "Siateczka gładka, rozłożona w cytoplazmie dość równo, utlenia, metyluje i sprzęga sterydy oraz leki, a produkty zwykle idą z żółcią. Długa terapia takimi lekami zwiększa jej ilość.",
+  "wi": "## Gdzie i co\nGładka siateczka śródplazmatyczna jest w hepatocycie obfita. To cewki i pęcherzyki rozmieszczone w całej cytoplazmie bardziej równomiernie niż siateczka szorstka. Jej błony zawierają układy enzymów biotransformacji, czyli chemicznej przeróbki związków dostarczonych przez krew. Chodzi przede wszystkim o substancje pobrane z przestrzeni okołozatokowej, w tym potencjalne toksyny.\n\n## Trzy reakcje\nEnzymy te prowadzą utlenianie, metylację (dołączanie grupy metylowej) i sprzęganie (łączenie z inną cząsteczką). Tak przerabiane są sterydy, barbiturany, leki przeciwhistaminowe, leki przeciwdrgawkowe i inne preparaty.\n\n## Dokąd trafia wynik\nUnieszkodliwione związki zwykle opuszczają komórkę razem z żółcią, a więc przez jej powierzchnię szczytową. Komórka działa więc jak przepływowa oczyszczalnia: przyjmuje związek od strony krwi, a oddaje go po stronie kanalika. Ta sama siateczka sprzęga również bilirubinę, dzięki czemu staje się ona rozpuszczalna.\n\n## Szczegóły na kolokwium\nW pewnych warunkach przedłużona terapia wymienionymi lekami zwiększa ilość gładkiej siateczki w hepatocytach, a przez to poprawia zdolność wątroby do odtruwania. U osoby latami przyjmującej takie środki rozbudowana będzie więc ona, a nie siateczka szorstka, lizosomy czy aparat Golgiego. Do tej grupy przemian należy też przeróbka sterydów, a nie tylko leków. Tak samo jest u kogoś, kto od wielu lat zażywa narkotyki: w wycinku jego wątroby to siateczka gładka jest rozrośnięta.",
+  "punkty": [
+   "rozłożona dość równomiernie",
+   "utlenianie, metylacja, sprzęganie",
+   "sterydy, barbiturany, leki przeciwhistaminowe i przeciwdrgawkowe",
+   "długa terapia → więcej SER",
+   "produkty zwykle z żółcią"
+  ],
+  "str": "365–366, 372",
+  "polacz": [
+   "k-16-bilirubina",
+   "k-16-mitochondria",
+   "k-16-rer"
+  ],
+  "swiat": "Gęsta sieć wąskich, rozgałęzionych rurek w błękitnym świetle; do środka wpływają ciemne kuleczki, a wypływają jaśniejsze, w stronę kanalika.",
+  "zast": [
+   "k-16-ser"
+  ],
+  "kraina_stara": "hepatocyt"
+ },
+ {
+  "id": "k-16-mitochondria",
+  "zr": "J",
+  "kraina": "hepatocyt",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Wśród mitochondriów i ciemnych peroksysomów",
+   "swiat": "hepatocyt",
+   "s": 35
+  },
+  "t": "Peroksysomy: tłuszcze, nadtlenek i puryny",
+  "la": "peroxisoma",
+  "en": "Peroxisomes",
+  "kr": "Liczne peroksysomy hepatocytu utleniają nadmiar kwasów tłuszczowych, katalazą rozkładają powstający nadtlenek wodoru, zamieniają nadmiar puryn w kwas moczowy i razem z siateczką gładką biorą udział w odtruwaniu.",
+  "wi": "## Dużo pracowni w jednej komórce\nHepatocyt ma ich bardzo wiele. Są obok siateczki gładkiej drugim miejscem, w którym wątroba odtruwa, i to zarówno związki pochodzące z zewnątrz, jak i powstające w samym organizmie.\n\n## Tłuszcze i nadtlenek\nUtleniają nadwyżkę kwasów tłuszczowych. Podczas tej reakcji powstaje nadtlenek wodoru, znany jako woda utleniona. Rozkłada go enzym katalaza, obecny w tych samych organellach, więc produkcja i unieszkodliwienie nadtlenku odbywają się w jednym miejscu.\n\n## Puryny\nPuryny to jeden z rodzajów zasad budujących kwasy nukleinowe. Kiedy jest ich za dużo, peroksysomy przekształcają nadmiar w kwas moczowy. To zadanie należy do nich, a nie do siateczki czy aparatu Golgiego. Są to więc organella porządkujące nadwyżki, zarówno tłuszczowe, jak i purynowe.\n\n## Szczegóły na kolokwium\nW obu głównych reakcjach mowa o nadmiarze: kwasów tłuszczowych i puryn. Kwasu moczowego, powstającego z puryn, nie myl z mocznikiem z aminokwasów, który znasz ze szkoły. Energii dla przemian w komórce dostarczają liczne mitochondria, natomiast nadtlenek rozkłada katalaza, a nie transferazy glukuronylowe siateczki gładkiej. Siateczka gładka odtruwa przez utlenianie, metylację i sprzęganie, a peroksysomy mają do dyspozycji między innymi katalazę.",
+  "punkty": [
+   "utlenianie nadmiaru kwasów tłuszczowych",
+   "katalaza rozkłada H2O2",
+   "nadmiar puryn → kwas moczowy",
+   "odtruwanie razem z SER"
+  ],
+  "str": "367, 371",
+  "polacz": [
+   "k-16-ser",
+   "k-16-hepatocyt-wnetrze"
+  ],
+  "swiat": "Dziesiątki podłużnych, ciepłoczerwonych owali z pofałdowanym wnętrzem, pulsujących lekko; od nich rozchodzą się świetliste iskierki energii.",
+  "zast": [
+   "k-16-mitochondria",
+   "k-16-peroksysomy"
+  ]
+ },
+ {
+  "id": "k-16-kanalik-zolciowy",
+  "zr": "J",
+  "kraina": "kanalik-zolciowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Wąska szczelina między dwoma hepatocytami",
+   "swiat": "kanalik",
+   "s": 18
+  },
+  "t": "Kanalik żółciowy i jego uszczelki",
+  "la": "canaliculus bilifer, zonulae occludentes",
+  "en": "Bile canaliculus and tight junctions",
+  "kr": "Kanalik żółciowy to rowki na szczytowych powierzchniach dwóch hepatocytów, bez własnej ściany, zamknięte obwódkami zamykającymi. Mikrokosmki powiększają jego powierzchnię, a sieć kończy się przy przestrzeniach wrotnych.",
+  "wi": "## Szczelina zamiast rurki\nDwie sąsiednie komórki mają na swoich szczytowych powierzchniach wpuklenia podobne do rowków, ustawione dokładnie naprzeciw siebie. Złożone razem dają wąski kanał, do którego wydzielane są składniki żółci. Osobnych komórek tworzących ścianę ten kanał nie ma. Jest to zatem przestrzeń pomiędzy komórkami, a nie wewnątrz którejkolwiek z nich.\n\n## Uszczelnienie\nKanalik jest zamknięty obwódkami zamykającymi, które nie pozwalają zawartości wyciec ku krwi. Sąsiadujące hepatocyty trzymają się ponadto mocno dzięki desmosomom i innym rodzajom połączeń. Dzięki temu żółć i osocze pozostają rozdzielone, choć płyną tuż obok siebie.\n\n## Sieć\nKanaliki łączą się w złożony system przebiegający przez blaszki wątrobowe i kończący się w pobliżu przestrzeni wrotnych. Są najdrobniejszymi odgałęzieniami całego układu odprowadzającego żółć. Liczne krótkie mikrokosmki hepatocytów bardzo powiększają ich pole powierzchni. Żółć płynie nimi od środka płacika ku obwodowi, a tam przechodzi do kanalików Heringa.\n\n## Szczegóły na kolokwium\nŚwiatło kanalika jest całkowicie odgrodzone połączeniami międzykomórkowymi. Nie zawiera ono osocza, nie przylega do śródbłonka i nie należy do triady wątrobowej. Po obu stronach ma błony hepatocytów, a nie cholangiocytów. Mikrokosmki są tu krótkie, a ich rola to zwiększanie powierzchni wydzielania.",
+  "punkty": [
+   "dwa rowki na powierzchniach szczytowych",
+   "bez własnej ściany komórkowej",
+   "obwódki zamykające i desmosomy",
+   "krótkie mikrokosmki",
+   "kończą się przy przestrzeniach wrotnych"
+  ],
+  "str": "362–363",
+  "polacz": [
+   "k-16-hering",
+   "k-16-wymiana",
+   "k-16-sklad-zolci"
+  ],
+  "swiat": "Bardzo ciasny korytarz między dwiema różowymi ścianami; z boków sterczą króciutkie mikrokosmki, co chwilę z błon wytryska kropla zielonozłotej żółci.",
+  "zast": [
+   "k-16-kanalik-zolciowy",
+   "k-16-obwodki-zamykajace"
+  ]
+ },
+ {
+  "id": "k-16-sklad-zolci",
+  "zr": "J",
+  "kraina": "kanalik-zolciowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Strumień żółci płynący pod prąd krwi",
+   "swiat": "kanalik",
+   "s": 78
+  },
+  "t": "Żółć: skład i kierunek",
+  "la": "bilis, fluxus bilis",
+  "en": "Bile composition and flow",
+  "kr": "Żółć zawiera kwasy żółciowe (np. cholowy) i ich sole, elektrolity, kwasy tłuszczowe, fosfolipidy, cholesterol i bilirubinę. Płynie od środka płacika na obwód, przeciwnie niż krew.",
+  "wi": "## Mieszanina\nŻółć nie jest jedną substancją. Znajdują się w niej kwasy żółciowe, będące kwasami organicznymi, z kwasem cholowym jako przykładem, oraz sole tych kwasów. Obok nich są elektrolity, kwasy tłuszczowe, fosfolipidy, cholesterol i barwnik o nazwie bilirubina.\n\n## Kierunek\nW kanalikach płyn wędruje pod prąd krwi: od środka płacika ku jego obwodowi, do przewodów w przestrzeniach wrotnych. W tym samym płaciku dwa strumienie idą więc w przeciwne strony, każdy swoją drogą. Wynika to z układu dróg: kanaliki kończą się przy przestrzeniach wrotnych, gdzie czekają przewody z własnym nabłonkiem.\n\n## Zadanie w jelicie\nW dwunastnicy kwasy i sole żółciowe emulgują tłuszcze, czyli rozbijają je na drobne krople. Ułatwia to trawienie i wchłanianie lipidów, o czym wiesz już ze szkoły. Sama bilirubina nie pełni tej roli: jest barwnikiem, który wątroba w ten sposób usuwa.\n\n## Szczegóły na kolokwium\nSól kwasu żółciowego różni się od samego kwasu liczbą protonów: ma ich mniej, a nie więcej. W składzie wymienia się także kwasy tłuszczowe i fosfolipidy, o których łatwo zapomnieć. Białka osocza, jak albumina czy fibrynogen, hepatocyt kieruje do krwi, a nie do kanalików. Bilirubina pochodzi z rozpadu hemu.",
+  "punkty": [
+   "kwasy żółciowe (np. cholowy) i ich sole",
+   "sole: mniej protonów",
+   "elektrolity, kwasy tłuszczowe, fosfolipidy, cholesterol, bilirubina",
+   "kierunek: środek płacika → obwód"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Krew w płaciku",
+    "Żółć w płaciku"
+   ],
+   [
+    "kierunek",
+    "obwód → środek",
+    "środek → obwód"
+   ],
+   [
+    "droga",
+    "sinusoidy",
+    "kanaliki żółciowe"
+   ]
+  ],
+  "str": "363–365, 371",
+  "polacz": [
+   "k-16-zolc-z-ser",
+   "k-16-kanalik-zolciowy",
+   "k-16-bilirubina"
+  ],
+  "swiat": "Na błonach punkty-pompy błyskają i wypuszczają zielonozłote krople; krople łączą się w strumyk, w którym widać drobne kuleczki cholesterolu i żółte smugi bilirubiny.",
+  "zast": [
+   "k-16-sklad-zolci",
+   "k-16-prad-zolci"
+  ]
+ },
+ {
+  "id": "k-16-zolc-z-ser",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "wylot, z widokiem na kanalik"
+  },
+  "t": "Skąd hepatocyt bierze składniki żółci",
+  "la": "secretio biliaris",
+  "en": "Bile secretion",
+  "kr": "Hepatocyt nieustannie wydziela żółć. Tylko część jej składników powstaje w siateczce gładkiej, a większość komórka przejmuje z przestrzeni okołozatokowej i szybko przekazuje, razem z wodą, do kanalików.",
+  "wi": "## Dwa źródła\nCzęść składników żółci hepatocyt wytwarza sam, w błonach siateczki gładkiej. Większość jednak tylko przejmuje z przestrzeni okołozatokowej, czyli z osocza obmywającego jego mikrokosmki. Komórka jest więc w dużej mierze pośrednikiem między krwią a drogami żółciowymi. Wśród oddawanych związków są też te, które siateczka najpierw chemicznie przerobiła.\n\n## Przez komórkę\nNiezależnie od pochodzenia żaden z tych składników długo w cytoplazmie nie czeka. Wszystkie są szybko wydzielane do kanalików przez powierzchnię szczytową. Razem z nimi hepatocyt oddaje tam również wodę. Dzieje się to na powierzchni tworzącej kanalik, czyli po przeciwnej stronie niż ta, przez którą składniki zostały pobrane.\n\n## Bez przerwy\nWytwarzanie tej wydzieliny trwa stale, a nie porcjami związanymi z posiłkiem. Porcje powstają dopiero dalej, dzięki magazynowi, jakim jest pęcherzyk żółciowy. Kanaliki są więc stale zasilane, a płyn przesuwa się ku przestrzeniom wrotnym.\n\n## Szczegóły na kolokwium\nPułapka polega na zamianie słów: „część” dotyczy syntezy w siateczce gładkiej, a „większość” pobierania z przestrzeni Dissego. W syntezie składników żółci uczestniczą też liczne aparaty Golgiego, te same, które obsługują białka osocza. Zagęszczanie nie odbywa się w hepatocycie ani w kanaliku, lecz w pęcherzyku.",
+  "punkty": [
+   "wydzielanie nieustanne",
+   "część składników: synteza w SER",
+   "większość: z przestrzeni okołozatokowej",
+   "udział Golgiego",
+   "do kanalików także woda"
+  ],
+  "tab": [
+   [
+    "Pochodzenie",
+    "Ile"
+   ],
+   [
+    "synteza w siateczce gładkiej",
+    "część składników"
+   ],
+   [
+    "pobranie z przestrzeni Dissego",
+    "większość"
+   ]
+  ],
+  "str": "364–365, 367, 371",
+  "polacz": [
+   "k-16-sklad-zolci",
+   "k-16-ser",
+   "k-16-srodblonek-okienka"
+  ],
+  "zast": []
+ },
+ {
+  "id": "k-16-bilirubina",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "komora sprzęgania, przy ścianie"
+  },
+  "t": "Bilirubina: od hemu do glukuronianu",
+  "la": "bilirubinum",
+  "en": "Bilirubin formation and transport",
+  "kr": "Bilirubina z hemu, uwalniana głównie przez makrofagi śledziony, płynie z albuminą do hepatocytu. Tam transferazy glukuronylowe siateczki gładkiej tworzą rozpuszczalny, nietoksyczny glukuronian, wydalany do kanalików.",
+  "wi": "## Początek poza hepatocytem\nŻółty barwnik powstaje z hemu rozkładanego przez makrofagi. Przede wszystkim robią to makrofagi śledziony, ale także komórki Kupffera. Ponieważ w tej postaci nie rozpuszcza się w wodzie, płynie we krwi połączony z albuminą. Barwnik uwolniony przez komórki Kupffera hepatocyty mają tuż obok, ten ze śledziony dopływa z krwią.\n\n## W siateczce gładkiej\nHepatocyt przejmuje barwnik i w błonach gładkiej siateczki łączy go z glukuronianem. Dokonują tego enzymy nazywane transferazami glukuronylowymi. To przykład sprzęgania, jednej z reakcji biotransformacji. Dzięki sprzęgnięciu komórka może się pozbyć barwnika razem z żółcią.\n\n## Co się zmienia\nPrzed przyłączeniem cząsteczka jest hydrofobowa, czyli unika wody. Po przyłączeniu powstaje glukuronian bilirubiny: lepiej rozpuszczalny, nietoksyczny i łatwiejszy do wydalenia. Trafia do kanalika, a razem z nim do żółci. Jeśli ten etap zawodzi albo gotowy produkt nie może odpłynąć, pojawia się choroba przebiegająca z żółtaczką.\n\n## Szczegóły na kolokwium\nŚledziona dostarcza większości, ale nie całości tego barwnika. Sprzęganie należy do siateczki gładkiej, nie szorstkiej ani aparatu Golgiego. Nośnikiem w osoczu jest albumina, a nie transferyna czy apolipoproteina, choć wszystkie trzy wytwarza wątroba. Określenie „niesprzężona” oznacza formę przed przyłączeniem glukuronianu.",
+  "punkty": [
+   "z hemu: głównie śledziona, także komórki Kupffera",
+   "we krwi z albuminą",
+   "transferazy glukuronylowe w SER",
+   "glukuronian: rozpuszczalny, nietoksyczny",
+   "do kanalików żółciowych"
+  ],
+  "tab": [
+   [
+    "Postać",
+    "W wodzie",
+    "Cecha"
+   ],
+   [
+    "niesprzężona",
+    "nierozpuszczalna",
+    "żółta, z albuminą"
+   ],
+   [
+    "glukuronian",
+    "rozpuszczalny",
+    "nietoksyczny, do żółci"
+   ]
+  ],
+  "str": "365–367",
+  "polacz": [
+   "k-16-bilirubina-droga",
+   "k-16-zoltaczka-noworodka",
+   "k-16-kupffer"
+  ],
+  "swiat": "Żółtopomarańczowe smugi w strumieniu; kilka kulek bilirubiny z przyczepioną, większą kulką albuminy wsuwa się przez błonę, a dalej płynie już sama i jaśniejsza.",
+  "zast": [
+   "k-16-bilirubina"
+  ],
+  "kraina_stara": "kanalik-zolciowy"
+ },
+ {
+  "id": "k-16-zoltaczka-noworodka",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "komora sprzęgania, przy ścianie"
+  },
+  "t": "Żółtaczka noworodka i niebieskie światło",
+  "la": "hyperbilirubinaemia neonatorum",
+  "en": "Neonatal hyperbilirubinemia",
+  "kr": "Częstą przyczyną żółtaczki noworodków jest słabo rozwinięta siateczka gładka hepatocytów. Niebieskie światło świetlówek zmienia niesprzężoną bilirubinę w rozpuszczalny fotoizomer, który nerki mogą wydalić bez wcześniejszego sprzęgania.",
+  "wi": "## Skąd żółtaczka\nŻółtaczką przejawiają się różne choroby, w których glukuronian bilirubiny nie powstaje albo nie jest prawidłowo wydalany. Zawodzi więc albo sprzęganie, albo odpływ gotowego produktu. Prawidłowo transferazy glukuronylowe czynią barwnik rozpuszczalnym i dopiero wtedy wątroba oddaje go z żółcią.\n\n## U noworodka\nCzęstym powodem jest niedojrzała siateczka gładka hepatocytów, która nie radzi sobie jeszcze ze sprzęganiem. Stężenie bilirubiny we krwi jest wtedy zbyt duże; mówi się o hiperbilirubinemii noworodków. Problem dotyczy więc samego hepatocytu, a nie zatkanych przewodów. Dotyczy to dzieci tuż po urodzeniu.\n\n## Leczenie światłem\nDziecko naświetla się niebieskim światłem, które emitują zwykłe świetlówki. Niesprzężona bilirubina zmienia się pod jego wpływem w fotoizomer, czyli inaczej ułożoną odmianę tej samej cząsteczki, rozpuszczalną w wodzie. Omija się w ten sposób etap, którego wątroba noworodka jeszcze dobrze nie wykonuje.\n\n## Szczegóły na kolokwium\nŚwiatło nie przyłącza glukuronianu i nie tworzy zwykłej sprzężonej postaci: powstaje fotoizomer. Drogą jego usunięcia, którą trzeba zapamiętać, są nerki. Przyczyną jest niedostateczne rozwinięcie siateczki, a nie jej nadmiar. Dotyczy siateczki gładkiej, a nie szorstkiej. Światło musi być przy tym niebieskie.",
+  "punkty": [
+   "przyczyna: słabo rozwinięta SER",
+   "niebieskie światło zwykłych świetlówek",
+   "niesprzężona bilirubina → fotoizomer",
+   "fotoizomer rozpuszczalny, usuwany przez nerki"
+  ],
+  "str": "367",
+  "polacz": [
+   "k-16-bilirubina",
+   "k-16-ser",
+   "k-16-przypadek-zoltaczka"
+  ],
+  "zast": [
+   "k-16-zoltaczka"
+  ]
+ },
+ {
+  "id": "k-16-bilirubina-droga",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "wylot, z widokiem na kanalik"
+  },
+  "t": "Bilirubina w jelicie i z powrotem",
+  "la": "circulatio enterohepatica",
+  "en": "Enterohepatic circulation",
+  "kr": "W jelicie bakterie przerabiają bilirubinę w inne barwniki. Część z nich wchłania błona śluzowa: wątroba przekształca je i wydziela ponownie z żółcią albo usuwają je nerki.",
+  "wi": "## Z żółcią do jelita\nSprzężony barwnik spływa drogami żółciowymi do dwunastnicy. Tam i dalej w jelicie przejmują go drobnoustroje, które przekształcają cząsteczkę w kolejne produkty o różnych barwach. Wcześniej opuścił hepatocyt jako rozpuszczalny glukuronian i przebył kanaliki oraz przewody.\n\n## Powrót\nNiektóre z tych pochodnych przechodzą przez błonę śluzową jelit z powrotem do organizmu. Nie wszystko, co wypłynęło z żółcią, jest więc od razu stracone. To, co się nie wchłonie, płynie dalej razem z treścią jelitową.\n\n## Dwie drogi wchłoniętych\nCzęść trafia do wątroby, ulega tam przekształceniu i zostaje jeszcze raz wydzielona z żółcią. Ta pętla między jelitem a wątrobą nazywa się krążeniem jelitowo-wątrobowym. Inna część opuszcza ciało z moczem, usunięta przez nerki. Dzięki tej pętli ta sama pochodna może przejść przez wątrobę więcej niż raz.\n\n## Szczegóły na kolokwium\nBarwnik przerabiają bakterie jelitowe, a nie enzymy trzustki ani komórki nabłonka jelita. Wchłaniane są tylko niektóre produkty, nie wszystkie. Obecność pochodnych w kale i moczu nadaje im kolor, co pamiętasz ze szkoły. Zapamiętaj kolejność: najpierw sprzęganie w wątrobie, potem dwunastnica, bakterie, wchłanianie i dopiero powrót.",
+  "punkty": [
+   "bakterie jelitowe tworzą nowe barwniki",
+   "część wchłania śluzówka jelit",
+   "powrót do wątroby i do żółci",
+   "albo wydalenie przez nerki"
+  ],
+  "str": "365",
+  "polacz": [
+   "k-16-bilirubina",
+   "k-16-sklad-zolci"
+  ],
+  "swiat": "Złocisty strumień płynie w stronę jelita; na małym drogowskazie na ścianie widać, jak żółty barwnik brunatnieje po spotkaniu z bakteriami i jak część kropli zawraca do wątroby.",
+  "zast": [
+   "k-16-bilirubina-droga"
+  ],
+  "kraina_stara": "przewod-zolciowy"
+ }
+]

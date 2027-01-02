@@ -1,0 +1,236 @@
+[
+ {
+  "id": "aorta-brzuszna",
+  "pole": "s",
+  "jest": "365–374",
+  "ma_byc": "247–248, 365–374, 390",
+  "strona": "247–248, 365–374, 390"
+ },
+ {
+  "id": "t-biodrowa-wspolna",
+  "pole": "s",
+  "jest": "392–394",
+  "ma_byc": "392–393",
+  "strona": "392–393"
+ },
+ {
+  "id": "t-kretniczo-okreznicza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Najniższa gałąź prawego obwodu; zaotrzewnowo w dół i w prawo, krzyżuje od przodu prawy moczowód i t. jądrową (jajnikową). 4–5 cm przed kątem krętniczo-okrężniczym dzieli się na 5 gałęzi: okrężniczą, jelita krętego, przednią i tylną jelita ślepego oraz t. wyrostka robaczkowego.",
+  "strona": "383–384"
+ },
+ {
+  "id": "tt-esicze",
+  "pole": "i",
+  "jest": "2–3; do okrężnicy esowatej.",
+  "ma_byc": "2–3 (często tylko jedna); zaotrzewnowo skośnie w dół i w lewo, przed m. lędźwiowym większym, moczowodem i naczyniami jądrowymi (jajnikowymi), potem w krezce okrężnicy esowatej. Łączą się łukami ze sobą, z t. okrężniczą lewą i t. odbytniczą górną.",
+  "strona": "388"
+ },
+ {
+  "id": "tt-trzustkowo-dwunastnicze-gorne",
+  "pole": "i",
+  "jest": "Tylna – od t. żołądkowo-dwunastniczej w pobliżu jej początku; przednia – jedna z jej dwóch gałęzi końcowych.",
+  "ma_byc": "Tylna – od t. żołądkowo-dwunastniczej w pobliżu jej początku, biegnie za głową trzustki; przednia – jedna z jej dwóch gałęzi końcowych, w rowku między dwunastnicą a głową trzustki. Z gałęziami t. trzustkowo-dwunastniczej dolnej tworzą łuki: tylny i przedni.",
+  "strona": "376–377, 379"
+ },
+ {
+  "id": "t-zoladkowa-lewa",
+  "pole": "i",
+  "jest": "Najmniejsza; ku górze do górnej części krzywizny mniejszej żołądka, potem wzdłuż niej ku dołowi i w prawo; zespala się z t. żołądkową prawą.",
+  "ma_byc": "Najmniejsza gałąź pnia trzewnego; ku górze i w lewo do górnej części krzywizny mniejszej żołądka, potem wzdłuż niej ku dołowi i w prawo, między blaszkami sieci mniejszej; zespala się z t. żołądkową prawą. Gałęzie: przełykowe (2–3), wpustowe, żołądkowe.",
+  "strona": "374–375"
+ },
+ {
+  "id": "t-jadrowa-t-jajnikowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nasieniowodu-t-maciczna",
+   "t-dzwigacza-jadra"
+  ],
+  "strona": "372–373"
+ },
+ {
+  "id": "t-nasieniowodu-t-maciczna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-jadrowa-t-jajnikowa"
+  ],
+  "strona": "372–373, 406–407"
+ },
+ {
+  "id": "t-odbytnicza-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-odbytnicza-gorna",
+   "t-odbytnicza-dolna"
+  ],
+  "strona": "408"
+ },
+ {
+  "id": "t-odbytnicza-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-odbytnicza-srodkowa",
+   "t-odbytnicza-gorna"
+  ],
+  "strona": "410"
+ },
+ {
+  "id": "tt-krzyzowe-boczne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-krzyzowa-posrodkowa"
+  ],
+  "strona": "399"
+ },
+ {
+  "id": "t-krzyzowa-posrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-krzyzowe-boczne"
+  ],
+  "strona": "390"
+ },
+ {
+  "id": "t-biodrowo-ledzwiowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-ledzwiowe",
+   "t-okalajaca-biodro-gleboka"
+  ],
+  "strona": "399"
+ },
+ {
+  "id": "tt-ledzwiowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-miedzyzebrowe-tylne",
+   "t-biodrowo-ledzwiowa",
+   "t-okalajaca-biodro-gleboka"
+  ],
+  "strona": "368"
+ },
+ {
+  "id": "t-zaslonowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nabrzuszna-dolna",
+   "t-okalajaca-udo-przysrodkowa",
+   "t-posladkowa-dolna"
+  ],
+  "strona": "402–403"
+ },
+ {
+  "id": "t-posladkowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-posladkowa-dolna",
+   "t-okalajaca-biodro-gleboka",
+   "t-okalajaca-udo-boczna"
+  ],
+  "strona": "400"
+ },
+ {
+  "id": "t-posladkowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-posladkowa-gorna",
+   "t-sromowa-wewnetrzna",
+   "t-zaslonowa",
+   "t-okalajaca-udo-przysrodkowa",
+   "tt-przeszywajace"
+  ],
+  "strona": "401"
+ },
+ {
+  "id": "t-sromowa-wewnetrzna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-posladkowa-dolna",
+   "t-zaslonowa",
+   "tt-sromowe-zewnetrzne"
+  ],
+  "strona": "413"
+ },
+ {
+  "id": "gg-pecherzowe-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-pecherzowa-dolna"
+  ],
+  "strona": "398, 405"
+ },
+ {
+  "id": "t-pecherzowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "gg-pecherzowe-gorne"
+  ],
+  "strona": "398, 406"
+ },
+ {
+  "id": "t-opuszki-pracia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-cewki-moczowej"
+  ],
+  "strona": "412"
+ },
+ {
+  "id": "t-cewki-moczowej",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-opuszki-pracia",
+   "t-gleboka-pracia",
+   "t-grzbietowa-pracia"
+  ],
+  "strona": "412"
+ },
+ {
+  "id": "t-gleboka-pracia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-grzbietowa-pracia",
+   "t-cewki-moczowej"
+  ],
+  "strona": "412"
+ },
+ {
+  "id": "t-grzbietowa-pracia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-gleboka-pracia",
+   "t-cewki-moczowej"
+  ],
+  "strona": "412"
+ },
+ {
+  "id": "t-przeponowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-miesniowo-przeponowa",
+   "tt-miedzyzebrowe-tylne"
+  ],
+  "strona": "366"
+ }
+]

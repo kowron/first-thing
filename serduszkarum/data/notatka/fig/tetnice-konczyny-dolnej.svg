@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 834" role="img" aria-label="Tętnice kończyny dolnej – pień główny, granice i gałęzie">
+<title>Tętnice kończyny dolnej – pień główny, granice i gałęzie</title>
+<path d="M10 112L370 112" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 340L370 340" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 452L370 452" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 622L370 622" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M176 12L176 452" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 78C166.1 68.1 166.1 58 158 58L150 58" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 82C181.5 87.5 185.9 92 194 92L202 92" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 170C170.5 164.5 166.1 160 158 160L150 160" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 176C181.5 181.5 185.9 186 194 186L202 186" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 186C166.1 195.9 166.1 204 158 204L150 204" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 200C186 210 206 210 206 226L206 316" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 306C168.3 313.7 166.1 320 158 320L150 320" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 452C206 462 292 462 292 492L292 622" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 452C176 468 134 466 134 488L134 668" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M292 622L292 700" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M206 236C212.6 242.6 213.7 248 220 248L228 248" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M206 266C213.7 273.7 213.7 282 220 282L228 282" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M206 296C213.7 303.7 213.7 310 220 310L228 310" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 372L162 372" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 372L190 372" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 386L162 386" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 400L162 400" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 400L190 400" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M176 408C166.1 417.9 166.1 430 158 430L150 430" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M134 500C138 510 162 508 162 524L162 604" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M292 654C297.5 659.5 305.2 664 316 664L320 664" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M134 668C134 688 94 686 94 708" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M134 668C150 708 168 780 186 780C210 780 232 780 250 776" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M292 700C288 720 280 760 250 776" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M292 700C296 716 320 744 320 764" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M196 780L196 796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M214 780L214 796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M232 780L232 796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M250 777L250 796" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M24.1 145.9L20.1 145.9L20.1 329.4L24.1 329.4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194 366L198 366L198 406L194 406" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="134" cy="668" r="3.2" fill="currentColor"/>
+<text x="164" y="30" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. biodrowa zewnętrzna</text>
+<text x="144" y="62.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. nabrzuszna dolna</text>
+<text x="208" y="89.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="208">t. okalająca biodro</tspan><tspan x="208" dy="14">głęboka</tspan></text>
+<text x="14" y="106" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">więzadło pachwinowe</text>
+<text x="164" y="134" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. udowa</text>
+<text x="144" y="157.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="144">t. nabrzuszna</tspan><tspan x="144" dy="14">powierzchowna</tspan></text>
+<text x="208" y="183.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="208">t. okalająca biodro</tspan><tspan x="208" dy="14">powierzchowna</tspan></text>
+<text x="144" y="201.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="144">tt. sromowe</tspan><tspan x="144" dy="14">zewnętrzne</tspan></text>
+<text x="214" y="224" font-size="12.5" font-weight="500" fill="currentColor">t. głęboka uda</text>
+<text x="234" y="245.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="234">t. okalająca udo</tspan><tspan x="234" dy="14">boczna</tspan></text>
+<text x="234" y="279.4" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="234">t. okalająca udo</tspan><tspan x="234" dy="14">przyśrodkowa</tspan></text>
+<text x="234" y="314.4" font-size="12.5" font-weight="500" fill="currentColor">tt. przeszywające (3)</text>
+<text x="144" y="324.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. zstępująca kolana</text>
+<text x="19.1" y="140.9" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8">5 gałęzi</text>
+<text x="370" y="334" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">rozwór ścięgnisty przywodzicieli</text>
+<text x="164" y="362" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">t. podkolanowa</text>
+<text x="204" y="372" font-size="11" font-weight="700" fill="currentColor" fill-opacity=".8">5 tt. kolana</text>
+<text x="204" y="388" font-size="11" font-weight="500" fill="currentColor"><tspan x="204">górna przyśrodkowa i boczna,</tspan><tspan x="204" dy="13">środkowa,</tspan><tspan x="204" dy="13">dolna przyśrodkowa i boczna</tspan></text>
+<text x="144" y="434.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">tt. łydkowe</text>
+<text x="370" y="446" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">łuk ścięgnisty m. płaszczkowatego</text>
+<text x="284" y="500" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="284">t. piszczelowa</tspan><tspan x="284" dy="14">przednia</tspan></text>
+<text x="284" y="532" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="284">przez błonę</tspan><tspan x="284" dy="13">międzykostną</tspan><tspan x="284" dy="13">do przodu</tspan></text>
+<text x="126" y="520" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="126">t. piszczelowa</tspan><tspan x="126" dy="14">tylna</tspan></text>
+<text x="170" y="580" font-size="12.5" font-weight="500" fill="currentColor">t. strzałkowa</text>
+<text x="170" y="595" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">wzdłuż strzałki</text>
+<text x="14" y="616" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">staw skokowy górny</text>
+<text x="284" y="644" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="284">t. grzbietowa</tspan><tspan x="284" dy="14">stopy</tspan></text>
+<text x="370" y="650" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">t. łukowata</text>
+<text x="126" y="652" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="126">za kostką</tspan><tspan x="126" dy="13">przyśrodkową</tspan></text>
+<text x="94" y="726" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="94">t. podeszwowa</tspan><tspan x="94" dy="14">przyśrodkowa</tspan></text>
+<text x="160" y="696" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="160">t. podeszwowa</tspan><tspan x="160" dy="14">boczna</tspan></text>
+<text x="258" y="726" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="258">gałąź</tspan><tspan x="258" dy="14">podeszwowa</tspan><tspan x="258" dy="14">głęboka</tspan></text>
+<text x="320" y="782" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="320">t. grzbietowa</tspan><tspan x="320" dy="14">I śródstopia</tspan></text>
+<text x="180" y="796" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">łuk podeszwowy</text>
+<text x="223" y="814" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="223">tt. podeszwowe</tspan><tspan x="223" dy="14">śródstopia I–IV</tspan></text>
+</svg>

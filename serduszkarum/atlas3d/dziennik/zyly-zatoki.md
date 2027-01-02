@@ -1,0 +1,15 @@
+- 23:41 start; czytam PLAN, BRIEF, USTALENIA, biblioteki, książkę
+- 23:42 książka i dane przeczytane; narzędzie przekrojów zyly_src/_zatoki_przekroj.py; wszystkie żyły regionu będą własne (baza nie ma żadnej)
+- 23:46 punkty kostne odczytane (przekroje podglad/zz/s1–s3.png, podgląd zyly_src/_zatoki_pod.py); punkty styku w USTALENIACH. Plan: zatoki.py = zatoki_nar.py + zatoki_czaszka.py (zatoki, żyły mózgu, śródkościa, wypustowe) + zatoki_oczodol.py + zatoki_kregoslup.py (ż. kręgowa i sploty)
+- 23:47 zatoki_czaszka.py v1: 30 id, 169 naczyń – oglądam
+- 23:48 zatoki_czaszka.py obejrzane: znakomite (drobiazg: styk poprzeczna/esowata, rozstępy); teraz zatoki_oczodol.py i zatoki_kregoslup.py
+- 23:51 zatoki_oczodol.py gotowe i obejrzane (dobre), 39/50 id; piszę zatoki_kregoslup.py
+- 23:52 zatoki_kregoslup.py v1: komplet 50/50 id, 845 naczyń; oglądam i poprawiam (kolizje _kkol.py, sprawdz)
+- 23:54 poprawione zaczepianie (S/L), _zatoki_kontrola.py; 945 naczyń; teraz kolizje i kości
+- 23:57 kolizje w większości usunięte (zostaje: aorta przy trzonach, zatoki w bruździe z tt. oponowymi, splot podstawny z t. podstawną); przegląd w silniku podglad/zz_sil
+- 23:59 w silniku: głowa świetna; sploty kręgosłupa nie wyrastają w całości po wyborze – sprawdzam regułę wyrastania (p, od, głębokość)
+- 00:01 silnik pokazuje po wyborze tylko naczynia, których rodzic jest na drodze krwi → przebudowuję sploty kręgowe, żż. trzonów i rdzeniowe na długie pasma 'S' z jednym korzeniem (kopia poprzedniej wersji: cache/zatoki_kregoslup_v1.py)
+- 00:02 sploty na długich pasmach 'S', 910 naczyń, zaczepy dobre; oglądam w silniku
+- 00:06 poprawki po uwagach regionu glowa (kręgowa przednia, początek ż. kręgowej, opuszka), rozstępy boczne obok zatoki; ostatni przegląd w silniku
+- 00:08 raport raporty/zyly-zatoki.md; ostatnia kontrola
+- 00:11 KONIEC: 50/50 id, 910 naczyń, obejrzane w silniku (podglad/zz_sil*, zz_sil5/_ark.jpg); raport raporty/zyly-zatoki.md, wpisy w USTALENIACH

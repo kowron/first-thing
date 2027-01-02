@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 450" role="img" aria-label="Żyła główna górna i jej dopływy">
+<title>Żyła główna górna i jej dopływy</title>
+<path d="M98 398L210 398Q218 398 218 406L218 432Q218 440 210 440L98 440Q90 440 90 432L90 406Q90 398 98 398Z" stroke="currentColor" stroke-width="1" stroke-opacity=".35" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M10 222L200 222" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 326L370 326" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M204 392L204 322C204 292 176 290 156 302" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M154 222L154 386" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 50L150 150" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M244 50L244 150" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M18 150L150 150" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M244 150L362 150" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M150 150C150 180 152 192 152 222" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M244 150C234 180 194 202 157 222" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M60 50L60 148" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M112 86C112 104 80 112 61 118" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M210 240L206 240L206 280L210 280" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 96L145.6 88L154.4 88Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M244 96L239.6 88L248.4 88Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M96 150L88 154.4L88 145.6Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M300 150L308 145.6L308 154.4Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="150" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8"/>
+<circle cx="244" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8"/>
+<path d="M200 199L206 192.1L209 200.4Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M204 340L208.4 348L199.6 348Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M154 399L146.8 386L161.2 386Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<text x="60" y="22" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="60">ż. szyjna</tspan><tspan x="60" dy="14">zewnętrzna</tspan></text>
+<text x="112" y="56" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="112">ż. szyjna</tspan><tspan x="112" dy="14">przednia</tspan></text>
+<text x="150" y="22" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="150">ż. szyjna</tspan><tspan x="150" dy="14">wewnętrzna</tspan></text>
+<text x="244" y="22" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="244">ż. szyjna</tspan><tspan x="244" dy="14">wewnętrzna</tspan></text>
+<text x="14" y="170" font-size="12.5" font-weight="500" fill="currentColor">ż. podobojczykowa</text>
+<text x="370" y="142" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. podobojczykowa</text>
+<text x="139" y="142" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">kąt żylny</text>
+<text x="233" y="142" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".8">kąt żylny</text>
+<text x="159" y="106" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="159">← przewód</tspan><tspan x="159" dy="13">chłonny prawy</tspan></text>
+<text x="254" y="170" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="254">← przewód</tspan><tspan x="254" dy="13">piersiowy</tspan></text>
+<text x="141" y="194" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="141">ż. ramienno-głowowa</tspan><tspan x="141" dy="14">prawa</tspan></text>
+<text x="226" y="206" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="226">ż. ramienno-głowowa</tspan><tspan x="226" dy="14">lewa</tspan></text>
+<text x="214" y="252" font-size="11" font-weight="500" fill="currentColor"><tspan x="214">dopływy: ż. tarczowa dolna,</tspan><tspan x="214" dy="13">ż. kręgowa, ż. szyjna głęboka,</tspan><tspan x="214" dy="13">żż. piersiowe wewnętrzne</tspan></text>
+<text x="14" y="238" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="14">chrząstka I żebra</tspan><tspan x="14" dy="14">prawego</tspan></text>
+<text x="212" y="366" font-size="12.5" font-weight="500" fill="currentColor">ż. nieparzysta</text>
+<text x="142" y="282" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="end">ż. główna górna</text>
+<text x="370" y="320" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">osierdzie</text>
+<text x="154" y="423.4" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">przedsionek prawy</text>
+</svg>

@@ -1,0 +1,780 @@
+[
+ {
+  "id": "o-szczyt-pluca",
+  "pole": "s",
+  "jest": "93, 95",
+  "ma_byc": "93–94",
+  "strona": "t. IV s. 93–94",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-podstawa-pluca",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "94",
+  "strona": "t. IV s. 94",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-powierzchnia-zebrowa",
+  "pole": "s",
+  "jest": "90, 93",
+  "ma_byc": "91–92",
+  "strona": "t. IV s. 91–92",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-powierzchnia-srodpiersiowa",
+  "pole": "s",
+  "jest": "93, 135",
+  "ma_byc": "92–93",
+  "strona": "t. IV s. 92–93",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 92–93, 134"
+ },
+ {
+  "id": "o-czesc-kregowa",
+  "pole": "s",
+  "jest": "93",
+  "ma_byc": "92",
+  "strona": "t. IV s. 92",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-czesc-srodpiersiowa-pluca",
+  "pole": "s",
+  "jest": "93",
+  "ma_byc": "92",
+  "strona": "t. IV s. 92",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wneka-pluca",
+  "pole": "s",
+  "jest": "89, 93",
+  "ma_byc": "92, 95",
+  "strona": "t. IV s. 92, 95",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-korzen-pluca",
+  "pole": "s",
+  "jest": "89, 93",
+  "ma_byc": "88, 95–96",
+  "strona": "t. IV s. 88, 95–96",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-krezka-pluca",
+  "pole": "s",
+  "jest": "93, 95",
+  "ma_byc": "92, 95",
+  "strona": "t. IV s. 92, 95",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 92, 95, 139–140, 148"
+ },
+ {
+  "id": "o-wiezadlo-plucne",
+  "pole": "s",
+  "jest": "93, 148–149",
+  "ma_byc": "92, 95, 148–149",
+  "strona": "t. IV s. 92, 95, 148–149",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-szczelina-skosna",
+  "pole": "s",
+  "jest": "89, 104–105",
+  "ma_byc": "88–89, 105–106",
+  "strona": "t. IV s. 88–89, 105–106",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-szczelina-pozioma",
+  "pole": "s",
+  "jest": "89, 106–107",
+  "ma_byc": "89, 106, 108",
+  "strona": "t. IV s. 89, 106, 108",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wycisk-sercowy",
+  "pole": "s",
+  "jest": "93, 135",
+  "ma_byc": "92–93",
+  "strona": "t. IV s. 92–93",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 92–93, 134"
+ },
+ {
+  "id": "o-plat-gorny-p",
+  "pole": "s",
+  "jest": "89, 106–107",
+  "ma_byc": "89, 106",
+  "strona": "t. IV s. 89, 106",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-plat-srodkowy",
+  "pole": "s",
+  "jest": "89, 95",
+  "ma_byc": "89, 106–107",
+  "strona": "t. IV s. 89, 106–107",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-plat-dolny-p",
+  "pole": "s",
+  "jest": "89, 95",
+  "ma_byc": "89, 106",
+  "strona": "t. IV s. 89, 106",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-plat-gorny-l",
+  "pole": "s",
+  "jest": "95, 97",
+  "ma_byc": "89, 106",
+  "strona": "t. IV s. 89, 106",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-plat-dolny-l",
+  "pole": "s",
+  "jest": "95, 106–107",
+  "ma_byc": "89, 106",
+  "strona": "t. IV s. 89, 106",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-jezyczek",
+  "pole": "s",
+  "jest": "95, 106–107",
+  "ma_byc": "94, 106–107",
+  "strona": "t. IV s. 94, 106–107",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-segmenty",
+  "pole": "s",
+  "jest": "89, 102–103",
+  "ma_byc": "89, 112–114",
+  "strona": "t. IV s. 89, 112–114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zraziki-plucne",
+  "pole": "s",
+  "jest": "89, 115",
+  "ma_byc": "89, 114–115",
+  "strona": "t. IV s. 89, 114–115",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-grona",
+  "pole": "s",
+  "jest": "83, 100–101",
+  "ma_byc": "90, 100, 115",
+  "strona": "t. IV s. 90, 100, 115",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 82, 90, 100, 115–116"
+ },
+ {
+  "id": "o-naczynia-pluc",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "t. IV s. 120",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-naczynia-plucne",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "t. IV s. 120",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-pien-plucny",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "t. IV s. 120",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-t-plucna-prawa",
+  "pole": "s",
+  "jest": "78, 121–122",
+  "ma_byc": "78, 120–121",
+  "strona": "t. IV s. 78, 120–121",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 77, 79–80, 95, 120–121"
+ },
+ {
+  "id": "o-t-plucna-lewa",
+  "pole": "s",
+  "jest": "78, 121–122",
+  "ma_byc": "78, 120–121",
+  "strona": "t. IV s. 78, 120–121",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 77, 80, 95, 120–121"
+ },
+ {
+  "id": "o-czesc-miedzyplatowa-p",
+  "pole": "s",
+  "jest": "121–123",
+  "ma_byc": "120–121",
+  "strona": "t. IV s. 120–121",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-czesc-miedzyplatowa-l",
+  "pole": "s",
+  "jest": "121–123",
+  "ma_byc": "120–121",
+  "strona": "t. IV s. 120–121",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tt-plata-gornego-prawego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "t. IV s. 122",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tt-plata-srodkowego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-plata-srodkowego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-boczna",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-przysrodkowa",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-przednia-zstepujaca",
+  "pole": "s",
+  "jest": "122–124",
+  "ma_byc": "122–123",
+  "strona": "t. IV s. 122–123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-przednia-boczna",
+  "pole": "s",
+  "jest": "122–124",
+  "ma_byc": "122–123",
+  "strona": "t. IV s. 122–123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-jezyczka-gorna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-jezyczka-dolna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tt-platow-dolnych",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-gorna-pd",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-podst-przysrodkowa",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-podst-przednia",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-podst-boczna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-tps-podst-tylna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zz-plucne",
+  "pole": "s",
+  "jest": "124, 135",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-z-plucna-gorna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "t. IV s. 123",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 95–96, 123"
+ },
+ {
+  "id": "o-z-plucna-dolna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "t. IV s. 123–124",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 95, 123–124"
+ },
+ {
+  "id": "o-zz-miedzysegmentowe",
+  "pole": "s",
+  "jest": "112–113, 124",
+  "ma_byc": "112, 123–124",
+  "strona": "t. IV s. 112, 123–124",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zms-gorne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "t. IV s. 123–124",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zms-plata-srodkowego",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "t. IV s. 123–124",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zms-jezyczka",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "t. IV s. 123–124",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zz-miedzyzrazikowe",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "89, 115, 123",
+  "strona": "t. IV s. 89, 115, 123",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-naczynia-oskrzelowe",
+  "pole": "s",
+  "jest": "121–122, 124",
+  "ma_byc": "120, 124–125",
+  "strona": "t. IV s. 120, 124–125",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-gg-oskrzelowe",
+  "pole": "s",
+  "jest": "81, 124",
+  "ma_byc": "124–125",
+  "strona": "t. IV s. 124–125",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 80, 124–125"
+ },
+ {
+  "id": "o-gg-oskrzelowe-tylne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "124–125",
+  "strona": "t. IV s. 124–125",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 80, 124–125"
+ },
+ {
+  "id": "o-gg-oskrzelowe-przednie",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "124–125",
+  "strona": "t. IV s. 124–125",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 80, 124–125"
+ },
+ {
+  "id": "o-zz-oskrzelowe",
+  "pole": "s",
+  "jest": "81, 124",
+  "ma_byc": "125",
+  "strona": "t. IV s. 125",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 81, 125"
+ },
+ {
+  "id": "o-naczynia-chlonne-pluc",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "t. IV s. 125–127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-oskrzelowo-plucne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125, 127",
+  "strona": "t. IV s. 125, 127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-plucne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "125",
+  "strona": "t. IV s. 125",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-tchawiczo-oskrzelowe-gorne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "t. IV s. 125–127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-tchawiczo-oskrzelowe-dolne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "t. IV s. 125–127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-tchawicze",
+  "pole": "s",
+  "jest": "127",
+  "ma_byc": "126–127",
+  "strona": "t. IV s. 126–127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wezly-wiezadla-plucnego",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "t. IV s. 125–127",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s1-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s2-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s3-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s4-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 112–113",
+  "strona": "t. IV s. 105, 112–113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s5-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 112–113",
+  "strona": "t. IV s. 105, 112–113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s6-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "t. IV s. 105, 113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s7-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "t. IV s. 105, 113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s8-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s9-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s10-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s1-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s2-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s3-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s4-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s5-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "t. IV s. 103, 112",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s6-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "t. IV s. 105, 113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s7-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "t. IV s. 105, 113",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s8-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s9-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-s10-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "t. IV s. 105, 114",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-jezyczek",
+  "pole": "i",
+  "jest": "węższe znaczenie: cienka wypustka; dzieci s4-l i s5-l obejmują większy obszar",
+  "ma_byc": "bez zmiany; na tablicy pluco-lewe obszar = wypustka, na segmenty = suma segmentów 4 i 5 (część zaopatrzona gałęzią dolną)",
+  "strona": "t. IV s. 94, 103, 106, 112",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "to objaśnienie rysunku, nie poprawka opisu – nic nie zmieniać"
+ }
+]

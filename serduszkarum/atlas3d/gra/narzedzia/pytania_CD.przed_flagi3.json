@@ -1,0 +1,2611 @@
+[
+ {
+  "id": "p-jc-brunner-1",
+  "karta": "k-jc-brunner",
+  "typ": "kolokwium",
+  "p": "Które zdanie o gruczołach dwunastniczych jest prawdziwe?",
+  "odp": [
+   "Gruczoły Brunnera są wyłącznie śluzowe.",
+   "Gruczoły Brunnera są wyłącznie surowicze.",
+   "Śluz gruczołów Brunnera jest wyraźnie zasadowy.",
+   "Śluz gruczołów Brunnera jest wyraźnie kwaśny."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: nie mają części surowiczej.",
+   "Fałsz: są całkowicie śluzowe.",
+   "Prawda: pH 8,1–9,3.",
+   "Fałsz: jest zasadowy.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: zdania A i C są poprawne."
+  ],
+  "str": "340, 342, 347",
+  "trud": 2,
+  "fakty": [
+   "CD-143",
+   "CD-144",
+   "CD-154",
+   "CD-269"
+  ]
+ },
+ {
+  "id": "p-jc-brunner-2",
+  "karta": "k-jc-brunner",
+  "typ": "liczba",
+  "p": "Ile wynosi pH śluzu gruczołów Brunnera?",
+  "odp": [
+   "6,1–7,0",
+   "7,0–7,4",
+   "8,1–9,3",
+   "9,5–10,5"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To odczyn poniżej obojętnego, a śluz jest zasadowy.",
+   "Taki zakres byłby prawie obojętny, a śluz jest zasadowy.",
+   "Zgadza się: wyraźnie zasadowy, 8,1–9,3.",
+   "Za wysoko: podręcznik podaje 8,1–9,3."
+  ],
+  "str": "342",
+  "trud": 3,
+  "fakty": [
+   "CD-154"
+  ]
+ },
+ {
+  "id": "p-jc-brunner-3",
+  "karta": "k-jc-brunner",
+  "typ": "ocen",
+  "p": "Gruczoły Brunnera i ich wydzielina:",
+  "odp": [
+   "Ich przewody uchodzą do krypt jelitowych.",
+   "Śluz ustawia odczyn korzystny dla enzymów trzustkowych.",
+   "Skupione są w bliższej części dwunastnicy.",
+   "Są rozgałęzionymi gruczołami cewkowymi."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: przewody prowadzą w rejon krypt.",
+   "Prawda: zasadowy śluz daje optymalne warunki.",
+   "Prawda: to ich typowe miejsce.",
+   "Prawda: to rozgałęzione cewki."
+  ],
+  "str": "340, 342",
+  "trud": 2,
+  "fakty": [
+   "CD-143",
+   "CD-145",
+   "CD-157"
+  ]
+ },
+ {
+  "id": "p-jc-faldy-1",
+  "karta": "k-jc-faldy",
+  "typ": "roznica",
+  "p": "Fałd okrężny czy kosmek?",
+  "z": [
+   "fałd okrężny",
+   "kosmek"
+  ],
+  "odp": [
+   "Zawiera także błonę podśluzową.",
+   "Należy wyłącznie do błony śluzowej.",
+   "Wystaje do światła jelita.",
+   "Najokazalszy jest w jelicie czczym."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Fałd tworzą śluzówka i podśluzówka.",
+   "Kosmek to wypustka samej śluzówki.",
+   "Oba sterczą ku światłu.",
+   "To fałdy są najlepiej wykształcone w czczym."
+  ],
+  "str": "335, 337",
+  "trud": 2,
+  "fakty": [
+   "CD-026",
+   "CD-027",
+   "CD-029"
+  ]
+ },
+ {
+  "id": "p-jc-faldy-2",
+  "karta": "k-jc-faldy",
+  "typ": "kolokwium",
+  "p": "Które zdanie o kryptach Lieberkühna jest prawdziwe?",
+  "odp": [
+   "Krypty to krótkie gruczoły cewkowe otwarte na szczytach kosmków.",
+   "Krypty to krótkie gruczoły pęcherzykowe otwarte między kosmkami.",
+   "Krypty to krótkie gruczoły cewkowe otwarte między kosmkami.",
+   "Krypty to krótkie gruczoły cewkowe otwarte w błonie surowiczej."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: otwierają się między kosmkami.",
+   "Fałsz: są cewkowe, nie pęcherzykowe.",
+   "Prawda: tak wyglądają krypty.",
+   "Fałsz: otwierają się do światła jelita.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "335",
+  "trud": 1,
+  "fakty": [
+   "CD-038"
+  ]
+ },
+ {
+  "id": "p-jc-faldy-3",
+  "karta": "k-jc-faldy",
+  "typ": "ocen",
+  "p": "Rzeźba błony śluzowej jelita cienkiego:",
+  "odp": [
+   "Fałdy okrężne są koliste lub półkoliste.",
+   "Fałdy tworzy sama błona śluzowa bez podśluzówki.",
+   "Fałdy są najlepiej wykształcone w jelicie krętym.",
+   "Nabłonek kosmka przechodzi ciągle w nabłonek krypty."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: koliste albo półkoliste, stałe wały.",
+   "Fałsz: współtworzy je także podśluzówka.",
+   "Fałsz: najlepiej wykształcone są w czczym.",
+   "Prawda: wyściółka jest nieprzerwana."
+  ],
+  "str": "335, 337",
+  "trud": 3,
+  "fakty": [
+   "CD-025",
+   "CD-026",
+   "CD-027",
+   "CD-039"
+  ]
+ },
+ {
+  "id": "p-jc-dokrewne-1",
+  "karta": "k-jc-dokrewne",
+  "typ": "kolokwium",
+  "p": "Jak działa komórka enteroendokrynowa typu otwartego?",
+  "odp": [
+   "Jej zwężony szczyt zakrywają sąsiednie komórki.",
+   "Uwalnia hormon po stronie szczytowej.",
+   "W części podstawnej uwalnia mucyny.",
+   "Chemoreceptory ma na powierzchni podstawnej."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: typ otwarty sięga światła.",
+   "Fałsz: hormon wychodzi po stronie podstawnej.",
+   "Fałsz: uwalnia hormony peptydowe.",
+   "Fałsz: chemoreceptory leżą na szczycie.",
+   "Fałsz: żadne z czterech zdań nie jest prawdziwe.",
+   "Prawda: każde z czterech zdań zawiera błąd."
+  ],
+  "str": "338, 341",
+  "trud": 2,
+  "fakty": [
+   "CD-106",
+   "CD-107"
+  ]
+ },
+ {
+  "id": "p-jc-dokrewne-2",
+  "karta": "k-jc-dokrewne",
+  "typ": "roznica",
+  "p": "Komórka enteroendokrynowa czy kubkowa?",
+  "z": [
+   "enteroendokrynowa",
+   "kubkowa"
+  ],
+  "odp": [
+   "Wytwarza hormon peptydowy.",
+   "Wytwarza glikoproteinowe mucyny.",
+   "Oddaje produkt do światła jelita.",
+   "Uwalnia produkt po stronie podstawnej.",
+   "Leży w nabłonku jelita."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Hormony peptydowe to domena komórek enteroendokrynowych.",
+   "Mucyny są produktem komórek kubkowych.",
+   "Śluz trafia do światła.",
+   "Hormon idzie ku tkance.",
+   "Obie są komórkami nabłonka."
+  ],
+  "str": "338",
+  "trud": 2,
+  "fakty": [
+   "CD-105",
+   "CD-109"
+  ]
+ },
+ {
+  "id": "p-jc-dokrewne-3",
+  "karta": "k-jc-dokrewne",
+  "typ": "ocen",
+  "p": "Komórki enteroendokrynowe jelita cienkiego:",
+  "odp": [
+   "Spotyka się je wyłącznie w dwunastnicy.",
+   "Wydzielają hormony o budowie peptydowej.",
+   "Monitorują stężenie niektórych składników, na przykład cukrów.",
+   "Receptory mają wyłącznie na powierzchni podstawnej."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: są rozsiane po całym jelicie cienkim.",
+   "Prawda: to hormony peptydowe.",
+   "Prawda: na tej podstawie sterują wydzielaniem hormonu.",
+   "Fałsz: chemoreceptory leżą na szczycie, od strony światła."
+  ],
+  "str": "338, 341",
+  "trud": 2,
+  "fakty": [
+   "CD-104",
+   "CD-105",
+   "CD-107",
+   "CD-108"
+  ]
+ },
+ {
+  "id": "p-jc-kosmek-naczynia-1",
+  "karta": "k-jc-kosmek-naczynia",
+  "typ": "kolokwium",
+  "p": "Które zdanie o środku kosmka jelitowego jest prawdziwe?",
+  "odp": [
+   "Naczynia włosowate rdzenia kosmka mają ciągłą ścianę.",
+   "Rdzeń kosmka tworzy tkanka łączna zbita blaszki właściwej.",
+   "Włókna mięśniowe w rdzeniu kosmka są poprzecznie prążkowane.",
+   "Lakteal w osi kosmka to włosowate naczynie krwionośne."
+  ],
+  "ef": [
+   "wszystkie są niepoprawne",
+   "A i C są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Fałsz: ich ściana jest porowata.",
+   "Fałsz: to tkanka łączna luźna.",
+   "Fałsz: to mięśnie gładkie.",
+   "Fałsz: to naczynie limfatyczne.",
+   "Prawda: każde z czterech zdań zawiera błąd.",
+   "Fałsz: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "335–336",
+  "trud": 2,
+  "fakty": [
+   "CD-034",
+   "CD-036"
+  ]
+ },
+ {
+  "id": "p-jc-kosmek-naczynia-2",
+  "karta": "k-jc-kosmek-naczynia",
+  "typ": "wyjatek",
+  "p": "Który element NIE należy do rdzenia kosmka?",
+  "odp": [
+   "fibroblasty",
+   "komórki plazmatyczne",
+   "gruczoły dwunastnicze",
+   "miocyty gładkie"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fibroblasty należą do rdzenia.",
+   "Plazmocyty należą do rdzenia.",
+   "Gruczoły Brunnera leżą w dwunastnicy, nie w rdzeniu kosmka.",
+   "Włókna mięśni gładkich przebiegają przez rdzeń."
+  ],
+  "str": "335, 340",
+  "trud": 1,
+  "fakty": [
+   "CD-034"
+  ]
+ },
+ {
+  "id": "p-jc-kosmek-naczynia-3",
+  "karta": "k-jc-kosmek-naczynia",
+  "typ": "ocen",
+  "p": "Naczynia i komórki w środku kosmka:",
+  "odp": [
+   "Lakteal to włosowate naczynie limfatyczne.",
+   "Naczynia włosowate krwionośne w rdzeniu są porowate.",
+   "W rdzeniu są limfocyty i komórki plazmatyczne.",
+   "Rdzeń jest przedłużeniem blaszki właściwej."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: naczynie chłonne w osi kosmka.",
+   "Prawda: ściana z porami.",
+   "Prawda: obie grupy komórek.",
+   "Prawda: tkanka łączna luźna z blaszki właściwej."
+  ],
+  "str": "335",
+  "trud": 2,
+  "fakty": [
+   "CD-032",
+   "CD-035",
+   "CD-036"
+  ]
+ },
+ {
+  "id": "p-jc-blaszka-1",
+  "karta": "k-jc-blaszka",
+  "typ": "kolokwium",
+  "p": "Co wywołuje rytmiczne ruchy kosmków?",
+  "odp": [
+   "Miocyty z blaszki mięśniowej błony śluzowej.",
+   "Miocyty z błony mięśniowej ściany jelita.",
+   "Włókna prążkowane z blaszki mięśniowej śluzówki.",
+   "Miocyty z blaszki mięśniowej, sterowane splotem Auerbacha."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: to one poruszają kosmkami.",
+   "Fałsz: pochodzą z mięśniówki śluzówki.",
+   "Fałsz: są to mięśnie gładkie.",
+   "Fałsz: steruje nimi splot Meissnera.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "340",
+  "trud": 2,
+  "fakty": [
+   "CD-137"
+  ]
+ },
+ {
+  "id": "p-jc-blaszka-2",
+  "karta": "k-jc-blaszka",
+  "typ": "ocen",
+  "p": "Ruch kosmków i fałdów:",
+  "odp": [
+   "Ruch kosmków zmniejsza wydajność wchłaniania.",
+   "Ruch fałdów zatrzymuje chłonkę w laktealach.",
+   "Ruchem kosmków steruje splot Auerbacha.",
+   "Mięśniówka śluzówki nie porusza fałdami okrężnymi."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: ruch kosmków zwiększa wydajność.",
+   "Fałsz: pomaga jej płynąć dalej.",
+   "Fałsz: robi to splot Meissnera.",
+   "Fałsz: wywołuje miejscowe ruchy fałdów."
+  ],
+  "str": "340, 348",
+  "trud": 3,
+  "fakty": [
+   "CD-138",
+   "CD-139",
+   "CD-140",
+   "CD-284"
+  ]
+ },
+ {
+  "id": "p-jc-enterocyt-1",
+  "karta": "k-jc-enterocyt",
+  "typ": "kolokwium",
+  "p": "Który opis pasuje do enterocytu?",
+  "odp": [
+   "Niska walcowata komórka z owalnym jądrem przy podstawie.",
+   "Wysoka walcowata komórka z owalnym jądrem przy szczycie.",
+   "Wysoka sześcienna komórka z owalnym jądrem przy podstawie.",
+   "Wysoka walcowata komórka z owalnym jądrem przy podstawie."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: enterocyt jest wysoki.",
+   "Fałsz: jądro leży przy podstawie.",
+   "Fałsz: jest walcowaty.",
+   "Prawda: tak wygląda enterocyt.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "335",
+  "trud": 1,
+  "fakty": [
+   "CD-041"
+  ]
+ },
+ {
+  "id": "p-jc-enterocyt-2",
+  "karta": "k-jc-enterocyt",
+  "typ": "ocen",
+  "p": "Rąbek i powierzchnia enterocytu:",
+  "odp": [
+   "Rąbek prążkowany i szczoteczkowy to ta sama struktura.",
+   "W mikroskopie elektronowym rąbek okazuje się rzędem rzęsek.",
+   "Mikrokosmki rąbka pokrywa glikokaliks.",
+   "Rąbek leży przy podstawie komórki."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: dwie nazwy jednej rzeczy.",
+   "Fałsz: to gęsto upakowane mikrokosmki.",
+   "Prawda: powłoka na mikrokosmkach.",
+   "Fałsz: pokrywa szczyt komórki, od strony światła."
+  ],
+  "str": "335, 337",
+  "trud": 2,
+  "fakty": [
+   "CD-042",
+   "CD-050"
+  ]
+ },
+ {
+  "id": "p-jc-enterocyt-3",
+  "karta": "k-jc-enterocyt",
+  "typ": "wyjatek",
+  "p": "Które zdanie o komórce kubkowej jest fałszywe?",
+  "odp": [
+   "Mucyny uwadniają się już wewnątrz komórki.",
+   "Wydziela glikoproteinowe mucyny.",
+   "Powstający śluz zwilża i chroni nabłonek.",
+   "Leży rozproszona między enterocytami."
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Uwodnienie następuje dopiero w świetle jelita.",
+   "To prawda: mucyny są glikoproteinowe.",
+   "To prawda: taka jest rola śluzu.",
+   "To prawda: komórki kubkowe są rozproszone."
+  ],
+  "str": "338",
+  "trud": 2,
+  "fakty": [
+   "CD-090",
+   "CD-091"
+  ]
+ },
+ {
+  "id": "p-jc-enterocyt-4",
+  "karta": "k-jc-enterocyt",
+  "typ": "kolokwium",
+  "p": "Jak w nabłonku kosmka widać limfocyt śródnabłonkowy?",
+  "odp": [
+   "Jako duże, owalne jądro między enterocytami.",
+   "Jako małe, kuliste jądro między enterocytami.",
+   "Jako małe, kuliste jądro pod błoną podstawną.",
+   "Jako małe, kuliste jądro w świetle krypty."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: tak wygląda jądro enterocytu.",
+   "Prawda: małe okrągłe jądro.",
+   "Fałsz: ten limfocyt leży w nabłonku.",
+   "Fałsz: leży między komórkami nabłonka.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "338",
+  "trud": 2,
+  "fakty": [
+   "CD-085"
+  ]
+ },
+ {
+  "id": "p-jc-mikrokosmki-1",
+  "karta": "k-jc-mikrokosmki",
+  "typ": "liczba",
+  "p": "Ile razy kosmki zwiększają powierzchnię wchłaniania?",
+  "odp": [
+   "10 razy",
+   "3 razy",
+   "20 razy",
+   "200 razy"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Zgadza się: kosmki dają mnożnik 10.",
+   "Trzykrotnie zwiększają ją fałdy okrężne.",
+   "Dwudziestokrotnie zwiększają mikrokosmki.",
+   "200 to metry kwadratowe całej powierzchni."
+  ],
+  "str": "337",
+  "trud": 2,
+  "fakty": [
+   "CD-059"
+  ]
+ },
+ {
+  "id": "p-jc-mikrokosmki-2",
+  "karta": "k-jc-mikrokosmki",
+  "typ": "ocen",
+  "p": "Trzy piętra powierzchni jelita cienkiego:",
+  "odp": [
+   "Fałdy okrężne zwiększają ją trzykrotnie.",
+   "Mikrokosmki zwiększają ją dwudziestokrotnie.",
+   "Łączna powierzchnia przekracza 200 m².",
+   "Kosmki mają mniejszy mnożnik niż mikrokosmki."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: mnożnik fałdów to 3.",
+   "Prawda: mnożnik mikrokosmków to 20.",
+   "Prawda: ponad 200 metrów kwadratowych.",
+   "Prawda: kosmki 10, mikrokosmki 20."
+  ],
+  "str": "337",
+  "trud": 3,
+  "fakty": [
+   "CD-058",
+   "CD-060",
+   "CD-061"
+  ]
+ },
+ {
+  "id": "p-jc-mikrokosmki-3",
+  "karta": "k-jc-mikrokosmki",
+  "typ": "kolokwium",
+  "p": "Co tworzy rdzeń mikrokosmka enterocytu?",
+  "odp": [
+   "Rdzeń mikrokosmka zawiera miocyty gładkie.",
+   "Rdzeń mikrokosmka zawiera mikrotubule rzęski.",
+   "Rdzeń mikrokosmka zawiera włókna kolagenowe.",
+   "Rdzeń mikrokosmka zawiera filamenty aktynowe."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: to nie komórki, lecz filamenty aktyny.",
+   "Fałsz: zawiera filamenty aktynowe.",
+   "Fałsz: zawiera filamenty aktynowe.",
+   "Prawda: to włókna aktyny.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "337",
+  "trud": 2,
+  "fakty": [
+   "CD-054"
+  ]
+ },
+ {
+  "id": "p-jc-mikrokosmki-4",
+  "karta": "k-jc-mikrokosmki",
+  "typ": "liczba",
+  "p": "Czego dotyczy liczba około 200 milionów?",
+  "odp": [
+   "mikrokosmków na jednym enterocycie",
+   "enterocytów w jednej krypcie",
+   "kosmków w całej dwunastnicy",
+   "mikrokosmków na 1 mm² błony śluzowej"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Na jednym enterocycie jest ich około 3000.",
+   "Tej liczby nie przypisano enterocytom w krypcie.",
+   "Tej liczby nie przypisano kosmkom.",
+   "Zgadza się: tyle przypada na milimetr kwadratowy."
+  ],
+  "str": "337",
+  "trud": 3,
+  "fakty": [
+   "CD-056"
+  ]
+ },
+ {
+  "id": "p-jc-cukry-bialka-1",
+  "karta": "k-jc-cukry-bialka",
+  "typ": "kolokwium",
+  "p": "Skąd pochodzą i gdzie działają disacharydazy rąbka?",
+  "odp": [
+   "Wydzielają je enterocyty, a działają w glikokaliksie.",
+   "Wydziela je trzustka, a działają w glikokaliksie.",
+   "Wydzielają je enterocyty, a działają w świetle krypt.",
+   "Wydzielają je komórki kubkowe, a działają w glikokaliksie."
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: enzymy rąbka enterocytów.",
+   "Fałsz: wydzielają je enterocyty.",
+   "Fałsz: działają w glikokaliksie.",
+   "Fałsz: źródłem są enterocyty.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "337",
+  "trud": 2,
+  "fakty": [
+   "CD-063",
+   "CD-064"
+  ]
+ },
+ {
+  "id": "p-jc-cukry-bialka-2",
+  "karta": "k-jc-cukry-bialka",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę dwucukru od światła jelita do krwi.",
+  "odp": [
+   "Disacharydaza w glikokaliksie tnie dwucukier.",
+   "Cukier prosty wchodzi aktywnie do enterocytu.",
+   "Cukier przechodzi przez cytoplazmę.",
+   "Cukier wychodzi przez powierzchnię podstawną.",
+   "Przejmują go naczynia włosowate."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Najpierw rozkład, potem wejście, transcytoza, wyjście dołem i krew."
+  ],
+  "str": "337, 348",
+  "trud": 1,
+  "fakty": [
+   "CD-068"
+  ]
+ },
+ {
+  "id": "p-jc-cukry-bialka-3",
+  "karta": "k-jc-cukry-bialka",
+  "typ": "roznica",
+  "p": "Cukry i aminokwasy czy lipidy?",
+  "z": [
+   "cukry i aminokwasy",
+   "lipidy"
+  ],
+  "odp": [
+   "Wchodzą do enterocytu transportem aktywnym.",
+   "Wnikają z miceli dyfuzją bierną.",
+   "Uwalniane są przez powierzchnię podstawną.",
+   "W komórce są ponownie składane w triglicerydy."
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Aktywnie wchodzą cukry i aminokwasy.",
+   "Dyfuzja bierna dotyczy lipidów.",
+   "Cukry i aminokwasy wychodzą podstawą.",
+   "Resynteza dotyczy produktów tłuszczowych."
+  ],
+  "str": "337–338",
+  "trud": 2,
+  "fakty": [
+   "CD-063",
+   "CD-068"
+  ]
+ },
+ {
+  "id": "p-jc-tluszcze-1",
+  "karta": "k-jc-tluszcze",
+  "typ": "kolokwium",
+  "p": "Jak lipidy z miceli wnikają do enterocytu?",
+  "odp": [
+   "Dyfuzją bierną jako nierozłożone triglicerydy.",
+   "Wyłącznie z udziałem transportu aktywnego.",
+   "Dyfuzją bierną oraz z udziałem transportu błonowego.",
+   "Dyfuzją bierną przez szczeliny między komórkami."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: wchodzą produkty rozkładu.",
+   "Fałsz: dyfuzją bierną i transportem błonowym.",
+   "Prawda: dwa sposoby wejścia.",
+   "Fałsz: przez błonę mikrokosmków.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "337",
+  "trud": 2,
+  "fakty": [
+   "CD-074",
+   "CD-075"
+  ]
+ },
+ {
+  "id": "p-jc-tluszcze-2",
+  "karta": "k-jc-tluszcze",
+  "typ": "ocen",
+  "p": "Trawienie i wejście tłuszczów:",
+  "odp": [
+   "Lipidy rozkładają wyłącznie lipazy trzustkowe.",
+   "Produkty tego rozkładu to m.in. monoglicerydy.",
+   "Triglicerydy odbudowuje siateczka śródplazmatyczna szorstka.",
+   "Sole żółciowe rozkładają tłuszcz na cukry proste."
+  ],
+  "ok": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: działają także lipazy żołądkowe.",
+   "Prawda: także glicerol i kwasy tłuszczowe.",
+   "Fałsz: resynteza zachodzi w siateczce gładkiej.",
+   "Fałsz: sole żółciowe jedynie emulgują tłuszcz."
+  ],
+  "str": "337–338",
+  "trud": 3,
+  "fakty": [
+   "CD-070",
+   "CD-076"
+  ]
+ },
+ {
+  "id": "p-jc-tluszcze-3",
+  "karta": "k-jc-tluszcze",
+  "typ": "wyjatek",
+  "p": "Która czynność NIE dzieje się w świetle jelita?",
+  "odp": [
+   "rozkład tłuszczu przez lipazy",
+   "powstawanie miceli",
+   "emulgowanie przez sole żółciowe",
+   "ponowna synteza triglicerydów"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Lipazy działają w świetle.",
+   "Micele powstają w świetle.",
+   "Emulgowanie zachodzi w świetle.",
+   "Resynteza zachodzi w siateczce gładkiej enterocytu."
+  ],
+  "str": "337–338",
+  "trud": 1,
+  "fakty": [
+   "CD-070",
+   "CD-076"
+  ]
+ },
+ {
+  "id": "p-jc-chylomikrony-1",
+  "karta": "k-jc-chylomikrony",
+  "typ": "kolokwium",
+  "p": "Które zdania o chylomikronach są prawdziwe?",
+  "odp": [
+   "Chylomikrony powstają w aparacie Golgiego.",
+   "Chylomikrony opuszczają enterocyt przez powierzchnię szczytową.",
+   "Triglicerydy do nich odbudowuje siateczka gładka.",
+   "Triglicerydy do nich odbudowuje siateczka szorstka."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: tam łączą się z apoproteinami.",
+   "Fałsz: wychodzą podstawno-bocznie.",
+   "Prawda: resynteza w siateczce gładkiej.",
+   "Fałsz: robi to siateczka gładka.",
+   "Prawda: poprawne są właśnie zdania A i C.",
+   "Fałsz: zdania A i C są poprawne."
+  ],
+  "str": "338–339",
+  "trud": 2,
+  "fakty": [
+   "CD-077",
+   "CD-078"
+  ]
+ },
+ {
+  "id": "p-jc-chylomikrony-2",
+  "karta": "k-jc-chylomikrony",
+  "typ": "kolejnosc",
+  "p": "Ułóż etapy powstawania i wyjścia chylomikronu.",
+  "odp": [
+   "Triglicerydy powstają w siateczce gładkiej.",
+   "Z apoproteinami tworzą kompleksy w aparacie Golgiego.",
+   "Pęcherzyki płyną do błony bocznej.",
+   "Egzocytoza wyrzuca chylomikrony z komórki.",
+   "Chylomikrony wędrują do blaszki właściwej."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Od siateczki gładkiej przez Golgiego do błony bocznej i blaszki."
+  ],
+  "str": "338–339",
+  "trud": 1,
+  "fakty": [
+   "CD-077",
+   "CD-078"
+  ]
+ },
+ {
+  "id": "p-jc-chylomikrony-3",
+  "karta": "k-jc-chylomikrony",
+  "typ": "ocen",
+  "p": "Chylomikrony:",
+  "odp": [
+   "To kompleksy lipidów i białek.",
+   "Ich białkowymi składnikami są apoproteiny.",
+   "Komórka uwalnia je egzocytozą z boku.",
+   "Są tym samym co micele w świetle jelita."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: lipidy i białka razem.",
+   "Prawda: tłuszcz łączy się z apoproteinami.",
+   "Prawda: wypuszczenie pęcherzyków z boku.",
+   "Fałsz: micele powstają w świetle z udziałem soli żółciowych."
+  ],
+  "str": "338–339",
+  "trud": 2,
+  "fakty": [
+   "CD-116",
+   "CD-077",
+   "CD-078"
+  ]
+ },
+ {
+  "id": "p-jc-dwie-drogi-1",
+  "karta": "k-jc-dwie-drogi",
+  "typ": "kolokwium",
+  "p": "Którędy odpływa większość chylomikronów z kosmka?",
+  "odp": [
+   "Głównie naczyniami włosowatymi do krwi.",
+   "Głównie laktealem w osi kosmka.",
+   "Wyłącznie laktealem w osi kosmka.",
+   "Głównie laktealem w błonie mięśniowej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: głównie do chłonki.",
+   "Prawda: większość, nie wszystkie.",
+   "Fałsz: większość, nie wyłącznie tak.",
+   "Fałsz: lakteal leży w kosmku.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "337–339",
+  "trud": 1,
+  "fakty": [
+   "CD-283"
+  ]
+ },
+ {
+  "id": "p-jc-dwie-drogi-2",
+  "karta": "k-jc-dwie-drogi",
+  "typ": "roznica",
+  "p": "Naczynia włosowate krwionośne czy lakteal?",
+  "z": [
+   "naczynia krwionośne",
+   "lakteal"
+  ],
+  "odp": [
+   "Odbierają cukry proste.",
+   "Odbierają aminokwasy.",
+   "Zbiera większość chylomikronów.",
+   "Leży w rdzeniu kosmka."
+  ],
+  "ok": [
+   0,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Cukry idą do krwi.",
+   "Aminokwasy idą do krwi.",
+   "Chylomikrony trafiają głównie do chłonki.",
+   "Oba układy są w rdzeniu kosmka."
+  ],
+  "str": "335, 337, 348",
+  "trud": 2,
+  "fakty": [
+   "CD-283"
+  ]
+ },
+ {
+  "id": "p-jc-dwie-drogi-3",
+  "karta": "k-jc-dwie-drogi",
+  "typ": "ocen",
+  "p": "Drogi z enterocytu:",
+  "odp": [
+   "Cukry proste i aminokwasy idą głównie laktealem.",
+   "Wszystkie bez wyjątku chylomikrony trafiają do lakteala.",
+   "Aminokwasy z enterocytu przejmują naczynia włosowate kosmka.",
+   "Aminokwasy opuszczają enterocyt od strony światła."
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: odbierają je naczynia włosowate krwionośne.",
+   "Fałsz: trafia tam większość, nie wszystkie.",
+   "Prawda: trafiają do krwi.",
+   "Fałsz: wychodzą powierzchnią podstawną."
+  ],
+  "str": "337–339",
+  "trud": 3,
+  "fakty": [
+   "CD-283"
+  ]
+ },
+ {
+  "id": "p-jc-paneth-1",
+  "karta": "k-jc-paneth",
+  "typ": "kolokwium",
+  "p": "Co zawierają ziarnistości komórek Panetha?",
+  "odp": [
+   "Zawierają lizozym i fosfolipazę A2.",
+   "Zawierają defensyny.",
+   "Zawierają mucyny.",
+   "Zawierają pepsynogen."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: oba są w ziarnach.",
+   "Prawda: trzeci składnik ziaren.",
+   "Fałsz: mucyny wydzielają komórki kubkowe.",
+   "Fałsz: nie jest ich produktem.",
+   "Prawda: poprawne są właśnie zdania A i B.",
+   "Fałsz: zdania A i B są poprawne."
+  ],
+  "str": "338",
+  "trud": 3,
+  "fakty": [
+   "CD-098",
+   "CD-099",
+   "CD-100"
+  ]
+ },
+ {
+  "id": "p-jc-paneth-2",
+  "karta": "k-jc-paneth",
+  "typ": "ocen",
+  "p": "Komórki Panetha:",
+  "odp": [
+   "Leżą w podstawnej części krypt.",
+   "Leżą nad komórkami macierzystymi.",
+   "Są egzokrynne i mają kwasochłonne ziarnistości.",
+   "Należą do odporności nabytej, czyli swoistej."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: dno krypty.",
+   "Fałsz: leżą poniżej komórek macierzystych.",
+   "Prawda: wydzielina z dużych kwasochłonnych ziaren.",
+   "Fałsz: są ważne w odporności wrodzonej."
+  ],
+  "str": "338",
+  "trud": 2,
+  "fakty": [
+   "CD-093",
+   "CD-094",
+   "CD-095",
+   "CD-096",
+   "CD-102",
+   "CD-282"
+  ]
+ },
+ {
+  "id": "p-jc-paneth-3",
+  "karta": "k-jc-paneth",
+  "typ": "kolokwium",
+  "p": "Czego spodziewać się po wyraźnym ubytku komórek Panetha?",
+  "odp": [
+   "Cieńszego glikokaliksu enterocytów.",
+   "Mniejszej ilości śluzu w jelicie.",
+   "Większej liczby bakterii w jelicie.",
+   "Słabszego rozkładu tłuszczów."
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: glikokaliks należy do enterocytów.",
+   "Fałsz: śluz dają komórki kubkowe.",
+   "Prawda: słabnie rozkładanie drobnoustrojów.",
+   "Fałsz: tłuszcze trawią lipazy.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "338, 340",
+  "trud": 1,
+  "fakty": [
+   "CD-101",
+   "CD-102"
+  ]
+ },
+ {
+  "id": "p-jc-paneth-4",
+  "karta": "k-jc-paneth",
+  "typ": "ocen",
+  "p": "Działanie wydzieliny komórek Panetha:",
+  "odp": [
+   "Jej składniki wzmacniają błonę drobnoustrojów.",
+   "Oszczędza ściany komórkowe bakterii.",
+   "Komórki te nie wpływają na otoczenie krypt.",
+   "Ziarnistości leżą przy podstawie komórki."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: wiążą się z nią i ją rozkładają.",
+   "Fałsz: rozkłada także ściany bakterii.",
+   "Fałsz: regulują mikrośrodowisko krypt.",
+   "Fałsz: leżą w szczytowej części cytoplazmy."
+  ],
+  "str": "338",
+  "trud": 2,
+  "fakty": [
+   "CD-097",
+   "CD-101",
+   "CD-103"
+  ]
+ },
+ {
+  "id": "p-jc-macierzyste-1",
+  "karta": "k-jc-macierzyste",
+  "typ": "kolokwium",
+  "p": "Które zdanie o odnowie nabłonka jelita cienkiego jest prawdziwe?",
+  "odp": [
+   "Komórki powstają w kryptach i przesuwają się na kosmki.",
+   "Komórki powstają na kosmkach i przesuwają się do krypt.",
+   "Komórki powstają w kryptach i złuszczają się u ich dna.",
+   "Komórki powstają w grudkach i przesuwają się na kosmki."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: taki jest kierunek.",
+   "Fałsz: kierunek jest odwrotny.",
+   "Fałsz: złuszczają się na szczycie kosmka.",
+   "Fałsz: powstają w kryptach.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "335, 340, 348",
+  "trud": 1,
+  "fakty": [
+   "CD-040",
+   "CD-281"
+  ]
+ },
+ {
+  "id": "p-jc-macierzyste-2",
+  "karta": "k-jc-macierzyste",
+  "typ": "wyjatek",
+  "p": "Która komórka NIE wędruje z krypty w górę kosmka?",
+  "odp": [
+   "enterocyt",
+   "komórka Panetha",
+   "komórka kubkowa",
+   "komórka enteroendokrynowa"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Enterocyty wspinają się na kosmek.",
+   "Panetha zostaje na dnie gruczołu.",
+   "Komórki kubkowe wspinają się na kosmek.",
+   "Enteroendokrynowe też opuszczają kryptę."
+  ],
+  "str": "340, 348",
+  "trud": 2,
+  "fakty": [
+   "CD-281"
+  ]
+ },
+ {
+  "id": "p-jc-macierzyste-3",
+  "karta": "k-jc-macierzyste",
+  "typ": "ocen",
+  "p": "Komórki macierzyste i ich potomstwo:",
+  "odp": [
+   "Są pluripotentne i tkwią w nabłonku krypt.",
+   "Dają głównie komórki kubkowe i enterocyty.",
+   "Nabłonek pokrywający kosmki jest jednowarstwowy walcowaty.",
+   "W kryptach są też komórki już zróżnicowane."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: pluripotentne, w kryptach.",
+   "Prawda: to główne potomstwo.",
+   "Prawda: jedna warstwa walcowatych komórek.",
+   "Prawda: obok macierzystych."
+  ],
+  "str": "335, 348",
+  "trud": 2,
+  "fakty": [
+   "CD-031",
+   "CD-040",
+   "CD-281"
+  ]
+ },
+ {
+  "id": "p-jc-malt-1",
+  "karta": "k-jc-malt",
+  "typ": "kolokwium",
+  "p": "Które zdania o komórce M są prawdziwe?",
+  "odp": [
+   "Komórka M ma kieszonkę w części podstawno-bocznej.",
+   "W kieszonce komórki M są limfocyty i makrofagi.",
+   "Komórki M występują głównie w jelicie czczym.",
+   "Komórka M ma kieszonkę w części szczytowej."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: błona wpukla się od tej strony.",
+   "Prawda: tam leżą komórki odpornościowe.",
+   "Fałsz: głównie w jelicie krętym.",
+   "Fałsz: jest podstawno-boczna.",
+   "Prawda: poprawne są właśnie zdania A i B.",
+   "Fałsz: zdania A i B są poprawne."
+  ],
+  "str": "340",
+  "trud": 3,
+  "fakty": [
+   "CD-131",
+   "CD-132"
+  ]
+ },
+ {
+  "id": "p-jc-malt-2",
+  "karta": "k-jc-malt",
+  "typ": "ocen",
+  "p": "Komórki M i ich położenie:",
+  "odp": [
+   "Występują głównie w jelicie krętym.",
+   "Pokrywają grudki chłonne i kępki Peyera.",
+   "Przenoszą drobnoustroje przez nabłonek.",
+   "Ich pobieranie drobnoustrojów nie ma znaczenia dla obrony."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: głównie, nie wyłącznie.",
+   "Prawda: leżą w śluzówce nad grudkami.",
+   "Prawda: to ich specjalizacja.",
+   "Fałsz: to ważna część obrony śluzówki."
+  ],
+  "str": "340",
+  "trud": 2,
+  "fakty": [
+   "CD-128",
+   "CD-129",
+   "CD-130",
+   "CD-133"
+  ]
+ },
+ {
+  "id": "p-jc-malt-3",
+  "karta": "k-jc-malt",
+  "typ": "kolokwium",
+  "p": "Które zdania o kępkach Peyera są prawdziwe?",
+  "odp": [
+   "Kępki Peyera to skupiska grudek w dwunastnicy.",
+   "Kępki Peyera to skupiska grudek w jelicie krętym.",
+   "Kępki Peyera leżą pod komórkami kubkowymi.",
+   "Kępki Peyera leżą pod komórkami M."
+  ],
+  "ef": [
+   "wszystkie są niepoprawne",
+   "B i D są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: są w jelicie krętym.",
+   "Prawda: duże skupiska grudek chłonnych.",
+   "Fałsz: pod komórkami M.",
+   "Prawda: komórki M je pokrywają.",
+   "Fałsz: zdania B i D są poprawne.",
+   "Prawda: poprawne są właśnie zdania B i D."
+  ],
+  "str": "342",
+  "trud": 1,
+  "fakty": [
+   "CD-158",
+   "CD-159",
+   "CD-160"
+  ]
+ },
+ {
+  "id": "p-jc-crohn-1",
+  "karta": "k-jc-crohn",
+  "typ": "roznica",
+  "p": "Celiakia czy choroba Crohna?",
+  "z": [
+   "celiakia",
+   "Crohn"
+  ],
+  "odp": [
+   "Reakcja przeciw glutenowi lub innym białkom zbóż.",
+   "Przyczyna słabo poznana: geny, środowisko, odporność.",
+   "Upośledza wchłanianie.",
+   "Zapalenie może objąć wszystkie warstwy ściany.",
+   "Najczęściej zajmuje jelito kręte lub okrężnicę.",
+   "Niszczy kosmki, co daje zespół złego wchłaniania."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Gluten to przyczyna celiakii.",
+   "Tak opisano chorobę Crohna.",
+   "Obie choroby mogą upośledzać wchłanianie.",
+   "To cecha Crohna.",
+   "To typowe miejsce Crohna.",
+   "Uszkodzenie kosmków to opis celiakii."
+  ],
+  "str": "335, 342",
+  "trud": 2,
+  "fakty": [
+   "CD-172",
+   "CD-174",
+   "CD-176",
+   "CD-293",
+   "CD-294",
+   "CD-292"
+  ]
+ },
+ {
+  "id": "p-jc-crohn-2",
+  "karta": "k-jc-crohn",
+  "typ": "kolokwium",
+  "p": "Które zdanie o celiakii jest prawdziwe?",
+  "odp": [
+   "Celiakia to przewlekłe zaburzenie błony śluzowej jelita grubego.",
+   "Przyczyną celiakii jest zakażenie bakteriami z pszenicy.",
+   "Celiakia wydłuża kosmki i upośledza wchłanianie.",
+   "Stan zapalny w celiakii uszkadza enterocyty i zwiększa wchłanianie."
+  ],
+  "ef": [
+   "wszystkie są niepoprawne",
+   "A i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Fałsz: dotyczy jelita cienkiego.",
+   "Fałsz: to reakcja immunologiczna na białka.",
+   "Fałsz: kosmki są uszkadzane lub niszczone.",
+   "Fałsz: wchłanianie maleje.",
+   "Prawda: każde z czterech zdań zawiera błąd.",
+   "Fałsz: żadne z czterech zdań nie jest prawdziwe."
+  ],
+  "str": "335",
+  "trud": 1,
+  "fakty": [
+   "CD-291",
+   "CD-292",
+   "CD-295"
+  ]
+ },
+ {
+  "id": "p-jc-crohn-3",
+  "karta": "k-jc-crohn",
+  "typ": "ocen",
+  "p": "Choroba Leśniowskiego-Crohna:",
+  "odp": [
+   "To przewlekła choroba zapalna jelit.",
+   "Cechuje ją osłabiona aktywność limfocytów.",
+   "Zapalenie zawsze ogranicza się do błony śluzowej.",
+   "Nie powoduje biegunki ani krwawień."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: przewlekłe zapalenie.",
+   "Fałsz: limfocyty są nadmiernie aktywne.",
+   "Fałsz: może zająć jedną lub wszystkie warstwy.",
+   "Fałsz: daje ból, krwawienia i biegunkę."
+  ],
+  "str": "342",
+  "trud": 2,
+  "fakty": [
+   "CD-171",
+   "CD-175",
+   "CD-176",
+   "CD-177"
+  ]
+ },
+ {
+  "id": "p-d-tab-cienkie-1",
+  "karta": "k-d-tab-cienkie",
+  "typ": "kolokwium",
+  "p": "Na preparacie widać gruczoły śluzowe w podśluzówce i kosmki. To:",
+  "odp": [
+   "okrężnica",
+   "jelito czcze",
+   "jelito kręte",
+   "dwunastnica"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: okrężnica nie ma kosmków.",
+   "Fałsz: nie ma takiego wyróżnika.",
+   "Fałsz: poznaje się je po kępkach Peyera.",
+   "Prawda: gruczoły Brunnera wskazują dwunastnicę.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "340, 347",
+  "trud": 1,
+  "fakty": [
+   "CD-022"
+  ]
+ },
+ {
+  "id": "p-d-tab-cienkie-2",
+  "karta": "k-d-tab-cienkie",
+  "typ": "roznica",
+  "p": "Dwunastnica czy jelito kręte?",
+  "z": [
+   "dwunastnica",
+   "kręte"
+  ],
+  "odp": [
+   "Gruczoły dwunastnicze w podśluzówce.",
+   "Duże kępki Peyera.",
+   "Kosmki i krypty w śluzówce.",
+   "Komórki M pokrywają grudki chłonne."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "Brunnera mają dwunastnica.",
+   "Kępki Peyera wskazują kręte.",
+   "Oba odcinki je mają.",
+   "To głównie jelito kręte."
+  ],
+  "str": "340, 342",
+  "trud": 2,
+  "fakty": [
+   "CD-022",
+   "CD-270"
+  ]
+ },
+ {
+  "id": "p-d-tab-cienkie-3",
+  "karta": "k-d-tab-cienkie",
+  "typ": "ocen",
+  "p": "Rozpoznawanie odcinków jelita cienkiego:",
+  "odp": [
+   "Mięśniówka dobrze różnicuje wszystkie trzy odcinki.",
+   "Trzy odcinki mają w większości wspólne cechy histologiczne.",
+   "Podśluzówka zawiera większe naczynia krwionośne i limfatyczne.",
+   "Jelito cienkie z zewnątrz okrywa głównie przydanka."
+  ],
+  "ok": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: mięśniówka nie ma cech różnicujących.",
+   "Prawda: dlatego liczą się szczegóły.",
+   "Prawda: tam biegną większe naczynia.",
+   "Fałsz: przeważa błona surowicza."
+  ],
+  "str": "335, 340, 347",
+  "trud": 2,
+  "fakty": [
+   "CD-022",
+   "CD-141",
+   "CD-271",
+   "CD-272"
+  ]
+ },
+ {
+  "id": "p-d-sluzowka-1",
+  "karta": "k-d-sluzowka",
+  "typ": "kolokwium",
+  "p": "Czego NIE ma błona śluzowa jelita grubego?",
+  "odp": [
+   "gruczołów jelitowych",
+   "kosmków",
+   "komórek kubkowych",
+   "komórek absorpcyjnych"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: gruczoły wypełniają całą śluzówkę.",
+   "Prawda: jelito grube nie ma kosmków.",
+   "Fałsz: komórek kubkowych jest dużo.",
+   "Fałsz: kolonocyty są obecne.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "342",
+  "trud": 1,
+  "fakty": [
+   "CD-183",
+   "CD-189"
+  ]
+ },
+ {
+  "id": "p-d-sluzowka-2",
+  "karta": "k-d-sluzowka",
+  "typ": "kolokwium",
+  "p": "Gdzie w jelicie grubym występują większe fałdy?",
+  "odp": [
+   "w kątnicy",
+   "w okrężnicy poprzecznej",
+   "w okrężnicy esowatej",
+   "w odbytnicy"
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: kątnica ma najwyżej płytkie fałdy.",
+   "Fałsz: tu dużych fałdów nie ma.",
+   "Fałsz: także tu nie ma większych fałdów.",
+   "Prawda: odbytnica to wyjątek.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "342",
+  "trud": 2,
+  "fakty": [
+   "CD-184"
+  ]
+ },
+ {
+  "id": "p-d-sluzowka-3",
+  "karta": "k-d-sluzowka",
+  "typ": "liczba",
+  "p": "Jak długie jest jelito grube w porównaniu z cienkim?",
+  "odp": [
+   "więcej niż połowa",
+   "mniej niż jedna trzecia",
+   "dokładnie jedna czwarta",
+   "prawie tyle samo"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Jest dużo krótsze niż połowa.",
+   "Zgadza się: mniej niż jedna trzecia.",
+   "Tak dokładnej wartości nie podano.",
+   "Jelito grube jest wyraźnie krótsze."
+  ],
+  "str": "342",
+  "trud": 3,
+  "fakty": [
+   "CD-185"
+  ]
+ },
+ {
+  "id": "p-d-sluzowka-4",
+  "karta": "k-d-sluzowka",
+  "typ": "ocen",
+  "p": "Gruczoły jelitowe jelita grubego:",
+  "odp": [
+   "Występują na całej długości jelita grubego.",
+   "Są krótkie, proste i cewkowe.",
+   "Są ich miliony.",
+   "Gęsto wypełniają błonę śluzową."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: śluzówkę gęsto wypełniają gruczoły.",
+   "Prawda: proste cewki.",
+   "Prawda: liczone w milionach.",
+   "Prawda: zajmują ją prawie całą."
+  ],
+  "str": "342, 349",
+  "trud": 2,
+  "fakty": [
+   "CD-189",
+   "CD-287"
+  ]
+ },
+ {
+  "id": "p-d-malt-1",
+  "karta": "k-d-malt",
+  "typ": "kolokwium",
+  "p": "Skąd bierze się obfitość tkanki MALT w jelicie grubym?",
+  "odp": [
+   "Z dużej liczby bakterii w tym jelicie.",
+   "Z dużej liczby kosmków w tym jelicie.",
+   "Z dużej liczby komórek Panetha w tym jelicie.",
+   "Z dużej liczby wirusów w tym jelicie."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: liczne bakterie w świetle.",
+   "Fałsz: jelito grube nie ma kosmków.",
+   "Fałsz: tego związku nie ma.",
+   "Fałsz: mowa o bakteriach.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "343",
+  "trud": 1,
+  "fakty": [
+   "CD-202"
+  ]
+ },
+ {
+  "id": "p-d-malt-2",
+  "karta": "k-d-malt",
+  "typ": "ocen",
+  "p": "Tkanka limfatyczna okrężnicy:",
+  "odp": [
+   "W blaszce właściwej jest mnóstwo limfocytów oraz grudki chłonne.",
+   "Grudki nigdy nie przekraczają granicy błony śluzowej.",
+   "Limfocyty można zobaczyć także w obrębie nabłonka.",
+   "Grudki często sięgają do błony podśluzowej."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: dużo limfocytów i grudek.",
+   "Fałsz: często sięgają podśluzówki.",
+   "Prawda: limfocyty siedzą też między komórkami nabłonka.",
+   "Prawda: grudki schodzą w głąb ściany."
+  ],
+  "str": "343, 346",
+  "trud": 2,
+  "fakty": [
+   "CD-200",
+   "CD-201",
+   "CD-257"
+  ]
+ },
+ {
+  "id": "p-d-malt-3",
+  "karta": "k-d-malt",
+  "typ": "wyjatek",
+  "p": "Które zdanie o limfocytach jelita grubego jest fałszywe?",
+  "odp": [
+   "Wiele wolnych limfocytów otacza gruczoły jelitowe.",
+   "Limfocyty trafiają się też w samym nabłonku.",
+   "Grudki chłonne występują w blaszce właściwej.",
+   "Grudki występują tylko w błonie mięśniowej."
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To prawda: blaszka właściwa jest ich pełna.",
+   "To prawda: widać je w nabłonku.",
+   "To prawda: tam leżą grudki.",
+   "Grudki leżą w blaszce właściwej i podśluzówce."
+  ],
+  "str": "343, 346",
+  "trud": 1,
+  "fakty": [
+   "CD-200",
+   "CD-201"
+  ]
+ },
+ {
+  "id": "p-d-wyrostek-1",
+  "karta": "k-d-wyrostek",
+  "typ": "kolokwium",
+  "p": "Które zdanie o wyrostku robaczkowym jest prawdziwe?",
+  "odp": [
+   "Wyrostek intensywnie wchłania i ma ważną tkankę MALT.",
+   "Wyrostek minimalnie wchłania i nie ma tkanki MALT.",
+   "Wyrostek minimalnie wchłania i ma ważną tkankę MALT.",
+   "Wyrostek intensywnie wchłania i nie ma tkanki MALT."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: wchłania minimalnie.",
+   "Fałsz: tkankę MALT ma i to ważną.",
+   "Prawda: oba elementy się zgadzają.",
+   "Fałsz: oba elementy są błędne.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "343",
+  "trud": 1,
+  "fakty": [
+   "CD-203"
+  ]
+ },
+ {
+  "id": "p-d-wyrostek-2",
+  "karta": "k-d-wyrostek",
+  "typ": "roznica",
+  "p": "Wyrostek robaczkowy czy jelito kręte?",
+  "z": [
+   "wyrostek",
+   "kręte"
+  ],
+  "odp": [
+   "Ma prawie zerowe wchłanianie.",
+   "Ma kępki Peyera pod komórkami M.",
+   "Zawiera tkankę limfatyczną błon śluzowych.",
+   "Jest częścią jelita grubego."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Wyrostek wchłania minimalnie.",
+   "Kępki Peyera należą do jelita krętego.",
+   "Obie struktury mają MALT.",
+   "Wyrostek należy do jelita grubego."
+  ],
+  "str": "340, 343",
+  "trud": 2,
+  "fakty": [
+   "CD-203"
+  ]
+ },
+ {
+  "id": "p-d-wyrostek-3",
+  "karta": "k-d-wyrostek",
+  "typ": "ocen",
+  "p": "Trzy miejsca obrony jelit:",
+  "odp": [
+   "Wyrostek jest przedłużeniem kątnicy.",
+   "Wyrostek należy do jelita cienkiego.",
+   "Komórki M leżą przede wszystkim w okrężnicy.",
+   "Grudki okrężnicy często sięgają podśluzówki."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: cienkie przedłużenie kątnicy.",
+   "Fałsz: to część jelita grubego.",
+   "Fałsz: głównie w jelicie krętym.",
+   "Prawda: sięgają w głąb ściany."
+  ],
+  "str": "340, 343–344",
+  "trud": 2,
+  "fakty": [
+   "CD-203"
+  ]
+ },
+ {
+  "id": "p-d-tasmy-1",
+  "karta": "k-d-tasmy",
+  "typ": "kolokwium",
+  "p": "W której warstwie ściany okrężnicy leżą taśmy?",
+  "odp": [
+   "w blaszce właściwej błony śluzowej",
+   "w błonie mięśniowej, w warstwie zewnętrznej podłużnej",
+   "w błonie mięśniowej, w warstwie okrężnej",
+   "w błonie surowiczej"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: taśmy to mięśnie, nie blaszka właściwa.",
+   "Prawda: trzy pasma warstwy podłużnej.",
+   "Fałsz: chodzi o warstwę podłużną.",
+   "Fałsz: surowicza leży na zewnątrz mięśni.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "343",
+  "trud": 2,
+  "fakty": [
+   "CD-205",
+   "CD-206"
+  ]
+ },
+ {
+  "id": "p-d-tasmy-2",
+  "karta": "k-d-tasmy",
+  "typ": "liczba",
+  "p": "Ile taśm mięśniowych ma okrężnica?",
+  "odp": [
+   "dwie",
+   "sześć",
+   "cztery",
+   "trzy"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Pasm jest więcej niż dwa.",
+   "Pasm jest tylko trzy.",
+   "Pasm jest mniej niż cztery.",
+   "Zgadza się: trzy oddzielne pasma."
+  ],
+  "str": "343",
+  "trud": 1,
+  "fakty": [
+   "CD-206"
+  ]
+ },
+ {
+  "id": "p-d-tasmy-3",
+  "karta": "k-d-tasmy",
+  "typ": "ocen",
+  "p": "Ściana okrężnicy z zewnątrz:",
+  "odp": [
+   "Haustra to workowate wypuklenia ułożone w szeregu.",
+   "Taśmy wytwarzają falę przesuwającą kał do odbytnicy.",
+   "Przyczepki sieciowe to grudki tłuszczu na surowiczej.",
+   "Taśmy to pasma mięśni poprzecznie prążkowanych."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: szereg wypukleń ściany.",
+   "Prawda: fala perystaltyczna ku odbytnicy.",
+   "Prawda: drobne, uszypułowane grudki tłuszczu.",
+   "Fałsz: to pasma mięśni gładkich."
+  ],
+  "str": "342–343, 349",
+  "trud": 2,
+  "fakty": [
+   "CD-187",
+   "CD-208",
+   "CD-288"
+  ]
+ },
+ {
+  "id": "p-d-gruczoly-1",
+  "karta": "k-d-gruczoly",
+  "typ": "kolokwium",
+  "p": "Gdzie leżą komórki macierzyste gruczołu jelita grubego?",
+  "odp": [
+   "w środkowej jednej trzeciej gruczołu",
+   "w górnej jednej trzeciej gruczołu",
+   "w dolnej jednej trzeciej gruczołu",
+   "tylko na powierzchni śluzówki"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: nie w środku, lecz u dołu.",
+   "Fałsz: leżą w dolnej części.",
+   "Prawda: dolna jedna trzecia każdego gruczołu.",
+   "Fałsz: nie na powierzchni.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "343",
+  "trud": 2,
+  "fakty": [
+   "CD-196"
+  ]
+ },
+ {
+  "id": "p-d-gruczoly-2",
+  "karta": "k-d-gruczoly",
+  "typ": "ocen",
+  "p": "Komórki gruczołów i powierzchni jelita grubego:",
+  "odp": [
+   "Są wśród nich komórki absorpcyjne.",
+   "Komórek enteroendokrynowych jest najwięcej.",
+   "Komórek kubkowych ubywa w stronę odbytnicy.",
+   "Gruczoły są pozbawione komórek kubkowych."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: kolonocyty.",
+   "Fałsz: enteroendokrynowych jest niewiele.",
+   "Fałsz: ich liczba rośnie w tym kierunku.",
+   "Fałsz: kubkowe wyścielają gruczoły i powierzchnię."
+  ],
+  "str": "342–343",
+  "trud": 2,
+  "fakty": [
+   "CD-190",
+   "CD-195"
+  ]
+ },
+ {
+  "id": "p-d-gruczoly-3",
+  "karta": "k-d-gruczoly",
+  "typ": "wyjatek",
+  "p": "Której komórki nie wymienia się w gruczołach okrężnicy?",
+  "odp": [
+   "komórka Panetha",
+   "komórka kubkowa",
+   "kolonocyt",
+   "komórka enteroendokrynowa"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Komórki Panetha opisuje się w kryptach jelita cienkiego.",
+   "Kubkowe są w gruczołach.",
+   "Kolonocyty są w gruczołach.",
+   "Enteroendokrynowe są, choć nieliczne."
+  ],
+  "str": "342",
+  "trud": 2,
+  "fakty": [
+   "CD-190"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-1",
+  "karta": "k-d-kolonocyt",
+  "typ": "kolokwium",
+  "p": "Na co wskazują poszerzone przestrzenie między kolonocytami?",
+  "odp": [
+   "na aktywne wchłanianie płynów",
+   "na aktywne wydzielanie śluzu",
+   "na trawienie tłuszczów",
+   "na złuszczanie nabłonka"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: oznaka aktywnego wchłaniania płynów.",
+   "Fałsz: śluz dają komórki kubkowe.",
+   "Fałsz: kolonocyty nie trawią tłuszczów.",
+   "Fałsz: to nie jest oznaka złuszczania.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "342",
+  "trud": 2,
+  "fakty": [
+   "CD-193"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-2",
+  "karta": "k-d-kolonocyt",
+  "typ": "ocen",
+  "p": "Kolonocyty:",
+  "odp": [
+   "Są walcowatymi komórkami absorpcyjnymi.",
+   "Pobierają z treści wodę i elektrolity.",
+   "Ich mikrokosmki tworzą równy, gęsty rąbek z glikokaliksem.",
+   "Mają wyłącznie funkcję wydzielniczą."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: walcowate i wchłaniające.",
+   "Prawda: to ich zadanie.",
+   "Fałsz: mikrokosmki są krótkie i nieregularne.",
+   "Fałsz: ich rolą jest wchłanianie."
+  ],
+  "str": "342, 346",
+  "trud": 1,
+  "fakty": [
+   "CD-178",
+   "CD-191"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-3",
+  "karta": "k-d-kolonocyt",
+  "typ": "kolokwium",
+  "p": "W którym narządzie zaburzone odbieranie wody z kału grozi biegunką?",
+  "odp": [
+   "dwunastnica",
+   "jelito kręte",
+   "kanał odbytu",
+   "okrężnica"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: kał tworzy się w jelicie grubym.",
+   "Fałsz: chodzi o jelito grube.",
+   "Fałsz: to nie miejsce odbierania wody.",
+   "Prawda: okrężnica odbiera wodę z treści.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "342",
+  "trud": 1,
+  "fakty": [
+   "CD-178",
+   "CD-191"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-enterocyt-1",
+  "karta": "k-d-kolonocyt-enterocyt",
+  "typ": "roznica",
+  "p": "Enterocyt czy kolonocyt?",
+  "z": [
+   "enterocyt",
+   "kolonocyt"
+  ],
+  "odp": [
+   "Mikrokosmki krótkie i nieregularne.",
+   "Rąbek z glikokaliksem i disacharydazami.",
+   "Szerokie przestrzenie boczne po wchłanianiu płynów.",
+   "Walcowaty kształt i wchłaniająca rola.",
+   "Pracuje głównie przy wodzie i elektrolitach."
+  ],
+  "ok": [
+   1,
+   0,
+   1,
+   2,
+   1
+  ],
+  "dlaczego": [
+   "To opis kolonocytu.",
+   "To enterocyt.",
+   "To kolonocyt.",
+   "Obie komórki są walcowate i wchłaniają.",
+   "To kolonocyt."
+  ],
+  "str": "337, 342",
+  "trud": 2,
+  "fakty": [
+   "CD-192"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-enterocyt-2",
+  "karta": "k-d-kolonocyt-enterocyt",
+  "typ": "kolokwium",
+  "p": "Która cecha wskazuje, że oglądasz kolonocyt, nie enterocyt?",
+  "odp": [
+   "obecność jądra komórkowego",
+   "mikrokosmki krótkie i nieregularne",
+   "walcowaty kształt",
+   "mikrokosmki od strony światła"
+  ],
+  "ef": [
+   "C i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: jądro mają obie komórki.",
+   "Prawda: enterocyt ma gęsty, równy rąbek.",
+   "Fałsz: obie są walcowate.",
+   "Fałsz: mikrokosmki ma każda z nich.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "342",
+  "trud": 2,
+  "fakty": [
+   "CD-192"
+  ]
+ },
+ {
+  "id": "p-d-kolonocyt-enterocyt-3",
+  "karta": "k-d-kolonocyt-enterocyt",
+  "typ": "ocen",
+  "p": "Porównanie komórek wchłaniających:",
+  "odp": [
+   "Enterocyt typowo leży w gruczołach jelita grubego.",
+   "Kolonocyt siedzi wyłącznie na kosmkach.",
+   "Kolonocyt ma enzymy rąbka, a enterocyt ich nie ma.",
+   "Obie komórki powstają z limfocytów."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: to komórka kosmka jelita cienkiego.",
+   "Fałsz: jest w gruczołach i na powierzchni.",
+   "Fałsz: enzymy powierzchniowe ma enterocyt.",
+   "Fałsz: powstają z komórek macierzystych."
+  ],
+  "str": "335, 338, 342",
+  "trud": 2,
+  "fakty": [
+   "CD-192"
+  ]
+ },
+ {
+  "id": "p-d-rak-1",
+  "karta": "k-d-rak",
+  "typ": "kolokwium",
+  "p": "Z jakiej zmiany rozwija się najpierw rak jelita grubego?",
+  "odp": [
+   "z zapalonego uchyłka",
+   "z grudki chłonnej blaszki właściwej",
+   "z żylaka odbytu",
+   "z łagodnego polipa gruczolakowatego"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: uchyłki to przepukliny ściany.",
+   "Fałsz: chodzi o nabłonek, nie o grudki.",
+   "Fałsz: żylaki to poszerzone naczynia.",
+   "Prawda: łagodne polipy nabłonka śluzówki.",
+   "Fałsz: poprawne jest tylko zdanie D.",
+   "Fałsz: zdanie D jest poprawne."
+  ],
+  "str": "343",
+  "trud": 1,
+  "fakty": [
+   "CD-210"
+  ]
+ },
+ {
+  "id": "p-d-rak-2",
+  "karta": "k-d-rak",
+  "typ": "ocen",
+  "p": "Rak i polipy jelita grubego:",
+  "odp": [
+   "Rak jest gruczolakorakiem.",
+   "Polipy zwykle występują w kątnicy i wstępnicy.",
+   "Mało błonnika wydłuża kontakt śluzówki z toksynami.",
+   "Do przesiewu służy m.in. test na krew utajoną w kale."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: typ gruczołowy.",
+   "Fałsz: zwykle w odbytnicy, esicy i dalszej zstępnicy.",
+   "Prawda: mniej stolca, dłuższy kontakt.",
+   "Prawda: obok endoskopii."
+  ],
+  "str": "343",
+  "trud": 2,
+  "fakty": [
+   "CD-209",
+   "CD-211",
+   "CD-213",
+   "CD-215"
+  ]
+ },
+ {
+  "id": "p-d-rak-3",
+  "karta": "k-d-rak",
+  "typ": "kolokwium",
+  "p": "Które badania potwierdzają obecność polipów?",
+  "odp": [
+   "sigmoidoskopia",
+   "test na krew utajoną w kale",
+   "kolonoskopia",
+   "oglądanie samego kanału odbytu"
+  ],
+  "ef": [
+   "wszystkie są niepoprawne",
+   "A i C są poprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Prawda: pozwala potwierdzić polipy.",
+   "Fałsz: wykrywa krew, nie potwierdza polipów.",
+   "Prawda: także potwierdza polipy.",
+   "Fałsz: nie sięga dalej w jelito.",
+   "Fałsz: zdania A i C są poprawne.",
+   "Prawda: poprawne są właśnie zdania A i C."
+  ],
+  "str": "343",
+  "trud": 1,
+  "fakty": [
+   "CD-214"
+  ]
+ },
+ {
+  "id": "p-d-uchylki-1",
+  "karta": "k-d-uchylki",
+  "typ": "kolokwium",
+  "p": "Gdzie powstają uchyłki okrężnicy?",
+  "odp": [
+   "Uchyłki powstają pomiędzy taśmami okrężnicy.",
+   "Uchyłki powstają w obrębie taśm okrężnicy.",
+   "Uchyłki powstają w obrębie słupów odbytu.",
+   "Uchyłki powstają w obrębie kątnicy przy zastawce."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: między pasmami mięśni podłużnych.",
+   "Fałsz: powstają między taśmami.",
+   "Fałsz: słupy należą do kanału odbytu.",
+   "Fałsz: chodzi o przestrzenie między taśmami.",
+   "Fałsz: poprawne jest tylko zdanie A.",
+   "Fałsz: zdanie A jest poprawne."
+  ],
+  "str": "345",
+  "trud": 2,
+  "fakty": [
+   "CD-249"
+  ]
+ },
+ {
+  "id": "p-d-uchylki-2",
+  "karta": "k-d-uchylki",
+  "typ": "wyjatek",
+  "p": "Która przyczyna uchyłkowatości NIE jest wymieniana?",
+  "odp": [
+   "wady budowy ściany jelita",
+   "wysokie ciśnienie w świetle",
+   "niedobór komórek Panetha",
+   "przewlekłe zaparcia"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "To jedna z podanych przyczyn.",
+   "To jedna z podanych przyczyn.",
+   "Komórki Panetha nie mają z tym związku.",
+   "To jedna z podanych przyczyn."
+  ],
+  "str": "345",
+  "trud": 2,
+  "fakty": [
+   "CD-250",
+   "CD-251",
+   "CD-252"
+  ]
+ },
+ {
+  "id": "p-d-uchylki-3",
+  "karta": "k-d-uchylki",
+  "typ": "ocen",
+  "p": "Uchyłkowatość i zapalenie uchyłków:",
+  "odp": [
+   "Uchyłkowatość to uwypuklenia ściany jelita grubego.",
+   "Zapalenie uchyłków może wywołać uwięźnięty kał.",
+   "Przyczyną może być przewlekłe zaparcie.",
+   "Uchyłek i haustrum to to samo."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: przepuklina błony między taśmami.",
+   "Prawda: miejscowy stan zapalny.",
+   "Prawda: jedna z trzech przyczyn.",
+   "Fałsz: haustra są prawidłowe, uchyłki chorobowe."
+  ],
+  "str": "345",
+  "trud": 2,
+  "fakty": [
+   "CD-249",
+   "CD-252",
+   "CD-253"
+  ]
+ },
+ {
+  "id": "p-d-odbytnica-1",
+  "karta": "k-d-odbytnica",
+  "typ": "kolokwium",
+  "p": "Jak zmienia się nabłonek na granicy odbytnicy i kanału odbytu?",
+  "odp": [
+   "Walcowaty jednowarstwowy stopniowo przechodzi w przejściowy.",
+   "Płaski wielowarstwowy nagle przechodzi w walcowaty.",
+   "Walcowaty jednowarstwowy nagle przechodzi w wielowarstwowy płaski.",
+   "Walcowaty jednowarstwowy przechodzi w sześcienny dwuwarstwowy."
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: zmiana jest nagła, w nabłonek płaski.",
+   "Fałsz: kierunek jest odwrotny.",
+   "Prawda: nagle w wielowarstwowy płaski.",
+   "Fałsz: chodzi o wielowarstwowy płaski.",
+   "Fałsz: poprawne jest tylko zdanie C.",
+   "Fałsz: zdanie C jest poprawne."
+  ],
+  "str": "345, 349",
+  "trud": 2,
+  "fakty": [
+   "CD-244",
+   "CD-289"
+  ]
+ },
+ {
+  "id": "p-d-odbytnica-2",
+  "karta": "k-d-odbytnica",
+  "typ": "roznica",
+  "p": "Odbytnica czy kanał odbytu?",
+  "z": [
+   "odbytnica",
+   "kanał odbytu"
+  ],
+  "odp": [
+   "Nabłonek jednowarstwowy walcowaty.",
+   "Nabłonek wielowarstwowy płaski.",
+   "Słupy odbytu i zatoki żylne.",
+   "Na zewnątrz przydanka."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Walcowaty jest w odbytnicy.",
+   "Płaski jest w kanale.",
+   "Należą do kanału.",
+   "Na tym poziomie obie okrywa przydanka."
+  ],
+  "str": "345–347",
+  "trud": 2,
+  "fakty": [
+   "CD-276",
+   "CD-274"
+  ]
+ },
+ {
+  "id": "p-d-odbytnica-3",
+  "karta": "k-d-odbytnica",
+  "typ": "ocen",
+  "p": "Zewnętrzne warstwy końcowego odcinka jelita:",
+  "odp": [
+   "Jelito grube okrywa głównie błona surowicza.",
+   "Na wysokości odbytnicy występuje przydanka.",
+   "Kanał odbytu okrywa błona surowicza.",
+   "Kanał odbytu okrywa przydanka."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: przeważa surowicza.",
+   "Prawda: na wysokości odbytnicy jest przydanka.",
+   "Fałsz: kanał ma przydankę.",
+   "Prawda: przydanka na zewnątrz."
+  ],
+  "str": "347",
+  "trud": 3,
+  "fakty": [
+   "CD-274",
+   "CD-276"
+  ]
+ },
+ {
+  "id": "p-d-slupy-1",
+  "karta": "k-d-slupy",
+  "typ": "kolokwium",
+  "p": "Czym są słupy odbytu?",
+  "odp": [
+   "Słupy to okrężne fałdy śluzówki i podśluzówki.",
+   "Słupy to podłużne fałdy samej błony mięśniowej.",
+   "Słupy to podłużne fałdy śluzówki odbytnicy.",
+   "Słupy to podłużne pasma mięśni prążkowanych."
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: fałdy są podłużne.",
+   "Fałsz: tworzą je śluzówka i podśluzówka.",
+   "Fałsz: leżą w kanale odbytu.",
+   "Fałsz: to fałdy błon, nie mięśnie.",
+   "Fałsz: żadne z czterech zdań nie jest prawdziwe.",
+   "Prawda: każde z czterech zdań zawiera błąd."
+  ],
+  "str": "345",
+  "trud": 1,
+  "fakty": [
+   "CD-245"
+  ]
+ },
+ {
+  "id": "p-d-slupy-2",
+  "karta": "k-d-slupy",
+  "typ": "ocen",
+  "p": "Unaczynienie kanału odbytu:",
+  "odp": [
+   "Śluzówka i podśluzówka są bardzo bogato unaczynione.",
+   "Blaszka właściwa i podśluzówka słupów mają zatoki splotu żylnego.",
+   "Zatoki splotu żylnego leżą w błonie mięśniowej.",
+   "Żylaki to nadmierne wypełnienie tych naczyń."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: mocne unaczynienie.",
+   "Prawda: zatoki splotu żylnego odbytu.",
+   "Fałsz: leżą w blaszce właściwej i podśluzówce.",
+   "Prawda: tak powstają żylaki."
+  ],
+  "str": "345",
+  "trud": 2,
+  "fakty": [
+   "CD-226",
+   "CD-236",
+   "CD-246"
+  ]
+ },
+ {
+  "id": "p-d-slupy-3",
+  "karta": "k-d-slupy",
+  "typ": "kolokwium",
+  "p": "Który zestaw podaje przyczyny żylaków odbytu?",
+  "odp": [
+   "mało błonnika, biegunka, siedzenie, parcie przy defekacji",
+   "mało błonnika, zaparcia, siedzenie, parcie przy defekacji",
+   "dużo błonnika, zaparcia, siedzenie, parcie przy defekacji",
+   "mało błonnika, zaparcia, chodzenie, parcie przy defekacji"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: chodzi o zaparcia.",
+   "Prawda: cztery podane czynniki.",
+   "Fałsz: chodzi o mało błonnika.",
+   "Fałsz: chodzi o długie siedzenie.",
+   "Fałsz: poprawne jest tylko zdanie B.",
+   "Fałsz: zdanie B jest poprawne."
+  ],
+  "str": "345",
+  "trud": 2,
+  "fakty": [
+   "CD-237",
+   "CD-238",
+   "CD-239",
+   "CD-240"
+  ]
+ },
+ {
+  "id": "p-d-slupy-4",
+  "karta": "k-d-slupy",
+  "typ": "roznica",
+  "p": "Zwieracz wewnętrzny czy zewnętrzny?",
+  "z": [
+   "wewnętrzny",
+   "zewnętrzny"
+  ],
+  "odp": [
+   "Pogrubiała okrężna warstwa błony mięśniowej.",
+   "Mięśnie poprzecznie prążkowane.",
+   "Zależny od woli.",
+   "Uczestniczy w wydalaniu kału."
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Wewnętrzny powstaje z warstwy okrężnej.",
+   "Zewnętrzny jest prążkowany.",
+   "Wola steruje zewnętrznym.",
+   "Oba biorą w tym udział."
+  ],
+  "str": "344–345",
+  "trud": 2,
+  "fakty": [
+   "CD-230",
+   "CD-231",
+   "CD-248",
+   "CD-275"
+  ]
+ },
+ {
+  "id": "p-jc-blaszka-3",
+  "karta": "k-jc-blaszka",
+  "typ": "wyjatek",
+  "p": "Który element NIE należy do blaszki właściwej jelita cienkiego?",
+  "odp": [
+   "naczynia krwionośne i chłonne",
+   "gruczoły dwunastnicze podśluzówki",
+   "rozproszona tkanka limfatyczna",
+   "włókna nerwowe"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Sieć naczyń należy do blaszki właściwej.",
+   "Te gruczoły leżą w podśluzówce dwunastnicy.",
+   "Ta tkanka jest w blaszce właściwej.",
+   "Włókna nerwowe w niej biegną."
+  ],
+  "str": "340",
+  "trud": 2,
+  "fakty": [
+   "CD-137"
+  ]
+ }
+]

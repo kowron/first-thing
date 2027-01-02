@@ -1,0 +1,3 @@
+#!/bin/bash
+# sl.sh tel|poz|tab|pc nazwa kolumny szer "js@@js" – buduje stronę próbną ślinianek, zrzuty i arkusz podglad/sl/<nazwa>.jpg (BEZ=1: bez budowania; STRONA=slinianki_calosc: cała gra, wcześniej node narzedzia/sl_buduj.mjs --calosc)
+cd "$(dirname "$0")/.." && mkdir -p podglad/sl && export NODE_PATH=$(npm root -g); [ -z "$BEZ" ] && { node narzedzia/sl_karty.mjs >/dev/null; python3 narzedzia/sl_silnik.py; node narzedzia/sl_buduj.mjs --czytelny >/dev/null || exit 1; }; rm -f podglad/sl/$2_*.png; STRONA=${STRONA:-slinianki} timeout ${CZAS:-55} node narzedzia/watroba_pokaz.js "$1" "podglad/sl/$2" "$5" "$6" 2>&1 | cut -c1-${SZ:-420}; python3 narzedzia/jark.py podglad/sl/$2.jpg $4 $3 $(ls podglad/sl/$2_*.png | sort -V)

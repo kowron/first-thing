@@ -1,0 +1,2952 @@
+[
+ {
+  "id": "CD-001",
+  "str": "334",
+  "fakt": "Komórki D (odźwiernik, dwunastnica, wyspy trzustkowe) wydzielają somatostatynę, hamującą pobliskie komórki DNES.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-002",
+  "str": "334",
+  "fakt": "Komórki EC (żołądek, jelito cienkie i grube) wydzielają serotoninę i substancję P, które zwiększają motorykę jelit.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-003",
+  "str": "334",
+  "fakt": "Komórki G odźwiernika wydzielają gastrynę, pobudzającą wydzielanie kwasu solnego.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-004",
+  "str": "334",
+  "fakt": "Komórki I jelita cienkiego wydzielają CCK: pobudza enzymy trzustkowe i skurcz pęcherzyka, hamuje wydzielanie kwasu.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-005",
+  "str": "334",
+  "fakt": "Komórki K dwunastnicy i jelita czczego wydzielają GIP: pobudza insulinę, hamuje kwas.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-006",
+  "str": "334",
+  "fakt": "Komórki L jelita krętego i grubego wydzielają GLP-1: pobudza insulinę, hamuje HCl i głód.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-007",
+  "str": "334",
+  "fakt": "Komórki L wydzielają też peptyd YY: nasila wchłanianie wody i elektrolitów w jelicie grubym, hamuje kwas.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-008",
+  "str": "334",
+  "fakt": "Komórki Mo jelita cienkiego wydzielają motylinę, nasilającą motorykę jelit.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-009",
+  "str": "334",
+  "fakt": "Komórki N jelita krętego wydzielają neurotensynę, hamującą wydzielanie kwasu.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-010",
+  "str": "334",
+  "fakt": "Komórki S jelita cienkiego wydzielają sekretynę: woda i wodorowęglany z trzustki i pęcherzyka, hamuje kwas i opróżnianie żołądka.",
+  "gdzie": "tab. 15-1",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-011",
+  "str": "334",
+  "fakt": "Komórki DNES wydzielają hormony parakrynnie lub endokrynnie.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-012",
+  "str": "334",
+  "fakt": "Komórki DNES są typu zamkniętego (przykryte sąsiednimi) lub otwartego (sięgają światła, mają chemoreceptory).",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-013",
+  "str": "334",
+  "fakt": "Hormony DNES regulują motorykę, wydzielanie enzymów, wody i elektrolitów oraz wywołują sytość.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-014",
+  "str": "334",
+  "fakt": "Gruczoły wpustowe i odźwiernikowe mają długi dołek, rozgałęzioną, spiralnie zwiniętą część wydzielniczą i wydzielają obfity śluz.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-015",
+  "str": "334",
+  "fakt": "W gruczołach wpustowych i odźwiernikowych nie ma komórek okładzinowych ani głównych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-016",
+  "str": "334",
+  "fakt": "Błona podśluzowa żołądka: tkanka łączna z dużymi naczyniami, komórkami limfatycznymi, makrofagami i tucznymi.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-017",
+  "str": "334",
+  "fakt": "Mięśniówka żołądka ma trzy słabo rozdzielone warstwy: zewnętrzną podłużną, środkową okrężną, wewnętrzną ukośną.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-018",
+  "str": "334",
+  "fakt": "Pogrubiała środkowa warstwa tworzy zwieracz odźwiernika; żołądek pokrywa cienka błona surowicza.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-019",
+  "str": "334",
+  "fakt": "W jelicie cienkim kończy się trawienie, a produkty wchłaniają komórki nabłonka.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-020",
+  "str": "335",
+  "fakt": "Jelito cienkie ma około 5 m długości.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-021",
+  "str": "335",
+  "fakt": "Jelito cienkie składa się z dwunastnicy, jelita czczego i jelita krętego.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-022",
+  "str": "335",
+  "fakt": "Trzy części jelita cienkiego mają w większości wspólne cechy histologiczne.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-023",
+  "str": "335",
+  "fakt": "Mięśniaki gładkokomórkowe to łagodne guzy, najczęstsze nowotwory żołądka i jelita cienkiego.",
+  "gdzie": "ramka: mięśniaki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-024",
+  "str": "335",
+  "fakt": "Mięśniówka żołądka może zawierać mięśniaki nawet u połowy osób po 50. roku życia.",
+  "gdzie": "ramka: mięśniaki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-025",
+  "str": "335",
+  "fakt": "Fałdy okrężne są stałe, koliste lub półkoliste.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-026",
+  "str": "335",
+  "fakt": "Fałdy okrężne tworzą błona śluzowa i błona podśluzowa.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-027",
+  "str": "335",
+  "fakt": "Fałdy okrężne są najlepiej wykształcone w jelicie czczym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-028",
+  "str": "335",
+  "fakt": "Kosmki mają 0,5–1,5 mm.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-029",
+  "str": "335",
+  "fakt": "Kosmki to wypustki samej błony śluzowej skierowane do światła jelita.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-030",
+  "str": "335",
+  "fakt": "Kosmki są palczaste lub podobne do liści.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-031",
+  "str": "335",
+  "fakt": "Kosmki pokrywa nabłonek jednowarstwowy walcowaty z enterocytów i rozproszonych komórek kubkowych.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-032",
+  "str": "335",
+  "fakt": "Rdzeń kosmka to tkanka łączna luźna, przedłużenie blaszki właściwej błony śluzowej.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-033",
+  "str": "335",
+  "fakt": "Rdzeń kosmka zawiera fibroblasty.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-034",
+  "str": "335",
+  "fakt": "Rdzeń kosmka zawiera włókna mięśni gładkich.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-035",
+  "str": "335",
+  "fakt": "Rdzeń kosmka zawiera limfocyty i komórki plazmatyczne.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-036",
+  "str": "335",
+  "fakt": "Naczynia włosowate rdzenia kosmka są porowate.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-037",
+  "str": "335",
+  "fakt": "W środku kosmka leży włosowate naczynie limfatyczne (lakteal).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-038",
+  "str": "335",
+  "fakt": "Między kosmkami uchodzą krótkie gruczoły cewkowe: gruczoły jelitowe, czyli krypty Lieberkühna.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-039",
+  "str": "335",
+  "fakt": "Nabłonek kosmka przechodzi w sposób ciągły w nabłonek sąsiednich krypt.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-040",
+  "str": "335",
+  "fakt": "Nabłonek krypt zawiera komórki zróżnicowane i pluripotentne komórki macierzyste wszystkich komórek nabłonka jelita cienkiego.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-041",
+  "str": "335",
+  "fakt": "Enterocyty (komórki absorpcyjne) są wysokie, walcowate, z owalnym jądrem blisko podstawy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-042",
+  "str": "335",
+  "fakt": "Szczytową część enterocytu pokrywa rąbek prążkowany, czyli szczoteczkowy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-043",
+  "str": "336",
+  "fakt": "Błona śluzowa i podśluzowa to dwie wewnętrzne z czterech warstw ściany jelita.",
+  "gdzie": "ryc. 15-22",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-044",
+  "str": "336",
+  "fakt": "Fałdy okrężne zwiększają powierzchnię wchłaniania.",
+  "gdzie": "ryc. 15-22",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-045",
+  "str": "336",
+  "fakt": "Naczynia limfatyczne włosowate kosmka (lakteale) są szerokie.",
+  "gdzie": "ryc. 15-22",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-046",
+  "str": "336",
+  "fakt": "Mikrokosmki szczytowej błony enterocytu zwiększają powierzchnię komórki.",
+  "gdzie": "ryc. 15-22",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-047",
+  "str": "337",
+  "fakt": "Fałdy układają się okrężnie lub spiralnie wokół obwodu jelita.",
+  "gdzie": "ryc. 15-23",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-048",
+  "str": "337",
+  "fakt": "Wewnętrzna warstwa mięśniowa jest okrężna i otacza podśluzówkę, zewnętrzna podłużna leży przy surowiczej.",
+  "gdzie": "ryc. 15-23",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-049",
+  "str": "337",
+  "fakt": "Układ dwóch warstw mięśni daje silne ruchy perystaltyczne przesuwające treść.",
+  "gdzie": "ryc. 15-23",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-050",
+  "str": "337",
+  "fakt": "W mikroskopie elektronowym rąbek prążkowany to gęsto upakowane mikrokosmki pokryte glikokaliksem.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-051",
+  "str": "337",
+  "fakt": "Składniki odżywcze są pobierane do komórki przez glikokaliks.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-cukry-bialka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-052",
+  "str": "337",
+  "fakt": "Mikrokosmek to walcowata wypustka błony komórkowej i szczytowej cytoplazmy.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-053",
+  "str": "337",
+  "fakt": "Mikrokosmek ma około 1 µm wysokości i 0,1 µm średnicy.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-054",
+  "str": "337",
+  "fakt": "Mikrokosmki zawierają filamenty aktynowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-055",
+  "str": "337",
+  "fakt": "Na enterocyt przypada średnio 3000 mikrokosmków.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-056",
+  "str": "337",
+  "fakt": "Na 1 mm² błony śluzowej przypada około 200 milionów mikrokosmków.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-057",
+  "str": "337",
+  "fakt": "Mikrokosmki, kosmki i fałdy zwiększają kontakt śluzówki z treścią, co jest kluczowe dla wchłaniania.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-058",
+  "str": "337",
+  "fakt": "Fałdy okrężne zwiększają powierzchnię wchłaniania 3-krotnie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-059",
+  "str": "337",
+  "fakt": "Kosmki zwiększają powierzchnię wchłaniania 10-krotnie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-060",
+  "str": "337",
+  "fakt": "Mikrokosmki zwiększają powierzchnię wchłaniania 20-krotnie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-061",
+  "str": "337",
+  "fakt": "Łącznie jelito cienkie ma ponad 200 m² powierzchni wchłaniającej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-mikrokosmki",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-062",
+  "str": "337",
+  "fakt": "Sposób wchłaniania zależy od rodzaju cząsteczek powstałych z trawienia.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-063",
+  "str": "337",
+  "fakt": "Disacharydazy i peptydazy wydzielają enterocyty.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-cukry-bialka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-064",
+  "str": "337",
+  "fakt": "Disacharydazy i peptydazy są zlokalizowane w glikokaliksie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-cukry-bialka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-065",
+  "str": "337",
+  "fakt": "Disacharydazy rozkładają dwucukry, a peptydazy dwupeptydy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-066",
+  "str": "337",
+  "fakt": "Produktami są cukry proste i aminokwasy.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-067",
+  "str": "337",
+  "fakt": "Cukry proste i aminokwasy wchłaniane są transportem aktywnym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "k-jc-cukry-bialka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-068",
+  "str": "337",
+  "fakt": "Po wchłonięciu cukry i aminokwasy natychmiast opuszczają enterocyt przez powierzchnię podstawną.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-cukry-bialka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-069",
+  "str": "337",
+  "fakt": "Cukry i aminokwasy pobierają naczynia włosowate.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-070",
+  "str": "337",
+  "fakt": "Tłuszcze trawią lipazy żołądkowe i trzustkowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-tluszcze",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-071",
+  "str": "337",
+  "fakt": "Rozkład lipidów daje glicerol, monoglicerydy i kwasy tłuszczowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-072",
+  "str": "337",
+  "fakt": "Sole żółciowe emulgują tłuszcze pokarmowe w micele.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-073",
+  "str": "337",
+  "fakt": "Micele mają 2 nm.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-074",
+  "str": "337",
+  "fakt": "Lipidy z miceli wchodzą do enterocytów dyfuzją bierną.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-tluszcze",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-075",
+  "str": "337",
+  "fakt": "Część lipidów wchodzi do enterocytów z udziałem transportu błonowego.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-tluszcze",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-076",
+  "str": "338",
+  "fakt": "W siateczce śródplazmatycznej gładkiej enterocytu lipidy są ponownie estryfikowane do triglicerydów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-tluszcze",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-077",
+  "str": "338",
+  "fakt": "W aparacie Golgiego powstają kompleksy z apoproteinami: chylomikrony.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-078",
+  "str": "338",
+  "fakt": "Chylomikrony są uwalniane z podstawno-bocznej powierzchni enterocytu.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-079",
+  "str": "338",
+  "fakt": "Chylomikrony pobiera lakteal w rdzeniu kosmka.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-080",
+  "str": "338",
+  "fakt": "Nabłonek kosmków składa się głównie z enterocytów.",
+  "gdzie": "ryc. 15-24",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-081",
+  "str": "338",
+  "fakt": "Szczytowe części enterocytów są ze sobą połączone.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-082",
+  "str": "338",
+  "fakt": "Rąbek szczoteczkowy pokrywa powłoka glikoproteinowa.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-083",
+  "str": "338",
+  "fakt": "Rąbek i komórki kubkowe barwi się metodą wykrywającą węglowodany (PAS).",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-084",
+  "str": "338",
+  "fakt": "Komórki enteroendokrynowe trudno rozpoznać w standardowym barwieniu.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-085",
+  "str": "338",
+  "fakt": "W nabłonku leżą komórki odpornościowe, na przykład limfocyty śródnabłonkowe.",
+  "gdzie": "ryc. 15-24",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-086",
+  "str": "338",
+  "fakt": "Limfocyty widać jako małe, kuliste jądra między enterocytami.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-087",
+  "str": "338",
+  "fakt": "Enterocyty są gęsto wypełnione mitochondriami.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-088",
+  "str": "338",
+  "fakt": "Komórki enteroendokrynowe leżą wzdłuż błony podstawnej i mają przypodstawne ziarnistości.",
+  "gdzie": "ryc. 15-24",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-089",
+  "str": "338",
+  "fakt": "Komórki kubkowe są rozproszone między enterocytami.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-090",
+  "str": "338",
+  "fakt": "Komórki kubkowe wydzielają glikoproteinowe mucyny.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-091",
+  "str": "338",
+  "fakt": "Mucyny uwadniają się dopiero w świetle jelita i tworzą śluz.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-enterocyt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-092",
+  "str": "338",
+  "fakt": "Główne zadanie śluzu: ochrona i zwilżanie nabłonka.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-093",
+  "str": "338",
+  "fakt": "Komórki Panetha leżą w podstawnej części krypt.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-094",
+  "str": "338",
+  "fakt": "Komórki Panetha leżą poniżej komórek macierzystych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-095",
+  "str": "338",
+  "fakt": "Komórki Panetha są egzokrynne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-096",
+  "str": "338",
+  "fakt": "Komórki Panetha mają duże ziarnistości kwasochłonne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-097",
+  "str": "338",
+  "fakt": "Ziarnistości leżą w szczytowej części cytoplazmy.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-098",
+  "str": "338",
+  "fakt": "Ziarnistości zawierają lizozym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-099",
+  "str": "338",
+  "fakt": "Ziarnistości zawierają fosfolipazę A2.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-100",
+  "str": "338",
+  "fakt": "Ziarnistości zawierają defensyny, opisane w książce jako hydrofobowe peptydazy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-101",
+  "str": "338",
+  "fakt": "Te związki wiążą się z błoną drobnoustrojów i ścianą bakterii i je rozkładają.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-102",
+  "str": "338",
+  "fakt": "Komórki Panetha są ważne w odporności wrodzonej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-103",
+  "str": "338",
+  "fakt": "Komórki Panetha regulują mikrośrodowisko krypt.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-104",
+  "str": "338",
+  "fakt": "Komórki enteroendokrynowe występują w różnej liczbie wzdłuż całego jelita cienkiego.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-105",
+  "str": "338",
+  "fakt": "Wydzielają hormony peptydowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-106",
+  "str": "338",
+  "fakt": "Wiele z nich jest typu otwartego: zwężony szczyt kontaktuje się ze światłem.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-107",
+  "str": "338",
+  "fakt": "Na szczycie mają chemoreceptory podobne do tych w kubkach smakowych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-108",
+  "str": "338",
+  "fakt": "Monitorują stężenie niektórych składników odżywczych, na przykład cukrów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-109",
+  "str": "338",
+  "fakt": "Na tej podstawie sterują uwalnianiem hormonu w części podstawnej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-110",
+  "str": "339",
+  "fakt": "W obrazie TEM kropelki lipidów gromadzą się w pęcherzykach siateczki gładkiej.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-111",
+  "str": "339",
+  "fakt": "Pęcherzyki scalają się koło jądra w większe kule.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-112",
+  "str": "339",
+  "fakt": "Kule wędrują do boku komórki i przekraczają błonę.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-113",
+  "str": "339",
+  "fakt": "W siateczce szorstkiej powstają białka otaczające triglicerydy.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-114",
+  "str": "339",
+  "fakt": "W aparacie Golgiego powstają lipoproteiny i glikoproteiny.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-115",
+  "str": "339",
+  "fakt": "Triglicerydy otacza cienka warstwa białek i są pakowane w pęcherzyki.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-116",
+  "str": "339",
+  "fakt": "Chylomikron to kompleks lipidów i białek.",
+  "gdzie": "ryc. 15-25",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-117",
+  "str": "339",
+  "fakt": "Chylomikrony mają 0,2–1 µm średnicy.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-118",
+  "str": "339",
+  "fakt": "Chylomikrony trafiają do błony bocznej i wychodzą egzocytozą do przestrzeni międzykomórkowej.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-chylomikrony",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-119",
+  "str": "339",
+  "fakt": "Stamtąd wędrują ku blaszce właściwej i w większości wnikają do lakteali.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dwie-drogi",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-120",
+  "str": "339",
+  "fakt": "Glicerol oraz kwasy tłuszczowe o krótkim i średnim łańcuchu trafiają do naczyń krwionośnych.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dwie-drogi",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-121",
+  "str": "339",
+  "fakt": "Produkty hydrolizy przechodzą dyfuzją bierną przez błonę mikrokosmków.",
+  "gdzie": "ryc. 15-25",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-tluszcze",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-122",
+  "str": "340",
+  "fakt": "Komórki macierzyste skupiają się w pobliżu ujścia krypt.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-123",
+  "str": "340",
+  "fakt": "Komórki potomne powoli wychodzą z krypt wraz z rosnącym nabłonkiem.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-124",
+  "str": "340",
+  "fakt": "Różnicują się w komórki kubkowe, enterocyty i enteroendokrynowe.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-125",
+  "str": "340",
+  "fakt": "Komórki złuszczają się na szczycie kosmka w ciągu tygodnia.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-126",
+  "str": "340",
+  "fakt": "Codziennie złuszczają się miliardy komórek nabłonka.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-127",
+  "str": "340",
+  "fakt": "Błona podśluzowa ma wiele drenujących naczyń limfatycznych.",
+  "gdzie": "ryc. 15-26",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-128",
+  "str": "340",
+  "fakt": "Komórki M to unikalne komórki nabłonka przenoszące patogeny i drobnoustroje przez nabłonek.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-129",
+  "str": "340",
+  "fakt": "Komórki M występują głównie w jelicie krętym.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-130",
+  "str": "340",
+  "fakt": "Komórki M leżą w śluzówce nad grudkami chłonnymi i kępkami Peyera.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-131",
+  "str": "340",
+  "fakt": "Komórka M ma w części podstawno-bocznej kieszonkę z głęboko wpuklonej błony.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-132",
+  "str": "340",
+  "fakt": "W kieszonce komórki M znajdują się limfocyty i makrofagi.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-133",
+  "str": "340",
+  "fakt": "Ciągłe pobieranie drobnoustrojów przez komórki M i komórki odpornościowe pod nimi to ważna część obrony śluzówki.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-134",
+  "str": "340",
+  "fakt": "Blaszka właściwa całego jelita cienkiego ma sieć naczyń krwionośnych i limfatycznych oraz włókna nerwowe.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-135",
+  "str": "340",
+  "fakt": "Blaszka właściwa zawiera komórki mięśni gładkich i rozproszoną tkankę limfatyczną.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-136",
+  "str": "340",
+  "fakt": "Blaszka właściwa wnika w rdzeń kosmka, wciągając naczynia i włókna nerwowe.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-137",
+  "str": "340",
+  "fakt": "Miocyty sięgające od blaszki mięśniowej śluzówki wywołują rytmiczne ruchy kosmków.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-138",
+  "str": "340",
+  "fakt": "Ruchy kosmków zwiększają wydajność wchłaniania.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-139",
+  "str": "340",
+  "fakt": "Mięśniówka śluzówki porusza też miejscowo fałdy okrężne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-140",
+  "str": "340",
+  "fakt": "Ruch fałdów pomaga przepływowi chłonki z lakteali do naczyń błony podśluzowej i krezki.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-141",
+  "str": "340",
+  "fakt": "Błona podśluzowa zawiera większe naczynia krwionośne i limfatyczne.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-142",
+  "str": "340",
+  "fakt": "Połączone neurony w błonie podśluzowej tworzą splot Meissnera.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-143",
+  "str": "340",
+  "fakt": "Bliższa część dwunastnicy ma w błonie śluzowej i podśluzowej skupiska rozgałęzionych gruczołów cewkowych śluzowych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-144",
+  "str": "340",
+  "fakt": "To gruczoły dwunastnicze (Brunnera).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-145",
+  "str": "342",
+  "fakt": "Małe przewody gruczołów Brunnera uchodzą do krypt jelitowych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-146",
+  "str": "341",
+  "fakt": "Komórka otwarta w dwunastnicy ma mikrokosmki sięgające światła.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-147",
+  "str": "341",
+  "fakt": "Jej mikrokosmki mają receptory wykrywające składniki odżywcze i przetwarzające sygnał.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-148",
+  "str": "341",
+  "fakt": "Aktywacja przez składniki odżywcze uwalnia peptydy z błony podstawno-bocznej, w tym peptydy sytości.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-149",
+  "str": "341",
+  "fakt": "Peptydy dyfundują płynem zewnątrzkomórkowym do naczyń włosowatych: droga endokrynna.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-150",
+  "str": "341",
+  "fakt": "Droga parakrynna: wiązanie z receptorami zakończeń nerwowych, mięśni gładkich lub innych komórek.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-151",
+  "str": "341",
+  "fakt": "Hormony różnych komórek wspólnie sterują motoryką, wydzielaniem enzymów, HCl i żółci oraz sytością.",
+  "gdzie": "ryc. 15-27",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-dokrewne",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-152",
+  "str": "341",
+  "fakt": "Kosmek ma naczynia mikrokrążenia, lakteal, włókna nerwowe i mięśnie gładkie.",
+  "gdzie": "ryc. 15-28",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-kosmek-naczynia",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-153",
+  "str": "341",
+  "fakt": "Schemat pokazuje w kosmku tętniczkę i żyłkę.",
+  "gdzie": "ryc. 15-28",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-154",
+  "str": "342",
+  "fakt": "Śluz gruczołów Brunnera jest wyraźnie zasadowy, pH 8,1–9,3.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-155",
+  "str": "342",
+  "fakt": "Śluz ten zobojętnia treść wpływającą z odźwiernika.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-156",
+  "str": "342",
+  "fakt": "Śluz ten ochrania błonę śluzową.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-157",
+  "str": "342",
+  "fakt": "Śluz ten zapewnia pH optymalne dla enzymów trzustkowych.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-158",
+  "str": "342",
+  "fakt": "W jelicie krętym blaszka właściwa i błona podśluzowa mają dobrze rozwiniętą tkankę MALT.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-159",
+  "str": "342",
+  "fakt": "Duże skupiska grudek chłonnych to kępki Peyera.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-160",
+  "str": "342",
+  "fakt": "Kępki Peyera leżą pod komórkami M.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-malt",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-161",
+  "str": "342",
+  "fakt": "Mięśniówka jelita cienkiego jest dobrze rozwinięta: wewnątrz okrężna, na zewnątrz podłużna.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-162",
+  "str": "342",
+  "fakt": "Między warstwami leżą neurony splotu Auerbacha, odpowiedzialne za perystaltykę.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-163",
+  "str": "342",
+  "fakt": "Neurony obu splotów należą głównie do autonomicznego układu nerwowego.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-164",
+  "str": "342",
+  "fakt": "Oba sploty tworzą razem rozbudowany jelitowy układ nerwowy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-165",
+  "str": "342",
+  "fakt": "Cienką błonę surowiczą jelita cienkiego pokrywa nabłonek mezodermalny.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-166",
+  "str": "342",
+  "fakt": "Ten nabłonek jest kontynuacją mezotelium krezki.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-167",
+  "str": "342",
+  "fakt": "Płaciki gruczołów dwunastniczych zajmują znaczną część błony podśluzowej.",
+  "gdzie": "ryc. 15-29",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-168",
+  "str": "342",
+  "fakt": "Płaciki mogą sięgać ponad blaszkę mięśniową do błony śluzowej.",
+  "gdzie": "ryc. 15-29",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-169",
+  "str": "342",
+  "fakt": "Liczne przewody biegną przez blaszkę właściwą i otwierają się do światła między małymi kryptami.",
+  "gdzie": "ryc. 15-29",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-170",
+  "str": "342",
+  "fakt": "Śluz Brunnera uzupełnia śluz komórek kubkowych w zwilżaniu i ochronie wyściółki.",
+  "gdzie": "ryc. 15-29",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-171",
+  "str": "342",
+  "fakt": "Choroba Leśniowskiego-Crohna to przewlekła choroba zapalna jelit.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-172",
+  "str": "342",
+  "fakt": "Najczęściej dotyczy jelita krętego lub okrężnicy.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-173",
+  "str": "342",
+  "fakt": "Zmiany mogą wystąpić w każdym odcinku przewodu pokarmowego (przypis tłumacza).",
+  "gdzie": "ramka: Crohn",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-174",
+  "str": "342",
+  "fakt": "Przyczyną jest słabo poznane współdziałanie czynników genetycznych, środowiskowych i immunologicznych.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-175",
+  "str": "342",
+  "fakt": "Występuje nadmierna aktywność limfocytów i zapalenie.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-176",
+  "str": "342",
+  "fakt": "Zapalenie może obejmować jedną lub wszystkie warstwy ściany.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-177",
+  "str": "342",
+  "fakt": "Skutki to ból, miejscowe krwawienia, zaburzenia wchłaniania i biegunka.",
+  "gdzie": "ramka: Crohn",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-178",
+  "str": "342",
+  "fakt": "Jelito grube wchłania wodę i elektrolity.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P1",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-179",
+  "str": "342",
+  "fakt": "Jelito grube formuje kał z niestrawionego pokarmu.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-180",
+  "str": "342",
+  "fakt": "Jelito grube to kątnica z zastawką i wyrostkiem, okrężnica i odbytnica.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-181",
+  "str": "342",
+  "fakt": "Okrężnica ma część wstępującą, poprzeczną, zstępującą i esowatą.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-182",
+  "str": "342",
+  "fakt": "W odbytnicy kał jest magazynowany przed wydaleniem.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P0",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-183",
+  "str": "342",
+  "fakt": "Błona śluzowa jelita grubego nie ma kosmków.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-184",
+  "str": "342",
+  "fakt": "Większych fałdów nie ma, z wyjątkiem odbytnicy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-185",
+  "str": "342",
+  "fakt": "Jelito grube jest krótsze niż jedna trzecia jelita cienkiego.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-186",
+  "str": "342",
+  "fakt": "Jelito grube ma większą średnicę, 6–7 cm.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-187",
+  "str": "342",
+  "fakt": "Ściana ma szeregowo ułożone workowate wypuklenia okrężnicy (haustra).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-188",
+  "str": "342",
+  "fakt": "Nazwa haustra pochodzi od łacińskiego słowa oznaczającego kubełek.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-189",
+  "str": "342",
+  "fakt": "Na całej długości śluzówkę gęsto wypełniają cewkowate gruczoły jelitowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-190",
+  "str": "342",
+  "fakt": "Gruczoły i powierzchnię wyściełają komórki kubkowe, absorpcyjne i nieliczne enteroendokrynowe.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-gruczoly",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-191",
+  "str": "342",
+  "fakt": "Komórki absorpcyjne to walcowate kolonocyty.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-192",
+  "str": "342",
+  "fakt": "Kolonocyty mają nieregularne mikrokosmki.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-193",
+  "str": "342",
+  "fakt": "Rozszerzone przestrzenie międzykomórkowe wskazują na aktywne wchłanianie płynów.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-194",
+  "str": "342",
+  "fakt": "Komórki kubkowe produkują śluz zwilżający powierzchnię.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-195",
+  "str": "342",
+  "fakt": "Komórek kubkowych przybywa wzdłuż okrężnicy i w odbytnicy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-gruczoly",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-196",
+  "str": "343",
+  "fakt": "Komórki macierzyste leżą w dolnej jednej trzeciej każdego gruczołu.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-gruczoly",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-197",
+  "str": "343",
+  "fakt": "Błonę surowiczą stanowi cienka tkanka łączna pokryta mezotelium: komórkami sześciennymi lub płaskimi.",
+  "gdzie": "ryc. 15-30",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-198",
+  "str": "343",
+  "fakt": "W splocie Auerbacha widać blado wybarwione neurony i inne komórki.",
+  "gdzie": "ryc. 15-30",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-199",
+  "str": "343",
+  "fakt": "Zdjęcia przekrojów barwiono metodami PT i HE.",
+  "gdzie": "ryc. 15-30",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-200",
+  "str": "343",
+  "fakt": "Blaszka właściwa jelita grubego jest bogata w komórki limfatyczne i grudki chłonne.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-201",
+  "str": "343",
+  "fakt": "Grudki często sięgają błony podśluzowej.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-202",
+  "str": "343",
+  "fakt": "Obfitość tkanki MALT wiąże się z dużą liczbą bakterii w świetle.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-203",
+  "str": "343",
+  "fakt": "Wyrostek robaczkowy wchłania minimalnie.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-204",
+  "str": "343",
+  "fakt": "Wyrostek jest istotnym składnikiem tkanki MALT.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-205",
+  "str": "343",
+  "fakt": "Mięśniówka okrężnicy ma warstwę okrężną i podłużną, ale podłużna różni się od tej w jelicie cienkim.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-206",
+  "str": "343",
+  "fakt": "Włókna warstwy zewnętrznej zebrane są w trzy oddzielne pasma: taśmy okrężnicy.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-207",
+  "str": "343",
+  "fakt": "Wewnątrzotrzewnową część jelita grubego pokrywa błona surowicza.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-208",
+  "str": "343",
+  "fakt": "Na surowiczej są małe uszypułowane przyczepki tłuszczowe (przyczepki sieciowe).",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-209",
+  "str": "343",
+  "fakt": "Rak jelita grubego jest gruczolakorakiem.",
+  "gdzie": "ramka: rak",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-210",
+  "str": "343",
+  "fakt": "Początkowo rozwija się z łagodnych polipów gruczolakowatych nabłonka śluzówki.",
+  "gdzie": "ramka: rak",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-211",
+  "str": "343",
+  "fakt": "Polipy zwykle występują w odbytnicy, okrężnicy esowatej i dalszej części zstępującej.",
+  "gdzie": "ramka: rak",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-212",
+  "str": "343",
+  "fakt": "Polipy częściej mają osoby na diecie ubogiej w błonnik.",
+  "gdzie": "ramka: rak",
+  "waga": 2,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-213",
+  "str": "343",
+  "fakt": "Mało błonnika zmniejsza objętość kału i wydłuża kontakt śluzówki z toksynami.",
+  "gdzie": "ramka: rak",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-214",
+  "str": "343",
+  "fakt": "Badania przesiewowe: sigmoidoskopia lub kolonoskopia potwierdzają polipy.",
+  "gdzie": "ramka: rak",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-215",
+  "str": "343",
+  "fakt": "Stosuje się też test na krew utajoną w kale.",
+  "gdzie": "ramka: rak",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-216",
+  "str": "343",
+  "fakt": "Krew utajona może pochodzić z krwawienia, gdy gruczolakorak nacieka w głąb śluzówki.",
+  "gdzie": "ramka: rak",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-rak",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-217",
+  "str": "344",
+  "fakt": "Zastawka krętniczo-kątnicza leży między końcem jelita krętego a kątnicą.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-218",
+  "str": "344",
+  "fakt": "Kątnica to początkowe, workowate poszerzenie jelita grubego.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-219",
+  "str": "344",
+  "fakt": "Wyrostek robaczkowy to cienkie przedłużenie kątnicy.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-220",
+  "str": "344",
+  "fakt": "Śluzówka jelita grubego ma tylko płytkie fałdy.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-221",
+  "str": "344",
+  "fakt": "Trzy taśmy kształtują wypuklenia okrężnicy.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-222",
+  "str": "344",
+  "fakt": "Błona surowicza jelita grubego przechodzi ciągle w surowiczą krezki.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-223",
+  "str": "344",
+  "fakt": "Etykiety ryciny: zgięcia okrężnicy, krezki poprzecznicy i esicy, tętnice krezkowe.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-224",
+  "str": "344",
+  "fakt": "Etykiety ryciny: zastawka odbytu i mięsień dźwigacz odbytu.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-225",
+  "str": "344",
+  "fakt": "Kanał odbytu leży na dalszym końcu odbytnicy.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-226",
+  "str": "344",
+  "fakt": "Śluzówka i podśluzówka kanału odbytu są mocno unaczynione i mają zatoki żylne.",
+  "gdzie": "ryc. 15-31",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-227",
+  "str": "344",
+  "fakt": "Między słupami odbytu leżą żylne zatoki odbytu.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-228",
+  "str": "344",
+  "fakt": "Słupy odbytu nazywa się też słupami Morgagniego.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-229",
+  "str": "344",
+  "fakt": "Kał z odbytnicy wydalany jest dzięki skurczowi mięśni.",
+  "gdzie": "ryc. 15-31",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-230",
+  "str": "344",
+  "fakt": "Zwieracz wewnętrzny odbytu to przedłużenie okrężnej warstwy błony mięśniowej.",
+  "gdzie": "ryc. 15-31",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-231",
+  "str": "344",
+  "fakt": "Zwieracz zewnętrzny tworzą mięśnie poprzecznie prążkowane, zależne od woli.",
+  "gdzie": "ryc. 15-31",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-232",
+  "str": "345",
+  "fakt": "Ściana jelita grubego ma cztery typowe warstwy.",
+  "gdzie": "ryc. 15-32",
+  "waga": 3,
+  "poziom": "P2",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-233",
+  "str": "345",
+  "fakt": "Błona podśluzowa jelita grubego jest dobrze unaczyniona.",
+  "gdzie": "ryc. 15-32",
+  "waga": 3,
+  "poziom": "P3",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-234",
+  "str": "345",
+  "fakt": "Taśmy okrężnicy są rozmieszczone równomiernie.",
+  "gdzie": "ryc. 15-32",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-235",
+  "str": "345",
+  "fakt": "Gruczoły jelitowe sięgają aż do blaszki mięśniowej śluzówki.",
+  "gdzie": "ryc. 15-32",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-236",
+  "str": "345",
+  "fakt": "Żylaki odbytu to bolesne nadmierne wypełnienie naczyń śluzówki lub podśluzówki kanału odbytu.",
+  "gdzie": "ramka: żylaki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-237",
+  "str": "345",
+  "fakt": "Zwykła przyczyna: dieta uboga w błonnik.",
+  "gdzie": "ramka: żylaki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-238",
+  "str": "345",
+  "fakt": "Przyczyną bywają zaparcia.",
+  "gdzie": "ramka: żylaki",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-239",
+  "str": "345",
+  "fakt": "Przyczyną bywa długotrwałe siedzenie.",
+  "gdzie": "ramka: żylaki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-240",
+  "str": "345",
+  "fakt": "Przyczyną bywa zwiększony wysiłek przy defekacji.",
+  "gdzie": "ramka: żylaki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-241",
+  "str": "345",
+  "fakt": "Czynniki te zwiększają ciśnienie w naczyniach.",
+  "gdzie": "ramka: żylaki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-242",
+  "str": "345",
+  "fakt": "Żylaki bywają przyczyną miejscowego krwawienia (przypis tłumacza).",
+  "gdzie": "ramka: żylaki",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-243",
+  "str": "345",
+  "fakt": "Kanał odbytu ma 3–4 cm długości.",
+  "gdzie": "tekst",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-244",
+  "str": "345",
+  "fakt": "W połączeniu odbytniczo-odbytowym nabłonek jednowarstwowy walcowaty zastępuje wielowarstwowy płaski.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-odbytnica",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-245",
+  "str": "345",
+  "fakt": "Błona śluzowa i podśluzowa kanału tworzą kilka podłużnych fałdów: słupy odbytu.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-246",
+  "str": "345",
+  "fakt": "Blaszka właściwa i podśluzówka słupów zawierają zatoki splotu żylnego odbytu.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-247",
+  "str": "345",
+  "fakt": "Blisko odbytu warstwa okrężna mięśni odbytnicy tworzy zwieracz wewnętrzny.",
+  "gdzie": "tekst",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-248",
+  "str": "345",
+  "fakt": "Defekacja wynika z działania zależnych od woli mięśni szkieletowych zwieracza zewnętrznego.",
+  "gdzie": "tekst",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-249",
+  "str": "345",
+  "fakt": "Uchyłkowatość: uwypuklenie lub przepuklina błony jelita grubego między taśmami.",
+  "gdzie": "ramka: uchyłki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-uchylki",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-250",
+  "str": "345",
+  "fakt": "Może wynikać z wad budowy ściany jelita grubego.",
+  "gdzie": "ramka: uchyłki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-uchylki",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-251",
+  "str": "345",
+  "fakt": "Może wynikać z wysokiego ciśnienia w świetle.",
+  "gdzie": "ramka: uchyłki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-uchylki",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-252",
+  "str": "345",
+  "fakt": "Może wynikać z przewlekłych zaparć.",
+  "gdzie": "ramka: uchyłki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-uchylki",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-253",
+  "str": "345",
+  "fakt": "Kał unieruchomiony w uchyłku może wywołać miejscowe zapalenie: zapalenie uchyłków.",
+  "gdzie": "ramka: uchyłki",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-uchylki",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-254",
+  "str": "346",
+  "fakt": "Na przekroju poprzecznym okrężnicy widać przecięte taśmy, podśluzówkę i gruczoły przecięte w różnych kierunkach.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-255",
+  "str": "346",
+  "fakt": "Gruczoły tworzy jednowarstwowy walcowaty nabłonek ułożony wokół światła, otoczony blaszką właściwą.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-gruczoly",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-256",
+  "str": "346",
+  "fakt": "W blaszce właściwej wokół gruczołów jest wiele wolnych limfocytów.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-257",
+  "str": "346",
+  "fakt": "Limfocyty widać też w obrębie nabłonka okrężnicy.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-malt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-258",
+  "str": "346",
+  "fakt": "Dwa główne rodzaje komórek gruczołu: kubkowe i walcowate wyspecjalizowane w absorpcji wody.",
+  "gdzie": "ryc. 15-33",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-gruczoly",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-259",
+  "str": "346",
+  "fakt": "Barwienie PAS uwidacznia śluz w świetle gruczołu.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-260",
+  "str": "346",
+  "fakt": "Kolonocyty mają na szczycie krótkie mikrokosmki.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-261",
+  "str": "346",
+  "fakt": "W rozszerzonych przestrzeniach przeplatają się palczaste wypustki błon, co świadczy o aktywnym transporcie wody.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-262",
+  "str": "346",
+  "fakt": "Wchłanianie wody jest bierne.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-263",
+  "str": "346",
+  "fakt": "Woda idzie za sodem aktywnie transportowanym z powierzchni boczno-podstawnej komórek.",
+  "gdzie": "ryc. 15-33",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-kolonocyt",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-264",
+  "str": "346",
+  "fakt": "Na granicy odbytnicy i kanału odbytu zmiana nabłonka jest nagła.",
+  "gdzie": "ryc. 15-34",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "k-d-odbytnica",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-265",
+  "str": "346",
+  "fakt": "Blaszka właściwa w tym miejscu ma dużo wolnych limfocytów.",
+  "gdzie": "ryc. 15-34",
+  "waga": 3,
+  "poziom": "P4",
+  "karta": "pominięte",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-266",
+  "str": "347",
+  "fakt": "Przełyk: nabłonek nierogowaciejący, gruczoły wpustowe na końcu dolnym, gruczoły przełykowe głównie śluzowe w podśluzówce.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-267",
+  "str": "347",
+  "fakt": "Przełyk: mięśnie prążkowane u góry, gładkie na dole, mieszane w środku; przydanka, na końcu dolnym surowicza.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-268",
+  "str": "347",
+  "fakt": "Żołądek: dołki, komórki okładzinowe i główne w dnie i trzonie, trzy mało wyraźne warstwy mięśni, surowicza.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-269",
+  "str": "347",
+  "fakt": "Gruczoły dwunastnicze są całkowicie śluzowe.",
+  "gdzie": "tab. 15-2",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-brunner",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-270",
+  "str": "347",
+  "fakt": "W podśluzówce jelita krętego możliwe są kępki Peyera.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-271",
+  "str": "347",
+  "fakt": "Mięśniówka jelita cienkiego nie ma cech różnicujących odcinki.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-272",
+  "str": "347",
+  "fakt": "Jelito cienkie pokrywa głównie błona surowicza.",
+  "gdzie": "tab. 15-2",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-tab-cienkie",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-273",
+  "str": "347",
+  "fakt": "Podśluzówka jelita grubego nie ma cech różnicujących.",
+  "gdzie": "tab. 15-2",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-274",
+  "str": "347",
+  "fakt": "Jelito grube pokrywa głównie surowicza, a na wysokości odbytnicy przydanka.",
+  "gdzie": "tab. 15-2",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-odbytnica",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-275",
+  "str": "347",
+  "fakt": "Zwieracz wewnętrzny tworzy pogrubiała wewnętrzna warstwa okrężna.",
+  "gdzie": "tab. 15-2",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-276",
+  "str": "347",
+  "fakt": "Kanał odbytu pokrywa na zewnątrz przydanka.",
+  "gdzie": "tab. 15-2",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-odbytnica",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-277",
+  "str": "348",
+  "fakt": "Jama ustna, brodawki języka, zęby i ozębna (streszczenie części o jamie ustnej).",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-278",
+  "str": "348",
+  "fakt": "Cztery warstwy przewodu, przełyk i żołądek z komórkami gruczołów (streszczenie).",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "inny narząd"
+ },
+ {
+  "id": "CD-279",
+  "str": "348",
+  "fakt": "Wszystkie odcinki jelita cienkiego mają miliony kosmków wystających do światła.",
+  "gdzie": "podsumowanie",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-280",
+  "str": "348",
+  "fakt": "Krypty jelitowe to proste gruczoły cewkowe między kosmkami.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-faldy",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-281",
+  "str": "348",
+  "fakt": "Z komórek macierzystych powstają głównie komórki kubkowe i enterocyty, a także komórki Panetha.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-macierzyste",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-282",
+  "str": "348",
+  "fakt": "Komórki Panetha produkują defensyny i leżą na dnie gruczołów.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-paneth",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-283",
+  "str": "348",
+  "fakt": "Po transcytozie przez enterocyt cukry i aminokwasy trafiają do płynu pozakomórkowego, potem do naczyń włosowatych.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-dwie-drogi",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-284",
+  "str": "348",
+  "fakt": "Ruchem kosmków i przepływem limfy steruje autonomiczny splot Meissnera.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-blaszka",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-285",
+  "str": "348",
+  "fakt": "Silnymi ruchami perystaltycznymi steruje autonomiczny splot Auerbacha.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "inna część",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-286",
+  "str": "349",
+  "fakt": "Jelito grube ma trzy główne części: kątnicę, okrężnicę i odbytnicę.",
+  "gdzie": "podsumowanie",
+  "waga": 3,
+  "poziom": "P1",
+  "karta": "pominięte",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-287",
+  "str": "349",
+  "fakt": "Gruczołów jelitowych jelita grubego są miliony; są krótkie, proste i cewkowe.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-d-sluzowka",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-288",
+  "str": "349",
+  "fakt": "Taśmy okrężnicy wytwarzają falę perystaltyczną przesuwającą kał do odbytnicy.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-tasmy",
+  "narzad": "jelito grube"
+ },
+ {
+  "id": "CD-289",
+  "str": "349",
+  "fakt": "Nabłonek odbytnicy przechodzi nagle w nabłonek wielowarstwowy płaski skóry odbytu.",
+  "gdzie": "podsumowanie",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-d-odbytnica",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-290",
+  "str": "349",
+  "fakt": "W dalszej części kanału defekację kontrolują prążkowane mięśnie zwieracza zewnętrznego.",
+  "gdzie": "podsumowanie",
+  "waga": 2,
+  "poziom": "P3",
+  "karta": "k-d-slupy",
+  "narzad": "kanał odbytu"
+ },
+ {
+  "id": "CD-291",
+  "str": "335",
+  "fakt": "Celiakia to przewlekłe zaburzenie błony śluzowej jelita cienkiego.",
+  "gdzie": "ramka: celiakia",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-292",
+  "str": "335",
+  "fakt": "Uszkodzenie lub zniszczenie kosmków prowadzi w celiakii do zespołu złego wchłaniania.",
+  "gdzie": "ramka: celiakia",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-293",
+  "str": "335",
+  "fakt": "Przyczyną celiakii jest reakcja immunologiczna przeciw glutenowi lub innym białkom pszenicy.",
+  "gdzie": "ramka: celiakia",
+  "waga": 1,
+  "poziom": "P3",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-294",
+  "str": "335",
+  "fakt": "Reakcję w celiakii wywołują też białka innych zbóż.",
+  "gdzie": "ramka: celiakia",
+  "waga": 2,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ },
+ {
+  "id": "CD-295",
+  "str": "335",
+  "fakt": "Stan zapalny w celiakii uszkadza enterocyty i zmniejsza wchłanianie.",
+  "gdzie": "ramka: celiakia",
+  "waga": 1,
+  "poziom": "P4",
+  "karta": "k-jc-crohn",
+  "narzad": "jelito cienkie"
+ }
+]

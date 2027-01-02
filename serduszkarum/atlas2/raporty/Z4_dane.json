@@ -1,0 +1,8 @@
+[
+ {"id": "z-skosna-przedsionka", "pole": "i", "jest": "Na tylnej ścianie przedsionka lewego; pozostałość lewego rogu zatoki żylnej; bez zastawki ujściowej.", "ma_byc": "Zaczyna się do przodu od ż. płucnej dolnej lewej na bocznej powierzchni przedsionka lewego, zbiega skośnie w dół i w prawo do lewego końca zatoki; pozostałość lewego rogu zatoki żylnej; bez zastawki ujściowej.", "strona": "178–179"},
+ {"id": "z-srodkowa-serca", "pole": "zesp", "jest": [], "ma_byc": ["z-wielka-serca"], "strona": "178"},
+ {"id": "z-wielka-serca", "pole": "zesp", "jest": [], "ma_byc": ["z-srodkowa-serca"], "strona": "178"},
+ {"id": "z-brzezna-lewa", "pole": "i", "jest": "Wzdłuż lewego brzegu serca.", "ma_byc": "Wzdłuż lewego brzegu serca; występuje mniej więcej w 20–25% przypadków.", "strona": "179"},
+ {"id": "z-przednie-serca", "pole": "i", "jest": "3–4 na przedniej ścianie komory prawej; przekraczają bruzdę wieńcową i uchodzą wprost do przedsionka prawego.", "ma_byc": "3–4 (nieraz mniej) na przedniej ścianie komory prawej; biegną ku górze prawie równolegle, przekraczają bruzdę wieńcową i uchodzą wprost do przedsionka prawego (nieraz do ż. małej serca). Najsilniejsza, wzdłuż brzegu prawego serca, bywa wyodrębniana jako ż. brzeżna prawa (20–25%).", "strona": "179"},
+ {"id": "z-splot-otoczki", "pole": "zesp", "jest": [], "ma_byc": ["z-piersiowe-wewnetrzne"], "strona": "504"}
+]

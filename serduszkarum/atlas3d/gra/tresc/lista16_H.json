@@ -1,0 +1,948 @@
+[
+ {
+  "id": "J16-H001",
+  "str": "368",
+  "fakt": "Żółć z hepatocytów płynie kolejno kanalikami żółciowymi, drobnymi przewodami i coraz grubszymi przewodami wyższych rzędów.",
+  "waga": 1,
+  "karta": "k-16-drogi-zolciowe",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (akapit 1)"
+ },
+ {
+  "id": "J16-H002",
+  "str": "368",
+  "fakt": "Drogi te zlewają się stopniowo w zbieżne drzewo, którego pniem jest przewód wątrobowy wspólny.",
+  "waga": 1,
+  "karta": "k-16-drogi-zolciowe",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (akapit 1)"
+ },
+ {
+  "id": "J16-H003",
+  "str": "368",
+  "fakt": "Przewód wątrobowy wspólny spotyka się z przewodem pęcherzykowym, który prowadzi od pęcherzyka żółciowego.",
+  "waga": 1,
+  "karta": "k-16-drogi-zolciowe",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (akapit 1)"
+ },
+ {
+  "id": "J16-H004",
+  "str": "368",
+  "fakt": "Po tym połączeniu droga do dwunastnicy nosi nazwę przewodu żółciowego wspólnego (ryc. 16-19).",
+  "waga": 1,
+  "karta": "k-16-przewod-zolciowy",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (akapit 1)"
+ },
+ {
+  "id": "J16-H005",
+  "str": "368–369",
+  "fakt": "Przewody wątrobowe, pęcherzykowy i żółciowy wspólny wyściela błona śluzowa z nabłonkiem jednowarstwowym walcowatym.",
+  "waga": 1,
+  "karta": "k-16-cholangiocyty",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H006",
+  "str": "368–369",
+  "fakt": "Komórki tego nabłonka to cholangiocyty.",
+  "waga": 1,
+  "karta": "k-16-cholangiocyty",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H007",
+  "str": "368–369",
+  "fakt": "Tkanka pod nabłonkiem przewodów żółciowych (blaszka właściwa i warstwa podśluzowa) jest dość cienka.",
+  "waga": 2,
+  "karta": "k-16-przewody-warstwy",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H008",
+  "str": "368–369",
+  "fakt": "W niektórych odcinkach przewodu pęcherzykowego ściana zawiera gruczoły śluzowe.",
+  "waga": 2,
+  "karta": "k-16-przewod-pecherzykowy",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H009",
+  "str": "368–369",
+  "fakt": "Od zewnątrz przewody obejmuje cienka warstwa mięśniówki.",
+  "waga": 2,
+  "karta": "k-16-przewody-warstwy",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H010",
+  "str": "368–369",
+  "fakt": "Mięśniówka gładka przewodu grubieje, im bliżej dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-przewody-warstwy",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H011",
+  "str": "368–369",
+  "fakt": "W brodawce dwunastniczej mięśniówka tworzy zwieracz, który reguluje dopływ żółci do jelita cienkiego.",
+  "waga": 1,
+  "karta": "k-16-zwieracz",
+  "gdzie": "tekst: Przewód i pęcherzyk żółciowy (ściana przewodów)"
+ },
+ {
+  "id": "J16-H012",
+  "str": "369",
+  "fakt": "Pęcherzyk żółciowy to narząd z jamą w środku, o kształcie gruszki (ryc. 16-19).",
+  "waga": 1,
+  "karta": "k-16-pecherzyk",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H013",
+  "str": "369",
+  "fakt": "Jest przymocowany do spodu wątroby.",
+  "waga": 2,
+  "karta": "k-16-pecherzyk",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H014",
+  "str": "369",
+  "fakt": "Mieści 30–50 ml zagęszczonej żółci.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H015",
+  "str": "369",
+  "fakt": "Błona śluzowa ściany pęcherzyka to nabłonek jednowarstwowy walcowaty z blaszką właściwą.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H016",
+  "str": "369",
+  "fakt": "Błona mięśniowa jest cienka, a jej pęczki biegną w kilku kierunkach.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H017",
+  "str": "369",
+  "fakt": "Z zewnątrz ścianę okrywa przydanka albo błona surowicza (ryc. 16-20a).",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H018",
+  "str": "369",
+  "fakt": "Błona śluzowa układa się w liczne fałdy, widoczne szczególnie przy pustym pęcherzyku.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-nablonek",
+  "gdzie": "tekst: pęcherzyk żółciowy (budowa)"
+ },
+ {
+  "id": "J16-H019",
+  "str": "369",
+  "fakt": "Komórki wyściółki pęcherzyka mają wyraźne mitochondria.",
+  "waga": 1,
+  "karta": "k-16-pompy-sodowe",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H020",
+  "str": "369",
+  "fakt": "Komórki wyściółki pęcherzyka mają mikrokosmki.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-mikrokosmki",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H021",
+  "str": "369",
+  "fakt": "Między komórkami wyściółki pęcherzyka są duże przestrzenie.",
+  "waga": 1,
+  "karta": "k-16-przestrzenie-miedzykomorkowe",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H022",
+  "str": "369",
+  "fakt": "Te trzy cechy wskazują na czynny transport wody, potrzebny do zagęszczania żółci (ryc. 16-20b).",
+  "waga": 1,
+  "karta": "k-16-zageszczanie",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H023",
+  "str": "369",
+  "fakt": "Najpierw pompują pompy Na⁺ w błonie podstawno-bocznej, potem woda z żółci przechodzi biernie.",
+  "waga": 1,
+  "karta": "k-16-pompy-sodowe",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H024",
+  "str": "369",
+  "fakt": "Zgromadzoną żółć wypycha do dwunastnicy skurcz mięśniówki pęcherzyka, wywołany przez cholecystokininę (CCK).",
+  "waga": 1,
+  "karta": "k-16-cck",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H025",
+  "str": "369",
+  "fakt": "CCK uwalniają komórki enteroendokrynne jelita cienkiego.",
+  "waga": 1,
+  "karta": "k-16-cck",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H026",
+  "str": "369",
+  "fakt": "Do uwolnienia CCK pobudzają tłuszcze z pokarmu obecne w jelicie cienkim.",
+  "waga": 1,
+  "karta": "k-16-cck",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H027",
+  "str": "369",
+  "fakt": "Pęcherzyk usuwa się przy jego niedrożności lub przewlekłym zapaleniu; żółć spływa wtedy z wątroby prosto do jelit.",
+  "waga": 2,
+  "karta": "k-16-cck",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H028",
+  "str": "369",
+  "fakt": "Według podręcznika usunięcie pęcherzyka ma kilka poważnych następstw dla trawienia.",
+  "waga": 2,
+  "karta": "k-16-cck",
+  "gdzie": "tekst: pęcherzyk żółciowy (zagęszczanie i opróżnianie)"
+ },
+ {
+  "id": "J16-H029",
+  "str": "369",
+  "fakt": "Lewy i prawy przewód wątrobowy łączą się w przewód wątrobowy wspólny.",
+  "waga": 1,
+  "karta": "k-16-drogi-zolciowe",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H030",
+  "str": "369",
+  "fakt": "Przewód wątrobowy wspólny i przewód pęcherzykowy po zespoleniu dają przewód żółciowy wspólny.",
+  "waga": 1,
+  "karta": "k-16-przewod-zolciowy",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H031",
+  "str": "369",
+  "fakt": "Wszystkie przewody transportujące żółć wyścielają cholangiocyty sześcienne albo niskie walcowate.",
+  "waga": 1,
+  "karta": "k-16-cholangiocyty",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H032",
+  "str": "369",
+  "fakt": "Są podobne do komórek drobnych przewodów żółciowych wewnątrz wątroby.",
+  "waga": 2,
+  "karta": "k-16-cholangiocyty",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H033",
+  "str": "369",
+  "fakt": "W bańce wątrobowo-trzustkowej zbiegają się przewód żółciowy wspólny i główny trzustkowy.",
+  "waga": 1,
+  "karta": "k-16-banka",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H034",
+  "str": "369",
+  "fakt": "Bańka otwiera się do dwunastnicy na brodawce większej (brodawce Vatera).",
+  "waga": 1,
+  "karta": "k-16-banka",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H035",
+  "str": "369",
+  "fakt": "Dodatkowy przewód trzustkowy ma własne ujście na brodawce mniejszej.",
+  "waga": 2,
+  "karta": "k-16-banka",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H036",
+  "str": "369",
+  "fakt": "Żółć i sok trzustkowy mieszają się jeszcze przed wypłynięciem do światła dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-banka",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H037",
+  "str": "369",
+  "fakt": "Na schemacie bańka wątrobowo-trzustkowa ma własny zwieracz.",
+  "waga": 1,
+  "karta": "k-16-zwieracz",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H038",
+  "str": "369",
+  "fakt": "Na schemacie pęcherzyk jest magazynem żółci.",
+  "waga": 2,
+  "karta": "k-16-pecherzyk",
+  "gdzie": "ryc. 16-19 (drogi żółciowe i pęcherzyk; podpis i opisy)"
+ },
+ {
+  "id": "J16-H039",
+  "str": "370",
+  "fakt": "Pęcherzyk to worek, który przechowuje i zagęszcza żółć, a po posiłku oddaje ją do dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H040",
+  "str": "370",
+  "fakt": "(a) Ścianę tworzy głównie mocno pofałdowana błona śluzowa: nabłonek walcowaty na typowej blaszce właściwej.",
+  "waga": 2,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H041",
+  "str": "370",
+  "fakt": "(a) Pęczki mięśni są ułożone w każdą stronę i dzięki temu zbiornik łatwo się opróżnia.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H042",
+  "str": "370",
+  "fakt": "(a) Przydanka jest tam, gdzie pęcherzyk styka się z wątrobą, a błona surowicza na powierzchni odsłoniętej.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H043",
+  "str": "370",
+  "fakt": "(b) Komórki są przystosowane do pobierania wody przez mikrokosmki na swoim szczycie.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-mikrokosmki",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H044",
+  "str": "370",
+  "fakt": "(b) Wodę oddają do przestrzeni międzykomórkowych wzdłuż pofałdowanych błon podstawno-bocznych.",
+  "waga": 1,
+  "karta": "k-16-przestrzenie-miedzykomorkowe",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H045",
+  "str": "370",
+  "fakt": "(b) Z tych przestrzeni wodę szybko zabierają naczynia włosowate blaszki właściwej.",
+  "waga": 1,
+  "karta": "k-16-naczynia-blaszki",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H046",
+  "str": "370",
+  "fakt": "(b) Liczne mitochondria zasilają pompowanie jonów i przenoszenie wody.",
+  "waga": 1,
+  "karta": "k-16-pompy-sodowe",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H047",
+  "str": "370",
+  "fakt": "(b) Rozsiane przy szczycie komórek ziarnistości wydzielnicze zawierają śluz.",
+  "waga": 2,
+  "karta": "k-16-pecherzyk-nablonek",
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)"
+ },
+ {
+  "id": "J16-H048",
+  "str": "370",
+  "fakt": "(a) Preparat HE w powiększeniu 60×; (b) obraz z transmisyjnego mikroskopu elektronowego 5600×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-20 (pęcherzyk żółciowy: HE i TEM, podpis)",
+  "dlaczego": "dane techniczne zdjęć"
+ },
+ {
+  "id": "J16-H049",
+  "str": "370",
+  "fakt": "Odciąganie wody z żółci w pęcherzyku sprzyja powstawaniu kamieni w pęcherzyku lub drogach żółciowych (kamica, cholelithiasis).",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H050",
+  "str": "370",
+  "fakt": "Zwykle dotyczy to żółci, w której jest już za dużo jej prawidłowych składników.",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H051",
+  "str": "370",
+  "fakt": "Przesycenie cholesterolem daje kamienie cholesterolowe, najczęstszą postać choroby.",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H052",
+  "str": "370",
+  "fakt": "Brązowe lub czarne kamienie barwnikowe (pigmentowe) mogą się tworzyć przy nadmiarze niesprzężonej bilirubiny.",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H053",
+  "str": "370",
+  "fakt": "Źródłem tego nadmiaru bywa przewlekła hemoliza, np. w anemii sierpowatej.",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H054",
+  "str": "370",
+  "fakt": "Kamienie mogą zatkać drogi żółciowe.",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H055",
+  "str": "370",
+  "fakt": "Częściej prowadzą do ostrego lub przewlekłego zapalenia pęcherzyka (cholecystitis).",
+  "waga": 2,
+  "karta": "k-16-kamica",
+  "gdzie": "ramka kliniczna: kamica żółciowa"
+ },
+ {
+  "id": "J16-H056",
+  "str": "371",
+  "fakt": "W śliniankach są komórki surowicze wydzielające białka, zwykle zebrane w okrągłe lub owalne pęcherzyki.",
+  "waga": 1,
+  "karta": "k-16-komorki-surowicze",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H057",
+  "str": "371",
+  "fakt": "Są też komórki śluzowe wydzielające śluz, układające się w wydłużone cewki.",
+  "waga": 1,
+  "karta": "k-16-sluz-mucyny",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H058",
+  "str": "371",
+  "fakt": "Przyusznica ma wyłącznie pęcherzyki surowicze.",
+  "waga": 1,
+  "karta": "k-16-slinianka-przyuszna",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H059",
+  "str": "371",
+  "fakt": "Podjęzykowa jest mieszana, głównie z cewek śluzowych, część z surowiczymi półksiężycami.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podjezykowa",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H060",
+  "str": "371",
+  "fakt": "Podżuchwowa też jest mieszana, ale z przewagą pęcherzyków surowiczych.",
+  "waga": 1,
+  "karta": "k-16-slinianka-podszczekowa",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H061",
+  "str": "371",
+  "fakt": "Wydzielinę odbierają wstawki z komórek sześciennych, łączące się w przewody prążkowane z nabłonkiem jednowarstwowym walcowatym.",
+  "waga": 1,
+  "karta": "k-16-wstawka-slinianki",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H062",
+  "str": "371",
+  "fakt": "Dalej idą większe przewody międzypłacikowe, potem płatowe (wewnątrz i między płatami), na końcu przewody wyprowadzające.",
+  "waga": 2,
+  "karta": "k-16-przewody-slinianek",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H063",
+  "str": "371",
+  "fakt": "Komórki prążkowane mają w błonie podstawno-bocznej fałdy z mitochondriami, służące odzyskiwaniu elektrolitów z wydzieliny.",
+  "waga": 1,
+  "karta": "k-16-faldy-podstawne",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H064",
+  "str": "371",
+  "fakt": "Większe przewody wyprowadzające są nietypowe: ich nabłonek bywa wielowarstwowy sześcienny lub walcowaty.",
+  "waga": 2,
+  "karta": "k-16-nablonek-przewodow",
+  "gdzie": "podsumowanie: gruczoły ślinowe"
+ },
+ {
+  "id": "J16-H065",
+  "str": "371",
+  "fakt": "Wyspy z komórek dokrewnych są rozrzucone w części zewnątrzwydzielniczej, która tworzy zdecydowaną większość trzustki.",
+  "waga": 2,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H066",
+  "str": "371",
+  "fakt": "Surowicze komórki pęcherzyków dostarczają do dwunastnicy hydrolityczne enzymy trawienne.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H067",
+  "str": "371",
+  "fakt": "Komórka pęcherzykowa jest piramidalna, z dużym jądrem u podstawy, obfitą RER i licznymi aparatami Golgiego.",
+  "waga": 1,
+  "karta": "k-16-komorka-pecherzykowa",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H068",
+  "str": "371",
+  "fakt": "Ziarna zymogenu leżą w wąskim szczycie komórki pęcherzykowej.",
+  "waga": 1,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H069",
+  "str": "371",
+  "fakt": "Wstawki to najmniejsze przewody odprowadzające z pęcherzyków trzustki.",
+  "waga": 1,
+  "karta": "k-16-wstawka-trzustki",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H070",
+  "str": "371",
+  "fakt": "Komórki śródpęcherzykowe zaczynają wstawki, sięgając do światła pęcherzyka.",
+  "waga": 1,
+  "karta": "k-16-komorki-srodpecherzykowe",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H071",
+  "str": "371",
+  "fakt": "Wydzielane przez nie HCO3⁻ zobojętniają kwaśną treść przechodzącą z żołądka do dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-wodoroweglany",
+  "gdzie": "podsumowanie: trzustka"
+ },
+ {
+  "id": "J16-H072",
+  "str": "371",
+  "fakt": "Hepatocyty to duże komórki nabłonkowe.",
+  "waga": 1,
+  "karta": "k-16-hepatocyty",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H073",
+  "str": "371",
+  "fakt": "Mają duże, centralne jądra, często poliploidalne i podwójne.",
+  "waga": 1,
+  "karta": "k-16-jadra",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H074",
+  "str": "371",
+  "fakt": "Zawierają obfitą szorstką i gładką siateczkę oraz wiele małych aparatów Golgiego.",
+  "waga": 1,
+  "karta": "k-16-rer",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H075",
+  "str": "371",
+  "fakt": "Pracują dokrewnie (białka osocza) i zewnątrzwydzielniczo (żółć), magazynują glikogen i odtruwają w SER oraz peroksysomach.",
+  "waga": 1,
+  "karta": "k-16-watroba-funkcje",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H076",
+  "str": "371",
+  "fakt": "Nieregularne blaszki hepatocytów tworzą wielościenne płaciki i biegną promieniście ku małej żyle środkowej.",
+  "waga": 1,
+  "karta": "k-16-placik",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H077",
+  "str": "371",
+  "fakt": "Płaciki otacza skąpa tkanka łączna, obfitsza tam, gdzie stykają się trzy płaciki (przestrzenie wrotne).",
+  "waga": 1,
+  "karta": "k-16-przestrzen-wrotna",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H078",
+  "str": "371",
+  "fakt": "Przestrzeń wrotna (bramno-żółciowa) zawiera małe naczynie chłonne obok triady.",
+  "waga": 1,
+  "karta": "k-16-chlonka",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H079",
+  "str": "371",
+  "fakt": "Triada to żyłka międzypłacikowa (z żyły wrotnej), tętniczka (z tętnicy wątrobowej) i przewodzik żółciowy.",
+  "waga": 1,
+  "karta": "k-16-triada",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H080",
+  "str": "371",
+  "fakt": "Żyłka i tętniczka międzypłacikowe uchodzą do zatok między blaszkami hepatocytów.",
+  "waga": 1,
+  "karta": "k-16-zyla-wrotna-mp",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H081",
+  "str": "371",
+  "fakt": "W zatokach miesza się krew bogata w pokarm z bogatą w tlen i płynie obok komórek do żyły środkowej.",
+  "waga": 1,
+  "karta": "k-16-zatoki",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H082",
+  "str": "371",
+  "fakt": "Śródbłonek zatok jest przerywany i porowaty.",
+  "waga": 1,
+  "karta": "k-16-srodblonek-okienka",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H083",
+  "str": "371",
+  "fakt": "W przestrzeni Dissego, między śródbłonkiem a hepatocytami, zachodzi wymiana z osoczem.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H084",
+  "str": "371",
+  "fakt": "Liczne makrofagi Kupffera usuwają zużyte erytrocyty i uwalniają żelazo oraz bilirubinę, którą wychwytują hepatocyty.",
+  "waga": 1,
+  "karta": "k-16-kupffer",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H085",
+  "str": "371",
+  "fakt": "W przestrzeniach okołozatokowych leżą komórki gwiaździste (Ito) z licznymi drobnymi kroplami lipidów.",
+  "waga": 1,
+  "karta": "k-16-gwiazdziste",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H086",
+  "str": "371",
+  "fakt": "Krople te są magazynem witaminy A oraz pozostałych witamin tłuszczowych.",
+  "waga": 1,
+  "karta": "k-16-witamina-a",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H087",
+  "str": "371",
+  "fakt": "Między sąsiednimi hepatocytami biegną kanaliki żółciowe uszczelnione obwódkami zamykającymi.",
+  "waga": 1,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H088",
+  "str": "371",
+  "fakt": "Komórki wlewają do kanalików wodę oraz to, z czego powstaje żółć, np. bilirubinę i kwasy żółciowe.",
+  "waga": 1,
+  "karta": "k-16-sklad-zolci",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H089",
+  "str": "371",
+  "fakt": "Kanaliki żółciowe płacika zbiegają się w kanaliki Heringa.",
+  "waga": 1,
+  "karta": "k-16-hering",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H090",
+  "str": "371",
+  "fakt": "Te przechodzą w przewody okołopłacikowe, a dalej w międzypłacikowe w przestrzeniach wrotnych.",
+  "waga": 1,
+  "karta": "k-16-miedzyplacikowe",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H091",
+  "str": "371",
+  "fakt": "Ostatecznie przewody łączą się w przewód wątrobowy lewy i prawy.",
+  "waga": 1,
+  "karta": "k-16-przewody-lacza-sie",
+  "gdzie": "podsumowanie: wątroba"
+ },
+ {
+  "id": "J16-H092",
+  "str": "371",
+  "fakt": "Poza kanalikami wszystkie drogi żółciowe wyściela pojedyncza warstwa sześciennych lub walcowatych cholangiocytów.",
+  "waga": 1,
+  "karta": "k-16-cholangiocyty",
+  "gdzie": "podsumowanie: przewód i pęcherzyk żółciowy"
+ },
+ {
+  "id": "J16-H093",
+  "str": "371",
+  "fakt": "Przewód pęcherzykowy prowadzi żółć do pęcherzyka, gdzie jest czasowo przechowywana i zagęszczana.",
+  "waga": 1,
+  "karta": "k-16-przewod-pecherzykowy",
+  "gdzie": "podsumowanie: przewód i pęcherzyk żółciowy"
+ },
+ {
+  "id": "J16-H094",
+  "str": "371",
+  "fakt": "Błona śluzowa pęcherzyka ma wiele fałdów o dużej powierzchni i dobrze unaczynioną blaszkę właściwą.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-nablonek",
+  "gdzie": "podsumowanie: przewód i pęcherzyk żółciowy"
+ },
+ {
+  "id": "J16-H095",
+  "str": "371",
+  "fakt": "Wyściełają ją walcowate cholangiocyty wyspecjalizowane w wychwytywaniu wody z żółci.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-nablonek",
+  "gdzie": "podsumowanie: przewód i pęcherzyk żółciowy"
+ },
+ {
+  "id": "J16-H096",
+  "str": "371",
+  "fakt": "Gdy w dwunastnicy jest pokarm, CCK z jej komórek enteroendokrynnych kurczy pęcherzyk i żółć płynie przewodem wspólnym.",
+  "waga": 1,
+  "karta": "k-16-cck",
+  "gdzie": "podsumowanie: przewód i pęcherzyk żółciowy"
+ },
+ {
+  "id": "J16-H097",
+  "str": "372",
+  "fakt": "U wieloletniego użytkownika narkotyków w hepatocytach rozbudowuje się SER, nie RER, aparat Golgiego, lizosomy ani peroksysomy.",
+  "waga": 2,
+  "karta": "k-16-ser",
+  "gdzie": "pytanie 1 (SER)"
+ },
+ {
+  "id": "J16-H098",
+  "str": "372",
+  "fakt": "Zymogeny trzustki są nieczynne, dopóki nie znajdą się w świetle dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "pytanie 2 (zymogeny)"
+ },
+ {
+  "id": "J16-H099",
+  "str": "372",
+  "fakt": "Zymogeny nie powstają w komórkach przewodu ani na wolnych rybosomach, nie są też magazynowane u podstawy komórek.",
+  "waga": 3,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "pytanie 2 (zymogeny)"
+ },
+ {
+  "id": "J16-H100",
+  "str": "372",
+  "fakt": "Pobudzenie przywspółczulne zwiększa objętość wydzieliny ślinianek, a nie podziały ich komórek.",
+  "waga": 1,
+  "karta": "k-16-unerwienie-slinianek",
+  "gdzie": "pytanie 3 (ślinienie)"
+ },
+ {
+  "id": "J16-H101",
+  "str": "372",
+  "fakt": "Znakiem rozpoznawczym części zewnątrzwydzielniczej trzustki są komórki śródpęcherzykowe; przewodów prążkowanych tam nie ma.",
+  "waga": 1,
+  "karta": "k-16-komorki-srodpecherzykowe",
+  "gdzie": "pytanie 4 (cecha części zewnątrzwydzielniczej trzustki)"
+ },
+ {
+  "id": "J16-H102",
+  "str": "372",
+  "fakt": "Światło kanalika jest całkowicie zamknięte połączeniami: nie ma w nim osocza i nie styka się on ze śródbłonkiem.",
+  "waga": 1,
+  "karta": "k-16-obwodki-zamykajace",
+  "gdzie": "pytanie 5 (kanaliki żółciowe)"
+ },
+ {
+  "id": "J16-H103",
+  "str": "372",
+  "fakt": "Pęcherzyk żółciowy wydziela śluz (żółci nie rozcieńcza, tylko ją zagęszcza).",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-nablonek",
+  "gdzie": "pytanie 6 (pęcherzyk)"
+ },
+ {
+  "id": "J16-H104",
+  "str": "372",
+  "fakt": "Pęcherzyk nie ma grubej błony podśluzowej i nie jest ze wszystkich stron pokryty błoną surowiczą.",
+  "waga": 2,
+  "karta": "k-16-pecherzyk-sciana",
+  "gdzie": "pytanie 6 (pęcherzyk)"
+ },
+ {
+  "id": "J16-H105",
+  "str": "372",
+  "fakt": "Przestrzeń Dissego styka się bezpośrednio z hepatocytami; jej zawartość nie uchodzi do kanalików Heringa.",
+  "waga": 1,
+  "karta": "k-16-przestrzen-dissego",
+  "gdzie": "pytanie 7 (przestrzeń Dissego)"
+ },
+ {
+  "id": "J16-H106",
+  "str": "372",
+  "fakt": "Przypadek: 50-latka pije codziennie sześć piw, w weekendy więcej; ma podwyższoną aminotransferazę alaninową (książka mylnie skraca ją „AST”) i zażółcone twardówki.",
+  "waga": 2,
+  "karta": "k-16-przypadek-zoltaczka",
+  "gdzie": "pytanie 8: przypadek (alkohol i żółtaczka)"
+ },
+ {
+  "id": "J16-H107",
+  "str": "372",
+  "fakt": "Jej bilirubina w surowicy to 2,5 mg/dl przy normie od 0,3 do 1,9 mg/dl.",
+  "waga": 2,
+  "karta": "k-16-przypadek-zoltaczka",
+  "gdzie": "pytanie 8: przypadek (alkohol i żółtaczka)"
+ },
+ {
+  "id": "J16-H108",
+  "str": "372",
+  "fakt": "Biopsja: zwłóknienie wątroby ze znacznym rozbiciem prawidłowego układu płacików.",
+  "waga": 2,
+  "karta": "k-16-przypadek-zoltaczka",
+  "gdzie": "pytanie 8: przypadek (alkohol i żółtaczka)"
+ },
+ {
+  "id": "J16-H109",
+  "str": "372",
+  "fakt": "Żółtaczka bierze się tu najpewniej z zaburzonego położenia lub ustawienia hepatocytów.",
+  "waga": 2,
+  "karta": "k-16-przypadek-zoltaczka",
+  "gdzie": "pytanie 8: przypadek (alkohol i żółtaczka)"
+ },
+ {
+  "id": "J16-H110",
+  "str": "372",
+  "fakt": "Przypadek: 48-latka ze świądem oczu, suchością w ustach, kłopotami z połykaniem, utratą smaku, chrypką i zmęczeniem.",
+  "waga": 2,
+  "karta": "k-16-przypadek-slinianka",
+  "gdzie": "pytanie 9: przypadek (ślinianka przyuszna)"
+ },
+ {
+  "id": "J16-H111",
+  "str": "372",
+  "fakt": "Ma też obrzęk przyusznic, nasilający się od 2 lat ból stawów i częste owrzodzenia w jamie ustnej.",
+  "waga": 2,
+  "karta": "k-16-przypadek-slinianka",
+  "gdzie": "pytanie 9: przypadek (ślinianka przyuszna)"
+ },
+ {
+  "id": "J16-H112",
+  "str": "372",
+  "fakt": "Badania: dodatnie przeciwciała przeciwjądrowe (ANA) i czynnik reumatoidalny 70 U/ml (norma poniżej 60, nefelometria).",
+  "waga": 3,
+  "karta": "k-16-przypadek-slinianka",
+  "gdzie": "pytanie 9: przypadek (ślinianka przyuszna)"
+ },
+ {
+  "id": "J16-H113",
+  "str": "372",
+  "fakt": "W biopsji przyusznicy są nacieki zapalne w tkance łącznej między płacikami, z uszkodzeniem pęcherzyków i przewodów prążkowanych.",
+  "waga": 2,
+  "karta": "k-16-przypadek-slinianka",
+  "gdzie": "pytanie 9: przypadek (ślinianka przyuszna)"
+ },
+ {
+  "id": "J16-H114",
+  "str": "372",
+  "fakt": "Po zniszczeniu przewodów prążkowanych najbardziej cierpi wchłanianie Na⁺ (bardziej niż H₂O, HCO3⁻, Cl⁻ czy Ca²⁺).",
+  "waga": 2,
+  "karta": "k-16-przypadek-slinianka",
+  "gdzie": "pytanie 9: przypadek (ślinianka przyuszna)"
+ },
+ {
+  "id": "J16-H115",
+  "str": "372",
+  "fakt": "Choroba von Gierkego to niedobór glukozo-6-fosfatazy.",
+  "waga": 2,
+  "karta": "k-16-przypadek-gierke",
+  "gdzie": "pytanie 10: przypadek (choroba von Gierkego)"
+ },
+ {
+  "id": "J16-H116",
+  "str": "372",
+  "fakt": "U chorego dziecka powiększają się wątroba i nerki, rozwój się opóźnia, wzrost hamuje, a cukier we krwi spada.",
+  "waga": 2,
+  "karta": "k-16-przypadek-gierke",
+  "gdzie": "pytanie 10: przypadek (choroba von Gierkego)"
+ },
+ {
+  "id": "J16-H117",
+  "str": "372",
+  "fakt": "W miarę postępu choroby w hepatocytach gromadzą się ziarna glikogenu.",
+  "waga": 2,
+  "karta": "k-16-przypadek-gierke",
+  "gdzie": "pytanie 10: przypadek (choroba von Gierkego)"
+ },
+ {
+  "id": "J16-H118",
+  "str": "372",
+  "fakt": "Klucz odpowiedzi do dziesięciu pytań (1e, 2c, 3a, 4b, 5d, 6c, 7c, 8d, 9a, 10b).",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "klucz odpowiedzi",
+  "dlaczego": "porządkowe; każda poprawna odpowiedź jest osobnym faktem wyżej"
+ }
+]

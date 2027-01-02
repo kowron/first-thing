@@ -1,0 +1,1400 @@
+{
+ "dzialy": [
+  {
+   "kod": "08",
+   "dzial": "Ośrodkowy układ nerwowy",
+   "pytania": [
+    {
+     "numer": 1,
+     "tresc": "Powierzchnia brzuszna (i grzbietowa) pnia mózgu – śródmózgowie, most, rdzeń przedłużony",
+     "ile": 8,
+     "strona_pdf": 22,
+     "lata": "baza 22/23×6 24/25×2"
+    },
+    {
+     "numer": 2,
+     "tresc": "Układ pozapiramidowy – skład (ośrodki, jądra, także w korze), funkcja, co przewodzi",
+     "ile": 8,
+     "strona_pdf": 22,
+     "lata": "21/22×2 baza 22/23×2 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 3,
+     "tresc": "Podwzgórze – budowa, odcinki, ściana boczna, jądra (swoiste i nieswoiste), funkcje",
+     "ile": 7,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 22/23 23/24 24/25×2 baza 24/25×2"
+    },
+    {
+     "numer": 4,
+     "tresc": "Płyn mózgowo-rdzeniowy – gdzie powstaje, jak krąży, którędy odpływa",
+     "ile": 7,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 22/23×2 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 5,
+     "tresc": "Zbiorniki płynu mózgowo-rdzeniowego (podpajęczynówkowe, w tym zbiornik podstawny); wchłanianie płynu",
+     "ile": 7,
+     "strona_pdf": 22,
+     "lata": "21/22×2 baza 22/23×2 24/25 baza 24/25×2"
+    },
+    {
+     "numer": 6,
+     "tresc": "Droga rdzeniowo-wzgórzowa (boczna i przednia)",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "21/22×3 baza 21/22 baza 22/23 23/24"
+    },
+    {
+     "numer": 7,
+     "tresc": "Komora boczna – poszczególne części (część środkowa, róg przedni, dolny, tylny) i ich ściany",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "baza 22/23×2 24/25×4"
+    },
+    {
+     "numer": 8,
+     "tresc": "Komora III – ściany (ograniczenia), dno, strop, zachyłki, część środkowa",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 21/22 baza 22/23 23/24×2 baza 24/25"
+    },
+    {
+     "numer": 9,
+     "tresc": "Komory mózgowia (wszystkie) – ograniczenia, części",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "21/22×2 baza 22/23 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 10,
+     "tresc": "Podział czynnościowy kory; ośrodki korowe – gdzie jakie ośrodki leżą",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "baza 21/22 baza 22/23×2 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 11,
+     "tresc": "Zatoki opony twardej – podział (grupa górna i dolna), ujście; które zatoki uchodzą do spływu zatok",
+     "ile": 6,
+     "strona_pdf": 22,
+     "lata": "baza 22/23×2 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 12,
+     "tresc": "Droga rdzeniowo-opuszkowa – jakie informacje przewodzi, czucie świadome czy nie, ile neuronów",
+     "ile": 5,
+     "strona_pdf": 22,
+     "lata": "21/22×2 baza 21/22 baza 22/23 23/24"
+    },
+    {
+     "numer": 13,
+     "tresc": "Droga ruchu dowolnego (droga korowo-rdzeniowa)",
+     "ile": 5,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 21/22 baza 22/23 24/25×2"
+    },
+    {
+     "numer": 14,
+     "tresc": "Koło tętnicze mózgu (Willisa); unaczynienie tętnicze mózgowia (które tętnice są końcowe anatomicznie, a które czynnościowo); tętnice kresomózgowia",
+     "ile": 5,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 22/23×2 24/25×2"
+    },
+    {
+     "numer": 15,
+     "tresc": "Wzgórze – opis, jądra",
+     "ile": 5,
+     "strona_pdf": 22,
+     "lata": "21/22 baza 21/22 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 16,
+     "tresc": "Droga piramidowa – ile neuronów, przebieg; włókna skrzyżowane i nieskrzyżowane (gdzie się kończą, jaki odsetek)",
+     "ile": 4,
+     "strona_pdf": 22,
+     "lata": "21/22×2 baza 22/23 23/24"
+    },
+    {
+     "numer": 17,
+     "tresc": "Droga rdzeniowo-móżdżkowa (przednia i tylna)",
+     "ile": 4,
+     "strona_pdf": 22,
+     "lata": "baza 21/22 baza 22/23 23/24×2"
+    },
+    {
+     "numer": 18,
+     "tresc": "Dół równoległoboczny – ograniczenia, opis",
+     "ile": 4,
+     "strona_pdf": 22,
+     "lata": "baza 22/23 24/25×3"
+    },
+    {
+     "numer": 19,
+     "tresc": "Gdzie w korze leży pole czucia i pole ruchu (kora czuciowa, ruchowa, przedruchowa) – płat, zakręt",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 24/25 baza 24/25×2"
+    },
+    {
+     "numer": 20,
+     "tresc": "Komora IV – ściany, strop",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "21/22 baza 21/22 23/24 baza 24/25"
+    },
+    {
+     "numer": 21,
+     "tresc": "Podział dróg nerwowych (czuciowe, piramidowe, pozapiramidowe) – przegląd",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "baza 22/23×2 baza 24/25×2"
+    },
+    {
+     "numer": 22,
+     "tresc": "Płat limbiczny, układ limbiczny (sklepienie)",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 23,
+     "tresc": "Węchomózgowie – budowa, funkcja; w co przechodzi opuszka węchowa; gdzie dochodzą prążki węchowe",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 23/24 24/25×2"
+    },
+    {
+     "numer": 24,
+     "tresc": "Śródmózgowie – budowa, opis, co widać na przekroju",
+     "ile": 4,
+     "strona_pdf": 23,
+     "lata": "21/22 baza 21/22 baza 22/23 23/24"
+    },
+    {
+     "numer": 25,
+     "tresc": "Drogi pozapiramidowe – wymienić, gdzie się kończą; wspólna droga końcowa; drogi ruchu zautomatyzowanego",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "21/22 23/24 24/25"
+    },
+    {
+     "numer": 26,
+     "tresc": "Komora boczna – części i ściany (ograniczenia)",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "baza 21/22 baza 22/23 23/24"
+    },
+    {
+     "numer": 27,
+     "tresc": "Nadwzgórze – budowa, czynności; czynności szyszynki",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "24/25 baza 24/25×2"
+    },
+    {
+     "numer": 28,
+     "tresc": "Powierzchnia górno-boczna mózgu – bruzdy i zakręty, co się na niej znajduje",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "21/22 23/24×2"
+    },
+    {
+     "numer": 29,
+     "tresc": "Powierzchnia przyśrodkowa półkuli mózgu – bruzdy i zakręty",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "23/24×2 24/25"
+    },
+    {
+     "numer": 30,
+     "tresc": "Przestrzenie między oponami; przestrzenie podpajęczynówkowe",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "baza 22/23×3"
+    },
+    {
+     "numer": 31,
+     "tresc": "Przysadka – rola, hormony, co na nią działa; kontrola przysadki przez podwzgórze (neurosekrecja), układ wrotny przysadki",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "21/22 24/25 baza 24/25"
+    },
+    {
+     "numer": 32,
+     "tresc": "Prążkowie (ciało prążkowane) – opis, po łacinie",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "baza 22/23×3"
+    },
+    {
+     "numer": 33,
+     "tresc": "Układ piramidowy a pozapiramidowy – porównanie (także: czucie epikrytyczne i protopatyczne – w jakich drogach)",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "24/25×2 baza 24/25"
+    },
+    {
+     "numer": 34,
+     "tresc": "Unaczynienie żylne mózgowia (z czego powstaje żyła wielka mózgu)",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 24/25 baza 24/25"
+    },
+    {
+     "numer": 35,
+     "tresc": "Wszystkie drogi rdzenia kręgowego – neurony, początek, przebieg, zakończenie, skrzyżowania",
+     "ile": 3,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 24/25 baza 24/25"
+    },
+    {
+     "numer": 36,
+     "tresc": "Czucie uświadomione i nieuświadomione, powierzchowne i głębokie; drogi czucia uświadomionego – ile mają neuronów",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "baza 21/22×2"
+    },
+    {
+     "numer": 37,
+     "tresc": "Most – budowa, opis",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "23/24 24/25"
+    },
+    {
+     "numer": 38,
+     "tresc": "Móżdżek; jądra móżdżku",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "21/22 baza 22/23"
+    },
+    {
+     "numer": 39,
+     "tresc": "Objaw uszkodzenia drogi rdzeniowo-opuszkowej; ataksja przy uszkodzeniu sznurów tylnych",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "21/22×2"
+    },
+    {
+     "numer": 40,
+     "tresc": "Opony mózgowia i rdzenia kręgowego; różnice opony twardej mózgowia i rdzenia",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 baza 24/25"
+    },
+    {
+     "numer": 41,
+     "tresc": "Podział ontogenetyczny mózgowia",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "baza 22/23 baza 24/25"
+    },
+    {
+     "numer": 42,
+     "tresc": "Przegroda kresomózgowia / przegroda przezroczysta – czym jest ograniczona",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "baza 24/25×2"
+    },
+    {
+     "numer": 43,
+     "tresc": "Rdzeń kręgowy – budowa, przekrój",
+     "ile": 2,
+     "strona_pdf": 23,
+     "lata": "baza 22/23×2"
+    },
+    {
+     "numer": 44,
+     "tresc": "Bruzdy i zakręty mózgu, opony",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "21/22"
+    },
+    {
+     "numer": 45,
+     "tresc": "Budowa półkuli mózgu, istota biała",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 46,
+     "tresc": "Ciało modzelowate – części",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "23/24"
+    },
+    {
+     "numer": 47,
+     "tresc": "Czucie epikrytyczne i protopatyczne",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 48,
+     "tresc": "Droga korowo-jądrowa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 21/22"
+    },
+    {
+     "numer": 49,
+     "tresc": "Droga piramidowa a droga ruchu dowolnego – ile neuronów, różnice",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 50,
+     "tresc": "Droga piramidowa i drogi czucia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "21/22"
+    },
+    {
+     "numer": 51,
+     "tresc": "Drogi korowo-jądrowa i korowo-rdzeniowa oraz rdzeniowo-wzgórzowa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 52,
+     "tresc": "Drogi rdzeniowo-korowe",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 53,
+     "tresc": "Drogi rdzeniowo-wzgórzowa, rdzeniowo-opuszkowa i rdzeniowo-móżdżkowa (przy opuszkowej pęczki po łacinie)",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 54,
+     "tresc": "Drogi własne rdzenia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 55,
+     "tresc": "Jądra podkorowe (podstawne)",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "21/22"
+    },
+    {
+     "numer": 56,
+     "tresc": "Jądra wzgórza i podwzgórza",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 57,
+     "tresc": "Jądra własne rdzenia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 58,
+     "tresc": "Kora smakowa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 59,
+     "tresc": "Kora słuchowa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 60,
+     "tresc": "Kresomózgowie środkowe – skład, po łacinie",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 61,
+     "tresc": "Miejsca wyjścia nerwów czaszkowych z mózgowia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 62,
+     "tresc": "Międzymózgowie – podział",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 21/22"
+    },
+    {
+     "numer": 63,
+     "tresc": "Ośrodek Broki i Wernickego – objawy uszkodzenia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 64,
+     "tresc": "Podział na pola mieloarchitektoniczne – kryteria, autor podziału",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 65,
+     "tresc": "Powierzchnia dolna mózgowia",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 66,
+     "tresc": "Powierzchnia górno-boczna i przyśrodkowa mózgu",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 67,
+     "tresc": "Przedmurze",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 68,
+     "tresc": "Receptory czucia głębokiego",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 69,
+     "tresc": "Róg boczny rdzenia kręgowego",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 70,
+     "tresc": "Sklepienie – budowa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 71,
+     "tresc": "Twory opony twardej",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 72,
+     "tresc": "Twór siatkowaty",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 73,
+     "tresc": "Typy neuronów",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 74,
+     "tresc": "Warstwy pajęczynówki",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 75,
+     "tresc": "Wyspa – co na niej widać, co ją przykrywa",
+     "ile": 1,
+     "strona_pdf": 24,
+     "lata": "24/25"
+    },
+    {
+     "numer": 76,
+     "tresc": "Wzgórze i podwzgórze – rola; nadwzgórze – budowa",
+     "ile": 1,
+     "strona_pdf": 25,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 77,
+     "tresc": "Zakręty czołowe i ośrodki w nich",
+     "ile": 1,
+     "strona_pdf": 25,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 78,
+     "tresc": "Zatoka jamista – co ją tworzy",
+     "ile": 1,
+     "strona_pdf": 25,
+     "lata": "24/25"
+    },
+    {
+     "numer": 79,
+     "tresc": "Zatoka prosta – co ją tworzy",
+     "ile": 1,
+     "strona_pdf": 25,
+     "lata": "24/25"
+    },
+    {
+     "numer": 80,
+     "tresc": "Ziarenka pajęczynówki – co to jest, w której zatoce",
+     "ile": 1,
+     "strona_pdf": 25,
+     "lata": "baza 24/25"
+    }
+   ]
+  },
+  {
+   "kod": "09",
+   "dzial": "Obwodowy układ nerwowy",
+   "pytania": [
+    {
+     "numer": 1,
+     "tresc": "Nerw błędny (X) – przebieg, gałęzie, zakres unerwienia, jądra",
+     "ile": 9,
+     "strona_pdf": 26,
+     "lata": "baza 22/23×2 23/24×2 24/25×3 baza 24/25×2"
+    },
+    {
+     "numer": 2,
+     "tresc": "Nerw kulszowy – zakres unerwienia (także jego gałęzi)",
+     "ile": 9,
+     "strona_pdf": 26,
+     "lata": "21/22×2 baza 22/23 23/24×2 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 3,
+     "tresc": "Nerw twarzowy (VII) – zakres unerwienia",
+     "ile": 9,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23 23/24×2 24/25×3 baza 24/25×2"
+    },
+    {
+     "numer": 4,
+     "tresc": "Nerw językowo-gardłowy (IX) – przebieg, zakres unerwienia",
+     "ile": 8,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23 23/24 24/25×3 baza 24/25×2"
+    },
+    {
+     "numer": 5,
+     "tresc": "Nerw trójdzielny (V) – zakres unerwienia",
+     "ile": 7,
+     "strona_pdf": 26,
+     "lata": "baza 22/23×2 23/24×2 24/25 baza 24/25×2"
+    },
+    {
+     "numer": 6,
+     "tresc": "Nerw promieniowy – przebieg, zakres unerwienia",
+     "ile": 6,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23×2 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 7,
+     "tresc": "Pień współczulny – opis, gałęzie części szyjnej i piersiowej, ile zwojów w poszczególnych odcinkach",
+     "ile": 6,
+     "strona_pdf": 26,
+     "lata": "baza 21/22 baza 22/23 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 8,
+     "tresc": "Splot lędźwiowy – położenie, powstawanie, gałęzie, zakres unerwienia",
+     "ile": 6,
+     "strona_pdf": 26,
+     "lata": "baza 21/22 baza 22/23×3 23/24×2"
+    },
+    {
+     "numer": 9,
+     "tresc": "Splot podbrzuszny dolny – korzenie, położenie (piętro miednicy), jądra współczulne i przywspółczulne, sploty wtórne",
+     "ile": 6,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 10,
+     "tresc": "Splot sercowy – korzenie (skąd), część powierzchowna i głęboka, zwoje",
+     "ile": 6,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23×3 23/24 baza 24/25"
+    },
+    {
+     "numer": 11,
+     "tresc": "Nerw udowy – zakres unerwienia (też: nerw udowy i promieniowy – skąd, co unerwiają)",
+     "ile": 5,
+     "strona_pdf": 26,
+     "lata": "21/22 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 12,
+     "tresc": "Nerw łokciowy – zakres unerwienia",
+     "ile": 5,
+     "strona_pdf": 26,
+     "lata": "21/22 baza 22/23 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 13,
+     "tresc": "Unerwienie gruczołu łzowego (wydzielnicze) – przebieg włókien autonomicznych (także do ślinianki podżuchwowej)",
+     "ile": 5,
+     "strona_pdf": 26,
+     "lata": "baza 22/23 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 14,
+     "tresc": "Zwój rzęskowy – korzenie, co unerwia i w jaki sposób",
+     "ile": 5,
+     "strona_pdf": 26,
+     "lata": "baza 22/23 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 15,
+     "tresc": "Splot ramienny – powstawanie, gałęzie, zakres unerwienia",
+     "ile": 4,
+     "strona_pdf": 26,
+     "lata": "baza 22/23 23/24×2 baza 24/25"
+    },
+    {
+     "numer": 16,
+     "tresc": "Splot trzewny – korzenie (jaka część nerwu błędnego), sploty wtórne, zakres",
+     "ile": 4,
+     "strona_pdf": 26,
+     "lata": "21/22 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 17,
+     "tresc": "Nerw językowo-gardłowy (IX) – gdzie wychodzi z mózgowia i z czaszki; jądro",
+     "ile": 3,
+     "strona_pdf": 26,
+     "lata": "baza 22/23×2 24/25"
+    },
+    {
+     "numer": 18,
+     "tresc": "Splot krzyżowy – powstawanie, gałęzie, obszar unerwienia (w którym piętrze miednicy leży)",
+     "ile": 3,
+     "strona_pdf": 26,
+     "lata": "baza 22/23 23/24 baza 24/25"
+    },
+    {
+     "numer": 19,
+     "tresc": "Splot szyjny",
+     "ile": 3,
+     "strona_pdf": 27,
+     "lata": "baza 21/22 baza 22/23×2"
+    },
+    {
+     "numer": 20,
+     "tresc": "Unerwienie ślinianek; gdzie przełączają się włókna do ślinianki przyusznej",
+     "ile": 3,
+     "strona_pdf": 27,
+     "lata": "baza 22/23 24/25 baza 24/25"
+    },
+    {
+     "numer": 21,
+     "tresc": "Część śródścienna układu autonomicznego – po co jest",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 21/22 baza 22/23"
+    },
+    {
+     "numer": 22,
+     "tresc": "Nerw bloczkowy (IV) – jądra, przebieg",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "24/25 baza 24/25"
+    },
+    {
+     "numer": 23,
+     "tresc": "Nerw dodatkowy (XI) – jądro, zakres, jakie gałęzie oddaje do nerwu błędnego",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "24/25 baza 24/25"
+    },
+    {
+     "numer": 24,
+     "tresc": "Nerw odwodzący (VI)",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "21/22 baza 24/25"
+    },
+    {
+     "numer": 25,
+     "tresc": "Nerw podjęzykowy (XII)",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 22/23 baza 24/25"
+    },
+    {
+     "numer": 26,
+     "tresc": "Nerw pośrodkowy – zakres unerwienia",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "23/24 baza 24/25"
+    },
+    {
+     "numer": 27,
+     "tresc": "Unerwienie mięśni podudzia (grupy przedniej i tylnej)",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 22/23 23/24"
+    },
+    {
+     "numer": 28,
+     "tresc": "Unerwienie mięśni przedramienia",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 22/23×2"
+    },
+    {
+     "numer": 29,
+     "tresc": "Unerwienie mięśni uda (grupami); unerwienie uda",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 22/23×2"
+    },
+    {
+     "numer": 30,
+     "tresc": "Zwoje autonomiczne głowy – wymienić; skąd pochodzą włókna przywspółczulne poszczególnych zwojów",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "23/24 24/25"
+    },
+    {
+     "numer": 31,
+     "tresc": "Zwój skrzydłowo-podniebienny",
+     "ile": 2,
+     "strona_pdf": 27,
+     "lata": "baza 21/22 24/25"
+    },
+    {
+     "numer": 32,
+     "tresc": "Co unerwia piętę i grzbiet stopy",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "21/22"
+    },
+    {
+     "numer": 33,
+     "tresc": "Nerw okoruchowy (III)",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 34,
+     "tresc": "Nerw pachowy – zakres unerwienia",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "24/25"
+    },
+    {
+     "numer": 35,
+     "tresc": "Nerw pośredni",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 36,
+     "tresc": "Nerw przeponowy – przebieg, zakres",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 37,
+     "tresc": "Nerw rdzeniowy",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "23/24"
+    },
+    {
+     "numer": 38,
+     "tresc": "Nerw zasłonowy – przebieg, zakres unerwienia",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 39,
+     "tresc": "Nerw łydkowy",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 40,
+     "tresc": "Nerwy czaszkowe podawane numerem (np. III, IV, VI, XII)",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "21/22"
+    },
+    {
+     "numer": 41,
+     "tresc": "Pola Heada",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 42,
+     "tresc": "Porażenie nadjądrowe i podjądrowe nerwu twarzowego",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 43,
+     "tresc": "Splot krezkowy górny",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "24/25"
+    },
+    {
+     "numer": 44,
+     "tresc": "Splot podbrzuszny górny",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "24/25"
+    },
+    {
+     "numer": 45,
+     "tresc": "Unerwienie gruczołów głowy",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "24/25"
+    },
+    {
+     "numer": 46,
+     "tresc": "Unerwienie kończyny dolnej",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 47,
+     "tresc": "Unerwienie kończyny górnej",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 48,
+     "tresc": "Unerwienie mięśni krtani i gardła",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 49,
+     "tresc": "Unerwienie nosa",
+     "ile": 1,
+     "strona_pdf": 27,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 50,
+     "tresc": "Unerwienie opłucnej",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 51,
+     "tresc": "Unerwienie rogówki i spojówki",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "24/25"
+    },
+    {
+     "numer": 52,
+     "tresc": "Unerwienie skórne palca wskazującego",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 53,
+     "tresc": "Unerwienie skórne ramienia",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "24/25"
+    },
+    {
+     "numer": 54,
+     "tresc": "Unerwienie skórne uda",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 55,
+     "tresc": "Zwój podżuchwowy",
+     "ile": 1,
+     "strona_pdf": 28,
+     "lata": "23/24"
+    }
+   ]
+  },
+  {
+   "kod": "10",
+   "dzial": "Narządy zmysłów",
+   "pytania": [
+    {
+     "numer": 1,
+     "tresc": "Spojówka – co to jest, części, warstwy (zrąb), budowa, unerwienie; worek spojówkowy – zawartość",
+     "ile": 10,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×6 23/24×2 24/25×2"
+    },
+    {
+     "numer": 2,
+     "tresc": "Ściany jamy bębenkowej – nazwy, co się znajduje na każdej ścianie",
+     "ile": 10,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×4 23/24×2 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 3,
+     "tresc": "Warstwy gałki ocznej (budowa warstwowa) – wymienić",
+     "ile": 9,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×4 23/24 24/25×3 baza 24/25"
+    },
+    {
+     "numer": 4,
+     "tresc": "Ciecz wodnista – gdzie powstaje, przepływ, odpływ (kanał Schlemma / zatoka żylna twardówki)",
+     "ile": 8,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×3 23/24×2 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 5,
+     "tresc": "Droga wzrokowa – części, skrzyżowanie wzrokowe, czwarty neuron",
+     "ile": 8,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×4 23/24 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 6,
+     "tresc": "Błędnik błoniasty – co go buduje, zawartość, gdzie jest śródchłonka",
+     "ile": 7,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24×2 24/25×3"
+    },
+    {
+     "numer": 7,
+     "tresc": "Mięśnie jamy bębenkowej / ucha (m. strzemiączkowy, m. napinacz błony bębenkowej) – przyczepy, działanie, unerwienie",
+     "ile": 7,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×6 23/24"
+    },
+    {
+     "numer": 8,
+     "tresc": "Komory gałki ocznej (przednia, tylna) – ograniczenia",
+     "ile": 6,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24×3 baza 24/25"
+    },
+    {
+     "numer": 9,
+     "tresc": "Mięśnie gałki ocznej – unerwienie",
+     "ile": 6,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×5 23/24"
+    },
+    {
+     "numer": 10,
+     "tresc": "Mięśnie wewnętrzne (gładkie) oka – m. rzęskowy, zwieracz i rozwieracz źrenicy – unerwienie, skąd włókna",
+     "ile": 6,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×4 23/24 24/25"
+    },
+    {
+     "numer": 11,
+     "tresc": "Odpływ łez (drogi łzowe); krążenie łez, funkcja łez, warstwy filmu łzowego",
+     "ile": 6,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24 24/25×3"
+    },
+    {
+     "numer": 12,
+     "tresc": "Powieka – budowa (warstwowa, tarczka), brzeg powieki, rzęsy",
+     "ile": 6,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×3 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 13,
+     "tresc": "Błona bębenkowa – budowa (dokładnie; jak zbudowana jest blaszka właściwa)",
+     "ile": 5,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 24/25×2 baza 24/25"
+    },
+    {
+     "numer": 14,
+     "tresc": "Droga słuchowa (neurony)",
+     "ile": 5,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 15,
+     "tresc": "Siatkówka – budowa, części, granica (rąbek zębaty po łacinie), część ślepa",
+     "ile": 4,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24 baza 24/25"
+    },
+    {
+     "numer": 16,
+     "tresc": "Trąbka słuchowa – części, budowa, mięśnie, funkcja, różnice u dziecka i dorosłego",
+     "ile": 4,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 23/24 24/25"
+    },
+    {
+     "numer": 17,
+     "tresc": "Warstwa zewnętrzna gałki ocznej (błona włóknista) – rogówka, twardówka; co ogranicza rogówkę",
+     "ile": 4,
+     "strona_pdf": 29,
+     "lata": "baza 22/23 23/24 baza 24/25×2"
+    },
+    {
+     "numer": 18,
+     "tresc": "Ściana tylna (sutkowa) jamy bębenkowej – co na niej widać (też: ściana tylna i przednia)",
+     "ile": 4,
+     "strona_pdf": 29,
+     "lata": "baza 22/23×2 24/25×2"
+    },
+    {
+     "numer": 19,
+     "tresc": "Błędnik kostny",
+     "ile": 3,
+     "strona_pdf": 29,
+     "lata": "baza 22/23 23/24×2"
+    },
+    {
+     "numer": 20,
+     "tresc": "Kosteczki słuchowe – budowa (co wyróżniamy na młoteczku i strzemiączku)",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "baza 22/23×2 23/24"
+    },
+    {
+     "numer": 21,
+     "tresc": "Naczyniówka – budowa",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "baza 22/23×3"
+    },
+    {
+     "numer": 22,
+     "tresc": "Połączenia i więzadła kosteczek słuchowych (więzadło osiowe); co mocuje podstawę strzemiączka",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "baza 22/23×2 23/24"
+    },
+    {
+     "numer": 23,
+     "tresc": "Unerwienie jamy bębenkowej (błony śluzowej); czego gałęzią jest nerw bębenkowy",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "baza 22/23 23/24 24/25"
+    },
+    {
+     "numer": 24,
+     "tresc": "Warstwa środkowa gałki ocznej (błona naczyniowa) – części",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "23/24 24/25 baza 24/25"
+    },
+    {
+     "numer": 25,
+     "tresc": "Ściana przednia jamy bębenkowej",
+     "ile": 3,
+     "strona_pdf": 30,
+     "lata": "baza 22/23×3"
+    },
+    {
+     "numer": 26,
+     "tresc": "Oczodół – piętra, zawartość",
+     "ile": 2,
+     "strona_pdf": 30,
+     "lata": "baza 22/23 23/24"
+    },
+    {
+     "numer": 27,
+     "tresc": "Połączenie soczewki z ciałem rzęskowym (obwódka rzęskowa) – funkcja",
+     "ile": 2,
+     "strona_pdf": 30,
+     "lata": "baza 22/23 24/25"
+    },
+    {
+     "numer": 28,
+     "tresc": "Ucho środkowe – opis, zawartość",
+     "ile": 2,
+     "strona_pdf": 30,
+     "lata": "23/24 baza 24/25"
+    },
+    {
+     "numer": 29,
+     "tresc": "Błędnik",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 30,
+     "tresc": "Co zamyka okienko przedsionka i okienko ślimaka (po łacinie)",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 31,
+     "tresc": "Droga przedsionkowa",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "23/24"
+    },
+    {
+     "numer": 32,
+     "tresc": "Droga wzrokowa i słuchowa",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 33,
+     "tresc": "Gdzie jest wyrostek soczewkowaty",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "23/24"
+    },
+    {
+     "numer": 34,
+     "tresc": "Gdzie podaje się krople do oka",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 35,
+     "tresc": "Kanał mięśniowo-trąbkowy – budowa, co zawiera",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "23/24"
+    },
+    {
+     "numer": 36,
+     "tresc": "Które włókna krzyżują się w skrzyżowaniu wzrokowym",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 37,
+     "tresc": "Małżowina uszna",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 24/25"
+    },
+    {
+     "numer": 38,
+     "tresc": "Mięśnie wpływające na ujście gardłowe trąbki słuchowej",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "23/24"
+    },
+    {
+     "numer": 39,
+     "tresc": "Odcinki nerwu wzrokowego",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 40,
+     "tresc": "Podział ucha",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 41,
+     "tresc": "Przekrój przez ślimak",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 42,
+     "tresc": "Przewód słuchowy zewnętrzny",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "23/24"
+    },
+    {
+     "numer": 43,
+     "tresc": "Tęczówka",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 44,
+     "tresc": "Unerwienie błony bębenkowej (z podziałem na warstwy)",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 45,
+     "tresc": "Unerwienie narządów dodatkowych oka",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 46,
+     "tresc": "Uszkodzenie prawego pasma wzrokowego – co pacjent zobaczy na perymetrze, która część pola widzenia i siatkówki nie działa, co znaczy, że obraz jest odwrócony",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "24/25"
+    },
+    {
+     "numer": 47,
+     "tresc": "Ściana boczna jamy bębenkowej",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "24/25"
+    },
+    {
+     "numer": 48,
+     "tresc": "Ściana górna jamy bębenkowej",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    },
+    {
+     "numer": 49,
+     "tresc": "Ściana przyśrodkowa jamy bębenkowej – co na niej jest",
+     "ile": 1,
+     "strona_pdf": 30,
+     "lata": "baza 22/23"
+    }
+   ]
+  }
+ ],
+ "najczesciej": [
+  {
+   "numer": 5,
+   "tresc": "Spojówka – co to jest, części, warstwy (zrąb), budowa, unerwienie; worek spojówkowy – zawartość",
+   "ile": 10,
+   "strona_pdf": 3,
+   "dzial": "10Narządy zmysłów",
+   "numer_w_dziale": 1
+  },
+  {
+   "numer": 6,
+   "tresc": "Ściany jamy bębenkowej – nazwy, co się znajduje na każdej ścianie",
+   "ile": 10,
+   "strona_pdf": 3,
+   "dzial": "10Narządy zmysłów",
+   "numer_w_dziale": 2
+  },
+  {
+   "numer": 12,
+   "tresc": "Nerw błędny (X) – przebieg, gałęzie, zakres unerwienia, jądra",
+   "ile": 9,
+   "strona_pdf": 3,
+   "dzial": "09Obwodowy układ nerwowy",
+   "numer_w_dziale": 1
+  },
+  {
+   "numer": 13,
+   "tresc": "Nerw kulszowy – zakres unerwienia (także jego gałęzi)",
+   "ile": 9,
+   "strona_pdf": 3,
+   "dzial": "09Obwodowy układ nerwowy",
+   "numer_w_dziale": 2
+  },
+  {
+   "numer": 14,
+   "tresc": "Nerw twarzowy (VII) – zakres unerwienia",
+   "ile": 9,
+   "strona_pdf": 3,
+   "dzial": "09Obwodowy układ nerwowy",
+   "numer_w_dziale": 3
+  },
+  {
+   "numer": 15,
+   "tresc": "Warstwy gałki ocznej (budowa warstwowa) – wymienić",
+   "ile": 9,
+   "strona_pdf": 3,
+   "dzial": "10Narządy zmysłów",
+   "numer_w_dziale": 3
+  },
+  {
+   "numer": 23,
+   "tresc": "Powierzchnia brzuszna (i grzbietowa) pnia mózgu – śródmózgowie, most, rdzeń przedłużony",
+   "ile": 8,
+   "strona_pdf": 3,
+   "dzial": "08Ośrodkowy układ nerwowy",
+   "numer_w_dziale": 1
+  },
+  {
+   "numer": 24,
+   "tresc": "Układ pozapiramidowy – skład (ośrodki, jądra, także w korze), funkcja, co przewodzi",
+   "ile": 8,
+   "strona_pdf": 4,
+   "dzial": "08Ośrodkowy układ nerwowy",
+   "numer_w_dziale": 2
+  },
+  {
+   "numer": 25,
+   "tresc": "Nerw językowo-gardłowy (IX) – przebieg, zakres unerwienia",
+   "ile": 8,
+   "strona_pdf": 4,
+   "dzial": "09Obwodowy układ nerwowy",
+   "numer_w_dziale": 4
+  },
+  {
+   "numer": 26,
+   "tresc": "Ciecz wodnista – gdzie powstaje, przepływ, odpływ (kanał Schlemma / zatoka żylna twardówki)",
+   "ile": 8,
+   "strona_pdf": 4,
+   "dzial": "10Narządy zmysłów",
+   "numer_w_dziale": 4
+  },
+  {
+   "numer": 27,
+   "tresc": "Droga wzrokowa – części, skrzyżowanie wzrokowe, czwarty neuron",
+   "ile": 8,
+   "strona_pdf": 4,
+   "dzial": "10Narządy zmysłów",
+   "numer_w_dziale": 5
+  }
+ ]
+}

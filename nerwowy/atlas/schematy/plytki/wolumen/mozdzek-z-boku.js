@@ -1,0 +1,2 @@
+// Zrobione przez malarz/drogi.py – nie poprawiać ręcznie (Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany).
+export default { id: "mozdzek-z-boku", zdjecie: { g: [27.0, -129.0, 609.0, 493.0] }, bezOdbicia: 1, mm: 6, sylw: [[[75,-55],[43,-64],[41,-63],[32,-45],[25,-42],[20,-37],[12,-45],[6,-46],[6,19],[99,20],[100,-13],[91,-16],[96,-25],[95,-32],[92,-39],[82,-50]]], pole: [27.0, -129.0, 609.0, 493.0], drogi: {}, pola: [] };

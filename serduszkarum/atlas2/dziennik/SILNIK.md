@@ -1,0 +1,17 @@
+- 16:43 start SILNIK; plan, kontrakt, funkcje, szkielet przeczytane
+- 16:44 kod starego atlasu przeczytany; plan: silnik/atlas.js = rdzeń (rysowanie, kamera, wybór), nowy silnik/app.js + app.css = powłoka (pasek, okolice, szukaj, schemat, sprawdzian, stan, karta); podglad.js/proba.html dla rysowników bez zmian
+- 16:55 projekt: rdzeń (atlas.js) bez paneli, `proba.html` = „goły” tryb dla rysowników (pasek tytułu), `app.html` = pełna aplikacja. PC: pasek górny (Wróć, szukaj, okolice z miniaturami tablic, układ), okruszki, lewa szyna narzędzi, prawy panel 350 px z zakładkami Opis|Schemat|Tablica (≥1560 px schemat osobno po lewej). Telefon <900 px: arkusz u dołu 3 wysokości (pole się zmniejsza, nic nie zasłania), menu ⋯. Schemat w DOM (nie SVG). Stan: klucz v2 + pole `a2`. Kopie szkieletu: robocze/atlas_szkielet.*
+- 16:50 rdzeń silnik/atlas.js + atlas.css gotowe i podmienione (kontrola.js reka = 0); teraz zloz_atlas.py (dane pomocnicze, miniatury, angielski), potem app.js
+- 16:56 zloz_atlas.py + angielski.py + en_dod.json działają (dane.json, miniatury, boki schematu, 302 nazwy angielskie); piszę app.js (powłoka)
+- 16:56 app.js pierwsza wersja napisana (nietestowana); dalej app.css, app.html, serwer.js, zrzuty
+- 16:58 aplikacja działa (app.html, zrzut.js); runda poprawek wyglądu 1
+- 17:01 osadzenie.js + zloz_atlas.py --strona (proba_site) – sprawdzam; potem testy.js, osadz.md
+- 17:02 proba_site działa: notatka→naczynie, zakładka, Żyły/Oddechowy ↔ stary atlas, historia przeglądarki, pamięć układu. latki.py + latki/*.patch gotowe. Dalej: rundy wyglądu, testy.js, osadz.md
+- 17:05 podpisy gałęzi przy wyborze, ważne podpisy przechodzą na widoczny odcinek; piszę silnik/testy.js
+- 17:07 testy.js --szybko: WSZYSTKO OK (171); pełny przebieg w tle → robocze/testy_pelne.txt; dalej osadz.md, przegląd wyglądu nowych tablic, uwagi do BIBLIOTEKA.md
+- 17:09 pełne testy OK (192). Przyciski okolic na telefonie równo na wysokość pola (prośba T1). Teraz: pomiar szybkości przy CPU ×4, czcionki po wczytaniu, osadz.md
+- 17:10 osadz.md, wstaw_do_R.sh, latki sprawdzone na kopii, FUNKCJE.md uzupełnione o stan; dalej przegląd kolejnych tablic w aplikacji i dopieszczanie
+- 17:12 uwagi dla rysowników w BIBLIOTEKA.md; lista kości/mięśni w zakładce Tablica; sprawdzian z gałęzi kadruje wszystkie gałęzie; pełne testy w toku
+- 17:16 22 tablice w aplikacji; karta w notatce poprawiona; pełne testy na 22 tablicach w tle, przegląd nowych tablic
+- 17:17 lepszy podział sylab w sterze, napisy nigdy nie ucięte z boku; ostatni pełny przebieg testów
+- 17:22 KONIEC: testy.js 194/194 OK, proba_site OK, R nietknięte. Zostało osobie składającej: po komplecie 28 tablic uruchomić testy.js i wstaw_do_R.sh. test_strony.js = sprawdzenie osadzenia na proba_site

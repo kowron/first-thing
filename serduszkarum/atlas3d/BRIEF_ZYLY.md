@@ -1,0 +1,11 @@
+# Brief dla regionów żylnych (żyły 3D na tym samym człowieku)
+Rób tak jak w BRIEF_REGION.md (przeczytaj go), z tymi różnicami:
+1. `from zyly import *` zamiast `tetnice` (lib/zyly.py – przeczytaj nagłówki: `para`, `obok`, `tetnica`, `kolizje`). Skrypt `zyly_src/<region>.py` → `zyly/<region>.json`; id z `przydzial_zyly.json`; drzewo R/data/mapa_zyl.json (opisy i strony sprawdzone dziś z książką, t. V s. 454–545: S/brz56/zrodla/tekst/t5_sNNN.txt). Kontrola: `python3 lib/zyly.py sprawdz <region>` (kości + kolizje z tętnicami).
+2. KIERUNEK osi: pierwszy punkt = UJŚCIE do większej żyły (rodzica), ostatni = obwód. Krew płynie do początku. Przedłużenia (`u: dalej`) stykają się końcem i mają ten sam promień.
+3. Żyły są grubsze od tętnic (główna dolna r 11–12, górna 10, biodrowa wspólna 6,5, udowa 5, podkolanowa 4, ramienne 1,8, skórne 1,5–2,5, drobne ≥ 0,4), lekko faliste, z łagodnymi zgrubieniami; ale mają leżeć OBOK gotowych tętnic, nie w nich (`kolizje`), po właściwej stronie według książki.
+4. Baza ma wiele żył (`szukaj('vein|venous|sinus|vena')`): oś z bazy, jeśli zgadza się z książką i z naszymi (poprawionymi) tętnicami; inaczej własna. Żyły towarzyszące (parzyste) rób `para(...)` wzdłuż gotowej tętnicy; jeśli Bochenek mówi o jednej – jedna.
+5. Żyły skórne leżą w tkance podskórnej: 2–4 mm pod powierzchnią skóry (`Pow(['Skin'])`), nie na mięśniu i nie poza skórą.
+6. Sploty (skrzydłowy, podstawny, kręgowe, odbytniczy, pęcherzowy, sterczowy, maciczny, pochwowy, wiciowaty, tarczowy, grzbietowe sieci ręki i stopy…): nie kłębek, tylko czytelna siatka oczek z 15–60 krótkich, wygiętych odcinków (`cz`), rozpięta na narządzie, którego dotyczy; połączenia dokładnie we wspólnych punktach, `od` = to samo id albo rodzic. Unikaj pętli w `od` (wpis [glowa → regiony] w USTALENIA.md).
+7. Zatoki opony i żyły śródkościa: na wewnętrznej powierzchni kości / w kości (`w_kosci=True`), zatoki szerokie i spłaszczone zastępuje rura o promieniu z książki.
+8. Dodatki jak przy tętnicach: `widok`, `plec`, `p`. Wspólne żyły dla obu stron różne (główne, ramienno-głowowe, nieparzyste, nerkowe, jądrowe) rysuj osobno po obu stronach, `lustro=False`.
+9. Każda żyła wymieniona w wymieniance musi być narysowana (`python3 spr_wym.py zyly`).

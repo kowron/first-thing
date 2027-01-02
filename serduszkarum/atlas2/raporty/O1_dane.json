@@ -1,0 +1,140 @@
+[
+ {
+  "id": "o-grzebien-przegrody",
+  "pole": "s",
+  "jest": "15, 18–19",
+  "ma_byc": "14, 18",
+  "strona": "14",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-narzad-przylemieszowy",
+  "pole": "s",
+  "jest": "15",
+  "ma_byc": "14",
+  "strona": "14",
+  "ok": false,
+  "sprawdzil": "KO1",
+  "uwaga": "kierunek słuszny, ale niepełne – wstawić wpis z KO1_dane.json: 8, 14"
+ },
+ {
+  "id": "o-przewody-przysieczne",
+  "pole": "s",
+  "jest": "15",
+  "ma_byc": "14",
+  "strona": "14",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-chrzastka-przylemieszowa",
+  "pole": "s",
+  "jest": "8–9, 15",
+  "ma_byc": "8, 14",
+  "strona": "8, 14",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-wyrostek-tylny",
+  "pole": "s",
+  "jest": "6, 15",
+  "ma_byc": "6, 14",
+  "strona": "14",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-lemiesz",
+  "pole": "s",
+  "jest": "12–13, 15",
+  "ma_byc": "6, 13–14",
+  "strona": "13–14",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-gruczoly-nosowe",
+  "pole": "s",
+  "jest": "20",
+  "ma_byc": "21–22",
+  "strona": "21",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-sploty-jamiste",
+  "pole": "s",
+  "jest": "20",
+  "ma_byc": "21",
+  "strona": "21",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-blaszka-wlasciwa-nosa",
+  "pole": "s",
+  "jest": "20, 22–23",
+  "ma_byc": "21–22",
+  "strona": "21",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-okolica-oddechowa",
+  "pole": "s",
+  "jest": "4–5, 20",
+  "ma_byc": "4, 21–22",
+  "strona": "21–22",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-blona-sluzowa-jamy-nosowej",
+  "pole": "s",
+  "jest": "4–5, 20",
+  "ma_byc": "4, 21–23",
+  "strona": "21–23",
+  "ok": false,
+  "sprawdzil": "KO1",
+  "uwaga": "kierunek słuszny, ale niepełne – wstawić wpis z KO1_dane.json: 4, 21–24"
+ },
+ {
+  "id": "o-okolica-wechowa",
+  "pole": "s",
+  "jest": "4–5, 22–23",
+  "ma_byc": "4, 21, 23",
+  "strona": "23",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-otwor-zatoki-klinowej",
+  "pole": "s",
+  "jest": "15, 20",
+  "ma_byc": "15, 21",
+  "strona": "21",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-zatoka-klinowa",
+  "pole": "s",
+  "jest": "20, 24–25",
+  "ma_byc": "20–21, 24",
+  "strona": "20–21",
+  "ok": true,
+  "sprawdzil": "KO1"
+ },
+ {
+  "id": "o-przegroda-nosa",
+  "pole": "s",
+  "jest": "4–5, 12–13",
+  "ma_byc": "4, 13–14, 23",
+  "strona": "13–14, 23",
+  "ok": false,
+  "sprawdzil": "KO1",
+  "uwaga": "kierunek słuszny, ale niepełne – wstawić wpis z KO1_dane.json: 4, 13–15, 23–24"
+ }
+]

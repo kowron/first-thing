@@ -1,0 +1,160 @@
+{
+ "pokrycie_proc": 99.0,
+ "jak_liczone": "305 faktów merytorycznych z listy (315 minus 10 pozycji technicznych o zdjęciach) wszystkie są w swoich kartach, jeden przekręcony (J15-307); 2 drobne informacje z książki poza listą: 304/307 = 99,0%. Liczone liczbą z listy: 305/315 = 96,8%.",
+ "flagi": [
+  {
+   "id": "J15-307 / k-zab-ozebna",
+   "co": "[przekręcenie, ważne] lista: „W więzadle są liczne naczynia, które wnikają w kość zębodołu”; karta, punkty[0]: „Naczynia ozębnej wnikają w kość zębodołu”. Źle odczytany podpis: w kość wnika więzadło, nie naczynia. Poprawić np.: „Ozębna, bogata w naczynia, wnika w kość zębodołu”.",
+   "ksiazka": "Podpis ryc. 15-11b: więzadło ozębinowe (L) „z licznymi naczyniami krwionośnymi (V) i jego wniknięcie w kość zębodołu (B)” – „jego” odnosi się do więzadła.",
+   "strona": "325"
+  },
+  {
+   "id": "k-zab-kosc",
+   "co": "[przekręcenie, ważne] wi: ozębna „przechodzi w cement sąsiedniego korzenia” – czytelnik zrozumie, że to korzeń sąsiedniego zęba. Chodzi o przylegający cement korzenia tego samego zęba.",
+   "ksiazka": "Podpis ryc. 15-11b: więzadło „przez ciągłość przechodzi w przylegającą warstwę cementu (C), które przykrywa zębinę”.",
+   "strona": "325"
+  },
+  {
+   "id": "k-zab-szczelina",
+   "co": "[przekręcenie / niezrozumiałe zdanie] wi: „Trzyma się szkliwa przez zredukowany nabłonek szkliwa albo przez oszkliwie, a do tej grubej błony podstawnej komórki są przyczepione…” – „tej” nie ma do czego się odnieść (żadnej błony podstawnej wcześniej nie ma), wychodzi, że nabłonek lub oszkliwie to błona podstawna. Napisać wprost, że komórki nabłonka łączącego trzymają się hemidesmosomami grubej błony podstawnej na styku ze szkliwem.",
+   "ksiazka": "Tekst: nabłonek łączący połączony ze szkliwem „za pomocą zredukowanego nabłonka szkliwa lub oszkliwia, do którego grubej błony podstawnej komórki nabłonka przymocowane są za pomocą licznych hemidesmosomów” (zdanie w książce samo jest nieostre).",
+   "strona": "325"
+  },
+  {
+   "id": "k-zab-przyzebie",
+   "co": "[przekręcenie] wi: po wyliczeniu czterech składników „Razem pozwalają zębowi lekko się poruszać i chronią kość przed powtarzającym się naciskiem” – książka przypisuje to tylko ozębnej (więzadłu), nie całemu przyzębiu.",
+   "ksiazka": "Przyzębie utrzymuje zęby w kościach; ograniczony ruch i ochrona wyrostków zębodołowych to czynność więzadła ozębinowego.",
+   "strona": "324"
+  },
+  {
+   "id": "k-jezyk-grzybowate",
+   "co": "[zły znacznik źródła] kr i swiat: „Czerwonawe »grzybki«/kopułki” – w Junqueirze nie ma nic o barwie brodawek grzybowatych, a karta jest oznaczona J. Usunąć barwę z tekstu karty (w grafice może zostać).",
+   "ksiazka": "Tekst i podpisy: kształt grzyba, lekko zrogowaciałe, rzadkie, rdzeń z blaszki właściwej unaczyniony i unerwiony; barwy brak.",
+   "strona": "318–319"
+  },
+  {
+   "id": "k-jezyk-grzybowate",
+   "co": "[dopowiedziane] wi: „Na pojedynczej grzybowatej kubków jest niewiele, choć razem z liściastymi dźwigają ich sporo” – takie pogodzenie dwóch zdań jest wymyślone. Wystarczy „mają kubki smakowe (według podpisu ryciny – niewiele)”.",
+   "ksiazka": "Tekst s. 319: „wiele innych kubków znajduje się na brodawkach grzybowatych i liściastych”; podpis ryc. 15-5: grzybowate „mają niewielką liczbę kubków”.",
+   "strona": "319"
+  },
+  {
+   "id": "k-ogol-przydanka",
+   "co": "[błąd merytoryczny] wi: „Na żołądku i jelitach, a także na samym końcu przełyku… ostatnią warstwą jest błona surowicza” – za szeroko: części jelit (m.in. odbytnica, odcinki zaotrzewnowe) mają przydankę. Napisać „na większości żołądka i jelit w jamie brzusznej”.",
+   "ksiazka": "Podsumowanie rozdz. 15: najbardziej zewnętrzna jest „przydanka lub błona surowicza”; s. 315: surowicza jest zewnętrzna w obrębie jamy brzusznej i łączy się z krezką (jelito cienkie i grube).",
+   "strona": "315, 348"
+  },
+  {
+   "id": "k-ogol-warstwy",
+   "co": "[nieścisłość w miejscu, drobne] karta wisi w ścianie przełyku, a kr mówi „na zewnątrz surowicza”; tu na zewnątrz jest przydanka (mówi o tym dopiero k-ogol-przydanka). Dodać „surowicza (albo przydanka, jak tutaj)”.",
+   "ksiazka": "s. 314: cztery warstwy z błoną surowiczą; s. 315–316 i 326: przełyk ma przydankę, poza 1–2 cm w jamie otrzewnej.",
+   "strona": "314, 326"
+  },
+  {
+   "id": "k-zab-czucie",
+   "co": "[uogólnienie, drobne] kr: „Zimno, ciepło i kwas ząb odczuwa jako ból” – zgubione „może” (w wi jest dobrze).",
+   "ksiazka": "„…wszystkie one mogą być odczuwane jako ból”.",
+   "strona": "321"
+  },
+  {
+   "id": "J15-007 / k-ogol-sklad",
+   "co": "[błąd w samym podręczniku, ważne – do decyzji] „Większość wody i elektrolitów” wraca/wchłania się w jelicie grubym. Fizjologicznie większość wody wchłania jelito cienkie; grube odzyskuje głównie resztę. Gracz nauczy się nieprawdy – proponuję „jelito grube odzyskuje wodę i elektrolity”.",
+   "ksiazka": "s. 314 (wstęp) rzeczywiście: „Większość wody i elektrolitów jest wchłaniana w jelicie grubym.” Przeniesione wiernie.",
+   "strona": "314"
+  },
+  {
+   "id": "J15-170 / k-jezyk-zakazenia",
+   "co": "[nieścisłość podręcznika, drobne] „leukoplakia po bokach języka może być wywołana wirusem Epsteina–Barr” – z EBV wiąże się leukoplakia włochata, nie zwykła leukoplakia (wi i klin).",
+   "ksiazka": "Ramka kliniczna: „Białe naloty lub leukoplakia po bokach języka mogą być spowodowane wirusem Epsteina-Barr.”",
+   "strona": "321"
+  },
+  {
+   "id": "J15-246 / k-zab-zawiazki",
+   "co": "[nieścisłość podręcznika, drobne] „większość tkanek miazgi z mezodermy” – embriologicznie to głównie ektomezenchyma z grzebienia nerwowego; karta zaznacza „jak podaje podręcznik”, ale obok k-zab-rozwoj-dzwon mówi o komórkach grzebienia w brodawce zęba. Można pominąć to pół zdania.",
+   "ksiazka": "Tekst s. 321 mówi o mezodermie; podpis ryc. 15-10: brodawka zębowa zawiera komórki grzebienia nerwowego.",
+   "strona": "321, 324"
+  },
+  {
+   "id": "k-ogol-malt",
+   "co": "[zdanie przepisane] „Liczne komórki układu odpornościowego i grudki chłonne w błonie śluzowej i podśluzowej tworzą tkankę limfatyczną błon śluzowych, w skrócie MALT” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„Liczne komórki układu odpornościowego i grudki chłonne w błonie śluzowej i podśluzowej stanowią tkankę limfatyczną błony śluzowej (MALT…)”.",
+   "strona": "316"
+  },
+  {
+   "id": "k-zab-odontoblasty",
+   "co": "[zdanie przepisane] „Odontoblasty to wysokie, spolaryzowane komórki z czaszkowej części grzebienia nerwowego, które wyścielają komorę zęba.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„Są to wysokie, spolaryzowane komórki pochodzące z komórek czaszkowej części grzebienia nerwowego, które wyścielają komorę zęba”.",
+   "strona": "321"
+  },
+  {
+   "id": "k-zab-kosc",
+   "co": "[zdanie przepisane] „Ma osteoblasty i osteocyty, które stale przebudowują macierz kostną.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„…zawiera osteoblasty i osteocyty, które stale przebudowują macierz kostną”.",
+   "strona": "325"
+  },
+  {
+   "id": "k-zab-czucie",
+   "co": "[zdanie przepisane] „Zęby są wrażliwe na takie bodźce jak zimno, ciepło i kwaśne pH, a każdy z nich może być odczuwany jako ból.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„Zęby są wrażliwe na bodźce, takie jak zimno, ciepło i kwaśne pH, a wszystkie one mogą być odczuwane jako ból”.",
+   "strona": "321"
+  },
+  {
+   "id": "k-zab-zebina",
+   "co": "[zdanie przepisane] „Jej organiczna macierz zawiera kolagen typu I i proteoglikany, które wydzielają szczytowe części i wypustki odontoblastów.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„Macierz organiczna zawiera kolagen typu I i proteoglikany, które są wydzielane przez szczytowe części i wypustki odontoblastów”.",
+   "strona": "321"
+  },
+  {
+   "id": "k-jezyk-por",
+   "co": "[zdanie przepisane] „Tam cząsteczki dotykają mikrokosmków i oddziałują z receptorami smaku na powierzchni komórek zmysłowych.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„…wchodzą w kontakt z mikrokosmkami… i oddziałują z receptorami smaku na powierzchni komórek zmysłowych”.",
+   "strona": "320"
+  },
+  {
+   "id": "k-ogol-przydanka",
+   "co": "[zdanie przepisane] „Przełyk nie jest swobodnie zawieszony w klatce piersiowej, lecz bezpośrednio związany z sąsiednimi strukturami.” – prawie słowo w słowo z książki; powiedzieć własnymi słowami.",
+   "ksiazka": "„Przełyk nie jest swobodnie zawieszony w klatce piersiowej, ale bezpośrednio wiąże się z przyległymi strukturami…”.",
+   "strona": "315–316"
+  },
+  {
+   "id": "J15-090, J15-091",
+   "co": "[strona] str „317”, a skóra zewnętrznej powierzchni wargi (gruczoły potowe, mieszki, łojowe) jest na 318.",
+   "ksiazka": "Pierwszy punkt na górze s. 318.",
+   "strona": "318"
+  },
+  {
+   "id": "J15-186, J15-187, J15-188",
+   "co": "[strona] str „320”; kanał korzenia zaczyna się na 320, a otwór wierzchołkowy i więzadła ozębnej są na 321 (186: 320–321; 187, 188: 321).",
+   "ksiazka": "s. 320 kończy się na „Komora zęba zwęża się w każ-”.",
+   "strona": "320–321"
+  },
+  {
+   "id": "k-usta-czerwien",
+   "co": "[strona, drobne] str „317–318”, a cała treść o czerwieni i opryszczce jest na 317.",
+   "ksiazka": "s. 317.",
+   "strona": "317"
+  },
+  {
+   "id": "k-jezyk-grzybowate",
+   "co": "[strona, drobne] str „319”, a rozmieszczenie po całej powierzchni grzbietowej (J15-155) pochodzi z podpisu ryc. 15-4 na 318.",
+   "ksiazka": "Podpis ryc. 15-4.",
+   "strona": "318–319"
+  },
+  {
+   "id": "karty15_A (wszystkie)",
+   "co": "[brak] żadna z 66 kart nie ma pola preparat, a GRA.md wymaga kart ze zdjęciem preparatu z przewodnika (CC BY) tam, gdzie pasuje – w części A co najmniej nabłonek wielowarstwowy płaski (usta) i migdałek (ryc. 29 przewodnika).",
+   "ksiazka": "Przewodnik do ćwiczeń z histologii, sem. I; do przypisania np. k-usta-nablonek i k-gardlo-migdalek-jezykowy (lub migdałki w cieśni).",
+   "strona": "—"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "Według podpisu ryc. 15-7a odontoblasty to komórki pochodzące z mezenchymy rozwijającej się miazgi zęba (brak w liście i kartach; karty mówią tylko o grzebieniu nerwowym – można dodać „przez mezenchymę brodawki”).",
+   "strona": "322"
+  },
+  {
+   "fakt": "Szyjka zęba jest nieco zwężona (podpis ryc. 15-6b) – jest tylko w opisie świata k-zab-budowa, brak w liście i w tekście karty.",
+   "strona": "320"
+  }
+ ]
+}

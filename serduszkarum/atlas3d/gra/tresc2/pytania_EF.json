@@ -1,0 +1,3066 @@
+[
+ {
+  "id": "p-16-glowne-gruczoly-slinowe-1",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "typ": "liczba",
+  "p": "Jaki udział w całej ślinie mają drobne gruczoły ślinowe?",
+  "odp": [
+   "ok. 10%",
+   "ok. 20%",
+   "ok. 30%",
+   "ok. 40%"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Tak: ok. 10% całej objętości.",
+   "Za dużo: drobne dają ok. 10%.",
+   "Za dużo: drobne dają ok. 10%.",
+   "Za dużo: drobne dają ok. 10%."
+  ],
+  "str": "351–354, 371",
+  "trud": 3,
+  "fakty": [
+   "EF-012"
+  ]
+ },
+ {
+  "id": "p-16-glowne-gruczoly-slinowe-2",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "typ": "kolokwium",
+  "p": "Nabłonek głównego przewodu dużej ślinianki tuż przed ujściem to:",
+  "odp": [
+   "wielowarstwowy płaski rogowaciejący",
+   "jednowarstwowy walcowaty",
+   "wielowarstwowy sześcienny",
+   "jednowarstwowy sześcienny"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: nie rogowacieje.",
+   "Fałsz: to nabłonek przewodu prążkowanego.",
+   "Fałsz: końcowy odcinek ma płaskie komórki na wierzchu.",
+   "Fałsz: niski sześcienny należy do wstawki.",
+   "Fałsz: ani A, ani B nie są prawdziwe.",
+   "Prawda: jest wielowarstwowy płaski nierogowaciejący."
+  ],
+  "str": "351–354, 371",
+  "trud": 3,
+  "fakty": [
+   "EF-088"
+  ]
+ },
+ {
+  "id": "p-16-glowne-gruczoly-slinowe-3",
+  "karta": "k-16-glowne-gruczoly-slinowe",
+  "typ": "ocen",
+  "p": "Ślina w liczbach:",
+  "odp": [
+   "Trzy duże pary dają razem ok. 90% śliny.",
+   "Na dobę powstaje od 3 do 4 litrów śliny.",
+   "Drobne gruczoły dostarczają większość śliny.",
+   "Ślinianki podżuchwowe same dają dwie trzecie śliny."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: resztę dają gruczoły drobne.",
+   "Fałsz: powstaje 0,75–1,5 l na dobę.",
+   "Fałsz: dają tylko ok. 10%.",
+   "Prawda: to ich udział w całości."
+  ],
+  "str": "351–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-037",
+   "EF-038",
+   "EF-012",
+   "EF-102"
+  ]
+ },
+ {
+  "id": "p-16-slina-czynnosc-1",
+  "karta": "k-16-slina-czynnosc",
+  "typ": "liczba",
+  "p": "Jakie jest prawidłowe pH śliny?",
+  "odp": [
+   "5,5–5,9",
+   "7,5–7,9",
+   "6,5–6,9",
+   "8,1–9,3"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Za kwaśno: prawidłowe to 6,5–6,9.",
+   "Za zasadowo: prawidłowe to 6,5–6,9.",
+   "Tak: 6,5–6,9.",
+   "Za zasadowo: prawidłowe to 6,5–6,9."
+  ],
+  "str": "351, 354",
+  "trud": 3,
+  "fakty": [
+   "EF-007"
+  ]
+ },
+ {
+  "id": "p-16-slina-czynnosc-2",
+  "karta": "k-16-slina-czynnosc",
+  "typ": "kolokwium",
+  "p": "Który opis śliny jest poprawny?",
+  "odp": [
+   "laktoferyna: nieswoisty składnik odporności",
+   "lipaza: początek trawienia lipidów",
+   "laktoferyna: przeciwciało przeciw określonym patogenom",
+   "pH 7,0–7,4: odczyn prawidłowy"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: tak jak lizozym.",
+   "Prawda: działa obok amylazy.",
+   "Fałsz: przeciw określonym patogenom działa IgA.",
+   "Fałsz: prawidłowe pH to 6,5–6,9.",
+   "Prawda: oba zdania A i B są prawdziwe.",
+   "Fałsz: C i D są błędne."
+  ],
+  "str": "351, 354",
+  "trud": 2,
+  "fakty": [
+   "EF-003",
+   "EF-005",
+   "EF-007"
+  ]
+ },
+ {
+  "id": "p-16-slina-czynnosc-3",
+  "karta": "k-16-slina-czynnosc",
+  "typ": "ocen",
+  "p": "Składniki i odczyn śliny:",
+  "odp": [
+   "Laktoferyna jest nieswoistym składnikiem odporności śliny.",
+   "Dzięki swojemu pH ślina może działać jak bufor.",
+   "Prawidłowa ślina ma odczyn wyraźnie zasadowy.",
+   "Laktoferyna rozpoczyna trawienie lipidów w ustach."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: działa bez rozpoznawania konkretnej bakterii.",
+   "Prawda: pH 6,5–6,9 pozwala buforować.",
+   "Fałsz: ma pH 6,5–6,9.",
+   "Fałsz: robi to lipaza, a laktoferyna broni."
+  ],
+  "str": "351, 354",
+  "trud": 2,
+  "fakty": [
+   "EF-005",
+   "EF-008",
+   "EF-003"
+  ]
+ },
+ {
+  "id": "p-16-przewody-slinianek-1",
+  "karta": "k-16-przewody-slinianek",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogi śliny od pęcherzyka ku ujściu.",
+  "odp": [
+   "wstawka",
+   "przewód prążkowany",
+   "przewód międzypłacikowy",
+   "przewód wewnątrzpłatowy",
+   "przewód międzypłatowy"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Najpierw wydzielina trafia do wstawki.",
+   "Kilka wstawek tworzy przewód prążkowany.",
+   "Dalej idą przewody między płacikami.",
+   "Kolejne są przewody wewnątrzpłatowe.",
+   "Na końcu przed wydzielniczymi są międzypłatowe."
+  ],
+  "str": "353–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-126"
+  ]
+ },
+ {
+  "id": "p-16-przewody-slinianek-2",
+  "karta": "k-16-przewody-slinianek",
+  "typ": "kolokwium",
+  "p": "Nabłonek przewodów międzypłacikowych ślinianek:",
+  "odp": [
+   "bywa jednowarstwowy sześcienny lub walcowaty",
+   "bywa wielowarstwowy sześcienny lub walcowaty",
+   "bywa wielorzędowy",
+   "układa się w regularny, przewidywalny wzór"
+  ],
+  "ef": [
+   "A, B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: ten typ się zdarza.",
+   "Prawda: ten typ też występuje.",
+   "Prawda: bywa wielorzędowy.",
+   "Fałsz: rozmieszczenie nie ma wyraźnego wzoru.",
+   "Prawda: trzy pierwsze zdania są prawdziwe.",
+   "Fałsz: trzy zdania są prawdziwe."
+  ],
+  "str": "353–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-080",
+   "EF-081"
+  ]
+ },
+ {
+  "id": "p-16-przewody-slinianek-3",
+  "karta": "k-16-przewody-slinianek",
+  "typ": "wyjatek",
+  "p": "Których komórek NIE wymienia się w ścianie przewodów międzypłacikowych?",
+  "odp": [
+   "mioepitelialnych",
+   "enteroendokrynnych",
+   "resorbujących jony",
+   "podstawnych macierzystych"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie pasują: obejmują części wydzielnicze i bliższe odcinki przewodów.",
+   "Są wymienione jako pojedyncze komórki dokrewne.",
+   "Są wymienione: czynnie odbierają jony.",
+   "Są wymienione: stanowią zapas komórek."
+  ],
+  "str": "353–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-083",
+   "EF-085",
+   "EF-086",
+   "EF-059"
+  ]
+ },
+ {
+  "id": "p-16-przewody-slinianek-4",
+  "karta": "k-16-przewody-slinianek",
+  "typ": "ocen",
+  "p": "Przewody za płacikami ślinianek:",
+  "odp": [
+   "Ich średnica rośnie w kierunku ujścia.",
+   "Ich ściana z tkanki łącznej staje się coraz cieńsza.",
+   "Część ich komórek wydziela mucyny i inne białka.",
+   "Ich nabłonek jest wszędzie jednowarstwowy walcowaty."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: są coraz większe.",
+   "Fałsz: warstwa łącznotkankowa grubieje.",
+   "Prawda: takie komórki są w ścianie.",
+   "Fałsz: są różne typy, też wielowarstwowe."
+  ],
+  "str": "353–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-078",
+   "EF-079",
+   "EF-084",
+   "EF-080"
+  ]
+ },
+ {
+  "id": "p-16-przewody-prazkowane-1",
+  "karta": "k-16-przewody-prazkowane",
+  "typ": "kolokwium",
+  "p": "Przewody prążkowane ze śliną pierwotną robią to, że:",
+  "odp": [
+   "dodają do niej głównie Na+ i Cl−",
+   "resorbują z niej czynniki wzrostu",
+   "dodają do niej jony Na+",
+   "resorbują z niej duże ilości Na+ i Cl−"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "A i C są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: jony są z niej zabierane.",
+   "Fałsz: czynniki wzrostu są dodawane.",
+   "Fałsz: Na+ jest resorbowany.",
+   "Prawda: to ich główne zadanie jonowe.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: A i C są błędne."
+  ],
+  "str": "351, 354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-025",
+   "EF-026",
+   "EF-071"
+  ]
+ },
+ {
+  "id": "p-16-przewody-prazkowane-2",
+  "karta": "k-16-przewody-prazkowane",
+  "typ": "roznica",
+  "p": "Co przewody zabierają ze śliny, a co do niej dodają?",
+  "odp": [
+   "jony Na+",
+   "jony Cl−",
+   "niektóre czynniki wzrostu",
+   "enzymy trawienne"
+  ],
+  "z": [
+   "zabierane",
+   "dodawane"
+  ],
+  "ok": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "Na+ jest resorbowany.",
+   "Cl− też jest resorbowany.",
+   "Czynniki wzrostu dodaje nabłonek.",
+   "Enzymy trawienne są dodawane do śliny."
+  ],
+  "str": "351, 354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-026",
+   "EF-027",
+   "EF-028"
+  ]
+ },
+ {
+  "id": "p-16-przewody-prazkowane-3",
+  "karta": "k-16-przewody-prazkowane",
+  "typ": "kolokwium",
+  "p": "Jeśli przewody prążkowane przestaną działać, ślina u ujścia:",
+  "odp": [
+   "zachowa więcej Na+, bo nie zostanie on odzyskany",
+   "będzie mieć mniej Na+, bo odzysk wzrośnie",
+   "nie zmieni się, bo Na+ zabierają pęcherzyki",
+   "nie będzie zawierać Na+ wcale"
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: odzysk sodu odbywa się właśnie tutaj.",
+   "Fałsz: bez przewodów odzysk maleje.",
+   "Fałsz: Na+ resorbują przewody prążkowane.",
+   "Fałsz: sód pozostaje w płynie.",
+   "Fałsz: B i C są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "351, 354, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-071"
+  ]
+ },
+ {
+  "id": "p-16-przewody-prazkowane-4",
+  "karta": "k-16-przewody-prazkowane",
+  "typ": "ocen",
+  "p": "Przewody prążkowane:",
+  "odp": [
+   "Ich nabłonek jest jednowarstwowy walcowaty.",
+   "Komórki przewodów dodają niektóre czynniki wzrostu.",
+   "Przekazują ślinę dalej bez zmiany składu.",
+   "Do śliny dodawane są także enzymy trawienne."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to jedna warstwa walców.",
+   "Prawda: są dodawane do śliny.",
+   "Fałsz: modyfikują jej skład.",
+   "Prawda: robią to komórki przewodów."
+  ],
+  "str": "351, 354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-127",
+   "EF-027",
+   "EF-024",
+   "EF-028"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-slinianki-1",
+  "karta": "k-16-wstawka-slinianki",
+  "typ": "kolokwium",
+  "p": "Wstawkę ślinianki wyściela nabłonek:",
+  "odp": [
+   "wielowarstwowy płaski",
+   "jednowarstwowy walcowaty wysoki",
+   "wielorzędowy walcowaty",
+   "wielowarstwowy sześcienny"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: to jedna warstwa niskich komórek.",
+   "Fałsz: komórki są niskie, sześcienne.",
+   "Fałsz: to niski sześcienny.",
+   "Fałsz: jest jedna warstwa.",
+   "Fałsz: A i B są błędne.",
+   "Prawda: jest niski sześcienny."
+  ],
+  "str": "352–354, 356",
+  "trud": 2,
+  "fakty": [
+   "EF-044"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-slinianki-2",
+  "karta": "k-16-wstawka-slinianki",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę wydzieliny od komórek ku dużym przewodom.",
+  "odp": [
+   "pęcherzyk surowiczy",
+   "wstawka",
+   "przewód prążkowany",
+   "przewód międzypłacikowy"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Tu wydzielina powstaje.",
+   "Pierwsza rurka odbiera ją z pęcherzyka.",
+   "Powstaje z połączenia kilku wstawek.",
+   "Biegnie już między płacikami."
+  ],
+  "str": "352–354, 356",
+  "trud": 1,
+  "fakty": [
+   "EF-065",
+   "EF-066"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-slinianki-3",
+  "karta": "k-16-wstawka-slinianki",
+  "typ": "ocen",
+  "p": "Wstawka ślinianki:",
+  "odp": [
+   "Do wstawek uchodzą też cewki śluzowe.",
+   "Przewód prążkowany powstaje z połączenia kilku wstawek.",
+   "Komórki wstawki są wyższe niż w przewodzie prążkowanym.",
+   "Wstawki mają prążki u podstawy komórek."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: obie jednostki oddają tam wydzielinę.",
+   "Prawda: kilka rurek zlewa się w jedną.",
+   "Fałsz: są niższe, sześcienne.",
+   "Fałsz: prążki mają przewody prążkowane."
+  ],
+  "str": "352–354, 356",
+  "trud": 2,
+  "fakty": [
+   "EF-065",
+   "EF-066",
+   "EF-067"
+  ]
+ },
+ {
+  "id": "p-16-komorki-surowicze-1",
+  "karta": "k-16-komorki-surowicze",
+  "typ": "kolokwium",
+  "p": "Wierzchołki komórek surowiczych spinają ze sobą:",
+  "odp": [
+   "obwódki zamykające i desmosomy",
+   "desmosomy i połączenia szczelinowe",
+   "hemidesmosomy i obwódki zwierające",
+   "tylko połączenia szczelinowe"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: obok zamykających są zwierające.",
+   "Fałsz: rozdział wymienia dwa rodzaje obwódek.",
+   "Fałsz: przy wierzchołkach wymienia się obwódki.",
+   "Fałsz: wymienia się obwódki.",
+   "Fałsz: A i B są błędne.",
+   "Prawda: to obwódki zamykające i zwierające."
+  ],
+  "str": "351–354, 371",
+  "trud": 3,
+  "fakty": [
+   "EF-035"
+  ]
+ },
+ {
+  "id": "p-16-komorki-surowicze-2",
+  "karta": "k-16-komorki-surowicze",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE pasuje do komórki surowiczej?",
+  "odp": [
+   "piramidalny kształt",
+   "spłaszczone jądro przy podstawie",
+   "okrągłe jądro",
+   "ziarnistości przy wierzchołku"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Pasuje: zwykle jest piramidalna.",
+   "Nie pasuje: tak wygląda komórka śluzowa.",
+   "Pasuje: jądro jest okrągłe.",
+   "Pasuje: ziarna leżą przy szczycie."
+  ],
+  "str": "351–354, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-031",
+   "EF-032",
+   "EF-034"
+  ]
+ },
+ {
+  "id": "p-16-komorki-surowicze-3",
+  "karta": "k-16-komorki-surowicze",
+  "typ": "ocen",
+  "p": "Komórka surowicza i pęcherzyk:",
+  "odp": [
+   "Komórka surowicza ma dobrze barwiącą się szorstką siateczkę.",
+   "Pęcherzyk surowiczy ma bardzo duże światło.",
+   "Komórki surowicze są spolaryzowane i wydzielają białka.",
+   "Ziarnistości wydzielnicze gromadzą się u podstawy komórki."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: dobrze ją widać.",
+   "Fałsz: światło jest bardzo małe.",
+   "Prawda: to ich główna cecha.",
+   "Fałsz: leżą w części wierzchołkowej."
+  ],
+  "str": "351–354, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-033",
+   "EF-036",
+   "EF-030"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-przyuszna-1",
+  "karta": "k-16-slinianka-przyuszna",
+  "typ": "kolokwium",
+  "p": "Części wydzielnicze przyusznicy to:",
+  "odp": [
+   "wyłącznie pęcherzyki surowicze",
+   "głównie pęcherzyki surowicze i cewki śluzowe",
+   "wyłącznie cewki śluzowe",
+   "głównie cewki śluzowe"
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: nie ma w niej nic innego.",
+   "Fałsz: cewek śluzowych w przyusznicy nie ma.",
+   "Fałsz: cewki śluzowe tu nie występują.",
+   "Fałsz: to opis podjęzykowej.",
+   "Fałsz: B i D są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "351, 353–354",
+  "trud": 1,
+  "fakty": [
+   "EF-047",
+   "EF-098"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-przyuszna-2",
+  "karta": "k-16-slinianka-przyuszna",
+  "typ": "wyjatek",
+  "p": "Co NIE należy do opisu przyusznicy?",
+  "odp": [
+   "α-amylaza",
+   "białka bogate w prolinę",
+   "surowicze półksiężyce na końcach cewek",
+   "ślina wodnista"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Należy: wydziela ją obficie.",
+   "Należy: chronią przed drobnoustrojami.",
+   "Nie należy: przyusznica nie ma cewek śluzowych.",
+   "Należy: ślina jest surowicza i wodnista."
+  ],
+  "str": "351, 353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-099",
+   "EF-100",
+   "EF-021",
+   "EF-047"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-przyuszna-3",
+  "karta": "k-16-slinianka-przyuszna",
+  "typ": "ocen",
+  "p": "O śliniance przyusznej:",
+  "odp": [
+   "Daje ślinę śluzową i gęstą.",
+   "Jej amylaza zapoczątkowuje trawienie lipidów.",
+   "Zawiera cewki śluzowe z półksiężycami.",
+   "Jest mieszanym gruczołem cewkowo-pęcherzykowym."
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Fałsz: ślina jest surowicza i wodnista.",
+   "Fałsz: amylaza rusza z węglowodanami.",
+   "Fałsz: ma tylko pęcherzyki surowicze.",
+   "Fałsz: to gruczoł czysto surowiczy."
+  ],
+  "str": "351, 353–354",
+  "trud": 1,
+  "fakty": [
+   "EF-021",
+   "EF-099",
+   "EF-098"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-przyuszna-4",
+  "karta": "k-16-slinianka-przyuszna",
+  "typ": "ocen",
+  "p": "Białka przyusznicy:",
+  "odp": [
+   "Białka bogate w prolinę działają przeciw drobnoustrojom.",
+   "Amylaza i inne białka czekają w ziarnistościach.",
+   "Przyusznica wydziela α-amylazę tylko śladowo.",
+   "Białka bogate w prolinę zapoczątkowują rozkład węglowodanów."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: to ich opisana rola.",
+   "Prawda: tam są magazynowane.",
+   "Fałsz: wydziela ją obficie.",
+   "Fałsz: robi to α-amylaza."
+  ],
+  "str": "351, 353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-100",
+   "EF-048",
+   "EF-099"
+  ]
+ },
+ {
+  "id": "p-16-mioepitelialne-1",
+  "karta": "k-16-mioepitelialne",
+  "typ": "kolokwium",
+  "p": "Komórki mioepitelialne ślinianek leżą:",
+  "odp": [
+   "wewnątrz błony podstawnej pęcherzyków",
+   "na zewnątrz błony podstawnej pęcherzyków",
+   "w świetle pęcherzyków",
+   "w tkance łącznej przegród"
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: są po wewnętrznej stronie błony.",
+   "Fałsz: leżą po wewnętrznej stronie.",
+   "Fałsz: w świetle ich nie ma.",
+   "Fałsz: obejmują jednostki wydzielnicze.",
+   "Fałsz: B i D są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "352–353",
+  "trud": 2,
+  "fakty": [
+   "EF-059"
+  ]
+ },
+ {
+  "id": "p-16-mioepitelialne-2",
+  "karta": "k-16-mioepitelialne",
+  "typ": "ocen",
+  "p": "Komórki mioepitelialne:",
+  "odp": [
+   "Obejmują pęcherzyki, cewki i bliższe odcinki przewodów.",
+   "Są duże, walcowate i pełne ziaren wydzielniczych.",
+   "Ich skurcz pomaga przesuwać wydzielinę do przewodów.",
+   "Występują wyłącznie wokół przewodów międzypłacikowych."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: ich wypustki otaczają te struktury.",
+   "Fałsz: są małe i spłaszczone.",
+   "Prawda: to ich ważna czynność.",
+   "Fałsz: są przy jednostkach i bliższych odcinkach."
+  ],
+  "str": "352–353",
+  "trud": 2,
+  "fakty": [
+   "EF-059",
+   "EF-060",
+   "EF-061"
+  ]
+ },
+ {
+  "id": "p-16-mioepitelialne-3",
+  "karta": "k-16-mioepitelialne",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE opisuje komórek mioepitelialnych?",
+  "odp": [
+   "małe i spłaszczone",
+   "kilka kurczliwych wypustek",
+   "obejmują też bliższe odcinki przewodów",
+   "leżą na zewnątrz błony podstawnej"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Opisuje: są małe i płaskie.",
+   "Opisuje: mają kilka takich wypustek.",
+   "Opisuje: nie tylko pęcherzyki i cewki.",
+   "Nie opisuje: leżą wewnątrz błony podstawnej."
+  ],
+  "str": "352–353",
+  "trud": 2,
+  "fakty": [
+   "EF-060",
+   "EF-059"
+  ]
+ },
+ {
+  "id": "p-16-iga-slina-1",
+  "karta": "k-16-iga-slina",
+  "typ": "roznica",
+  "p": "Kto co robi przy powstawaniu IgA w ślinie?",
+  "odp": [
+   "uwalniają IgA",
+   "tworzą komponentę sekrecyjną",
+   "leżą w tkance łącznej",
+   "przenoszą kompleks IgA do śliny"
+  ],
+  "z": [
+   "plazmocyty",
+   "nabłonek"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "IgA wytwarzają plazmocyty.",
+   "Robią to komórki nabłonka.",
+   "Plazmocyty tkwią w tkance łącznej.",
+   "Przenosi go nabłonek."
+  ],
+  "str": "354–355",
+  "trud": 2,
+  "fakty": [
+   "EF-074",
+   "EF-076",
+   "EF-077"
+  ]
+ },
+ {
+  "id": "p-16-iga-slina-2",
+  "karta": "k-16-iga-slina",
+  "typ": "kolokwium",
+  "p": "Komponentę sekrecyjną IgA w śliniance tworzą:",
+  "odp": [
+   "plazmocyty tkanki łącznej",
+   "komórki pęcherzyków surowiczych i przewodów wewnątrzpłacikowych",
+   "komórki mioepitelialne",
+   "komórki cewek śluzowych"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: plazmocyty tworzą IgA.",
+   "Prawda: to właśnie te komórki.",
+   "Fałsz: mioepitelialne się kurczą.",
+   "Fałsz: podano surowicze i przewodowe.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: C i D są błędne."
+  ],
+  "str": "354–355",
+  "trud": 2,
+  "fakty": [
+   "EF-076",
+   "EF-075"
+  ]
+ },
+ {
+  "id": "p-16-iga-slina-3",
+  "karta": "k-16-iga-slina",
+  "typ": "kolejnosc",
+  "p": "Ułóż etapy drogi przeciwciała do śliny.",
+  "odp": [
+   "Plazmocyt uwalnia IgA.",
+   "IgA łączy się z komponentą sekrecyjną.",
+   "Nabłonek przenosi kompleks do śliny.",
+   "Kompleks broni przed określonymi patogenami."
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Start w tkance łącznej.",
+   "Powstaje kompleks.",
+   "Kompleks trafia do światła.",
+   "Tam działa obronnie."
+  ],
+  "str": "354–355",
+  "trud": 1,
+  "fakty": [
+   "EF-074",
+   "EF-075",
+   "EF-077"
+  ]
+ },
+ {
+  "id": "p-16-unerwienie-slinianek-1",
+  "karta": "k-16-unerwienie-slinianek",
+  "typ": "kolokwium",
+  "p": "Jaką ślinę daje pobudzenie przywspółczulne?",
+  "odp": [
+   "obfitą, wodnistą, bogatą w składniki organiczne",
+   "skąpą, wodnistą, ubogą w składniki organiczne",
+   "obfitą, wodnistą, ubogą w składniki organiczne",
+   "skąpą, gęstą, bogatą w składniki organiczne"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: składników organicznych jest mało.",
+   "Fałsz: śliny jest dużo.",
+   "Prawda: dużo płynu, mało związków organicznych.",
+   "Fałsz: jest obfita i rzadka.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: zdanie C jest prawdziwe."
+  ],
+  "str": "354",
+  "trud": 2,
+  "fakty": [
+   "EF-094"
+  ]
+ },
+ {
+  "id": "p-16-unerwienie-slinianek-2",
+  "karta": "k-16-unerwienie-slinianek",
+  "typ": "ocen",
+  "p": "Sterowanie śliną i płynem:",
+  "odp": [
+   "Po pobudzeniu przywspółczulnym ślina jest obfita i wodnista.",
+   "Włośniczki wokół jednostek wydzielniczych dostarczają płyn do śliny.",
+   "Pobudzenie przywspółczulne daje ślinę bogatą w związki organiczne.",
+   "Płyn do śliny dostarczają komórki mioepitelialne."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: taki jest jej charakter.",
+   "Prawda: to źródło płynu.",
+   "Fałsz: ma ich mało.",
+   "Fałsz: dostarczają go włośniczki."
+  ],
+  "str": "354",
+  "trud": 2,
+  "fakty": [
+   "EF-091",
+   "EF-094"
+  ]
+ },
+ {
+  "id": "p-16-unerwienie-slinianek-3",
+  "karta": "k-16-unerwienie-slinianek",
+  "typ": "kolokwium",
+  "p": "Skąd komórki wydzielnicze ślinianek biorą płyn do śliny?",
+  "odp": [
+   "z przewodów prążkowanych",
+   "z naczyń włosowatych wokół przewodu głównego",
+   "z komórek plazmatycznych wokół przewodów",
+   "z naczyń włosowatych wokół jednostek wydzielniczych"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: one odbierają ze śliny jony.",
+   "Fałsz: chodzi o naczynia przy częściach wydzielniczych.",
+   "Fałsz: one uwalniają IgA.",
+   "Prawda: te włośniczki dostarczają płyn.",
+   "Fałsz: B jest błędne.",
+   "Fałsz: zdanie D jest prawdziwe."
+  ],
+  "str": "354",
+  "trud": 2,
+  "fakty": [
+   "EF-091"
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ]
+ },
+ {
+  "id": "p-16-komorka-prazkowana-1",
+  "karta": "k-16-komorka-prazkowana",
+  "typ": "kolokwium",
+  "p": "Fałdy błony komórki prążkowanej są najsilniej rozwinięte:",
+  "odp": [
+   "w części szczytowej",
+   "wokół jądra, w środku komórki",
+   "tylko od strony światła",
+   "tylko na bocznej ścianie"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 5,
+  "dlaczego": [
+   "Fałsz: najsilniej u podstawy.",
+   "Fałsz: najsilniej u podstawy.",
+   "Fałsz: to fałdy podstawno-boczne.",
+   "Fałsz: obejmują też podstawę.",
+   "Fałsz: A i C są błędne.",
+   "Prawda: najbujniejsze są w części podstawnej."
+  ],
+  "str": "352, 354, 356, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-132",
+   "EF-068"
+  ]
+ },
+ {
+  "id": "p-16-komorka-prazkowana-2",
+  "karta": "k-16-komorka-prazkowana",
+  "typ": "ocen",
+  "p": "Komórka przewodu prążkowanego:",
+  "odp": [
+   "Jest bardziej walcowata niż komórka wstawki.",
+   "Fałdy sąsiednich komórek zazębiają się ze sobą.",
+   "Sfałdowana błona zmniejsza powierzchnię dla transporterów.",
+   "Jest wyspecjalizowana w reabsorpcji elektrolitów."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: jest wyższa.",
+   "Prawda: widać to w SEM.",
+   "Fałsz: powiększa ją.",
+   "Prawda: to jej główne zadanie."
+  ],
+  "str": "352, 354, 356, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-067",
+   "EF-133",
+   "EF-072",
+   "EF-128"
+  ]
+ },
+ {
+  "id": "p-16-komorka-prazkowana-3",
+  "karta": "k-16-komorka-prazkowana",
+  "typ": "roznica",
+  "p": "Komórka wstawki czy komórka prążkowana?",
+  "odp": [
+   "niska, sześcienna",
+   "wyższa, walcowata",
+   "wiele fałdów błony podstawno-bocznej",
+   "komórka transportująca jony"
+  ],
+  "z": [
+   "wstawka",
+   "prążkowana"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "dlaczego": [
+   "Wstawka ma niski nabłonek.",
+   "Prążkowana jest wysoka.",
+   "Fałdy ma komórka prążkowana.",
+   "To cecha komórek prążkowanych."
+  ],
+  "str": "352, 354, 356, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-045",
+   "EF-044"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-prazkow-1",
+  "karta": "k-16-mitochondria-prazkow",
+  "typ": "kolokwium",
+  "p": "Ślina po przejściu przez przewody prążkowane jest:",
+  "odp": [
+   "silnie hipertoniczna",
+   "izotoniczna z płynami tkankowymi",
+   "lekko hipotoniczna",
+   "lekko hipertoniczna"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: traci jony, nie zyskuje.",
+   "Fałsz: jest uboższa w cząstki.",
+   "Prawda: po odzyskaniu sodu.",
+   "Fałsz: jest lekko hipotoniczna.",
+   "Fałsz: A i D są błędne.",
+   "Fałsz: zdanie C jest prawdziwe."
+  ],
+  "str": "354, 356, 371",
+  "trud": 3,
+  "fakty": [
+   "EF-073"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-prazkow-2",
+  "karta": "k-16-mitochondria-prazkow",
+  "typ": "ocen",
+  "p": "Prążki komórek prążkowanych:",
+  "odp": [
+   "Są to rzędy mitochondriów w fałdach błony.",
+   "Biegną promieniście od podstawy ku jądrom.",
+   "Widać je tylko w mikroskopie elektronowym.",
+   "Mitochondria leżą w fałdach błony podstawno-bocznej."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: tak wyglądają w EM.",
+   "Prawda: tak widać w mikroskopie świetlnym.",
+   "Fałsz: widać je też w świetlnym.",
+   "Prawda: są ustawione szeregami."
+  ],
+  "str": "354, 356, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-069",
+   "EF-070"
+  ]
+ },
+ {
+  "id": "p-16-mitochondria-prazkow-3",
+  "karta": "k-16-mitochondria-prazkow",
+  "typ": "wyjatek",
+  "p": "Które zdanie NIE pasuje do prążków przewodu prążkowanego?",
+  "odp": [
+   "leżą w części podstawnej komórek",
+   "mieszczą się w fałdach błony szczytowej",
+   "biegną w stronę jąder",
+   "tworzą je mitochondria"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Pasuje: są u podstawy.",
+   "Nie pasuje: chodzi o błonę podstawno-boczną.",
+   "Pasuje: biegną promieniście ku jądrom.",
+   "Pasuje: to szeregi mitochondriów."
+  ],
+  "str": "354, 356, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-070",
+   "EF-069"
+  ]
+ },
+ {
+  "id": "p-16-suchosc-w-ustach-1",
+  "karta": "k-16-suchosc-w-ustach",
+  "typ": "roznica",
+  "p": "Suchość w ustach czy ślinotok?",
+  "odp": [
+   "zakażenie wirusem świnki",
+   "zakażenie wirusem wścieklizny",
+   "leki przeciwhistaminowe",
+   "nudności"
+  ],
+  "z": [
+   "kserostomia",
+   "ślinotok"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Świnka daje suchość.",
+   "Wścieklizna daje ślinotok.",
+   "Te leki mogą wysuszać usta.",
+   "Przy nudnościach śliny przybywa."
+  ],
+  "str": "351, 353–354",
+  "trud": 1,
+  "fakty": [
+   "EF-014",
+   "EF-064",
+   "EF-016",
+   "EF-062"
+  ]
+ },
+ {
+  "id": "p-16-suchosc-w-ustach-2",
+  "karta": "k-16-suchosc-w-ustach",
+  "typ": "kolokwium",
+  "p": "Kserostomię może spowodować:",
+  "odp": [
+   "wirus wścieklizny",
+   "nudności",
+   "wirus świnki",
+   "stan zapalny w jamie ustnej"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: wścieklizna daje ślinotok.",
+   "Fałsz: nudności dają ślinotok.",
+   "Prawda: to jedna z przyczyn suchości.",
+   "Fałsz: zapalenie daje ślinotok.",
+   "Fałsz: A i D są błędne.",
+   "Fałsz: zdanie C jest prawdziwe."
+  ],
+  "str": "351, 353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-014",
+   "EF-063"
+  ]
+ },
+ {
+  "id": "p-16-suchosc-w-ustach-3",
+  "karta": "k-16-suchosc-w-ustach",
+  "typ": "ocen",
+  "p": "Za mało i za dużo śliny:",
+  "odp": [
+   "Napromieniowanie ślinianek może wywołać suchość w ustach.",
+   "Ślinotok towarzyszy zakażeniu wirusem świnki.",
+   "Ślinotok towarzyszy stanom zapalnym w jamie ustnej.",
+   "Kserostomia to za mała produkcja śliny."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to jedna z trzech przyczyn.",
+   "Fałsz: świnka daje suchość, ślinotok daje wścieklizna.",
+   "Prawda: tak podano.",
+   "Prawda: tak się ją określa."
+  ],
+  "str": "351, 353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-013",
+   "EF-015",
+   "EF-063",
+   "EF-014"
+  ]
+ },
+ {
+  "id": "p-16-slina-sklad-1",
+  "karta": "k-16-slina-sklad",
+  "typ": "kolokwium",
+  "p": "O typie wydzieliny ślinianki (surowicza, mieszana, śluzowa) decyduje:",
+  "odp": [
+   "zawartość amylazy",
+   "zawartość lizozymu",
+   "zawartość jonów Na+",
+   "zawartość mucyny"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: liczy się mucyna.",
+   "Fałsz: liczy się mucyna.",
+   "Fałsz: jony zmieniają przewody.",
+   "Prawda: to glikoproteina śluzu.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: zdanie D jest prawdziwe."
+  ],
+  "str": "351, 353, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-020"
+  ]
+ },
+ {
+  "id": "p-16-slina-sklad-2",
+  "karta": "k-16-slina-sklad",
+  "typ": "roznica",
+  "p": "Komórki surowicze czy śluzowe?",
+  "odp": [
+   "okrągłe lub owalne pęcherzyki",
+   "wydłużone cewki",
+   "wypełnione ziarnami mucyn",
+   "wydzielają enzymy i inne białka"
+  ],
+  "z": [
+   "surowicze",
+   "śluzowe"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "To układ komórek surowiczych.",
+   "To układ komórek śluzowych.",
+   "Mucyny magazynują śluzowe.",
+   "To zadanie surowiczych."
+  ],
+  "str": "351, 353, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-124",
+   "EF-054"
+  ]
+ },
+ {
+  "id": "p-16-slina-sklad-3",
+  "karta": "k-16-slina-sklad",
+  "typ": "ocen",
+  "p": "Ślinowe jednostki wydzielnicze:",
+  "odp": [
+   "Podżuchwowe i podjęzykowe dają wydzielinę śluzowo-surowiczą.",
+   "Drobne gruczoły dają wydzielinę głównie surowiczą.",
+   "Jednostki tworzą trzy typy komórek nabłonka.",
+   "Gruczoły mieszane mają jednostki cewkowo-pęcherzykowe."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: obie są mieszane.",
+   "Fałsz: głównie śluzową.",
+   "Prawda: surowicze, śluzowe i mioepitelialne.",
+   "Prawda: dają oba rodzaje płynu."
+  ],
+  "str": "351, 353, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-022",
+   "EF-023",
+   "EF-029",
+   "EF-058"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podszczekowa-1",
+  "karta": "k-16-slinianka-podszczekowa",
+  "typ": "liczba",
+  "p": "Jaką część całej śliny dają ślinianki podżuchwowe?",
+  "odp": [
+   "jedną dziesiątą",
+   "jedną czwartą",
+   "połowę",
+   "dwie trzecie"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "To udział gruczołów drobnych.",
+   "Za mało: dają dwie trzecie.",
+   "Za mało: dają dwie trzecie.",
+   "Tak: dwie trzecie objętości."
+  ],
+  "str": "354–355",
+  "trud": 3,
+  "fakty": [
+   "EF-102"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podszczekowa-2",
+  "karta": "k-16-slinianka-podszczekowa",
+  "typ": "kolokwium",
+  "p": "Półksiężyc surowiczy to:",
+  "odp": [
+   "komórki śluzowe na dalszym końcu cewki surowiczej",
+   "komórki surowicze na dalszym końcu cewki śluzowej",
+   "komórki surowicze w świetle cewki śluzowej",
+   "komórki surowicze na początku przewodu prążkowanego"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: odwrócono rodzaje komórek.",
+   "Prawda: leżą na końcu cewki.",
+   "Fałsz: leżą przy końcu cewki, nie w świetle.",
+   "Fałsz: dotyczy części wydzielniczej.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: C i D są błędne."
+  ],
+  "str": "354–355",
+  "trud": 2,
+  "fakty": [
+   "EF-105",
+   "EF-106"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podszczekowa-3",
+  "karta": "k-16-slinianka-podszczekowa",
+  "typ": "ocen",
+  "p": "Ślinianka podżuchwowa:",
+  "odp": [
+   "Jest rozgałęzionym gruczołem cewkowo-pęcherzykowym.",
+   "Przeważają w niej części surowicze, choć jest mieszana.",
+   "Jej komórki surowicze wydzielają lizozym niszczący ściany bakterii.",
+   "Półksiężyce surowicze są częściowo artefaktem preparowania."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: ma cewki i pęcherzyki.",
+   "Prawda: surowicze dominują.",
+   "Prawda: to jeden z produktów.",
+   "Prawda: śluzowe nierówno pęcznieją."
+  ],
+  "str": "354–355",
+  "trud": 2,
+  "fakty": [
+   "EF-103",
+   "EF-104",
+   "EF-108",
+   "EF-114"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podszczekowa-4",
+  "karta": "k-16-slinianka-podszczekowa",
+  "typ": "wyjatek",
+  "p": "Czego komórki surowicze podżuchwowej NIE wydzielają?",
+  "odp": [
+   "α-amylazy",
+   "białek bogatych w prolinę",
+   "mucyn",
+   "lizozymu"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Wydzielają: jak w przyusznicy.",
+   "Wydzielają także te białka.",
+   "Nie wydzielają: mucyny dają komórki śluzowe.",
+   "Wydzielają: enzym rozkłada ściany bakterii."
+  ],
+  "str": "354–355",
+  "trud": 2,
+  "fakty": [
+   "EF-107",
+   "EF-108"
+  ]
+ },
+ {
+  "id": "p-16-komorki-sluzowe-1",
+  "karta": "k-16-komorki-sluzowe",
+  "typ": "kolokwium",
+  "p": "Jądro komórki śluzowej ślinianki jest:",
+  "odp": [
+   "okrągłe i leży przy podstawie",
+   "okrągłe i leży pośrodku",
+   "spłaszczone i leży przy podstawie",
+   "spłaszczone i leży przy wierzchołku"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: jest spłaszczone.",
+   "Fałsz: leży przy podstawie.",
+   "Prawda: jest przyciśnięte do podstawy.",
+   "Fałsz: przy wierzchołku są ziarna.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: zdanie C jest prawdziwe."
+  ],
+  "str": "353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-053"
+  ]
+ },
+ {
+  "id": "p-16-komorki-sluzowe-2",
+  "karta": "k-16-komorki-sluzowe",
+  "typ": "ocen",
+  "p": "Komórki śluzowe:",
+  "odp": [
+   "Są nieco bardziej walcowate od surowiczych.",
+   "Słabo się barwią z powodu mucyn.",
+   "Tworzą najczęściej kuliste pęcherzyki.",
+   "Ich ziarnistości w EM są duże i hydrofilne."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: są bliższe walcom.",
+   "Prawda: rutynowe barwienie ich nie pokazuje.",
+   "Fałsz: najczęściej tworzą cewki.",
+   "Prawda: przypominają ziarna komórek kubkowych."
+  ],
+  "str": "353–354",
+  "trud": 2,
+  "fakty": [
+   "EF-052",
+   "EF-056",
+   "EF-057",
+   "EF-129"
+  ]
+ },
+ {
+  "id": "p-16-komorki-sluzowe-3",
+  "karta": "k-16-komorki-sluzowe",
+  "typ": "roznica",
+  "p": "Komórka śluzowa czy surowicza?",
+  "odp": [
+   "płaskie jądro przy podstawie",
+   "okrągłe jądro",
+   "drobne, gęste ziarna w EM",
+   "duże, hydrofilne ziarnistości"
+  ],
+  "z": [
+   "śluzowa",
+   "surowicza"
+  ],
+  "ok": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "dlaczego": [
+   "Tak wygląda śluzowa.",
+   "Tak wygląda surowicza.",
+   "To ziarna surowicze.",
+   "To ziarna mucyn."
+  ],
+  "str": "353–354",
+  "trud": 1,
+  "fakty": [
+   "EF-053",
+   "EF-032",
+   "EF-130",
+   "EF-129"
+  ]
+ },
+ {
+  "id": "p-16-male-slinianki-1",
+  "karta": "k-16-male-slinianki",
+  "typ": "kolokwium",
+  "p": "Drobne gruczoły ślinowe są:",
+  "odp": [
+   "bez torebki, z długimi przewodami",
+   "bez torebki, z krótkimi przewodami",
+   "w torebce, z krótkimi przewodami",
+   "bez torebki, zwykle surowicze"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: przewody są krótkie.",
+   "Prawda: obie cechy się zgadzają.",
+   "Fałsz: torebki nie mają.",
+   "Fałsz: są zwykle śluzowe.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: zdanie B jest prawdziwe."
+  ],
+  "str": "351, 355",
+  "trud": 1,
+  "fakty": [
+   "EF-118",
+   "EF-119"
+  ]
+ },
+ {
+  "id": "p-16-male-slinianki-2",
+  "karta": "k-16-male-slinianki",
+  "typ": "wyjatek",
+  "p": "Które zdanie NIE pasuje do drobnych gruczołów ślinowych?",
+  "odp": [
+   "leżą w błonie śluzowej i podśluzowej",
+   "mają krótkie przewody do jamy ustnej",
+   "są zwykle śluzowe",
+   "wyjątkowe, surowicze, leżą przy brodawkach grzybowatych"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Pasuje: takie jest ich położenie.",
+   "Pasuje: przewody są krótkie.",
+   "Pasuje: zwykle dają śluz.",
+   "Nie pasuje: surowicze są u podstawy brodawek okolonych."
+  ],
+  "str": "351, 355",
+  "trud": 1,
+  "fakty": [
+   "EF-120",
+   "EF-119",
+   "EF-121",
+   "EF-122"
+  ]
+ },
+ {
+  "id": "p-16-male-slinianki-3",
+  "karta": "k-16-male-slinianki",
+  "typ": "ocen",
+  "p": "Drobne gruczoły ślinowe:",
+  "odp": [
+   "Są zwykle typu śluzowego.",
+   "Przy brodawkach okolonych leżą małe gruczoły surowicze.",
+   "W drobnych gruczołach są plazmocyty uwalniające IgA.",
+   "Są rozmieszczone wyłącznie na grzbiecie języka."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: głównie śluz.",
+   "Prawda: to wyjątek od reguły.",
+   "Prawda: dają lokalną obronę.",
+   "Fałsz: są w całej jamie ustnej."
+  ],
+  "str": "351, 355",
+  "trud": 2,
+  "fakty": [
+   "EF-121",
+   "EF-122",
+   "EF-123",
+   "EF-011"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podjezykowa-1",
+  "karta": "k-16-slinianka-podjezykowa",
+  "typ": "kolokwium",
+  "p": "Ślinianka podjęzykowa:",
+  "odp": [
+   "jest największa z dużych i daje głównie śluz",
+   "jest najmniejsza z dużych i czysto surowicza",
+   "jest najmniejsza z dużych i czysto śluzowa",
+   "jest najmniejsza z dużych i daje głównie śluz"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "B i C są poprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: jest najmniejsza.",
+   "Fałsz: jest mieszana.",
+   "Fałsz: ma też komórki surowicze.",
+   "Prawda: dominują cewki śluzowe.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: B i C są błędne."
+  ],
+  "str": "354–355, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-109",
+   "EF-111"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podjezykowa-2",
+  "karta": "k-16-slinianka-podjezykowa",
+  "typ": "roznica",
+  "p": "Podżuchwowa czy podjęzykowa?",
+  "odp": [
+   "głównie pęcherzyki surowicze",
+   "głównie cewki śluzowe",
+   "mieszana, śluzowo-surowicza",
+   "dwie trzecie całej śliny"
+  ],
+  "z": [
+   "podżuchwowa",
+   "podjęzykowa"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   0
+  ],
+  "dlaczego": [
+   "Tak jest w podżuchwowej.",
+   "Tak jest w podjęzykowej.",
+   "Obie są mieszane.",
+   "To udział podżuchwowej."
+  ],
+  "str": "354–355, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-104",
+   "EF-111",
+   "EF-102"
+  ]
+ },
+ {
+  "id": "p-16-slinianka-podjezykowa-3",
+  "karta": "k-16-slinianka-podjezykowa",
+  "typ": "ocen",
+  "p": "Ślinianka podjęzykowa:",
+  "odp": [
+   "Nieliczne surowicze komórki dodają amylazę i lizozym.",
+   "Jest rozgałęzionym gruczołem cewkowo-pęcherzykowym.",
+   "Niektóre jej cewki śluzowe mają półksiężyce surowicze.",
+   "Dominują w niej pęcherzyki surowicze."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: to skromny dodatek enzymów.",
+   "Prawda: tak się ją uważa.",
+   "Prawda: tak podaje podsumowanie.",
+   "Fałsz: dominują cewki śluzowe."
+  ],
+  "str": "354–355, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-112",
+   "EF-110",
+   "EF-125",
+   "EF-111"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-1",
+  "karta": "k-16-trzustka",
+  "typ": "kolokwium",
+  "p": "Wyspy trzustkowe to skupienia komórek:",
+  "odp": [
+   "mniejszych, podobnych do enteroendokrynnych",
+   "większych, podobnych do enteroendokrynnych",
+   "mniejszych, podobnych do śródpęcherzykowych",
+   "większych, podobnych do pęcherzykowych"
+  ],
+  "ef": [
+   "B i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: tak opisuje je rozdział.",
+   "Fałsz: komórki wysp są mniejsze.",
+   "Fałsz: śródpęcherzykowe należą do wstawki.",
+   "Fałsz: pęcherzykowe wydzielają enzymy.",
+   "Fałsz: B i D są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "334, 355–356, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-142",
+   "EF-143"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-2",
+  "karta": "k-16-trzustka",
+  "typ": "ocen",
+  "p": "Budowa ogólna trzustki:",
+  "odp": [
+   "Trzustka leży zaotrzewnowo.",
+   "Przegrody dzielą miąższ na płaciki i okrywają większe przewody.",
+   "Część wewnątrzwydzielnicza stanowi większość masy narządu.",
+   "Somatostatyna komórek D pobudza pobliskie komórki hormonalne."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: poza otrzewną.",
+   "Prawda: odchodzą od torebki.",
+   "Fałsz: większość to część zewnątrzwydzielnicza.",
+   "Fałsz: hamuje ich wydzielanie."
+  ],
+  "str": "334, 355–356, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-136",
+   "EF-139",
+   "EF-151",
+   "EF-207",
+   "EF-208"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-3",
+  "karta": "k-16-trzustka",
+  "typ": "wyjatek",
+  "p": "Które zdanie NIE pasuje do trzustki?",
+  "odp": [
+   "leży w jamie otrzewnej",
+   "jej głowa leży przy dwunastnicy",
+   "wyspy są rozsiane w części zewnątrzwydzielniczej",
+   "ma cienką torebkę z tkanki łącznej"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie pasuje: leży zaotrzewnowo.",
+   "Pasuje: duża głowa jest przy dwunastnicy.",
+   "Pasuje: wyspy są rozproszone.",
+   "Pasuje: torebka jest cienka."
+  ],
+  "str": "334, 355–356, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-138",
+   "EF-137",
+   "EF-202",
+   "EF-136"
+  ]
+ },
+ {
+  "id": "p-16-przewod-trzustkowy-1",
+  "karta": "k-16-przewod-trzustkowy",
+  "typ": "liczba",
+  "p": "Ile zasadowego soku daje dziennie zewnątrzwydzielnicza część trzustki?",
+  "odp": [
+   "ok. 0,5 l",
+   "ok. 1,5 l",
+   "ok. 3 l",
+   "ok. 5 l"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Za mało: ok. 1,5 l.",
+   "Tak: ok. 1,5 l.",
+   "Za dużo: ok. 1,5 l.",
+   "Za dużo: ok. 1,5 l."
+  ],
+  "str": "356–357",
+  "trud": 3,
+  "fakty": [
+   "EF-171"
+  ]
+ },
+ {
+  "id": "p-16-przewod-trzustkowy-2",
+  "karta": "k-16-przewod-trzustkowy",
+  "typ": "kolokwium",
+  "p": "Komórki walcowate przewodów międzypłacikowych trzustki, idąc ku przewodowi głównemu:",
+  "odp": [
+   "stają się coraz niższe",
+   "mają wszędzie tę samą wysokość",
+   "stają się płaskie",
+   "stają się coraz wyższe"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: ich wysokość rośnie.",
+   "Fałsz: ich wysokość rośnie.",
+   "Fałsz: pozostają walcowate.",
+   "Prawda: stopniowo rosną.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: zdanie D jest prawdziwe."
+  ],
+  "str": "356–357",
+  "trud": 2,
+  "fakty": [
+   "EF-166"
+  ]
+ },
+ {
+  "id": "p-16-przewod-trzustkowy-3",
+  "karta": "k-16-przewod-trzustkowy",
+  "typ": "ocen",
+  "p": "Sok i przewód trzustkowy:",
+  "odp": [
+   "Główny przewód biegnie przez całą długość gruczołu.",
+   "Nabłonek przewodów międzypłacikowych ma komórki walcowate.",
+   "Dziennie powstaje około 0,75 litra soku trzustkowego.",
+   "Ku przewodowi głównemu komórki międzypłacikowych stają się niższe."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: zbiera dopływy po drodze.",
+   "Prawda: są walcowate.",
+   "Fałsz: ok. 1,5 litra.",
+   "Fałsz: stają się coraz wyższe."
+  ],
+  "str": "356–357",
+  "trud": 2,
+  "fakty": [
+   "EF-167",
+   "EF-171",
+   "EF-166"
+  ]
+ },
+ {
+  "id": "p-16-rak-trzustki-1",
+  "karta": "k-16-rak-trzustki",
+  "typ": "kolokwium",
+  "p": "O raku trzustki:",
+  "odp": [
+   "Może powstać w dowolnym miejscu gruczołu.",
+   "Najczęściej występuje w głowie, przy dwunastnicy.",
+   "Zwykle wywodzi się z komórek przewodów.",
+   "Daje wyraźne objawy już na samym początku."
+  ],
+  "ef": [
+   "A, B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: każdy rejon jest możliwy.",
+   "Prawda: to najczęstsze miejsce.",
+   "Prawda: zwykle nowotwór przewodowy.",
+   "Fałsz: długo przebiega bezobjawowo.",
+   "Prawda: trzy pierwsze zdania są prawdziwe.",
+   "Fałsz: trzy zdania są prawdziwe."
+  ],
+  "str": "356",
+  "trud": 2,
+  "fakty": [
+   "EF-146",
+   "EF-145"
+  ]
+ },
+ {
+  "id": "p-16-rak-trzustki-2",
+  "karta": "k-16-rak-trzustki",
+  "typ": "ocen",
+  "p": "Rak trzustki i jego przebieg:",
+  "odp": [
+   "Przerzutom może sprzyjać skąpa tkanka łączna wokół przewodów.",
+   "Przerzutom sprzyja obfita tkanka łączna wokół naczyń.",
+   "Wczesne wykrycie jest częste.",
+   "Śmiertelność z jego powodu jest niska."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: ma to ułatwiać rozsiew.",
+   "Fałsz: tkanka jest skąpa.",
+   "Fałsz: zdarza się rzadko.",
+   "Fałsz: śmiertelność jest wysoka."
+  ],
+  "str": "356",
+  "trud": 2,
+  "fakty": [
+   "EF-149",
+   "EF-148",
+   "EF-147"
+  ]
+ },
+ {
+  "id": "p-16-rak-trzustki-3",
+  "karta": "k-16-rak-trzustki",
+  "typ": "wyjatek",
+  "p": "Co NIE pasuje do raka trzustki?",
+  "odp": [
+   "długo przebiega bezobjawowo",
+   "najczęściej powstaje w ogonie",
+   "ma wysoką śmiertelność",
+   "przerzutom pomaga skąpa tkanka łączna"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Pasuje: objawy są późne.",
+   "Nie pasuje: najczęściej powstaje w głowie.",
+   "Pasuje: wysoka śmiertelność.",
+   "Pasuje: tak podano."
+  ],
+  "str": "356",
+  "trud": 1,
+  "fakty": [
+   "EF-146",
+   "EF-147"
+  ]
+ },
+ {
+  "id": "p-16-sekretyna-1",
+  "karta": "k-16-sekretyna",
+  "typ": "kolokwium",
+  "p": "Sekretyna pobudza w trzustce:",
+  "odp": [
+   "komórki przewodów do wydzielania wody i HCO3−",
+   "komórki pęcherzykowe do wydzielania enzymów",
+   "komórki przewodów do wydzielania enzymów",
+   "komórki wysp do wydzielania enzymów"
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: to jej główny cel.",
+   "Fałsz: enzymy zleca CCK.",
+   "Fałsz: przewody dają wodę i zasady.",
+   "Fałsz: wyspy wydzielają hormony, nie enzymy.",
+   "Fałsz: B i C są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "334, 356, 358–359",
+  "trud": 2,
+  "fakty": [
+   "EF-200"
+  ]
+ },
+ {
+  "id": "p-16-sekretyna-2",
+  "karta": "k-16-sekretyna",
+  "typ": "ocen",
+  "p": "Działanie sekretyny:",
+  "odp": [
+   "Sekretynę wydzielają komórki S jelita cienkiego.",
+   "Sekretyna przyspiesza opróżnianie żołądka.",
+   "Działa na wodę i HCO3− także w pęcherzyku żółciowym.",
+   "Sekretyna hamuje wydzielanie kwasu solnego."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: to komórki typu S.",
+   "Fałsz: je hamuje.",
+   "Prawda: w trzustce i pęcherzyku.",
+   "Prawda: zmniejsza HCl."
+  ],
+  "str": "334, 356, 358–359",
+  "trud": 2,
+  "fakty": [
+   "EF-210",
+   "EF-211"
+  ]
+ },
+ {
+  "id": "p-16-sekretyna-3",
+  "karta": "k-16-sekretyna",
+  "typ": "kolokwium",
+  "p": "Które komórki trzustki pod wpływem sekretyny obficie wydzielają płyn z HCO3−?",
+  "odp": [
+   "śródpęcherzykowe",
+   "komórki wstawek",
+   "pęcherzykowe",
+   "komórki D wysp"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: to początek wstawki.",
+   "Prawda: razem ze śródpęcherzykowymi.",
+   "Fałsz: one dają enzymy, pobudza je CCK.",
+   "Fałsz: one wydzielają somatostatynę.",
+   "Prawda: oba typy należą do dróg odprowadzających.",
+   "Fałsz: A i B są prawdziwe."
+  ],
+  "str": "334, 356, 358–359",
+  "trud": 2,
+  "fakty": [
+   "EF-187",
+   "EF-186"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ]
+ },
+ {
+  "id": "p-16-przewody-wewnatrzplacikowe-1",
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "typ": "kolokwium",
+  "p": "Od wstawki do przewodów międzypłacikowych nabłonek trzustki zmienia się:",
+  "odp": [
+   "z walcowatego w płaski",
+   "z niskiego sześciennego w wielowarstwowy płaski",
+   "z płaskiego lub niskiego sześciennego w walcowaty",
+   "z walcowatego w niski sześcienny"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Fałsz: jest odwrotnie.",
+   "Fałsz: w międzypłacikowych jest walcowaty.",
+   "Prawda: komórki stają się wyższe.",
+   "Fałsz: kierunek jest odwrotny.",
+   "Fałsz: A i D są błędne.",
+   "Fałsz: zdanie C jest prawdziwe."
+  ],
+  "str": "356, 358",
+  "trud": 2,
+  "fakty": [
+   "EF-160",
+   "EF-166"
+  ]
+ },
+ {
+  "id": "p-16-przewody-wewnatrzplacikowe-2",
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "typ": "kolejnosc",
+  "p": "Ułóż drogę soku od pęcherzyka do przewodu głównego.",
+  "odp": [
+   "pęcherzyk",
+   "wstawka",
+   "przewód wewnątrzpłacikowy",
+   "przewód międzypłacikowy",
+   "przewód główny"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "dlaczego": [
+   "Tu powstają enzymy.",
+   "Najmniejsza rurka przy pęcherzyku.",
+   "Biegnie jeszcze w płaciku.",
+   "Leży w przegrodzie.",
+   "Biegnie przez cały gruczoł."
+  ],
+  "str": "356, 358",
+  "trud": 1,
+  "fakty": [
+   "EF-165",
+   "EF-159"
+  ]
+ },
+ {
+  "id": "p-16-przewody-wewnatrzplacikowe-3",
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "typ": "ocen",
+  "p": "Przewody trzustki w płacikach:",
+  "odp": [
+   "Wstawki łączą się w przewody wewnątrzpłacikowe.",
+   "Wokół przewodów i naczyń trzustki tkanka łączna jest skąpa.",
+   "Przewody wewnątrzpłacikowe są najmniejszymi przewodami trzustki.",
+   "Przewód międzypłacikowy leży na drodze soku przed wstawką."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: tak przebiega droga.",
+   "Prawda: jest jej niewiele.",
+   "Fałsz: najmniejsze są wstawki.",
+   "Fałsz: wstawka jest wcześniej."
+  ],
+  "str": "356, 358",
+  "trud": 2,
+  "fakty": [
+   "EF-165",
+   "EF-149",
+   "EF-206"
+  ]
+ },
+ {
+  "id": "p-16-ochrona-samotrawienie-1",
+  "karta": "k-16-ochrona-samotrawienie",
+  "typ": "kolokwium",
+  "p": "Które zdania o ochronie trzustki są prawdziwe?",
+  "odp": [
+   "Proteazy aktywują się dopiero w dwunastnicy.",
+   "Inhibitor trypsyny trafia do ziaren z trypsynogenem.",
+   "Proteazy aktywują się w przewodzie głównym.",
+   "HCO3− wydzielają komórki pęcherzykowe."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: pierwsza tarcza.",
+   "Prawda: druga tarcza.",
+   "Fałsz: dopiero w dwunastnicy.",
+   "Fałsz: śródpęcherzykowe i komórki wstawek.",
+   "Prawda: A i B są prawdziwe.",
+   "Fałsz: C i D są błędne."
+  ],
+  "str": "357",
+  "trud": 2,
+  "fakty": [
+   "EF-179",
+   "EF-180"
+  ]
+ },
+ {
+  "id": "p-16-ochrona-samotrawienie-2",
+  "karta": "k-16-ochrona-samotrawienie",
+  "typ": "ocen",
+  "p": "Zabezpieczenia przed samotrawieniem:",
+  "odp": [
+   "Inhibitor trypsyny pakowany jest wraz z trypsynogenem.",
+   "Wyższe pH pomaga utrzymać enzymy w postaci nieczynnej.",
+   "Wodorowęglany wydzielają komórki śródpęcherzykowe i wstawek.",
+   "Wyższe pH usypia trypsynę, ale nie inne enzymy."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: te same ziarnistości.",
+   "Prawda: zasadowe otoczenie je uspokaja.",
+   "Prawda: to komórki przewodów.",
+   "Fałsz: pomaga utrzymać nieczynne wszystkie enzymy."
+  ],
+  "str": "357",
+  "trud": 2,
+  "fakty": [
+   "EF-180",
+   "EF-181"
+  ]
+ },
+ {
+  "id": "p-16-ochrona-samotrawienie-3",
+  "karta": "k-16-ochrona-samotrawienie",
+  "typ": "roznica",
+  "p": "Inhibitor trypsyny czy jony HCO3−?",
+  "odp": [
+   "w ziarnach razem z trypsynogenem",
+   "podnosi pH w pęcherzykach i przewodach",
+   "zatrzymuje jeden enzym",
+   "z komórek śródpęcherzykowych i wstawek",
+   "chroni trzustkę przed samotrawieniem"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "dlaczego": [
+   "Tam pakowany jest inhibitor.",
+   "Wyższe pH dają wodorowęglany.",
+   "Inhibitor dotyczy trypsyny.",
+   "Te komórki wydzielają HCO3−.",
+   "Oba są zabezpieczeniem."
+  ],
+  "str": "357",
+  "trud": 2,
+  "fakty": [
+   "EF-180",
+   "EF-181"
+  ],
+  "z": [
+   "inhibitor trypsyny",
+   "jony HCO3−"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-trzustki-1",
+  "karta": "k-16-wstawka-trzustki",
+  "typ": "kolokwium",
+  "p": "Wstawkę trzustki wyściela nabłonek:",
+  "odp": [
+   "jednowarstwowy walcowaty wysoki",
+   "jednowarstwowy płaski lub niski sześcienny",
+   "wielowarstwowy płaski",
+   "wielorzędowy walcowaty"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: jest płaski lub niski.",
+   "Prawda: tak opisuje go tekst.",
+   "Fałsz: jest jedna warstwa.",
+   "Fałsz: to jedna warstwa niskich komórek.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: zdanie B jest prawdziwe."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-160"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-trzustki-2",
+  "karta": "k-16-wstawka-trzustki",
+  "typ": "ocen",
+  "p": "Wstawki trzustki:",
+  "odp": [
+   "Są najmniejszymi przewodami trzustki.",
+   "Ich komórki wydzielają dużo płynu bogatego w HCO3−.",
+   "Ten płyn alkalizuje i przenosi enzymy hydrolityczne.",
+   "Łączą się w przewody wewnątrzpłacikowe."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: tuż przy pęcherzykach.",
+   "Prawda: to wodorowęglany.",
+   "Prawda: dwie role naraz.",
+   "Prawda: a te dalej w międzypłacikowe."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-206",
+   "EF-163",
+   "EF-164",
+   "EF-165"
+  ]
+ },
+ {
+  "id": "p-16-wstawka-trzustki-3",
+  "karta": "k-16-wstawka-trzustki",
+  "typ": "roznica",
+  "p": "Wstawka czy przewód międzypłacikowy trzustki?",
+  "odp": [
+   "najmniejszy przewód",
+   "komórki walcowate, coraz wyższe",
+   "zaczyna się komórkami śródpęcherzykowymi",
+   "nabłonek płaski lub niski sześcienny",
+   "uchodzi do przewodu głównego"
+  ],
+  "z": [
+   "wstawka",
+   "międzypłacikowy"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "dlaczego": [
+   "Wstawki są najmniejsze.",
+   "Rosną ku przewodowi głównemu.",
+   "To początek wstawki.",
+   "Taki ma tylko wstawka.",
+   "Międzypłacikowe uchodzą do głównego."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-206",
+   "EF-160",
+   "EF-166"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-trzustkowy-1",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "typ": "kolokwium",
+  "p": "Komórki śródpęcherzykowe występują:",
+  "odp": [
+   "tylko w trzustce",
+   "tylko w śliniance przyusznej",
+   "w trzustce i w śliniance przyusznej",
+   "w każdym gruczole surowiczym"
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: są swoiste dla trzustki.",
+   "Fałsz: przyusznica ich nie ma.",
+   "Fałsz: tylko trzustka.",
+   "Fałsz: tylko trzustka.",
+   "Fałsz: B i C są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "356–358",
+  "trud": 2,
+  "fakty": [
+   "EF-162"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-trzustkowy-2",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "typ": "ocen",
+  "p": "Pęcherzyk trzustkowy:",
+  "odp": [
+   "Ma bardzo małe światło.",
+   "Otaczają go komórki mioepitelialne.",
+   "Tworzy go kilka lub kilkanaście komórek surowiczych.",
+   "Komórki śródpęcherzykowe są blade i wnikają do światła."
+  ],
+  "ok": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: komórki prawie się stykają.",
+   "Fałsz: trzustka ich nie ma.",
+   "Prawda: tak jest zbudowany.",
+   "Prawda: to początek wstawki."
+  ],
+  "str": "356–358",
+  "trud": 2,
+  "fakty": [
+   "EF-155",
+   "EF-156",
+   "EF-161"
+  ]
+ },
+ {
+  "id": "p-16-pecherzyk-trzustkowy-3",
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "typ": "wyjatek",
+  "p": "Która cecha NIE dotyczy komórek śródpęcherzykowych?",
+  "odp": [
+   "są pełne ziaren zymogenu",
+   "barwią się blado",
+   "należą do wstawki",
+   "są małe"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Nie dotyczy: ziarna mają komórki pęcherzykowe.",
+   "Dotyczy: słabo się barwią.",
+   "Dotyczy: to początkowe komórki wstawki.",
+   "Dotyczy: są drobne."
+  ],
+  "str": "356–358",
+  "trud": 1,
+  "fakty": [
+   "EF-161"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-mieszana-1",
+  "karta": "k-16-trzustka-mieszana",
+  "typ": "roznica",
+  "p": "Trzustka czy przyusznica?",
+  "odp": [
+   "wyspy dokrewne",
+   "przewody prążkowane",
+   "komórki śródpęcherzykowe",
+   "surowicze pęcherzyki"
+  ],
+  "z": [
+   "trzustka",
+   "przyusznica"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Wyspy ma tylko trzustka.",
+   "Trzustka ich nie ma.",
+   "Występują tylko w trzustce.",
+   "Mają je oba narządy."
+  ],
+  "str": "355–356",
+  "trud": 2,
+  "fakty": [
+   "EF-152",
+   "EF-153",
+   "EF-154"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-mieszana-2",
+  "karta": "k-16-trzustka-mieszana",
+  "typ": "kolokwium",
+  "p": "Błonę podstawną pęcherzyka trzustki podtrzymuje:",
+  "odp": [
+   "delikatna osłonka z włókien sprężystych i sieć włośniczek",
+   "delikatna osłonka z włókien siateczkowych i sieć włośniczek",
+   "delikatna osłonka z włókien siateczkowych, bez włośniczek",
+   "gruba osłonka z włókien siateczkowych i sieć włośniczek"
+  ],
+  "ef": [
+   "A i D są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: włókna są siateczkowe.",
+   "Prawda: nic więcej jej nie podtrzymuje.",
+   "Fałsz: sieć włośniczek jest bogata.",
+   "Fałsz: osłonka jest delikatna.",
+   "Fałsz: A i D są błędne.",
+   "Fałsz: zdanie B jest prawdziwe."
+  ],
+  "str": "355–356",
+  "trud": 2,
+  "fakty": [
+   "EF-141"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-mieszana-3",
+  "karta": "k-16-trzustka-mieszana",
+  "typ": "ocen",
+  "p": "Rozpoznajesz gruczoł na skrawku:",
+  "odp": [
+   "Część zewnątrzwydzielnicza trzustki przypomina śliniankę przyuszną.",
+   "Pęcherzyki trzustki otacza błona podstawna.",
+   "Przewód prążkowany w skrawku wskazuje na trzustkę.",
+   "Skupienie komórek dokrewnych wskazuje na przyusznicę."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: oba mają surowicze pęcherzyki.",
+   "Prawda: podtrzymuje ją delikatna osłonka.",
+   "Fałsz: w trzustce ich nie ma.",
+   "Fałsz: wyspy ma trzustka."
+  ],
+  "str": "355–356",
+  "trud": 2,
+  "fakty": [
+   "EF-152",
+   "EF-140",
+   "EF-153",
+   "EF-154"
+  ]
+ },
+ {
+  "id": "p-16-komorka-pecherzykowa-1",
+  "karta": "k-16-komorka-pecherzykowa",
+  "typ": "kolokwium",
+  "p": "Które zdania o komórce pęcherzykowej trzustki są prawdziwe?",
+  "odp": [
+   "Jej jądro jest okrągłe.",
+   "Jądro leży przy podstawie komórki.",
+   "Jądro otaczają cysterny gładkiej siateczki.",
+   "Jądro leży przy szczycie komórki."
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "C i D są poprawne"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: jest okrągłe.",
+   "Prawda: leży u podstawy.",
+   "Fałsz: to siateczka szorstka.",
+   "Fałsz: przy szczycie są ziarna.",
+   "Prawda: A i B są prawdziwe.",
+   "Fałsz: C i D są błędne."
+  ],
+  "str": "356, 359, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-157",
+   "EF-189"
+  ]
+ },
+ {
+  "id": "p-16-komorka-pecherzykowa-2",
+  "karta": "k-16-komorka-pecherzykowa",
+  "typ": "ocen",
+  "p": "Komórka pęcherzykowa:",
+  "odp": [
+   "Ma piramidalny kształt i jest spolaryzowana.",
+   "Ma obfitą szorstką siateczkę i liczne kompleksy Golgiego.",
+   "Jej ziarna zymogenu leżą między jądrem a błoną podstawną.",
+   "Od zewnątrz obejmują ją komórki mioepitelialne."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: ma dwa różne bieguny.",
+   "Prawda: wytwarza dużo białka.",
+   "Fałsz: leżą w wąskim szczycie.",
+   "Fałsz: pęcherzyki trzustki ich nie mają."
+  ],
+  "str": "356, 359, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-188",
+   "EF-203",
+   "EF-205",
+   "EF-156"
+  ]
+ },
+ {
+  "id": "p-16-komorka-pecherzykowa-3",
+  "karta": "k-16-komorka-pecherzykowa",
+  "typ": "kolejnosc",
+  "p": "Ułóż części komórki pęcherzykowej od podstawy do światła.",
+  "odp": [
+   "jądro wśród szorstkiej siateczki",
+   "aparat Golgiego",
+   "wakuole zagęszczające i ziarna zymogenu",
+   "światło pęcherzyka"
+  ],
+  "ok": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "dlaczego": [
+   "Leży najniżej.",
+   "Stoi tuż nad jądrem.",
+   "Gromadzą się ku szczytowi.",
+   "Znajduje się za błoną szczytową."
+  ],
+  "str": "356, 359, 371",
+  "trud": 1,
+  "fakty": [
+   "EF-157",
+   "EF-190"
+  ]
+ },
+ {
+  "id": "p-16-droga-bialka-1",
+  "karta": "k-16-droga-bialka",
+  "typ": "wyjatek",
+  "p": "Które zdanie o komórce pęcherzykowej trzustki jest fałszywe?",
+  "odp": [
+   "Ma liczne kompleksy Golgiego.",
+   "Jej wakuole zagęszczające są związane z aparatem Golgiego.",
+   "Egzocytozę jej ziaren pobudza sekretyna.",
+   "Świeżo uwolnione białka trafiają do małego światła pęcherzyka."
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Prawdziwe: jest ich wiele.",
+   "Prawdziwe: leżą przy nim.",
+   "Fałszywe: pobudza ją CCK.",
+   "Prawdziwe: uwalnia je egzocytoza."
+  ],
+  "str": "359, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-203",
+   "EF-191",
+   "EF-192",
+   "EF-229"
+  ]
+ },
+ {
+  "id": "p-16-droga-bialka-2",
+  "karta": "k-16-droga-bialka",
+  "typ": "kolokwium",
+  "p": "Aparat Golgiego komórki pęcherzykowej leży:",
+  "odp": [
+   "po szczytowej stronie jądra",
+   "po podstawnej stronie jądra",
+   "obok jądra, przy błonie bocznej",
+   "między ziarnami a błoną szczytową"
+  ],
+  "ef": [
+   "B i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 0,
+  "dlaczego": [
+   "Prawda: od strony światła.",
+   "Fałsz: leży po stronie przeciwnej.",
+   "Fałsz: leży od strony szczytu.",
+   "Fałsz: przy samym szczycie są ziarna.",
+   "Fałsz: B i C są błędne.",
+   "Fałsz: zdanie A jest prawdziwe."
+  ],
+  "str": "359, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-190"
+  ]
+ },
+ {
+  "id": "p-16-droga-bialka-3",
+  "karta": "k-16-droga-bialka",
+  "typ": "ocen",
+  "p": "Pakowanie i wyrzut wydzieliny:",
+  "odp": [
+   "Aparat Golgiego leży po szczytowej stronie jądra.",
+   "Wakuole zagęszczające powstają przy siateczce gładkiej u podstawy.",
+   "Ziarna opróżniają się do naczyń przez podstawę komórki.",
+   "Egzocytoza uwalnia białka do małego światła pęcherzyka."
+  ],
+  "ok": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: nad jądrem.",
+   "Fałsz: są przy aparacie Golgiego.",
+   "Fałsz: egzocytoza idzie do światła pęcherzyka.",
+   "Prawda: świeże białka są w świetle."
+  ],
+  "str": "359, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-190",
+   "EF-191",
+   "EF-192"
+  ]
+ },
+ {
+  "id": "p-16-enzymy-trzustkowe-1",
+  "karta": "k-16-enzymy-trzustkowe",
+  "typ": "kolokwium",
+  "p": "Które enzymy trzustka wydziela jako nieczynne zymogeny?",
+  "odp": [
+   "elastaza",
+   "α-amylaza",
+   "kalikreina",
+   "RNA-aza"
+  ],
+  "ok": 4,
+  "dlaczego": [
+   "Prawda: jako proelastaza.",
+   "Fałsz: zymogenami są proteazy.",
+   "Prawda: jako kalikreinogen.",
+   "Fałsz: to nukleaza, nie proteaza.",
+   "Prawda: obie to proteazy.",
+   "Fałsz: B i D nie są proteazami."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-176",
+   "EF-228"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "B i D są poprawne"
+  ]
+ },
+ {
+  "id": "p-16-enzymy-trzustkowe-2",
+  "karta": "k-16-enzymy-trzustkowe",
+  "typ": "kolokwium",
+  "p": "Gdzie zymogeny trzustki czekają na wydzielenie?",
+  "odp": [
+   "w ziarnach przy szczycie komórek wstawki",
+   "w wakuolach pod jądrem, przy podstawie komórki pęcherzykowej",
+   "w szczytowej części komórek śródpęcherzykowych",
+   "w ziarnach w wąskim szczycie komórki pęcherzykowej"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: wstawka daje płyn z HCO3−.",
+   "Fałsz: ziarna leżą po stronie szczytowej.",
+   "Fałsz: te komórki należą do wstawki.",
+   "Prawda: tam gromadzą się ziarna zymogenu.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: zdanie D jest prawdziwe."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-158",
+   "EF-205"
+  ]
+ },
+ {
+  "id": "p-16-enzymy-trzustkowe-3",
+  "karta": "k-16-enzymy-trzustkowe",
+  "typ": "ocen",
+  "p": "Enzymy i ziarna trzustki:",
+  "odp": [
+   "Trypsyna kaskadowo uruchamia pozostałe proteazy.",
+   "Nukleazy trzustki to DNA-aza i RNA-aza.",
+   "Kalikreinogen jest czynnym enzymem już w ziarnach.",
+   "Ziarna zymogenu w szczycie komórki to cecha komórek wydzielających śluz."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: dlatego wystarczy włączyć trypsynę.",
+   "Prawda: są dwie.",
+   "Fałsz: to nieczynny zymogen.",
+   "Fałsz: to cecha komórek wydzielających białka."
+  ],
+  "str": "356–357, 371",
+  "trud": 2,
+  "fakty": [
+   "EF-178",
+   "EF-228",
+   "EF-176",
+   "EF-158"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-regulacja-1",
+  "karta": "k-16-trzustka-regulacja",
+  "typ": "kolokwium",
+  "p": "Włókna przywspółczulne w trzustce pobudzają:",
+  "odp": [
+   "tylko komórki pęcherzyków",
+   "komórki pęcherzyków i komórki przewodów",
+   "tylko komórki przewodów",
+   "tylko komórki wysp"
+  ],
+  "ef": [
+   "A i C są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 1,
+  "dlaczego": [
+   "Fałsz: także przewodów.",
+   "Prawda: działają na oba typy.",
+   "Fałsz: także pęcherzyków.",
+   "Fałsz: tekst mówi o pęcherzykach i przewodach.",
+   "Fałsz: A i C są błędne.",
+   "Fałsz: zdanie B jest prawdziwe."
+  ],
+  "str": "334, 359",
+  "trud": 2,
+  "fakty": [
+   "EF-201"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-regulacja-2",
+  "karta": "k-16-trzustka-regulacja",
+  "typ": "roznica",
+  "p": "CCK czy sekretyna?",
+  "odp": [
+   "wydzielają ją komórki I",
+   "wydzielają ją komórki S",
+   "pobudza skurcz pęcherzyka żółciowego",
+   "hamuje opróżnianie żołądka",
+   "pobudza komórki pęcherzykowe do wydzielania enzymów",
+   "hamuje wydzielanie kwasu solnego"
+  ],
+  "z": [
+   "CCK",
+   "sekretyna"
+  ],
+  "ok": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   2
+  ],
+  "dlaczego": [
+   "Komórki I dają CCK.",
+   "Komórki S dają sekretynę.",
+   "Pęcherzyk kurczy CCK.",
+   "Opróżnianie hamuje sekretyna.",
+   "Enzymy zleca CCK.",
+   "Robią to oba hormony."
+  ],
+  "str": "334, 359",
+  "trud": 2,
+  "fakty": [
+   "EF-199",
+   "EF-209",
+   "EF-210",
+   "EF-211"
+  ]
+ },
+ {
+  "id": "p-16-trzustka-regulacja-3",
+  "karta": "k-16-trzustka-regulacja",
+  "typ": "ocen",
+  "p": "Hormony trzustki zewnętrznej:",
+  "odp": [
+   "Wydzielanie zewnętrzne regulują głównie dwa hormony polipeptydowe.",
+   "CCK uwalniają komórki dwunastnicy, gdy dociera pokarm z żołądka.",
+   "CCK hamuje wydzielanie kwasu solnego.",
+   "CCK pochodzi z komórek S, a sekretyna z komórek I."
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "dlaczego": [
+   "Prawda: CCK i sekretyna.",
+   "Prawda: to sygnał do wydzielania.",
+   "Prawda: poza trzustką działa też na żołądek.",
+   "Fałsz: jest odwrotnie."
+  ],
+  "str": "334, 359",
+  "trud": 2,
+  "fakty": [
+   "EF-198",
+   "EF-193",
+   "EF-209",
+   "EF-210"
+  ]
+ },
+ {
+  "id": "p-16-zapalenie-trzustki-1",
+  "karta": "k-16-zapalenie-trzustki",
+  "typ": "kolokwium",
+  "p": "W ostrym zapaleniu trzustki proenzymy:",
+  "odp": [
+   "aktywują się dopiero w dwunastnicy",
+   "pozostają nieczynne w ziarnach",
+   "znikają przed wydzieleniem",
+   "aktywują się w samym narządzie"
+  ],
+  "ef": [
+   "A i B są poprawne",
+   "wszystkie są niepoprawne"
+  ],
+  "ok": 3,
+  "dlaczego": [
+   "Fałsz: tak jest prawidłowo, nie w chorobie.",
+   "Fałsz: w chorobie się włączają.",
+   "Fałsz: aktywują się w trzustce.",
+   "Prawda: i mogą trawić tkankę.",
+   "Fałsz: A i B są błędne.",
+   "Fałsz: zdanie D jest prawdziwe."
+  ],
+  "str": "357, 359",
+  "trud": 2,
+  "fakty": [
+   "EF-194"
+  ]
+ },
+ {
+  "id": "p-16-zapalenie-trzustki-2",
+  "karta": "k-16-zapalenie-trzustki",
+  "typ": "wyjatek",
+  "p": "Czego NIE wymienia się wśród przyczyn ostrego zapalenia trzustki?",
+  "odp": [
+   "kamieni żółciowych",
+   "alkoholizmu",
+   "leków przeciwhistaminowych",
+   "urazu"
+  ],
+  "ok": 2,
+  "dlaczego": [
+   "Są wymienione.",
+   "Jest wymieniony.",
+   "Nie są: te leki łączy się z suchością w ustach.",
+   "Jest wymieniony."
+  ],
+  "str": "357, 359",
+  "trud": 2,
+  "fakty": [
+   "EF-196"
+  ]
+ },
+ {
+  "id": "p-16-zapalenie-trzustki-3",
+  "karta": "k-16-zapalenie-trzustki",
+  "typ": "ocen",
+  "p": "Ostre i przewlekłe zapalenie trzustki:",
+  "odp": [
+   "Ostre zapalenie może dawać bardzo poważne powikłania.",
+   "Przewlekłe zapalenie może prowadzić do włóknienia.",
+   "W przewlekłym zapaleniu czynność trzustki się poprawia.",
+   "Do przyczyn ostrego zapalenia należy zakażenie."
+  ],
+  "ok": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "dlaczego": [
+   "Prawda: bo enzymy trawią tkankę.",
+   "Prawda: włóknienie postępuje.",
+   "Fałsz: czynność jest tracona.",
+   "Prawda: jest wymienione."
+  ],
+  "str": "357, 359",
+  "trud": 1,
+  "fakty": [
+   "EF-195",
+   "EF-197",
+   "EF-196",
+   "EF-194"
+  ]
+ }
+]

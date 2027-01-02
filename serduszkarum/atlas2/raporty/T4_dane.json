@@ -1,0 +1,297 @@
+[
+ {
+  "id": "t-srodkowa-siatkowki",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Pierwsza, bardzo drobna gałąź t. ocznej. Wnika od dołu w n. wzrokowy 0,5–1,5 cm za gałką i w osi nerwu dochodzi do siatkówki, której zaopatruje wewnętrzne warstwy.",
+  "strona": "270",
+  "ok": true
+ },
+ {
+  "id": "t-srodkowa-siatkowki",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-rzeskowe-tylne-dlugie-i-krotkie"
+  ],
+  "strona": "272",
+  "ok": true
+ },
+ {
+  "id": "t-lzowa",
+  "pole": "i",
+  "jest": "Do gruczołu łzowego; oddaje m.in. tt. powiekowe boczne.",
+  "ma_byc": "Odchodzi bocznie od n. wzrokowego; górnym brzegiem m. prostego bocznego biegnie do gruczołu łzowego, przenika go i kończy się w powiekach jako tt. powiekowe boczne (górna i dolna).",
+  "strona": "270–272",
+  "ok": true
+ },
+ {
+  "id": "t-lzowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-oponowa-srodkowa",
+   "tt-powiekowe-przysrodkowe"
+  ],
+  "strona": "270–271",
+  "ok": true
+ },
+ {
+  "id": "tt-rzeskowe-tylne-dlugie-i-krotkie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle dwa pnie, przyśrodkowy i boczny; dzielą się i dokoła wejścia n. wzrokowego przebijają twardówkę. Krótkie (12–15) od razu do naczyniówki, długie (2) między twardówką a naczyniówką do ciała rzęskowego i tęczówki.",
+  "strona": "272",
+  "ok": true
+ },
+ {
+  "id": "t-nadoczodolowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi z łuku t. ocznej nad n. wzrokowym lub nieco dalej; tuż pod sklepieniem oczodołu, nad dźwigaczem powieki górnej, przez otwór lub wcięcie nadoczodołowe na czoło.",
+  "strona": "272",
+  "ok": true
+ },
+ {
+  "id": "t-nadoczodolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-skroniowa-powierzchowna",
+   "t-nadbloczkowa"
+  ],
+  "strona": "272",
+  "ok": true
+ },
+ {
+  "id": "t-sitowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór sitowy tylny do tylnych komórek sitowych; gałązki do opony twardej oraz do górnej i tylnej części jamy nosowej.",
+  "strona": "272",
+  "ok": true
+ },
+ {
+  "id": "t-sitowa-przednia",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle silniejsza od tylnej. Przez otwór sitowy przedni do przedniego dołu czaszki, po blaszce sitowej do przodu i przez nią do jamy nosowej; też do przednich komórek sitowych i zatoki czołowej.",
+  "strona": "272–273",
+  "ok": true
+ },
+ {
+  "id": "t-sitowa-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-klinowo-podniebienna"
+  ],
+  "strona": "278",
+  "ok": true
+ },
+ {
+  "id": "t-sitowa-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-klinowo-podniebienna"
+  ],
+  "strona": "278",
+  "ok": true
+ },
+ {
+  "id": "tt-powiekowe-przysrodkowe",
+  "pole": "i",
+  "jest": "Górna i dolna.",
+  "ma_byc": "Górna i dolna, często ze wspólnego pnia tuż przed podziałem t. ocznej. Nad i pod więzadłem powiekowym przyśrodkowym do powiek; z tt. powiekowymi bocznymi tworzą łuk powiekowy górny i dolny.",
+  "strona": "273",
+  "ok": true
+ },
+ {
+  "id": "t-nadbloczkowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Gałąź końcowa wstępująca; przez wcięcie lub otwór czołowy na czoło, do mięśni i skóry.",
+  "strona": "273",
+  "ok": true
+ },
+ {
+  "id": "t-nadbloczkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadoczodolowa",
+   "t-skroniowa-powierzchowna"
+  ],
+  "strona": "273",
+  "ok": true
+ },
+ {
+  "id": "gg-zatoki-jamistej",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-oponowa-srodkowa"
+  ],
+  "strona": "269",
+  "ok": true
+ },
+ {
+  "id": "t-naczyniowkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-tylna-mozgu"
+  ],
+  "strona": "274",
+  "ok": true
+ },
+ {
+  "id": "t-przednia-mozgu",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-tylna-mozgu"
+  ],
+  "strona": "276",
+  "ok": true
+ },
+ {
+  "id": "t-przednia-mozgu",
+  "pole": "s",
+  "jest": "275–276",
+  "ma_byc": "274, 276",
+  "strona": "274 i 276 (s. 275 to sama rycina 159)",
+  "ok": false,
+  "uwaga_K3": "wpisać 274–276 (s. 275 to ryc. 159 tej tętnicy) – patrz K3_dane.json"
+ },
+ {
+  "id": "t-tylna-mozgu",
+  "pole": "zesp",
+  "jest": [
+   "t-laczaca-tylna"
+  ],
+  "ma_byc": [
+   "t-laczaca-tylna",
+   "t-przednia-mozgu",
+   "t-srodkowa-mozgu"
+  ],
+  "strona": "308",
+  "ok": true
+ },
+ {
+  "id": "t-tylna-mozgu",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "307–308",
+  "strona": "307–308",
+  "ok": true
+ },
+ {
+  "id": "t-gorna-mozdzku",
+  "pole": "i",
+  "jest": "Parzysta; odchodzi w pobliżu końca t. podstawnej.",
+  "ma_byc": "Parzysta; odchodzi w pobliżu końca t. podstawnej. Górnym brzegiem mostu, oddzielona n. okoruchowym od t. tylnej mózgu, dokoła konaru na górną powierzchnię móżdżku.",
+  "strona": "307",
+  "ok": true
+ },
+ {
+  "id": "t-dolna-przednia-mozdzku",
+  "pole": "i",
+  "jest": "Parzysta; z dolnego odcinka t. podstawnej.",
+  "ma_byc": "Parzysta; z dolnego odcinka t. podstawnej, krzyżuje n. odwodzący i biegnie na przednią część powierzchni dolnej móżdżku.",
+  "strona": "307",
+  "ok": true
+ },
+ {
+  "id": "t-dolna-przednia-mozdzku",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-dolna-tylna-mozdzku"
+  ],
+  "strona": "307",
+  "ok": true
+ },
+ {
+  "id": "t-dolna-tylna-mozdzku",
+  "pole": "i",
+  "jest": "Najsilniejsza gałąź t. kręgowej.",
+  "ma_byc": "Najsilniejsza gałąź t. kręgowej. Między korzeniami n. błędnego i dodatkowego na tylną część powierzchni dolnej móżdżku; dzieli się na gałąź przyśrodkową i boczną.",
+  "strona": "307",
+  "ok": true
+ },
+ {
+  "id": "t-rdzeniowa-tylna",
+  "pole": "i",
+  "jest": "Z części wewnątrzczaszkowej; w bruździe bocznej tylnej rdzenia.",
+  "ma_byc": "Z części wewnątrzczaszkowej; dokoła rdzenia przedłużonego ku tyłowi i przez otwór wielki do kanału kręgowego. Obustronnie w bruździe bocznej tylnej rdzenia, do przodu i bocznie od korzeni tylnych; wzmacniają ją gałęzie rdzeniowe.",
+  "strona": "306–307",
+  "ok": true
+ },
+ {
+  "id": "t-rdzeniowa-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "gg-rdzeniowe",
+   "g-rdzeniowa"
+  ],
+  "strona": "306–307",
+  "ok": true
+ },
+ {
+  "id": "t-rdzeniowa-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "gg-rdzeniowe",
+   "g-rdzeniowa"
+  ],
+  "strona": "307",
+  "ok": true
+ },
+ {
+  "id": "gg-rdzeniowe",
+  "pole": "i",
+  "jest": "Z części szyjnej; przez otwory międzykręgowe do kanału kręgowego.",
+  "ma_byc": "Z części szyjnej; przez otwory międzykręgowe do kanału kręgowego. Segmentalnie do rdzenia, opon i trzonów kręgów.",
+  "strona": "306",
+  "ok": true
+ },
+ {
+  "id": "g-oponowa",
+  "pole": "i",
+  "jest": "Do kości i opony twardej tylnego dołu czaszki.",
+  "ma_byc": "Odchodzi między kręgiem szczytowym a kością potyliczną i przez otwór wielki wchodzi do tylnego dołu czaszki; do kości i opony twardej.",
+  "strona": "306",
+  "ok": true
+ },
+ {
+  "id": "g-oponowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-oponowa-srodkowa",
+   "t-oponowa-tylna"
+  ],
+  "strona": "306",
+  "ok": true
+ },
+ {
+  "id": "g-grzbietowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi na dolnym brzegu głowy żebra ku tyłowi; oddaje g. rdzeniową i dzieli się na gałąź skórną przyśrodkową i boczną do mięśni i skóry grzbietu.",
+  "strona": "362",
+  "ok": true
+ },
+ {
+  "id": "g-rdzeniowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór międzykręgowy do kanału kręgowego; zaopatruje kręgi, rdzeń i opony, wzmacnia tt. rdzeniowe.",
+  "strona": "362, 306–307",
+  "ok": true
+ }
+]

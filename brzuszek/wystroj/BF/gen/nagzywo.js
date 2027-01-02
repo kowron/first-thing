@@ -1,0 +1,8 @@
+// nagroda na żywo (bez zatrzymywania animacji): node gen/nagzywo.js WYJ.png tel|kom idPytania t1,t2,…
+const {chromium}=require('playwright');const path=require('path');
+(async()=>{const [out,k,id,ts]=process.argv.slice(2);const z={tel:[390,844,2,true],kom:[1280,860,1.25,false]}[k];const b=await chromium.launch(),ctx=await b.newContext({viewport:{width:z[0],height:z[1]},deviceScaleFactor:z[2],isMobile:z[3],hasTouch:z[3]}),p=await ctx.newPage();p.on('pageerror',e=>console.log('BŁĄD',e.message));
+await p.addInitScript(id=>{if(sessionStorage.getItem('x'))return;sessionStorage.setItem('x',1);['naczyniarum','brzuszek'].forEach(x=>{localStorage.setItem(x+':lang','la');localStorage.setItem(x+':bazum:v1',JSON.stringify({u:{},p:{[id]:1},last:null,ls:{},sys:null,ord:'k'}))})},id);
+await p.goto('file://'+path.resolve(__dirname,'../site/index.html')+'#bazum/'+id);await p.waitForTimeout(1200);if(k==='tel'){await p.evaluate(()=>window.scrollTo(0,560));await p.waitForTimeout(300)}
+let i=0;for(const t of ts.split(',')){await p.evaluate(id=>{const b=document.querySelector('[data-act=bzu]');b.click()},id);if(i>0){}await p.waitForTimeout(+t);await p.screenshot({path:out.replace('.png','_'+(i++)+'.png')});
+ await p.waitForTimeout(3200);/* cofnij do „do powtórki” */await p.evaluate(()=>{document.querySelector('[data-act=bzu]').click()});await p.waitForTimeout(200);await p.evaluate(()=>{document.querySelector('[data-act=bzu]').click()});await p.waitForTimeout(200);await p.evaluate(()=>{location.hash='bazum-mp'});await p.waitForTimeout(500);await p.evaluate(id=>{location.hash='bazum/'+id},id);await p.waitForTimeout(900);if(k==='tel'){await p.evaluate(()=>window.scrollTo(0,560));await p.waitForTimeout(300)}}
+await b.close()})();

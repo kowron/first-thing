@@ -1,0 +1,117 @@
+[
+ {
+  "narzad": "przełyk",
+  "temat": "Czym jest przełyk: cewa, długość, transport do żołądka",
+  "powod": "P0–P2: wiedza szkolna.",
+  "fakty": [
+   "J15-B012",
+   "J15-B013",
+   "J15-B014"
+  ]
+ },
+ {
+  "narzad": "przełyk",
+  "temat": "Nabłonek wielowarstwowy płaski nierogowaciejący jako typ wyściółki",
+  "powod": "P2 według granicy; w kartach najwyżej pół zdania.",
+  "fakty": [
+   "J15-B016"
+  ]
+ },
+ {
+  "narzad": "przełyk",
+  "temat": "Dowolny początek połykania",
+  "powod": "P2: wiedza licealna.",
+  "fakty": [
+   "J15-B028"
+  ]
+ },
+ {
+  "narzad": "przełyk",
+  "temat": "Wygląd przekroju przełyku na rycinie 15-12",
+  "powod": "Sam podpis ryciny, na kolokwium o to nie pytają.",
+  "fakty": [
+   "J15-B037",
+   "J15-B038",
+   "J15-B039",
+   "J15-B040"
+  ]
+ },
+ {
+  "narzad": "żołądek",
+  "temat": "Ogólne zadania, części i ściana żołądka",
+  "powod": "P0–P2: wstęp do rozdziału, znany ze szkoły.",
+  "fakty": [
+   "J15-B041",
+   "J15-B042",
+   "J15-B043",
+   "J15-B044",
+   "J15-B045",
+   "J15-B052",
+   "J15-B061",
+   "J15-B062",
+   "J15-B231",
+   "J15-B233"
+  ]
+ },
+ {
+  "narzad": "żołądek",
+  "temat": "Szkolne podstawy wydzielania: HCl, pepsynogen i pepsyna, śluz, czynnik Castle’a, gastryna, CCK, Helicobacter, typ nabłonka",
+  "powod": "P1–P2 według granicy; w kartach tylko jako pół zdania wprowadzenia.",
+  "fakty": [
+   "J15-B068",
+   "J15-B073",
+   "J15-B079",
+   "J15-B080",
+   "J15-B126",
+   "J15-B145",
+   "J15-B147",
+   "J15-B162",
+   "J15-B163",
+   "J15-B166",
+   "J15-B193",
+   "J15-B198"
+  ]
+ },
+ {
+  "narzad": "żołądek",
+  "temat": "Blaszka właściwa i blaszka mięśniowa błony śluzowej żołądka",
+  "powod": "Powtórka ogólnego planu ściany przewodu (opisanego na początku rozdziału).",
+  "fakty": [
+   "J15-B091",
+   "J15-B092",
+   "J15-B093"
+  ]
+ },
+ {
+  "narzad": "żołądek",
+  "temat": "Obrazy ściany, dołków i gruczołów na rycinach 15-14 – 15-17 i 15-20",
+  "powod": "Same podpisy rycin (mikrofotografie, SEM, TEM, schemat); na kolokwium o to nie pytają.",
+  "fakty": [
+   "J15-B098",
+   "J15-B099",
+   "J15-B100",
+   "J15-B103",
+   "J15-B104",
+   "J15-B105",
+   "J15-B108",
+   "J15-B109",
+   "J15-B117",
+   "J15-B124",
+   "J15-B125",
+   "J15-B186",
+   "J15-B187",
+   "J15-B188"
+  ]
+ },
+ {
+  "narzad": "żołądek",
+  "temat": "Jak uwidacznia się komórki dokrewne i skąd nazwy chromatofilne i argentofilne",
+  "powod": "Temat poboczny (technika barwienia i historia nazw), najmniej ważny na kolokwium; APUD i DNES zostają.",
+  "fakty": [
+   "J15-B175",
+   "J15-B176",
+   "J15-B177",
+   "J15-B178"
+  ]
+ }
+]

@@ -1,0 +1,28 @@
+# napisy ryciny narzady-otrzewna-mapa (wykonywane przez exec w skrypcie głównym)
+a, b = UA.p, UB.p
+S.text(10, 17, 'z przodu: wewnątrzotrzewnowe', 14, 700, halo=True)
+S.text(10, 32, 'widok od przodu, strona prawa ciała po lewej', 11.5, 500, op=.8)
+podpis(S, 8, 78, 'wątroba', a(-58, 40))
+podpis(S, 8, 150, ['część górna', 'dwunastnicy'], a(-24, 86.5), w=0, przez=[])
+podpis(S, 8, 226, ['jelito', 'ślepe'], a(-76, 184), ['zwykle', 'bez krezki'])
+podpis(S, 8, 292, ['wyrostek', 'robaczkowy'], a(-51, 216))
+podpis(S, 372, 47, 'żołądek', a(52, 23.5), strona='p')
+podpis(S, 372, 90, 'śledziona', a(75, 51), strona='p')
+podpis(S, 372, 150, ['okrężnica', 'poprzeczna'], a(56, 104), strona='p')
+podpis(S, 372, 194, ['jelito czcze', 'i kręte'], a(58, 149), strona='p')
+podpis(S, 372, 246, ['okrężnica', 'esowata'], a(60, 183), strona='p')
+# klucz
+y = 322
+S.rect(8, y, 364, 42, 11, fill='bg', stroke='cc', sw=1.1, sop=.35)
+for x, fil, ton, obr, n1, n2 in ((15, 'soft2', 'teal', 'teal', 'krezka jest', 'wewnątrzotrzewnowe'), (143, 'soft4', 'mix', 'cc', 'krezki nie było', 'pierwotnie'), (255, 'soft3', 'yel', 'cc', 'krezka przyrosła', 'wtórnie')):
+    S.rect(x, y + 8, 15, 12, 3.5, fill=fil)
+    S.rect(x, y + 8, 15, 12, 3.5, fill=ton, fop=.3, stroke=obr, sw=1.6)
+    S.label(x + 20, y + 18.4, n1, n2)
+S.text(10, 385, 'z tyłu: zewnątrzotrzewnowe', 14, 700)
+podpis(S, 8, 442, 'nadnercza', b(-45, 50))
+podpis(S, 8, 474, 'nerki', b(-58, 78))
+podpis(S, 8, 508, ['okrężnica', 'wstępująca'], b(-78, 128), ['zwykle', 'przyrośnięta'])
+podpis(S, 8, 604, 'moczowody', b(-27.2, 178))
+podpis(S, 372, 442, 'trzustka', b(56, 57), strona='p')
+podpis(S, 372, 496, ['okrężnica', 'zstępująca'], b(80, 106), ['zwykle', 'przyrośnięta'], strona='p')
+podpis(S, 372, 598, ['dwunastnica', 'bez części', 'górnej'], b(9, 115.5), strona='p')

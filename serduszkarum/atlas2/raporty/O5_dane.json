@@ -1,0 +1,339 @@
+[
+ {
+  "id": "o-oplucna",
+  "pole": "s",
+  "jest": "137, 139–140",
+  "ma_byc": "136–142, 155–157",
+  "strona": "136–142, 155–157",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oplucna-plucna",
+  "pole": "s",
+  "jest": "137, 162",
+  "ma_byc": "137, 142, 155–156",
+  "strona": "137, 142, 155–156",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oplucna-scienna",
+  "pole": "s",
+  "jest": "137, 139–140",
+  "ma_byc": "137–138, 156",
+  "strona": "137–138, 156",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-powiez-wewnatrzpiersiowa",
+  "pole": "s",
+  "jest": "139–140",
+  "ma_byc": "138, 156",
+  "strona": "138, 156",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 136, 138, 156"
+ },
+ {
+  "id": "o-oplucna-zebrowa",
+  "pole": "s",
+  "jest": "12–13, 139–140",
+  "ma_byc": "138",
+  "strona": "138",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oplucna-kregowa",
+  "pole": "s",
+  "jest": "12–13, 139–140",
+  "ma_byc": "138, 147",
+  "strona": "138, 147",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oplucna-przeponowa",
+  "pole": "s",
+  "jest": "139–140, 162",
+  "ma_byc": "138",
+  "strona": "138",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-powiez-przeponowo-oplucnowa",
+  "pole": "s",
+  "jest": "139–140",
+  "ma_byc": "138",
+  "strona": "138",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-oplucna-srodpiersiowa",
+  "pole": "s",
+  "jest": "139–142",
+  "ma_byc": "138–140",
+  "strona": "138–140",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-osklepek-oplucnej",
+  "pole": "s",
+  "jest": "93, 139–140",
+  "ma_byc": "93, 138, 140–141",
+  "strona": "93, 138, 140–141",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-blona-nadoplucnowa",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "140",
+  "strona": "140",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-kat-zebrowo-przeponowy",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "141",
+  "strona": "141",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-kat-przeponowo-srodpiersiowy",
+  "pole": "s",
+  "jest": "141–142, 148–149",
+  "ma_byc": "141, 148",
+  "strona": "141, 148",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-kat-zebrowo-srodpiersiowy-przedni",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "141, 143",
+  "strona": "141, 143",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-kat-zebrowo-srodpiersiowy-tylny",
+  "pole": "s",
+  "jest": "12–13, 141–142",
+  "ma_byc": "141, 147",
+  "strona": "141, 147",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-jama-oplucnej",
+  "pole": "s",
+  "jest": "129, 137",
+  "ma_byc": "128, 137, 162",
+  "strona": "128, 137, 162",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 88, 128, 136–137, 162"
+ },
+ {
+  "id": "o-zachylek-zebrowo-przeponowy",
+  "pole": "s",
+  "jest": "141–143",
+  "ma_byc": "142–143",
+  "strona": "142–143",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zachylek-zebrowo-srodpiersiowy-przedni",
+  "pole": "s",
+  "jest": "12–13, 143",
+  "ma_byc": "143, 146–147",
+  "strona": "143, 146–147",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zachylek-zebrowo-srodpiersiowy-tylny",
+  "pole": "s",
+  "jest": "12–13, 141–142",
+  "ma_byc": "147–148",
+  "strona": "147–148",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zachylek-przeponowo-srodpiersiowy",
+  "pole": "s",
+  "jest": "141–142, 148–149",
+  "ma_byc": "148",
+  "strona": "148",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-przestrzenie-dopelniajace",
+  "pole": "s",
+  "jest": "143–145",
+  "ma_byc": "142–143, 147",
+  "strona": "142–143, 147",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-krezka-pluca",
+  "pole": "s",
+  "jest": "93, 95",
+  "ma_byc": "92, 95, 139–140, 148",
+  "strona": "92, 95, 139–140, 148",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-wiezadlo-plucne",
+  "pole": "s",
+  "jest": "93, 148–149",
+  "ma_byc": "92, 95, 148–149",
+  "strona": "92, 95, 148–149",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-granice-oplucnej",
+  "pole": "s",
+  "jest": "148–151",
+  "ma_byc": "149–155",
+  "strona": "149–155",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-przednia-linia-graniczna",
+  "pole": "s",
+  "jest": "148–151",
+  "ma_byc": "149–152",
+  "strona": "149–152",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-dolna-linia-graniczna",
+  "pole": "s",
+  "jest": "150–152",
+  "ma_byc": "150, 152",
+  "strona": "150, 152",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-trojkat-grasiczy",
+  "pole": "s",
+  "jest": "12–13, 150–151",
+  "ma_byc": "146, 151",
+  "strona": "146, 151",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-trojkat-osierdziowy",
+  "pole": "s",
+  "jest": "12–13, 150–151",
+  "ma_byc": "146–147, 151",
+  "strona": "146–147, 151",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-linia-przymostkowa",
+  "pole": "s",
+  "jest": "106–107, 150–151",
+  "ma_byc": "143, 150, 155",
+  "strona": "143, 150, 155",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 106, 143, 150, 155"
+ },
+ {
+  "id": "o-linia-sutkowa",
+  "pole": "s",
+  "jest": "150–152",
+  "ma_byc": "150, 152, 154–155",
+  "strona": "150, 152, 154–155",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-linia-pachowa",
+  "pole": "s",
+  "jest": "106–107, 152",
+  "ma_byc": "151–152, 154–155",
+  "strona": "151–152, 154–155",
+  "sprawdzil": "KO2",
+  "ok": false,
+  "uwaga": "pełniej: 106, 143, 151–152, 154–155"
+ },
+ {
+  "id": "o-linia-lopatkowa",
+  "pole": "s",
+  "jest": "152, 154–155",
+  "ma_byc": "152–154",
+  "strona": "152–154",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-linia-miedzygrzebieniowa",
+  "pole": "s",
+  "jest": "69, 106–107",
+  "ma_byc": "69, 105, 155",
+  "strona": "69, 105, 155",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-srodpiersie",
+  "pole": "s",
+  "jest": "157–158",
+  "ma_byc": "157–158, 162",
+  "strona": "157–158, 162",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-jama-srodpiersiowa-tylna",
+  "pole": "s",
+  "jest": "75, 157",
+  "ma_byc": "157–158",
+  "strona": "157–158",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-zachylek-zebrowo-przeponowy",
+  "pole": "i",
+  "jest": "Sierpowata szczelina między opłucną żebrową a przeponową od nasady wyrostka mieczykowatego do Th12; najgłębszy nieco ku tyłowi od linii pachowej; dno – dolna granica opłucnej; nawet w głębokim wdechu zwykle niecałkowicie wypełniony. Głębokość zmniejsza się do przodu i ku tyłowi (w linii przymostkowej ok. 2 cm). Dwie części: górna – przestrzeń dopełniająca, w którą płuco wsuwa się we wdechu; dolna – opłucna przeponowa i żebrowa stykają się, przedzielone tylko włosowatą szczeliną, w którą płuco przeważnie nie zstępuje.",
+  "ma_byc": "Sierpowata szczelina między opłucną żebrową a przeponową od nasady wyrostka mieczykowatego do Th12; najgłębszy (ok. 8–9 cm) nieco ku tyłowi od linii pachowej; dno – dolna granica opłucnej; nawet w głębokim wdechu zwykle niecałkowicie wypełniony. Głębokość zmniejsza się do przodu i ku tyłowi (w linii przymostkowej ok. 2 cm, przy kręgosłupie ok. 3 cm). Dwie części: górna – przestrzeń dopełniająca, w którą płuco wsuwa się we wdechu; dolna – opłucna przeponowa i żebrowa stykają się, przedzielone tylko włosowatą szczeliną, w którą płuco przeważnie nie zstępuje.",
+  "strona": "143",
+  "sprawdzil": "KO2",
+  "ok": true
+ },
+ {
+  "id": "o-dolna-linia-graniczna",
+  "pole": "i",
+  "jest": "W linii sutkowej – 7. przestrzeń międzyżebrowa, w linii pachowej – 9. przestrzeń (10. żebro), w linii łopatkowej – 11. żebro, do kręgosłupa na wysokości Th12; po lewej nieco niżej. Z tyłu krzyżuje 11. i 12. żebro.",
+  "ma_byc": "Od przyczepu mostkowego 6. chrząstki żebrowej (po lewej nieco bardziej bocznie). W linii sutkowej – 7. przestrzeń międzyżebrowa, w linii pachowej – 9. przestrzeń (10. żebro), w linii łopatkowej – 11. żebro, do kręgosłupa na wysokości Th12; po lewej nieco niżej. Z tyłu krzyżuje 11. i 12. żebro.",
+  "strona": "152",
+  "sprawdzil": "KO2",
+  "ok": true
+ }
+]

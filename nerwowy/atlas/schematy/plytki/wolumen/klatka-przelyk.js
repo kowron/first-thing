@@ -1,0 +1,2 @@
+// Zrobione przez malarz/z_modelu.py – nie poprawiać ręcznie. Wnętrze naszej postaci (BodyParts3D, CC BY 4.0).
+export default { id: "klatka-przelyk", zdjecie: { g: [-125.0, -153.0, 125.0, 156.6] }, bezOdbicia: 1, pole: [-116.0, -144.0, 116.0, 143.6], drogi: {}, pola: [], sylwetka: "M97.1 133.1L-95.2 133.3L-99.7 132.4L-103.1 129.9L-105 126.7L-105.6 122.9L-105.6 -102.9L-105.3 -103.7L-73.6 -121L-62.7 -127.7L-55.2 -133.6L47.5 -133.6L48.8 -133L56.5 -126.9L64.8 -121.8L81.1 -112.7L101.2 -102.4L105.1 -100L105.3 -99.2L105.3 123.2L104.7 126.7L102.9 129.8L100.3 132L97.1 133.1Z" };

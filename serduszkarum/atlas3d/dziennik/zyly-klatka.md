@@ -1,0 +1,12 @@
+- 23:10 start; czytam PLAN, BRIEF, USTALENIA, biblioteki
+- 23:14 przeczytana książka (177–179, 459–460, 501–509), spis siatek bazy, tetnice_src/klatka*
+- 23:15 zyly_src/klatka_nar_z.py (uloz/zy: układanie obok tętnic i kości), klatka.py: pnie (gł. górna, ramienno-głowowe, układ nieparzysty, lędźwiowe wstępujące) – poprawiam kolizje; potem klatka_sciana.py, klatka_drobne.py, klatka_serce.py, klatka_plucne.py
+- 23:17 pnie i układ nieparzysty gotowe i obejrzane (świetne), styki wpisane do USTALENIA; piszę klatka_sciana.py
+- 23:18 klatka_sciana.py v1 (143 naczynia): międzyżebrowe, piersiowe wewn., nabrzuszne, przednie – kontrola i oglądanie
+- 23:24 klatka_plucne.py i klatka_serce.py v1 – oglądam; potem klatka_drobne.py
+- 23:27 klatka.py komplet v1: 47/47 id, 420 naczyń (moduły _sciana, _plucne, _serce, _drobne); kontrola i oglądanie
+- 23:29 obejrzane serce i śródpiersie – bardzo dobre; poprawiam: gładkość ż. ramienno-głowowej lewej i piersiowej wewn., ż. wielka serca, drobne w kości (dalej: _kkol.py, zrzut w silniku, raport)
+- 23:34 v3 w budowie (_klatka.sh → logi/zkl.log); potem podgląd w silniku i raport
+- 23:38 obejrzane w silniku (świetne); ostatnie poprawki zderzeń, przebudowa w toku; piszę raporty/zyly-klatka.md
+- 23:41 raport napisany; ostatnia przebudowa (mostki, skrzyżowania z t. piersiową wewn.)
+- 23:44 GOTOWE: 47/47 id, 420 naczyń, obejrzane w silniku, raport raporty/zyly-klatka.md, styki w USTALENIA.md

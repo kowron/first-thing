@@ -1,0 +1,807 @@
+[
+ {
+  "id": "b-trzustka",
+  "zr": "B",
+  "kraina": "trzustka-glowa",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Tuż za wejściem z bańki, na początku przewodu głównego",
+   "swiat": "trzustkowy",
+   "u": 0.95
+  },
+  "t": "Trzustka – gdzie jesteś",
+  "la": "pancreas",
+  "en": "Pancreas",
+  "kr": "Leży w poprzek górnej części jamy brzusznej, przed kręgosłupem i za żołądkiem, między pętlą dwunastnicy a śledzioną.",
+  "str": "III 335"
+ },
+ {
+  "id": "k-16-przewod-trzustkowy",
+  "zr": "J",
+  "kraina": "trzustka-glowa",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Główny przewód w głowie trzustki, niedaleko bańki",
+   "swiat": "trzustkowy",
+   "u": 0.8
+  },
+  "t": "Przewód główny: półtora litra soku na dobę",
+  "la": "ductus pancreaticus; succus pancreaticus",
+  "en": "Main pancreatic duct and pancreatic juice",
+  "kr": "Główny przewód biegnie przez całą długość gruczołu i zbiera sok z mniejszych dróg. Dziennie płynie nim ok. 1,5 litra zasadowej wydzieliny trafiającej wprost do dwunastnicy. Ku niemu nabłonek międzypłacikowy staje się coraz wyższy.",
+  "wi": "## Magistrala\nStoisz w głównym przewodzie trzustkowym. Ciągnie się on od ogona po głowę przez cały gruczoł i po drodze przyjmuje dopływy z mniejszych przewodów. To najważniejsza droga odpływu w tym narządzie. Im dalej ku ujściu, tym więcej bocznych dróg zdążyło już do niego dołączyć.\n\n## Ile i czego\nCzęść zewnątrzwydzielnicza produkuje w ciągu doby mniej więcej półtora litra soku o odczynie zasadowym. Idzie on wprost do jelita. Wodorowęglany (HCO3−) zobojętniają kwaśną treść z żołądka, a w takim otoczeniu enzymy trzustki działają najlepiej.\n\n## Skąd płynie\nDroga zaczyna się od wstawek przy pęcherzykach, biegnie przez przewody wewnątrzpłacikowe i międzypłacikowe. W tych ostatnich komórki są walcowate i im bliżej głównego przewodu, tym wyższe. To dobra wskazówka, w którą stronę płynie prąd. Skład soku zmieniają już na samym początku komórki wstawek i śródpęcherzykowe.\n\n## Szczegóły na kolokwium\nSok jest zasadowy, a nie kwaśny. Główny przewód biegnie przez całą długość narządu, nie tylko przez głowę. Wysokość komórek walcowatych rośnie ku przewodowi głównemu, nie maleje. Dla porównania: soku jest ok. 1,5 litra, a śliny od 0,75 do 1,5 litra.",
+  "punkty": [
+   "przez całą długość gruczołu",
+   "ok. 1,5 l soku na dobę",
+   "odczyn zasadowy, HCO3−",
+   "nabłonek rośnie ku przewodowi głównemu"
+  ],
+  "tab": [
+   [
+    "Droga soku",
+    "Cecha"
+   ],
+   [
+    "wstawka",
+    "najmniejszy przewód"
+   ],
+   [
+    "wewnątrzpłacikowy",
+    "w płaciku"
+   ],
+   [
+    "międzypłacikowy",
+    "walcowate, coraz wyższe"
+   ],
+   [
+    "główny",
+    "przez cały gruczoł"
+   ]
+  ],
+  "klin": null,
+  "str": "356–357",
+  "polacz": [
+   "k-16-sekretyna",
+   "k-16-przewody-wewnatrzplacikowe"
+  ],
+  "swiat": "Szeroki, perłoworóżowy korytarz, dnem płynie przejrzysty, błękitnawy sok; przy bocznych ujściach dołączają kolejne strużki i prąd niesie maskotkę ku bańce.",
+  "zast": [
+   "k-16-przewod-trzustkowy",
+   "k-16-sok-trzustkowy"
+  ]
+ },
+ {
+  "id": "k-16-enzymy-trzustkowe",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "nad aparatem Golgiego",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "Co jedzie w ziarnach: zymogeny proteaz",
+  "la": "zymogena pancreatica",
+  "en": "Pancreatic zymogens and nucleases",
+  "kr": "Ziarna w wąskim szczycie komórki pęcherzykowej niosą proteazy jako nieczynne zymogeny, w tym mniej znane proelastazę i kalikreinogen. Obok proteaz trzustka wytwarza α-amylazę, lipazy oraz dwie nukleazy: DNA-azę i RNA-azę.",
+  "wi": "## Magazyn przy szczycie\nStąd, znad aparatu Golgiego, widać cel całej drogi: ziarna zymogenu. Jest ich mnóstwo i tłoczą się w wąskim, szczytowym końcu komórki pęcherzykowej, tuż przed światłem. Taki zapas przy wierzchołku jest typowy dla komórek wydzielających białka. W nich ładunek czeka na wyjście, już po opuszczeniu miejsca, w którym powstał.\n\n## Co jest w środku\nProteazy czekają tu jako zymogeny, czyli nieczynne prekursory. Obok znanych ze szkoły trypsynogenu, chymotrypsynogenu i prokarboksypeptydaz są jeszcze dwa: proelastaza i kalikreinogen. Poza proteazami trzustka wytwarza α-amylazę, lipazy i nukleazy. Te ostatnie są dwie: DNA-aza oraz RNA-aza.\n\n## Reakcja łańcuchowa\nW dwunastnicy enteropeptydaza przecina trypsynogen i powstaje trypsyna. Ta uruchamia kaskadowo pozostałe proteazy. Wystarczy więc jeden włączony enzym, by ruszyła cała grupa. Jak trzustka broni się przed zbyt wczesnym startem, mówi karta o trzech zabezpieczeniach.\n\n## Szczegóły na kolokwium\nProelastaza i kalikreinogen należą do zymogenów. Jako zymogeny rozdział wymienia proteazy, a nie α-amylazę, lipazy czy nukleazy. Nukleazy są dwie, DNA-aza i RNA-aza. Ziarna leżą przy szczycie, nie przy jądrze. Trypsynogen przecina enteropeptydaza, a dalsze proteazy aktywuje trypsyna: nie zamieniaj tych dwóch enzymów.",
+  "punkty": [
+   "ziarna w wąskim szczycie komórki",
+   "zymogeny: także proelastaza i kalikreinogen",
+   "nukleazy: DNA-aza i RNA-aza",
+   "trypsyna kaskadowo włącza inne proteazy"
+  ],
+  "tab": [
+   [
+    "Grupa",
+    "Co do niej należy"
+   ],
+   [
+    "zymogeny proteaz",
+    "trypsynogen, chymotrypsynogen, prokarboksypeptydazy, proelastaza, kalikreinogen"
+   ],
+   [
+    "nukleazy",
+    "DNA-aza, RNA-aza"
+   ],
+   [
+    "pozostałe enzymy",
+    "α-amylaza, lipazy"
+   ]
+  ],
+  "klin": null,
+  "str": "356–357, 371",
+  "polacz": [
+   "k-16-droga-bialka",
+   "k-16-ochrona-samotrawienie"
+  ],
+  "swiat": "Za stosami Golgiego widać ciemniejące ziarna i gęsty, malinowy magazyn przy szczycie.",
+  "zast": [
+   "k-16-enzymy-trzustkowe"
+  ]
+ },
+ {
+  "id": "b-przewod-dodatkowy",
+  "zr": "B",
+  "kraina": "trzustka-glowa",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przy odejściu przewodu dodatkowego",
+   "swiat": "trzustkowy",
+   "u": 0.12
+  },
+  "t": "Przewód trzustkowy dodatkowy – gdzie jesteś",
+  "la": "ductus pancreaticus accessorius",
+  "en": "Accessory pancreatic duct",
+  "kr": "Ma ok. 5 cm, biegnie w głowie trzustki i najczęściej ma dwa ujścia: do przewodu głównego oraz na brodawce mniejszej dwunastnicy.",
+  "str": "III 341"
+ },
+ {
+  "id": "k-16-trzustka",
+  "zr": "J",
+  "kraina": "trzustka-ogon",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Początek odcinka trzonu i ogona",
+   "swiat": "trzustkowy",
+   "u": 0.93
+  },
+  "t": "Trzustka: zrąb, płaciki i rozsiane wyspy",
+  "la": "pancreas; capsula, septa et lobuli; insulae pancreaticae",
+  "en": "Pancreas: capsule, lobules and islets",
+  "kr": "Cienka torebka i przegrody dzielą ten zaotrzewnowy gruczoł na płaciki. Większość masy to część zewnątrzwydzielnicza, w niej rozproszone są wyspy Langerhansa z komórkami podobnymi do enteroendokrynnych.",
+  "wi": "## Położenie i kształt\nTrzustka leży pozaotrzewnowo. Jej duża głowa przylega do dwunastnicy, a od niej w lewą stronę ciągną się wyraźnie węższe trzon i ogon. Po tych częściach łatwo się zorientować: szeroki koniec to głowa, a wyraźnie węższe części to trzon i ogon.\n\n## Rusztowanie\nZ zewnątrz otacza ją cienka torebka z tkanki łącznej. Od niej w głąb odchodzą przegrody, które okrywają większe naczynia i przewody i dzielą miąższ na płaciki. Na preparacie płaciki wyglądają jak gęste kwartały rozdzielone jaśniejszymi pasmami.\n\n## Dwie czynności\nGruczoł jest mieszany. Znaczna większość masy zajmuje się enzymami i płynem (część zewnątrzwydzielnicza). Czynność dokrewną pełnią głównie mniejsze komórki, podobne do enteroendokrynnych, zebrane w skupiska zwane wyspami Langerhansa, rozsiane po części zewnątrzwydzielniczej. Na skrawku wyspy to jaśniejsze plamki wśród ciemnych pęcherzyków.\n\n## Komórki D\nWśród komórek wysp są także komórki D. Wydzielają somatostatynę, która hamuje wydzielanie pobliskich komórek układu rozproszonego (DNES, czyli pojedynczych komórek hormonalnych).\n\n## Szczegóły na kolokwium\nTrzustka leży zaotrzewnowo, a nie wewnątrzotrzewnowo. Większa jest część zewnątrzwydzielnicza. Przegrody osłaniają większe naczynia i przewody. Somatostatyna z komórek D hamuje sąsiadów, a nie ich pobudza. Wyspy widać jako osobne skupiska, nie jako pęcherzyki ze światłem.",
+  "punkty": [
+   "zaotrzewnowo: głowa przy dwunastnicy",
+   "cienka torebka, przegrody, płaciki",
+   "większość masy: część zewnątrzwydzielnicza",
+   "wyspy rozsiane wśród pęcherzyków",
+   "komórki D: somatostatyna, hamuje"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Zewnątrzwydzielnicza",
+    "Wewnątrzwydzielnicza"
+   ],
+   [
+    "udział w masie",
+    "znaczna większość",
+    "mniejszość"
+   ],
+   [
+    "układ",
+    "pęcherzyki i przewody",
+    "wyspy"
+   ],
+   [
+    "produkt",
+    "enzymy i płyn z HCO3−",
+    "hormony"
+   ]
+  ],
+  "klin": null,
+  "str": "334, 355–356, 371",
+  "polacz": [
+   "k-16-trzustka-mieszana",
+   "k-16-pecherzyk-trzustkowy"
+  ],
+  "swiat": "Przewód zwęża się w stronę ogona; w półprzejrzystej ścianie biegną włókniste przegrody z naczyniami, za nimi majaczą grona płacików i jasne plamy wysp.",
+  "zast": [
+   "k-16-trzustka",
+   "k-16-trzustka-budowa",
+   "k-16-trzustka-torebka"
+  ]
+ },
+ {
+  "id": "k-16-rak-trzustki",
+  "zr": "J",
+  "kraina": "przewod-dodatkowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Spokojne miejsce przy ścianie przewodu dodatkowego",
+   "swiat": "dodatkowy",
+   "u": 0.4
+  },
+  "t": "Rak trzustki: dlaczego tak długo milczy",
+  "la": "carcinoma ductale pancreatis",
+  "en": "Pancreatic ductal carcinoma",
+  "kr": "Zwykle wywodzi się z komórek przewodów i może powstać w każdej części gruczołu, najczęściej w głowie. Długo nie daje objawów, rzadko bywa wykrywany wcześnie i ma dużą śmiertelność.",
+  "wi": "## Skąd się bierze\nNowotwór trzustki to przeważnie guz z komórek wyścielających przewody, takich jak te, po których teraz idziesz, a nie z komórek pęcherzyków. Może wyrosnąć w dowolnym miejscu narządu. Wywodzi się więc zwykle z przewodów, a nie z części wytwarzającej enzymy.\n\n## Gdzie najczęściej\nNajchętniej pojawia się w głowie, w sąsiedztwie dwunastnicy. Trzon i ogon też mogą być miejscem choroby, tylko rzadziej. To właśnie ta szeroka część gruczołu, od której w lewo ciągnie się reszta.\n\n## Czemu tak późno\nChoroba zwykle postępuje bez objawów, dopóki guz nie urośnie i nie rozsieje się na dobre. Wczesne rozpoznanie jest więc rzadkie, a śmiertelność duża. Przerzutom może pomagać to, że wokół przewodów i naczyń krwionośnych gruczołu tkanki łącznej jest niewiele, więc komórki nowotworu mają skąpą barierę. Cichy przebieg trwa do chwili, gdy zmiana jest już naprawdę zaawansowana.\n\n## Szczegóły na kolokwium\nŹródło to komórki przewodów, nie pęcherzyków i nie wysp. Ulubiona lokalizacja to głowa, choć może być wszędzie. Skąpa, a nie obfita tkanka łączna sprzyja przerzutom. Późne wykrycie i wysoka śmiertelność idą ze sobą w parze. W pytaniach o rozpoznanie odpowiedź brzmi: wczesne wykrycie należy do rzadkości.",
+  "punkty": [
+   "zwykle z komórek przewodów",
+   "najczęściej w głowie",
+   "długo bez objawów, wysoka śmiertelność",
+   "skąpa tkanka łączna: łatwiejsze przerzuty"
+  ],
+  "klin": "Rak trzustki: zwykle z komórek przewodów, najczęściej w głowie, długo bezobjawowy.",
+  "str": "356",
+  "polacz": [
+   "k-16-trzustka",
+   "k-16-przewod-trzustkowy"
+  ],
+  "swiat": "Wąski przewód dodatkowy o gładkiej, jasnej ścianie; w jednym miejscu nabłonek jest ciemniejszy i nierówny.",
+  "zast": [
+   "k-16-rak-trzustki"
+  ]
+ },
+ {
+  "id": "b-ogon-trzustki",
+  "zr": "B",
+  "kraina": "trzustka-ogon",
+  "miejsce": {
+   "typ": "zachylek",
+   "opis": "Ślepy koniec przewodu",
+   "swiat": "trzustkowy",
+   "u": 0.1
+  },
+  "t": "Ogon trzustki – gdzie jesteś",
+  "la": "cauda pancreatis",
+  "en": "Tail of the pancreas",
+  "kr": "To lewy, wąski koniec trzustki, który sięga do śledziony i wnika między blaszki więzadła przeponowo-śledzionowego.",
+  "str": "III 338, 340"
+ },
+ {
+  "id": "b-brodawka-mniejsza",
+  "zr": "B",
+  "kraina": "przewod-dodatkowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Przy brodawce mniejszej",
+   "swiat": "dodatkowy",
+   "u": 0.8
+  },
+  "t": "Brodawka mniejsza – gdzie jesteś",
+  "la": "papilla duodeni minor",
+  "en": "Minor duodenal papilla",
+  "kr": "Bardzo częsta, choć nie każdy ją ma. Siedzi w części zstępującej dwunastnicy, 2–3 cm wyżej niż brodawka większa i trochę bliżej przodu. Tu otwiera się przewód dodatkowy.",
+  "str": "III 252, 341"
+ },
+ {
+  "id": "k-16-trzustka-regulacja",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "przy szczycie, obok komórki śródpęcherzykowej",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "CCK i nerwy: kto włącza pęcherzyki",
+  "la": "cholecystokininum; cellulae I",
+  "en": "CCK and parasympathetic control",
+  "kr": "Pracę zewnętrzną trzustki regulują głównie dwa polipeptydy z jelita cienkiego. Cholecystokinina każe komórkom pęcherzykowym wydzielać enzymy, sekretyna przewodom wodę i HCO3−. Włókna przywspółczulne pobudzają jedne i drugie.",
+  "wi": "## Dwaj posłańcy\nAktywność zewnątrzwydzielnicza zależy głównie od dwóch hormonów będących polipeptydami, wytwarzanych przez komórki enteroendokrynne jelita cienkiego: cholecystokininy (CCK) i sekretyny. Polipeptyd to po prostu łańcuch aminokwasów, więc oba hormony należą do tej samej grupy.\n\n## CCK\nKiedy do dwunastnicy dociera treść z żołądka, tamtejsze komórki dokrewne (komórki I) uwalniają CCK. Jej celem są komórki pęcherzykowe: ziarna z zymogenem otwierają się na zewnątrz. Ten sam hormon powoduje też skurcz pęcherzyka żółciowego, dzięki któremu rusza z niego żółć, a przy tym hamuje wydzielanie kwasu w żołądku.\n\n## Nerwy\nDrugi tor to włókna autonomiczne przywspółczulne. Pobudzają zarazem komórki pęcherzyków i komórki przewodów, więc nie rozdzielają ról tak jak hormony. Dzięki temu wydzielanie ma dwa osobne włączniki: sygnał z krwi i sygnał z nerwów.\n\n## Szczegóły na kolokwium\nCCK: enzymy z komórek pęcherzykowych. Sekretyna: woda i HCO3− z komórek przewodów. Przywspółczulne: oba rodzaje komórek. Regulacja hormonalna jest główna, ale nie jedyna. CCK wytwarzają komórki jelita, a nie wyspy trzustkowe. Jeśli pytanie zamienia role, sprawdź najpierw, czy odpowiedź mówi o enzymach, czy o wodzie z wodorowęglanami.",
+  "punkty": [
+   "dwa hormony z jelita, polipeptydy",
+   "CCK: komórki pęcherzykowe, enzymy",
+   "CCK też: skurcz pęcherzyka, mniej HCl",
+   "przywspółczulne: pęcherzyki i przewody"
+  ],
+  "tab": [
+   [
+    "Sygnał",
+    "Cel",
+    "Skutek"
+   ],
+   [
+    "CCK",
+    "komórki pęcherzykowe",
+    "enzymy"
+   ],
+   [
+    "sekretyna",
+    "komórki przewodów",
+    "woda i HCO3−"
+   ],
+   [
+    "włókna przywspółczulne",
+    "pęcherzyki i przewody",
+    "pobudzenie obu"
+   ]
+  ],
+  "klin": null,
+  "str": "334, 359",
+  "polacz": [
+   "k-16-sekretyna",
+   "k-16-droga-bialka"
+  ],
+  "swiat": "Wąski szczyt komórki przy świetle pęcherzyka; dobiegają tu pasma sygnałów i blade komórki śródpęcherzykowe.",
+  "zast": [
+   "k-16-trzustka-regulacja"
+  ]
+ },
+ {
+  "id": "k-16-sekretyna",
+  "zr": "J",
+  "kraina": "przewod-miedzyplacikowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Dalsza część przewodu międzypłacikowego",
+   "swiat": "placik-trzustki",
+   "u": 0.22
+  },
+  "t": "Sekretyna: płyn, który płucze i alkalizuje",
+  "la": "secretinum; cellulae S",
+  "en": "Secretin and the bicarbonate flush",
+  "kr": "Sekretyna z komórek S jelita cienkiego każe przewodom wydzielać wodę i HCO3−. Obfity płyn nawadnia, przepłukuje i alkalizuje wydzielinę pęcherzyków. Hormon hamuje też wydzielanie kwasu w żołądku i jego opróżnianie.",
+  "wi": "## Sygnał z jelita\nSekretynę produkują komórki S jelita cienkiego. Krew zanosi ją do trzustki, gdzie celem są komórki przewodów. Dostają polecenie, by wydzielać wodę i jony wodorowęglanowe. To jeden z dwóch głównych hormonów rządzących pracą zewnętrzną trzustki.\n\n## Kto dokładnie\nObficie pod wpływem tego hormonu wydzielają płyn komórki śródpęcherzykowe i komórki wstawek, czyli początek dróg odprowadzających. Fala płynie dalej przez większe przewody, w tym ten, w którym stoisz. Sam pęcherzyk dostarcza przede wszystkim enzymy, a wodę i zasadę dokłada początek dróg. Te dwa rodzaje komórek leżą tuż przy pęcherzyku, więc płyn zaczyna płynąć od samego początku.\n\n## Trzy skutki\nBogaty w wodorowęglany strumień nawadnia wydzielinę białkową, wypłukuje ją z maleńkich światełek pęcherzyków i czyni ją zasadową. Ten sam hormon działa też w pęcherzyku żółciowym na wodę i HCO3−. Poza tym hamuje wytwarzanie kwasu solnego i opóźnia opróżnianie żołądka. Nawadnianie i przepłukiwanie to dwa słowa, które warto zapamiętać razem z alkalizacją.\n\n## Szczegóły na kolokwium\nSekretyna działa głównie na przewody (woda, HCO3−), a cholecystokinina na pęcherzyki (enzymy). Sekretynę wydzielają komórki S, cholecystokininę komórki I. Żołądek pod wpływem sekretyny zwalnia, a nie przyspiesza. Płyn jest zasadowy.",
+  "punkty": [
+   "komórki S jelita cienkiego",
+   "przewody: woda i HCO3−",
+   "nawadnia, płucze, alkalizuje",
+   "mniej HCl, wolniejsze opróżnianie"
+  ],
+  "tab": [
+   [
+    "Sekretyna działa na",
+    "Efekt"
+   ],
+   [
+    "przewody trzustki",
+    "woda i HCO3−"
+   ],
+   [
+    "pęcherzyk żółciowy",
+    "woda i HCO3−"
+   ],
+   [
+    "żołądek",
+    "mniej HCl, wolniejsze opróżnianie"
+   ]
+  ],
+  "klin": null,
+  "str": "334, 356, 358–359",
+  "polacz": [
+   "k-16-trzustka-regulacja",
+   "k-16-wstawka-trzustki"
+  ],
+  "swiat": "Rura z równym brukiem komórek walcowatych w jasnym paśmie tkanki łącznej; co pewien czas nadchodzi przejrzysta fala płynu, porywa drobiny i maskotkę ku przewodowi głównemu.",
+  "zast": [
+   "k-16-przewody-miedzyplacikowe",
+   "k-16-sekretyna"
+  ]
+ },
+ {
+  "id": "k-16-przewody-wewnatrzplacikowe",
+  "zr": "J",
+  "kraina": "przewod-wewnatrzplacikowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przewód w głębi płacika",
+   "swiat": "placik-trzustki",
+   "u": 0.55
+  },
+  "t": "Przewód w płaciku: nie pomyl go z pęcherzykiem",
+  "la": "ductus intralobulares",
+  "en": "Intralobular ducts",
+  "kr": "Wstawki zlewają się w przewody wewnątrzpłacikowe, a te przechodzą dalej w międzypłacikowe. Większe wewnątrzpłacikowe mają jedną warstwę komórek walcowatych i wyraźne, otwarte światło, inaczej niż pęcherzyk.",
+  "wi": "## Kolejne piętro\nCienkie wstawki, które odchodzą od pęcherzyków, łączą się w przewody biegnące jeszcze w obrębie płacika. Stoisz właśnie w takim. Dalej sok trafia do przewodów międzypłacikowych, a te do głównego. Na tym piętrze sok to już mieszanina enzymów i płynu z wodorowęglanami.\n\n## Jak wygląda\nWiększe z tych przewodów wyściela jednowarstwowy nabłonek walcowaty. Komórki stoją w jednym rzędzie, a w środku jest widoczna otwarta przestrzeń. Wokół przewodów i naczyń biegnie tkanka łączna, ale skąpa. To łatwy obraz do rozpoznania, gdy wiesz, czego szukać.\n\n## Od pęcherzyka\nPęcherzyk ma światło ledwie widoczne i komórki pełne ziaren zymogenu przy szczycie. Przewód ma światło wyraźne i nie magazynuje enzymów. Na preparacie szukaj okrągłej „dziurki” otoczonej równymi komórkami wśród zbitych gron.\n\n## Szczegóły na kolokwium\nWiększe przewody wewnątrzpłacikowe: jednowarstwowy walcowaty, nie wielowarstwowy i nie płaski. Wstawka ma nabłonek płaski lub niski sześcienny, a więc niższy. Nabłonek rośnie z biegiem soku: niski we wstawce, walcowaty w większych przewodach płacika i coraz wyższy w międzypłacikowych. Kolejność: wstawka, wewnątrzpłacikowy, międzypłacikowy, główny. Różnice między trzustką a przyusznicą zbiera osobna karta.",
+  "punkty": [
+   "powstają z połączenia wstawek",
+   "większe: jednowarstwowy walcowaty",
+   "potem przewody międzypłacikowe",
+   "wokół skąpa tkanka łączna"
+  ],
+  "tab": [
+   [
+    "Struktura",
+    "Światło",
+    "Nabłonek"
+   ],
+   [
+    "pęcherzyk",
+    "bardzo małe",
+    "komórki surowicze"
+   ],
+   [
+    "wstawka",
+    "małe",
+    "płaski lub niski sześcienny"
+   ],
+   [
+    "wewnątrzpłacikowy",
+    "wyraźne",
+    "walcowaty w większych"
+   ]
+  ],
+  "klin": null,
+  "str": "356, 358",
+  "polacz": [
+   "k-16-wstawka-trzustki",
+   "k-16-przewod-trzustkowy"
+  ],
+  "swiat": "Korytarz z komórek wyższych niż we wstawce; z boków otwierają się węższe wstawki jak małe tunele prowadzące do pęcherzyków.",
+  "zast": [
+   "k-16-przewody-wewnatrzplacikowe"
+  ]
+ },
+ {
+  "id": "k-16-ochrona-samotrawienie",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "wnęka w magazynie ziaren",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "Trzy zabezpieczenia przed samotrawieniem",
+  "la": "autodigestio pancreatis",
+  "en": "Protection against self-digestion",
+  "kr": "Trzustka broni się trzema sposobami: proteazy włączają się dopiero w dwunastnicy, inhibitor trypsyny czeka w ziarnach, a jony HCO3− z komórek przewodów podnoszą pH i utrzymują enzymy w postaci nieczynnej.",
+  "wi": "## Niebezpieczny towar\nNarzędzia do cięcia białek powstają w komórkach, które same są z białek. Bez osłony trzustka strawiłaby się od środka, dlatego ma trzy zapory. Zapory leżą w trzech różnych miejscach: w jelicie, w ziarnach i w płynie przewodów.\n\n## Miejsce i strażnik\nPo pierwsze proteazy mają się włączać dopiero w dwunastnicy, a nie w gruczole. Po drugie w ziarnach obok trypsynogenu czeka inhibitor trypsyny, który zatrzyma ją, gdyby powstała za wcześnie. Jedna zapora dotyczy miejsca, druga osobnej cząsteczki pilnującej enzymu.\n\n## Zasadowe otoczenie\nTrzecia zapora leży w płynie. Komórki śródpęcherzykowe i komórki wstawek dolewają jony HCO3−. W pęcherzykach i przewodach pH jest przez to wyższe i wszystkie enzymy pozostają uśpione, dopóki nie dotrą do jelita. Ten płyn płynie przez wstawki i przepłukuje po drodze wnętrze pęcherzyków.\n\n## Szczegóły na kolokwium\nWyższe, a nie niższe, pH pomaga utrzymać enzymy w postaci nieczynnej. Wodorowęglany pochodzą z komórek śródpęcherzykowych i wstawek, nie z komórek pęcherzykowych. Aktywacja proteaz jest ograniczona do dwunastnicy. Gdy zapory zawiodą, powstaje zapalenie trzustki. Trzy zabezpieczenia warto umieć wymienić jednym tchem: miejsce, inhibitor, odczyn.",
+  "punkty": [
+   "aktywacja proteaz dopiero w dwunastnicy",
+   "inhibitor trypsyny w ziarnach",
+   "HCO3− z komórek przewodów",
+   "wyższe pH: enzymy nieczynne"
+  ],
+  "tab": [
+   [
+    "Zabezpieczenie",
+    "Na czym polega"
+   ],
+   [
+    "miejsce aktywacji",
+    "dopiero dwunastnica"
+   ],
+   [
+    "inhibitor trypsyny",
+    "w ziarnach z trypsynogenem"
+   ],
+   [
+    "wyższe pH",
+    "HCO3− z komórek śródpęcherzykowych i wstawek"
+   ]
+  ],
+  "klin": null,
+  "str": "357",
+  "polacz": [
+   "k-16-zapalenie-trzustki",
+   "k-16-enzymy-trzustkowe"
+  ],
+  "swiat": "Spokojna wnęka tuż przed szczytem komórki; z boku płynie jasna strużka wodorowęglanów.",
+  "zast": [
+   "k-16-ochrona-samotrawienie"
+  ]
+ },
+ {
+  "id": "k-16-wstawka-trzustki",
+  "zr": "J",
+  "kraina": "wstawka-trzustki",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Początek wstawki od strony większych przewodów",
+   "swiat": "placik-trzustki",
+   "u": 0.35
+  },
+  "t": "Wstawka: najmniejszy przewód, dużo HCO3−",
+  "la": "ductus intercalatus pancreatis",
+  "en": "Pancreatic intercalated duct",
+  "kr": "Każdy pęcherzyk opróżnia krótka wstawka o nabłonku płaskim lub niskim sześciennym. Jej komórki wydzielają dużo płynu z wodorowęglanami, który alkalizuje enzymy i niesie je dalej.",
+  "wi": "## Pierwszy krok w drodze\nWstawki to najmniejsze przewody trzustki. Każdy pęcherzyk jest opróżniany przez jedną taką krótką rurkę. Ściana jest jednowarstwowa: płaska albo niska sześcienna. Zaczyna się ona już w środku pęcherzyka, komórkami śródpęcherzykowymi. Sama rurka jest tak krótka, że szybko przechodzi w następny odcinek. Jest ona pierwszym odcinkiem drzewa przewodów tego narządu.\n\n## Płyn z wodorowęglanami\nKomórki wstawki wydzielają dużą objętość płynu bogatego w HCO3−. Dwie rzeczy naraz: podnosi on pH, czyli czyni środowisko zasadowym, i niesie ze sobą hydrolityczne enzymy powstałe w pęcherzykach. To on daje sokowi dużą część objętości.\n\n## Dokąd potem\nKilka wstawek łączy się w przewody wewnątrzpłacikowe, a te w większe międzypłacikowe. W międzypłacikowych komórki są już walcowate, wyraźnie wyższe niż we wstawce. Dalej sok płynie do przewodu głównego i nim do dwunastnicy.\n\n## Szczegóły na kolokwium\nNabłonek wstawki trzustki to płaski lub niski sześcienny, nie walcowaty. Płyn wstawek zawiera HCO3−, a nie jony wodorowe. Wstawki są najmniejszymi przewodami. Dają płyn, a enzymy pochodzą z komórek pęcherzykowych. Zaczynają się komórkami śródpęcherzykowymi. Uwaga też na nazwy: wstawka to przewód, a śródpęcherzykowa to jej pierwsza komórka.",
+  "punkty": [
+   "najmniejsze przewody trzustki",
+   "płaski lub niski sześcienny, jedna warstwa",
+   "dużo płynu z HCO3−",
+   "alkalizuje i transportuje enzymy",
+   "łączą się w wewnątrzpłacikowe"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Wstawka",
+    "Przewód międzypłacikowy"
+   ],
+   [
+    "wielkość",
+    "najmniejszy przewód",
+    "większy"
+   ],
+   [
+    "nabłonek",
+    "płaski lub niski sześcienny",
+    "walcowaty, coraz wyższy"
+   ],
+   [
+    "początek",
+    "komórki śródpęcherzykowe",
+    "przewody wewnątrzpłacikowe"
+   ],
+   [
+    "dalej",
+    "przewód wewnątrzpłacikowy",
+    "przewód główny"
+   ]
+  ],
+  "klin": null,
+  "str": "356–357, 371",
+  "polacz": [
+   "k-16-pecherzyk-trzustkowy",
+   "k-16-przewody-wewnatrzplacikowe"
+  ],
+  "swiat": "Bardzo wąski, niski tunel z płaskich, jasnych komórek zachodzący w głąb pęcherzyka; ze ścian wyskakują kuleczki wodorowęglanu, płynu przybywa i prąd przyspiesza.",
+  "zast": [
+   "k-16-wstawka-trzustki",
+   "k-16-wodoroweglany"
+  ]
+ },
+ {
+  "id": "k-16-komorka-pecherzykowa",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "taras przy jądrze",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "Komórka pęcherzykowa: od podstawy do szczytu",
+  "la": "cellula acinosa pancreatis",
+  "en": "Pancreatic acinar cell",
+  "kr": "Piramidalna, spolaryzowana komórka surowicza: duże, okrągłe jądro leży przy podstawie, otoczone cytoplazmą pełną cystern szorstkiej siateczki, a ku szczytowi idą aparat Golgiego i ziarna zymogenu.",
+  "wi": "## Biegunowość\nMasz przed sobą komórkę, która wszystko układa w jednym kierunku. Szeroka podstawa leży przy błonie podstawnej, wąski szczyt patrzy w światło pęcherzyka. Kształt przypomina piramidę. To komórka surowicza, ta sama, z której zbudowane są pęcherzyki. Każdy pęcherzyk to kilka do kilkunastu takich klinów ułożonych w koło.\n\n## U dołu\nPrzy podstawie spoczywa duże, okrągłe jądro. Otacza je cytoplazma gęsto wypełniona płaskimi cysternami szorstkiej siateczki śródplazmatycznej (RER), czyli błonami z rybosomami. Tak rozbudowana siateczka to znak, że komórka wytwarza mnóstwo białka na wywóz: tutaj są to enzymy trawienne. Jądro jest więc dobrym punktem orientacyjnym: po jego stronie leży podstawa.\n\n## Wyżej\nPonad jądrem, od strony szczytu, stoi aparat Golgiego, a jeszcze wyżej gromadzą się ziarna z zapasem enzymów. Droga białka przez te piętra jest opisana na następnym tarasie. Całe piętro pod szczytem to magazyn, który czeka na sygnał z jelita.\n\n## Szczegóły na kolokwium\nJądro leży u podstawy, a ziarna u szczytu, nigdy odwrotnie. Do wytwarzania i eksportu enzymów służy szorstka, a nie gładka siateczka. Komórka jest piramidalna i spolaryzowana. Jądro jest okrągłe i duże. W mikroskopie elektronowym poznasz ją po gęstych cysternach wokół jądra i ciemnych kulach u góry.",
+  "punkty": [
+   "piramidalna i spolaryzowana",
+   "duże okrągłe jądro u podstawy",
+   "obfita szorstka siateczka",
+   "szczyt: ziarna zymogenu"
+  ],
+  "tab": [
+   [
+    "Część komórki",
+    "Co tam jest"
+   ],
+   [
+    "podstawa",
+    "jądro i RER"
+   ],
+   [
+    "nad jądrem",
+    "aparat Golgiego"
+   ],
+   [
+    "szczyt",
+    "ziarna zymogenu"
+   ],
+   [
+    "przed szczytem",
+    "światło pęcherzyka"
+   ]
+  ],
+  "klin": null,
+  "str": "356, 359, 371",
+  "polacz": [
+   "k-16-droga-bialka",
+   "k-16-pecherzyk-trzustkowy"
+  ],
+  "swiat": "Miasto równoległych tarasów szorstkiej siateczki z rzędami rybosomów wokół wielkiego, okrągłego jądra.",
+  "zast": [
+   "k-16-komorka-pecherzykowa",
+   "k-16-ziarna-zymogenu",
+   "k-16-cck-trzustka"
+  ]
+ },
+ {
+  "id": "k-16-pecherzyk-trzustkowy",
+  "zr": "J",
+  "kraina": "pecherzyk-trzustkowy",
+  "miejsce": {
+   "typ": "gruczol",
+   "opis": "Komora pęcherzyka",
+   "swiat": "placik-trzustki",
+   "s": 15
+  },
+  "t": "Pęcherzyk z bladymi komórkami w środku",
+  "la": "acinus pancreaticus; cellulae centroacinares",
+  "en": "Pancreatic acinus and centroacinar cells",
+  "kr": "Kilka do kilkunastu komórek surowiczych otacza bardzo małe światło, bez komórek mioepitelialnych. Do jego wnętrza wnikają małe, blade komórki śródpęcherzykowe, czyli początek wstawki, spotykane tylko w trzustce.",
+  "wi": "## Budowa grona\nJeden pęcherzyk (acinus) to kilka, czasem kilkanaście komórek surowiczych ułożonych wokół maleńkiego światła. Z zewnątrz nie obejmują go komórki mioepitelialne, inaczej niż w śliniankach. Otwór w środku jest tak mały, że w zwykłym mikroskopie łatwo go przeoczyć. Taki układ powtarza się w całej części zewnątrzwydzielniczej, pęcherzyk obok pęcherzyka.\n\n## Goście w środku\nPoczątkowe komórki wstawki nie zatrzymują się przed pęcherzykiem, tylko wchodzą do jego wnętrza. W przekroju widać je jako małe, słabo wybarwione komórki przy świetle. Nazywają się śródpęcherzykowe i występują wyłącznie w trzustce, dlatego są tak cennym znakiem rozpoznawczym. Na preparacie wyglądają jak jasne plamki wśród ciemnego pierścienia.\n\n## Ich rola\nRazem z resztą wstawki wydzielają płyn z wodorowęglanami, który utrzymuje enzymy w pęcherzyku w nieczynnej postaci i przepłukuje je dalej. Są więc częścią układu przewodów, a nie zwykłymi komórkami wydzielającymi enzymy.\n\n## Szczegóły na kolokwium\nKomórki śródpęcherzykowe są swoiste dla trzustki i należą do wstawki. Pęcherzyk trzustki nie ma mioepitelium, w przeciwieństwie do ślinianek. Światło jest bardzo małe. Liczba komórek to kilka do kilkunastu, a nie dziesiątki. Jeśli pytanie wspomina o komórce w środku pęcherzyka, myśl o trzustce.",
+  "punkty": [
+   "kilka–kilkanaście komórek surowiczych",
+   "bardzo małe światło, brak mioepitelium",
+   "śródpęcherzykowe: blade, małe",
+   "początek wstawki, tylko w trzustce"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Komórka pęcherzykowa",
+    "Śródpęcherzykowa"
+   ],
+   [
+    "wielkość",
+    "duża, piramidalna",
+    "mała"
+   ],
+   [
+    "barwienie",
+    "ziarna i RER",
+    "blade"
+   ],
+   [
+    "należy do",
+    "pęcherzyka",
+    "wstawki"
+   ],
+   [
+    "produkt",
+    "enzymy",
+    "płyn z HCO3−"
+   ]
+  ],
+  "klin": null,
+  "str": "356–358",
+  "polacz": [
+   "k-16-komorka-pecherzykowa",
+   "k-16-wstawka-trzustki"
+  ],
+  "swiat": "Kulista komora z klinowatych komórek zbiegających się ku maleńkiemu światłu; u wylotu do wstawki kilka płaskich, jasnych komórek bez ziaren, z zewnątrz nic ściany nie ściska.",
+  "zast": [
+   "k-16-pecherzyk-trzustkowy",
+   "k-16-komorki-srodpecherzykowe"
+  ]
+ },
+ {
+  "id": "k-16-trzustka-mieszana",
+  "zr": "J",
+  "kraina": "miedzy-pecherzykami",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Szczelina między pęcherzykami w drodze do wyspy",
+   "swiat": "wyspa",
+   "s": 34
+  },
+  "t": "Preparat: trzustka czy przyusznica?",
+  "la": "pancreas et glandula parotidea: diagnosis differentialis",
+  "en": "Pancreas versus parotid gland",
+  "kr": "Obie mają surowicze pęcherzyki. Trzustkę zdradzają wyspy i komórki śródpęcherzykowe oraz brak przewodów prążkowanych. Jej pęcherzyki otacza błona podstawna z delikatną siecią włókien i włośniczek.",
+  "wi": "## Podobieństwo\nZewnątrzwydzielnicza część trzustki przypomina pod mikroskopem śliniankę przyuszną. Obie to gęste skupiska surowiczych pęcherzyków z ziarnami przy szczycie komórek, więc pomyłka jest częsta. Trzeba więc szukać różnic, a nie podobieństw.\n\n## Jak rozstrzygnąć\nNajpierw poszukaj przewodów prążkowanych: występują w przyusznicy, a w trzustce ich brak. Potem rozejrzyj się za jaśniejszymi skupiskami komórek dokrewnych, czyli wyspami, których przyusznica nie ma. Na koniec zajrzyj do środka pęcherzyków: blade komórki śródpęcherzykowe występują tylko w trzustce. Te trzy cechy razem wystarczą, by podjąć decyzję.\n\n## Otoczenie pęcherzyka\nTeraz przeciskasz się właśnie między pęcherzykami. Każdy z nich obejmuje błona podstawna, którą od zewnątrz podtrzymuje tylko cienka osłonka z włókien siateczkowych i bogata sieć włośniczek. Grubych przegród między sąsiadkami nie ma. W mikroskopie widać to jako zbite pole bez wyraźnych odstępów. Przesuwaj preparat i sprawdzaj kolejne pola.\n\n## Szczegóły na kolokwium\nBrak przewodów prążkowanych: trzustka. Wyspy: trzustka. Komórki śródpęcherzykowe: tylko trzustka. Przyusznica ma mioepitelium i przewody prążkowane, a nie ma wysp. Włókna wokół pęcherzyka trzustki są siateczkowe, delikatne. Uwaga: w obu narządach ziarna przy szczycie są po prostu znakiem wydzielania białek.",
+  "punkty": [
+   "prążkowane: przyusznica tak, trzustka nie",
+   "wyspy i śródpęcherzykowe: trzustka",
+   "mioepitelium: tylko ślinianki",
+   "błona podstawna, włókna siateczkowe, włośniczki"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Trzustka",
+    "Przyusznica"
+   ],
+   [
+    "pęcherzyki",
+    "surowicze",
+    "surowicze"
+   ],
+   [
+    "przewody prążkowane",
+    "brak",
+    "są"
+   ],
+   [
+    "wyspy dokrewne",
+    "są",
+    "brak"
+   ],
+   [
+    "komórki śródpęcherzykowe",
+    "są",
+    "brak"
+   ],
+   [
+    "mioepitelium",
+    "brak",
+    "jest"
+   ]
+  ],
+  "klin": null,
+  "str": "355–356",
+  "polacz": [
+   "k-16-slinianka-przyuszna",
+   "k-16-pecherzyk-trzustkowy"
+  ],
+  "swiat": "Wąska szczelina między wypukłymi podstawami pęcherzyków, owiniętymi siatką jasnych włókien i pętlami włośniczek; leżą tu spłaszczone fibroblasty, w oddali jaśnieje okrągła wyspa.",
+  "zast": [
+   "k-16-trzustka-mieszana",
+   "k-16-blona-podstawna-trzustki"
+  ]
+ },
+ {
+  "id": "k-16-droga-bialka",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "nad aparatem Golgiego, druga kuleczka",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "Od Golgiego do światła: droga wydzieliny",
+  "la": "complexus golgiensis; vacuolae condensantes; exocytosis",
+  "en": "Golgi, condensing vacuoles and exocytosis",
+  "kr": "Po szczytowej stronie jądra leżą liczne kompleksy Golgiego, a przy nich wakuole zagęszczające wydzielinę i ziarna zymogenu. Cholecystokinina (CCK) pobudza egzocytozę, która opróżnia ziarna do bardzo małego światła pęcherzyka.",
+  "wi": "## Po której stronie jądra\nBiałko z szorstkiej siateczki trafia do aparatu Golgiego: to już znasz. Nowe jest położenie. W tej komórce Golgi zajmuje szczytową stronę jądra, czyli tę zwróconą ku światłu. Nie jest też jeden: komórka pęcherzykowa ma liczne jego kompleksy, a do tego obfitą szorstką siateczkę. Stoisz właśnie nad stosami ich wygiętych cystern.\n\n## Wakuole zagęszczające\nZ aparatem Golgiego związane są wakuole zagęszczające, czyli pęcherzyki, w których wydzielina się skupia. Tuż obok leżą liczne ziarna z zymogenem. W mikroskopie elektronowym ziarna wyglądają jak ciemne kule. Wakuol szukaj przy Golgim, a głównego magazynu ziaren w wąskim końcu komórki.\n\n## Sygnał do wyrzutu\nEgzocytozę enzymów pobudza cholecystokinina. Uwalniają ją komórki enteroendokrynne dwunastnicy, gdy dociera do nich pokarm z żołądka. Zawartość ziaren trafia do światła pęcherzyka. Jest ono bardzo małe i zawiera białka dopiero co wypuszczone z komórek.\n\n## Szczegóły na kolokwium\nAparat Golgiego leży po szczytowej, a nie podstawnej stronie jądra. Jego kompleksów jest wiele, nie jeden. Wakuole zagęszczające są związane z Golgim, nie z siateczką gładką. Egzocytozę ziaren pobudza CCK, a nie sekretyna: ta działa na komórki przewodów. Białka wychodzą do światła pęcherzyka, nie do naczyń.",
+  "punkty": [
+   "Golgi po szczytowej stronie jądra",
+   "liczne kompleksy Golgiego",
+   "przy nich wakuole zagęszczające",
+   "CCK pobudza egzocytozę ziaren",
+   "w świetle: świeżo uwolnione białka"
+  ],
+  "tab": [
+   [
+    "Struktura",
+    "Gdzie"
+   ],
+   [
+    "kompleksy Golgiego",
+    "szczytowa strona jądra"
+   ],
+   [
+    "wakuole zagęszczające",
+    "przy aparacie Golgiego"
+   ],
+   [
+    "ziarna zymogenu",
+    "wąski szczyt komórki"
+   ],
+   [
+    "świeżo uwolnione białka",
+    "małe światło pęcherzyka"
+   ]
+  ],
+  "klin": null,
+  "str": "359, 371",
+  "preparat": null,
+  "polacz": [
+   "k-16-komorka-pecherzykowa",
+   "k-16-enzymy-trzustkowe"
+  ],
+  "swiat": "Nad jądrem stos wygiętych, złotych mis aparatu Golgiego, dalej blade wakuole ciemniejące w ziarna.",
+  "zast": []
+ },
+ {
+  "id": "k-16-zapalenie-trzustki",
+  "zr": "J",
+  "kraina": "komorka-trzustkowa",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "wnęka w magazynie ziaren, druga kuleczka",
+   "swiat": "komorka-trzustkowa"
+  },
+  "t": "Zapalenie trzustki: enzymy budzą się za wcześnie",
+  "la": "pancreatitis acuta et chronica",
+  "en": "Acute and chronic pancreatitis",
+  "kr": "W ostrym zapaleniu proenzymy aktywują się wewnątrz trzustki i mogą ją trawić, co grozi ciężkimi powikłaniami. Przewlekłe zapalenie prowadzi do postępującego włóknienia i utraty czynności.",
+  "wi": "## Kiedy tarcze pękają\nZwykle proenzymy czekają w postaci nieczynnej aż do dwunastnicy. W ostrym zapaleniu włączają się już w samym narządzie i mogą zacząć trawić jego tkankę. Skutkiem bywają bardzo poważne powikłania. Enzymy, które miały pracować dopiero w jelicie, działają wtedy za wcześnie.\n\n## Przyczyny\nWarto pamiętać pięć: uraz, zakażenie, narkotyki, alkoholizm oraz kamienie żółciowe. O kamieniach żółciowych łatwo zapomnieć, bo kojarzą się z innym narządem, a też mogą wywołać zapalenie. Rozdział podaje je jako możliwe przyczyny, więc listy nie trzeba traktować jak zamkniętej.\n\n## Postać przewlekła\nGdy uszkodzenia trwają długo, miąższ zastępuje stopniowo tkanka włóknista. Gruczoł traci wtedy zdolność do pracy. To proces powolny, inaczej niż nagły obraz ostrego zapalenia. Obie postaci warto umieć rozdzielić: jedna jest nagłym atakiem enzymów, druga powolnym włóknieniem.\n\n## Szczegóły na kolokwium\nOstre zapalenie: proenzymy aktywne w trzustce, możliwe trawienie tkanki. Przewlekłe: włóknienie i utrata czynności, postępujące. Do przyczyn należą kamienie żółciowe i uraz, a nie tylko alkohol. Trzy zabezpieczenia przed samotrawieniem normalnie temu zapobiegają. Przy porównaniu sprawdzaj, czy zdanie mówi o czynnym enzymie, czy o tkance włóknistej.",
+  "punkty": [
+   "ostre: proenzymy aktywne w narządzie",
+   "możliwe bardzo ciężkie powikłania",
+   "przyczyny: uraz, zakażenie, narkotyki, alkohol, kamienie",
+   "przewlekłe: włóknienie, utrata czynności"
+  ],
+  "tab": [
+   [
+    "Cecha",
+    "Ostre",
+    "Przewlekłe"
+   ],
+   [
+    "mechanizm",
+    "proenzymy trawią tkankę",
+    "postępujące włóknienie"
+   ],
+   [
+    "skutek",
+    "poważne powikłania",
+    "utrata czynności"
+   ]
+  ],
+  "klin": "Ostre zapalenie: enzymy czynne w trzustce. Przewlekłe: włóknienie i utrata czynności.",
+  "str": "357, 359",
+  "preparat": null,
+  "polacz": [
+   "k-16-ochrona-samotrawienie",
+   "k-16-trzustka"
+  ],
+  "swiat": "Magazyn świecących ziaren; jedno z nich pękło przed czasem i wokół niego ściany są postrzępione.",
+  "zast": []
+ }
+]

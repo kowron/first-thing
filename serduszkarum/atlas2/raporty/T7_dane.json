@@ -1,0 +1,298 @@
+[
+ {
+  "id": "t-biodrowa-wspolna",
+  "pole": "i",
+  "jest": "Od podziału aorty (dolna część L4) do podziału na t. biodrową zewnętrzną i wewnętrzną – przed stawem krzyżowo-biodrowym, na wysokości dolnego brzegu L5. Długość ok. 5 cm; bez gałęzi bocznych.",
+  "ma_byc": "Od podziału aorty (dolna trzecia część trzonu L4) do podziału na t. biodrową zewnętrzną i wewnętrzną – przed stawem krzyżowo-biodrowym, na wysokości dolnego brzegu L5. Długość ok. 5 cm. Oddaje tylko drobne gałęzie: do otrzewnej, węzłów chłonnych, m. lędźwiowo-udowego i moczowodu. Koniec lewej tętnicy krzyżuje od przodu moczowód.",
+  "strona": "392",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowa-wewnetrzna",
+  "pole": "i",
+  "jest": "Krótka (4–5 cm); zstępuje do miednicy małej. Zaopatruje ściany i trzewa miednicy, narządy płciowe zewnętrzne, krocze, tylno-przyśrodkową część uda.",
+  "ma_byc": "Krótka (4–5 cm); zstępuje do miednicy małej ku dołowi i nieco do tyłu, za moczowodem. Dzieli się na pień tylny (tylko gałęzie ścienne: biodrowo-lędźwiowa, krzyżowe boczne, pośladkowa górna) i pień przedni (zasłonowa, pośladkowa dolna oraz wszystkie gałęzie trzewne). Zaopatruje ściany i trzewa miednicy, narządy płciowe zewnętrzne, krocze, tylno-przyśrodkową część uda.",
+  "strona": "393–397",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowa-wewnetrzna",
+  "pole": "s",
+  "jest": "392–394, 413",
+  "ma_byc": "393–398, 413–414",
+  "strona": "393",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowo-ledzwiowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z pnia tylnego; biegnie wstecz, ku górze i bocznie, za t. biodrową wewnętrzną (lub wspólną), do przyśrodkowego brzegu m. lędźwiowo-udowego. Dzieli się na gałąź lędźwiową (oddaje gałąź rdzeniową) i biodrową (m. biodrowy, kość biodrowa). Zespala się z dolnymi tt. lędźwiowymi i t. głęboką okalającą biodro.",
+  "strona": "398–399",
+  "ok": true
+ },
+ {
+  "id": "tt-krzyzowe-boczne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Najczęściej dwie, górna i dolna, z pnia tylnego. Górna wnika do pierwszego (czasem drugiego) otworu krzyżowego przedniego; dolna, silniejsza, zstępuje wzdłuż otworów krzyżowych przednich, przed m. gruszkowatym. Oddają gałęzie rdzeniowe i grzbietowe; zespalają się z t. krzyżową pośrodkową.",
+  "strona": "399",
+  "ok": true
+ },
+ {
+  "id": "t-posladkowa-gorna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Końcowa i najsilniejsza gałąź pnia tylnego. Przechodzi najczęściej między pniem lędźwiowo-krzyżowym a pierwszą gałęzią splotu krzyżowego i wychodzi z miednicy nad m. gruszkowatym (otwór nadgruszkowy) razem z n. pośladkowym górnym. Gałąź powierzchowna biegnie między m. pośladkowym wielkim a średnim, głęboka – między średnim a małym.",
+  "strona": "399–400",
+  "ok": true
+ },
+ {
+  "id": "t-posladkowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Jedna z dwóch gałęzi końcowych pnia przedniego. Wychodzi pod m. gruszkowatym (otwór podgruszkowy), między n. kulszowym a t. sromową wewnętrzną, i zstępuje między guzem kulszowym a krętarzem wielkim. Gałąź pośladkowa i gałąź udowa (od niej m.in. t. towarzysząca nerwowi kulszowemu).",
+  "strona": "400–401",
+  "ok": true
+ },
+ {
+  "id": "t-zaslonowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z pnia przedniego; biegnie po ścianie bocznej miednicy ok. 2,5 cm poniżej kresy łukowatej, pod n. zasłonowym, do kanału zasłonowego, gdzie dzieli się na gałąź przednią i tylną (pierścień tętniczy otworu zasłonionego). Gałąź łonowa zespala się z t. nabrzuszną dolną; prawie w 1/3 przypadków t. zasłonowa odchodzi właśnie z niej („wieniec śmierci”).",
+  "strona": "401–403",
+  "ok": true
+ },
+ {
+  "id": "t-pepkowa",
+  "pole": "i",
+  "jest": "U płodu do łożyska; po urodzeniu główne źródło unaczynienia pęcherza.",
+  "ma_byc": "Z pnia przedniego, nieco powyżej t. zasłonowej. U płodu prowadzi krew do łożyska; po urodzeniu drożny zostaje odcinek początkowy, z którego odchodzą tt. pęcherzowe górne (główne źródło unaczynienia pęcherza), a dalszy zarasta w więzadło pępkowe boczne.",
+  "strona": "405",
+  "ok": true
+ },
+ {
+  "id": "gg-pecherzowe-gorne",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle dwie; zaopatrują szczyt i trzon pęcherza (górną i środkową część), oddają gałązki do części miednicznej moczowodu.",
+  "strona": "397, 405",
+  "ok": true
+ },
+ {
+  "id": "t-pecherzowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; z pnia przedniego albo z jednej z sąsiednich gałęzi. Krzyżuje moczowód od przodu i biegnie do dna pęcherza; u mężczyzny także do pęcherzyka nasiennego i gruczołu krokowego, u kobiety do środkowej części pochwy.",
+  "strona": "405–406",
+  "ok": true
+ },
+ {
+  "id": "t-nasieniowodu-t-maciczna",
+  "pole": "i",
+  "jest": "U mężczyzny t. nasieniowodu, u kobiety t. maciczna.",
+  "ma_byc": "U mężczyzny t. nasieniowodu: cienka, krzyżuje moczowód od przodu; gałąź zstępująca do bańki nasieniowodu i pęcherzyka nasiennego, wstępująca biegnie z nasieniowodem do najądrza (zespolenie z t. jądrową). U kobiety silna t. maciczna: część zstępująca, poprzeczna (ok. 2 cm od szyjki krzyżuje moczowód, leżąc nad nim i przed nim) i wstępująca, kręta, wzdłuż brzegu macicy. Gałęzie: t. pochwowa, gg. maciczne (9–14), g. jajnikowa i jajowodowa (zespolenia z t. jajnikową).",
+  "strona": "406–407",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-srodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Najbardziej tylna z gałęzi trzewnych, bardzo zmienna; z pnia przedniego albo z początku t. sromowej wewnętrznej. Biegnie na przeponie miednicy do bańki odbytnicy; zespala się z t. odbytniczą górną i dolną.",
+  "strona": "407–408",
+  "ok": true
+ },
+ {
+  "id": "t-sromowa-wewnetrzna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Gałąź końcowa pnia przedniego, główna tętnica krocza i narządów płciowych zewnętrznych. Wychodzi z miednicy pod m. gruszkowatym, owija się dokoła kolca kulszowego, wraca przez otwór kulszowy mniejszy i biegnie kanałem sromowym w ścianie bocznej dołu kulszowo-odbytniczego do przepony moczowo-płciowej. Kończy się ok. 1–1,5 cm poniżej spojenia, dzieląc się na t. głęboką i t. grzbietową prącia (łechtaczki).",
+  "strona": "408–410",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przeważnie podwójna lub potrójna; odchodzi w dole kulszowo-odbytniczym, ku tyłowi od guza kulszowego. Biegnie przez tłuszcz dołu do dźwigacza i zwieracza zewnętrznego odbytu, kanału odbytowego i skóry.",
+  "strona": "410",
+  "ok": true
+ },
+ {
+  "id": "t-kroczowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi przyśrodkowo od guza kulszowego, tuż za tylnym brzegiem przepony moczowo-płciowej; biegnie powierzchownie do przodu między m. kulszowo-jamistym a opuszkowo-gąbczastym. Kończy się gałęziami mosznowymi tylnymi, u kobiety wargowymi tylnymi.",
+  "strona": "410–411",
+  "ok": true
+ },
+ {
+  "id": "t-opuszki-pracia",
+  "pole": "i",
+  "jest": "U kobiety: t. opuszki przedsionka pochwy.",
+  "ma_byc": "Stosunkowo gruba, lecz krótka; odchodzi wkrótce po wejściu t. sromowej do przepony moczowo-płciowej. Zaopatruje opuszkę i tylną czwartą część ciała gąbczastego. U kobiety: t. opuszki przedsionka pochwy.",
+  "strona": "411–412",
+  "ok": true
+ },
+ {
+  "id": "t-cewki-moczowej",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cieńsza; odchodzi ok. 2,5 cm bardziej do przodu niż t. opuszki. Wnika do ciała gąbczastego tam, gdzie łączą się odnogi prącia, i biegnie bocznie i nieco poniżej cewki aż do żołędzi. U kobiety krótka i słaba.",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-pracia",
+  "pole": "i",
+  "jest": "U kobiety: t. głęboka łechtaczki.",
+  "ma_byc": "Gałąź końcowa; przebija błonę białawą odnogi od strony przyśrodkowej i dzieli się na słabą gałąź tylną i silniejszą przednią, biegnącą w osi ciała jamistego do jego końca. U kobiety: t. głęboka łechtaczki.",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-grzbietowa-pracia",
+  "pole": "i",
+  "jest": "U kobiety: t. grzbietowa łechtaczki.",
+  "ma_byc": "Przedłużenie t. sromowej wewnętrznej; pod spojeniem łonowym wychodzi na grzbiet prącia i biegnie pod powięzią głęboką, między ż. grzbietową (przyśrodkowo) a n. grzbietowym (bocznie). Oddaje 8–10 tt. okalających prącie; w koronie żołędzi łączy się z drugostronną. U kobiety: t. grzbietowa łechtaczki.",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowo-ledzwiowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "398–399",
+  "strona": "398",
+  "ok": true
+ },
+ {
+  "id": "tt-krzyzowe-boczne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "399",
+  "strona": "399",
+  "ok": true
+ },
+ {
+  "id": "t-posladkowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "399–400",
+  "strona": "399",
+  "ok": true
+ },
+ {
+  "id": "t-posladkowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "400–401",
+  "strona": "400",
+  "ok": true
+ },
+ {
+  "id": "t-zaslonowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "401–405",
+  "strona": "401",
+  "ok": true
+ },
+ {
+  "id": "t-pepkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "405",
+  "strona": "405",
+  "ok": true
+ },
+ {
+  "id": "gg-pecherzowe-gorne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "405",
+  "strona": "405",
+  "ok": true
+ },
+ {
+  "id": "t-pecherzowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "405–406",
+  "strona": "405",
+  "ok": true
+ },
+ {
+  "id": "t-nasieniowodu-t-maciczna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "406–407",
+  "strona": "406",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "407–408",
+  "strona": "407",
+  "ok": true
+ },
+ {
+  "id": "t-sromowa-wewnetrzna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "408–413",
+  "strona": "408",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "410",
+  "strona": "410",
+  "ok": true
+ },
+ {
+  "id": "t-kroczowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "410–411",
+  "strona": "410",
+  "ok": true
+ },
+ {
+  "id": "t-opuszki-pracia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "411–412",
+  "strona": "411",
+  "ok": true
+ },
+ {
+  "id": "t-cewki-moczowej",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "412",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-pracia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "412",
+  "strona": "412",
+  "ok": true
+ },
+ {
+  "id": "t-grzbietowa-pracia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "412",
+  "strona": "412",
+  "ok": true
+ }
+]

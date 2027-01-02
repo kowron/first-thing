@@ -1,0 +1,114 @@
+[
+ {
+  "id": "t-udowa",
+  "pole": "s",
+  "jest": "418–419, 430–431",
+  "ma_byc": "418–431",
+  "strona": "418–431",
+  "uwaga": "zakres niepełny: przebieg i gałęzie są na s. 420–430"
+ },
+ {
+  "id": "t-podkolanowa",
+  "pole": "s",
+  "jest": "431–432, 435–436",
+  "ma_byc": "431–436",
+  "strona": "431–436",
+  "uwaga": "zakres niepełny: tętnice kolana i sieć stawowa na s. 432–434"
+ },
+ {
+  "id": "t-gleboka-uda",
+  "pole": "i",
+  "jest": "Główne naczynie odżywcze uda.",
+  "ma_byc": "Główne naczynie odżywcze uda. Odchodzi 3–6 cm poniżej więzadła pachwinowego z tylno-bocznego obwodu t. udowej; biegnie za m. przywodzicielem długim, przed krótkim. Kończy się jako t. przeszywająca trzecia.",
+  "strona": "423",
+  "uwaga": "uzupełnienie przebiegu"
+ },
+ {
+  "id": "t-okalajaca-udo-boczna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Silniejsza od przyśrodkowej. Biegnie w bok pod m. krawieckim i m. prostym uda; dzieli się na gałąź wstępującą, poprzeczną przednią i zstępującą. Zaopatruje głównie m. czworogłowy, a także staw biodrowy; gałąź zstępująca dochodzi do sieci stawowej kolana.",
+  "strona": "424, 434",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-okalajaca-udo-przysrodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie za t. i ż. udową, na górnym brzegu m. łonowego dzieli się na gałąź powierzchowną i silniejszą głęboką. Zaopatruje przywodziciele i zginacze uda oraz większą część głowy i szyjki kości udowej.",
+  "strona": "424, 426–428",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "tt-przeszywajace",
+  "pole": "i",
+  "jest": "Trzy; trzecia jest gałęzią końcową.",
+  "ma_byc": "Najczęściej trzy (2–5); trzecia jest gałęzią końcową t. głębokiej uda. Przechodzą na tył uda pod łukami ścięgnistymi przywodzicieli przy kresie chropawej. Pierwsza jest najsilniejsza. Zespalają się ze sobą w łańcuch od okolicy pośladkowej do dołu podkolanowego.",
+  "strona": "428, 430",
+  "uwaga": "liczba jest zmienna; dodany przebieg"
+ },
+ {
+  "id": "t-zstepujaca-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi w kanale przywodzicieli i przebija jego przednią ścianę razem z n. udowo-goleniowym. Dzieli się na gałąź udowo-goleniową i gałęzie stawowe (głęboką i powierzchowną) do sieci stawowej kolana.",
+  "strona": "430",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-gorna-przysrodkowa-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie przy kości nad kłykciem przyśrodkowym, przykryta mm. półścięgnistym i półbłoniastym; do sieci stawowej kolana i sieci rzepki. Zespala się z t. zstępującą kolana.",
+  "strona": "432–433",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-gorna-boczna-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Większa od górnej przyśrodkowej, odchodzi nieco niżej. Biegnie przy kości nad kłykciem bocznym, pod m. dwugłowym uda; do sieci stawowej kolana.",
+  "strona": "433",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-dolna-przysrodkowa-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Biegnie wzdłuż górnego brzegu m. podkolanowego, przykryta głową przyśrodkową m. brzuchatego, potem między piszczelą a więzadłem pobocznym piszczelowym; do sieci stawowej kolana.",
+  "strona": "433",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-dolna-boczna-kolana",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco słabsza od dolnej przyśrodkowej. Biegnie na m. podkolanowym pod głową boczną m. brzuchatego, powyżej głowy strzałki zawraca do przodu pod więzadłem pobocznym strzałkowym; do sieci stawowej kolana.",
+  "strona": "433–434",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-wsteczna-piszczelowa-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Niewielka, często nie występuje. Odchodzi przed przejściem t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na strzałce do stawu piszczelowo-strzałkowego i sieci stawowej kolana.",
+  "strona": "438",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "t-wsteczna-piszczelowa-przednia",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi zaraz po przejściu t. piszczelowej przedniej przez błonę międzykostną; biegnie w górę na kłykciu bocznym piszczeli, między włóknami m. piszczelowego przedniego, do sieci stawowej kolana.",
+  "strona": "438",
+  "uwaga": "brak opisu"
+ },
+ {
+  "id": "g-okalajaca-strzalke",
+  "pole": "i",
+  "jest": "Do sieci stawowej kolana.",
+  "ma_byc": "Biegnie w bok ku głowie strzałki; oddaje gałęzie do mm. płaszczkowatego i strzałkowego długiego; zespala się z t. dolną boczną kolana. Do sieci stawowej kolana.",
+  "strona": "440",
+  "uwaga": "uzupełnienie"
+ }
+]

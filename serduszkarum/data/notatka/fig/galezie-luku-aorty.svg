@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 560" role="img" aria-label="Gałęzie łuku aorty i podział tętnic szyjnych wspólnych">
+<title>Gałęzie łuku aorty i podział tętnic szyjnych wspólnych</title>
+<path d="M22 494L358 494Q364 494 364 500L364 546Q364 552 358 552L22 552Q16 552 16 546L16 500Q16 494 22 494Z" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".45"/>
+<path d="M10 165L370 165" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 378.8L151.6 378.8" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M150 478L150 410C150 345 262 345 262 410L262 470" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M161.6 378.8C157.6 338.8 126 322 126 282" fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 282L19 282" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 282L126 165" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<ellipse cx="126" cy="166" rx="5.5" ry="9" style="fill:var(--fig-art,#b5443a)"/>
+<path d="M206 361.2C206 331.2 254 321.2 254 291.2L254 165" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M250.4 378.8C260.4 356.8 280 340 302 340L355 340" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 159C107.4 140.4 92 133.2 92 112L92 52" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 159C141.4 143.6 154 136.4 154 118L154 98" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M254 163C268.3 148.7 280 139.3 280 120L280 60" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M254 163C245.2 154.2 238 130.6 238 104L238 64" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-art,#b5443a)"/>
+<path d="M126 144L126 128" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".6"/>
+<path d="M262 482L255.9 471L268.1 471Z"  style="fill:var(--fig-art,#b5443a)"/>
+<path d="M10 282L19 277.1L19 286.9Z"  style="fill:var(--fig-art,#b5443a)"/>
+<path d="M92 44L96.4 52L87.6 52Z"  style="fill:var(--fig-art,#b5443a)"/>
+<circle cx="126" cy="149" r="3.2" style="fill:var(--fig-oth,#6f7f4f)"/>
+<path d="M364 340L355 344.9L355 335.1Z"  style="fill:var(--fig-art,#b5443a)"/>
+<circle cx="175.6" cy="354.8" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="196" cy="335.2" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<circle cx="272.4" cy="382.8" r="7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".7"/>
+<text x="206" y="405" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">łuk aorty</text>
+<text x="190" y="180" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".75"><tspan x="190">górny brzeg chrząstki</tspan><tspan x="190" dy="13">tarczowatej</tspan></text>
+<text x="10" y="252" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="10">t. podobojczykowa</tspan><tspan x="10" dy="14">prawa</tspan></text>
+<text x="12" y="305" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="12">staw mostkowo-</tspan><tspan x="12" dy="13">-obojczykowy prawy</tspan></text>
+<text x="132" y="342" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="end"><tspan x="132">pień</tspan><tspan x="132" dy="14">ramienno-głowowy</tspan></text>
+<text x="132" y="372" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">bez gałęzi bocznych</text>
+<text x="14" y="393.8" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">od 2. chrząstki żebrowej</text>
+<text x="118" y="206" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="118">t. szyjna wspólna</tspan><tspan x="118" dy="14">prawa</tspan></text>
+<text x="190" y="236" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".75"><tspan x="190">obie bez gałęzi</tspan><tspan x="190" dy="13">bocznych</tspan></text>
+<text x="116" y="185" font-size="11" font-weight="700" fill="currentColor" text-anchor="end" fill-opacity=".85">zatoka t. szyjnej</text>
+<text x="92" y="32" font-size="11" font-weight="500" fill="currentColor" text-anchor="middle" font-style="italic" fill-opacity=".75">kanał t. szyjnej</text>
+<text x="84" y="86" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="84">t. szyjna</tspan><tspan x="84" dy="14">wewnętrzna</tspan></text>
+<text x="84" y="118" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="84">na szyi</tspan><tspan x="84" dy="13">bez gałęzi</tspan></text>
+<text x="161" y="96" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="161">t. szyjna</tspan><tspan x="161" dy="14">zewnętrzna</tspan><tspan x="161" dy="14">prawa</tspan></text>
+<text x="126" y="109" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle" fill-opacity=".85"><tspan x="126">kłębek</tspan><tspan x="126" dy="13">szyjny</tspan></text>
+<text x="262" y="206" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="262">t. szyjna wspólna</tspan><tspan x="262" dy="14">lewa</tspan></text>
+<text x="262" y="237" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">z łuku aorty</text>
+<text x="288" y="86" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="288">t. szyjna</tspan><tspan x="288" dy="14">wewnętrzna</tspan></text>
+<text x="231" y="48" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="231">t. szyjna</tspan><tspan x="231" dy="14">zewnętrzna</tspan><tspan x="231" dy="14">lewa</tspan></text>
+<text x="368" y="312" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="368">t. podobojczykowa</tspan><tspan x="368" dy="14">lewa</tspan></text>
+<text x="175.6" y="358.7" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+<text x="196" y="339.1" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+<text x="272.4" y="386.7" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle">3</text>
+<text x="26" y="513" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="26">po prawej wspólny pień, po lewej dwie</tspan><tspan x="26" dy="15">tętnice osobno; lewa t. szyjna wspólna</tspan><tspan x="26" dy="15">dłuższa o długość pnia</tspan></text>
+<text x="14" y="14" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">strona prawa</text>
+<text x="366" y="14" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">strona lewa</text>
+</svg>

@@ -1,0 +1,9 @@
+// płynność nagród i dyplomu na telefonie przy 4x spowolnieniu: WER=NLW node dod/W/narz/plyn_nag.js
+const {chromium}=require('playwright');const path=require('path');const fs=require('fs');
+const SITE=path.resolve(__dirname,'../../../out/'+(process.env.WER||'W')+'/site/index.html');
+(async()=>{const b=await chromium.launch();for(const stan of ['zwykły','dział','wiaderko']){const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true}),p=await ctx.newPage();p.on('pageerror',e=>console.log('BŁĄD',e.message));
+ await p.addInitScript(()=>{['naczyniarum','brzuszek'].forEach(x=>localStorage.setItem(x+':lang','la'))});await p.goto('file://'+SITE+'#bazum-pok');await p.waitForTimeout(700);
+ await p.evaluate(st=>{const R=[...document.querySelectorAll('.lsec')].map(s=>[...s.querySelectorAll('.bzr')].map(e=>e.getAttribute('data-v'))),u={},q=R[0][3];(st==='zwykły'?R[0].slice(6,10):st==='dział'?R[0]:R.flat()).forEach(i=>{if(i!==q)u[i]=Date.now()});const v=JSON.stringify({u,p:{[q]:Date.now()},last:null,ls:{},sys:null,ord:'k'});['naczyniarum:bazum:v1','brzuszek:bazum:v1'].forEach(k=>localStorage.setItem(k,v));sessionStorage.setItem('q',q)},stan);
+ await p.reload();await p.waitForTimeout(500);await p.evaluate(()=>{location.hash='bazum/'+sessionStorage.getItem('q')});await p.waitForTimeout(1500);const c=await ctx.newCDPSession(p);await c.send('Emulation.setCPUThrottlingRate',{rate:4});
+ const r=await p.evaluate(async ms=>{document.querySelector('.bzact .bzu').click();const T=[];let l=performance.now(),s=l;await new Promise(r=>{function f(t){T.push(t-l);l=t;if(t-s<ms)requestAnimationFrame(f);else r()}requestAnimationFrame(f)});T.sort((a,b)=>b-a);return Math.round(T.length/ms*1000)+' kl/s, najdłuższe klatki '+T.slice(0,5).map(Math.round).join('/')+' ms'},stan==='zwykły'?2700:4900);console.log(stan,r);await ctx.close()}
+ await b.close()})();

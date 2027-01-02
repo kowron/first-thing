@@ -1,0 +1,21 @@
+// Znaki wspólne dla schematów: otwór kostny (pierścień), zwój i jądro (ametyst lub barwa czynności), wrzecionko mięśnia, płatek skóry/błony śluzowej, kropla gruczołu, kolbka synapsy.
+import { el } from './nici.js';
+/** pierścień z porcelany, przez który przechodzi nić: tył rysujemy pod nićmi (r1), przód nad nimi (r2) */
+export function pierscien(r1, r2, x, y, kat, w, g = 7) {
+  const t = `translate(${x} ${y}) rotate(${kat})`, ry = w / 2 + 5, rx = Math.max(5, ry * .3);
+  const a = el('g', { transform: t, class: 'pierscien' }, r1), b = el('g', { transform: t, class: 'pierscien' }, r2);
+  el('path', { d: `M0 ${-ry}A${rx} ${ry} 0 0 1 0 ${ry}`, fill: 'none', stroke: '#8E78BC', 'stroke-width': g + 1.6 }, a); el('path', { d: `M0 ${-ry}A${rx} ${ry} 0 0 1 0 ${ry}`, fill: 'none', stroke: '#CFC2E6', 'stroke-width': g - .6 }, a);
+  el('path', { d: `M0 ${-ry}A${rx} ${ry} 0 0 0 0 ${ry}`, fill: 'none', stroke: '#8E78BC', 'stroke-width': g + 1.8 }, b); el('path', { d: `M0 ${-ry}A${rx} ${ry} 0 0 0 0 ${ry}`, fill: 'none', stroke: '#F7F3FC', 'stroke-width': g }, b); el('path', { d: `M-1.2 ${-ry + 2}A${rx} ${ry} 0 0 0 -1.2 ${ry - 6}`, fill: 'none', stroke: '#fff', 'stroke-width': g * .34, 'stroke-linecap': 'round' }, b);
+  return [a, b];
+}
+export const zwoj = (r, x, y, R, b = 'zwoj', a = {}) => { const g = el('g', { transform: `translate(${x} ${y}) rotate(${a.kat || 0})`, class: 'zwoj' }, r); el('ellipse', { rx: R, ry: R * (a.sp || .82), fill: `url(#g-${b})`, filter: 'url(#f-cien)', opacity: a.kr || 1 }, g); el('ellipse', { cx: -R * .28, cy: -R * .34, rx: R * .36, ry: R * .17, fill: '#fff', opacity: .62, transform: 'rotate(-18)' }, g); return g; };
+export const wrzeciono = (r, x, y, s = 1, kat = 90) => { const g = el('g', { transform: `translate(${x} ${y}) rotate(${kat}) scale(${s})`, class: 'wrzeciono', filter: 'url(#f-cien)' }, r); el('path', { d: 'M0-19C7-9 8.500-4 8.500 0S7 9 0 19C-7 9-8.500 4-8.500 0S-7-9 0-19Z', fill: 'url(#g-miesien)', stroke: '#8A1839', 'stroke-width': 1.1 }, g); el('path', { d: 'M0-15C-3.600-6-3.600 6 0 15M0-15C3.600-6 3.600 6 0 15', stroke: '#FBC4D1', 'stroke-width': 1, fill: 'none', opacity: .85 }, g); return g; };
+export const kropla = (r, x, y, s = 1) => { const g = el('g', { transform: `translate(${x} ${y}) scale(${s})`, class: 'kropla', filter: 'url(#f-cien)' }, r); el('path', { d: 'M0-14C6-6 10-1.500 10 4a10 10 0 0 1-20 0C-10-1.500-6-6 0-14Z', fill: 'url(#g-gruczol)', stroke: '#9A4C08', 'stroke-width': 1.1 }, g); el('path', { d: 'M-5.600 4.500a5.600 5.600 0 0 0 4 5.400', stroke: '#FFEBD6', 'stroke-width': 2, fill: 'none', 'stroke-linecap': 'round' }, g); return g; };
+export const platek = (r, x, y, s = 1) => { const g = el('g', { transform: `translate(${x} ${y}) scale(${s})`, class: 'platek', filter: 'url(#f-cien)' }, r); el('path', { d: 'M-14-7Q-7-12 0-7T14-7V7Q7 12 0 7T-14 7Z', fill: 'url(#g-skora)', stroke: '#194690', 'stroke-width': 1.1 }, g); el('path', { d: 'M-12-1.500Q-6-6 0-1.500T12-1.500', stroke: '#D6E6FC', 'stroke-width': 1.500, fill: 'none' }, g); return g; };
+/** kolbka: zakończenie nici w jądrze albo zwoju */
+export const kolbka = (r, x, y, kat, barwa) => el('path', { transform: `translate(${x} ${y}) rotate(${kat})`, d: 'M-1-2C3-2 4-6.500 8-6.500L8 6.500C4 6.500 3 2-1 2Z', fill: barwa, class: 'kolbka' }, r);
+export function defZnakow(d) { d.insertAdjacentHTML('beforeend', `
+  <linearGradient id="g-miesien" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F08CA4"/><stop offset=".4" stop-color="#DC4B71"/><stop offset="1" stop-color="#A8234A"/></linearGradient>
+  <linearGradient id="g-gruczol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC287"/><stop offset=".5" stop-color="#F08C2E"/><stop offset="1" stop-color="#C45F08"/></linearGradient>
+  <linearGradient id="g-skora" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86B3F0"/><stop offset=".5" stop-color="#4384DC"/><stop offset="1" stop-color="#245BB0"/></linearGradient>`); }
+export function napis(r, x, y, kl, t, kot, a = {}) { const e = el('text', { x, y, class: kl, 'text-anchor': kot, ...a }, r); const L = [].concat(t); if (L.length === 1) e.textContent = L[0]; else L.forEach((s, i) => { el('tspan', { x, dy: i ? a.wys || 16 : 0 }, e).textContent = s; }); return e; }

@@ -1,0 +1,19 @@
+[
+ {
+  "id": "k-16-watroba-funkcje",
+  "zast": [
+   "k-16-watroba-funkcje"
+  ],
+  "powod": "temat z poziomu szkoły (lista zadań wątroby: białka osocza, glukoneogeneza, mocznik, odtruwanie, zapasy); trudniejsze fakty przeniesione do sąsiednich kart",
+  "temat_zyje_w": "k-16-rer"
+ },
+ {
+  "id": "k-16-zyla-miedzyplacikowa",
+  "zast": [
+   "k-16-zyla-miedzyplacikowa",
+   "k-16-tetnica-miedzyplacikowa"
+  ],
+  "powod": "temat „jak odróżnić żyłkę od tętniczki po budowie” nie pada w rozdz. 16; to, co rozdział mówi o ich krwi, jest w karcie o triadzie",
+  "temat_zyje_w": "k-16-triada"
+ }
+]

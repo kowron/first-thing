@@ -1,0 +1,323 @@
+[
+ {
+  "id": "t-pachowa",
+  "pole": "s",
+  "jest": "321–323, 330–331",
+  "ma_byc": "321–331",
+  "strona": "321–331",
+  "uwaga": "zakres stron niepełny: gałęzie na s. 324–326 i 330",
+  "ok": true
+ },
+ {
+  "id": "t-ramienna",
+  "pole": "s",
+  "jest": "331–333, 339–340",
+  "ma_byc": "331–340",
+  "strona": "331–340",
+  "uwaga": "zakres niepełny: gałęzie na s. 334–338",
+  "ok": true
+ },
+ {
+  "id": "t-promieniowa",
+  "pole": "s",
+  "jest": "340–341, 346–347",
+  "ma_byc": "340–346, 351",
+  "strona": "340–346",
+  "uwaga": "podane 346–347 to odmiany i początek t. łokciowej; gałęzie są na s. 342–345",
+  "ok": true
+ },
+ {
+  "id": "t-lokciowa",
+  "pole": "s",
+  "jest": "340–341, 350–351",
+  "ma_byc": "340, 346–351",
+  "strona": "346–351",
+  "uwaga": "t. łokciowa opisana na s. 346–350, nie 340–341",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-najwyzsza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Drobna i zmienna; odchodzi powyżej m. piersiowego mniejszego i schodzi przyśrodkowo między oba mm. piersiowe. Do m. podobojczykowego, górnych zębów m. zębatego przedniego i 1. przestrzeni międzyżebrowej.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowo-barkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Krótki, silny pień odchodzący powyżej m. piersiowego mniejszego; przebija powięź obojczykowo-piersiową i w trójkącie naramienno-piersiowym dzieli się przeważnie na 4 gałęzie. Główne zaopatrzenie przedniej ściany jamy pachowej.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "g-barkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Pod m. piersiowym większym i naramiennym, przed wyrostkiem kruczym, na górną powierzchnię wyrostka barkowego – do sieci barkowej.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "g-podobojczykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Ku górze i przyśrodkowo do stawu mostkowo-obojczykowego i m. podobojczykowego; nie zawsze występuje.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "g-piersiowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Schodzą między oba mm. piersiowe; zaopatrują je i m. zębaty przedni; zespalają się z tt. międzyżebrowymi i t. piersiową boczną.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "g-naramienna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Często wspólnym pniem z g. barkową; w bruździe między m. piersiowym większym a naramiennym, razem z żyłą odpromieniową; do obu tych mięśni.",
+  "strona": "325",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowa-boczna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi przeważnie poniżej m. piersiowego mniejszego; schodzi przyśrodkowo po m. zębatym przednim (przestrzenie 2–5), krzyżując od przodu n. łokciowy i ż. pachową. Gałęzie sutkowe boczne do gruczołu sutkowego.",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-podlopatkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi przy bocznym brzegu łopatki i biegnie wzdłuż niego w dół; dzieli się na t. piersiowo-grzbietową (przednia) i okalającą łopatkę (tylna).",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-piersiowo-grzbietowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Między m. zębatym przednim a m. najszerszym grzbietu; do nich i do m. obłego większego. Przy dolnym kącie łopatki zespala się z g. głęboką t. poprzecznej szyi.",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-lopatke",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór pachowy przyśrodkowy do dołu podgrzebieniowego; zespala się z t. nadłopatkową i g. głęboką t. poprzecznej szyi (sieć łopatkowa).",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-ramie-przednia",
+  "pole": "i",
+  "jest": "Obejmuje szyjkę chirurgiczną kości ramiennej od przodu.",
+  "ma_byc": "Słabsza od tylnej; pod m. kruczo-ramiennym i głową krótką m. dwugłowego obejmuje szyjkę chirurgiczną od przodu do bruzdy międzyguzkowej. Jedna gałąź wstępuje ze ścięgnem głowy długiej do stawu barkowego, druga zespala się z tylną.",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-ramie-tylna",
+  "pole": "i",
+  "jest": "Obejmuje szyjkę chirurgiczną kości ramiennej od tyłu.",
+  "ma_byc": "Silniejsza od przedniej; z n. pachowym przez otwór pachowy boczny obejmuje szyjkę chirurgiczną od tyłu. Do torebki stawu barkowego i m. naramiennego; zagrożona przy złamaniu szyjki chirurgicznej.",
+  "strona": "330",
+  "ok": true
+ },
+ {
+  "id": "t-gleboka-ramienia",
+  "pole": "i",
+  "jest": "Biegnie z n. promieniowym.",
+  "ma_byc": "Najsilniejsza i najwyżej odchodząca gałąź t. ramiennej, tuż poniżej m. obłego większego. Z n. promieniowym w jego bruździe na tyle kości, między głową przyśrodkową a boczną m. trójgłowego. Dzieli się na t. poboczną środkową i promieniową.",
+  "strona": "334, 336",
+  "ok": true
+ },
+ {
+  "id": "t-poboczna-promieniowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Końcowy odcinek t. głębokiej ramienia. Silniejsza gałąź tylna biegnie za przegrodą międzymięśniową boczną do nadkłykcia bocznego; słabsza przednia z n. promieniowym przebija przegrodę i łączy się z t. wsteczną promieniową.",
+  "strona": "336",
+  "ok": true
+ },
+ {
+  "id": "t-poboczna-lokciowa-gorna",
+  "pole": "i",
+  "jest": "Biegnie z n. łokciowym.",
+  "ma_byc": "Odchodzi nieco poniżej t. głębokiej ramienia; z n. łokciowym za przegrodą międzymięśniową przyśrodkową ku łokciowi, gdzie łączy się z gałęzią tylną t. wstecznej łokciowej.",
+  "strona": "336",
+  "ok": true
+ },
+ {
+  "id": "t-poboczna-lokciowa-dolna",
+  "pole": "i",
+  "jest": "Odchodzi powyżej zgięcia łokciowego.",
+  "ma_byc": "Odchodzi nieco powyżej zgięcia łokciowego, leży na m. ramiennym. Gałąź przednia łączy się z przednią t. wstecznej łokciowej; tylna przebija przegrodę przyśrodkową i nad dołem wyrostka łokciowego zespala się z t. poboczną środkową.",
+  "strona": "338",
+  "ok": true
+ },
+ {
+  "id": "t-wsteczna-promieniowa",
+  "pole": "i",
+  "jest": "Do sieci stawowej łokcia.",
+  "ma_byc": "Najsilniejsza gałąź t. promieniowej na przedramieniu; na odwracaczu zawraca ku górze wzdłuż n. promieniowego. Gałąź przednia (między m. ramienno-promieniowym a ramiennym) łączy się z t. poboczną promieniową, tylna idzie do sieci stawowej łokcia.",
+  "strona": "342–343",
+  "ok": true
+ },
+ {
+  "id": "t-wsteczna-lokciowa",
+  "pole": "i",
+  "jest": "Do sieci stawowej łokcia.",
+  "ma_byc": "Krótki pień z początku t. łokciowej. Gałąź przednia między m. ramiennym a nawrotnym obłym łączy się z t. poboczną łokciową dolną; tylna, zwykle grubsza, idzie za nadkłykieć przyśrodkowy, między głowami zginacza łokciowego nadgarstka.",
+  "strona": "348",
+  "ok": true
+ },
+ {
+  "id": "t-miedzykostna-wspolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi od t. łokciowej nieco poniżej t. wstecznej łokciowej, między zginaczem głębokim palców a zginaczem długim kciuka; prawie od razu dzieli się na tylną i przednią.",
+  "strona": "349",
+  "ok": true
+ },
+ {
+  "id": "t-miedzykostna-przednia",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na przedniej powierzchni błony międzykostnej z n. międzykostnym przednim, przykryta zginaczem głębokim palców i długim kciuka. Na górnym brzegu m. nawrotnego czworobocznego przechodzi przez błonę na tył, do sieci grzbietowej nadgarstka; mała gałąź zostaje z przodu.",
+  "strona": "349",
+  "ok": true
+ },
+ {
+  "id": "t-miedzykostna-tylna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Przez otwór w górnej części błony międzykostnej na stronę tylną; z gałęzią głęboką n. promieniowego między prostownikami powierzchownymi a głębokimi, do sieci grzbietowej nadgarstka.",
+  "strona": "349",
+  "ok": true
+ },
+ {
+  "id": "t-promieniowa--g-dloniowa-nadgarstka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Cienka; poprzecznie wzdłuż dolnego brzegu m. nawrotnego czworobocznego, wprost na kości – do sieci dłoniowej nadgarstka.",
+  "strona": "343",
+  "ok": true
+ },
+ {
+  "id": "t-promieniowa--g-grzbietowa-nadgarstka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z odcinka t. promieniowej na grzbiecie ręki; po kościach i więzadłach w stronę łokciową – z gałęzią t. łokciowej tworzy sieć grzbietową nadgarstka.",
+  "strona": "344",
+  "ok": true
+ },
+ {
+  "id": "t-lokciowa--g-dloniowa-nadgarstka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwykle podwójna, cienka; przy dolnym brzegu m. nawrotnego czworobocznego do sieci dłoniowej nadgarstka.",
+  "strona": "348",
+  "ok": true
+ },
+ {
+  "id": "t-lokciowa--g-grzbietowa-nadgarstka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Na wysokości nadgarstka okrąża kości na stronę grzbietową, do sieci grzbietowej nadgarstka.",
+  "strona": "349",
+  "ok": true
+ },
+ {
+  "id": "g-dloniowa-gleboka",
+  "pole": "i",
+  "jest": "Współtworzy łuk dłoniowy głęboki.",
+  "ma_byc": "Zwykle słaba; odchodzi przy kości grochowatej i z gałęzią głęboką n. łokciowego wnika między odwodziciel a zginacz palca małego. Współtworzy łuk dłoniowy głęboki.",
+  "strona": "348–349, 353",
+  "ok": true
+ },
+ {
+  "id": "g-dloniowa-powierzchowna",
+  "pole": "i",
+  "jest": "Współtworzy łuk dłoniowy powierzchowny.",
+  "ma_byc": "Odchodzi na poziomie wyrostka rylcowatego kości promieniowej; przez m. odwodziciel krótki kciuka albo po nim. Współtworzy łuk dłoniowy powierzchowny.",
+  "strona": "343–344",
+  "ok": true
+ },
+ {
+  "id": "t-grzbietowa-i-srodrecza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Odchodzi tuż przed przejściem t. promieniowej przez m. międzykostny grzbietowy I; dzieli się na dwie tt. grzbietowe palców: dla zwróconych do siebie brzegów kciuka i wskaziciela.",
+  "strona": "344",
+  "ok": true
+ },
+ {
+  "id": "t-glowna-kciuka",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zwana też t. dłoniową I śródręcza; z t. promieniowej w przejściu przez m. międzykostny grzbietowy I albo zaraz za nim. Daje przeważnie trzy tt. dłoniowe właściwe: dwie dla brzegów kciuka i t. promieniową wskaziciela.",
+  "strona": "344–345",
+  "ok": true
+ },
+ {
+  "id": "tt-dloniowe-wlasciwe-palcow",
+  "pole": "i",
+  "jest": "Po brzegach palców.",
+  "ma_byc": "Po brzegach palców, na opuszkach łączą się łukiem; od pierwszych stawów międzyczłonowych zaopatrują też stronę grzbietową. Gałąź dla brzegu łokciowego palca małego odchodzi wprost z t. łokciowej albo z jej g. dłoniowej głębokiej; dla kciuka – z t. głównej kciuka.",
+  "strona": "345, 353, 358–359",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak w danych",
+  "jest": null,
+  "ma_byc": "t. pośrodkowa (a. mediana), odchodzi od t-miedzykostna-przednia",
+  "strona": "349",
+  "uwaga": "do decyzji składającego: nie dodawano, nie narysowano",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak w danych",
+  "jest": null,
+  "ma_byc": "g. naramienna t. głębokiej ramienia (r. deltoideus), odchodzi od t-gleboka-ramienia",
+  "strona": "336",
+  "uwaga": "do decyzji składającego: nie dodawano, nie narysowano",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak w danych",
+  "jest": null,
+  "ma_byc": "t. odżywcza kości ramiennej (a. nutricia humeri), odchodzi od t-gleboka-ramienia",
+  "strona": "336",
+  "uwaga": "do decyzji składającego: nie dodawano, nie narysowano",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak w danych",
+  "jest": null,
+  "ma_byc": "t. powierzchowna fałdu łokciowego (a. plicae cubiti superficialis), odchodzi od t-ramienna",
+  "strona": "338",
+  "uwaga": "do decyzji składającego: nie dodawano, nie narysowano",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak w danych",
+  "jest": null,
+  "ma_byc": "gg. podłopatkowe (rr. subscapulares), odchodzi od t-pachowa",
+  "strona": "324",
+  "uwaga": "do decyzji składającego: nie dodawano, nie narysowano",
+  "ok": true
+ }
+]

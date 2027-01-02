@@ -1,0 +1,9 @@
+// node gen/scena.js WYJ.png scena paleta szer_px '{"wide":true,"n":62,"p":0.4}'
+const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
+(async()=>{const [out,id,t,w,cfg]=process.argv.slice(2);const C=JSON.parse(cfg||'{}');const G=__dirname;
+const D=JSON.parse(fs.readFileSync(G+'/../proby/wszystko.json','utf8'));const rt=fs.readFileSync(G+'/wyc_rt.js','utf8'),css=fs.readFileSync(G+'/podglad.css','utf8'),sc=fs.readFileSync(G+'/sceny.js','utf8');
+const html='<!doctype html><meta charset=utf-8><style>'+css+'</style><body><div id=r></div><script>'+rt+sc+'\nvar D='+JSON.stringify(D)+';for(var q in D)WY.P[q]=D[q];document.body.insertAdjacentHTML("afterbegin",WY.defs(["m","t","k","p","s","w"]));'
++'var ids="'+id+'".split(","),ts="'+t+'".split(","),h="";ids.forEach(function(id,j){var S=SC[id],k='+w+'/(S.b[2]-S.b[0]),n='+(C.n||62)+',p='+(C.p||0)+',st=[];for(var i=0;i<n;i++)st.push(i/n<p?"k":(i/n<p*1.4?"m":"n"));if('+(C.mix?1:0)+')for(i=0;i<n;i++)st[i]=["k","n","k","n","n","m","n"][(i*5)%7];h+="<div class=\'bandbg pal-"+(ts[j]||ts[0])+"\' style=\'display:inline-block;padding:20px\'><div style=\'position:relative;width:"+(S.b[2]-S.b[0])*k+"px;height:"+(S.b[3]-S.b[1])*k+"px\'>"+WY.scene(S,{k:k,t:ts[j]||ts[0],wide:'+(C.wide?1:0)+',sun:{n:n,st:st}})+"</div></div>"});document.getElementById("r").innerHTML=h;document.getElementById("r").style.whiteSpace="nowrap"</script>';
+fs.writeFileSync(path.join(path.dirname(out),'_scena.html'),html);
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:C.W||900,height:600},deviceScaleFactor:C.dpr||2});p.on('pageerror',e=>console.log('BŁĄD',e.message));
+await p.goto('file://'+path.resolve(path.dirname(out),'_scena.html'));await p.waitForTimeout(200);const el=await p.$('#r');await el.screenshot({path:out});await b.close()})();

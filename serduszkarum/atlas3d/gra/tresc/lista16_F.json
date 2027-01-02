@@ -1,0 +1,741 @@
+[
+ {
+  "id": "J16-F001",
+  "str": "355",
+  "fakt": "Trzustka jest gruczołem mieszanym: ma część zewnątrzwydzielniczą i wewnątrzwydzielniczą.",
+  "waga": 1,
+  "karta": "k-16-trzustka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F002",
+  "str": "355",
+  "fakt": "Trzustka wytwarza i enzymy do trawienia, i hormony.",
+  "waga": 1,
+  "karta": "k-16-trzustka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F003",
+  "str": "355",
+  "fakt": "Trzustka ma wydłużony kształt.",
+  "waga": 3,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F004",
+  "str": "355",
+  "fakt": "Trzustka leży poza otrzewną (zaotrzewnowo).",
+  "waga": 2,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F005",
+  "str": "355",
+  "fakt": "Duża głowa trzustki sąsiaduje z dwunastnicą.",
+  "waga": 1,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F006",
+  "str": "355",
+  "fakt": "Na lewo od głowy ciągną się dużo węższe części: trzon i ogon.",
+  "waga": 1,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F007",
+  "str": "355",
+  "fakt": "Trzustkę otacza cienka torebka łącznotkankowa.",
+  "waga": 1,
+  "karta": "k-16-trzustka-torebka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F008",
+  "str": "355",
+  "fakt": "Od torebki w głąb narządu odchodzą przegrody z tkanki łącznej.",
+  "waga": 1,
+  "karta": "k-16-trzustka-torebka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F009",
+  "str": "355",
+  "fakt": "Przegrody osłaniają większe naczynia i przewody.",
+  "waga": 2,
+  "karta": "k-16-trzustka-torebka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F010",
+  "str": "355",
+  "fakt": "Przegrody dzielą miąższ trzustki na płaciki.",
+  "waga": 1,
+  "karta": "k-16-trzustka-torebka",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F011",
+  "str": "355",
+  "fakt": "Każdy pęcherzyk wydzielniczy otacza błona podstawna.",
+  "waga": 1,
+  "karta": "k-16-blona-podstawna-trzustki",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F012",
+  "str": "356",
+  "fakt": "Błonę podstawną pęcherzyka podpiera jedynie cienka osłonka z włókien siateczkowych.",
+  "waga": 1,
+  "karta": "k-16-blona-podstawna-trzustki",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F013",
+  "str": "356",
+  "fakt": "Wokół pęcherzyków biegnie gęsta sieć naczyń włosowatych.",
+  "waga": 1,
+  "karta": "k-16-blona-podstawna-trzustki",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F014",
+  "str": "356",
+  "fakt": "Funkcję dokrewną trzustki pełnią głównie mniejsze komórki, podobne do komórek enteroendokrynowych.",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F015",
+  "str": "356",
+  "fakt": "Komórki dokrewne tworzą skupiska różnej wielkości: wyspy trzustkowe (Langerhansa).",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F016",
+  "str": "356",
+  "fakt": "Wyspy są omówione razem z narządami dokrewnymi w rozdziale 20.",
+  "waga": 3,
+  "karta": "k-20-wyspa",
+  "gdzie": "TRZUSTKA, akapit wstępny"
+ },
+ {
+  "id": "J16-F017",
+  "str": "356",
+  "fakt": "Rak trzustki zwykle wywodzi się z komórek przewodów.",
+  "waga": 1,
+  "karta": "k-16-rak-trzustki",
+  "gdzie": "ramka kliniczna: rak trzustki"
+ },
+ {
+  "id": "J16-F018",
+  "str": "356",
+  "fakt": "Guz może powstać w każdym miejscu gruczołu, najczęściej jednak w głowie, blisko dwunastnicy.",
+  "waga": 2,
+  "karta": "k-16-rak-trzustki",
+  "gdzie": "ramka kliniczna: rak trzustki"
+ },
+ {
+  "id": "J16-F019",
+  "str": "356",
+  "fakt": "Guz długo nie daje objawów – dopóki nie urośnie i nie da zaawansowanych przerzutów.",
+  "waga": 2,
+  "karta": "k-16-rak-trzustki",
+  "gdzie": "ramka kliniczna: rak trzustki"
+ },
+ {
+  "id": "J16-F020",
+  "str": "356",
+  "fakt": "Rzadko udaje się go wykryć wcześnie, dlatego śmiertelność jest duża.",
+  "waga": 2,
+  "karta": "k-16-rak-trzustki",
+  "gdzie": "ramka kliniczna: rak trzustki"
+ },
+ {
+  "id": "J16-F021",
+  "str": "356",
+  "fakt": "Skąpa tkanka łączna wokół przewodów i naczyń trzustki może ułatwiać przerzutowanie.",
+  "waga": 2,
+  "karta": "k-16-rak-trzustki",
+  "gdzie": "ramka kliniczna: rak trzustki"
+ },
+ {
+  "id": "J16-F022",
+  "str": "356",
+  "fakt": "Enzymy trawienne powstają w komórkach surowiczych pęcherzyków, w większej – zewnątrzwydzielniczej – części trzustki.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F023",
+  "str": "356",
+  "fakt": "Pod mikroskopem część zewnątrzwydzielnicza przypomina śliniankę przyuszną.",
+  "waga": 1,
+  "karta": "k-16-trzustka-mieszana",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F024",
+  "str": "356",
+  "fakt": "W trzustce, inaczej niż w śliniance przyusznej, brak przewodów prążkowanych.",
+  "waga": 1,
+  "karta": "k-16-trzustka-mieszana",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F025",
+  "str": "356",
+  "fakt": "Śliniance przyusznej brakuje wysp dokrewnych, a w trzustce one są.",
+  "waga": 1,
+  "karta": "k-16-trzustka-mieszana",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F026",
+  "str": "356",
+  "fakt": "Pęcherzyk trzustkowy to od kilku do kilkunastu komórek surowiczych wokół bardzo małego światła.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F027",
+  "str": "356",
+  "fakt": "Pęcherzyki trzustki nie mają komórek mioepitelialnych.",
+  "waga": 1,
+  "karta": "k-16-pecherzyk-trzustkowy",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F028",
+  "str": "356",
+  "fakt": "Komórki surowicze pęcherzyka są spolaryzowane.",
+  "waga": 1,
+  "karta": "k-16-komorka-pecherzykowa",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F029",
+  "str": "356",
+  "fakt": "Jądra komórek surowiczych są okrągłe i leżą przy podstawie.",
+  "waga": 1,
+  "karta": "k-16-komorka-pecherzykowa",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F030",
+  "str": "356",
+  "fakt": "Szczytowa część komórki pęcherzykowej jest wypełniona licznymi ziarnami zymogenu.",
+  "waga": 1,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F031",
+  "str": "356",
+  "fakt": "Takie ziarna u szczytu są typowe dla komórek, które wydzielają białka.",
+  "waga": 2,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "akapit o części zewnątrzwydzielniczej"
+ },
+ {
+  "id": "J16-F032",
+  "str": "356",
+  "fakt": "Z każdego pęcherzyka wydzielinę odprowadza krótki przewód – wstawka.",
+  "waga": 1,
+  "karta": "k-16-wstawka-trzustki",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F033",
+  "str": "356",
+  "fakt": "Wstawkę wyściela jedna warstwa komórek płaskich lub niskich sześciennych.",
+  "waga": 1,
+  "karta": "k-16-wstawka-trzustki",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F034",
+  "str": "356",
+  "fakt": "Pierwsze komórki wstawki sięgają do wnętrza pęcherzyka jako komórki śródpęcherzykowe.",
+  "waga": 1,
+  "karta": "k-16-komorki-srodpecherzykowe",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F035",
+  "str": "356",
+  "fakt": "Komórki śródpęcherzykowe są małe i słabo się barwią.",
+  "waga": 2,
+  "karta": "k-16-komorki-srodpecherzykowe",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F036",
+  "str": "356",
+  "fakt": "Komórki śródpęcherzykowe są cechą swoistą trzustki.",
+  "waga": 1,
+  "karta": "k-16-komorki-srodpecherzykowe",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F037",
+  "str": "356",
+  "fakt": "Komórki wstawek wydzielają dużo płynu z jonami wodorowęglanowymi (HCO3⁻).",
+  "waga": 1,
+  "karta": "k-16-wodoroweglany",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F038",
+  "str": "356",
+  "fakt": "Ten płyn alkalizuje i unosi enzymy hydrolityczne wytworzone w pęcherzykach.",
+  "waga": 1,
+  "karta": "k-16-wodoroweglany",
+  "gdzie": "akapit o wstawce"
+ },
+ {
+  "id": "J16-F039",
+  "str": "356",
+  "fakt": "Wstawki zbiegają się w przewody wewnątrzpłacikowe.",
+  "waga": 1,
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "gdzie": "akapit o przewodach"
+ },
+ {
+  "id": "J16-F040",
+  "str": "356",
+  "fakt": "Dalej są większe przewody międzypłacikowe.",
+  "waga": 1,
+  "karta": "k-16-przewody-miedzyplacikowe",
+  "gdzie": "akapit o przewodach"
+ },
+ {
+  "id": "J16-F041",
+  "str": "357",
+  "fakt": "Walcowate komórki nabłonka przewodów są coraz wyższe w miarę zbliżania się do przewodu głównego.",
+  "waga": 2,
+  "karta": "k-16-przewody-miedzyplacikowe",
+  "gdzie": "akapit o przewodach"
+ },
+ {
+  "id": "J16-F042",
+  "str": "357",
+  "fakt": "Przewody wyprowadzające uchodzą do głównego przewodu trzustkowego.",
+  "waga": 1,
+  "karta": "k-16-przewod-trzustkowy",
+  "gdzie": "akapit o przewodach"
+ },
+ {
+  "id": "J16-F043",
+  "str": "357",
+  "fakt": "Główny przewód trzustkowy ciągnie się przez całą długość gruczołu.",
+  "waga": 1,
+  "karta": "k-16-przewod-trzustkowy",
+  "gdzie": "akapit o przewodach"
+ },
+ {
+  "id": "J16-F044",
+  "str": "357",
+  "fakt": "Trzustka wytwarza na dobę około 1,5 litra soku.",
+  "waga": 1,
+  "karta": "k-16-sok-trzustkowy",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F045",
+  "str": "357",
+  "fakt": "Sok trzustkowy ma odczyn zasadowy.",
+  "waga": 1,
+  "karta": "k-16-sok-trzustkowy",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F046",
+  "str": "357",
+  "fakt": "Sok płynie wprost do dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-sok-trzustkowy",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F047",
+  "str": "357",
+  "fakt": "Wodorowęglany z soku zobojętniają kwaśną treść, która przychodzi z żołądka.",
+  "waga": 1,
+  "karta": "k-16-sok-trzustkowy",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F048",
+  "str": "357",
+  "fakt": "Zasadowe pH w dwunastnicy zapewnia enzymom trzustki najlepsze warunki pracy.",
+  "waga": 1,
+  "karta": "k-16-sok-trzustkowy",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F049",
+  "str": "357",
+  "fakt": "Sok zawiera kilka różnych proteaz (enzymów trawiących białka).",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F050",
+  "str": "357",
+  "fakt": "Sok zawiera α-amylazę.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F051",
+  "str": "357",
+  "fakt": "Sok zawiera lipazy.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F052",
+  "str": "357",
+  "fakt": "Sok zawiera nukleazy: DNA-azę i RNA-azę.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F053",
+  "str": "357",
+  "fakt": "Proteazy wychodzą z komórek jako nieczynne zymogeny.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F054",
+  "str": "357",
+  "fakt": "Jednym z zymogenów jest trypsynogen.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F055",
+  "str": "357",
+  "fakt": "Jednym z zymogenów jest chymotrypsynogen.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F056",
+  "str": "357",
+  "fakt": "Jednym z zymogenów jest proelastaza.",
+  "waga": 2,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F057",
+  "str": "357",
+  "fakt": "Jednym z zymogenów jest kalikreinogen.",
+  "waga": 2,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F058",
+  "str": "357",
+  "fakt": "Należą do nich także prokarboksypeptydazy.",
+  "waga": 2,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F059",
+  "str": "357",
+  "fakt": "Enteropeptydaza w dwunastnicy rozcina trypsynogen i powstaje czynna trypsyna.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F060",
+  "str": "357",
+  "fakt": "Trypsyna uruchamia kaskadowo pozostałe proteazy.",
+  "waga": 1,
+  "karta": "k-16-enzymy-trzustkowe",
+  "gdzie": "akapit o soku trzustkowym i enzymach"
+ },
+ {
+  "id": "J16-F061",
+  "str": "357",
+  "fakt": "Przed samotrawieniem chroni to, że proteazy aktywują się dopiero w dwunastnicy.",
+  "waga": 1,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ochrona przed samotrawieniem (wyliczenie)"
+ },
+ {
+  "id": "J16-F062",
+  "str": "357",
+  "fakt": "Do tych samych ziarnistości co trypsynogen trafia inhibitor trypsyny.",
+  "waga": 1,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ochrona przed samotrawieniem (wyliczenie)"
+ },
+ {
+  "id": "J16-F063",
+  "str": "357",
+  "fakt": "Wodorowęglany z komórek śródpęcherzykowych i wstawek podnoszą pH w pęcherzykach i przewodach, przez co enzymy pozostają nieczynne.",
+  "waga": 1,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ochrona przed samotrawieniem (wyliczenie)"
+ },
+ {
+  "id": "J16-F064",
+  "str": "359",
+  "fakt": "Pracą części zewnątrzwydzielniczej sterują przede wszystkim dwa hormony polipeptydowe.",
+  "waga": 1,
+  "karta": "k-16-trzustka-regulacja",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F065",
+  "str": "359",
+  "fakt": "Oba hormony powstają w komórkach enteroendokrynowych jelita cienkiego.",
+  "waga": 1,
+  "karta": "k-16-trzustka-regulacja",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F066",
+  "str": "359",
+  "fakt": "Cholecystokinina (CCK) pobudza komórki pęcherzykowe do wydzielania enzymów.",
+  "waga": 1,
+  "karta": "k-16-cck-trzustka",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F067",
+  "str": "359",
+  "fakt": "Sekretyna pobudza komórki przewodów do wydzielania wody i HCO3⁻.",
+  "waga": 1,
+  "karta": "k-16-sekretyna",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F068",
+  "str": "359",
+  "fakt": "Autonomiczne włókna przywspółczulne także pobudzają komórki pęcherzyków.",
+  "waga": 1,
+  "karta": "k-16-trzustka-regulacja",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F069",
+  "str": "359",
+  "fakt": "Te same włókna przywspółczulne pobudzają również komórki przewodów wyprowadzających.",
+  "waga": 2,
+  "karta": "k-16-trzustka-regulacja",
+  "gdzie": "regulacja wydzielania"
+ },
+ {
+  "id": "J16-F070",
+  "str": "359",
+  "fakt": "W ostrym zapaleniu proenzymy mogą się uczynnić już w trzustce i trawić jej tkankę.",
+  "waga": 1,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ramka kliniczna: zapalenie trzustki"
+ },
+ {
+  "id": "J16-F071",
+  "str": "359",
+  "fakt": "Ostre zapalenie może dać bardzo groźne powikłania.",
+  "waga": 2,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ramka kliniczna: zapalenie trzustki"
+ },
+ {
+  "id": "J16-F072",
+  "str": "359",
+  "fakt": "Możliwe przyczyny: zakażenie, kamienie żółciowe, alkoholizm, narkotyki, uraz.",
+  "waga": 2,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ramka kliniczna: zapalenie trzustki"
+ },
+ {
+  "id": "J16-F073",
+  "str": "359",
+  "fakt": "Przewlekłe zapalenie może prowadzić do postępującego włóknienia i utraty czynności trzustki.",
+  "waga": 2,
+  "karta": "k-16-ochrona-samotrawienie",
+  "gdzie": "ramka kliniczna: zapalenie trzustki"
+ },
+ {
+  "id": "J16-F074",
+  "str": "357",
+  "fakt": "Trzustka ma dwa przewody: główny i dodatkowy.",
+  "waga": 2,
+  "karta": "k-16-przewod-trzustkowy",
+  "gdzie": "ryc. 16-7 (schemat i mikrofotografie)"
+ },
+ {
+  "id": "J16-F075",
+  "str": "357",
+  "fakt": "Przewód żółciowy wspólny i trzustkowy spotykają się w bańce wątrobowo-trzustkowej na brodawce większej dwunastnicy.",
+  "waga": 2,
+  "karta": "k-16-przewod-trzustkowy",
+  "gdzie": "ryc. 16-7 (schemat i mikrofotografie)"
+ },
+ {
+  "id": "J16-F076",
+  "str": "357",
+  "fakt": "Dwunastnica zatacza pętlę wokół głowy trzustki.",
+  "waga": 2,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "ryc. 16-7 (schemat i mikrofotografie)"
+ },
+ {
+  "id": "J16-F077",
+  "str": "357",
+  "fakt": "Pod trzonem trzustki leży zgięcie dwunastniczo-czcze, od którego zaczyna się jelito czcze.",
+  "waga": 3,
+  "karta": "k-16-trzustka-budowa",
+  "gdzie": "ryc. 16-7 (schemat i mikrofotografie)"
+ },
+ {
+  "id": "J16-F078",
+  "str": "357",
+  "fakt": "Mikrofotografie (HE) pokazują obok siebie wyspę trzustkową, pęcherzyki i pojedyncze komórki pęcherzykowe.",
+  "waga": 3,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "ryc. 16-7 (schemat i mikrofotografie)"
+ },
+ {
+  "id": "J16-F079",
+  "str": "358",
+  "fakt": "Wyspy leżą rozsiane wśród wielu pęcherzyków surowiczych.",
+  "waga": 1,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "ryc. 16-8 i podpis"
+ },
+ {
+  "id": "J16-F080",
+  "str": "358",
+  "fakt": "Większe przewody wewnątrzpłacikowe mają jednowarstwowy nabłonek walcowaty.",
+  "waga": 1,
+  "karta": "k-16-przewody-wewnatrzplacikowe",
+  "gdzie": "ryc. 16-8 i podpis"
+ },
+ {
+  "id": "J16-F081",
+  "str": "358",
+  "fakt": "Przewody i naczynia leżą w tkance łącznej, z której są też torebka i przegrody między płacikami.",
+  "waga": 1,
+  "karta": "k-16-trzustka-torebka",
+  "gdzie": "ryc. 16-8 i podpis"
+ },
+ {
+  "id": "J16-F082",
+  "str": "358",
+  "fakt": "Ryc. 16-8 to preparat barwiony HE w powiększeniu 20×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-8 i podpis",
+  "dlaczego": "dane techniczne zdjęcia"
+ },
+ {
+  "id": "J16-F083",
+  "str": "358",
+  "fakt": "Między pęcherzykami jest bardzo mało tkanki łącznej; widać w niej fibroblasty.",
+  "waga": 2,
+  "karta": "k-16-blona-podstawna-trzustki",
+  "gdzie": "ryc. 16-9 i podpis"
+ },
+ {
+  "id": "J16-F084",
+  "str": "358",
+  "fakt": "Sekretyna sprawia, że komórki śródpęcherzykowe i wstawek leją obfity płyn z HCO3⁻, który nawadnia, przepłukuje i alkalizuje wydzielinę pęcherzyków.",
+  "waga": 1,
+  "karta": "k-16-sekretyna",
+  "gdzie": "ryc. 16-9 i podpis"
+ },
+ {
+  "id": "J16-F085",
+  "str": "358",
+  "fakt": "Ryc. 16-9a to preparat barwiony HE w powiększeniu 200×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-9 i podpis",
+  "dlaczego": "dane techniczne zdjęcia"
+ },
+ {
+  "id": "J16-F086",
+  "str": "359",
+  "fakt": "Komórka pęcherzykowa ma kształt piramidy.",
+  "waga": 1,
+  "karta": "k-16-komorka-pecherzykowa",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F087",
+  "str": "359",
+  "fakt": "Okrągłe jądro przy podstawie otacza cytoplazma pełna cystern szorstkiej siateczki.",
+  "waga": 1,
+  "karta": "k-16-komorka-pecherzykowa",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F088",
+  "str": "359",
+  "fakt": "Aparat Golgiego leży po szczytowej stronie jądra.",
+  "waga": 1,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F089",
+  "str": "359",
+  "fakt": "Przy aparacie Golgiego są wakuole zagęszczające i liczne ziarna wydzielnicze z zymogenem.",
+  "waga": 1,
+  "karta": "k-16-ziarna-zymogenu",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F090",
+  "str": "359",
+  "fakt": "W maleńkim świetle pęcherzyka leżą białka dopiero co wypuszczone z komórek przez egzocytozę.",
+  "waga": 2,
+  "karta": "k-16-cck-trzustka",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F091",
+  "str": "359",
+  "fakt": "Egzocytozę enzymów wyzwala CCK z dwunastnicy, gdy trafia tam pokarm z żołądka.",
+  "waga": 1,
+  "karta": "k-16-cck-trzustka",
+  "gdzie": "ryc. 16-10 i podpis"
+ },
+ {
+  "id": "J16-F092",
+  "str": "359",
+  "fakt": "Ryc. 16-10 to obraz z transmisyjnego mikroskopu elektronowego w powiększeniu 8000×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 16-10 i podpis",
+  "dlaczego": "dane techniczne zdjęcia"
+ }
+]

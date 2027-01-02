@@ -1,0 +1,5278 @@
+{
+ "worlds": [
+  {
+   "id": "serce",
+   "name": "Serce",
+   "icon": "heart",
+   "h": "budowa i unaczynienie",
+   "lead": "Serce, jego jamy, zastawki, układ przewodzący, naczynia i osierdzie.",
+   "sections": [
+    {
+     "id": "serce-zewn",
+     "name": "Budowa zewnętrzna serca",
+     "src": "s. 120–131",
+     "items": [
+      {
+       "pl": "serce",
+       "la": "cor",
+       "en": "Heart"
+      },
+      {
+       "pl": "podstawa serca",
+       "la": "basis cordis",
+       "en": "Base of heart",
+       "sen": [
+        "Posterior surface of heart"
+       ]
+      },
+      {
+       "pl": "koniuszek serca",
+       "la": "apex cordis",
+       "en": "Apex of heart"
+      },
+      {
+       "pl": "powierzchnia mostkowo-żebrowa serca",
+       "la": "facies sternocostalis cordis",
+       "sla": [
+        "facies sternocostalis"
+       ],
+       "en": "Anterior surface of heart",
+       "sen": [
+        "Sternocostal surface of heart",
+        "Sternocostal surface"
+       ]
+      },
+      {
+       "pl": "powierzchnia przeponowa serca",
+       "la": "facies diaphragmatica cordis",
+       "sla": [
+        "facies diaphragmatica"
+       ],
+       "en": "Inferior surface of heart",
+       "sen": [
+        "Diaphragmatic surface of heart",
+        "Diaphragmatic surface"
+       ]
+      },
+      {
+       "pl": "powierzchnia płucna serca",
+       "la": "facies pulmonalis cordis",
+       "sla": [
+        "facies pulmonalis"
+       ],
+       "en": "Left surface of heart",
+       "sen": [
+        "Left pulmonary surface of heart",
+        "Pulmonary surface of heart",
+        "Pulmonary surface"
+       ]
+      },
+      {
+       "pl": "bruzda wieńcowa",
+       "la": "sulcus coronarius",
+       "en": "Coronary sulcus",
+       "sen": [
+        "Atrioventricular sulcus"
+       ]
+      },
+      {
+       "pl": "bruzda międzykomorowa przednia",
+       "la": "sulcus interventricularis anterior",
+       "en": "Anterior interventricular sulcus",
+       "sen": [
+        "Anterior interventricular groove",
+        "Anterior longitudinal sulcus"
+       ]
+      },
+      {
+       "pl": "bruzda międzykomorowa tylna",
+       "la": "sulcus interventricularis posterior",
+       "en": "Inferior interventricular sulcus",
+       "sen": [
+        "Inferior interventricular groove",
+        "Posterior interventricular sulcus",
+        "Posterior longitudinal sulcus"
+       ]
+      },
+      {
+       "pl": "bruzda graniczna serca",
+       "la": "sulcus terminalis cordis",
+       "sla": [
+        "sulcus terminalis"
+       ],
+       "en": "Sulcus terminalis of heart",
+       "sen": [
+        "Sulcus terminalis"
+       ]
+      },
+      {
+       "pl": "uszko prawe",
+       "la": "auricula dextra",
+       "en": "Right auricle of heart",
+       "sen": [
+        "Right atrial appendage",
+        "Right auricle"
+       ]
+      },
+      {
+       "pl": "uszko lewe",
+       "la": "auricula sinistra",
+       "en": "Left auricle of heart",
+       "sen": [
+        "Left atrial appendage",
+        "Left auricle"
+       ]
+      },
+      {
+       "pl": "przedsionek prawy",
+       "la": "atrium dextrum",
+       "en": "Right atrium"
+      },
+      {
+       "pl": "przedsionek lewy",
+       "la": "atrium sinistrum",
+       "en": "Left atrium"
+      },
+      {
+       "pl": "komora prawa",
+       "la": "ventriculus dexter",
+       "en": "Right ventricle"
+      },
+      {
+       "pl": "komora lewa",
+       "la": "ventriculus sinister",
+       "en": "Left ventricle"
+      },
+      {
+       "pl": "przegroda międzyprzedsionkowa",
+       "la": "septum interatriale",
+       "en": "Interatrial septum"
+      },
+      {
+       "pl": "przegroda międzykomorowa",
+       "la": "septum interventriculare",
+       "en": "Interventricular septum"
+      },
+      {
+       "pl": "część mięśniowa przegrody międzykomorowej",
+       "la": "pars muscularis septi interventricularis",
+       "en": "Muscular part of interventricular septum"
+      },
+      {
+       "pl": "część błoniasta przegrody międzykomorowej",
+       "la": "pars membranacea septi interventricularis",
+       "en": "Membranous part of interventricular septum",
+       "sen": [
+        "Interventricular part of membranous septum"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "serce-przedsionki",
+     "name": "Przedsionki, komory i zastawki",
+     "src": "s. 132–153",
+     "items": [
+      {
+       "pl": "zatoka żył głównych",
+       "la": "sinus venarum cavarum",
+       "en": "Sinus of venae cavae",
+       "sen": [
+        "Sinus venarum"
+       ]
+      },
+      {
+       "pl": "grzebień graniczny",
+       "la": "crista terminalis",
+       "en": "Crista terminalis"
+      },
+      {
+       "pl": "mięśnie grzebieniaste",
+       "la": "musculi pectinati",
+       "m": 1,
+       "en": "Pectinate muscles"
+      },
+      {
+       "pl": "zastawka żyły głównej dolnej",
+       "la": "valvula venae cavae inferioris",
+       "en": "Valve of inferior vena cava"
+      },
+      {
+       "pl": "ujście zatoki wieńcowej",
+       "la": "ostium sinus coronarii",
+       "en": "Opening of coronary sinus"
+      },
+      {
+       "pl": "zastawka zatoki wieńcowej",
+       "la": "valvula sinus coronarii",
+       "en": "Valve of coronary sinus"
+      },
+      {
+       "pl": "guzek międzyżylny",
+       "la": "tuberculum intervenosum",
+       "en": "~Intervenous tubercle"
+      },
+      {
+       "pl": "dół owalny",
+       "la": "fossa ovalis",
+       "en": "Fossa ovalis of right atrium",
+       "sen": [
+        "Oval fossa of right atrium",
+        "Fossa ovalis",
+        "Oval fossa"
+       ]
+      },
+      {
+       "pl": "rąbek dołu owalnego",
+       "la": "limbus fossae ovalis",
+       "en": "Limbus fossae ovalis",
+       "sen": [
+        "Border of oval fossa",
+        "Limbus of fossa ovalis"
+       ]
+      },
+      {
+       "pl": "ujścia żył płucnych",
+       "la": "ostia venarum pulmonalium",
+       "m": 1,
+       "en": "Openings of pulmonary veins"
+      },
+      {
+       "pl": "ujście przedsionkowo-komorowe prawe",
+       "la": "ostium atrioventriculare dextrum",
+       "en": "Right atrioventricular orifice"
+      },
+      {
+       "pl": "ujście przedsionkowo-komorowe lewe",
+       "la": "ostium atrioventriculare sinistrum",
+       "en": "Left atrioventricular orifice"
+      },
+      {
+       "pl": "stożek tętniczy",
+       "la": "conus arteriosus",
+       "en": "Conus arteriosus",
+       "sen": [
+        "Infundibulum of right ventricle",
+        "Pulmonary conus"
+       ]
+      },
+      {
+       "pl": "grzebień nadkomorowy",
+       "la": "crista supraventricularis",
+       "en": "Supraventricular crest"
+      },
+      {
+       "pl": "beleczki mięśniowe",
+       "la": "trabeculae carneae",
+       "m": 1,
+       "en": "Trabeculae carneae"
+      },
+      {
+       "pl": "beleczka przegrodowo-brzeżna",
+       "la": "trabecula septomarginalis",
+       "en": "Septomarginal trabecula",
+       "sen": [
+        "Septal band"
+       ]
+      },
+      {
+       "pl": "mięsień brodawkowaty przedni",
+       "la": "musculus papillaris anterior",
+       "en": "Anterior papillary muscle"
+      },
+      {
+       "pl": "mięsień brodawkowaty tylny",
+       "la": "musculus papillaris posterior",
+       "en": "Inferior papillary muscle",
+       "sen": [
+        "Posterior papillary muscle"
+       ]
+      },
+      {
+       "pl": "mięśnie brodawkowate przegrodowe",
+       "la": "musculi papillares septales",
+       "m": 1,
+       "en": "Septal papillary muscles",
+       "sen": [
+        "Septal papillary muscles of right ventricle"
+       ]
+      },
+      {
+       "pl": "struny ścięgniste",
+       "la": "chordae tendineae",
+       "m": 1,
+       "en": "Chordae tendineae",
+       "sen": [
+        "Tendinous cords"
+       ]
+      },
+      {
+       "pl": "zastawka trójdzielna",
+       "la": "valva tricuspidalis",
+       "spl": [
+        "zastawka przedsionkowo-komorowa prawa"
+       ],
+       "sla": [
+        "valva atrioventricularis dextra"
+       ],
+       "en": "Right atrioventricular valve",
+       "sen": [
+        "Tricuspid valve"
+       ]
+      },
+      {
+       "pl": "płatek przedni zastawki trójdzielnej",
+       "la": "cuspis anterior valvae tricuspidalis",
+       "en": "Superior leaflet of right atrioventricular valve",
+       "sen": [
+        "Anterior leaflet of right atrioventricular valve",
+        "Anterior cusp of right atrioventricular valve",
+        "Anterior leaflet of tricuspid valve",
+        "Anterior cusp of tricuspid valve"
+       ]
+      },
+      {
+       "pl": "płatek tylny zastawki trójdzielnej",
+       "la": "cuspis posterior valvae tricuspidalis",
+       "en": "Inferior leaflet of right atrioventricular valve",
+       "sen": [
+        "Posterior leaflet of right atrioventricular valve",
+        "Posterior cusp of right atrioventricular valve",
+        "Posterior leaflet of tricuspid valve",
+        "Posterior cusp of tricuspid valve"
+       ]
+      },
+      {
+       "pl": "płatek przegrodowy zastawki trójdzielnej",
+       "la": "cuspis septalis valvae tricuspidalis",
+       "sla": [
+        "cuspis medialis valvae tricuspidalis",
+        "cuspis septalis"
+       ],
+       "spl": [
+        "płatek przyśrodkowy zastawki trójdzielnej"
+       ],
+       "en": "Septal leaflet of right atrioventricular valve",
+       "sen": [
+        "Septal cusp of right atrioventricular valve",
+        "Septal leaflet of tricuspid valve",
+        "Septal cusp of tricuspid valve"
+       ]
+      },
+      {
+       "pl": "zastawka dwudzielna",
+       "la": "valva bicuspidalis",
+       "spl": [
+        "zastawka mitralna",
+        "zastawka przedsionkowo-komorowa lewa"
+       ],
+       "sla": [
+        "valva mitralis",
+        "valva atrioventricularis sinistra"
+       ],
+       "en": "Left atrioventricular valve",
+       "sen": [
+        "Mitral valve",
+        "Bicuspid valve"
+       ]
+      },
+      {
+       "pl": "płatek przedni zastawki dwudzielnej",
+       "la": "cuspis anterior valvae bicuspidalis",
+       "sla": [
+        "cuspis anterior valvae mitralis"
+       ],
+       "en": "Anterior leaflet of left atrioventricular valve",
+       "sen": [
+        "Aortic leaflet of left atrioventricular valve",
+        "Anterior cusp of left atrioventricular valve",
+        "Anterior leaflet of mitral valve",
+        "Anterior cusp of mitral valve"
+       ]
+      },
+      {
+       "pl": "płatek tylny zastawki dwudzielnej",
+       "la": "cuspis posterior valvae bicuspidalis",
+       "sla": [
+        "cuspis posterior valvae mitralis"
+       ],
+       "en": "Posterior leaflet of left atrioventricular valve",
+       "sen": [
+        "Mural leaflet of left atrioventricular valve",
+        "Posterior cusp of left atrioventricular valve",
+        "Posterior leaflet of mitral valve",
+        "Posterior cusp of mitral valve"
+       ]
+      },
+      {
+       "pl": "ujście pnia płucnego",
+       "la": "ostium trunci pulmonalis",
+       "en": "Opening of pulmonary trunk"
+      },
+      {
+       "pl": "zastawka pnia płucnego",
+       "la": "valva trunci pulmonalis",
+       "en": "Pulmonary valve",
+       "sen": [
+        "Valve of pulmonary trunk"
+       ]
+      },
+      {
+       "pl": "ujście aorty",
+       "la": "ostium aortae",
+       "en": "Aortic orifice"
+      },
+      {
+       "pl": "zastawka aorty",
+       "la": "valva aortae",
+       "en": "Aortic valve"
+      },
+      {
+       "pl": "płatki półksiężycowate",
+       "la": "valvulae semilunares",
+       "m": 1,
+       "en": "Semilunar leaflets",
+       "sen": [
+        "Semilunar cusps"
+       ]
+      },
+      {
+       "pl": "zatoka aorty",
+       "la": "sinus aortae",
+       "en": "Aortic sinus",
+       "sen": [
+        "Aortic sinuses"
+       ]
+      },
+      {
+       "pl": "opuszka aorty",
+       "la": "bulbus aortae",
+       "en": "Root of aorta",
+       "sen": [
+        "Aortic bulb"
+       ]
+      },
+      {
+       "pl": "łąkotka płatka półksiężycowatego",
+       "la": "lunula valvulae semilunaris",
+       "sla": [
+        "lunula"
+       ],
+       "spl": [
+        "łąkotka",
+        "obłączek płatka półksiężycowatego"
+       ],
+       "en": "Lunule of semilunar leaflet",
+       "sen": [
+        "Lunule of semilunar cusp",
+        "Lunule"
+       ]
+      },
+      {
+       "pl": "grudka płatka półksiężycowatego",
+       "la": "nodulus valvulae semilunaris",
+       "sla": [
+        "nodulus"
+       ],
+       "spl": [
+        "grudka"
+       ],
+       "en": "Nodule of semilunar leaflet",
+       "sen": [
+        "Nodule of semilunar cusp",
+        "Nodule"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "serce-sciana",
+     "name": "Ściana serca, układ przewodzący, naczynia serca",
+     "src": "s. 154–179",
+     "items": [
+      {
+       "pl": "wsierdzie",
+       "la": "endocardium",
+       "en": "Endocardium"
+      },
+      {
+       "pl": "śródsierdzie",
+       "la": "myocardium",
+       "en": "Myocardium"
+      },
+      {
+       "pl": "wir serca",
+       "la": "vortex cordis",
+       "en": "Vortex of heart"
+      },
+      {
+       "pl": "pierścienie włókniste",
+       "la": "anuli fibrosi",
+       "m": 1,
+       "en": "Fibrous rings"
+      },
+      {
+       "pl": "nasierdzie",
+       "la": "epicardium",
+       "en": "Epicardium"
+      },
+      {
+       "pl": "pierścień włóknisty prawy",
+       "la": "anulus fibrosus dexter",
+       "en": "Right fibrous ring"
+      },
+      {
+       "pl": "pierścień włóknisty lewy",
+       "la": "anulus fibrosus sinister",
+       "en": "Left fibrous ring"
+      },
+      {
+       "pl": "trójkąt włóknisty prawy",
+       "la": "trigonum fibrosum dextrum",
+       "en": "Right fibrous trigone"
+      },
+      {
+       "pl": "trójkąt włóknisty lewy",
+       "la": "trigonum fibrosum sinistrum",
+       "en": "Left fibrous trigone"
+      },
+      {
+       "pl": "węzeł zatokowo-przedsionkowy",
+       "la": "nodus sinuatrialis",
+       "sla": [
+        "nodus sinu-atrialis"
+       ],
+       "en": "Sinu-atrial node",
+       "sen": [
+        "Sinuatrial node",
+        "Sinoatrial node"
+       ]
+      },
+      {
+       "pl": "węzeł przedsionkowo-komorowy",
+       "la": "nodus atrioventricularis",
+       "en": "Atrioventricular node"
+      },
+      {
+       "pl": "pęczek przedsionkowo-komorowy",
+       "la": "fasciculus atrioventricularis",
+       "spl": [
+        "pęczek hisa"
+       ],
+       "en": "Atrioventricular bundle"
+      },
+      {
+       "pl": "pień pęczka przedsionkowo-komorowego",
+       "la": "truncus fasciculi atrioventricularis",
+       "en": "~Trunk of atrioventricular bundle"
+      },
+      {
+       "pl": "odnoga prawa pęczka przedsionkowo-komorowego",
+       "la": "crus dextrum fasciculi atrioventricularis",
+       "en": "Right bundle branch",
+       "sen": [
+        "Right branch of atrioventricular bundle"
+       ]
+      },
+      {
+       "pl": "odnoga lewa pęczka przedsionkowo-komorowego",
+       "la": "crus sinistrum fasciculi atrioventricularis",
+       "en": "Left bundle branch",
+       "sen": [
+        "Left branch of atrioventricular bundle"
+       ]
+      },
+      {
+       "pl": "tętnica wieńcowa prawa",
+       "la": "arteria coronaria dextra",
+       "en": "Right coronary artery"
+      },
+      {
+       "pl": "gałąź stożka tętniczego",
+       "la": "ramus coni arteriosi",
+       "en": "Conal branch of right coronary artery",
+       "sen": [
+        "Right conal branch of right coronary artery",
+        "Conus branch of right coronary artery",
+        "Conal branch",
+        "Conus branch"
+       ]
+      },
+      {
+       "pl": "gałąź węzła zatokowo-przedsionkowego",
+       "la": "ramus nodi sinuatrialis",
+       "en": "Sinu-atrial nodal branch of right coronary artery",
+       "sen": [
+        "Sinuatrial nodal branch of right coronary artery",
+        "Sinu-atrial nodal branch",
+        "Sinuatrial nodal branch",
+        "Sinoatrial nodal branch of right coronary artery"
+       ]
+      },
+      {
+       "pl": "gałąź brzeżna prawa",
+       "la": "ramus marginalis dexter",
+       "en": "Right marginal branch of right coronary artery",
+       "sen": [
+        "Right marginal artery of heart",
+        "Right marginal branch"
+       ]
+      },
+      {
+       "pl": "gałąź węzła przedsionkowo-komorowego",
+       "la": "ramus nodi atrioventricularis",
+       "en": "Atrioventricular nodal branch of right coronary artery",
+       "sen": [
+        "Atrioventricular nodal branch"
+       ]
+      },
+      {
+       "pl": "gałąź międzykomorowa tylna",
+       "la": "ramus interventricularis posterior",
+       "en": "Inferior interventricular artery",
+       "sen": [
+        "Posterior interventricular artery",
+        "Inferior interventricular branch of right coronary artery",
+        "Posterior interventricular branch of right coronary artery",
+        "Posterior interventricular branch"
+       ]
+      },
+      {
+       "pl": "tętnica wieńcowa lewa",
+       "la": "arteria coronaria sinistra",
+       "en": "Left coronary artery"
+      },
+      {
+       "pl": "gałąź międzykomorowa przednia",
+       "la": "ramus interventricularis anterior",
+       "en": "Anterior interventricular artery",
+       "sen": [
+        "Anterior interventricular branch of left coronary artery",
+        "Anterior interventricular branch"
+       ]
+      },
+      {
+       "pl": "gałąź okalająca tętnicy wieńcowej lewej",
+       "la": "ramus circumflexus",
+       "sla": [
+        "ramus circumflexus arteriae coronariae sinistrae"
+       ],
+       "spl": [
+        "gałąź okalająca"
+       ],
+       "en": "Circumflex artery of heart",
+       "sen": [
+        "Circumflex branch of left coronary artery",
+        "Circumflex branch"
+       ]
+      },
+      {
+       "pl": "gałąź brzeżna lewa",
+       "la": "ramus marginalis sinister",
+       "en": "Left marginal branch of circumflex artery of heart",
+       "sen": [
+        "Left marginal branch of left coronary artery",
+        "Left marginal artery of heart",
+        "Left marginal branch"
+       ]
+      },
+      {
+       "pl": "zatoka wieńcowa",
+       "la": "sinus coronarius",
+       "en": "Coronary sinus"
+      },
+      {
+       "pl": "żyła wielka serca",
+       "la": "vena cordis magna",
+       "en": "Great cardiac vein"
+      },
+      {
+       "pl": "żyła średnia serca",
+       "la": "vena cordis media",
+       "spl": [
+        "żyła środkowa serca"
+       ],
+       "en": "Middle cardiac vein",
+       "sen": [
+        "Inferior interventricular vein",
+        "Posterior interventricular vein"
+       ]
+      },
+      {
+       "pl": "żyła mała serca",
+       "la": "vena cordis parva",
+       "en": "Small cardiac vein"
+      },
+      {
+       "pl": "żyła tylna komory lewej",
+       "la": "vena posterior ventriculi sinistri",
+       "en": "Inferior vein of left ventricle",
+       "sen": [
+        "Posterior vein of left ventricle"
+       ]
+      },
+      {
+       "pl": "żyła skośna przedsionka lewego",
+       "la": "vena obliqua atrii sinistri",
+       "en": "Oblique vein of left atrium"
+      },
+      {
+       "pl": "żyły przednie serca",
+       "la": "venae cordis anteriores",
+       "m": 1,
+       "en": "Anterior cardiac veins",
+       "sen": [
+        "Anterior veins of right ventricle"
+       ]
+      },
+      {
+       "pl": "żyły najmniejsze serca",
+       "la": "venae cordis minimae",
+       "m": 1,
+       "en": "Smallest cardiac veins",
+       "sen": [
+        "Cardiac venae minimae"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "osierdzie",
+     "name": "Worek osierdziowy; naczynia – budowa ogólna",
+     "src": "s. 181–191, 204–229",
+     "items": [
+      {
+       "pl": "osierdzie",
+       "la": "pericardium",
+       "en": "Pericardium"
+      },
+      {
+       "pl": "osierdzie włókniste",
+       "la": "pericardium fibrosum",
+       "en": "Fibrous pericardium"
+      },
+      {
+       "pl": "osierdzie surowicze",
+       "la": "pericardium serosum",
+       "en": "Serous pericardium"
+      },
+      {
+       "pl": "blaszka ścienna osierdzia surowiczego",
+       "la": "lamina parietalis pericardii serosi",
+       "en": "Parietal layer of serous pericardium",
+       "sen": [
+        "Serous pericardium of pericardial sac"
+       ]
+      },
+      {
+       "pl": "blaszka trzewna osierdzia surowiczego",
+       "la": "lamina visceralis pericardii serosi",
+       "en": "Visceral layer of serous pericardium",
+       "sen": [
+        "Visceral pericardium"
+       ]
+      },
+      {
+       "pl": "jama osierdzia",
+       "la": "cavum pericardii",
+       "sla": [
+        "cavitas pericardiaca"
+       ],
+       "en": "Pericardial cavity"
+      },
+      {
+       "pl": "zatoka poprzeczna osierdzia",
+       "la": "sinus transversus pericardii",
+       "en": "Transverse pericardial sinus"
+      },
+      {
+       "pl": "zatoka skośna osierdzia",
+       "la": "sinus obliquus pericardii",
+       "en": "Oblique pericardial sinus"
+      },
+      {
+       "pl": "więzadła mostkowo-osierdziowe",
+       "la": "ligamenta sternopericardiaca",
+       "m": 1,
+       "en": "Sternopericardiac ligaments"
+      },
+      {
+       "pl": "tętnica",
+       "la": "arteria",
+       "en": "Artery"
+      },
+      {
+       "pl": "tętniczka",
+       "la": "arteriola",
+       "en": "Arteriole"
+      },
+      {
+       "pl": "naczynie włosowate",
+       "la": "vas capillare",
+       "en": "Capillary"
+      },
+      {
+       "pl": "żyła",
+       "la": "vena",
+       "en": "Vein"
+      },
+      {
+       "pl": "zastawka żylna",
+       "la": "valvula venosa",
+       "en": "Venous valve"
+      },
+      {
+       "pl": "żyły towarzyszące",
+       "la": "venae comitantes",
+       "m": 1,
+       "en": "Venae comitantes"
+      },
+      {
+       "pl": "błona wewnętrzna naczynia",
+       "la": "tunica intima",
+       "en": "Tunica intima of vessel",
+       "sen": [
+        "Tunica intima"
+       ]
+      },
+      {
+       "pl": "błona środkowa naczynia",
+       "la": "tunica media",
+       "en": "Tunica media of vessel",
+       "sen": [
+        "Tunica media"
+       ]
+      },
+      {
+       "pl": "przydanka",
+       "la": "tunica externa",
+       "spl": [
+        "błona zewnętrzna naczynia"
+       ],
+       "sla": [
+        "tunica adventitia"
+       ],
+       "en": "Tunica externa of vessel",
+       "sen": [
+        "Tunica externa",
+        "Tunica adventitia"
+       ]
+      },
+      {
+       "pl": "zespolenie tętniczo-żylne",
+       "la": "anastomosis arteriovenosa",
+       "en": "Arteriolovenular anastomosis",
+       "sen": [
+        "Arteriovenous anastomosis"
+       ]
+      },
+      {
+       "pl": "naczynie chłonne",
+       "la": "vas lymphaticum",
+       "en": "Lymphatic vessel",
+       "sen": [
+        "Lymph vessel"
+       ]
+      },
+      {
+       "pl": "węzeł chłonny",
+       "la": "nodus lymphaticus",
+       "sla": [
+        "lymphonodus",
+        "nodus lymphoideus"
+       ],
+       "en": "Lymph node",
+       "sen": [
+        "Lymphatic node"
+       ]
+      },
+      {
+       "pl": "naczynia naczyń",
+       "la": "vasa vasorum",
+       "m": 1,
+       "en": "~Vasa vasorum"
+      },
+      {
+       "pl": "naczynia poboczne",
+       "la": "vasa collateralia",
+       "m": 1,
+       "en": "Collateral vessels"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tetnice",
+   "name": "Tętnice",
+   "icon": "artery",
+   "h": "krążenie duże",
+   "lead": "Pierwszorzędowe gałęzie aorty i schemat unaczynienia tętniczego.",
+   "sections": [
+    {
+     "id": "aorta",
+     "name": "Aorta, tętnice szyi i głowy",
+     "src": "s. 240–301",
+     "items": [
+      {
+       "pl": "pień płucny",
+       "la": "truncus pulmonalis",
+       "en": "Pulmonary trunk"
+      },
+      {
+       "pl": "tętnica płucna prawa",
+       "la": "arteria pulmonalis dextra",
+       "en": "Right pulmonary artery"
+      },
+      {
+       "pl": "tętnica płucna lewa",
+       "la": "arteria pulmonalis sinistra",
+       "en": "Left pulmonary artery"
+      },
+      {
+       "pl": "aorta wstępująca",
+       "la": "aorta ascendens",
+       "sla": [
+        "pars ascendens aortae"
+       ],
+       "en": "Ascending aorta"
+      },
+      {
+       "pl": "łuk aorty",
+       "la": "arcus aortae",
+       "en": "Aortic arch",
+       "sen": [
+        "Arch of aorta"
+       ]
+      },
+      {
+       "pl": "cieśń aorty",
+       "la": "isthmus aortae",
+       "en": "Aortic isthmus"
+      },
+      {
+       "pl": "aorta zstępująca",
+       "la": "aorta descendens",
+       "sla": [
+        "pars descendens aortae"
+       ],
+       "en": "Descending aorta"
+      },
+      {
+       "pl": "aorta piersiowa",
+       "la": "aorta thoracica",
+       "sla": [
+        "pars thoracica aortae"
+       ],
+       "en": "Thoracic aorta",
+       "sen": [
+        "Descending thoracic aorta"
+       ]
+      },
+      {
+       "pl": "aorta brzuszna",
+       "la": "aorta abdominalis",
+       "sla": [
+        "pars abdominalis aortae"
+       ],
+       "en": "Abdominal aorta"
+      },
+      {
+       "pl": "pień ramienno-głowowy",
+       "la": "truncus brachiocephalicus",
+       "sla": [
+        "arteria anonyma"
+       ],
+       "en": "Brachiocephalic trunk",
+       "sen": [
+        "Innominate artery"
+       ]
+      },
+      {
+       "pl": "tętnica szyjna wspólna",
+       "la": "arteria carotis communis",
+       "sla": [
+        "arteria carotis communis sinistra"
+       ],
+       "spl": [
+        "tętnica szyjna wspólna lewa"
+       ],
+       "en": "Common carotid artery"
+      },
+      {
+       "pl": "tętnica podobojczykowa",
+       "la": "arteria subclavia",
+       "sla": [
+        "arteria subclavia sinistra"
+       ],
+       "en": "Subclavian artery"
+      },
+      {
+       "pl": "tętnica biodrowa wspólna",
+       "la": "arteria iliaca communis",
+       "en": "Common iliac artery"
+      },
+      {
+       "pl": "tętnica krzyżowa pośrodkowa",
+       "la": "arteria sacralis mediana",
+       "en": "Median sacral artery"
+      },
+      {
+       "pl": "zatoka tętnicy szyjnej",
+       "la": "sinus caroticus",
+       "spl": [
+        "zatoka szyjna"
+       ],
+       "en": "Carotid sinus"
+      },
+      {
+       "pl": "kłębek szyjny",
+       "la": "glomus caroticum",
+       "en": "Carotid body",
+       "sen": [
+        "Carotid glomus"
+       ]
+      },
+      {
+       "pl": "tętnica szyjna zewnętrzna",
+       "la": "arteria carotis externa",
+       "en": "External carotid artery"
+      },
+      {
+       "pl": "tętnica tarczowa górna",
+       "la": "arteria thyroidea superior",
+       "sla": [
+        "arteria thyreoidea superior"
+       ],
+       "en": "Superior thyroid artery"
+      },
+      {
+       "pl": "tętnica gardłowa wstępująca",
+       "la": "arteria pharyngea ascendens",
+       "en": "Ascending pharyngeal artery"
+      },
+      {
+       "pl": "tętnica językowa",
+       "la": "arteria lingualis",
+       "en": "Lingual artery"
+      },
+      {
+       "pl": "tętnica twarzowa",
+       "la": "arteria facialis",
+       "en": "Facial artery",
+       "sen": [
+        "External maxillary artery"
+       ]
+      },
+      {
+       "pl": "tętnica podbródkowa",
+       "la": "arteria submentalis",
+       "en": "Submental artery"
+      },
+      {
+       "pl": "tętnica kątowa",
+       "la": "arteria angularis",
+       "en": "Angular artery"
+      },
+      {
+       "pl": "tętnica potyliczna",
+       "la": "arteria occipitalis",
+       "en": "Occipital artery"
+      },
+      {
+       "pl": "tętnica uszna tylna",
+       "la": "arteria auricularis posterior",
+       "en": "Posterior auricular artery"
+      },
+      {
+       "pl": "tętnica szczękowa",
+       "la": "arteria maxillaris",
+       "en": "Maxillary artery",
+       "sen": [
+        "Internal maxillary artery"
+       ]
+      },
+      {
+       "pl": "tętnica oponowa środkowa",
+       "la": "arteria meningea media",
+       "en": "Middle meningeal artery"
+      },
+      {
+       "pl": "tętnica zębodołowa dolna",
+       "la": "arteria alveolaris inferior",
+       "en": "Inferior alveolar artery"
+      },
+      {
+       "pl": "tętnica podoczodołowa",
+       "la": "arteria infraorbitalis",
+       "en": "Infra-orbital artery",
+       "sen": [
+        "Infraorbital artery"
+       ]
+      },
+      {
+       "pl": "tętnica podniebienna zstępująca",
+       "la": "arteria palatina descendens",
+       "en": "Descending palatine artery"
+      },
+      {
+       "pl": "tętnica klinowo-podniebienna",
+       "la": "arteria sphenopalatina",
+       "en": "Sphenopalatine artery"
+      },
+      {
+       "pl": "tętnica skroniowa powierzchowna",
+       "la": "arteria temporalis superficialis",
+       "en": "Superficial temporal artery"
+      },
+      {
+       "pl": "tętnica szyjna wewnętrzna",
+       "la": "arteria carotis interna",
+       "en": "Internal carotid artery"
+      },
+      {
+       "pl": "tętnica oczna",
+       "la": "arteria ophthalmica",
+       "en": "Ophthalmic artery"
+      }
+     ]
+    },
+    {
+     "id": "podobojczykowa",
+     "name": "Tętnica podobojczykowa i tętnice kończyny górnej",
+     "src": "s. 302–359",
+     "items": [
+      {
+       "pl": "tętnica kręgowa",
+       "la": "arteria vertebralis",
+       "en": "Vertebral artery"
+      },
+      {
+       "pl": "tętnica piersiowa wewnętrzna",
+       "la": "arteria thoracica interna",
+       "en": "Internal thoracic artery",
+       "sen": [
+        "Internal mammary artery"
+       ]
+      },
+      {
+       "pl": "tętnica osierdziowo-przeponowa",
+       "la": "arteria pericardiacophrenica",
+       "en": "Pericardiacophrenic artery"
+      },
+      {
+       "pl": "tętnica mięśniowo-przeponowa",
+       "la": "arteria musculophrenica",
+       "en": "Musculophrenic artery"
+      },
+      {
+       "pl": "tętnica nabrzuszna górna",
+       "la": "arteria epigastrica superior",
+       "spl": [
+        "tętnica nadbrzuszna górna"
+       ],
+       "en": "Superior epigastric artery"
+      },
+      {
+       "pl": "pień tarczowo-szyjny",
+       "la": "truncus thyrocervicalis",
+       "sla": [
+        "truncus thyreocervicalis"
+       ],
+       "en": "Thyrocervical trunk"
+      },
+      {
+       "pl": "tętnica tarczowa dolna",
+       "la": "arteria thyroidea inferior",
+       "sla": [
+        "arteria thyreoidea inferior"
+       ],
+       "en": "Inferior thyroid artery"
+      },
+      {
+       "pl": "tętnica szyjna wstępująca",
+       "la": "arteria cervicalis ascendens",
+       "en": "Ascending cervical artery"
+      },
+      {
+       "pl": "tętnica nadłopatkowa",
+       "la": "arteria suprascapularis",
+       "en": "Suprascapular artery",
+       "sen": [
+        "Transverse scapular artery"
+       ]
+      },
+      {
+       "pl": "tętnica poprzeczna szyi",
+       "la": "arteria transversa colli",
+       "sla": [
+        "arteria transversa cervicis"
+       ],
+       "en": "Transverse cervical artery"
+      },
+      {
+       "pl": "pień żebrowo-szyjny",
+       "la": "truncus costocervicalis",
+       "en": "Costocervical trunk"
+      },
+      {
+       "pl": "tętnica szyjna głęboka",
+       "la": "arteria cervicalis profunda",
+       "en": "Deep cervical artery"
+      },
+      {
+       "pl": "tętnica międzyżebrowa najwyższa",
+       "la": "arteria intercostalis suprema",
+       "en": "Supreme intercostal artery",
+       "sen": [
+        "Highest intercostal artery"
+       ]
+      },
+      {
+       "pl": "tętnica pachowa",
+       "la": "arteria axillaris",
+       "en": "Axillary artery"
+      },
+      {
+       "pl": "tętnica piersiowa najwyższa",
+       "la": "arteria thoracica suprema",
+       "sla": [
+        "arteria thoracica superior"
+       ],
+       "en": "Superior thoracic artery",
+       "sen": [
+        "Highest thoracic artery",
+        "Supreme thoracic artery"
+       ]
+      },
+      {
+       "pl": "tętnica piersiowo-barkowa",
+       "la": "arteria thoracoacromialis",
+       "sla": [
+        "arteria thoraco-acromialis"
+       ],
+       "en": "Thoraco-acromial artery",
+       "sen": [
+        "Thoracoacromial artery"
+       ]
+      },
+      {
+       "pl": "tętnica piersiowa boczna",
+       "la": "arteria thoracica lateralis",
+       "en": "Lateral thoracic artery"
+      },
+      {
+       "pl": "tętnica podłopatkowa",
+       "la": "arteria subscapularis",
+       "en": "Subscapular artery"
+      },
+      {
+       "pl": "tętnica piersiowo-grzbietowa",
+       "la": "arteria thoracodorsalis",
+       "en": "Thoracodorsal artery"
+      },
+      {
+       "pl": "tętnica okalająca łopatkę",
+       "la": "arteria circumflexa scapulae",
+       "en": "Circumflex scapular artery"
+      },
+      {
+       "pl": "tętnica okalająca ramię przednia",
+       "la": "arteria circumflexa humeri anterior",
+       "en": "Anterior circumflex humeral artery"
+      },
+      {
+       "pl": "tętnica okalająca ramię tylna",
+       "la": "arteria circumflexa humeri posterior",
+       "en": "Posterior circumflex humeral artery"
+      },
+      {
+       "pl": "tętnica ramienna",
+       "la": "arteria brachialis",
+       "en": "Brachial artery"
+      },
+      {
+       "pl": "tętnica głęboka ramienia",
+       "la": "arteria profunda brachii",
+       "spl": [
+        "tętnica ramienna głęboka"
+       ],
+       "en": "Deep brachial artery",
+       "sen": [
+        "Profunda brachii artery",
+        "Deep artery of arm"
+       ]
+      },
+      {
+       "pl": "tętnica poboczna łokciowa górna",
+       "la": "arteria collateralis ulnaris superior",
+       "en": "Superior ulnar collateral artery"
+      },
+      {
+       "pl": "tętnica poboczna łokciowa dolna",
+       "la": "arteria collateralis ulnaris inferior",
+       "en": "Inferior ulnar collateral artery"
+      },
+      {
+       "pl": "sieć stawowa łokcia",
+       "la": "rete articulare cubiti",
+       "en": "Cubital anastomosis"
+      },
+      {
+       "pl": "tętnica promieniowa",
+       "la": "arteria radialis",
+       "en": "Radial artery"
+      },
+      {
+       "pl": "tętnica główna kciuka",
+       "la": "arteria princeps pollicis",
+       "en": "Princeps pollicis artery"
+      },
+      {
+       "pl": "tętnica łokciowa",
+       "la": "arteria ulnaris",
+       "en": "Ulnar artery"
+      },
+      {
+       "pl": "tętnica międzykostna wspólna",
+       "la": "arteria interossea communis",
+       "en": "Common interosseous artery"
+      },
+      {
+       "pl": "sieć grzbietowa nadgarstka",
+       "la": "rete carpi dorsale",
+       "sla": [
+        "rete carpale dorsale"
+       ],
+       "en": "Dorsal carpal anastomosis",
+       "sen": [
+        "Dorsal carpal network"
+       ]
+      },
+      {
+       "pl": "łuk dłoniowy powierzchowny",
+       "la": "arcus palmaris superficialis",
+       "en": "Superficial palmar arch"
+      },
+      {
+       "pl": "łuk dłoniowy głęboki",
+       "la": "arcus palmaris profundus",
+       "en": "Deep palmar arch"
+      },
+      {
+       "pl": "tętnice dłoniowe wspólne palców",
+       "la": "arteriae digitales palmares communes",
+       "m": 1,
+       "spl": [
+        "tętnice dłoniowe palców wspólne"
+       ],
+       "en": "Common palmar digital arteries"
+      },
+      {
+       "pl": "tętnice dłoniowe właściwe palców",
+       "la": "arteriae digitales palmares propriae",
+       "m": 1,
+       "en": "Proper palmar digital arteries"
+      },
+      {
+       "pl": "tętnice dłoniowe śródręcza",
+       "la": "arteriae metacarpeae palmares",
+       "sla": [
+        "arteriae metacarpales palmares"
+       ],
+       "m": 1,
+       "en": "Palmar metacarpal arteries"
+      }
+     ]
+    },
+    {
+     "id": "tulow-sciany",
+     "name": "Ściany tułowia i gałęzie trzewne aorty brzusznej",
+     "src": "s. 360–391",
+     "items": [
+      {
+       "pl": "tętnice międzyżebrowe tylne",
+       "la": "arteriae intercostales posteriores",
+       "m": 1,
+       "en": "Posterior intercostal arteries"
+      },
+      {
+       "pl": "tętnica podżebrowa",
+       "la": "arteria subcostalis",
+       "en": "Subcostal artery"
+      },
+      {
+       "pl": "tętnice przeponowe górne",
+       "la": "arteriae phrenicae superiores",
+       "m": 1,
+       "en": "Superior phrenic arteries"
+      },
+      {
+       "pl": "gałęzie przełykowe aorty",
+       "la": "rami esophagei",
+       "sla": [
+        "rami oesophageales",
+        "rami oesophagei",
+        "rami esophageales"
+       ],
+       "m": 1,
+       "en": "Oesophageal branches of aorta",
+       "sen": [
+        "Esophageal branches of aorta",
+        "Oesophageal branches",
+        "Esophageal branches"
+       ]
+      },
+      {
+       "pl": "gałęzie śródpiersiowe aorty",
+       "la": "rami mediastinales",
+       "m": 1,
+       "en": "Mediastinal branches of aorta",
+       "sen": [
+        "Mediastinal branches"
+       ]
+      },
+      {
+       "pl": "gałęzie osierdziowe aorty",
+       "la": "rami pericardiaci",
+       "m": 1,
+       "en": "Pericardial branches of aorta",
+       "sen": [
+        "Pericardial branches"
+       ]
+      },
+      {
+       "pl": "tętnica przeponowa dolna",
+       "la": "arteria phrenica inferior",
+       "en": "Inferior phrenic artery"
+      },
+      {
+       "pl": "tętnice lędźwiowe",
+       "la": "arteriae lumbales",
+       "m": 1,
+       "en": "Lumbar arteries"
+      },
+      {
+       "pl": "tętnica nerkowa",
+       "la": "arteria renalis",
+       "en": "Renal artery"
+      },
+      {
+       "pl": "tętnica jądrowa",
+       "la": "arteria testicularis",
+       "spl": [
+        "tętnica nasienna wewnętrzna"
+       ],
+       "sla": [
+        "arteria spermatica interna"
+       ],
+       "en": "Testicular artery",
+       "sen": [
+        "Internal spermatic artery"
+       ]
+      },
+      {
+       "pl": "tętnica jajnikowa",
+       "la": "arteria ovarica",
+       "en": "Ovarian artery"
+      },
+      {
+       "pl": "pień trzewny",
+       "la": "truncus coeliacus",
+       "en": "Coeliac trunk",
+       "sen": [
+        "Celiac trunk"
+       ]
+      },
+      {
+       "pl": "tętnica żołądkowa lewa",
+       "la": "arteria gastrica sinistra",
+       "en": "Left gastric artery"
+      },
+      {
+       "pl": "tętnica wątrobowa wspólna",
+       "la": "arteria hepatica communis",
+       "en": "Common hepatic artery"
+      },
+      {
+       "pl": "tętnica żołądkowo-dwunastnicza",
+       "la": "arteria gastroduodenalis",
+       "en": "Gastroduodenal artery"
+      },
+      {
+       "pl": "tętnica żołądkowo-sieciowa prawa",
+       "la": "arteria gastroepiploica dextra",
+       "sla": [
+        "arteria gastroomentalis dextra"
+       ],
+       "en": "Right gastro-omental artery",
+       "sen": [
+        "Right gastroomental artery",
+        "Right gastroepiploic artery",
+        "Right gastro-epiploic artery"
+       ]
+      },
+      {
+       "pl": "tętnica wątrobowa właściwa",
+       "la": "arteria hepatica propria",
+       "en": "Proper hepatic artery",
+       "sen": [
+        "Hepatic artery proper"
+       ]
+      },
+      {
+       "pl": "tętnica żołądkowa prawa",
+       "la": "arteria gastrica dextra",
+       "en": "Right gastric artery"
+      },
+      {
+       "pl": "tętnica śledzionowa",
+       "la": "arteria lienalis",
+       "sla": [
+        "arteria splenica"
+       ],
+       "en": "Splenic artery"
+      },
+      {
+       "pl": "tętnica krezkowa górna",
+       "la": "arteria mesenterica superior",
+       "en": "Superior mesenteric artery"
+      },
+      {
+       "pl": "tętnice jelita czczego",
+       "la": "arteriae jejunales",
+       "m": 1,
+       "en": "Jejunal arteries"
+      },
+      {
+       "pl": "tętnice jelita krętego",
+       "la": "arteriae ilei",
+       "sla": [
+        "arteriae ileales"
+       ],
+       "m": 1,
+       "spl": [
+        "tętnice krętnicze"
+       ],
+       "en": "Ileal arteries"
+      },
+      {
+       "pl": "tętnica krętniczo-okrężnicza",
+       "la": "arteria ileocolica",
+       "en": "Ileocolic artery"
+      },
+      {
+       "pl": "tętnica okrężnicza prawa",
+       "la": "arteria colica dextra",
+       "en": "Right colic artery"
+      },
+      {
+       "pl": "tętnica okrężnicza środkowa",
+       "la": "arteria colica media",
+       "en": "Middle colic artery"
+      },
+      {
+       "pl": "tętnica krezkowa dolna",
+       "la": "arteria mesenterica inferior",
+       "en": "Inferior mesenteric artery"
+      },
+      {
+       "pl": "tętnica okrężnicza lewa",
+       "la": "arteria colica sinistra",
+       "en": "Left colic artery"
+      },
+      {
+       "pl": "tętnice esowate",
+       "la": "arteriae sigmoideae",
+       "m": 1,
+       "spl": [
+        "tętnice esicze"
+       ],
+       "en": "Sigmoid arteries"
+      },
+      {
+       "pl": "tętnica odbytnicza górna",
+       "la": "arteria rectalis superior",
+       "en": "Superior anorectal artery",
+       "sen": [
+        "Superior rectal artery",
+        "Superior hemorrhoidal artery"
+       ]
+      },
+      {
+       "pl": "tętnica nadnerczowa środkowa",
+       "la": "arteria suprarenalis media",
+       "en": "Middle suprarenal artery"
+      }
+     ]
+    },
+    {
+     "id": "miednica-t",
+     "name": "Tętnice miednicy i kończyny dolnej",
+     "src": "s. 392–453",
+     "items": [
+      {
+       "pl": "tętnica biodrowa wewnętrzna",
+       "la": "arteria iliaca interna",
+       "en": "Internal iliac artery",
+       "sen": [
+        "Hypogastric artery"
+       ]
+      },
+      {
+       "pl": "tętnica biodrowo-lędźwiowa",
+       "la": "arteria iliolumbalis",
+       "en": "Iliolumbar artery"
+      },
+      {
+       "pl": "tętnice krzyżowe boczne",
+       "la": "arteriae sacrales laterales",
+       "m": 1,
+       "en": "Lateral sacral arteries"
+      },
+      {
+       "pl": "tętnica zasłonowa",
+       "la": "arteria obturatoria",
+       "en": "Obturator artery"
+      },
+      {
+       "pl": "tętnica pośladkowa górna",
+       "la": "arteria glutea superior",
+       "sla": [
+        "arteria glutaea superior"
+       ],
+       "en": "Superior gluteal artery"
+      },
+      {
+       "pl": "tętnica pośladkowa dolna",
+       "la": "arteria glutea inferior",
+       "sla": [
+        "arteria glutaea inferior"
+       ],
+       "en": "Inferior gluteal artery"
+      },
+      {
+       "pl": "tętnica pępkowa",
+       "la": "arteria umbilicalis",
+       "en": "Umbilical artery"
+      },
+      {
+       "pl": "tętnica pęcherzowa dolna",
+       "la": "arteria vesicalis inferior",
+       "en": "Inferior vesical artery"
+      },
+      {
+       "pl": "tętnica maciczna",
+       "la": "arteria uterina",
+       "en": "Uterine artery"
+      },
+      {
+       "pl": "tętnica odbytnicza środkowa",
+       "la": "arteria rectalis media",
+       "en": "Middle anorectal artery",
+       "sen": [
+        "Middle rectal artery",
+        "Middle hemorrhoidal artery"
+       ]
+      },
+      {
+       "pl": "tętnica sromowa wewnętrzna",
+       "la": "arteria pudenda interna",
+       "en": "Internal pudendal artery"
+      },
+      {
+       "pl": "tętnica biodrowa zewnętrzna",
+       "la": "arteria iliaca externa",
+       "en": "External iliac artery"
+      },
+      {
+       "pl": "tętnica nabrzuszna dolna",
+       "la": "arteria epigastrica inferior",
+       "spl": [
+        "tętnica nadbrzuszna dolna"
+       ],
+       "en": "Inferior epigastric artery"
+      },
+      {
+       "pl": "tętnica okalająca biodro głęboka",
+       "la": "arteria circumflexa ilium profunda",
+       "spl": [
+        "tętnica głęboka okalająca biodro"
+       ],
+       "en": "Deep circumflex iliac artery"
+      },
+      {
+       "pl": "tętnica udowa",
+       "la": "arteria femoralis",
+       "en": "Femoral artery"
+      },
+      {
+       "pl": "tętnica nabrzuszna powierzchowna",
+       "la": "arteria epigastrica superficialis",
+       "spl": [
+        "tętnica nadbrzuszna powierzchowna"
+       ],
+       "en": "Superficial epigastric artery"
+      },
+      {
+       "pl": "tętnica okalająca biodro powierzchowna",
+       "la": "arteria circumflexa ilium superficialis",
+       "spl": [
+        "tętnica powierzchowna okalająca biodro"
+       ],
+       "en": "Superficial circumflex iliac artery"
+      },
+      {
+       "pl": "tętnice sromowe zewnętrzne",
+       "la": "arteriae pudendae externae",
+       "m": 1,
+       "en": "External pudendal arteries"
+      },
+      {
+       "pl": "tętnica głęboka uda",
+       "la": "arteria profunda femoris",
+       "en": "Deep femoral artery",
+       "sen": [
+        "Deep artery of thigh"
+       ]
+      },
+      {
+       "pl": "tętnica okalająca udo przyśrodkowa",
+       "la": "arteria circumflexa femoris medialis",
+       "spl": [
+        "tętnica przyśrodkowa okalająca udo"
+       ],
+       "en": "Medial circumflex femoral artery"
+      },
+      {
+       "pl": "tętnica okalająca udo boczna",
+       "la": "arteria circumflexa femoris lateralis",
+       "spl": [
+        "tętnica boczna okalająca udo"
+       ],
+       "en": "Lateral circumflex femoral artery"
+      },
+      {
+       "pl": "tętnice przeszywające",
+       "la": "arteriae perforantes",
+       "m": 1,
+       "en": "Perforating femoral arteries",
+       "sen": [
+        "Perforating arteries"
+       ]
+      },
+      {
+       "pl": "tętnica zstępująca kolana",
+       "la": "arteria genus descendens",
+       "sla": [
+        "arteria genu descendens",
+        "arteria descendens genus",
+        "arteria genu suprema"
+       ],
+       "spl": [
+        "tętnica najwyższa kolana"
+       ],
+       "en": "Descending genicular artery",
+       "sen": [
+        "Highest genicular artery"
+       ]
+      },
+      {
+       "pl": "tętnica podkolanowa",
+       "la": "arteria poplitea",
+       "en": "Popliteal artery"
+      },
+      {
+       "pl": "sieć stawowa kolana",
+       "la": "rete articulare genus",
+       "sla": [
+        "rete articulare genu"
+       ],
+       "en": "Genicular anastomosis"
+      },
+      {
+       "pl": "tętnica piszczelowa przednia",
+       "la": "arteria tibialis anterior",
+       "en": "Anterior tibial artery"
+      },
+      {
+       "pl": "tętnica piszczelowa tylna",
+       "la": "arteria tibialis posterior",
+       "en": "Posterior tibial artery"
+      },
+      {
+       "pl": "tętnica strzałkowa",
+       "la": "arteria peronea",
+       "sla": [
+        "arteria fibularis"
+       ],
+       "en": "Fibular artery",
+       "sen": [
+        "Peroneal artery"
+       ]
+      },
+      {
+       "pl": "tętnica grzbietowa stopy",
+       "la": "arteria dorsalis pedis",
+       "en": "Dorsalis pedis artery",
+       "sen": [
+        "Dorsal artery of foot"
+       ]
+      },
+      {
+       "pl": "tętnica podeszwowa przyśrodkowa",
+       "la": "arteria plantaris medialis",
+       "en": "Medial plantar artery"
+      },
+      {
+       "pl": "tętnica podeszwowa boczna",
+       "la": "arteria plantaris lateralis",
+       "en": "Lateral plantar artery"
+      },
+      {
+       "pl": "łuk podeszwowy",
+       "la": "arcus plantaris",
+       "sla": [
+        "arcus plantaris profundus"
+       ],
+       "en": "Plantar arch",
+       "sen": [
+        "Deep plantar arch"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zyly",
+   "name": "Żyły i krążenia",
+   "icon": "vein",
+   "h": "żyły, wrotne, płodowe",
+   "lead": "Dopływy żył głównych, żyła wrotna, krążenie płodowe i główne pnie chłonne.",
+   "sections": [
+    {
+     "id": "zyla-glowna-gorna",
+     "name": "Żyła główna górna i żyły kończyny górnej",
+     "src": "s. 462–512",
+     "items": [
+      {
+       "pl": "żyła główna górna",
+       "la": "vena cava superior",
+       "en": "Superior vena cava"
+      },
+      {
+       "pl": "żyła ramienno-głowowa prawa",
+       "la": "vena brachiocephalica dextra",
+       "sla": [
+        "vena anonyma dextra"
+       ],
+       "en": "Right brachiocephalic vein",
+       "sen": [
+        "Right innominate vein"
+       ]
+      },
+      {
+       "pl": "żyła ramienno-głowowa lewa",
+       "la": "vena brachiocephalica sinistra",
+       "sla": [
+        "vena anonyma sinistra"
+       ],
+       "en": "Left brachiocephalic vein",
+       "sen": [
+        "Left innominate vein"
+       ]
+      },
+      {
+       "pl": "kąt żylny",
+       "la": "angulus venosus",
+       "en": "~Venous angle"
+      },
+      {
+       "pl": "żyła szyjna wewnętrzna",
+       "la": "vena jugularis interna",
+       "en": "Internal jugular vein"
+      },
+      {
+       "pl": "żyła twarzowa",
+       "la": "vena facialis",
+       "en": "Facial vein"
+      },
+      {
+       "pl": "żyła językowa",
+       "la": "vena lingualis",
+       "en": "Lingual vein"
+      },
+      {
+       "pl": "żyła podjęzykowa",
+       "la": "vena sublingualis",
+       "en": "Sublingual vein"
+      },
+      {
+       "pl": "żyła tarczowa górna",
+       "la": "vena thyroidea superior",
+       "sla": [
+        "vena thyreoidea superior"
+       ],
+       "en": "Superior thyroid vein"
+      },
+      {
+       "pl": "żyła zażuchwowa",
+       "la": "vena retromandibularis",
+       "en": "Retromandibular vein"
+      },
+      {
+       "pl": "splot skrzydłowy",
+       "la": "plexus pterygoideus",
+       "en": "Pterygoid venous plexus",
+       "sen": [
+        "Pterygoid plexus"
+       ]
+      },
+      {
+       "pl": "żyła szyjna zewnętrzna",
+       "la": "vena jugularis externa",
+       "en": "External jugular vein"
+      },
+      {
+       "pl": "żyła szyjna przednia",
+       "la": "vena jugularis anterior",
+       "en": "Anterior jugular vein"
+      },
+      {
+       "pl": "żyła podobojczykowa",
+       "la": "vena subclavia",
+       "en": "Subclavian vein"
+      },
+      {
+       "pl": "żyły tarczowe dolne",
+       "la": "venae thyroideae inferiores",
+       "sla": [
+        "venae thyreoideae inferiores"
+       ],
+       "m": 1,
+       "en": "Inferior thyroid veins"
+      },
+      {
+       "pl": "żyła kręgowa",
+       "la": "vena vertebralis",
+       "en": "Vertebral vein"
+      },
+      {
+       "pl": "żyła piersiowa wewnętrzna",
+       "la": "vena thoracica interna",
+       "en": "Internal thoracic vein"
+      },
+      {
+       "pl": "żyła nieparzysta",
+       "la": "vena azygos",
+       "en": "Azygos vein"
+      },
+      {
+       "pl": "żyła nieparzysta krótka",
+       "la": "vena hemiazygos",
+       "en": "Hemi-azygos vein",
+       "sen": [
+        "Hemiazygos vein",
+        "Inferior hemiazygos vein",
+        "Inferior hemi-azygos vein"
+       ]
+      },
+      {
+       "pl": "żyła nieparzysta krótka dodatkowa",
+       "la": "vena hemiazygos accessoria",
+       "en": "Accessory hemi-azygos vein",
+       "sen": [
+        "Accessory hemiazygos vein",
+        "Superior hemiazygos vein",
+        "Superior hemi-azygos vein"
+       ]
+      },
+      {
+       "pl": "żyły międzyżebrowe tylne",
+       "la": "venae intercostales posteriores",
+       "m": 1,
+       "en": "Posterior intercostal veins"
+      },
+      {
+       "pl": "żyła lędźwiowa wstępująca",
+       "la": "vena lumbalis ascendens",
+       "en": "Ascending lumbar vein"
+      },
+      {
+       "pl": "sieć żylna grzbietowa ręki",
+       "la": "rete venosum dorsale manus",
+       "en": "Dorsal venous network of hand"
+      },
+      {
+       "pl": "żyła odpromieniowa",
+       "la": "vena cephalica",
+       "en": "Cephalic vein"
+      },
+      {
+       "pl": "żyła odłokciowa",
+       "la": "vena basilica",
+       "en": "Basilic vein"
+      },
+      {
+       "pl": "żyła pośrodkowa łokcia",
+       "la": "vena mediana cubiti",
+       "en": "Median cubital vein"
+      },
+      {
+       "pl": "żyła pośrodkowa przedramienia",
+       "la": "vena mediana antebrachii",
+       "en": "Median antebrachial vein",
+       "sen": [
+        "Median vein of forearm"
+       ]
+      },
+      {
+       "pl": "żyły promieniowe",
+       "la": "venae radiales",
+       "m": 1,
+       "en": "Radial veins"
+      },
+      {
+       "pl": "żyły łokciowe",
+       "la": "venae ulnares",
+       "m": 1,
+       "en": "Ulnar veins"
+      },
+      {
+       "pl": "żyły ramienne",
+       "la": "venae brachiales",
+       "m": 1,
+       "en": "Brachial veins"
+      },
+      {
+       "pl": "żyła pachowa",
+       "la": "vena axillaris",
+       "en": "Axillary vein"
+      },
+      {
+       "pl": "żyła pośrodkowa odłokciowa",
+       "la": "vena mediana basilica",
+       "en": "~Median basilic vein"
+      },
+      {
+       "pl": "żyła pośrodkowa odpromieniowa",
+       "la": "vena mediana cephalica",
+       "en": "~Median cephalic vein"
+      }
+     ]
+    },
+    {
+     "id": "zyla-glowna-dolna",
+     "name": "Żyła główna dolna i żyły kończyny dolnej",
+     "src": "s. 513–536",
+     "items": [
+      {
+       "pl": "żyła główna dolna",
+       "la": "vena cava inferior",
+       "en": "Inferior vena cava"
+      },
+      {
+       "pl": "żyły wątrobowe",
+       "la": "venae hepaticae",
+       "m": 1,
+       "en": "Hepatic veins"
+      },
+      {
+       "pl": "żyła nerkowa",
+       "la": "vena renalis",
+       "en": "Renal vein"
+      },
+      {
+       "pl": "żyła nadnerczowa",
+       "la": "vena suprarenalis",
+       "sla": [
+        "vena suprarenalis dextra"
+       ],
+       "spl": [
+        "żyła nadnerczowa prawa"
+       ],
+       "en": "Suprarenal vein"
+      },
+      {
+       "pl": "żyła jądrowa",
+       "la": "vena testicularis",
+       "en": "Testicular vein"
+      },
+      {
+       "pl": "żyła jajnikowa",
+       "la": "vena ovarica",
+       "en": "Ovarian vein"
+      },
+      {
+       "pl": "żyły lędźwiowe",
+       "la": "venae lumbales",
+       "m": 1,
+       "en": "Lumbar veins"
+      },
+      {
+       "pl": "żyły przeponowe dolne",
+       "la": "venae phrenicae inferiores",
+       "sla": [
+        "venae phrenicae"
+       ],
+       "spl": [
+        "żyły przeponowe"
+       ],
+       "m": 1,
+       "en": "Inferior phrenic veins"
+      },
+      {
+       "pl": "żyła biodrowa wspólna",
+       "la": "vena iliaca communis",
+       "en": "Common iliac vein"
+      },
+      {
+       "pl": "żyła krzyżowa pośrodkowa",
+       "la": "vena sacralis mediana",
+       "en": "Median sacral vein",
+       "sen": [
+        "Medial sacral vein"
+       ]
+      },
+      {
+       "pl": "żyła biodrowa wewnętrzna",
+       "la": "vena iliaca interna",
+       "en": "Internal iliac vein",
+       "sen": [
+        "Hypogastric vein"
+       ]
+      },
+      {
+       "pl": "żyła biodrowa zewnętrzna",
+       "la": "vena iliaca externa",
+       "en": "External iliac vein"
+      },
+      {
+       "pl": "żyła nabrzuszna dolna",
+       "la": "vena epigastrica inferior",
+       "spl": [
+        "żyła nadbrzuszna dolna"
+       ],
+       "en": "Inferior epigastric vein"
+      },
+      {
+       "pl": "splot żylny odbytniczy",
+       "la": "plexus venosus rectalis",
+       "en": "Anorectal venous plexus",
+       "sen": [
+        "Rectal venous plexus"
+       ]
+      },
+      {
+       "pl": "łuk żylny grzbietowy stopy",
+       "la": "arcus venosus dorsalis pedis",
+       "sla": [
+        "arcus venosus dorsalis"
+       ],
+       "en": "Dorsal venous arch of foot"
+      },
+      {
+       "pl": "żyła odpiszczelowa",
+       "la": "vena saphena magna",
+       "en": "Great saphenous vein",
+       "sen": [
+        "Long saphenous vein"
+       ]
+      },
+      {
+       "pl": "rozwór odpiszczelowy",
+       "la": "hiatus saphenus",
+       "en": "Saphenous hiatus",
+       "sen": [
+        "Saphenous opening"
+       ]
+      },
+      {
+       "pl": "żyła odpiszczelowa dodatkowa",
+       "la": "vena saphena accessoria",
+       "en": "Accessory saphenous vein"
+      },
+      {
+       "pl": "żyła odstrzałkowa",
+       "la": "vena saphena parva",
+       "en": "Small saphenous vein",
+       "sen": [
+        "Short saphenous vein"
+       ]
+      },
+      {
+       "pl": "żyły piszczelowe przednie",
+       "la": "venae tibiales anteriores",
+       "m": 1,
+       "en": "Anterior tibial veins"
+      },
+      {
+       "pl": "żyły piszczelowe tylne",
+       "la": "venae tibiales posteriores",
+       "m": 1,
+       "en": "Posterior tibial veins"
+      },
+      {
+       "pl": "żyły strzałkowe",
+       "la": "venae peroneae",
+       "sla": [
+        "venae fibulares"
+       ],
+       "m": 1,
+       "en": "Fibular veins",
+       "sen": [
+        "Peroneal veins"
+       ]
+      },
+      {
+       "pl": "żyła podkolanowa",
+       "la": "vena poplitea",
+       "en": "Popliteal vein"
+      },
+      {
+       "pl": "żyła udowa",
+       "la": "vena femoralis",
+       "en": "Femoral vein"
+      },
+      {
+       "pl": "żyła głęboka uda",
+       "la": "vena profunda femoris",
+       "en": "Deep femoral vein",
+       "sen": [
+        "Profunda femoris vein",
+        "Deep vein of thigh"
+       ]
+      },
+      {
+       "pl": "żyły sromowe zewnętrzne",
+       "la": "venae pudendae externae",
+       "m": 1,
+       "en": "External pudendal veins"
+      },
+      {
+       "pl": "sieć żylna grzbietowa stopy",
+       "la": "rete venosum dorsale pedis",
+       "en": "Dorsal venous network of foot"
+      }
+     ]
+    },
+    {
+     "id": "wrotna",
+     "name": "Krążenie wrotne, krążenie płodowe, główne pnie chłonne",
+     "src": "s. 458–459, 536–570",
+     "items": [
+      {
+       "pl": "żyła wrotna",
+       "la": "vena portae",
+       "sla": [
+        "vena portae hepatis"
+       ],
+       "en": "Hepatic portal vein",
+       "sen": [
+        "Portal vein"
+       ]
+      },
+      {
+       "pl": "żyła krezkowa górna",
+       "la": "vena mesenterica superior",
+       "en": "Superior mesenteric vein"
+      },
+      {
+       "pl": "żyła krezkowa dolna",
+       "la": "vena mesenterica inferior",
+       "en": "Inferior mesenteric vein"
+      },
+      {
+       "pl": "żyła śledzionowa",
+       "la": "vena lienalis",
+       "sla": [
+        "vena splenica"
+       ],
+       "en": "Splenic vein",
+       "sen": [
+        "Lienal vein"
+       ]
+      },
+      {
+       "pl": "żyła żołądkowa lewa",
+       "la": "vena gastrica sinistra",
+       "en": "Left gastric vein"
+      },
+      {
+       "pl": "żyła żołądkowa prawa",
+       "la": "vena gastrica dextra",
+       "en": "Right gastric vein",
+       "sen": [
+        "Pyloric vein"
+       ]
+      },
+      {
+       "pl": "żyła pęcherzykowa",
+       "la": "vena cystica",
+       "en": "Cystic vein"
+      },
+      {
+       "pl": "żyły przypępkowe",
+       "la": "venae paraumbilicales",
+       "m": 1,
+       "en": "Para-umbilical veins",
+       "sen": [
+        "Paraumbilical veins"
+       ]
+      },
+      {
+       "pl": "żyła żołądkowo-sieciowa prawa",
+       "la": "vena gastroepiploica dextra",
+       "sla": [
+        "vena gastroomentalis dextra"
+       ],
+       "en": "Right gastro-omental vein",
+       "sen": [
+        "Right gastroomental vein",
+        "Right gastroepiploic vein",
+        "Right gastro-epiploic vein"
+       ]
+      },
+      {
+       "pl": "żyła żołądkowo-sieciowa lewa",
+       "la": "vena gastroepiploica sinistra",
+       "sla": [
+        "vena gastroomentalis sinistra"
+       ],
+       "en": "Left gastro-omental vein",
+       "sen": [
+        "Left gastroomental vein",
+        "Left gastroepiploic vein",
+        "Left gastro-epiploic vein"
+       ]
+      },
+      {
+       "pl": "żyła odbytnicza górna",
+       "la": "vena rectalis superior",
+       "en": "Superior anorectal vein",
+       "sen": [
+        "Superior rectal vein",
+        "Superior hemorrhoidal vein"
+       ]
+      },
+      {
+       "pl": "żyły przełykowe",
+       "la": "venae esophageae",
+       "m": 1,
+       "sla": [
+        "venae oesophageales",
+        "venae oesophageae"
+       ],
+       "en": "Oesophageal veins",
+       "sen": [
+        "Esophageal veins"
+       ]
+      },
+      {
+       "pl": "łożysko",
+       "la": "placenta",
+       "en": "~Placenta"
+      },
+      {
+       "pl": "żyła pępkowa",
+       "la": "vena umbilicalis",
+       "en": "Umbilical vein"
+      },
+      {
+       "pl": "przewód żylny",
+       "la": "ductus venosus",
+       "en": "~Ductus venosus"
+      },
+      {
+       "pl": "otwór owalny",
+       "la": "foramen ovale",
+       "en": "Foramen ovale of heart",
+       "sen": [
+        "Foramen ovale"
+       ]
+      },
+      {
+       "pl": "zastawka otworu owalnego",
+       "la": "valvula foraminis ovalis",
+       "en": "Valve of foramen ovale"
+      },
+      {
+       "pl": "przewód tętniczy",
+       "la": "ductus arteriosus",
+       "en": "Ductus arteriosus"
+      },
+      {
+       "pl": "tętnice pępkowe",
+       "la": "arteriae umbilicales",
+       "m": 1,
+       "en": "Umbilical arteries"
+      },
+      {
+       "pl": "więzadło obłe wątroby",
+       "la": "ligamentum teres hepatis",
+       "en": "Round ligament of liver"
+      },
+      {
+       "pl": "więzadło żylne",
+       "la": "ligamentum venosum",
+       "en": "Ligamentum venosum"
+      },
+      {
+       "pl": "więzadło tętnicze",
+       "la": "ligamentum arteriosum",
+       "en": "Ligamentum arteriosum"
+      },
+      {
+       "pl": "więzadło pępkowe przyśrodkowe",
+       "la": "ligamentum umbilicale mediale",
+       "sla": [
+        "ligamentum umbilicale laterale"
+       ],
+       "spl": [
+        "więzadło pępkowe boczne"
+       ],
+       "en": "Medial umbilical ligament",
+       "sen": [
+        "Cord of umbilical artery"
+       ]
+      },
+      {
+       "pl": "zbiornik mleczu",
+       "la": "cisterna chyli",
+       "en": "Cisterna chyli",
+       "sen": [
+        "Chyle cistern"
+       ]
+      },
+      {
+       "pl": "przewód piersiowy",
+       "la": "ductus thoracicus",
+       "en": "Thoracic duct"
+      },
+      {
+       "pl": "przewód chłonny prawy",
+       "la": "ductus lymphaticus dexter",
+       "en": "Right lymphatic duct",
+       "sen": [
+        "Right lymph duct"
+       ]
+      },
+      {
+       "pl": "pień chłonny szyjny",
+       "la": "truncus jugularis",
+       "en": "Jugular lymphatic trunk",
+       "sen": [
+        "Jugular trunk",
+        "Jugular lymph trunk"
+       ]
+      },
+      {
+       "pl": "pień chłonny podobojczykowy",
+       "la": "truncus subclavius",
+       "en": "Subclavian lymphatic trunk",
+       "sen": [
+        "Subclavian trunk",
+        "Subclavian lymph trunk"
+       ]
+      },
+      {
+       "pl": "pień oskrzelowo-śródpiersiowy",
+       "la": "truncus bronchomediastinalis",
+       "sla": [
+        "truncus mediastinalis"
+       ],
+       "spl": [
+        "pień chłonny oskrzelowo-śródpiersiowy",
+        "pień śródpiersiowy"
+       ],
+       "en": "Bronchomediastinal lymphatic trunk",
+       "sen": [
+        "Bronchomediastinal trunk",
+        "Bronchomediastinal lymph trunk"
+       ]
+      },
+      {
+       "pl": "pień chłonny lędźwiowy",
+       "la": "truncus lumbalis",
+       "en": "Lumbar lymphatic trunk",
+       "sen": [
+        "Lumbar trunk",
+        "Lumbar lymph trunk"
+       ]
+      },
+      {
+       "pl": "pień chłonny jelitowy",
+       "la": "truncus intestinalis",
+       "en": "Intestinal lymphatic trunk",
+       "sen": [
+        "Intestinal trunk",
+        "Intestinal lymph trunk"
+       ]
+      },
+      {
+       "pl": "węzły chłonne pachowe",
+       "la": "nodi lymphatici axillares",
+       "m": 1,
+       "en": "Axillary nodes",
+       "sen": [
+        "Axillary lymph nodes"
+       ]
+      },
+      {
+       "pl": "węzły chłonne pachwinowe powierzchowne",
+       "la": "nodi lymphatici inguinales superficiales",
+       "m": 1,
+       "en": "Superficial inguinal nodes",
+       "sen": [
+        "Superficial inguinal lymph nodes"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oddech",
+   "name": "Układ oddechowy",
+   "icon": "lungs",
+   "h": "nos, krtań, płuca",
+   "lead": "Drogi oddechowe od nosa po pęcherzyki płucne, opłucna i unaczynienie.",
+   "sections": [
+    {
+     "id": "nos",
+     "name": "Nos, jama nosowa, zatoki przynosowe",
+     "src": "s. 4–25",
+     "items": [
+      {
+       "pl": "nos zewnętrzny",
+       "la": "nasus externus",
+       "en": "External nose"
+      },
+      {
+       "pl": "grzbiet nosa",
+       "la": "dorsum nasi",
+       "en": "Dorsum of nose"
+      },
+      {
+       "pl": "skrzydła nosa",
+       "la": "alae nasi",
+       "m": 1,
+       "en": "Alae of nose"
+      },
+      {
+       "pl": "nozdrza przednie",
+       "la": "nares",
+       "m": 1,
+       "spl": [
+        "nozdrza"
+       ],
+       "en": "Nostrils",
+       "sen": [
+        "Nares"
+       ]
+      },
+      {
+       "pl": "chrząstka przegrody nosa",
+       "la": "cartilago septi nasi",
+       "en": "Nasal septal cartilage",
+       "sen": [
+        "Septal nasal cartilage"
+       ]
+      },
+      {
+       "pl": "chrząstka skrzydłowa większa",
+       "la": "cartilago alaris major",
+       "en": "Major alar cartilage"
+      },
+      {
+       "pl": "jama nosowa",
+       "la": "cavum nasi",
+       "sla": [
+        "cavitas nasi"
+       ],
+       "en": "Nasal cavity"
+      },
+      {
+       "pl": "przedsionek nosa",
+       "la": "vestibulum nasi",
+       "en": "Nasal vestibule"
+      },
+      {
+       "pl": "próg nosa",
+       "la": "limen nasi",
+       "en": "Limen nasi"
+      },
+      {
+       "pl": "przegroda nosa",
+       "la": "septum nasi",
+       "en": "Nasal septum"
+      },
+      {
+       "pl": "nozdrza tylne",
+       "la": "choanae",
+       "m": 1,
+       "en": "Choanae",
+       "sen": [
+        "Posterior nasal apertures"
+       ]
+      },
+      {
+       "pl": "małżowina nosowa górna",
+       "la": "concha nasalis superior",
+       "en": "Superior nasal concha",
+       "sen": [
+        "Superior nasal turbinate"
+       ]
+      },
+      {
+       "pl": "małżowina nosowa środkowa",
+       "la": "concha nasalis media",
+       "en": "Middle nasal concha",
+       "sen": [
+        "Middle nasal turbinate"
+       ]
+      },
+      {
+       "pl": "małżowina nosowa dolna",
+       "la": "concha nasalis inferior",
+       "en": "Inferior nasal concha",
+       "sen": [
+        "Inferior nasal turbinate"
+       ]
+      },
+      {
+       "pl": "przewód nosowy górny",
+       "la": "meatus nasi superior",
+       "en": "Superior nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy środkowy",
+       "la": "meatus nasi medius",
+       "en": "Middle nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy dolny",
+       "la": "meatus nasi inferior",
+       "en": "Inferior nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy wspólny",
+       "la": "meatus nasi communis",
+       "en": "Common nasal meatus"
+      },
+      {
+       "pl": "przewód nosowo-gardłowy",
+       "la": "meatus nasopharyngeus",
+       "en": "Nasopharyngeal meatus"
+      },
+      {
+       "pl": "zachyłek klinowo-sitowy",
+       "la": "recessus sphenoethmoidalis",
+       "en": "Spheno-ethmoidal recess",
+       "sen": [
+        "Sphenoethmoidal recess"
+       ]
+      },
+      {
+       "pl": "rozwór półksiężycowaty",
+       "la": "hiatus semilunaris",
+       "en": "Semilunar hiatus"
+      },
+      {
+       "pl": "okolica oddechowa",
+       "la": "regio respiratoria",
+       "en": "Respiratory part of nasal mucosa",
+       "sen": [
+        "Respiratory region of nasal mucosa",
+        "Respiratory region"
+       ]
+      },
+      {
+       "pl": "okolica węchowa",
+       "la": "regio olfactoria",
+       "en": "Olfactory part of nasal mucosa",
+       "sen": [
+        "Olfactory area",
+        "Olfactory mucous membrane",
+        "Olfactory region",
+        "Olfactory region of nasal mucosa",
+        "Olfactory part of mucosa",
+        "Olfactory region of mucosa"
+       ]
+      },
+      {
+       "pl": "puszka sitowa",
+       "la": "bulla ethmoidalis",
+       "en": "Ethmoid bulla",
+       "sen": [
+        "Ethmoidal bulla"
+       ]
+      },
+      {
+       "pl": "wyrostek haczykowaty",
+       "la": "processus uncinatus",
+       "en": "Uncinate process of ethmoid bone",
+       "sen": [
+        "Uncinate process"
+       ]
+      },
+      {
+       "pl": "zatoki przynosowe",
+       "la": "sinus paranasales",
+       "m": 1,
+       "en": "Paranasal sinuses"
+      },
+      {
+       "pl": "zatoka szczękowa",
+       "la": "sinus maxillaris",
+       "en": "Maxillary sinus",
+       "sen": [
+        "Maxillary paranasal sinus"
+       ]
+      },
+      {
+       "pl": "zatoka czołowa",
+       "la": "sinus frontalis",
+       "en": "Frontal sinus",
+       "sen": [
+        "Frontal paranasal sinus"
+       ]
+      },
+      {
+       "pl": "zatoka klinowa",
+       "la": "sinus sphenoidalis",
+       "en": "Sphenoidal sinus",
+       "sen": [
+        "Sphenoidal paranasal sinus",
+        "Sphenoid sinus"
+       ]
+      },
+      {
+       "pl": "komórki sitowe przednie",
+       "la": "cellulae ethmoidales anteriores",
+       "m": 1,
+       "en": "Anterior ethmoidal cells",
+       "sen": [
+        "Anterior ethmoidal air cells"
+       ]
+      },
+      {
+       "pl": "komórki sitowe tylne",
+       "la": "cellulae ethmoidales posteriores",
+       "m": 1,
+       "en": "Posterior ethmoidal cells",
+       "sen": [
+        "Posterior ethmoidal air cells"
+       ]
+      },
+      {
+       "pl": "tętnice nosowe tylne boczne",
+       "la": "arteriae nasales posteriores laterales",
+       "m": 1,
+       "en": "Posterior lateral nasal branches of sphenopalatine artery",
+       "sen": [
+        "Posterior lateral nasal arteries"
+       ]
+      },
+      {
+       "pl": "tętnica sitowa przednia",
+       "la": "arteria ethmoidalis anterior",
+       "en": "Anterior ethmoidal artery"
+      },
+      {
+       "pl": "tętnica sitowa tylna",
+       "la": "arteria ethmoidalis posterior",
+       "en": "Posterior ethmoidal artery"
+      }
+     ]
+    },
+    {
+     "id": "krtan-szkielet",
+     "name": "Krtań – szkielet i połączenia",
+     "src": "s. 26–43",
+     "items": [
+      {
+       "pl": "krtań",
+       "la": "larynx",
+       "en": "Larynx"
+      },
+      {
+       "pl": "chrząstka tarczowata",
+       "la": "cartilago thyroidea",
+       "sla": [
+        "cartilago thyreoidea"
+       ],
+       "en": "Thyroid cartilage"
+      },
+      {
+       "pl": "płytka chrząstki tarczowatej",
+       "la": "lamina cartilaginis thyroideae",
+       "sla": [
+        "lamina cartilaginis thyreoideae"
+       ],
+       "spl": [
+        "blaszka chrząstki tarczowatej"
+       ],
+       "en": "Lamina of thyroid cartilage",
+       "sen": [
+        "Thyroid lamina"
+       ]
+      },
+      {
+       "pl": "wyniosłość krtaniowa",
+       "la": "prominentia laryngea",
+       "en": "Laryngeal prominence"
+      },
+      {
+       "pl": "wcięcie tarczowe górne",
+       "la": "incisura thyroidea superior",
+       "sla": [
+        "incisura thyreoidea superior"
+       ],
+       "en": "Superior thyroid notch"
+      },
+      {
+       "pl": "róg górny chrząstki tarczowatej",
+       "la": "cornu superius cartilaginis thyroideae",
+       "sla": [
+        "cornu superius cartilaginis thyreoideae"
+       ],
+       "en": "Superior horn of thyroid cartilage"
+      },
+      {
+       "pl": "róg dolny chrząstki tarczowatej",
+       "la": "cornu inferius cartilaginis thyroideae",
+       "sla": [
+        "cornu inferius cartilaginis thyreoideae"
+       ],
+       "en": "Inferior horn of thyroid cartilage"
+      },
+      {
+       "pl": "chrząstka pierścieniowata",
+       "la": "cartilago cricoidea",
+       "en": "Cricoid cartilage"
+      },
+      {
+       "pl": "łuk chrząstki pierścieniowatej",
+       "la": "arcus cartilaginis cricoideae",
+       "en": "Arch of cricoid cartilage"
+      },
+      {
+       "pl": "płytka chrząstki pierścieniowatej",
+       "la": "lamina cartilaginis cricoideae",
+       "spl": [
+        "blaszka chrząstki pierścieniowatej"
+       ],
+       "en": "Lamina of cricoid cartilage"
+      },
+      {
+       "pl": "chrząstka nalewkowata",
+       "la": "cartilago arytenoidea",
+       "en": "Arytenoid cartilage"
+      },
+      {
+       "pl": "wyrostek głosowy chrząstki nalewkowatej",
+       "la": "processus vocalis",
+       "sla": [
+        "processus vocalis cartilaginis arytenoideae"
+       ],
+       "spl": [
+        "wyrostek głosowy"
+       ],
+       "en": "Vocal process",
+       "sen": [
+        "Vocal process of arytenoid cartilage"
+       ]
+      },
+      {
+       "pl": "wyrostek mięśniowy chrząstki nalewkowatej",
+       "la": "processus muscularis",
+       "sla": [
+        "processus muscularis cartilaginis arytenoideae"
+       ],
+       "spl": [
+        "wyrostek mięśniowy"
+       ],
+       "en": "Muscular process",
+       "sen": [
+        "Muscular process of arytenoid cartilage"
+       ]
+      },
+      {
+       "pl": "chrząstka rożkowata",
+       "la": "cartilago corniculata",
+       "en": "Corniculate cartilage"
+      },
+      {
+       "pl": "chrząstka klinowata",
+       "la": "cartilago cuneiformis",
+       "en": "Cuneiform cartilage"
+      },
+      {
+       "pl": "chrząstka nagłośniowa",
+       "la": "cartilago epiglottica",
+       "sla": [
+        "cartilago epiglottidis"
+       ],
+       "en": "Epiglottic cartilage"
+      },
+      {
+       "pl": "nagłośnia",
+       "la": "epiglottis",
+       "en": "Epiglottis"
+      },
+      {
+       "pl": "staw pierścienno-tarczowy",
+       "la": "articulatio cricothyroidea",
+       "sla": [
+        "articulatio cricothyreoidea"
+       ],
+       "en": "Cricothyroid joint"
+      },
+      {
+       "pl": "staw pierścienno-nalewkowy",
+       "la": "articulatio cricoarytenoidea",
+       "sla": [
+        "articulatio crico-arytenoidea"
+       ],
+       "en": "Crico-arytenoid joint",
+       "sen": [
+        "Cricoarytenoid joint"
+       ]
+      },
+      {
+       "pl": "błona tarczowo-gnykowa",
+       "la": "membrana thyrohyoidea",
+       "sla": [
+        "membrana thyreohyoidea"
+       ],
+       "en": "Thyrohyoid membrane"
+      },
+      {
+       "pl": "więzadło tarczowo-gnykowe pośrodkowe",
+       "la": "ligamentum thyrohyoideum medianum",
+       "sla": [
+        "ligamentum thyreohyoideum medianum"
+       ],
+       "en": "Median thyrohyoid ligament"
+      },
+      {
+       "pl": "błona włóknisto-sprężysta krtani",
+       "la": "membrana fibroelastica laryngis",
+       "en": "Fibro-elastic membrane of larynx",
+       "sen": [
+        "Fibroelastic membrane of larynx"
+       ]
+      },
+      {
+       "pl": "błona czworokątna",
+       "la": "membrana quadrangularis",
+       "en": "Quadrangular membrane"
+      },
+      {
+       "pl": "stożek sprężysty",
+       "la": "conus elasticus",
+       "en": "Conus elasticus",
+       "sen": [
+        "Cricovocal membrane"
+       ]
+      },
+      {
+       "pl": "więzadło głosowe",
+       "la": "ligamentum vocale",
+       "en": "Vocal ligament"
+      },
+      {
+       "pl": "więzadło przedsionkowe",
+       "la": "ligamentum vestibulare",
+       "spl": [
+        "więzadło kieszonki krtaniowej"
+       ],
+       "sla": [
+        "ligamentum ventriculare"
+       ],
+       "en": "Vestibular ligament"
+      },
+      {
+       "pl": "więzadło pierścienno-tarczowe",
+       "la": "ligamentum cricothyroideum",
+       "sla": [
+        "ligamentum cricothyreoideum",
+        "ligamentum cricothyroideum medianum"
+       ],
+       "spl": [
+        "więzadło pierścienno-tarczowe pośrodkowe"
+       ],
+       "en": "Median cricothyroid ligament",
+       "sen": [
+        "Cricothyroid ligament"
+       ]
+      },
+      {
+       "pl": "więzadło tarczowo-nagłośniowe",
+       "la": "ligamentum thyroepiglotticum",
+       "sla": [
+        "ligamentum thyreoepiglotticum",
+        "ligamentum thyreo-epiglotticum"
+       ],
+       "en": "Thyro-epiglottic ligament",
+       "sen": [
+        "Thyroepiglottic ligament"
+       ]
+      },
+      {
+       "pl": "więzadło pierścienno-tchawicze",
+       "la": "ligamentum cricotracheale",
+       "en": "Cricotracheal ligament"
+      }
+     ]
+    },
+    {
+     "id": "krtan-jama",
+     "name": "Krtań – jama, mięśnie, naczynia i nerwy",
+     "src": "s. 43–65, 81",
+     "items": [
+      {
+       "pl": "jama krtani",
+       "la": "cavum laryngis",
+       "sla": [
+        "cavitas laryngis"
+       ],
+       "en": "Laryngeal cavity"
+      },
+      {
+       "pl": "wejście do krtani",
+       "la": "aditus laryngis",
+       "en": "Laryngeal inlet"
+      },
+      {
+       "pl": "fałd nalewkowo-nagłośniowy",
+       "la": "plica aryepiglottica",
+       "sla": [
+        "plica ary-epiglottica"
+       ],
+       "en": "Ary-epiglottic fold",
+       "sen": [
+        "Aryepiglottic fold"
+       ]
+      },
+      {
+       "pl": "guzek rożkowaty",
+       "la": "tuberculum corniculatum",
+       "en": "Corniculate tubercle"
+      },
+      {
+       "pl": "guzek klinowaty",
+       "la": "tuberculum cuneiforme",
+       "en": "Cuneiform tubercle"
+      },
+      {
+       "pl": "wcięcie międzynalewkowe",
+       "la": "incisura interarytenoidea",
+       "en": "Interarytenoid notch"
+      },
+      {
+       "pl": "fałd międzynalewkowy",
+       "la": "plica interarytenoidea",
+       "en": "Interarytenoid fold"
+      },
+      {
+       "pl": "zachyłek gruszkowaty",
+       "la": "recessus piriformis",
+       "en": "Piriform recess",
+       "sen": [
+        "Piriform fossa",
+        "Piriform sinus"
+       ]
+      },
+      {
+       "pl": "przedsionek krtani",
+       "la": "vestibulum laryngis",
+       "en": "Laryngeal vestibule"
+      },
+      {
+       "pl": "fałd przedsionkowy",
+       "la": "plica vestibularis",
+       "spl": [
+        "fałd kieszonki krtaniowej"
+       ],
+       "sla": [
+        "plica ventricularis"
+       ],
+       "en": "Vestibular fold"
+      },
+      {
+       "pl": "szpara przedsionka",
+       "la": "rima vestibuli",
+       "en": "Rima vestibuli"
+      },
+      {
+       "pl": "kieszonka krtaniowa",
+       "la": "ventriculus laryngis",
+       "spl": [
+        "kieszonka krtani"
+       ],
+       "en": "Laryngeal ventricle"
+      },
+      {
+       "pl": "woreczek krtaniowy",
+       "la": "sacculus laryngis",
+       "spl": [
+        "woreczek krtani",
+        "przydatek kieszonki krtaniowej"
+       ],
+       "sla": [
+        "appendix ventriculi laryngis"
+       ],
+       "en": "Laryngeal saccule"
+      },
+      {
+       "pl": "fałd głosowy",
+       "la": "plica vocalis",
+       "en": "Vocal fold"
+      },
+      {
+       "pl": "głośnia",
+       "la": "glottis",
+       "en": "Glottis"
+      },
+      {
+       "pl": "szpara głośni",
+       "la": "rima glottidis",
+       "en": "Rima glottidis"
+      },
+      {
+       "pl": "część międzybłoniasta szpary głośni",
+       "la": "pars intermembranacea rimae glottidis",
+       "en": "Intermembranous part of rima glottidis"
+      },
+      {
+       "pl": "część międzychrząstkowa szpary głośni",
+       "la": "pars intercartilaginea rimae glottidis",
+       "en": "Intercartilaginous part of rima glottidis"
+      },
+      {
+       "pl": "jama podgłośniowa",
+       "la": "cavum infraglotticum",
+       "spl": [
+        "jama dolna krtani"
+       ],
+       "sla": [
+        "cavitas infraglottica"
+       ],
+       "en": "Infraglottic cavity"
+      },
+      {
+       "pl": "mięsień pierścienno-tarczowy",
+       "la": "musculus cricothyroideus",
+       "sla": [
+        "musculus cricothyreoideus"
+       ],
+       "en": "Cricothyroid muscle"
+      },
+      {
+       "pl": "mięsień pierścienno-nalewkowy tylny",
+       "la": "musculus cricoarytenoideus posterior",
+       "sla": [
+        "musculus crico-arytenoideus posterior"
+       ],
+       "en": "Posterior crico-arytenoid muscle",
+       "sen": [
+        "Posterior cricoarytenoid muscle"
+       ]
+      },
+      {
+       "pl": "mięsień pierścienno-nalewkowy boczny",
+       "la": "musculus cricoarytenoideus lateralis",
+       "sla": [
+        "musculus crico-arytenoideus lateralis"
+       ],
+       "en": "Lateral crico-arytenoid muscle",
+       "sen": [
+        "Lateral cricoarytenoid muscle"
+       ]
+      },
+      {
+       "pl": "mięsień tarczowo-nalewkowy",
+       "la": "musculus thyroarytenoideus",
+       "spl": [
+        "mięsień tarczowo-nalewkowy zewnętrzny"
+       ],
+       "sla": [
+        "musculus thyreoarytenoideus",
+        "musculus thyreoarytenoideus externus"
+       ],
+       "en": "Thyro-arytenoid muscle",
+       "sen": [
+        "Thyroarytenoid muscle"
+       ]
+      },
+      {
+       "pl": "mięsień głosowy",
+       "la": "musculus vocalis",
+       "en": "Vocalis muscle"
+      },
+      {
+       "pl": "mięsień nalewkowy",
+       "la": "musculus arytenoideus",
+       "en": "Arytenoid muscle"
+      },
+      {
+       "pl": "mięsień nalewkowy poprzeczny",
+       "la": "musculus arytenoideus transversus",
+       "en": "Transverse arytenoid muscle"
+      },
+      {
+       "pl": "mięsień nalewkowy skośny",
+       "la": "musculus arytenoideus obliquus",
+       "en": "Oblique arytenoid muscle"
+      },
+      {
+       "pl": "mięsień nalewkowo-nagłośniowy",
+       "la": "musculus aryepiglotticus",
+       "en": "Ary-epiglottic part of oblique arytenoid muscle",
+       "sen": [
+        "Aryepiglottic part of oblique arytenoid muscle",
+        "Aryepiglottic muscle",
+        "Ary-epiglottic muscle"
+       ]
+      },
+      {
+       "pl": "mięsień tarczowo-nagłośniowy",
+       "la": "musculus thyroepiglotticus",
+       "sla": [
+        "musculus thyreoepiglotticus"
+       ],
+       "en": "Thyro-epiglottic part of thyro-arytenoid muscle",
+       "sen": [
+        "Thyroepiglottic part of thyroarytenoid muscle",
+        "Thyroepiglottic muscle",
+        "Thyro-epiglottic muscle"
+       ]
+      },
+      {
+       "pl": "tętnica krtaniowa górna",
+       "la": "arteria laryngea superior",
+       "en": "Superior laryngeal artery"
+      },
+      {
+       "pl": "gałąź pierścienno-tarczowa tętnicy tarczowej górnej",
+       "la": "ramus cricothyroideus",
+       "sla": [
+        "ramus cricothyreoideus"
+       ],
+       "en": "Cricothyroid branch of superior thyroid artery",
+       "sen": [
+        "Cricothyroid branch"
+       ]
+      },
+      {
+       "pl": "tętnica krtaniowa dolna",
+       "la": "arteria laryngea inferior",
+       "en": "Inferior laryngeal artery"
+      },
+      {
+       "pl": "gałęzie tchawicze tętnicy tarczowej dolnej",
+       "la": "rami tracheales",
+       "m": 1,
+       "en": "Tracheal branches of inferior thyroid artery",
+       "sen": [
+        "Tracheal branches"
+       ]
+      },
+      {
+       "pl": "żyła krtaniowa górna",
+       "la": "vena laryngea superior",
+       "en": "Superior laryngeal vein"
+      },
+      {
+       "pl": "żyła krtaniowa dolna",
+       "la": "vena laryngea inferior",
+       "en": "Inferior laryngeal vein"
+      },
+      {
+       "pl": "nerw krtaniowy górny",
+       "la": "nervus laryngeus superior",
+       "en": "Superior laryngeal nerve"
+      },
+      {
+       "pl": "gałąź wewnętrzna nerwu krtaniowego górnego",
+       "la": "ramus internus nervi laryngei superioris",
+       "en": "Internal branch of superior laryngeal nerve"
+      },
+      {
+       "pl": "gałąź zewnętrzna nerwu krtaniowego górnego",
+       "la": "ramus externus nervi laryngei superioris",
+       "en": "External branch of superior laryngeal nerve"
+      },
+      {
+       "pl": "nerw krtaniowy wsteczny",
+       "la": "nervus laryngeus recurrens",
+       "en": "Recurrent laryngeal nerve"
+      },
+      {
+       "pl": "nerw krtaniowy dolny",
+       "la": "nervus laryngeus inferior",
+       "en": "Laryngeal branches of recurrent laryngeal nerve",
+       "sen": [
+        "Inferior laryngeal nerve"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tchawica",
+     "name": "Tchawica i drzewo oskrzelowe",
+     "src": "s. 66–81, 96–101",
+     "items": [
+      {
+       "pl": "tchawica",
+       "la": "trachea",
+       "en": "Trachea"
+      },
+      {
+       "pl": "chrząstki tchawicze",
+       "la": "cartilagines tracheales",
+       "m": 1,
+       "en": "Tracheal cartilages"
+      },
+      {
+       "pl": "więzadła obrączkowe tchawicy",
+       "la": "ligamenta anularia",
+       "sla": [
+        "ligamenta annularia"
+       ],
+       "m": 1,
+       "en": "Annular ligaments of trachea",
+       "sen": [
+        "Anular ligaments of trachea",
+        "Annular ligaments",
+        "Tracheal ligaments"
+       ]
+      },
+      {
+       "pl": "ściana błoniasta tchawicy",
+       "la": "paries membranaceus tracheae",
+       "en": "Membranous wall of trachea",
+       "sen": [
+        "Posterior wall of trachea"
+       ]
+      },
+      {
+       "pl": "mięsień tchawiczy",
+       "la": "musculus trachealis",
+       "en": "Trachealis muscle"
+      },
+      {
+       "pl": "rozdwojenie tchawicy",
+       "la": "bifurcatio tracheae",
+       "spl": [
+        "rozwidlenie tchawicy"
+       ],
+       "en": "Tracheal bifurcation"
+      },
+      {
+       "pl": "ostroga tchawicy",
+       "la": "carina tracheae",
+       "en": "Carina of trachea"
+      },
+      {
+       "pl": "drzewo oskrzelowe",
+       "la": "arbor bronchialis",
+       "en": "Tracheobronchial tree",
+       "sen": [
+        "Bronchial tree"
+       ]
+      },
+      {
+       "pl": "oskrzele główne prawe",
+       "la": "bronchus principalis dexter",
+       "en": "Right main bronchus"
+      },
+      {
+       "pl": "oskrzele główne lewe",
+       "la": "bronchus principalis sinister",
+       "en": "Left main bronchus"
+      },
+      {
+       "pl": "oskrzele płatowe górne prawe",
+       "la": "bronchus lobaris superior dexter",
+       "en": "Right superior lobar bronchus",
+       "sen": [
+        "Eparterial bronchus"
+       ]
+      },
+      {
+       "pl": "oskrzele płatowe środkowe",
+       "la": "bronchus lobaris medius",
+       "en": "Middle lobar bronchus",
+       "sen": [
+        "Right middle lobar bronchus"
+       ]
+      },
+      {
+       "pl": "oskrzele płatowe dolne prawe",
+       "la": "bronchus lobaris inferior dexter",
+       "en": "Right inferior lobar bronchus"
+      },
+      {
+       "pl": "oskrzele płatowe górne lewe",
+       "la": "bronchus lobaris superior sinister",
+       "en": "Left superior lobar bronchus"
+      },
+      {
+       "pl": "oskrzele płatowe dolne lewe",
+       "la": "bronchus lobaris inferior sinister",
+       "en": "Left inferior lobar bronchus"
+      },
+      {
+       "pl": "oskrzela segmentowe",
+       "la": "bronchi segmentales",
+       "m": 1,
+       "en": "Segmental bronchi",
+       "sen": [
+        "Tertiary bronchi"
+       ]
+      },
+      {
+       "pl": "oskrzeliki",
+       "la": "bronchioli",
+       "m": 1,
+       "en": "Bronchioles"
+      },
+      {
+       "pl": "oskrzeliki końcowe",
+       "la": "bronchioli terminales",
+       "m": 1,
+       "en": "~Terminal bronchioles"
+      },
+      {
+       "pl": "oskrzeliki oddechowe",
+       "la": "bronchioli respiratorii",
+       "m": 1,
+       "en": "~Respiratory bronchioles"
+      },
+      {
+       "pl": "przewodziki pęcherzykowe",
+       "la": "ductuli alveolares",
+       "m": 1,
+       "en": "~Alveolar ducts"
+      },
+      {
+       "pl": "woreczki pęcherzykowe",
+       "la": "sacculi alveolares",
+       "m": 1,
+       "en": "~Alveolar sacs"
+      },
+      {
+       "pl": "pęcherzyki płucne",
+       "la": "alveoli pulmonis",
+       "m": 1,
+       "en": "~Pulmonary alveoli"
+      }
+     ]
+    },
+    {
+     "id": "pluca",
+     "name": "Płuca",
+     "src": "s. 82–117",
+     "items": [
+      {
+       "pl": "płuco",
+       "la": "pulmo",
+       "en": "Lung"
+      },
+      {
+       "pl": "płuco prawe",
+       "la": "pulmo dexter",
+       "en": "Right lung"
+      },
+      {
+       "pl": "płuco lewe",
+       "la": "pulmo sinister",
+       "en": "Left lung"
+      },
+      {
+       "pl": "szczyt płuca",
+       "la": "apex pulmonis",
+       "spl": [
+        "wierzchołek płuca"
+       ],
+       "en": "Apex of lung"
+      },
+      {
+       "pl": "podstawa płuca",
+       "la": "basis pulmonis",
+       "en": "Base of lung"
+      },
+      {
+       "pl": "powierzchnia żebrowa płuca",
+       "la": "facies costalis pulmonis",
+       "en": "Costal surface of lung"
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa płuca",
+       "la": "facies medialis pulmonis",
+       "sla": [
+        "facies mediastinalis pulmonis",
+        "facies medialis",
+        "facies mediastinalis"
+       ],
+       "spl": [
+        "powierzchnia śródpiersiowa płuca"
+       ],
+       "en": "Medial surface of lung",
+       "sen": [
+        "Mediastinal surface of lung"
+       ]
+      },
+      {
+       "pl": "powierzchnia przeponowa płuca",
+       "la": "facies diaphragmatica pulmonis",
+       "en": "Diaphragmatic surface of lung"
+      },
+      {
+       "pl": "brzeg przedni płuca",
+       "la": "margo anterior pulmonis",
+       "en": "Anterior border of lung"
+      },
+      {
+       "pl": "brzeg dolny płuca",
+       "la": "margo inferior pulmonis",
+       "sla": [
+        "margo inferior"
+       ],
+       "en": "Inferior border of lung"
+      },
+      {
+       "pl": "wycisk sercowy",
+       "la": "impressio cardiaca",
+       "en": "Cardiac impression of lung",
+       "sen": [
+        "Cardiac impression"
+       ]
+      },
+      {
+       "pl": "wcięcie sercowe płuca lewego",
+       "la": "incisura cardiaca pulmonis sinistri",
+       "en": "Cardiac notch of left lung"
+      },
+      {
+       "pl": "języczek płuca lewego",
+       "la": "lingula",
+       "sla": [
+        "lingula pulmonis sinistri"
+       ],
+       "en": "Lingula of left lung",
+       "sen": [
+        "Lingula"
+       ]
+      },
+      {
+       "pl": "wnęka płuca",
+       "la": "hilus pulmonis",
+       "sla": [
+        "hilum pulmonis"
+       ],
+       "en": "Hilum of lung"
+      },
+      {
+       "pl": "korzeń płuca",
+       "la": "radix pulmonis",
+       "en": "Root of lung"
+      },
+      {
+       "pl": "szczelina skośna płuca",
+       "la": "fissura obliqua",
+       "sla": [
+        "fissura obliqua pulmonis"
+       ],
+       "spl": [
+        "szczelina skośna"
+       ],
+       "en": "Oblique fissure of lung",
+       "sen": [
+        "Oblique fissure"
+       ]
+      },
+      {
+       "pl": "szczelina pozioma płuca prawego",
+       "la": "fissura horizontalis pulmonis dextri",
+       "sla": [
+        "fissura horizontalis"
+       ],
+       "spl": [
+        "szczelina pozioma"
+       ],
+       "en": "Horizontal fissure of right lung",
+       "sen": [
+        "Horizontal fissure"
+       ]
+      },
+      {
+       "pl": "płat górny płuca",
+       "la": "lobus superior",
+       "en": "Superior lobe of lung",
+       "sen": [
+        "Superior lobe",
+        "Upper lobe of lung",
+        "Upper lobe"
+       ]
+      },
+      {
+       "pl": "płat środkowy płuca prawego",
+       "la": "lobus medius pulmonis dextri",
+       "en": "Middle lobe of right lung"
+      },
+      {
+       "pl": "płat dolny płuca",
+       "la": "lobus inferior",
+       "en": "Inferior lobe of lung",
+       "sen": [
+        "Inferior lobe",
+        "Lower lobe of lung",
+        "Lower lobe"
+       ]
+      },
+      {
+       "pl": "segmenty oskrzelowo-płucne",
+       "la": "segmenta bronchopulmonalia",
+       "m": 1,
+       "en": "Bronchopulmonary segments"
+      },
+      {
+       "pl": "zraziki płucne",
+       "la": "lobuli pulmonis",
+       "spl": [
+        "zraziki płuca"
+       ],
+       "m": 1,
+       "en": "Lobules of lung"
+      },
+      {
+       "pl": "grono",
+       "la": "acinus",
+       "spl": [
+        "gronko",
+        "grono płucne"
+       ],
+       "en": "~Pulmonary acinus",
+       "sen": [
+        "Acinus"
+       ]
+      },
+      {
+       "pl": "przegrody międzyzrazikowe",
+       "la": "septa interlobularia",
+       "m": 1,
+       "en": "~Interlobular septa"
+      },
+      {
+       "pl": "krezka płuca",
+       "la": "mesopneumonium",
+       "en": "~Mesopneumonium"
+      }
+     ]
+    },
+    {
+     "id": "pluca-naczynia",
+     "name": "Unaczynienie płuc i opłucna",
+     "src": "s. 118–128, 136–160",
+     "note": "Czynnościowe: tętnice i żyły płucne; odżywcze: gałęzie i żyły oskrzelowe.",
+     "items": [
+      {
+       "pl": "żyły płucne",
+       "la": "venae pulmonales",
+       "m": 1,
+       "en": "Pulmonary veins"
+      },
+      {
+       "pl": "żyła płucna prawa górna",
+       "la": "vena pulmonalis dextra superior",
+       "en": "Right superior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna prawa dolna",
+       "la": "vena pulmonalis dextra inferior",
+       "en": "Right inferior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna lewa górna",
+       "la": "vena pulmonalis sinistra superior",
+       "en": "Left superior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna lewa dolna",
+       "la": "vena pulmonalis sinistra inferior",
+       "en": "Left inferior pulmonary vein"
+      },
+      {
+       "pl": "gałęzie oskrzelowe aorty",
+       "la": "rami bronchiales",
+       "m": 1,
+       "en": "Bronchial branches of aorta",
+       "sen": [
+        "Bronchial branches"
+       ]
+      },
+      {
+       "pl": "żyły oskrzelowe",
+       "la": "venae bronchiales",
+       "m": 1,
+       "en": "Bronchial veins"
+      },
+      {
+       "pl": "splot płucny",
+       "la": "plexus pulmonalis",
+       "en": "Pulmonary plexus"
+      },
+      {
+       "pl": "węzły chłonne oskrzelowo-płucne",
+       "la": "nodi lymphatici bronchopulmonales",
+       "m": 1,
+       "en": "Bronchopulmonary nodes",
+       "sen": [
+        "Hilar nodes",
+        "Bronchopulmonary lymph nodes"
+       ]
+      },
+      {
+       "pl": "węzły chłonne tchawiczo-oskrzelowe górne",
+       "la": "nodi lymphatici tracheobronchiales superiores",
+       "m": 1,
+       "en": "Superior tracheobronchial nodes",
+       "sen": [
+        "Superior tracheobronchial lymph nodes"
+       ]
+      },
+      {
+       "pl": "opłucna",
+       "la": "pleura",
+       "en": "Pleura"
+      },
+      {
+       "pl": "opłucna płucna",
+       "la": "pleura pulmonalis",
+       "spl": [
+        "opłucna trzewna"
+       ],
+       "sla": [
+        "pleura visceralis"
+       ],
+       "en": "Visceral pleura",
+       "sen": [
+        "Pulmonary pleura"
+       ]
+      },
+      {
+       "pl": "opłucna ścienna",
+       "la": "pleura parietalis",
+       "en": "Parietal pleura"
+      },
+      {
+       "pl": "opłucna żebrowa",
+       "la": "pleura costalis",
+       "sla": [
+        "pars costalis pleurae parietalis"
+       ],
+       "spl": [
+        "część żebrowa opłucnej ściennej"
+       ],
+       "en": "Costal part of pleura",
+       "sen": [
+        "Costal pleura"
+       ]
+      },
+      {
+       "pl": "opłucna przeponowa",
+       "la": "pleura diaphragmatica",
+       "sla": [
+        "pars diaphragmatica pleurae parietalis"
+       ],
+       "spl": [
+        "część przeponowa opłucnej ściennej"
+       ],
+       "en": "Diaphragmatic part of pleura",
+       "sen": [
+        "Diaphragmatic pleura"
+       ]
+      },
+      {
+       "pl": "opłucna śródpiersiowa",
+       "la": "pleura mediastinalis",
+       "sla": [
+        "pars mediastinalis pleurae parietalis"
+       ],
+       "spl": [
+        "część śródpiersiowa opłucnej ściennej"
+       ],
+       "en": "Mediastinal part of pleura",
+       "sen": [
+        "Mediastinal pleura"
+       ]
+      },
+      {
+       "pl": "osklepek opłucnej",
+       "la": "cupula pleurae",
+       "spl": [
+        "kopuła opłucnej"
+       ],
+       "en": "Cervical pleura",
+       "sen": [
+        "Dome of pleura",
+        "Pleural cupula"
+       ]
+      },
+      {
+       "pl": "jama opłucnej",
+       "la": "cavum pleurae",
+       "sla": [
+        "cavitas pleuralis"
+       ],
+       "en": "Pleural cavity"
+      },
+      {
+       "pl": "zachyłek żebrowo-przeponowy",
+       "la": "recessus costodiaphragmaticus",
+       "en": "Costodiaphragmatic recess",
+       "sen": [
+        "Costophrenic sulcus"
+       ]
+      },
+      {
+       "pl": "zachyłek żebrowo-śródpiersiowy",
+       "la": "recessus costomediastinalis",
+       "en": "Costomediastinal recess"
+      },
+      {
+       "pl": "zachyłek przeponowo-śródpiersiowy",
+       "la": "recessus phrenicomediastinalis",
+       "en": "Phrenicomediastinal recess"
+      },
+      {
+       "pl": "więzadło płucne",
+       "la": "ligamentum pulmonale",
+       "en": "Pulmonary ligament"
+      },
+      {
+       "pl": "śródpiersie",
+       "la": "mediastinum",
+       "en": "Mediastinum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preparaty",
+   "name": "Na preparatach (źródło: bajers)",
+   "icon": "photo",
+   "h": "co widać na preparatach",
+   "lead": "Struktury podpisane na preparatach w bajersie (źródło: bajers), z nazwami z Bochenka. Na preparacie może być widać też inne struktury, których tu nie ma.",
+   "vol": "źródło: bajers",
+   "sections": [
+    {
+     "id": "prep-serce",
+     "name": "Serce, naczynia serca i osierdzie",
+     "src": "bajers, s. 2–6, 8–17, 88–89",
+     "items": [
+      {
+       "pl": "przedsionek prawy",
+       "la": "atrium dextrum",
+       "en": "Right atrium"
+      },
+      {
+       "pl": "przedsionek lewy",
+       "la": "atrium sinistrum",
+       "en": "Left atrium"
+      },
+      {
+       "pl": "uszko prawe",
+       "la": "auricula dextra",
+       "en": "Right auricle of heart",
+       "sen": [
+        "Right atrial appendage",
+        "Right auricle"
+       ]
+      },
+      {
+       "pl": "uszko lewe",
+       "la": "auricula sinistra",
+       "en": "Left auricle of heart",
+       "sen": [
+        "Left atrial appendage",
+        "Left auricle"
+       ]
+      },
+      {
+       "pl": "komora prawa",
+       "la": "ventriculus dexter",
+       "en": "Right ventricle"
+      },
+      {
+       "pl": "komora lewa",
+       "la": "ventriculus sinister",
+       "en": "Left ventricle"
+      },
+      {
+       "pl": "koniuszek serca",
+       "la": "apex cordis",
+       "en": "Apex of heart"
+      },
+      {
+       "pl": "stożek tętniczy",
+       "la": "conus arteriosus",
+       "en": "Conus arteriosus",
+       "sen": [
+        "Infundibulum of right ventricle",
+        "Pulmonary conus"
+       ]
+      },
+      {
+       "pl": "ujście przedsionkowo-komorowe prawe",
+       "la": "ostium atrioventriculare dextrum",
+       "en": "Right atrioventricular orifice"
+      },
+      {
+       "pl": "ujście przedsionkowo-komorowe lewe",
+       "la": "ostium atrioventriculare sinistrum",
+       "en": "Left atrioventricular orifice"
+      },
+      {
+       "pl": "przegroda międzykomorowa",
+       "la": "septum interventriculare",
+       "en": "Interventricular septum"
+      },
+      {
+       "pl": "część mięśniowa przegrody międzykomorowej",
+       "la": "pars muscularis septi interventricularis",
+       "en": "Muscular part of interventricular septum"
+      },
+      {
+       "pl": "beleczki mięśniowe",
+       "la": "trabeculae carneae",
+       "m": 1,
+       "en": "Trabeculae carneae"
+      },
+      {
+       "pl": "mięśnie brodawkowate",
+       "la": "musculi papillares",
+       "en": "Papillary muscles"
+      },
+      {
+       "pl": "struny ścięgniste",
+       "la": "chordae tendineae",
+       "m": 1,
+       "en": "Chordae tendineae",
+       "sen": [
+        "Tendinous cords"
+       ]
+      },
+      {
+       "pl": "zastawka trójdzielna",
+       "la": "valva tricuspidalis",
+       "spl": [
+        "zastawka przedsionkowo-komorowa prawa"
+       ],
+       "sla": [
+        "valva atrioventricularis dextra"
+       ],
+       "en": "Right atrioventricular valve",
+       "sen": [
+        "Tricuspid valve"
+       ]
+      },
+      {
+       "pl": "zastawka dwudzielna",
+       "la": "valva bicuspidalis",
+       "spl": [
+        "zastawka mitralna",
+        "zastawka przedsionkowo-komorowa lewa"
+       ],
+       "sla": [
+        "valva mitralis",
+        "valva atrioventricularis sinistra"
+       ],
+       "en": "Left atrioventricular valve",
+       "sen": [
+        "Mitral valve",
+        "Bicuspid valve"
+       ]
+      },
+      {
+       "pl": "zastawka aorty",
+       "la": "valva aortae",
+       "en": "Aortic valve"
+      },
+      {
+       "pl": "płatki półksiężycowate",
+       "la": "valvulae semilunares",
+       "m": 1,
+       "en": "Semilunar leaflets",
+       "sen": [
+        "Semilunar cusps"
+       ]
+      },
+      {
+       "pl": "łąkotka płatka półksiężycowatego",
+       "la": "lunula valvulae semilunaris",
+       "sla": [
+        "lunula"
+       ],
+       "spl": [
+        "łąkotka",
+        "obłączek płatka półksiężycowatego"
+       ],
+       "en": "Lunule of semilunar leaflet",
+       "sen": [
+        "Lunule of semilunar cusp",
+        "Lunule"
+       ]
+      },
+      {
+       "pl": "grudka płatka półksiężycowatego",
+       "la": "nodulus valvulae semilunaris",
+       "sla": [
+        "nodulus"
+       ],
+       "spl": [
+        "grudka"
+       ],
+       "en": "Nodule of semilunar leaflet",
+       "sen": [
+        "Nodule of semilunar cusp",
+        "Nodule"
+       ]
+      },
+      {
+       "pl": "śródsierdzie",
+       "la": "myocardium",
+       "en": "Myocardium"
+      },
+      {
+       "pl": "nasierdzie",
+       "la": "epicardium",
+       "en": "Epicardium"
+      },
+      {
+       "pl": "tętnica wieńcowa lewa",
+       "la": "arteria coronaria sinistra",
+       "en": "Left coronary artery"
+      },
+      {
+       "pl": "gałąź międzykomorowa przednia",
+       "la": "ramus interventricularis anterior",
+       "en": "Anterior interventricular artery",
+       "sen": [
+        "Anterior interventricular branch of left coronary artery",
+        "Anterior interventricular branch"
+       ]
+      },
+      {
+       "pl": "gałąź okalająca tętnicy wieńcowej lewej",
+       "la": "ramus circumflexus",
+       "sla": [
+        "ramus circumflexus arteriae coronariae sinistrae"
+       ],
+       "spl": [
+        "gałąź okalająca"
+       ],
+       "en": "Circumflex artery of heart",
+       "sen": [
+        "Circumflex branch of left coronary artery",
+        "Circumflex branch"
+       ]
+      },
+      {
+       "pl": "tętnica wieńcowa prawa",
+       "la": "arteria coronaria dextra",
+       "en": "Right coronary artery"
+      },
+      {
+       "pl": "gałąź międzykomorowa tylna",
+       "la": "ramus interventricularis posterior",
+       "en": "Inferior interventricular artery",
+       "sen": [
+        "Posterior interventricular artery",
+        "Inferior interventricular branch of right coronary artery",
+        "Posterior interventricular branch of right coronary artery",
+        "Posterior interventricular branch"
+       ]
+      },
+      {
+       "pl": "zatoka wieńcowa",
+       "la": "sinus coronarius",
+       "en": "Coronary sinus"
+      },
+      {
+       "pl": "osierdzie surowicze",
+       "la": "pericardium serosum",
+       "en": "Serous pericardium"
+      },
+      {
+       "pl": "blaszka ścienna osierdzia surowiczego",
+       "la": "lamina parietalis pericardii serosi",
+       "en": "Parietal layer of serous pericardium",
+       "sen": [
+        "Serous pericardium of pericardial sac"
+       ]
+      },
+      {
+       "pl": "blaszka trzewna osierdzia surowiczego",
+       "la": "lamina visceralis pericardii serosi",
+       "en": "Visceral layer of serous pericardium",
+       "sen": [
+        "Visceral pericardium"
+       ]
+      },
+      {
+       "pl": "zatoka poprzeczna osierdzia",
+       "la": "sinus transversus pericardii",
+       "en": "Transverse pericardial sinus"
+      },
+      {
+       "pl": "zatoka skośna osierdzia",
+       "la": "sinus obliquus pericardii",
+       "en": "Oblique pericardial sinus"
+      }
+     ]
+    },
+    {
+     "id": "prep-klatka",
+     "name": "Naczynia klatki piersiowej",
+     "src": "bajers, s. 2, 4–5, 7–11, 13, 16, 21, 23–25, 30, 88–91",
+     "items": [
+      {
+       "pl": "aorta wstępująca",
+       "la": "aorta ascendens",
+       "sla": [
+        "pars ascendens aortae"
+       ],
+       "en": "Ascending aorta"
+      },
+      {
+       "pl": "łuk aorty",
+       "la": "arcus aortae",
+       "en": "Aortic arch",
+       "sen": [
+        "Arch of aorta"
+       ]
+      },
+      {
+       "pl": "aorta zstępująca",
+       "la": "aorta descendens",
+       "sla": [
+        "pars descendens aortae"
+       ],
+       "en": "Descending aorta"
+      },
+      {
+       "pl": "aorta piersiowa",
+       "la": "aorta thoracica",
+       "sla": [
+        "pars thoracica aortae"
+       ],
+       "en": "Thoracic aorta",
+       "sen": [
+        "Descending thoracic aorta"
+       ]
+      },
+      {
+       "pl": "pień ramienno-głowowy",
+       "la": "truncus brachiocephalicus",
+       "sla": [
+        "arteria anonyma"
+       ],
+       "en": "Brachiocephalic trunk",
+       "sen": [
+        "Innominate artery"
+       ]
+      },
+      {
+       "pl": "tętnica podobojczykowa lewa",
+       "la": "arteria subclavia sinistra",
+       "en": "Left subclavian artery"
+      },
+      {
+       "pl": "pień płucny",
+       "la": "truncus pulmonalis",
+       "en": "Pulmonary trunk"
+      },
+      {
+       "pl": "tętnica płucna prawa",
+       "la": "arteria pulmonalis dextra",
+       "en": "Right pulmonary artery"
+      },
+      {
+       "pl": "tętnica płucna lewa",
+       "la": "arteria pulmonalis sinistra",
+       "en": "Left pulmonary artery"
+      },
+      {
+       "pl": "żyła płucna prawa górna",
+       "la": "vena pulmonalis dextra superior",
+       "en": "Right superior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna prawa dolna",
+       "la": "vena pulmonalis dextra inferior",
+       "en": "Right inferior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna lewa górna",
+       "la": "vena pulmonalis sinistra superior",
+       "en": "Left superior pulmonary vein"
+      },
+      {
+       "pl": "żyła płucna lewa dolna",
+       "la": "vena pulmonalis sinistra inferior",
+       "en": "Left inferior pulmonary vein"
+      },
+      {
+       "pl": "żyła główna górna",
+       "la": "vena cava superior",
+       "en": "Superior vena cava"
+      },
+      {
+       "pl": "żyła główna dolna",
+       "la": "vena cava inferior",
+       "en": "Inferior vena cava"
+      },
+      {
+       "pl": "żyła ramienno-głowowa prawa",
+       "la": "vena brachiocephalica dextra",
+       "sla": [
+        "vena anonyma dextra"
+       ],
+       "en": "Right brachiocephalic vein",
+       "sen": [
+        "Right innominate vein"
+       ]
+      },
+      {
+       "pl": "żyła ramienno-głowowa lewa",
+       "la": "vena brachiocephalica sinistra",
+       "sla": [
+        "vena anonyma sinistra"
+       ],
+       "en": "Left brachiocephalic vein",
+       "sen": [
+        "Left innominate vein"
+       ]
+      },
+      {
+       "pl": "żyła nieparzysta",
+       "la": "vena azygos",
+       "en": "Azygos vein"
+      },
+      {
+       "pl": "żyła nieparzysta krótka dodatkowa",
+       "la": "vena hemiazygos accessoria",
+       "en": "Accessory hemi-azygos vein",
+       "sen": [
+        "Accessory hemiazygos vein",
+        "Superior hemiazygos vein",
+        "Superior hemi-azygos vein"
+       ]
+      },
+      {
+       "pl": "tętnice międzyżebrowe tylne",
+       "la": "arteriae intercostales posteriores",
+       "m": 1,
+       "en": "Posterior intercostal arteries"
+      },
+      {
+       "pl": "żyły międzyżebrowe tylne",
+       "la": "venae intercostales posteriores",
+       "m": 1,
+       "en": "Posterior intercostal veins"
+      }
+     ]
+    },
+    {
+     "id": "prep-glowa-t",
+     "name": "Tętnice i żyły głowy i szyi, zatoki opony twardej",
+     "src": "bajers, s. 4, 53–58, 60–62, 64–68, 74–76, 78–81, 83–85, 87–89, 93, 95",
+     "items": [
+      {
+       "pl": "tętnica szyjna wspólna",
+       "la": "arteria carotis communis",
+       "sla": [
+        "arteria carotis communis sinistra"
+       ],
+       "spl": [
+        "tętnica szyjna wspólna lewa"
+       ],
+       "en": "Common carotid artery"
+      },
+      {
+       "pl": "zatoka tętnicy szyjnej",
+       "la": "sinus caroticus",
+       "spl": [
+        "zatoka szyjna"
+       ],
+       "en": "Carotid sinus"
+      },
+      {
+       "pl": "tętnica szyjna zewnętrzna",
+       "la": "arteria carotis externa",
+       "en": "External carotid artery"
+      },
+      {
+       "pl": "tętnica szyjna wewnętrzna",
+       "la": "arteria carotis interna",
+       "en": "Internal carotid artery"
+      },
+      {
+       "pl": "tętnica tarczowa górna",
+       "la": "arteria thyroidea superior",
+       "sla": [
+        "arteria thyreoidea superior"
+       ],
+       "en": "Superior thyroid artery"
+      },
+      {
+       "pl": "tętnica językowa",
+       "la": "arteria lingualis",
+       "en": "Lingual artery"
+      },
+      {
+       "pl": "tętnica twarzowa",
+       "la": "arteria facialis",
+       "en": "Facial artery",
+       "sen": [
+        "External maxillary artery"
+       ]
+      },
+      {
+       "pl": "tętnica szczękowa",
+       "la": "arteria maxillaris",
+       "en": "Maxillary artery",
+       "sen": [
+        "Internal maxillary artery"
+       ]
+      },
+      {
+       "pl": "tętnica kręgowa",
+       "la": "arteria vertebralis",
+       "en": "Vertebral artery"
+      },
+      {
+       "pl": "tętnica podstawna",
+       "la": "arteria basilaris",
+       "en": "Basilar artery"
+      },
+      {
+       "pl": "żyła twarzowa",
+       "la": "vena facialis",
+       "en": "Facial vein"
+      },
+      {
+       "pl": "żyła zażuchwowa",
+       "la": "vena retromandibularis",
+       "en": "Retromandibular vein"
+      },
+      {
+       "pl": "żyła szyjna wewnętrzna",
+       "la": "vena jugularis interna",
+       "en": "Internal jugular vein"
+      },
+      {
+       "pl": "żyła szyjna zewnętrzna",
+       "la": "vena jugularis externa",
+       "en": "External jugular vein"
+      },
+      {
+       "pl": "żyła podobojczykowa",
+       "la": "vena subclavia",
+       "en": "Subclavian vein"
+      },
+      {
+       "pl": "żyła pachowa",
+       "la": "vena axillaris",
+       "en": "Axillary vein"
+      },
+      {
+       "pl": "tętnica pachowa",
+       "la": "arteria axillaris",
+       "en": "Axillary artery"
+      },
+      {
+       "pl": "zatoka esowata",
+       "la": "sinus sigmoideus",
+       "en": "Sigmoid sinus"
+      },
+      {
+       "pl": "zatoka potyliczna",
+       "la": "sinus occipitalis",
+       "en": "Occipital sinus"
+      },
+      {
+       "pl": "zatoka poprzeczna",
+       "la": "sinus transversus",
+       "en": "Transverse sinus"
+      },
+      {
+       "pl": "spływ zatok",
+       "la": "confluens sinuum",
+       "en": "Confluence of sinuses"
+      },
+      {
+       "pl": "zatoka prosta",
+       "la": "sinus rectus",
+       "en": "Straight sinus"
+      }
+     ]
+    },
+    {
+     "id": "prep-brzuch",
+     "name": "Jama brzuszna i miednica (Tomek, kadłubek)",
+     "src": "bajers, s. 88, 90–92",
+     "items": [
+      {
+       "pl": "aorta brzuszna",
+       "la": "aorta abdominalis",
+       "sla": [
+        "pars abdominalis aortae"
+       ],
+       "en": "Abdominal aorta"
+      },
+      {
+       "pl": "tętnica przeponowa dolna",
+       "la": "arteria phrenica inferior",
+       "en": "Inferior phrenic artery"
+      },
+      {
+       "pl": "pień trzewny",
+       "la": "truncus coeliacus",
+       "en": "Coeliac trunk",
+       "sen": [
+        "Celiac trunk"
+       ]
+      },
+      {
+       "pl": "tętnica żołądkowa lewa",
+       "la": "arteria gastrica sinistra",
+       "en": "Left gastric artery"
+      },
+      {
+       "pl": "tętnica wątrobowa wspólna",
+       "la": "arteria hepatica communis",
+       "en": "Common hepatic artery"
+      },
+      {
+       "pl": "tętnica wątrobowa właściwa",
+       "la": "arteria hepatica propria",
+       "en": "Proper hepatic artery",
+       "sen": [
+        "Hepatic artery proper"
+       ]
+      },
+      {
+       "pl": "tętnica żołądkowo-dwunastnicza",
+       "la": "arteria gastroduodenalis",
+       "en": "Gastroduodenal artery"
+      },
+      {
+       "pl": "tętnica trzustkowo-dwunastnicza górna przednia",
+       "la": "arteria pancreaticoduodenalis superior anterior",
+       "en": "Anterior superior pancreaticoduodenal artery"
+      },
+      {
+       "pl": "tętnica śledzionowa",
+       "la": "arteria lienalis",
+       "sla": [
+        "arteria splenica"
+       ],
+       "en": "Splenic artery"
+      },
+      {
+       "pl": "żyła śledzionowa",
+       "la": "vena lienalis",
+       "sla": [
+        "vena splenica"
+       ],
+       "en": "Splenic vein",
+       "sen": [
+        "Lienal vein"
+       ]
+      },
+      {
+       "pl": "żyła wrotna",
+       "la": "vena portae",
+       "sla": [
+        "vena portae hepatis"
+       ],
+       "en": "Hepatic portal vein",
+       "sen": [
+        "Portal vein"
+       ]
+      },
+      {
+       "pl": "tętnica krezkowa górna",
+       "la": "arteria mesenterica superior",
+       "en": "Superior mesenteric artery"
+      },
+      {
+       "pl": "żyła krezkowa górna",
+       "la": "vena mesenterica superior",
+       "en": "Superior mesenteric vein"
+      },
+      {
+       "pl": "tętnica krezkowa dolna",
+       "la": "arteria mesenterica inferior",
+       "en": "Inferior mesenteric artery"
+      },
+      {
+       "pl": "tętnica nerkowa",
+       "la": "arteria renalis",
+       "en": "Renal artery"
+      },
+      {
+       "pl": "żyła nerkowa prawa",
+       "la": "vena renalis dextra",
+       "en": "Right renal vein"
+      },
+      {
+       "pl": "tętnica krzyżowa pośrodkowa",
+       "la": "arteria sacralis mediana",
+       "en": "Median sacral artery"
+      },
+      {
+       "pl": "tętnica biodrowa wspólna",
+       "la": "arteria iliaca communis",
+       "en": "Common iliac artery"
+      },
+      {
+       "pl": "żyła biodrowa wspólna",
+       "la": "vena iliaca communis",
+       "en": "Common iliac vein"
+      },
+      {
+       "pl": "tętnica biodrowa wewnętrzna",
+       "la": "arteria iliaca interna",
+       "en": "Internal iliac artery",
+       "sen": [
+        "Hypogastric artery"
+       ]
+      },
+      {
+       "pl": "tętnica biodrowa zewnętrzna",
+       "la": "arteria iliaca externa",
+       "en": "External iliac artery"
+      },
+      {
+       "pl": "tętnica jądrowa",
+       "la": "arteria testicularis",
+       "spl": [
+        "tętnica nasienna wewnętrzna"
+       ],
+       "sla": [
+        "arteria spermatica interna"
+       ],
+       "en": "Testicular artery",
+       "sen": [
+        "Internal spermatic artery"
+       ]
+      },
+      {
+       "pl": "tętnica nabrzuszna dolna",
+       "la": "arteria epigastrica inferior",
+       "spl": [
+        "tętnica nadbrzuszna dolna"
+       ],
+       "en": "Inferior epigastric artery"
+      },
+      {
+       "pl": "żyła nabrzuszna dolna",
+       "la": "vena epigastrica inferior",
+       "spl": [
+        "żyła nadbrzuszna dolna"
+       ],
+       "en": "Inferior epigastric vein"
+      },
+      {
+       "pl": "tętnica udowa",
+       "la": "arteria femoralis",
+       "en": "Femoral artery"
+      }
+     ]
+    },
+    {
+     "id": "prep-nos",
+     "name": "Nos, jama nosowa, zatoki przynosowe",
+     "src": "bajers, s. 59, 63, 69–73, 76–79, 82–83, 86–87",
+     "items": [
+      {
+       "pl": "koniec nosa",
+       "la": "apex nasi",
+       "en": "Apex of nose",
+       "spl": [
+        "wierzchołek nosa"
+       ]
+      },
+      {
+       "pl": "przegroda nosa",
+       "la": "septum nasi",
+       "en": "Nasal septum"
+      },
+      {
+       "pl": "część błoniasta przegrody nosa",
+       "la": "pars membranacea septi nasi",
+       "en": "Membranous part of nasal septum"
+      },
+      {
+       "pl": "przedsionek nosa",
+       "la": "vestibulum nasi",
+       "en": "Nasal vestibule"
+      },
+      {
+       "pl": "próg nosa",
+       "la": "limen nasi",
+       "en": "Limen nasi"
+      },
+      {
+       "pl": "małżowina nosowa górna",
+       "la": "concha nasalis superior",
+       "en": "Superior nasal concha",
+       "sen": [
+        "Superior nasal turbinate"
+       ]
+      },
+      {
+       "pl": "małżowina nosowa środkowa",
+       "la": "concha nasalis media",
+       "en": "Middle nasal concha",
+       "sen": [
+        "Middle nasal turbinate"
+       ]
+      },
+      {
+       "pl": "małżowina nosowa dolna",
+       "la": "concha nasalis inferior",
+       "en": "Inferior nasal concha",
+       "sen": [
+        "Inferior nasal turbinate"
+       ]
+      },
+      {
+       "pl": "przewód nosowy górny",
+       "la": "meatus nasi superior",
+       "en": "Superior nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy środkowy",
+       "la": "meatus nasi medius",
+       "en": "Middle nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy dolny",
+       "la": "meatus nasi inferior",
+       "en": "Inferior nasal meatus"
+      },
+      {
+       "pl": "przewód nosowy wspólny",
+       "la": "meatus nasi communis",
+       "en": "Common nasal meatus"
+      },
+      {
+       "pl": "przewód nosowo-gardłowy",
+       "la": "meatus nasopharyngeus",
+       "en": "Nasopharyngeal meatus"
+      },
+      {
+       "pl": "zachyłek klinowo-sitowy",
+       "la": "recessus sphenoethmoidalis",
+       "en": "Spheno-ethmoidal recess",
+       "sen": [
+        "Sphenoethmoidal recess"
+       ]
+      },
+      {
+       "pl": "lejek sitowy",
+       "la": "infundibulum ethmoidale",
+       "en": "Ethmoid infundibulum"
+      },
+      {
+       "pl": "rozwór półksiężycowaty",
+       "la": "hiatus semilunaris",
+       "en": "Semilunar hiatus"
+      },
+      {
+       "pl": "rozwór szczękowy",
+       "la": "hiatus maxillaris",
+       "en": "Maxillary hiatus"
+      },
+      {
+       "pl": "zatoka czołowa",
+       "la": "sinus frontalis",
+       "en": "Frontal sinus",
+       "sen": [
+        "Frontal paranasal sinus"
+       ]
+      },
+      {
+       "pl": "zatoka klinowa",
+       "la": "sinus sphenoidalis",
+       "en": "Sphenoidal sinus",
+       "sen": [
+        "Sphenoidal paranasal sinus",
+        "Sphenoid sinus"
+       ]
+      },
+      {
+       "pl": "zatoka szczękowa",
+       "la": "sinus maxillaris",
+       "en": "Maxillary sinus",
+       "sen": [
+        "Maxillary paranasal sinus"
+       ]
+      },
+      {
+       "pl": "komórki sitowe",
+       "la": "cellulae ethmoidales",
+       "en": "~Ethmoidal cells"
+      }
+     ]
+    },
+    {
+     "id": "prep-krtan-szk",
+     "name": "Krtań",
+     "src": "bajers, s. 33, 35–46, 49–53, 58, 93–95",
+     "items": [
+      {
+       "pl": "chrząstka tarczowata",
+       "la": "cartilago thyroidea",
+       "sla": [
+        "cartilago thyreoidea"
+       ],
+       "en": "Thyroid cartilage"
+      },
+      {
+       "pl": "płytka chrząstki tarczowatej",
+       "la": "lamina cartilaginis thyroideae",
+       "sla": [
+        "lamina cartilaginis thyreoideae"
+       ],
+       "spl": [
+        "blaszka chrząstki tarczowatej"
+       ],
+       "en": "Lamina of thyroid cartilage",
+       "sen": [
+        "Thyroid lamina"
+       ]
+      },
+      {
+       "pl": "wyniosłość krtaniowa",
+       "la": "prominentia laryngea",
+       "en": "Laryngeal prominence"
+      },
+      {
+       "pl": "wcięcie tarczowe górne",
+       "la": "incisura thyroidea superior",
+       "sla": [
+        "incisura thyreoidea superior"
+       ],
+       "en": "Superior thyroid notch"
+      },
+      {
+       "pl": "guzek tarczowy górny",
+       "la": "tuberculum thyroideum superius",
+       "en": "Superior thyroid tubercle"
+      },
+      {
+       "pl": "kresa skośna",
+       "la": "linea obliqua",
+       "en": "Oblique line of thyroid cartilage"
+      },
+      {
+       "pl": "róg górny chrząstki tarczowatej",
+       "la": "cornu superius cartilaginis thyroideae",
+       "sla": [
+        "cornu superius cartilaginis thyreoideae"
+       ],
+       "en": "Superior horn of thyroid cartilage"
+      },
+      {
+       "pl": "chrząstka pierścieniowata",
+       "la": "cartilago cricoidea",
+       "en": "Cricoid cartilage"
+      },
+      {
+       "pl": "łuk chrząstki pierścieniowatej",
+       "la": "arcus cartilaginis cricoideae",
+       "en": "Arch of cricoid cartilage"
+      },
+      {
+       "pl": "płytka chrząstki pierścieniowatej",
+       "la": "lamina cartilaginis cricoideae",
+       "spl": [
+        "blaszka chrząstki pierścieniowatej"
+       ],
+       "en": "Lamina of cricoid cartilage"
+      },
+      {
+       "pl": "błona tarczowo-gnykowa",
+       "la": "membrana thyrohyoidea",
+       "sla": [
+        "membrana thyreohyoidea"
+       ],
+       "en": "Thyrohyoid membrane"
+      },
+      {
+       "pl": "więzadło tarczowo-gnykowe pośrodkowe",
+       "la": "ligamentum thyrohyoideum medianum",
+       "sla": [
+        "ligamentum thyreohyoideum medianum"
+       ],
+       "en": "Median thyrohyoid ligament"
+      },
+      {
+       "pl": "więzadło tarczowo-gnykowe boczne",
+       "la": "ligamentum thyrohyoideum laterale",
+       "en": "Lateral thyrohyoid ligament"
+      },
+      {
+       "pl": "więzadło pierścienno-tarczowe",
+       "la": "ligamentum cricothyroideum",
+       "sla": [
+        "ligamentum cricothyreoideum",
+        "ligamentum cricothyroideum medianum"
+       ],
+       "spl": [
+        "więzadło pierścienno-tarczowe pośrodkowe"
+       ],
+       "en": "Median cricothyroid ligament",
+       "sen": [
+        "Cricothyroid ligament"
+       ]
+      },
+      {
+       "pl": "więzadło pierścienno-tchawicze",
+       "la": "ligamentum cricotracheale",
+       "en": "Cricotracheal ligament"
+      },
+      {
+       "pl": "błona czworokątna",
+       "la": "membrana quadrangularis",
+       "en": "Quadrangular membrane"
+      },
+      {
+       "pl": "stożek sprężysty",
+       "la": "conus elasticus",
+       "en": "Conus elasticus",
+       "sen": [
+        "Cricovocal membrane"
+       ]
+      },
+      {
+       "pl": "nagłośnia",
+       "la": "epiglottis",
+       "en": "Epiglottis"
+      },
+      {
+       "pl": "guzek nagłośniowy",
+       "la": "tuberculum epiglotticum",
+       "en": "Epiglottic tubercle"
+      },
+      {
+       "pl": "dołek nagłośniowy",
+       "la": "vallecula epiglottica",
+       "en": "Epiglottic vallecula"
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy pośrodkowy",
+       "la": "plica glossoepiglottica mediana",
+       "en": "Median glosso-epiglottic fold"
+      },
+      {
+       "pl": "fałd językowo-nagłośniowy boczny",
+       "la": "plica glossoepiglottica lateralis",
+       "en": "Lateral glosso-epiglottic fold"
+      },
+      {
+       "pl": "fałd nalewkowo-nagłośniowy",
+       "la": "plica aryepiglottica",
+       "sla": [
+        "plica ary-epiglottica"
+       ],
+       "en": "Ary-epiglottic fold",
+       "sen": [
+        "Aryepiglottic fold"
+       ]
+      },
+      {
+       "pl": "guzek klinowaty",
+       "la": "tuberculum cuneiforme",
+       "en": "Cuneiform tubercle"
+      },
+      {
+       "pl": "guzek rożkowaty",
+       "la": "tuberculum corniculatum",
+       "en": "Corniculate tubercle"
+      },
+      {
+       "pl": "wcięcie międzynalewkowe",
+       "la": "incisura interarytenoidea",
+       "en": "Interarytenoid notch"
+      },
+      {
+       "pl": "zachyłek gruszkowaty",
+       "la": "recessus piriformis",
+       "en": "Piriform recess",
+       "sen": [
+        "Piriform fossa",
+        "Piriform sinus"
+       ]
+      },
+      {
+       "pl": "jama krtani",
+       "la": "cavum laryngis",
+       "sla": [
+        "cavitas laryngis"
+       ],
+       "en": "Laryngeal cavity"
+      },
+      {
+       "pl": "szpara przedsionka",
+       "la": "rima vestibuli",
+       "en": "Rima vestibuli"
+      },
+      {
+       "pl": "fałd przedsionkowy",
+       "la": "plica vestibularis",
+       "spl": [
+        "fałd kieszonki krtaniowej"
+       ],
+       "sla": [
+        "plica ventricularis"
+       ],
+       "en": "Vestibular fold"
+      },
+      {
+       "pl": "kieszonka krtaniowa",
+       "la": "ventriculus laryngis",
+       "spl": [
+        "kieszonka krtani"
+       ],
+       "en": "Laryngeal ventricle"
+      },
+      {
+       "pl": "jama pośrednia krtani",
+       "la": "cavum laryngis intermedium",
+       "en": "~Intermediate laryngeal cavity"
+      },
+      {
+       "pl": "fałd głosowy",
+       "la": "plica vocalis",
+       "en": "Vocal fold"
+      },
+      {
+       "pl": "szpara głośni",
+       "la": "rima glottidis",
+       "en": "Rima glottidis"
+      },
+      {
+       "pl": "jama podgłośniowa",
+       "la": "cavum infraglotticum",
+       "spl": [
+        "jama dolna krtani"
+       ],
+       "sla": [
+        "cavitas infraglottica"
+       ],
+       "en": "Infraglottic cavity"
+      },
+      {
+       "pl": "mięsień pierścienno-tarczowy",
+       "la": "musculus cricothyroideus",
+       "sla": [
+        "musculus cricothyreoideus"
+       ],
+       "en": "Cricothyroid muscle"
+      },
+      {
+       "pl": "mięsień pierścienno-nalewkowy tylny",
+       "la": "musculus cricoarytenoideus posterior",
+       "sla": [
+        "musculus crico-arytenoideus posterior"
+       ],
+       "en": "Posterior crico-arytenoid muscle",
+       "sen": [
+        "Posterior cricoarytenoid muscle"
+       ]
+      },
+      {
+       "pl": "mięsień nalewkowy poprzeczny",
+       "la": "musculus arytenoideus transversus",
+       "en": "Transverse arytenoid muscle"
+      },
+      {
+       "pl": "mięsień nalewkowy skośny",
+       "la": "musculus arytenoideus obliquus",
+       "en": "Oblique arytenoid muscle"
+      }
+     ]
+    },
+    {
+     "id": "prep-tchawica",
+     "name": "Tchawica, oskrzela, płuca i opłucna",
+     "src": "bajers, s. 19–31, 34–35, 47–48, 88–89",
+     "items": [
+      {
+       "pl": "tchawica",
+       "la": "trachea",
+       "en": "Trachea"
+      },
+      {
+       "pl": "chrząstki tchawicze",
+       "la": "cartilagines tracheales",
+       "m": 1,
+       "en": "Tracheal cartilages"
+      },
+      {
+       "pl": "więzadła obrączkowe tchawicy",
+       "la": "ligamenta anularia",
+       "sla": [
+        "ligamenta annularia"
+       ],
+       "m": 1,
+       "en": "Annular ligaments of trachea",
+       "sen": [
+        "Anular ligaments of trachea",
+        "Annular ligaments",
+        "Tracheal ligaments"
+       ]
+      },
+      {
+       "pl": "ściana błoniasta tchawicy",
+       "la": "paries membranaceus tracheae",
+       "en": "Membranous wall of trachea",
+       "sen": [
+        "Posterior wall of trachea"
+       ]
+      },
+      {
+       "pl": "mięsień tchawiczy",
+       "la": "musculus trachealis",
+       "en": "Trachealis muscle"
+      },
+      {
+       "pl": "rozdwojenie tchawicy",
+       "la": "bifurcatio tracheae",
+       "spl": [
+        "rozwidlenie tchawicy"
+       ],
+       "en": "Tracheal bifurcation"
+      },
+      {
+       "pl": "ostroga tchawicy",
+       "la": "carina tracheae",
+       "en": "Carina of trachea"
+      },
+      {
+       "pl": "oskrzele główne prawe",
+       "la": "bronchus principalis dexter",
+       "en": "Right main bronchus"
+      },
+      {
+       "pl": "oskrzele główne lewe",
+       "la": "bronchus principalis sinister",
+       "en": "Left main bronchus"
+      },
+      {
+       "pl": "oskrzele nadtętnicze",
+       "la": "bronchus eparterialis",
+       "en": "~Eparterial bronchus"
+      },
+      {
+       "pl": "oskrzela podtętnicze",
+       "la": "bronchi hyparteriales",
+       "en": "~Hyparterial bronchi"
+      },
+      {
+       "pl": "oskrzela płatowe",
+       "la": "bronchi lobares",
+       "en": "Lobar bronchi"
+      },
+      {
+       "pl": "oskrzele płatowe górne prawe",
+       "la": "bronchus lobaris superior dexter",
+       "en": "Right superior lobar bronchus",
+       "sen": [
+        "Eparterial bronchus"
+       ]
+      },
+      {
+       "pl": "oskrzele płatowe środkowe",
+       "la": "bronchus lobaris medius",
+       "en": "Middle lobar bronchus",
+       "sen": [
+        "Right middle lobar bronchus"
+       ]
+      },
+      {
+       "pl": "oskrzele płatowe dolne prawe",
+       "la": "bronchus lobaris inferior dexter",
+       "en": "Right inferior lobar bronchus"
+      },
+      {
+       "pl": "oskrzele płatowe górne lewe",
+       "la": "bronchus lobaris superior sinister",
+       "en": "Left superior lobar bronchus"
+      },
+      {
+       "pl": "oskrzele płatowe dolne lewe",
+       "la": "bronchus lobaris inferior sinister",
+       "en": "Left inferior lobar bronchus"
+      },
+      {
+       "pl": "oskrzela segmentowe",
+       "la": "bronchi segmentales",
+       "m": 1,
+       "en": "Segmental bronchi",
+       "sen": [
+        "Tertiary bronchi"
+       ]
+      },
+      {
+       "pl": "płuco prawe",
+       "la": "pulmo dexter",
+       "en": "Right lung"
+      },
+      {
+       "pl": "płuco lewe",
+       "la": "pulmo sinister",
+       "en": "Left lung"
+      },
+      {
+       "pl": "szczyt płuca",
+       "la": "apex pulmonis",
+       "spl": [
+        "wierzchołek płuca"
+       ],
+       "en": "Apex of lung"
+      },
+      {
+       "pl": "podstawa płuca",
+       "la": "basis pulmonis",
+       "en": "Base of lung"
+      },
+      {
+       "pl": "powierzchnia przeponowa płuca",
+       "la": "facies diaphragmatica pulmonis",
+       "en": "Diaphragmatic surface of lung"
+      },
+      {
+       "pl": "brzeg przedni płuca",
+       "la": "margo anterior pulmonis",
+       "en": "Anterior border of lung"
+      },
+      {
+       "pl": "brzeg tylny płuca",
+       "la": "margo posterior pulmonis",
+       "en": "~Posterior border of lung"
+      },
+      {
+       "pl": "brzeg dolny płuca",
+       "la": "margo inferior pulmonis",
+       "sla": [
+        "margo inferior"
+       ],
+       "en": "Inferior border of lung"
+      },
+      {
+       "pl": "płat górny płuca",
+       "la": "lobus superior",
+       "en": "Superior lobe of lung",
+       "sen": [
+        "Superior lobe",
+        "Upper lobe of lung",
+        "Upper lobe"
+       ]
+      },
+      {
+       "pl": "płat środkowy płuca prawego",
+       "la": "lobus medius pulmonis dextri",
+       "en": "Middle lobe of right lung"
+      },
+      {
+       "pl": "płat dolny płuca",
+       "la": "lobus inferior",
+       "en": "Inferior lobe of lung",
+       "sen": [
+        "Inferior lobe",
+        "Lower lobe of lung",
+        "Lower lobe"
+       ]
+      },
+      {
+       "pl": "szczelina skośna płuca",
+       "la": "fissura obliqua",
+       "sla": [
+        "fissura obliqua pulmonis"
+       ],
+       "spl": [
+        "szczelina skośna"
+       ],
+       "en": "Oblique fissure of lung",
+       "sen": [
+        "Oblique fissure"
+       ]
+      },
+      {
+       "pl": "szczelina pozioma płuca prawego",
+       "la": "fissura horizontalis pulmonis dextri",
+       "sla": [
+        "fissura horizontalis"
+       ],
+       "spl": [
+        "szczelina pozioma"
+       ],
+       "en": "Horizontal fissure of right lung",
+       "sen": [
+        "Horizontal fissure"
+       ]
+      },
+      {
+       "pl": "języczek płuca lewego",
+       "la": "lingula",
+       "sla": [
+        "lingula pulmonis sinistri"
+       ],
+       "en": "Lingula of left lung",
+       "sen": [
+        "Lingula"
+       ]
+      },
+      {
+       "pl": "więzadło płucne",
+       "la": "ligamentum pulmonale",
+       "en": "Pulmonary ligament"
+      },
+      {
+       "pl": "opłucna płucna",
+       "la": "pleura pulmonalis",
+       "spl": [
+        "opłucna trzewna"
+       ],
+       "sla": [
+        "pleura visceralis"
+       ],
+       "en": "Visceral pleura",
+       "sen": [
+        "Pulmonary pleura"
+       ]
+      },
+      {
+       "pl": "opłucna ścienna",
+       "la": "pleura parietalis",
+       "en": "Parietal pleura"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

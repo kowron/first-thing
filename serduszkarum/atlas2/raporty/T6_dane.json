@@ -1,0 +1,661 @@
+[
+ {
+  "id": "aorta-brzuszna",
+  "pole": "s",
+  "jest": "365–374",
+  "ma_byc": "365–374, 390",
+  "strona": "365–390",
+  "ok": false,
+  "uwaga_K4": "dodać położenie aorty brzusznej s. 247–248 – wpis w K4_dane.json"
+ },
+ {
+  "id": "pien-trzewny",
+  "pole": "s",
+  "jest": "374–380",
+  "ma_byc": "374–379",
+  "strona": "374–379",
+  "ok": true
+ },
+ {
+  "id": "t-krezkowa-gorna",
+  "pole": "s",
+  "jest": "380–390",
+  "ma_byc": "380–384",
+  "strona": "380–384",
+  "ok": true
+ },
+ {
+  "id": "t-krezkowa-dolna",
+  "pole": "s",
+  "jest": "380–390",
+  "ma_byc": "387–388",
+  "strona": "387–388",
+  "ok": true
+ },
+ {
+  "id": "t-przeponowa-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "366–368",
+  "strona": "366–368",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "368",
+  "strona": "368",
+  "ok": true
+ },
+ {
+  "id": "tt-ledzwiowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "368–369",
+  "strona": "368–369",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "369",
+  "strona": "369",
+  "ok": true
+ },
+ {
+  "id": "t-nerkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "369–371",
+  "strona": "369–371",
+  "ok": true
+ },
+ {
+  "id": "t-jadrowa-t-jajnikowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "371–373",
+  "strona": "371–373",
+  "ok": true
+ },
+ {
+  "id": "t-krzyzowa-posrodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "390–391",
+  "strona": "390–391",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowa-lewa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "374–375",
+  "strona": "374–375",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wspolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "375–378",
+  "strona": "375–378",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowa-prawa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa--g-prawa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376, 378",
+  "strona": "376, 378",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa--g-lewa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-pecherzykowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376–378",
+  "strona": "376–378",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-dwunastnicza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-prawa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "377",
+  "strona": "377",
+  "ok": true
+ },
+ {
+  "id": "tt-trzustkowo-dwunastnicze-gorne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "376–377",
+  "strona": "376–377",
+  "ok": true
+ },
+ {
+  "id": "t-sledzionowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "378–379",
+  "strona": "378–379",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-lewa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "379",
+  "strona": "379",
+  "ok": true
+ },
+ {
+  "id": "tt-zoladkowe-krotkie",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "378",
+  "strona": "378",
+  "ok": true
+ },
+ {
+  "id": "gg-trzustkowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "378",
+  "strona": "378",
+  "ok": true
+ },
+ {
+  "id": "t-trzustkowo-dwunastnicza-dolna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "382",
+  "strona": "382",
+  "ok": true
+ },
+ {
+  "id": "tt-jelita-czczego-i-kretego",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "380–382",
+  "strona": "380–382",
+  "ok": true
+ },
+ {
+  "id": "t-kretniczo-okreznicza",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "383–384",
+  "strona": "383–384",
+  "ok": true
+ },
+ {
+  "id": "t-wyrostka-robaczkowego",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "384",
+  "strona": "384",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-prawa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "383",
+  "strona": "383",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-srodkowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "382–383",
+  "strona": "382–383",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-lewa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "388",
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "tt-esicze",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "388",
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-gorna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "388",
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-przeponowa-dolna",
+  "pole": "i",
+  "jest": "Odchodzi na wysokości Th12.",
+  "ma_byc": "Para tętnic, z aorty na wysokości Th12, tuż poniżej rozworu aortowego i powyżej pnia trzewnego. Po dolnej stronie części lędźwiowej przepony ku górze, do przodu i w bok: prawa za ż. główną dolną, lewa często za przełykiem. Gałąź boczna idzie do części żebrowej, przyśrodkowa do środka ścięgnistego. Oddaje t. nadnerczową górną.",
+  "strona": "366–368",
+  "ok": true
+ },
+ {
+  "id": "tt-ledzwiowe",
+  "pole": "i",
+  "jest": "4 pary (I–IV), z tylnej powierzchni aorty.",
+  "ma_byc": "Zwykle 4 pary (I–IV), z tylnej powierzchni aorty, pod kątem prostym. Biegną w bok po trzonach L1–L4, za m. lędźwiowym większym i za m. czworobocznym lędźwi (dolna często przed nim), potem między mięśniami brzucha. Prawe nieco dłuższe, za ż. główną dolną. Każda oddaje silną g. grzbietową, a ta g. rdzeniową.",
+  "strona": "368",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-gorna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Od początkowej części t. przeponowej dolnej do górnego brzegu nadnercza; często kilka tętniczek zamiast jednej.",
+  "strona": "368",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-srodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z bocznej ściany aorty, zwykle między początkiem pnia trzewnego a t. krezkowej górnej. Biegnie na odnodze przepony do przyśrodkowego brzegu nadnercza; prawa dłuższa, za ż. główną dolną.",
+  "strona": "369",
+  "ok": true
+ },
+ {
+  "id": "t-nerkowa",
+  "pole": "i",
+  "jest": "Z bocznego obwodu aorty, na wysokości chrząstki L1/L2; 1–2 cm poniżej t. krezkowej górnej. Prawa dłuższa niż lewa.",
+  "ma_byc": "Z bocznego obwodu aorty, na wysokości chrząstki L1/L2, 1–2 cm poniżej t. krezkowej górnej; 6–8 mm średnicy. Prawa dłuższa niż lewa, biegnie za ż. główną dolną. Gałęzie boczne: t. nadnerczowa dolna, gg. moczowodowe, gg. torebki tłuszczowej; we wnęce dzieli się na gałęzie przed i za miedniczką nerkową.",
+  "strona": "369–370",
+  "ok": true
+ },
+ {
+  "id": "t-jadrowa-t-jajnikowa",
+  "pole": "i",
+  "jest": "Z przedniego obwodu, poniżej tt. nerkowych (L2–L3); długa i cienka.",
+  "ma_byc": "Z przedniego obwodu aorty, poniżej tt. nerkowych (L2, rzadziej L3); długa i cienka. Na m. lędźwiowym większym, krzyżuje moczowód od przodu. T. jądrowa idzie przez kanał pachwinowy do moszny; t. jajnikowa jest krótsza, wstępuje do miednicy małej w więzadle wieszadłowym jajnika.",
+  "strona": "371–372",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wspolna",
+  "pole": "i",
+  "jest": "Dzieli się na 2 gałęzie końcowe.",
+  "ma_byc": "Ok. 3,5 cm; poziomo z lewa na prawo wzdłuż górnego brzegu trzustki, w stronę odźwiernika. Dzieli się na t. wątrobową właściwą i t. żołądkowo-dwunastniczą.",
+  "strona": "375",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa",
+  "pole": "i",
+  "jest": "W więzadle wątrobowo-dwunastniczym; we wnęce wątroby dzieli się na gałąź prawą i lewą.",
+  "ma_byc": "Do 2–2,5 cm; w więzadle wątrobowo-dwunastniczym, po lewej stronie przewodu żółciowego wspólnego i do przodu od ż. wrotnej. Oddaje t. żołądkową prawą, w okolicy wnęki wątroby dzieli się na gałąź prawą i lewą.",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowa-prawa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Słabsza od lewej; odchodzi w pobliżu odźwiernika i biegnie wzdłuż krzywizny mniejszej, między blaszkami sieci mniejszej.",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa--g-prawa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Dłuższa; do płata prawego i czworobocznego. Najczęściej biegnie za przewodem wątrobowym wspólnym. Zwykle oddaje t. pęcherzykową.",
+  "strona": "376, 378",
+  "ok": true
+ },
+ {
+  "id": "t-watrobowa-wlasciwa--g-lewa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Krótsza; do lewego płata wątroby.",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-pecherzykowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Do szyjki pęcherzyka żółciowego; dzieli się na gałąź powierzchowną i głęboką.",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-dwunastnicza",
+  "pole": "i",
+  "jest": "Za częścią górną dwunastnicy.",
+  "ma_byc": "W dół za częścią górną dwunastnicy; przy jej dolnym brzegu dzieli się na t. trzustkowo-dwunastniczą górną przednią i t. żołądkowo-sieciową prawą. Wcześniej oddaje t. trzustkowo-dwunastniczą górną tylną.",
+  "strona": "376",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-prawa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Między przednimi blaszkami sieci większej, wzdłuż krzywizny większej (1–2 cm od niej), z prawa na lewo. Gałęzie do żołądka i do sieci większej.",
+  "strona": "377",
+  "ok": true
+ },
+ {
+  "id": "t-sledzionowa",
+  "pole": "i",
+  "jest": "Do śledziony.",
+  "ma_byc": "Najsilniejsza gałąź pnia trzewnego. Poziomo i silnie wężowato z prawa na lewo przy górnym brzegu trzustki, na końcu na przedniej powierzchni jej ogona; w więzadle przeponowo-śledzionowym dochodzi do śledziony i dzieli się na 5–8 gałęzi.",
+  "strona": "378",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-lewa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z końca t. śledzionowej albo z jednej z jej dolnych gałęzi końcowych; w więzadle żołądkowo-śledzionowym do krzywizny większej, wzdłuż niej z lewa na prawo.",
+  "strona": "379",
+  "ok": true
+ },
+ {
+  "id": "tt-zoladkowe-krotkie",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zmienna liczba; w więzadle żołądkowo-przeponowym, przeważnie do dna żołądka.",
+  "strona": "378",
+  "ok": true
+ },
+ {
+  "id": "gg-trzustkowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Liczne, do trzonu i ogona trzustki. Największa, blisko początku t. śledzionowej, to t. trzustkowa wielka.",
+  "strona": "378",
+  "ok": true
+ },
+ {
+  "id": "t-trzustkowo-dwunastnicza-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Pierwsza gałąź z prawego obwodu t. krezkowej górnej, na dolnym brzegu trzustki. Zwykle od razu dzieli się na gałąź przednią i tylną, przed i za głową trzustki; łączą się z tt. trzustkowo-dwunastniczymi górnymi.",
+  "strona": "382",
+  "ok": true
+ },
+ {
+  "id": "t-krezkowa-gorna",
+  "pole": "i",
+  "jest": "Na wysokości L1, tuż poniżej pnia trzewnego. Zaopatruje jelito cienkie (bez bliższej połowy dwunastnicy), jelito ślepe, okrężnicę wstępującą i ok. 2/3 poprzecznej.",
+  "ma_byc": "Z przedniego obwodu aorty na wysokości L1, tuż poniżej pnia trzewnego. Biegnie za trzustką, przez jej wcięcie, przed częścią dolną dwunastnicy, do krezki jelita cienkiego; kończy się w dole biodrowym prawym. Zaopatruje jelito cienkie (bez bliższej połowy dwunastnicy), jelito ślepe, okrężnicę wstępującą i ok. 2/3 poprzecznej.",
+  "strona": "380",
+  "ok": true
+ },
+ {
+  "id": "tt-jelita-czczego-i-kretego",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "10–18 tętnic z lewego obwodu t. krezkowej górnej, w krezce jelita cienkiego. Łączą się w 2–5 pięter łuków; z ostatniego odchodzą krótkie tętniczki do jelita, które się już nie zespalają.",
+  "strona": "380–382",
+  "ok": true
+ },
+ {
+  "id": "t-kretniczo-okreznicza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Najniższa gałąź prawego obwodu; zaotrzewnowo w dół i w prawo. 4–5 cm przed kątem krętniczo-kątniczym dzieli się na 5 gałęzi: okrężniczą, jelita krętego, przednią i tylną jelita ślepego oraz t. wyrostka robaczkowego.",
+  "strona": "383–384",
+  "ok": false,
+  "uwaga_K4": "książka: „kąt krętniczo-okrężniczy” (nie krętniczo-kątniczy) – poprawiony tekst w K4_dane.json"
+ },
+ {
+  "id": "t-wyrostka-robaczkowego",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Często od gałęzi tylnej jelita ślepego; krzyżuje jelito kręte od tyłu i biegnie w krezeczce wyrostka robaczkowego.",
+  "strona": "384",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-prawa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Poprzecznie w prawo, zaotrzewnowo, do środkowej części okrężnicy wstępującej; dzieli się na gałąź wstępującą i zstępującą.",
+  "strona": "383",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-srodkowa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieco poniżej t. trzustkowo-dwunastniczej dolnej; od razu wchodzi do krezki okrężnicy poprzecznej i dzieli się na gałąź prawą i lewą. Zaopatruje początkowe 2/3 okrężnicy poprzecznej.",
+  "strona": "382–383",
+  "ok": true
+ },
+ {
+  "id": "t-krezkowa-dolna",
+  "pole": "i",
+  "jest": "Na wysokości dolnej połowy L3. Zaopatruje lewą część okrężnicy i większość odbytnicy.",
+  "ma_byc": "Z przedniego obwodu aorty, na wysokości dolnej połowy L3, 4–5 cm powyżej jej podziału. W dół i w lewo, krzyżuje t. biodrową wspólną lewą. Zaopatruje lewą część okrężnicy i większość odbytnicy; przedłużeniem jest t. odbytnicza górna.",
+  "strona": "387–388",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-lewa",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Zaotrzewnowo w lewo; dzieli się na gałąź wstępującą (przed lewą nerką, łączy się z t. okrężniczą środkową) i zstępującą. Zaopatruje okrężnicę zstępującą i końcową 1/3 poprzecznej.",
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-gorna",
+  "pole": "i",
+  "jest": "Przedłużenie pnia.",
+  "ma_byc": "Przedłużenie i gałąź końcowa t. krezkowej dolnej; za odbytnicą dzieli się na dwie gałęzie do jej powierzchni bocznych.",
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-krzyzowa-posrodkowa",
+  "pole": "i",
+  "jest": "Gałąź końcowa i właściwe przedłużenie aorty; cienka, na powierzchni miednicznej kości krzyżowej.",
+  "ma_byc": "Właściwe przedłużenie aorty; z jej tylnej ściany tuż powyżej kąta podziału. Pośrodku przed L5, kością krzyżową i guziczną, do kłębka guzicznego. Oddaje t. lędźwiową najniższą i gg. krzyżowe.",
+  "strona": "390",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-prawa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-zoladkowo-sieciowa-lewa"
+  ],
+  "strona": "377, 379",
+  "ok": true
+ },
+ {
+  "id": "t-zoladkowo-sieciowa-lewa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-zoladkowo-sieciowa-prawa"
+  ],
+  "strona": "379",
+  "ok": true
+ },
+ {
+  "id": "tt-trzustkowo-dwunastnicze-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-trzustkowo-dwunastnicza-dolna"
+  ],
+  "strona": "376–377, 379",
+  "ok": true
+ },
+ {
+  "id": "t-trzustkowo-dwunastnicza-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-trzustkowo-dwunastnicze-gorne"
+  ],
+  "strona": "382",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okreznicza-prawa",
+   "t-okreznicza-lewa"
+  ],
+  "strona": "382–383",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-prawa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okreznicza-srodkowa",
+   "t-kretniczo-okreznicza"
+  ],
+  "strona": "383",
+  "ok": true
+ },
+ {
+  "id": "t-kretniczo-okreznicza",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okreznicza-prawa",
+   "tt-jelita-czczego-i-kretego"
+  ],
+  "strona": "382–383",
+  "ok": true
+ },
+ {
+  "id": "tt-jelita-czczego-i-kretego",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-kretniczo-okreznicza"
+  ],
+  "strona": "382",
+  "ok": true
+ },
+ {
+  "id": "t-okreznicza-lewa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okreznicza-srodkowa",
+   "tt-esicze"
+  ],
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "tt-esicze",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-okreznicza-lewa",
+   "t-odbytnicza-gorna"
+  ],
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-odbytnicza-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "tt-esicze",
+   "t-odbytnicza-srodkowa",
+   "t-odbytnicza-dolna"
+  ],
+  "strona": "388",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadnerczowa-srodkowa"
+  ],
+  "strona": "369",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadnerczowa-gorna"
+  ],
+  "strona": "369",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak_id",
+  "jest": null,
+  "ma_byc": "t. nadnerczowa dolna (a. suprarenalis inferior), gałąź t. nerkowej – narysowana jako gałązka t-nerkowa; ewentualne nowe id",
+  "strona": "369",
+  "ok": true
+ },
+ {
+  "id": null,
+  "pole": "brak_id",
+  "jest": null,
+  "ma_byc": "t. lędźwiowa najniższa (a. lumbalis ima), gałąź t. krzyżowej pośrodkowej – narysowana jako gałązka t-krzyzowa-posrodkowa; ewentualne nowe id",
+  "strona": "390",
+  "ok": true
+ }
+]

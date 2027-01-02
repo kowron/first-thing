@@ -1,0 +1,143 @@
+[
+ {
+  "id": "z-podniebienna-zewnetrzna",
+  "pole": "i",
+  "jest": "Z podniebienia miękkiego ku migdałkowi.",
+  "ma_byc": "Zaczyna się w podniebieniu miękkim, kieruje się do migdałka podniebiennego; uchodzi do ż. twarzowej lub innej żyły tej okolicy.",
+  "strona": "478"
+ },
+ {
+  "id": "z-skroniowa-srodkowa",
+  "pole": "i",
+  "jest": "Poprzecznie w m. skroniowym, nie towarzyszy tętnicy; przebija powięź nad nasadą łuku jarzmowego.",
+  "ma_byc": "Poprzecznie w m. skroniowym, nie towarzyszy tętnicy; przebija powięź nad nasadą łuku jarzmowego. Z przodu zespala się z powierzchownymi odgałęzieniami ż. twarzowej, w samym mięśniu z ż. skroniową głęboką. Zastawki.",
+  "strona": "478"
+ },
+ {
+  "id": "z-skroniowa-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-skroniowe-glebokie"
+  ],
+  "strona": "478, 481"
+ },
+ {
+  "id": "z-rylcowo-sutkowa",
+  "pole": "i",
+  "jest": "Z otworu rylcowo-sutkowego; odpowiada tętnicy.",
+  "ma_byc": "Z otworu rylcowo-sutkowego; odpowiada tętnicy. Zespala się z żż. oponowymi środkowymi.",
+  "strona": "478"
+ },
+ {
+  "id": "z-rylcowo-sutkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-oponowe-srodkowe"
+  ],
+  "strona": "478"
+ },
+ {
+  "id": "z-stawowe-zuchwy",
+  "pole": "i",
+  "jest": "Ze splotu wokół stawu skroniowo-żuchwowego; przyjmują żż. bębenkowe.",
+  "ma_byc": "Ze splotu żylnego oplatającego staw skroniowo-żuchwowy; splot przyjmuje też żż. bębenkowe (przez szczelinę skalisto-bębenkową) oraz żyły przewodu słuchowego zewnętrznego i bębenka; łączy się ze splotem skrzydłowym.",
+  "strona": "478"
+ },
+ {
+  "id": "z-stawowe-zuchwy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-skrzydlowy"
+  ],
+  "strona": "478"
+ },
+ {
+  "id": "z-splot-skrzydlowy",
+  "pole": "i",
+  "jest": "Od dołu skrzydłowo-podniebiennego do szyjki żuchwy, między m. skroniowym a skrzydłowym bocznym. Ruchy żuchwy działają jak pompa. Odpływ: żż. szczękowe i ż. głęboka twarzy.",
+  "ma_byc": "Od dołu skrzydłowo-podniebiennego do szyjki żuchwy, między m. skroniowym a skrzydłowym bocznym, częściowo między obu mm. skrzydłowymi; przylega do trąbki słuchowej. Ruchy żuchwy działają jak pompa. Odpływ: żż. szczękowe i ż. głęboka twarzy. Łączy się z ż. oczną dolną i (przez sploty żylne otworu owalnego i t. szyjnej wewnętrznej) z zatoką jamistą.",
+  "strona": "481"
+ },
+ {
+  "id": "z-podbrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-towarzyszaca-n-podjezykowemu"
+  ],
+  "strona": "485"
+ },
+ {
+  "id": "z-podbrodkowa",
+  "pole": "i",
+  "jest": "Ze ślinianki podjęzykowej i podżuchwowej; do ż. twarzowej na dolnym brzegu żuchwy.",
+  "ma_byc": "Dopływy ze ślinianki podjęzykowej, często też podżuchwowej; na dolnym brzegu żuchwy uchodzi do ż. twarzowej. Przez m. żuchwowo-gnykowy zespala się z ż. towarzyszącą nerwowi podjęzykowemu.",
+  "strona": "478, 485"
+ },
+ {
+  "id": "z-krtaniowa-gorna",
+  "pole": "i",
+  "jest": "Z krtani przez błonę tarczowo-gnykową.",
+  "ma_byc": "Z krtani przez błonę tarczowo-gnykową. Uchodzi przeważnie do górnej z obu żż. tarczowych górnych, czasem samodzielnie do ż. szyjnej wewnętrznej.",
+  "strona": "486"
+ },
+ {
+  "id": "z-mostkowo-obojczykowo-sutkowe",
+  "pole": "i",
+  "jest": "Towarzyszą gałęzi tętniczej tejże nazwy.",
+  "ma_byc": "Towarzyszą gałęzi tętniczej tejże nazwy. Uchodzą do górnej z obu żż. tarczowych górnych.",
+  "strona": "486"
+ },
+ {
+  "id": "z-grzbietowe-jezyka",
+  "pole": "i",
+  "jest": "Z sieci podśluzowej nasady języka.",
+  "ma_byc": "Z sieci podśluzowej nasady języka. Łączą się z żyłami krtani.",
+  "strona": "485"
+ },
+ {
+  "id": "z-gardlowe",
+  "pole": "i",
+  "jest": "Ze splotu gardłowego na tylnej i bocznych ścianach gardła; na wysokości kości gnykowej do ż. szyjnej wewnętrznej. Bez zastawek.",
+  "ma_byc": "Ze splotu gardłowego na tylnej i bocznych ścianach gardła; na wysokości kości gnykowej do ż. szyjnej wewnętrznej. Bez zastawek. Splot przyjmuje też gałęzie z trąbki słuchowej i podniebienia miękkiego; łączy się ze splotem skrzydłowym i splotami kręgowymi.",
+  "strona": "485"
+ },
+ {
+  "id": "z-szyjna-gleboka",
+  "pole": "i",
+  "jest": "Ze splotu podpotylicznego; między mm. półkolcowymi z tętnicą; pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową. Para zastawek w ujściu.",
+  "ma_byc": "Ze splotu podpotylicznego; między mm. półkolcowymi z tętnicą; pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową. Para zastawek w ujściu. Grubsza od ż. kręgowej; uchodzi z nią wspólnym pniem do ż. ramienno-głowowej, rzadziej do podobojczykowej, często samodzielnie.",
+  "strona": "482"
+ },
+ {
+  "id": "z-tarczowa-dolna",
+  "pole": "i",
+  "jest": "Pojedyncza, nie towarzyszy tętnicy; ze splotu tarczowego nieparzystego; lewa do ż. ramienno-głowowej lewej, prawa do kąta połączenia żż. ramienno-głowowych.",
+  "ma_byc": "Pojedyncza, nie towarzyszy tętnicy; ze splotu tarczowego nieparzystego; lewa do ż. ramienno-głowowej lewej, prawa do kąta połączenia żż. ramienno-głowowych. Może też uchodzić do ż. szyjnej wewnętrznej.",
+  "strona": "487"
+ },
+ {
+  "id": "z-luk-zylny-szyi",
+  "pole": "i",
+  "jest": "Silne poprzeczne zespolenie obu żż. szyjnych przednich 1–3 cm nad mostkiem, w przestrzeni nadmostkowej.",
+  "ma_byc": "Silne poprzeczne zespolenie obu żż. szyjnych przednich 1–3 cm nad mostkiem, w przestrzeni nadmostkowej. Brzegiem górnym (wklęsłym) przyjmuje gałązki tarczowe.",
+  "strona": "480"
+ },
+ {
+  "id": "z-klinowo-podniebienna",
+  "pole": "i",
+  "jest": "Z jamy nosowej przez otwór klinowo-podniebienny.",
+  "ma_byc": "Z tylnej i dolnej części jamy nosowej (ściana boczna ze splotami jamistymi małżowin, przegroda) przez otwór klinowo-podniebienny do splotu skrzydłowego; z części przedniej i górnej krew płynie żż. sitowymi do ż. ocznej górnej.",
+  "strona": "t. V 481; t. IV 21, 23"
+ },
+ {
+  "id": "z-zazuchwowa",
+  "pole": "s",
+  "jest": "478",
+  "ma_byc": "476, 478–479",
+  "strona": "476, 478–479"
+ }
+]

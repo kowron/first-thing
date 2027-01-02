@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 730" role="img" aria-label="Żyły powierzchowne kończyny dolnej">
+<title>Żyły powierzchowne kończyny dolnej</title>
+<path d="M26 8L358 8C360 200 356 330 352 384C352 460 358 520 360 566C362 600 360 630 340 646Q200 664 52 646C38 630 40 600 46 566C48 520 50 460 48 384C40 330 26 200 26 8Z" stroke="currentColor" stroke-width="1" stroke-opacity=".3" style="fill:var(--fig-soft,#f3e7df)"/>
+<path d="M10 124L370 124" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 276L370 276" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 384L370 384" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M10 566L370 566" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".4"/>
+<path d="M214 126L214 22" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M214 276L214 124" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M214 382L214 276" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M92 636C74 620 70 600 70 566L70 186C70 156 110 150 150 150C172 150 188 158 211 159" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M322 636C336 620 340 600 340 566L340 402C340 380 260 370 217 372" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M208 566L208 398C208 392 214 392 214 384" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M220 566L220 398C220 392 214 392 214 384" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M71 238C90 240 130 260 140 294" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M174 41L174 47C174 120 174 140 172 150" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M148 71L148 77C148 120 148 140 146 150" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M122 101L122 107C122 120 122 140 120 150" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".62" style="stroke:var(--fig-ven,#3f6c9c)"/>
+<path d="M92 636C140 616 170 640 210 628S290 620 322 636" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M100 646C150 634 190 652 230 642S300 640 316 646" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M150 624C154 634 154 642 150 650" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M200 630C204 640 204 646 200 654" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M256 624C260 634 260 642 256 650" fill="none" stroke-width="1.8" stroke-linecap="round" style="stroke:var(--fig-ven,#3f6c9c)" stroke-opacity=".62"/>
+<path d="M14 25L14 20L178 20L178 25" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214 16L218.9 25L209.1 25Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M214 200L218.4 208L209.6 208Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M214 340L218.4 348L209.6 348Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M208 520L212.4 528L203.6 528Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M220 520L224.4 528L215.6 528Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<ellipse cx="194" cy="158" rx="11" ry="7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity=".8"/>
+<circle cx="70" cy="566" r="3.2" fill="currentColor"/>
+<path d="M70 330L74.4 338L65.6 338Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<path d="M70 480L74.4 488L65.6 488Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<circle cx="340" cy="566" r="3.2" fill="currentColor"/>
+<path d="M340 490L344.4 498L335.6 498Z"  style="fill:var(--fig-ven,#3f6c9c)"/>
+<text x="370" y="118" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">więzadło pachwinowe</text>
+<text x="370" y="256" font-size="11" font-weight="400" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="370">rozwór ścięgnisty</tspan><tspan x="370" dy="14">przywodzicieli</tspan></text>
+<text x="80" y="378" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">dół podkolanowy</text>
+<text x="228" y="560" font-size="11" font-weight="400" fill="currentColor" font-style="italic" fill-opacity=".75">kostki</text>
+<text x="223" y="52" font-size="12.5" font-weight="500" fill="currentColor"><tspan x="223">ż. biodrowa</tspan><tspan x="223" dy="14">zewnętrzna</tspan></text>
+<text x="223" y="226" font-size="12.5" font-weight="500" fill="currentColor">ż. udowa</text>
+<text x="223" y="316" font-size="12.5" font-weight="500" fill="currentColor">ż. podkolanowa</text>
+<text x="200" y="466" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="200">żż. piszczelowe</tspan><tspan x="200" dy="14">i strzałkowe</tspan></text>
+<text x="190" y="180" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="190">rozwór</tspan><tspan x="190" dy="13">odpiszczelowy</tspan></text>
+<text x="223" y="162" font-size="12.5" font-weight="500" fill="currentColor">→ ż. udowa</text>
+<text x="79" y="214" font-size="12.5" font-weight="500" fill="currentColor">ż. odpiszczelowa</text>
+<text x="79" y="540" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75"><tspan x="79">przed kostką</tspan><tspan x="79" dy="13">przyśrodkową</tspan></text>
+<text x="140" y="312" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan x="140">ż. odpiszczelowa</tspan><tspan x="140" dy="14">dodatkowa</tspan></text>
+<text x="167" y="38.5" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="167">ż. nabrzuszna</tspan><tspan x="167" dy="14">powierzchowna</tspan></text>
+<text x="141" y="68.5" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="141">ż. okalająca biodro</tspan><tspan x="141" dy="14">powierzchowna</tspan></text>
+<text x="115" y="98.5" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end"><tspan x="115">żż. sromowe</tspan><tspan x="115" dy="14">zewnętrzne</tspan></text>
+<text x="96" y="13" font-size="11" font-weight="700" fill="currentColor" text-anchor="middle" fill-opacity=".8">dopływy przy ujściu (3)</text>
+<text x="331" y="540" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75"><tspan x="331">za kostką</tspan><tspan x="331" dy="13">boczną</tspan></text>
+<text x="331" y="440" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. odstrzałkowa</text>
+<text x="224" y="348" font-size="12.5" font-weight="500" fill="currentColor">→ ż. podkolanowa</text>
+<text x="14" y="676" font-size="12.5" font-weight="500" fill="currentColor">ż. brzeżna przyśrodkowa</text>
+<text x="366" y="676" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="end">ż. brzeżna boczna</text>
+<text x="190" y="698" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">sieć żylna grzbietowa stopy</text>
+<text x="14" y="722" font-size="11" font-weight="500" fill="currentColor" font-style="italic" fill-opacity=".75">strona przyśrodkowa</text>
+<text x="366" y="722" font-size="11" font-weight="500" fill="currentColor" text-anchor="end" font-style="italic" fill-opacity=".75">strona boczna / tylna</text>
+</svg>

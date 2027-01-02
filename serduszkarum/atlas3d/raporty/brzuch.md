@@ -1,0 +1,19 @@
+# Raport: brzuch (34 id, komplet)
+Skrypty: `tetnice_src/brzuch.py` (aorta, ścienne, parzyste) + dołączane przez nią `brzuch_trzewne.py` (pień trzewny, pień t. krezkowej górnej) i `brzuch_jelita.py` (łuki jelitowe, okrężnicze, krezkowa dolna). Dane pomocnicze: `_brzuch_osie.py`, `_brzuch_jelito.py`. Budowa i kontrola: `tetnice_src/_brzuch.sh` (ok. 1,5 min).
+
+**Z bazy (po sprawdzeniu z książką, często z poprawionym początkiem/końcem):** aorta (środki przekrojów FJ3427), przeponowe dolne L i P (dosunięte do dolnej powierzchni przepony), nerkowe z gałęziami (ucięte tam, gdzie baza wychodziła z nerki na zewnątrz), nadnerczowe środkowa i dolna, jądrowe, żołądkowa lewa i prawa, gałęzie wątrobowe, żołądkowo-sieciowe, trzustkowo-dwunastnicze, pień t. krezkowej górnej i dolnej, t. wyrostka, t. okrężnicza lewa (g. wstępująca).
+**Własne:** tt. lędźwiowe I–IV (baza prowadziła je na wysokości krążków, książka – po trzonach) z g. grzbietową i rdzeniową, nadnerczowa górna, t. jajnikowa (do jajnika z `cialo/zenskie.npz`), pień trzewny i wątrobowa wspólna/właściwa, pęcherzykowa z dwiema gałęziami, śledzionowa (wężowata przy górnym brzegu trzustki), śledzionowe i żołądkowe krótkie, trzustkowe, tt. jelita (14 pni, 2–4 piętra łuków, tętniczki proste obejmujące prawdziwe pętle), arkada brzeżna i tętniczki okrężnicy, okrężnicze prawa/środkowa, esicze, odbytnicza górna.
+
+**Świadome decyzje**
+- Krezka narysowana jako rozpostarty wachlarz (jak ryc. 197), nie pofałdowana jak pętle bazy: próba wierna fałdom dała nieczytelny kłąb. Pętle po prawej stronie u góry nie mają własnych tętniczek (przesłaniałyby okrężnicze).
+- T. nadnerczowa środkowa odchodzi na z ≈ 1070, między pniem trzewnym a krezkową górną (baza: niżej). Podział aorty (5,6; −124; 948,2), dolna część L4.
+- Pień trzewny na z ≈ 1083 (dolna część Th12) – tak ma baza; książka: najczęściej chrząstka Th12/L1, dopuszcza „nieco wyżej”. Widoczny odcinek ok. 15 mm (oś 24 mm, liczona od środka aorty).
+- T. żołądkowo-dwunastnicza (ok. 3 cm) idzie przyśrodkowo-tylnie od opuszki, bo w bazie trzustka i dwunastnica przylegają do siebie.
+- W bazie nie ma m. czworobocznego lędźwi, poprzecznego ani skośnego wewnętrznego brzucha: tt. lędźwiowe prowadzone tak, jakby były (koniec 3,5 mm pod m. skośnym zewnętrznym).
+- W modelu ż. główna dolna leży wprost na trzonach, więc prawa t. nerkowa i prawe tt. lędźwiowe II–III na 1–2 punktach osi wchodzą w jej obrys (przebieg „za żyłą” zachowany).
+- Kontrola: `sprawdz` zgłasza jeszcze kilka „wewnątrz kości” – to fałszywe trafienia uproszczonych siatek; rzetelna kontrola (`_brzuch_kosci.py`, pełne siatki kręgów, żeber X–XII, miednicy) zostawia 3 punkty prawej t. nerkowej przy brzegu trzonu L1/L2 (pod aortą, niewidoczne) i 1 punkt t. lędźwiowej I przy żebrze XII.
+
+**Dodatki w danych:** `p` (1 pnie, 2 gałęzie główne, 3 łuki i narządowe, 4 drobne), `widok`, `plec` (t. jądrowa m: cz 1–4, jajnikowa k: cz 11–14), `w_kosci` (gg. rdzeniowe).
+**Poprawki danych:** `t-watrobowa-wlasciwa--g-lewa`/`--g-prawa` – bez zmian; pole `zesp` t. okrężniczej prawej jest pełne. Czytając s. 366–388 nie trafiłem na sprzeczność danych z książką; nie był to osobny, systematyczny przegląd danych.
+**Stan kontroli:** 560 egzemplarzy, 34/34 id, `sklej` bez uwag. `sprawdz` zgłasza 7 pozycji: 6 × „wewnątrz kości” (5 fałszywych – naczynia przy żołądku, wątrobie i trzustce, daleko od kości; szósta to prawa t. nerkowa, wyżej) i jedno załamanie 80° w drobnej tętniczce okrężnicy (`t-okreznicza-lewa` cz 106, przy zgięciu śledzionowym). T. jajnikowej nie oglądałem razem z siatką narządów żeńskich – sprawdzona tylko odległość jej końców od jajnika.
+**Uwaga dla silnika:** po wyborze t. krezkowej górnej widać tylko pierwsze piętro łuków; dalsze piętra i arkada brzeżna są przygaszone (prośba w USTALENIA.md). Zrzuty: `podglad/b_silnik1.png`, `b_silnik2.png`, `b_j2.png`, `b_t3.png`, `b_k1.png`.

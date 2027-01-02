@@ -1,0 +1,9 @@
+// stan po wejściu: node plynT.js KATALOG W H D tryb throttle
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');const [,,dir,w,h,d,c,thr]=process.argv;const root=path.resolve(dir);
+const srv=http.createServer((q,r)=>{let f=path.join(root,q.url.split('?')[0]);if(f.endsWith('/'))f+='index.html';fs.readFile(f,(e,x)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':{'.html':'text/html','.css':'text/css','.webp':'image/webp'}[path.extname(f)]||'text/javascript'});r.end(x)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch();const p=await(await b.newContext({viewport:{width:+w,height:+h},deviceScaleFactor:+d,isMobile:w<1000,hasTouch:w<1000,colorScheme:c})).newPage();
+if(+thr>1){const s=await p.context().newCDPSession(p);await s.send('Emulation.setCPUThrottlingRate',{rate:+thr})}
+await p.goto('http://127.0.0.1:'+srv.address().port+'/');const st=async(n)=>{const ms=n?n:0;await b.startTracing(p,{categories:['viz','cc']});await p.waitForTimeout(2000);const tr=JSON.parse((await b.stopTracing()).toString()).traceEvents;let s=0,k=0;for(const e of tr)if(e.name=='DirectRenderer::DrawFrame'&&e.ph=='X'){s+=e.dur/1000;k++}
+ return (s/2).toFixed(0)+' ms/s rysowania, '+(k/2).toFixed(0)+' kl/s'};
+await p.waitForTimeout(3000);const a=await st();await p.waitForTimeout(13500);const z=await st();const i=await p.evaluate(()=>({lekko:document.documentElement.classList.contains('lekko'),snieg:!!document.querySelector('.snow'),ruch:document.getAnimations().filter(x=>x.playState=='running').map(x=>x.animationName).join(',')}));
+await p.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await p.waitForTimeout(500);const y=await st();console.log(`${w}@${d} ${c} x${thr}: po 3 s ${a} | po 18 s ${z} | na dole ${y}`,JSON.stringify(i));await b.close();srv.close()})();

@@ -1,0 +1,23 @@
+export const meta = {
+  name: 'atlas-pokarmowy-odkrywanie',
+  description: 'Atlas pokarmowy: 876 nazw ma być widać – podpisy części od razu i przy przybliżaniu, spis wszystkich nazw (jeden Opus)',
+  phases: [{ title: 'Odkrywanie nazw (Opus, jeden agent)' }],
+}
+const T3 = '/tmp/claude-0/s/560123589124/scratchpad/t3d', S = '/tmp/claude-0/s/560123589124/scratchpad'
+const WSP = `Pisz po polsku. Atlas 3D układu pokarmowego w Brzuszku (Bochenek, student 1. roku). T3 = ${T3}, S = ${S}. PIERWSZA CZYNNOŚĆ: jeśli istnieje plik T3/STOP_NOWYCH, nie zaczynaj i zakończ z uwagą „nie zaczęte – STOP_NOWYCH” (kto zaczął wcześniej, pracuje do końca). Jeśli istnieje T3/dziennik/POK-<TWOJE ZLECENIE>.md, przejmij od miejsca przerwania. Przeczytaj T3/BRIEF_POK.md (NAJWAŻNIEJSZE!) i dział POKARMOWY w T3/USTALENIA.md. Zapisujesz tylko w T3, nic nie publikujesz, gita nie ruszasz, zatrzymujesz tylko własne procesy, polecenia do minuty.`
+const RAP = { type: 'object', additionalProperties: false, required: ['gotowe', 'niegotowe', 'watpliwosci', 'uwagi'], properties: { gotowe: { type: 'array', items: { type: 'string' } }, niegotowe: { type: 'array', items: { type: 'string' } }, watpliwosci: { type: 'array', items: { type: 'string' } }, uwagi: { type: 'string' } } }
+return await agent(`Jesteś „diamentowy generał”. TWOJE ZLECENIE: ODKRYWANIE.\n${WSP}
+
+NAJPILNIEJSZE ZLECENIE. Użytkownik po publikacji: „A czemu w atlasie pokarmowym nic prawie nie ma? Te całe 300 stron w Bochenku jest tak banalne, że jest tam ze 40 nazw? Czy jeszcze nieskończony ten atlas?”. W drzewie jest 876 pozycji, ale atlas je chowa. Zmierzone (node cache/skl/ile.js pc|tab|tel Żołądek,Wątroba,Usta,Jelita,Otrzewna,Gardło,Przełyk,Odbytnica): po wejściu w okolicę „Żołądek” jest 1 podpis („żołądek”), „Wątroba” 5, a przybliżanie nie dodaje nic; części pokazują się dopiero po kliknięciu w narząd. W tętnicach przybliżanie odkrywa kolejne gałęzie i tego samego użytkownik oczekuje tutaj.
+ZRÓB:
+(1) Wejście w okolicę od razu podpisuje jej najważniejsze CZĘŚCI (żołądek: dno, trzon, część odźwiernikowa, krzywizny, wpust, odźwiernik, wcięcie kątowe…; wątroba: płaty, brzegi, powierzchnie, więzadła; usta: język, podniebienie, łuki, migdałek, dziąsło, wargi, a nie dziesięć nazw zębów), do limitu ekranu (telefon 8, tablet 12, komputer 16, małe jasne litery; limity bez zmian).
+(2) Przybliżanie i obracanie odkrywa kolejne, coraz drobniejsze części tego, co jest pod środkiem ekranu, płynnie i bez skoków, tak jak wyrastają tętnice; oddalanie je chowa. Dotyczy brył, łatek powierzchni, linii i punktów. Części narządu widoczne po drugiej stronie wychodzą po obróceniu. Kolejność ważności z drzewa i z Łaciny Brzuszka.
+(3) Wnętrza i przekroje mają być widoczne jako propozycja, nie sekret: przy narządzie małe, czytelne przełączniki „Z zewnątrz · W środku · Warstwy ściany · …” zbudowane ze scen, które już są w danych (w karcie i nad kartą, na telefonie też).
+(4) Spis wszystkiego: napis „61 części w tej okolicy” staje się przyciskiem otwierającym spis nazw okolicy (drzewo, rozwijane, z liczbami, z wyszukiwaniem, stuknięcie pokazuje na modelu); na ekranie „Całość” to samo dla wszystkich 876. Ma być od razu widać, że jest ich dużo.
+(5) Ekran „Całość” na przybliżenie też podpisuje kolejne narządy i ich części.
+NIE ZMIENIAJ: jeden palec obraca, dwa przybliżają i przesuwają; wybór nigdy nie oddala; na całej postaci tylko główne części; Serduszkarum (tętnice, żyły, oddechowy) ma działać jak dotąd – chyba że układ oddechowy ma ten sam kłopot: wtedy sprawdź go tym samym pomiarem i popraw tak samo.
+Pliki: silnik/atlas3d_src/{pok,odd,podpisy,main}.js, silnik/app3d.js/.css. Równolegle WEJSCIE dopisuje w app3d.js krótkie linie // [gra] – zachowaj je, nie przestawiaj; zmiany rób małymi edycjami na bieżącym pliku.
+MIARA: rozszerz cache/skl/ile.js: samym przybliżaniem i obracaniem, bez klikania, student spotyka co najmniej 80% nazw części widocznych z zewnątrz w każdej okolicy; po wejściu w okolicę podpisów jest co najmniej 6 na telefonie i 9 na komputerze; wszystkie pozostałe nazwy są w spisie okolicy.
+ETAPY: A (pierwsze 25–30 minut): punkty 1 i 4 oraz to, co z punktu 2 gotowe, działające i sprawdzone → w dzienniku T3/dziennik/POK-ODKRYWANIE.md napisz dużymi literami „ETAP A GOTOWY DO PUBLIKACJI” i podaj wynik testów (testy_pok.js, testy_panel.js --szybko i --strona, testy3d.js --szybko, testy_odd.js); strony zbudowane do wyjscie i wyjscie_pok. Składający opublikuje. Potem ETAP B: reszta i szlif; po nim znowu wpis „ETAP B GOTOWY DO PUBLIKACJI”.
+
+Na końcu krótki raport z liczbami przed i po.`, { label: 'ODKRYWANIE', phase: 'Odkrywanie nazw (Opus, jeden agent)', effort: 'xhigh', model: 'opus', schema: RAP })

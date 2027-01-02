@@ -1,0 +1,139 @@
+{
+ "pokrycie_proc": 96.4,
+ "flagi": [
+  {
+   "id": "k-d-zwieracz-zew",
+   "co": "[błąd merytoryczny, ważne] wi: „Porównaj to z wejściem do przełyku, gdzie górna część ściany też ma mięśnie szkieletowe i daje się uruchomić świadomie. Przewód pokarmowy zaczyna się i kończy pod twoim poleceniem, a środek pracuje sam.” Zdanie dopisane i fałszywe: mięśni górnej części przełyku nie uruchamia się świadomie. Dodatkowo przeczy karcie k-d-sploty/połykaniu. Usunąć oba zdania.",
+   "ksiazka": "Junqueira: „Połykanie zaczyna się od działania mięśni zależnych od woli, a kończy się niezależną od woli perystaltyką” – nic o świadomym uruchamianiu przełyku.",
+   "strona": "325–326"
+  },
+  {
+   "id": "k-d-wyrostek-rakowiak",
+   "co": "[przekręcenie] klin: „nowotwór z komórek enteroendokrynowych, na przykład komórek EC wydzielających serotoninę”. „Na przykład” zmienia sens: według ramki rakowiaki powstają właśnie z komórek EC, a objawy wynikają z nadmiaru serotoniny. Usunąć „na przykład”.",
+   "ksiazka": "Ramka kliniczna: rakowiaki powstają z enteroendokrynowych komórek EC i dają objawy z nadmiaru serotoniny.",
+   "strona": "333"
+  },
+  {
+   "id": "k-d-jezyk-rogi",
+   "co": "[niejasność / przekręcenie] kr sam sobie przeczy: „Liściaste, grzybowate i okolone okrywa nabłonek nierogowaciejący, choć na grzybowatych bywa lekko zrogowaciały”. Książka w opisie i podpisie mówi, że grzybowate SĄ lekko zrogowaciałe (nie „bywa”). Proponowane: „Nitkowate są mocno zrogowaciałe, grzybowate tylko lekko; liściaste i okolone nie rogowacieją.”",
+   "ksiazka": "Tekst s. 319 i podpis ryc. 15-5: grzybowate lekko zrogowaciałe; podsumowanie s. 348 zbiorczo „nierogowaciejące”.",
+   "strona": "319, 348"
+  },
+  {
+   "id": "k-d-surowicza",
+   "co": "[błąd merytoryczny, drobny] kr: „Pod surowiczą dyndają małe tłuszczowe woreczki” – przyczepki są uwypukleniami samej błony surowiczej, wiszą NA ścianie (tak też mówi wi: „Na surowiczej wiszą”). Poprawić na „Na surowiczej dyndają…”; to samo pole miejsce.opis/swiat (świat „pod surowiczą” nie pokaże ich od właściwej strony).",
+   "ksiazka": "„błoną surowiczą, która charakteryzuje się małymi, uszypułowanymi uwypukleniami tkanki tłuszczowej”; podpis ryc. 15-31: surowicza „wykazuje obecność uszypułowanych grudek”.",
+   "strona": "343–344"
+  },
+  {
+   "id": "k-d-odbytnica",
+   "co": "[uogólnienie] wi: „Od zewnątrz otacza ją przydanka, a nie błona surowicza.” Tabela mówi tylko: głównie surowicza, „przydanka na wysokości odbytnicy”; dopisek „a nie błona surowicza” jest dodany i anatomicznie zbyt kategoryczny (górna część odbytnicy ma otrzewną). Skreślić „a nie błona surowicza”. To samo sformułowanie „odbytnica ma inną okładzinę” w k-d-tab-grube jest do przyjęcia.",
+   "ksiazka": "Tab. 15-2: „Głównie błona surowicza, przydanka na wysokości odbytnicy”. Bochenek III s. 291: błona zewnętrzna częściowo z otrzewnej, częściowo z tkanki łącznej.",
+   "strona": "347"
+  },
+  {
+   "id": "k-d-zwieracz-wew",
+   "co": "[anatomia świata, do Opusa] swiat i miejsce (tu i w k-d-zwieracz-zew): dwa pierścienie jeden za drugim („pierwsza brama”, „drugi pierścień tuż przed odbytem”, „Dalej, bliżej wyjścia, czeka druga brama”). Zwieracz zewnętrzny otacza od zewnątrz dolną część kanału, w tym zwieracz wewnętrzny, a sięga niżej; to nie są dwie osobne bramy.",
+   "ksiazka": "Junqueira s. 349: zewnętrzny „w dalszej części kanału”; Bochenek III s. 291, 293: zewnętrzny otacza część kroczową szerokim pierścieniem, wewnętrzny sięga do granicy skóry.",
+   "strona": "345, 349"
+  },
+  {
+   "id": "k-d-zastawka",
+   "co": "[anatomia świata, drobne] swiat: „Dwie miękkie wargi sterczą do wnętrza kątnicy”. U żywego otwór zastawki jest okrągławy, a zastawka wpukla się stożkowato; dwie wargi i szczelina to obraz ze zwłok. Lepiej: miękki stożek z okrągłym otworem.",
+   "ksiazka": "Bochenek III s. 269: na żywym otwór okrągławy, zastawka stożkowata; na zwłokach poprzeczna szczelina z wargą górną i dolną.",
+   "strona": "269 (III)"
+  },
+  {
+   "id": "k-d-grube",
+   "co": "[złe miejsce] miejsce.opis: „tuż za zastawką, na dnie kątnicy” przy s=0.8 w torze p-jelito-slepe. W torze dno jest przy s=0, ujście wyrostka 0.53, zastawka 1.0 – s=0.8 to nie dno. Zmienić opis (np. „w kątnicy, tuż za zastawką”).",
+   "ksiazka": "pok/tor_grube.json; Bochenek III s. 269: kątnica leży poniżej ujścia jelita cienkiego.",
+   "strona": "342"
+  },
+  {
+   "id": "k-d-tab-grube",
+   "co": "[niezgodne z kontraktem] swiat: „stacja rozpoznawcza: cztery pierścienie w czterech kolorach warstw z krótkimi podpisami” w świecie gry. To samo w k-d-tab-przelyk, k-d-tab-zoladek, k-d-tab-cienkie. Brief: schematy tylko W KARCIE; świat = prawdziwe wnętrze narządu. Tabelę zostawić w karcie, z pola swiat usunąć stację.",
+   "ksiazka": "BRIEF_GRA „Zdjęcia preparatów i małe schematy mogą być tylko W KARCIE, nie w świecie”; GRA.md decyzja 12:35.",
+   "strona": "347"
+  },
+  {
+   "id": "k-d-surowicza",
+   "co": "[odwołanie do niewidocznej książki] wi: „Na rycinie widać też krezkę…” – gracz nie ma ryciny. Takie same: k-d-odbytnica („na rycinie podręcznika jeden z nich podpisano jako »zastawkę odbytu«” – w dodatku fałd to zwykły fałd poprzeczny), k-d-zwieracz-wew („na rycinie widać jeszcze mięsień dźwigacz”), k-d-kolonocyt („Podpis preparatu elektronowego nazywa te szczeliny… ale sam mechanizm jest taki” – korekta książki w karcie, myląca), k-d-jezyk-rogi („podsumowanie rozdziału nazywa… W opisie szczegółowym…”), k-d-zylaki („Tłumacz podręcznika dodaje”), k-d-tab-grube/k-d-tab-zoladek/k-d-sploty („tabela/podsumowanie rozdziału”). Przeredagować na zdania o samym miejscu.",
+   "ksiazka": "Ryc. 15-31, 15-33d, tab. 15-2 – treści zgodne, zarzut dotyczy tylko formy.",
+   "strona": "344, 346, 348"
+  },
+  {
+   "id": "k-d-panetha",
+   "co": "[forma – zadanie zamiast opisu] wi streszcza test: „Według pytania z podręcznika… Nie chodzi o cieńszy glikokaliks, gorsze trawienie…” (wyliczone błędne odpowiedzi). Użytkownik: bez zadań. Podobnie k-d-woda („To właśnie jedno z pytań… dla zaburzenia wody w kale odpowiedzią jest okrężnica” – zdanie koślawe), k-d-antybiotyk i k-d-tab-przelyk (ostatnie zdanie o pytaniu).",
+   "ksiazka": "Pytania 2, 4, 5, 6 na s. 349; odpowiedzi merytorycznie zgodne z kluczem (2c, 4e, 5b, 6c).",
+   "strona": "349–350"
+  },
+  {
+   "id": "k-d-macierzyste",
+   "co": "[nazwa] la: „cellulae praecursoriae” to komórki prekursorowe (progenitorowe), a karta i en mówią o komórkach macierzystych; w k-jc-macierzyste jest „cellulae staminales”. Ujednolicić na „cellulae staminales”.",
+   "ksiazka": "Junqueira: „komórki macierzyste nabłonka”.",
+   "strona": "342–343"
+  },
+  {
+   "id": "k-boch-d-zastawka",
+   "co": "[nazwa ang.] en: „Ileal orifice” to ujście (ostium ileale), a tabliczka i łacina mówią o zastawce; karta k-d-zastawka ma „Ileocaecal valve”. Ujednolicić.",
+   "ksiazka": "Bochenek III s. 269: valvula coli s. ileocaecalis.",
+   "strona": "269 (III)"
+  },
+  {
+   "id": "k-boch-d-katnica",
+   "co": "[przepisane z książki] kr to prawie dosłowne zdanie Bochenka („…leżącym poniżej ujścia jelita cienkiego, zwykle w prawym dole biodrowym”). Słabiej, ale też blisko oryginału: k-boch-d-odbyt („w okolicy kroczowej poniżej i do przodu od końca kości guzicznej”) i k-boch-d-zastawka („koniec jelita krętego wsuwa się od strony lewej w ścianę jelita grubego”). Ułożyć własnymi słowami.",
+   "ksiazka": "Bochenek III s. 269 i 287.",
+   "strona": "269, 287 (III)"
+  },
+  {
+   "id": "k-boch-d-esowata",
+   "co": "[drobne – liczba/położenie] „na wysokości 2–3 kręgu krzyżowego” – w książce „na wysokości granicy 2–3 kręgu krzyżowego” (s. 285); zgubione „granicy”. Przy okazji: k-boch-d-kohlrausch nie mówi, gdzie fałd leży (brief: zdanie o położeniu; po prawej, 6–8 cm nad odbytem, s. 293), a k-boch-d-wyrostek ma str 273–274, choć miejsce odejścia opisuje s. 269.",
+   "ksiazka": "Bochenek III s. 269, 285, 293.",
+   "strona": "285 (III)"
+  },
+  {
+   "id": "k-boch-d-odbytnica",
+   "co": "[zgodność źródeł, do decyzji] Tabliczka B: odbytnica „do odbytu” (u Bochenka obejmuje kanał – k-boch-d-slupy: „w części kroczowej odbytnicy”), a k-d-odbytnica (J): „ostatni odcinek przed kanałem odbytu”. Gracz zobaczy dwie wersje; warto jednym zdaniem dodać, że „część kroczowa” Bochenka to kanał odbytu u Junqueiry.",
+   "ksiazka": "Bochenek III s. 287; Junqueira s. 342, 345.",
+   "strona": "287 (III)"
+  },
+  {
+   "id": "k-d-woda",
+   "co": "[smak, drobne, do Opusa] swiat: skakanie „z grudki na grudkę” kału. Brief: ładne, nie obrzydliwe – rozważyć łagodniejszą zabawę (np. fala taśm).",
+   "ksiazka": "BRIEF_GRA zasada 2.",
+   "strona": "342"
+  },
+  {
+   "id": "J15-D110",
+   "co": "[lista a karta] Fakt „splot błony mięśniowej leży między warstwą okrężną i podłużną” przypisany do k-d-sploty, a karta nie mówi, gdzie leżą sploty (jest to w k-jc-auerbach). Dopisać do wi lub zmienić przypisanie.",
+   "ksiazka": "Nagłówek tab. 15-2: splot „pomiędzy nimi”.",
+   "strona": "347"
+  },
+  {
+   "id": "J15-D116",
+   "co": "[brak w karcie] Fakt „szkliwo pokrywa koronę i szyjkę” przypisany do k-zab-budowa, a karta mówi tylko o koronie (zgodnie z tekstem głównym). Zmienić przypisanie na brak z powodem (niespójność podsumowania) albo dopisać zastrzeżenie.",
+   "ksiazka": "Podsumowanie s. 348: „koronę i szyjkę”; s. 320: koronę.",
+   "strona": "348"
+  },
+  {
+   "id": "J15-D135",
+   "co": "[lista a karta] „Komórki główne skupione w dolnej połowie gruczołów” przypisane do k-pepsyna, która o położeniu nie mówi; informacja jest w k-glowna – przepiąć. Podobnie J15-D121 (przydanka lub surowicza z mezotelium) wisi na k-ogol-warstwy, która w tekście wymienia tylko surowiczą (przydanka dopiero w k-ogol-przydanka).",
+   "ksiazka": "Podsumowanie s. 348.",
+   "strona": "348"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "J15-D116: szkliwo na szyjce zęba (tylko podsumowanie; sprzeczne z tekstem głównym) – w żadnej przypisanej karcie.",
+   "strona": "348"
+  },
+  {
+   "fakt": "J15-D054: „prostnica” jako druga nazwa odbytnicy (etykieta ryc. 15-31b) – bez karty, pomijalne.",
+   "strona": "344"
+  },
+  {
+   "fakt": "Bez karty, nie są wiedzą o miejscu: J15-D063, D086, D089 (powiększenia i barwienia ryc. 15-32b, 15-33, 15-34) i D168 (klucz odpowiedzi).",
+   "strona": "345–350"
+  }
+ ]
+}

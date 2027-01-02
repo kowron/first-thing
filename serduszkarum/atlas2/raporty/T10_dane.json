@@ -1,0 +1,247 @@
+[
+ {
+  "id": "t-piszczelowa-przednia",
+  "pole": "s",
+  "jest": "436, 439",
+  "ma_byc": "436, 438–439, 443",
+  "strona": "436, 438, 443"
+ },
+ {
+  "id": "t-piszczelowa-przednia",
+  "pole": "i",
+  "jest": "Przednia gałąź końcowa t. podkolanowej; przez górny otwór błony międzykostnej goleni do przodu. Biegnie po przedniej powierzchni błony międzykostnej, wzdłuż bocznego brzegu m. piszczelowego przedniego. Zaopatruje prostowniki goleni i mm. strzałkowe. Na wysokości troczka dolnego prostowników (szczelina stawu skokowego górnego) przechodzi w t. grzbietową stopy.",
+  "ma_byc": "Przednia gałąź końcowa t. podkolanowej; przez górny otwór błony międzykostnej goleni do przodu. Biegnie po przedniej powierzchni błony międzykostnej, wzdłuż bocznego brzegu m. piszczelowego przedniego: u góry bliżej strzałki, ku dołowi zbliża się do piszczeli i u dołu leży na jej końcu dalszym. Zaopatruje prostowniki goleni i mm. strzałkowe. Na wysokości troczka dolnego prostowników (szczelina stawu skokowego górnego) przechodzi w t. grzbietową stopy.",
+  "strona": "436, 438, 443"
+ },
+ {
+  "id": "t-piszczelowa-przednia--gg-miesniowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Liczne; do prostowników goleni i mm. strzałkowych. Niektóre przechodzą przez błonę międzykostną i zespalają się z gałęziami t. piszczelowej tylnej i strzałkowej.",
+  "strona": "438"
+ },
+ {
+  "id": "t-kostkowa-przednia-przysrodkowa",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi nieco powyżej stawu skokowego górnego lub na jego poziomie; pod ścięgnem m. piszczelowego przedniego na kostkę przyśrodkową – do sieci kostki przyśrodkowej.",
+  "strona": "438"
+ },
+ {
+  "id": "t-kostkowa-przednia-boczna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi zwykle nieco wyżej niż przyśrodkowa; pod ścięgnem prostownika długiego palców na kostkę boczną. Łączy się z gałęzią przeszywającą t. strzałkowej – sieć kostki bocznej.",
+  "strona": "438–439"
+ },
+ {
+  "id": "t-piszczelowa-tylna",
+  "pole": "s",
+  "jest": "439, 443",
+  "ma_byc": "439–440, 442–444",
+  "strona": "439–440, 442–444"
+ },
+ {
+  "id": "t-piszczelowa-tylna",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa i właściwe przedłużenie t. podkolanowej. Biegnie na głębokich zginaczach goleni. Zaopatruje zginacze goleni, mm. strzałkowe, obie kości goleni. Za kostką przyśrodkową, w przejściu na podeszwę, dzieli się na t. podeszwową przyśrodkową i boczną.",
+  "ma_byc": "Zwykle silniejsza gałąź końcowa i właściwe przedłużenie t. podkolanowej. Biegnie na głębokich zginaczach goleni, w rynience między zginaczem długim palców (przyśrodkowo) a zginaczem długim palucha (bocznie). Zaopatruje zginacze goleni, mm. strzałkowe, obie kości goleni. Za kostką przyśrodkową, na przyśrodkowej powierzchni kości piętowej, dzieli się na t. podeszwową przyśrodkową i boczną.",
+  "strona": "439–440, 442–444"
+ },
+ {
+  "id": "t-strzalkowa",
+  "pole": "s",
+  "jest": "",
+  "ma_byc": "440, 442",
+  "strona": "440, 442"
+ },
+ {
+  "id": "t-strzalkowa",
+  "pole": "i",
+  "jest": "Główna i silna gałąź t. piszczelowej tylnej; ku dołowi wzdłuż strzałki.",
+  "ma_byc": "Główna i silna gałąź t. piszczelowej tylnej; odchodzi około 5 cm poniżej rozdwojenia t. podkolanowej. Biegnie skośnie na m. piszczelowym tylnym, potem ku dołowi wzdłuż przyśrodkowej powierzchni strzałki, przykryta zginaczem długim palucha; nad kostką boczną leży powierzchownie, bocznie od ścięgna Achillesa.",
+  "strona": "440, 442"
+ },
+ {
+  "id": "t-odzywcza-strzalki",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Z części środkowej goleni; ku dołowi do kanału odżywczego strzałki.",
+  "strona": "440, 442"
+ },
+ {
+  "id": "g-przeszywajaca",
+  "pole": "i",
+  "jest": "Przez błonę międzykostną na stronę przednią goleni.",
+  "ma_byc": "Przez błonę międzykostną, powyżej więzozrostu piszczelowo-strzałkowego, na stronę przednią goleni; zespala się z t. kostkową przednią boczną.",
+  "strona": "440, 442"
+ },
+ {
+  "id": "g-laczaca",
+  "pole": "i",
+  "jest": "Zespala się z t. piszczelową tylną.",
+  "ma_byc": "Z końcowego odcinka t. strzałkowej, poprzecznie pod ścięgnem zginacza długiego palucha; zespala się z t. piszczelową tylną.",
+  "strona": "440, 442"
+ },
+ {
+  "id": "g-kostki-bocznej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Niewielka, często z gałęzi łączącej; do sieci kostki bocznej.",
+  "strona": "442"
+ },
+ {
+  "id": "t-strzalkowa--gg-pietowe",
+  "pole": "i",
+  "jest": "Gałęzie końcowe.",
+  "ma_byc": "Gałęzie końcowe; na bocznej powierzchni kości piętowej, wspólnie z gg. piętowymi t. piszczelowej tylnej tworzą sieć piętową.",
+  "strona": "442"
+ },
+ {
+  "id": "t-odzywcza-piszczeli",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Ku dołowi i przyśrodkowo; wnika do kanału odżywczego nieco poniżej kresy m. płaszczkowatego.",
+  "strona": "440"
+ },
+ {
+  "id": "g-kostki-przysrodkowej",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Obejmuje od tyłu kostkę przyśrodkową, biegnąc pod ścięgnami m. piszczelowego tylnego i zginacza długiego palców; z t. kostkową przednią przyśrodkową tworzy sieć kostki przyśrodkowej.",
+  "strona": "440"
+ },
+ {
+  "id": "t-piszczelowa-tylna--gg-pietowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzą u samego podziału końcowego; do skóry i tkanki tłuszczowej przyśrodkowej powierzchni kości piętowej, tworzą sieć piętową.",
+  "strona": "441"
+ },
+ {
+  "id": "t-piszczelowa-tylna--gg-miesniowe",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Do m. płaszczkowatego i głębokich zginaczy goleni.",
+  "strona": "442"
+ },
+ {
+  "id": "t-grzbietowa-stopy",
+  "pole": "s",
+  "jest": "444, 446–448",
+  "ma_byc": "444, 446–448, 453–454",
+  "strona": "444"
+ },
+ {
+  "id": "t-grzbietowa-stopy",
+  "pole": "i",
+  "jest": "Przedłużenie t. piszczelowej przedniej; od troczka dolnego prostowników do bliższego końca I przestrzeni międzykostnej śródstopia. Leży bocznie od ścięgna prostownika długiego palucha; tętno dobrze wyczuwalne.",
+  "ma_byc": "Przedłużenie t. piszczelowej przedniej; od troczka dolnego prostowników do bliższego końca I przestrzeni międzykostnej śródstopia. Leży na kościach i więzadłach grzbietu stopy, bocznie od ścięgna prostownika długiego palucha; pod koniec krzyżuje ją prostownik krótki palucha. Tętno dobrze wyczuwalne.",
+  "strona": "444"
+ },
+ {
+  "id": "tt-przysrodkowe-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "2–3 małe naczynia do brzegu przyśrodkowego stopy; łączą się z siecią kostki przyśrodkowej.",
+  "strona": "446"
+ },
+ {
+  "id": "t-boczna-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Odchodzi nieco poniżej troczka dolnego prostowników; przykryta prostownikiem krótkim palców biegnie do podstawy V kości śródstopia i łączy się z końcem t. łukowatej. Współtworzy sieć grzbietową stopy.",
+  "strona": "446"
+ },
+ {
+  "id": "t-lukowata",
+  "pole": "i",
+  "jest": "Największa gałąź.",
+  "ma_byc": "Największa gałąź. Około 1 cm do przodu od stawów stępowo-śródstopnych biegnie w bok na podstawach kości śródstopia, pod prostownikiem krótkim palców, i łączy się z t. boczną stępu.",
+  "strona": "446"
+ },
+ {
+  "id": "tt-grzbietowe-srodstopia",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Zwykle trzy: w 2., 3. i 4. przestrzeni międzykostnej, na mm. międzykostnych grzbietowych. Oddają gg. przeszywające do tt. podeszwowych śródstopia.",
+  "strona": "446"
+ },
+ {
+  "id": "t-grzbietowa-i-srodstopia",
+  "pole": "i",
+  "jest": "Gałąź końcowa.",
+  "ma_byc": "Gałąź końcowa, największa z tt. grzbietowych śródstopia; w I przestrzeni międzykostnej. Jedna gałąź pod ścięgnem prostownika długiego palucha do przyśrodkowego brzegu palucha, druga do przyległych brzegów palucha i II palca.",
+  "strona": "446–447"
+ },
+ {
+  "id": "g-zatoki-stepu",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Przez zatokę stępu, między kością skokową a piętową; łączy się z t. piszczelową tylną lub podeszwową przyśrodkową. Często odchodzi z t. kostkowej przedniej bocznej lub bocznej stępu.",
+  "strona": "448"
+ },
+ {
+  "id": "t-podeszwowa-przysrodkowa",
+  "pole": "s",
+  "jest": "444, 448",
+  "ma_byc": "448–449",
+  "strona": "448–449"
+ },
+ {
+  "id": "t-podeszwowa-przysrodkowa--g-powierzchowna",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Wzdłuż przyśrodkowego brzegu odwodziciela palucha do podstawy palucha.",
+  "strona": "448"
+ },
+ {
+  "id": "t-podeszwowa-przysrodkowa--g-gleboka",
+  "pole": "i",
+  "jest": "",
+  "ma_byc": "Silniejsza; głębiej i bardziej bocznie. U podstawy palucha zwykle rozdwaja się na tętnicę przyśrodkowego brzegu palucha i gałąź łączącą się z t. podeszwową I śródstopia.",
+  "strona": "449"
+ },
+ {
+  "id": "t-podeszwowa-boczna",
+  "pole": "i",
+  "jest": "Silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, przy podstawie V kości śródstopia zawraca przyśrodkowo w łuk podeszwowy.",
+  "ma_byc": "Silniejsza gałąź końcowa, właściwe przedłużenie t. piszczelowej tylnej; łukiem ku bokowi, między zginaczem krótkim palców a m. czworobocznym podeszwy. Nieco poniżej podstawy V kości śródstopia zawraca przyśrodkowo i w głąb, przechodząc w łuk podeszwowy.",
+  "strona": "449"
+ },
+ {
+  "id": "luk-podeszwowy",
+  "pole": "s",
+  "jest": "449, 453",
+  "ma_byc": "449, 452–453",
+  "strona": "449, 452"
+ },
+ {
+  "id": "luk-podeszwowy",
+  "pole": "i",
+  "jest": "T. podeszwowa boczna + gałąź podeszwowa głęboka t. grzbietowej stopy. Odpowiada łukowi dłoniowemu głębokiemu; leży głęboko, na podstawach kości śródstopia i mm. międzykostnych.",
+  "ma_byc": "T. podeszwowa boczna + gałąź podeszwowa głęboka t. grzbietowej stopy. Odpowiada łukowi dłoniowemu głębokiemu; leży głęboko, między częściami bliższymi II–IV kości śródstopia i mm. międzykostnymi a głową skośną przywodziciela palucha.",
+  "strona": "449, 452"
+ },
+ {
+  "id": "tt-podeszwowe-srodstopia",
+  "pole": "i",
+  "jest": "I–IV.",
+  "ma_byc": "I–IV; między kośćmi śródstopia, po stronie grzbietowej głowy poprzecznej przywodziciela palucha.",
+  "strona": "452"
+ },
+ {
+  "id": "tt-podeszwowe-palcow",
+  "pole": "i",
+  "jest": "U podstaw członków bliższych palców każda t. podeszwowa śródstopia rozdwaja się na dwie tt. podeszwowe palców; przebieg jak na palcach ręki.",
+  "ma_byc": "U podstaw członków bliższych każda t. podeszwowa śródstopia rozdwaja się na dwie tt. podeszwowe palców; przebieg jak na palcach ręki. Brzeg przyśrodkowy palucha: z g. głębokiej t. podeszwowej przyśrodkowej; brzeg boczny V palca: z końca t. podeszwowej bocznej.",
+  "strona": "452"
+ },
+ {
+  "id": "luk-podeszwowy--gg-przeszywajace",
+  "pole": "i",
+  "jest": "Łączą tt. śródstopia grzbietowe z podeszwowymi.",
+  "ma_byc": "Łączą tt. śródstopia grzbietowe z podeszwowymi: tylne w częściach bliższych przestrzeni międzykostnych (pierwszą jest g. podeszwowa głęboka), przednie – słabsze – w częściach dalszych.",
+  "strona": "453"
+ }
+]

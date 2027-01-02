@@ -1,0 +1,4352 @@
+{
+ "worlds": [
+  {
+   "id": "kg-kosci",
+   "name": "Kości kończyny górnej",
+   "icon": "kg-bone",
+   "color": "m",
+   "h": "obojczyk, łopatka, ramię, przedramię, ręka",
+   "lead": "Kości obręczy kończyny górnej (obojczyk, łopatka) i części wolnej: kość ramienna, kości przedramienia i ręki.",
+   "sections": [
+    {
+     "id": "kg-kosci-obojczyk",
+     "name": "Obojczyk i łopatka",
+     "src": "Bochenek, t. I, s. 438–447",
+     "items": [
+      {
+       "pl": "obręcz kończyny górnej",
+       "la": "cingulum membri superioris",
+       "en": "Pectoral girdle"
+      },
+      {
+       "pl": "obojczyk",
+       "la": "clavicula",
+       "en": "Clavicle"
+      },
+      {
+       "pl": "wycisk więzadła żebrowo-obojczykowego",
+       "la": "impressio ligamenti costoclavicularis",
+       "en": "Impression for costoclavicular ligament"
+      },
+      {
+       "pl": "bruzda podobojczykowa",
+       "la": "sulcus subclavius",
+       "en": "Groove for subclavius muscle"
+      },
+      {
+       "pl": "guzek stożkowaty",
+       "la": "tuberculum conoideum",
+       "en": "Conoid tubercle"
+      },
+      {
+       "pl": "kresa czworoboczna",
+       "la": "linea trapezoidea",
+       "en": "Trapezoid line"
+      },
+      {
+       "pl": "guzowatość krucza",
+       "la": "tuberositas coracoidea",
+       "en": "Tuberosity for coracoclavicular ligament"
+      },
+      {
+       "pl": "koniec mostkowy",
+       "la": "extremitas sternalis",
+       "en": "Sternal end"
+      },
+      {
+       "pl": "powierzchnia stawowa mostkowa",
+       "la": "facies articularis sternalis",
+       "en": "Sternal articular surface"
+      },
+      {
+       "pl": "koniec barkowy",
+       "la": "extremitas acromialis",
+       "en": "Acromial end"
+      },
+      {
+       "pl": "powierzchnia stawowa barkowa",
+       "la": "facies articularis acromialis",
+       "en": "Acromial facet"
+      },
+      {
+       "pl": "łopatka",
+       "la": "scapula",
+       "en": "Scapula"
+      },
+      {
+       "pl": "powierzchnia żebrowa",
+       "la": "facies costalis",
+       "en": "Costal surface of scapula"
+      },
+      {
+       "pl": "kresy mięśniowe",
+       "la": "lineae musculares",
+       "en": "~Muscular lines"
+      },
+      {
+       "pl": "dół podłopatkowy",
+       "la": "fossa subscapularis",
+       "en": "Subscapular fossa"
+      },
+      {
+       "pl": "powierzchnia grzbietowa",
+       "la": "facies dorsalis",
+       "en": "Posterior surface of scapula"
+      },
+      {
+       "pl": "dół nadgrzebieniowy",
+       "la": "fossa supraspinata",
+       "en": "Supraspinous fossa"
+      },
+      {
+       "pl": "dół podgrzebieniowy",
+       "la": "fossa infraspinata",
+       "en": "Infraspinous fossa"
+      },
+      {
+       "pl": "grzebień łopatki",
+       "la": "spina scapulae",
+       "en": "Spine of scapula"
+      },
+      {
+       "pl": "szyjka łopatki",
+       "la": "collum scapulae",
+       "en": "Neck of scapula"
+      },
+      {
+       "pl": "wyrostek barkowy",
+       "la": "acromion",
+       "en": "Acromion"
+      },
+      {
+       "pl": "brzeg przyśrodkowy",
+       "la": "margo medialis",
+       "en": "Medial border of scapula"
+      },
+      {
+       "pl": "brzeg górny",
+       "la": "margo superior",
+       "en": "Superior border of scapula"
+      },
+      {
+       "pl": "wcięcie łopatki",
+       "la": "incisura scapulae",
+       "en": "Scapular notch"
+      },
+      {
+       "pl": "brzeg boczny",
+       "la": "margo lateralis",
+       "en": "Lateral border of scapula"
+      },
+      {
+       "pl": "wydrążenie stawowe",
+       "la": "cavitas glenoidalis",
+       "en": "Glenoid fossa",
+       "spl": [
+        "panewka stawowa"
+       ]
+      },
+      {
+       "pl": "guzek podpanewkowy",
+       "la": "tuberculum infraglenoidale",
+       "en": "Infraglenoid tubercle"
+      },
+      {
+       "pl": "kąt górny",
+       "la": "angulus superior",
+       "en": "Superior angle of scapula"
+      },
+      {
+       "pl": "kąt dolny",
+       "la": "angulus inferior",
+       "en": "Inferior angle of scapula"
+      },
+      {
+       "pl": "kąt boczny",
+       "la": "angulus lateralis",
+       "en": "Lateral angle of scapula"
+      },
+      {
+       "pl": "guzek nadpanewkowy",
+       "la": "tuberculum supraglenoidale",
+       "en": "Supraglenoid tubercle"
+      },
+      {
+       "pl": "kąt barkowy",
+       "la": "angulus acromialis",
+       "en": "Acromial angle"
+      },
+      {
+       "pl": "wyrostek kruczy",
+       "la": "processus coracoideus",
+       "en": "Coracoid process"
+      }
+     ]
+    },
+    {
+     "id": "kg-kosci-ramienna",
+     "name": "Kość ramienna",
+     "src": "Bochenek, t. I, s. 446–455",
+     "items": [
+      {
+       "pl": "kość ramienna",
+       "la": "humerus",
+       "en": "Humerus"
+      },
+      {
+       "pl": "trzon kości ramiennej",
+       "la": "corpus humeri",
+       "en": "Body of humerus"
+      },
+      {
+       "pl": "powierzchnia przednia boczna",
+       "la": "facies anterior lateralis",
+       "en": "Anterolateral surface of humerus"
+      },
+      {
+       "pl": "guzowatość naramienna",
+       "la": "tuberositas deltoidea",
+       "en": "Deltoid tuberosity"
+      },
+      {
+       "pl": "powierzchnia przednia przyśrodkowa",
+       "la": "facies anterior medialis",
+       "en": "Anteromedial surface of humerus"
+      },
+      {
+       "pl": "powierzchnia tylna",
+       "la": "facies posterior",
+       "en": "Posterior surface of humerus"
+      },
+      {
+       "pl": "bruzda nerwu promieniowego",
+       "la": "sulcus nervi radialis",
+       "en": "Radial groove"
+      },
+      {
+       "pl": "grzebień nadkłykciowy przyśrodkowy",
+       "la": "crista supracondylaris medialis",
+       "en": "Medial supracondylar ridge"
+      },
+      {
+       "pl": "grzebień nadkłykciowy boczny",
+       "la": "crista supracondylaris lateralis",
+       "en": "Lateral supracondylar ridge"
+      },
+      {
+       "pl": "głowa kości ramiennej",
+       "la": "caput humeri",
+       "en": "Head of humerus"
+      },
+      {
+       "pl": "szyjka anatomiczna",
+       "la": "collum anatomicum",
+       "en": "Anatomical neck of humerus"
+      },
+      {
+       "pl": "guzek większy",
+       "la": "tuberculum majus",
+       "en": "Greater tubercle"
+      },
+      {
+       "pl": "guzek mniejszy",
+       "la": "tuberculum minus",
+       "en": "Lesser tubercle"
+      },
+      {
+       "pl": "bruzda międzyguzkowa",
+       "la": "sulcus intertubercularis",
+       "en": "Intertubercular sulcus"
+      },
+      {
+       "pl": "grzebień guzka większego",
+       "la": "crista tuberculi majoris",
+       "en": "Crest of greater tubercle"
+      },
+      {
+       "pl": "grzebień guzka mniejszego",
+       "la": "crista tuberculi minoris",
+       "en": "Crest of lesser tubercle"
+      },
+      {
+       "pl": "szyjka chirurgiczna",
+       "la": "collum chirurgicum",
+       "en": "Surgical neck of humerus"
+      },
+      {
+       "pl": "kłykieć kości ramiennej",
+       "la": "condylus humeri",
+       "en": "Condyle of humerus"
+      },
+      {
+       "pl": "nadkłykieć przyśrodkowy",
+       "la": "epicondylus medialis",
+       "en": "Medial epicondyle of humerus"
+      },
+      {
+       "pl": "bruzda nerwu łokciowego",
+       "la": "sulcus nervi ulnaris",
+       "en": "Groove for ulnar nerve"
+      },
+      {
+       "pl": "nadkłykieć boczny",
+       "la": "epicondylus lateralis",
+       "en": "Lateral epicondyle of humerus"
+      },
+      {
+       "pl": "bloczek kości ramiennej",
+       "la": "trochlea humeri",
+       "en": "Trochlea of humerus"
+      },
+      {
+       "pl": "główka kości ramiennej",
+       "la": "capitulum humeri",
+       "en": "Capitulum of humerus"
+      },
+      {
+       "pl": "dół dziobiasty",
+       "la": "fossa coronoidea",
+       "en": "Coronoid fossa"
+      },
+      {
+       "pl": "dół wyrostka łokciowego",
+       "la": "fossa olecrani",
+       "en": "Olecranon fossa"
+      },
+      {
+       "pl": "dół promieniowy",
+       "la": "fossa radialis",
+       "en": "Radial fossa"
+      },
+      {
+       "pl": "skręcenie kości ramiennej",
+       "la": "torsio humeri",
+       "en": "~Torsion of humerus"
+      }
+     ]
+    },
+    {
+     "id": "kg-kosci-lokciowa",
+     "name": "Kości przedramienia; nawracanie i odwracanie",
+     "src": "Bochenek, t. I, s. 454–465",
+     "items": [
+      {
+       "pl": "kość łokciowa",
+       "la": "ulna",
+       "en": "Ulna"
+      },
+      {
+       "pl": "trzon kości łokciowej",
+       "la": "corpus ulnae",
+       "en": "Body of ulna"
+      },
+      {
+       "pl": "brzeg przedni",
+       "la": "margo anterior",
+       "en": "Anterior border of ulna"
+      },
+      {
+       "pl": "brzeg tylny",
+       "la": "margo posterior",
+       "en": "Posterior border of ulna"
+      },
+      {
+       "pl": "brzeg międzykostny",
+       "la": "margo interosseus",
+       "en": "Interosseous border of ulna",
+       "spl": [
+        "grzebień międzykostny"
+       ],
+       "sla": [
+        "crista interossea"
+       ]
+      },
+      {
+       "pl": "otwór odżywczy",
+       "la": "foramen nutricium",
+       "en": "Nutrient foramen"
+      },
+      {
+       "pl": "powierzchnia przyśrodkowa",
+       "la": "facies medialis",
+       "en": "Medial surface of ulna"
+      },
+      {
+       "pl": "wyrostek łokciowy",
+       "la": "olecranon",
+       "en": "Olecranon"
+      },
+      {
+       "pl": "wyrostek dziobiasty",
+       "la": "processus coronoideus",
+       "en": "Coronoid process of ulna"
+      },
+      {
+       "pl": "wcięcie bloczkowe",
+       "la": "incisura trochlearis",
+       "en": "Trochlear notch"
+      },
+      {
+       "pl": "wcięcie promieniowe",
+       "la": "incisura radialis",
+       "en": "Radial notch"
+      },
+      {
+       "pl": "grzebień odwracacza przedramienia",
+       "la": "crista musculi supinatoris",
+       "en": "Supinator crest"
+      },
+      {
+       "pl": "guzowatość kości łokciowej",
+       "la": "tuberositas ulnae",
+       "en": "Tuberosity of ulna"
+      },
+      {
+       "pl": "głowa kości łokciowej",
+       "la": "caput ulnae",
+       "en": "Head of ulna"
+      },
+      {
+       "pl": "obwód stawowy głowy kości łokciowej",
+       "la": "circumferentia articularis capitis ulnae",
+       "en": "Articular circumference of head of ulna",
+       "spl": [
+        "obwód stawowy głowy"
+       ]
+      },
+      {
+       "pl": "wyrostek rylcowaty",
+       "la": "processus styloideus",
+       "en": "Ulnar styloid process"
+      },
+      {
+       "pl": "kość promieniowa",
+       "la": "radius",
+       "en": "Radius"
+      },
+      {
+       "pl": "trzon kości promieniowej",
+       "la": "corpus radii",
+       "en": "Body of radius"
+      },
+      {
+       "pl": "powierzchnia przednia",
+       "la": "facies anterior",
+       "en": "Anterior surface of radius"
+      },
+      {
+       "pl": "powierzchnia boczna",
+       "la": "facies lateralis",
+       "en": "Lateral surface of radius"
+      },
+      {
+       "pl": "głowa kości promieniowej",
+       "la": "caput radii",
+       "en": "Head of radius"
+      },
+      {
+       "pl": "dołek głowy",
+       "la": "fovea capitis",
+       "en": "Articular facet of head of radius"
+      },
+      {
+       "pl": "obwód stawowy głowy kości promieniowej",
+       "la": "circumferentia articularis capitis",
+       "en": "Articular circumference of head of radius",
+       "spl": [
+        "obwód stawowy głowy"
+       ]
+      },
+      {
+       "pl": "szyjka kości promieniowej",
+       "la": "collum radii",
+       "en": "Neck of radius"
+      },
+      {
+       "pl": "guzowatość kości promieniowej",
+       "la": "tuberositas radii",
+       "en": "Radial tuberosity"
+      },
+      {
+       "pl": "powierzchnia stawowa nadgarstkowa",
+       "la": "facies articularis carpea",
+       "en": "Carpal articular surface"
+      },
+      {
+       "pl": "wcięcie łokciowe",
+       "la": "incisura ulnaris",
+       "en": "Ulnar notch"
+      },
+      {
+       "pl": "guzek grzbietowy",
+       "la": "tuberculum dorsale",
+       "en": "Dorsal radial tubercle"
+      },
+      {
+       "pl": "odwracanie",
+       "la": "supinatio",
+       "en": "Supination"
+      },
+      {
+       "pl": "nawracanie",
+       "la": "pronatio",
+       "en": "Pronation"
+      }
+     ]
+    },
+    {
+     "id": "kg-kosci-nadgarstek",
+     "name": "Kości ręki – nadgarstek, śródręcze, palce",
+     "src": "Bochenek, t. I, s. 464–479",
+     "items": [
+      {
+       "pl": "kościec ręki",
+       "la": "ossa manus",
+       "en": "Bones of hand"
+      },
+      {
+       "pl": "nadgarstek",
+       "la": "carpus",
+       "en": "Wrist"
+      },
+      {
+       "pl": "śródręcze",
+       "la": "metacarpus",
+       "en": "Metacarpus"
+      },
+      {
+       "pl": "palce",
+       "la": "digiti",
+       "en": "Digits of hand"
+      },
+      {
+       "pl": "kościec nadgarstka",
+       "la": "ossa carpi",
+       "en": "Carpal bones"
+      },
+      {
+       "pl": "kość łódeczkowata",
+       "la": "os scaphoideum",
+       "en": "Scaphoid bone"
+      },
+      {
+       "pl": "guzek kości łódeczkowatej",
+       "la": "tuberculum ossis scaphoidei",
+       "en": "Tubercle of scaphoid bone"
+      },
+      {
+       "pl": "kość księżycowata",
+       "la": "os lunatum",
+       "en": "Lunate bone"
+      },
+      {
+       "pl": "kość trójgraniasta",
+       "la": "os triquetrum",
+       "en": "Triquetrum bone"
+      },
+      {
+       "pl": "kość grochowata",
+       "la": "os pisiforme",
+       "en": "Pisiform bone"
+      },
+      {
+       "pl": "kość czworoboczna większa",
+       "la": "os trapezium",
+       "en": "Trapezium bone",
+       "spl": [
+        "kość wielokątna większa"
+       ],
+       "sla": [
+        "os multangulum majus"
+       ]
+      },
+      {
+       "pl": "kość czworoboczna mniejsza",
+       "la": "os trapezoideum",
+       "en": "Trapezoid bone",
+       "spl": [
+        "kość wielokątna mniejsza"
+       ],
+       "sla": [
+        "os multangulum minus"
+       ]
+      },
+      {
+       "pl": "kość główkowata",
+       "la": "os capitatum",
+       "en": "Capitate bone"
+      },
+      {
+       "pl": "kość haczykowata",
+       "la": "os hamatum",
+       "en": "Hamate bone"
+      },
+      {
+       "pl": "haczyk",
+       "la": "hamulus ossis hamati",
+       "en": "Hook of hamate bone"
+      },
+      {
+       "pl": "bruzda nadgarstka",
+       "la": "sulcus carpi",
+       "en": "Carpal groove"
+      },
+      {
+       "pl": "wyniosłość promieniowa nadgarstka",
+       "la": "eminentia carpi radialis",
+       "en": "~Radial carpal eminence"
+      },
+      {
+       "pl": "wyniosłość łokciowa nadgarstka",
+       "la": "eminentia carpi ulnaris",
+       "en": "~Ulnar carpal eminence"
+      },
+      {
+       "pl": "kanał nadgarstka",
+       "la": "canalis carpi",
+       "en": "Carpal tunnel"
+      },
+      {
+       "pl": "kości śródręcza",
+       "la": "ossa metacarpalia",
+       "en": "Metacarpal bones"
+      },
+      {
+       "pl": "trzon kości śródręcza",
+       "la": "corpus",
+       "en": "Body of metacarpal bone",
+       "spl": [
+        "trzon"
+       ]
+      },
+      {
+       "pl": "podstawa kości śródręcza",
+       "la": "basis",
+       "en": "Metacarpal base",
+       "spl": [
+        "podstawa"
+       ]
+      },
+      {
+       "pl": "głowa kości śródręcza",
+       "la": "caput",
+       "en": "Head of metacarpal bone",
+       "spl": [
+        "głowa"
+       ]
+      },
+      {
+       "pl": "przestrzenie międzykostne śródręcza",
+       "la": "spatia interossea metacarpi",
+       "en": "~Interosseous spaces of metacarpus"
+      },
+      {
+       "pl": "kość I śródręcza",
+       "la": "os metacarpale I",
+       "en": "~First metacarpal bone"
+      },
+      {
+       "pl": "kość II śródręcza",
+       "la": "os metacarpale II",
+       "en": "~Second metacarpal bone"
+      },
+      {
+       "pl": "kość III śródręcza",
+       "la": "os metacarpale III",
+       "en": "Third metacarpal bone"
+      },
+      {
+       "pl": "kość IV śródręcza",
+       "la": "os metacarpale IV",
+       "en": "~Fourth metacarpal bone"
+      },
+      {
+       "pl": "kość V śródręcza",
+       "la": "os metacarpale V",
+       "en": "~Fifth metacarpal bone"
+      },
+      {
+       "pl": "trzeszczki",
+       "la": "ossa sesamoidea",
+       "en": "Sesamoid bones of hand"
+      },
+      {
+       "pl": "paliczki",
+       "la": "phalanges",
+       "en": "Phalanges of hand",
+       "spl": [
+        "kości palców ręki"
+       ],
+       "sla": [
+        "ossa digitorum manus"
+       ]
+      },
+      {
+       "pl": "paliczek bliższy",
+       "la": "phalanx proximalis",
+       "en": "Proximal phalanx of hand"
+      },
+      {
+       "pl": "paliczek środkowy",
+       "la": "phalanx media",
+       "en": "Middle phalanx of hand"
+      },
+      {
+       "pl": "paliczek dalszy",
+       "la": "phalanx distalis",
+       "en": "Distal phalanx of hand"
+      },
+      {
+       "pl": "guzowatość paliczka dalszego",
+       "la": "tuberositas phalangis distalis",
+       "en": "Tuberosity of distal phalanx of hand"
+      },
+      {
+       "pl": "kciuk",
+       "la": "pollex",
+       "en": "Thumb"
+      },
+      {
+       "pl": "wskaziciel",
+       "la": "index",
+       "en": "Index finger",
+       "spl": [
+        "palec wskazujący"
+       ]
+      },
+      {
+       "pl": "palec środkowy",
+       "la": "digitus medius",
+       "en": "Middle finger"
+      },
+      {
+       "pl": "palec serdeczny",
+       "la": "digitus annularis",
+       "en": "Ring finger",
+       "spl": [
+        "palec obrączkowy",
+        "palec pierścienny"
+       ]
+      },
+      {
+       "pl": "palec mały",
+       "la": "digitus minimus",
+       "en": "Little finger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kg-stawy",
+   "name": "Połączenia kończyny górnej",
+   "icon": "kg-joint",
+   "color": "t",
+   "h": "stawy, więzadła, kaletki, ruchy",
+   "lead": "Stawy i więzadła obręczy kończyny górnej, staw ramienny i łokciowy, połączenia kości przedramienia i ręki, ruchy kciuka.",
+   "sections": [
+    {
+     "id": "kg-stawy-obrecz",
+     "name": "Stawy obręczy, ramienny, łokciowy i połączenia kości przedramienia",
+     "src": "Bochenek, t. I, s. 478–501",
+     "items": [
+      {
+       "pl": "staw mostkowo-obojczykowy",
+       "la": "articulatio sternoclavicularis",
+       "en": "Sternoclavicular joint",
+       "spl": [
+        "staw obojczykowy przyśrodkowy"
+       ]
+      },
+      {
+       "pl": "staw barkowo-obojczykowy",
+       "la": "articulatio acromioclavicularis",
+       "en": "Acromioclavicular joint",
+       "spl": [
+        "staw obojczykowy boczny"
+       ]
+      },
+      {
+       "pl": "krążek stawowy stawu mostkowo-obojczykowego",
+       "la": "discus articularis",
+       "en": "Articular disc of sternoclavicular joint",
+       "spl": [
+        "krążek stawowy"
+       ]
+      },
+      {
+       "pl": "torebka stawowa",
+       "la": "capsula articularis",
+       "en": "Articular capsule"
+      },
+      {
+       "pl": "więzadło mostkowo-obojczykowe przednie",
+       "la": "ligamentum sternoclaviculare anterius",
+       "en": "Anterior sternoclavicular ligament"
+      },
+      {
+       "pl": "więzadło mostkowo-obojczykowe tylne",
+       "la": "ligamentum sternoclaviculare posterius",
+       "en": "Posterior sternoclavicular ligament"
+      },
+      {
+       "pl": "więzadło międzyobojczykowe",
+       "la": "ligamentum interclaviculare",
+       "en": "Interclavicular ligament"
+      },
+      {
+       "pl": "więzadło żebrowo-obojczykowe",
+       "la": "ligamentum costoclaviculare",
+       "en": "Costoclavicular ligament"
+      },
+      {
+       "pl": "więzadło barkowo-obojczykowe",
+       "la": "ligamentum acromioclaviculare",
+       "en": "Acromioclavicular ligament"
+      },
+      {
+       "pl": "więzadło kruczo-obojczykowe",
+       "la": "ligamentum coracoclaviculare",
+       "en": "Coracoclavicular ligament"
+      },
+      {
+       "pl": "więzadło czworoboczne",
+       "la": "ligamentum trapezoideum",
+       "en": "Trapezoid ligament"
+      },
+      {
+       "pl": "więzadło stożkowate",
+       "la": "ligamentum conoideum",
+       "en": "Conoid ligament"
+      },
+      {
+       "pl": "więzadło kruczo-barkowe",
+       "la": "ligamentum coracoacromiale",
+       "en": "Coraco-acromial ligament"
+      },
+      {
+       "pl": "sklepienie stawu ramiennego",
+       "la": "fornix humeri",
+       "en": "~Coraco-acromial arch"
+      },
+      {
+       "pl": "więzadło poprzeczne łopatki górne",
+       "la": "ligamentum transversum scapulae superius",
+       "en": "Superior transverse scapular ligament"
+      },
+      {
+       "pl": "więzadło poprzeczne dolne łopatki",
+       "la": "ligamentum transversum scapulae inferius",
+       "en": "Inferior transverse scapular ligament"
+      },
+      {
+       "pl": "staw ramienny",
+       "la": "articulatio humeri",
+       "en": "Glenohumeral joint"
+      },
+      {
+       "pl": "obrąbek stawowy",
+       "la": "labrum glenoidale",
+       "en": "Glenoid labrum"
+      },
+      {
+       "pl": "zachyłek pachowy",
+       "la": "recessus axillaris",
+       "en": "~Axillary recess"
+      },
+      {
+       "pl": "więzadło kruczo-ramienne",
+       "la": "ligamentum coracohumerale",
+       "en": "Coracohumeral ligament"
+      },
+      {
+       "pl": "więzadła obrąbkowo-ramienne",
+       "la": "ligamenta glenohumeralia",
+       "en": "Glenohumeral ligaments"
+      },
+      {
+       "pl": "pochewka maziowa międzyguzkowa",
+       "la": "vagina synovialis intertubercularis",
+       "en": "Intertubercular tendon sheath"
+      },
+      {
+       "pl": "kaletka podścięgnowa mięśnia podłopatkowego",
+       "la": "bursa subtendinea musculi subscapularis",
+       "en": "Subtendinous bursa of subscapularis muscle"
+      },
+      {
+       "pl": "kaletka podbarkowa",
+       "la": "bursa subacromialis",
+       "en": "Subacromial bursa"
+      },
+      {
+       "pl": "kaletka mięśnia kruczo-ramiennego",
+       "la": "bursa musculi coracobrachialis",
+       "en": "Coracobrachial bursa"
+      },
+      {
+       "pl": "staw łokciowy",
+       "la": "articulatio cubiti",
+       "en": "Elbow joint"
+      },
+      {
+       "pl": "staw ramienno-łokciowy",
+       "la": "articulatio humeroulnaris",
+       "en": "Humero-ulnar joint"
+      },
+      {
+       "pl": "staw ramienno-promieniowy",
+       "la": "articulatio humeroradialis",
+       "en": "Humeroradial joint"
+      },
+      {
+       "pl": "obłączek skośny",
+       "la": "lunula obliqua",
+       "en": "~Oblique lunule"
+      },
+      {
+       "pl": "zachyłek workowaty",
+       "la": "recessus sacciformis",
+       "en": "Sacciform recess of elbow joint"
+      },
+      {
+       "pl": "więzadło poboczne łokciowe",
+       "la": "ligamentum collaterale ulnare",
+       "en": "Ulnar collateral ligament"
+      },
+      {
+       "pl": "więzadło poboczne promieniowe",
+       "la": "ligamentum collaterale radiale",
+       "en": "Radial collateral ligament"
+      },
+      {
+       "pl": "staw promieniowo-łokciowy bliższy",
+       "la": "articulatio radioulnaris proximalis",
+       "en": "Proximal radio-ulnar joint"
+      },
+      {
+       "pl": "więzadło pierścieniowate kości promieniowej",
+       "la": "ligamentum annulare radii",
+       "en": "Annular ligament of radius"
+      },
+      {
+       "pl": "więzadło czworokątne",
+       "la": "ligamentum quadratum",
+       "en": "Quadrate ligament"
+      },
+      {
+       "pl": "staw promieniowo-łokciowy dalszy",
+       "la": "articulatio radioulnaris distalis",
+       "en": "Distal radio-ulnar joint"
+      },
+      {
+       "pl": "błona międzykostna przedramienia",
+       "la": "membrana interossea antebrachii",
+       "en": "Interosseous membrane of forearm"
+      },
+      {
+       "pl": "struna skośna",
+       "la": "chorda obliqua",
+       "en": "Oblique cord"
+      }
+     ]
+    },
+    {
+     "id": "kg-stawy-nadgarstek",
+     "name": "Stawy i więzadła ręki",
+     "src": "Bochenek, t. I, s. 502–515",
+     "items": [
+      {
+       "pl": "staw promieniowo-nadgarstkowy",
+       "la": "articulatio radiocarpea",
+       "en": "Radiocarpal joint"
+      },
+      {
+       "pl": "staw śródnadgarstkowy",
+       "la": "articulatio mediocarpea",
+       "en": "Midcarpal joint"
+      },
+      {
+       "pl": "stawy międzynadgarstkowe",
+       "la": "articulationes intercarpeae",
+       "en": "Intercarpal joints"
+      },
+      {
+       "pl": "staw kości grochowatej",
+       "la": "articulatio ossis pisiformis",
+       "en": "Pisiform joint"
+      },
+      {
+       "pl": "stawy nadgarstkowo-śródręczne",
+       "la": "articulationes carpometacarpeae",
+       "en": "Carpometacarpal joints"
+      },
+      {
+       "pl": "stawy międzyśródręczne",
+       "la": "articulationes intermetacarpeae",
+       "en": "Intermetacarpal joints"
+      },
+      {
+       "pl": "staw nadgarstkowo-śródręczny kciuka",
+       "la": "articulatio carpometacarpea pollicis",
+       "en": "Carpometacarpal joint of thumb"
+      },
+      {
+       "pl": "więzadło poboczne promieniowe nadgarstka",
+       "la": "ligamentum collaterale carpi radiale",
+       "en": "Radial collateral ligament of wrist joint"
+      },
+      {
+       "pl": "więzadło poboczne łokciowe nadgarstka",
+       "la": "ligamentum collaterale carpi ulnare",
+       "en": "Ulnar collateral ligament of wrist joint"
+      },
+      {
+       "pl": "więzadło dłoniowe promieniowo-nadgarstkowe",
+       "la": "ligamentum radiocarpeum palmare",
+       "en": "Palmar radiocarpal ligament"
+      },
+      {
+       "pl": "więzadło grzbietowe promieniowo-nadgarstkowe",
+       "la": "ligamentum radiocarpeum dorsale",
+       "en": "Dorsal radiocarpal ligament"
+      },
+      {
+       "pl": "więzadło łukowate dłoniowe nadgarstka",
+       "la": "ligamentum arcuatum carpi palmare",
+       "en": "~Palmar arcuate carpal ligament"
+      },
+      {
+       "pl": "więzadło dłoniowe łokciowo-nadgarstkowe",
+       "la": "ligamentum ulnocarpeum palmare",
+       "en": "Palmar ulnocarpal ligament"
+      },
+      {
+       "pl": "więzadło łukowate grzbietowe nadgarstka",
+       "la": "ligamentum arcuatum carpi dorsale",
+       "en": "~Dorsal arcuate carpal ligament"
+      },
+      {
+       "pl": "więzadła międzynadgarstkowe dłoniowe",
+       "la": "ligamenta intercarpea palmaria",
+       "en": "Palmar intercarpal ligaments"
+      },
+      {
+       "pl": "więzadła międzynadgarstkowe grzbietowe",
+       "la": "ligamenta intercarpea dorsalia",
+       "en": "Dorsal intercarpal ligaments"
+      },
+      {
+       "pl": "więzadła międzynadgarstkowe międzykostne",
+       "la": "ligamenta intercarpea interossea",
+       "en": "Interosseous intercarpal ligaments"
+      },
+      {
+       "pl": "więzadło promieniste nadgarstka",
+       "la": "ligamentum carpi radiatum",
+       "en": "Radiate carpal ligament"
+      },
+      {
+       "pl": "więzadła nadgarstkowo-śródręczne dłoniowe",
+       "la": "ligamenta carpometacarpea palmaria",
+       "en": "Palmar carpometacarpal ligaments"
+      },
+      {
+       "pl": "więzadła nadgarstkowo-śródręczne grzbietowe",
+       "la": "ligamenta carpometacarpea dorsalia",
+       "en": "Dorsal carpometacarpal ligaments"
+      },
+      {
+       "pl": "więzadło nadgarstkowo-śródręczne międzykostne",
+       "la": "ligamentum carpometacarpeum interosseum",
+       "en": "~Interosseous carpometacarpal ligament"
+      },
+      {
+       "pl": "więzadła śródręczne dłoniowe",
+       "la": "ligamenta metacarpea palmaria",
+       "en": "Palmar metacarpal ligaments"
+      },
+      {
+       "pl": "więzadła śródręczne grzbietowe",
+       "la": "ligamenta metacarpea dorsalia",
+       "en": "Dorsal metacarpal ligaments"
+      },
+      {
+       "pl": "więzadła śródręczne międzykostne",
+       "la": "ligamenta metacarpea interossea",
+       "en": "Interosseous metacarpal ligaments"
+      },
+      {
+       "pl": "troczek zginaczy",
+       "la": "retinaculum flexorum",
+       "en": "Flexor retinaculum of wrist",
+       "spl": [
+        "więzadło poprzeczne nadgarstka"
+       ],
+       "sla": [
+        "ligamentum carpi transversum"
+       ]
+      },
+      {
+       "pl": "odwodzenie",
+       "la": "abductio",
+       "en": "Abduction"
+      },
+      {
+       "pl": "przywodzenie",
+       "la": "adductio",
+       "en": "Adduction"
+      },
+      {
+       "pl": "przeciwstawienie",
+       "la": "oppositio",
+       "en": "Opposition"
+      },
+      {
+       "pl": "odprowadzenie",
+       "la": "repositio",
+       "en": "Reposition"
+      },
+      {
+       "pl": "obwodzenie",
+       "la": "circumductio",
+       "en": "Circumduction"
+      },
+      {
+       "pl": "ruchy obrotowe",
+       "la": "rotatio",
+       "en": "~Rotation"
+      },
+      {
+       "pl": "stawy palców ręki",
+       "la": "articulationes digitorum manus",
+       "en": "~Joints of digits of hand"
+      },
+      {
+       "pl": "stawy śródręczno-paliczkowe",
+       "la": "articulationes metacarpophalangeae",
+       "en": "Metacarpophalangeal joints"
+      },
+      {
+       "pl": "więzadła poboczne stawów śródręczno-paliczkowych",
+       "la": "ligamenta collateralia",
+       "en": "Collateral metacarpophalangeal ligaments",
+       "spl": [
+        "więzadła poboczne"
+       ]
+      },
+      {
+       "pl": "więzadła dłoniowe stawów śródręczno-paliczkowych",
+       "la": "ligamenta palmaria",
+       "en": "Palmar metacarpophalangeal ligaments",
+       "spl": [
+        "więzadła dłoniowe"
+       ]
+      },
+      {
+       "pl": "więzadła poprzeczne głębokie śródręcza",
+       "la": "ligamenta metacarpea transversa profunda",
+       "en": "Deep transverse metacarpal ligament"
+      },
+      {
+       "pl": "staw śródręczno-paliczkowy kciuka",
+       "la": "articulatio metacarpophalangea pollicis",
+       "en": "~Metacarpophalangeal joint of thumb"
+      },
+      {
+       "pl": "stawy międzypaliczkowe ręki",
+       "la": "articulationes interphalangeae manus",
+       "en": "Interphalangeal joints of hand"
+      },
+      {
+       "pl": "blaszki włóknisto-chrzęstne dłoniowe",
+       "la": "laminae fibrocartilagineae palmares",
+       "en": "~Palmar fibrocartilaginous plates"
+      },
+      {
+       "pl": "staw międzypaliczkowy kciuka",
+       "la": "articulatio interphalangea pollicis",
+       "en": "Interphalangeal joint of thumb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kg-miesnie",
+   "name": "Mięśnie kończyny górnej",
+   "icon": "kg-muscle",
+   "color": "k",
+   "h": "bark, pacha, ramię, przedramię, ręka",
+   "lead": "Mięśnie obręczy kończyny górnej, ramienia, przedramienia i ręki z powięziami, pochewkami, kaletkami i okolicami.",
+   "sections": [
+    {
+     "id": "kg-miesnie-obrecz",
+     "name": "Mięśnie obręczy i ramienia, jama pachowa",
+     "src": "Bochenek, t. I, s. 782–801",
+     "items": [
+      {
+       "pl": "mięsień naramienny",
+       "la": "musculus deltoideus",
+       "en": "Deltoid muscle"
+      },
+      {
+       "pl": "kaletka podnaramienna",
+       "la": "bursa subdeltoidea",
+       "en": "Subdeltoid bursa"
+      },
+      {
+       "pl": "kaletka podskórna wyrostka barkowego",
+       "la": "bursa subcutanea acromialis",
+       "en": "Subcutaneous acromial bursa"
+      },
+      {
+       "pl": "mięsień nadgrzebieniowy",
+       "la": "musculus supraspinatus",
+       "en": "Supraspinatus muscle"
+      },
+      {
+       "pl": "mięsień podgrzebieniowy",
+       "la": "musculus infraspinatus",
+       "en": "Infraspinatus muscle"
+      },
+      {
+       "pl": "mięsień obły mniejszy",
+       "la": "musculus teres minor",
+       "en": "Teres minor muscle"
+      },
+      {
+       "pl": "mięsień obły większy",
+       "la": "musculus teres major",
+       "en": "Teres major muscle"
+      },
+      {
+       "pl": "mięsień podłopatkowy",
+       "la": "musculus subscapularis",
+       "en": "Subscapularis muscle"
+      },
+      {
+       "pl": "powięź naramienna",
+       "la": "fascia deltoidea",
+       "en": "Deltoid fascia"
+      },
+      {
+       "pl": "powięź nadgrzebieniowa",
+       "la": "fascia supraspinata",
+       "en": "Supraspinatus fascia"
+      },
+      {
+       "pl": "powięź podgrzebieniowa",
+       "la": "fascia infraspinata",
+       "en": "Infraspinatus fascia"
+      },
+      {
+       "pl": "powięź podłopatkowa",
+       "la": "fascia subscapularis",
+       "en": "~Subscapular fascia"
+      },
+      {
+       "pl": "powięź pachowa",
+       "la": "fascia axillaris",
+       "en": "Axillary fascia"
+      },
+      {
+       "pl": "łuk pachowy",
+       "la": "arcus axillaris",
+       "en": "~Axillary arch"
+      },
+      {
+       "pl": "łuk ramienny",
+       "la": "arcus brachialis",
+       "en": "~Brachial arch"
+      },
+      {
+       "pl": "dół pachowy",
+       "la": "fossa axillaris",
+       "en": "Axillary fossa"
+      },
+      {
+       "pl": "pacha",
+       "la": "axilla",
+       "en": "Axilla"
+      },
+      {
+       "pl": "fałd pachowy przedni",
+       "la": "plica axillaris anterior",
+       "en": "Anterior axillary fold"
+      },
+      {
+       "pl": "fałd pachowy tylny",
+       "la": "plica axillaris posterior",
+       "en": "Posterior axillary fold"
+      },
+      {
+       "pl": "otwór pachowy boczny",
+       "la": "foramen axillare laterale",
+       "en": "~Lateral axillary foramen",
+       "spl": [
+        "otwór czworoboczny"
+       ],
+       "sla": [
+        "foramen quadrangulare"
+       ]
+      },
+      {
+       "pl": "otwór pachowy przyśrodkowy",
+       "la": "foramen axillare mediale",
+       "en": "~Medial axillary foramen",
+       "spl": [
+        "otwór trójboczny"
+       ],
+       "sla": [
+        "foramen triangulare"
+       ]
+      },
+      {
+       "pl": "mięsień kruczo-ramienny",
+       "la": "musculus coracobrachialis",
+       "en": "Coracobrachialis muscle"
+      },
+      {
+       "pl": "mięsień dwugłowy ramienia",
+       "la": "musculus biceps brachii",
+       "en": "Biceps brachii muscle"
+      },
+      {
+       "pl": "głowa długa mięśnia dwugłowego ramienia",
+       "la": "caput longum",
+       "en": "Long head of biceps brachii",
+       "spl": [
+        "głowa długa"
+       ]
+      },
+      {
+       "pl": "głowa krótka mięśnia dwugłowego ramienia",
+       "la": "caput breve",
+       "en": "Short head of biceps brachii",
+       "spl": [
+        "głowa krótka"
+       ]
+      },
+      {
+       "pl": "rozcięgno mięśnia dwugłowego ramienia",
+       "la": "aponeurosis musculi bicipitis brachii",
+       "en": "Bicipital aponeurosis"
+      },
+      {
+       "pl": "bruzda przyśrodkowa mięśnia dwugłowego",
+       "la": "sulcus bicipitalis medialis",
+       "en": "Medial bicipital groove"
+      },
+      {
+       "pl": "bruzda boczna mięśnia dwugłowego",
+       "la": "sulcus bicipitalis lateralis",
+       "en": "Lateral bicipital groove"
+      },
+      {
+       "pl": "kaletka dwugłowo-promieniowa",
+       "la": "bursa bicipitoradialis",
+       "en": "Bicipitoradial bursa"
+      },
+      {
+       "pl": "kaletka łokciowa międzykostna",
+       "la": "bursa cubitalis interossea",
+       "en": "Interosseous cubital bursa"
+      },
+      {
+       "pl": "mięsień ramienny",
+       "la": "musculus brachialis",
+       "en": "Brachialis muscle"
+      },
+      {
+       "pl": "mięsień trójgłowy ramienia",
+       "la": "musculus triceps brachii",
+       "en": "Triceps brachii muscle"
+      },
+      {
+       "pl": "głowa boczna mięśnia trójgłowego ramienia",
+       "la": "caput laterale",
+       "en": "Lateral head of triceps brachii",
+       "spl": [
+        "głowa boczna"
+       ]
+      },
+      {
+       "pl": "głowa przyśrodkowa mięśnia trójgłowego ramienia",
+       "la": "caput mediale",
+       "en": "Medial head of triceps brachii",
+       "spl": [
+        "głowa przyśrodkowa"
+       ]
+      },
+      {
+       "pl": "kaletka podskórna wyrostka łokciowego",
+       "la": "bursa subcutanea olecrani",
+       "en": "Subcutaneous olecranon bursa"
+      },
+      {
+       "pl": "mięsień łokciowy",
+       "la": "musculus anconeus",
+       "en": "Anconeus muscle"
+      },
+      {
+       "pl": "powięź ramienia",
+       "la": "fascia brachii",
+       "en": "Brachial fascia"
+      },
+      {
+       "pl": "przegroda międzymięśniowa przyśrodkowa ramienia",
+       "la": "septum intermusculare brachii mediale",
+       "en": "Medial intermuscular septum of arm"
+      },
+      {
+       "pl": "przegroda międzymięśniowa boczna ramienia",
+       "la": "septum intermusculare brachii laterale",
+       "en": "Lateral intermuscular septum of arm"
+      }
+     ]
+    },
+    {
+     "id": "kg-miesnie-przedramie-przod",
+     "name": "Mięśnie przedramienia",
+     "src": "Bochenek, t. I, s. 804–823",
+     "items": [
+      {
+       "pl": "bruzda promieniowa przedramienia",
+       "la": "sulcus antebrachii radialis",
+       "en": "~Radial antebrachial groove"
+      },
+      {
+       "pl": "bruzda łokciowa przedramienia",
+       "la": "sulcus antebrachii ulnaris",
+       "en": "~Ulnar antebrachial groove"
+      },
+      {
+       "pl": "mięsień nawrotny obły",
+       "la": "musculus pronator teres",
+       "en": "Pronator teres"
+      },
+      {
+       "pl": "głowa ramienna mięśnia nawrotnego obłego",
+       "la": "caput humerale",
+       "en": "Humeral head of pronator teres",
+       "spl": [
+        "głowa ramienna"
+       ]
+      },
+      {
+       "pl": "głowa łokciowa mięśnia nawrotnego obłego",
+       "la": "caput ulnare",
+       "en": "Ulnar head of pronator teres",
+       "spl": [
+        "głowa łokciowa"
+       ]
+      },
+      {
+       "pl": "dół łokciowy",
+       "la": "fossa cubitalis",
+       "en": "Cubital fossa"
+      },
+      {
+       "pl": "zginacz promieniowy nadgarstka",
+       "la": "musculus flexor carpi radialis",
+       "en": "Flexor carpi radialis"
+      },
+      {
+       "pl": "mięsień dłoniowy długi",
+       "la": "musculus palmaris longus",
+       "en": "Palmaris longus muscle"
+      },
+      {
+       "pl": "zginacz łokciowy nadgarstka",
+       "la": "musculus flexor carpi ulnaris",
+       "en": "Flexor carpi ulnaris"
+      },
+      {
+       "pl": "zginacz powierzchowny palców",
+       "la": "musculus flexor digitorum superficialis",
+       "en": "Flexor digitorum superficialis",
+       "spl": [
+        "zginacz przeszyty"
+       ],
+       "sla": [
+        "musculus flexor perforatus"
+       ]
+      },
+      {
+       "pl": "głowa ramienno-łokciowa",
+       "la": "caput humeroulnare",
+       "en": "Humero-ulnar head of flexor digitorum superficialis"
+      },
+      {
+       "pl": "głowa promieniowa",
+       "la": "caput radiale",
+       "en": "Radial head of flexor digitorum superficialis"
+      },
+      {
+       "pl": "skrzyżowanie ścięgien",
+       "la": "chiasma tendinum",
+       "en": "Tendinous chiasm"
+      },
+      {
+       "pl": "kanał łokciowy",
+       "la": "canalis ulnaris",
+       "en": "~Ulnar canal of forearm"
+      },
+      {
+       "pl": "zginacz głęboki palców",
+       "la": "musculus flexor digitorum profundus",
+       "en": "Flexor digitorum profundus",
+       "spl": [
+        "zginacz przeszywający"
+       ],
+       "sla": [
+        "musculus flexor perforans"
+       ]
+      },
+      {
+       "pl": "zginacz długi kciuka",
+       "la": "musculus flexor pollicis longus",
+       "en": "Flexor pollicis longus"
+      },
+      {
+       "pl": "mięsień nawrotny czworoboczny",
+       "la": "musculus pronator quadratus",
+       "en": "Pronator quadratus"
+      },
+      {
+       "pl": "mięsień ramienno-promieniowy",
+       "la": "musculus brachioradialis",
+       "en": "Brachioradialis muscle"
+      },
+      {
+       "pl": "prostownik promieniowy długi nadgarstka",
+       "la": "musculus extensor carpi radialis longus",
+       "en": "Extensor carpi radialis longus"
+      },
+      {
+       "pl": "prostownik promieniowy krótki nadgarstka",
+       "la": "musculus extensor carpi radialis brevis",
+       "en": "Extensor carpi radialis brevis"
+      },
+      {
+       "pl": "odwracacz",
+       "la": "musculus supinator",
+       "en": "Supinator"
+      },
+      {
+       "pl": "prostownik palców",
+       "la": "musculus extensor digitorum",
+       "en": "Extensor digitorum"
+      },
+      {
+       "pl": "połączenia międzyścięgnowe",
+       "la": "conexus intertendinei",
+       "en": "Intertendinous connections",
+       "sla": [
+        "connexus intertendinei"
+       ]
+      },
+      {
+       "pl": "prostownik palca małego",
+       "la": "musculus extensor digiti minimi",
+       "en": "Extensor digiti minimi"
+      },
+      {
+       "pl": "prostownik łokciowy nadgarstka",
+       "la": "musculus extensor carpi ulnaris",
+       "en": "Extensor carpi ulnaris"
+      },
+      {
+       "pl": "odwodziciel długi kciuka",
+       "la": "musculus abductor pollicis longus",
+       "en": "Abductor pollicis longus"
+      },
+      {
+       "pl": "prostownik krótki kciuka",
+       "la": "musculus extensor pollicis brevis",
+       "en": "Extensor pollicis brevis"
+      },
+      {
+       "pl": "prostownik długi kciuka",
+       "la": "musculus extensor pollicis longus",
+       "en": "Extensor pollicis longus"
+      },
+      {
+       "pl": "prostownik wskaziciela",
+       "la": "musculus extensor indicis",
+       "en": "Extensor indicis"
+      }
+     ]
+    },
+    {
+     "id": "kg-miesnie-przedramie-powiezi",
+     "name": "Ręka – mięśnie, powięzie i pochewki ścięgien",
+     "src": "Bochenek, t. I, s. 824–849",
+     "items": [
+      {
+       "pl": "dołek promieniowy",
+       "la": "foveola radialis",
+       "en": "Radial foveola",
+       "spl": [
+        "tabakierka anatomiczna"
+       ]
+      },
+      {
+       "pl": "powięź przedramienia",
+       "la": "fascia antebrachii",
+       "en": "Antebrachial fascia"
+      },
+      {
+       "pl": "powięź łokciowa",
+       "la": "fascia cubitalis",
+       "en": "~Cubital fascia"
+      },
+      {
+       "pl": "troczek prostowników",
+       "la": "retinaculum extensorum",
+       "en": "Extensor retinaculum of wrist",
+       "spl": [
+        "więzadło grzbietowe nadgarstka"
+       ],
+       "sla": [
+        "ligamentum carpi dorsale"
+       ]
+      },
+      {
+       "pl": "pochewki ścięgien",
+       "la": "vaginae tendinum",
+       "en": "Tendon sheaths"
+      },
+      {
+       "pl": "pochewki maziowe ścięgien",
+       "la": "vaginae synoviales tendinum",
+       "en": "~Synovial tendon sheaths"
+      },
+      {
+       "pl": "krezki ścięgien",
+       "la": "mesotendinea",
+       "en": "~Mesotendons"
+      },
+      {
+       "pl": "pęta ścięgien",
+       "la": "vincula tendinum",
+       "en": "Vincula tendinum of hand"
+      },
+      {
+       "pl": "pochewka maziowa wspólna ścięgien mięśni zginaczy",
+       "la": "vagina synovialis tendinum communis musculorum flexorum",
+       "en": "Common flexor tendon sheath"
+      },
+      {
+       "pl": "pochewka ścięgna zginacza długiego kciuka",
+       "la": "vagina tendinis musculi flexoris pollicis longi",
+       "en": "Tendon sheath of flexor pollicis longus"
+      },
+      {
+       "pl": "więzadła pochwowe",
+       "la": "ligamenta vaginalia",
+       "en": "Fibrous sheaths of digits of hand"
+      },
+      {
+       "pl": "grzbiet ręki",
+       "la": "dorsum manus",
+       "en": "Dorsum of hand"
+      },
+      {
+       "pl": "dłoń",
+       "la": "palma manus",
+       "en": "Palm"
+      },
+      {
+       "pl": "kłąb palca I",
+       "la": "thenar",
+       "en": "Thenar eminence"
+      },
+      {
+       "pl": "kłębik",
+       "la": "hypothenar",
+       "en": "Hypothenar eminence",
+       "spl": [
+        "kłąb palca V"
+       ]
+      },
+      {
+       "pl": "bruzda dalsza zgięcia",
+       "la": "linea flexoria distalis",
+       "en": "~Distal flexion crease"
+      },
+      {
+       "pl": "bruzda bliższa zgięcia",
+       "la": "linea flexoria proximalis",
+       "en": "~Proximal flexion crease"
+      },
+      {
+       "pl": "bruzda przeciwstawna kciuka",
+       "la": "linea opponens pollicis",
+       "en": "~Opposition crease of thumb"
+      },
+      {
+       "pl": "bruzda III palca",
+       "la": "linea digiti III",
+       "en": "~Crease of third digit"
+      },
+      {
+       "pl": "odwodziciel krótki kciuka",
+       "la": "musculus abductor pollicis brevis",
+       "en": "Abductor pollicis brevis"
+      },
+      {
+       "pl": "zginacz krótki kciuka",
+       "la": "musculus flexor pollicis brevis",
+       "en": "Flexor pollicis brevis"
+      },
+      {
+       "pl": "przeciwstawiacz kciuka",
+       "la": "musculus opponens pollicis",
+       "en": "Opponens pollicis muscle"
+      },
+      {
+       "pl": "przywodziciel kciuka",
+       "la": "musculus adductor pollicis",
+       "en": "Adductor pollicis"
+      },
+      {
+       "pl": "głowa skośna",
+       "la": "caput obliquum",
+       "en": "Oblique head of adductor pollicis"
+      },
+      {
+       "pl": "głowa poprzeczna",
+       "la": "caput transversum",
+       "en": "Transverse head of adductor pollicis"
+      },
+      {
+       "pl": "mięsień dłoniowy krótki",
+       "la": "musculus palmaris brevis",
+       "en": "Palmaris brevis muscle"
+      },
+      {
+       "pl": "odwodziciel palca małego ręki",
+       "la": "musculus abductor digiti minimi",
+       "en": "Abductor digiti minimi of hand",
+       "spl": [
+        "odwodziciel palca małego"
+       ]
+      },
+      {
+       "pl": "zginacz krótki palca małego ręki",
+       "la": "musculus flexor digiti minimi brevis",
+       "en": "Flexor digiti minimi of hand",
+       "spl": [
+        "zginacz krótki palca małego"
+       ]
+      },
+      {
+       "pl": "przeciwstawiacz palca małego ręki",
+       "la": "musculus opponens digiti minimi",
+       "en": "Opponens digiti minimi muscle of hand",
+       "spl": [
+        "przeciwstawiacz palca małego"
+       ]
+      },
+      {
+       "pl": "mięśnie glistowate ręki",
+       "la": "musculi lumbricales",
+       "en": "Lumbrical muscles of hand",
+       "spl": [
+        "mięśnie glistowate"
+       ]
+      },
+      {
+       "pl": "mięśnie międzykostne",
+       "la": "musculi interossei",
+       "en": "~Interosseous muscles"
+      },
+      {
+       "pl": "mięśnie międzykostne dłoniowe",
+       "la": "musculi interossei palmares",
+       "en": "Palmar interossei muscles"
+      },
+      {
+       "pl": "mięśnie międzykostne grzbietowe ręki",
+       "la": "musculi interossei dorsales",
+       "en": "Dorsal interossei muscles of hand",
+       "spl": [
+        "mięśnie międzykostne grzbietowe"
+       ]
+      },
+      {
+       "pl": "powięź dłoniowa głęboka ręki",
+       "la": "fascia palmaris manus profunda",
+       "en": "~Deep palmar fascia of hand"
+      },
+      {
+       "pl": "powięź grzbietowa głęboka ręki",
+       "la": "fascia dorsalis manus profunda",
+       "en": "~Deep dorsal fascia of hand"
+      },
+      {
+       "pl": "powięź grzbietowa powierzchowna ręki",
+       "la": "fascia dorsalis manus superficialis",
+       "en": "~Superficial dorsal fascia of hand"
+      },
+      {
+       "pl": "powięź dłoniowa powierzchowna ręki",
+       "la": "fascia palmaris manus superficialis",
+       "en": "~Superficial palmar fascia of hand"
+      },
+      {
+       "pl": "rozcięgno dłoniowe",
+       "la": "aponeurosis palmaris",
+       "en": "Palmar aponeurosis"
+      },
+      {
+       "pl": "przegroda dłoniowa łokciowa",
+       "la": "septum palmare ulnare",
+       "en": "~Ulnar palmar septum"
+      },
+      {
+       "pl": "przegroda dłoniowa promieniowa",
+       "la": "septum palmare radiale",
+       "en": "~Radial palmar septum"
+      },
+      {
+       "pl": "więzadło poprzeczne powierzchowne śródręcza",
+       "la": "ligamentum metacarpeum transversum superficiale",
+       "en": "Superficial transverse metacarpal ligament"
+      },
+      {
+       "pl": "pasma poprzeczne rozcięgna dłoniowego",
+       "la": "fasciculi transversi",
+       "en": "~Transverse fascicles of palmar aponeurosis",
+       "spl": [
+        "pasma poprzeczne"
+       ]
+      },
+      {
+       "pl": "kaletki maziowe międzyśródręczno-paliczkowe",
+       "la": "bursae synoviales intermetacarpophalangeae",
+       "en": "~Intermetacarpophalangeal bursae"
+      },
+      {
+       "pl": "kaletki podskórne śródręczno-paliczkowe grzbietowe",
+       "la": "bursae subcutaneae metacarpophalangeae dorsales",
+       "en": "~Dorsal subcutaneous metacarpophalangeal bursae"
+      },
+      {
+       "pl": "kaletki podskórne grzbietowe palców",
+       "la": "bursae subcutaneae digitorum dorsales",
+       "en": "~Dorsal subcutaneous bursae of digits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kd-kosci",
+   "name": "Kości kończyny dolnej",
+   "icon": "kd-bone",
+   "color": "p",
+   "h": "kość miedniczna, udo, goleń, stopa",
+   "lead": "Kość miedniczna (biodrowa, kulszowa, łonowa), kość udowa z rzepką, kości goleni i stopy.",
+   "sections": [
+    {
+     "id": "kd-kosci-biodrowa",
+     "name": "Kość miedniczna",
+     "src": "Bochenek, t. I, s. 518–527",
+     "items": [
+      {
+       "pl": "obręcz kończyny dolnej",
+       "la": "cingulum membri inferioris",
+       "en": "Pelvic girdle",
+       "spl": [
+        "obręcz miedniczna"
+       ]
+      },
+      {
+       "pl": "kość miedniczna",
+       "la": "os coxae",
+       "en": "Hip bone"
+      },
+      {
+       "pl": "panewka",
+       "la": "acetabulum",
+       "en": "Acetabulum"
+      },
+      {
+       "pl": "rąbek panewki",
+       "la": "limbus acetabuli",
+       "en": "Acetabular margin"
+      },
+      {
+       "pl": "wcięcie panewki",
+       "la": "incisura acetabuli",
+       "en": "Acetabular notch"
+      },
+      {
+       "pl": "bruzda nadpanewkowa",
+       "la": "sulcus supraacetabularis",
+       "en": "Supra-acetabular groove"
+      },
+      {
+       "pl": "otwór zasłoniony",
+       "la": "foramen obturatum",
+       "en": "Obturator foramen"
+      },
+      {
+       "pl": "kość biodrowa",
+       "la": "os ilium",
+       "en": "Ilium"
+      },
+      {
+       "pl": "kresa łukowata",
+       "la": "linea arcuata",
+       "en": "Arcuate line of ilium"
+      },
+      {
+       "pl": "trzon kości biodrowej",
+       "la": "corpus ossis ilii",
+       "en": "Body of ilium"
+      },
+      {
+       "pl": "talerz kości biodrowej",
+       "la": "ala ossis ilii",
+       "en": "Ala of ilium"
+      },
+      {
+       "pl": "powierzchnia pośladkowa",
+       "la": "facies glutea",
+       "en": "Gluteal surface of ilium"
+      },
+      {
+       "pl": "kresa pośladkowa tylna",
+       "la": "linea glutea posterior",
+       "en": "Posterior gluteal line"
+      },
+      {
+       "pl": "kresa pośladkowa przednia",
+       "la": "linea glutea anterior",
+       "en": "Anterior gluteal line"
+      },
+      {
+       "pl": "kresa pośladkowa dolna",
+       "la": "linea glutea inferior",
+       "en": "Inferior gluteal line"
+      },
+      {
+       "pl": "powierzchnia krzyżowo-miedniczna",
+       "la": "facies sacropelvina",
+       "en": "Sacropelvic surface of ilium"
+      },
+      {
+       "pl": "dół biodrowy",
+       "la": "fossa iliaca",
+       "en": "Iliac fossa"
+      },
+      {
+       "pl": "powierzchnia uchowata",
+       "la": "facies auricularis",
+       "en": "Auricular surface of ilium"
+      },
+      {
+       "pl": "guzowatość biodrowa",
+       "la": "tuberositas iliaca",
+       "en": "Iliac tuberosity"
+      },
+      {
+       "pl": "grzebień biodrowy",
+       "la": "crista iliaca",
+       "en": "Iliac crest"
+      },
+      {
+       "pl": "kolec biodrowy przedni górny",
+       "la": "spina iliaca anterior superior",
+       "en": "Anterior superior iliac spine"
+      },
+      {
+       "pl": "kolec biodrowy tylny górny",
+       "la": "spina iliaca posterior superior",
+       "en": "Posterior superior iliac spine"
+      },
+      {
+       "pl": "warga zewnętrzna",
+       "la": "labium externum",
+       "en": "Outer lip of iliac crest"
+      },
+      {
+       "pl": "warga wewnętrzna",
+       "la": "labium internum",
+       "en": "Inner lip of iliac crest"
+      },
+      {
+       "pl": "kresa pośrednia",
+       "la": "linea intermedia",
+       "en": "Intermediate zone"
+      },
+      {
+       "pl": "guzek biodrowy",
+       "la": "tuberculum iliacum",
+       "en": "Iliac tubercle"
+      },
+      {
+       "pl": "kolec biodrowy przedni dolny",
+       "la": "spina iliaca anterior inferior",
+       "en": "Anterior inferior iliac spine"
+      },
+      {
+       "pl": "wyniosłość biodrowo-łonowa",
+       "la": "eminentia iliopubica",
+       "en": "Iliopubic eminence"
+      },
+      {
+       "pl": "kolec biodrowy tylny dolny",
+       "la": "spina iliaca posterior inferior",
+       "en": "Posterior inferior iliac spine"
+      },
+      {
+       "pl": "wcięcie kulszowe większe",
+       "la": "incisura ischiadica major",
+       "en": "Greater sciatic notch"
+      },
+      {
+       "pl": "kość kulszowa",
+       "la": "os ischii",
+       "en": "Ischium"
+      },
+      {
+       "pl": "trzon kości kulszowej",
+       "la": "corpus ossis ischii",
+       "en": "Body of ischium"
+      },
+      {
+       "pl": "guzek zasłonowy tylny",
+       "la": "tuberculum obturatorium posterius",
+       "en": "Posterior obturator tubercle"
+      },
+      {
+       "pl": "kolec kulszowy",
+       "la": "spina ischiadica",
+       "en": "Ischial spine"
+      },
+      {
+       "pl": "guz kulszowy",
+       "la": "tuber ischiadicum",
+       "en": "Ischial tuberosity"
+      },
+      {
+       "pl": "wcięcie kulszowe mniejsze",
+       "la": "incisura ischiadica minor",
+       "en": "Lesser sciatic notch"
+      },
+      {
+       "pl": "gałąź kości kulszowej",
+       "la": "ramus ossis ischii",
+       "en": "Ramus of ischium"
+      },
+      {
+       "pl": "kość łonowa",
+       "la": "os pubis",
+       "en": "Pubis"
+      },
+      {
+       "pl": "trzon kości łonowej",
+       "la": "corpus ossis pubis",
+       "en": "Body of pubis"
+      },
+      {
+       "pl": "gałąź górna kości łonowej",
+       "la": "ramus superior ossis pubis",
+       "en": "Superior pubic ramus"
+      },
+      {
+       "pl": "grzebień kości łonowej",
+       "la": "pecten ossis pubis",
+       "en": "Pecten pubis"
+      },
+      {
+       "pl": "kresa graniczna",
+       "la": "linea terminalis",
+       "en": "Linea terminalis"
+      },
+      {
+       "pl": "guzek łonowy",
+       "la": "tuberculum pubicum",
+       "en": "Pubic tubercle"
+      },
+      {
+       "pl": "bruzda zasłonowa",
+       "la": "sulcus obturatorius",
+       "en": "Obturator groove"
+      },
+      {
+       "pl": "grzebień zasłonowy",
+       "la": "crista obturatoria",
+       "en": "Obturator crest"
+      },
+      {
+       "pl": "guzek zasłonowy przedni",
+       "la": "tuberculum obturatorium anterius",
+       "en": "Anterior obturator tubercle"
+      },
+      {
+       "pl": "powierzchnia spojeniowa",
+       "la": "facies symphysialis",
+       "en": "Symphysial surface of pubis"
+      },
+      {
+       "pl": "gałąź dolna kości łonowej",
+       "la": "ramus inferior ossis pubis",
+       "en": "Inferior pubic ramus"
+      },
+      {
+       "pl": "kresa łonowa",
+       "la": "crista pubica",
+       "en": "~Crest of inferior pubic ramus",
+       "spl": [
+        "grzebień łonowy"
+       ]
+      },
+      {
+       "pl": "dół panewki",
+       "la": "fossa acetabuli",
+       "en": "Acetabular fossa"
+      },
+      {
+       "pl": "powierzchnia księżycowata",
+       "la": "facies lunata",
+       "en": "Lunate surface"
+      }
+     ]
+    },
+    {
+     "id": "kd-kosci-udowa",
+     "name": "Kość udowa i rzepka",
+     "src": "Bochenek, t. I, s. 540–551",
+     "items": [
+      {
+       "pl": "kość udowa",
+       "la": "os femoris",
+       "en": "Femur",
+       "sla": [
+        "femur"
+       ]
+      },
+      {
+       "pl": "trzon kości udowej",
+       "la": "corpus ossis femoris",
+       "en": "Body of femur"
+      },
+      {
+       "pl": "kresa chropawa",
+       "la": "linea aspera",
+       "en": "Linea aspera"
+      },
+      {
+       "pl": "warga przyśrodkowa",
+       "la": "labium mediale",
+       "en": "Medial lip of linea aspera"
+      },
+      {
+       "pl": "warga boczna",
+       "la": "labium laterale",
+       "en": "Lateral lip of linea aspera"
+      },
+      {
+       "pl": "powierzchnia podkolanowa",
+       "la": "facies poplitea",
+       "en": "Popliteal surface of femur"
+      },
+      {
+       "pl": "guzek przywodziciela",
+       "la": "tuberculum adductorium",
+       "en": "Adductor tubercle"
+      },
+      {
+       "pl": "kresa grzebieniowa",
+       "la": "linea pectinea",
+       "en": "Pectineal line of femur"
+      },
+      {
+       "pl": "guzowatość pośladkowa",
+       "la": "tuberositas glutea",
+       "en": "Gluteal tuberosity"
+      },
+      {
+       "pl": "głowa kości udowej",
+       "la": "caput ossis femoris",
+       "en": "Head of femur"
+      },
+      {
+       "pl": "szyjka kości udowej",
+       "la": "collum ossis femoris",
+       "en": "Neck of femur"
+      },
+      {
+       "pl": "krętarz większy",
+       "la": "trochanter major",
+       "en": "Greater trochanter"
+      },
+      {
+       "pl": "dół krętarzowy",
+       "la": "fossa trochanterica",
+       "en": "Trochanteric fossa"
+      },
+      {
+       "pl": "krętarz mniejszy",
+       "la": "trochanter minor",
+       "en": "Lesser trochanter"
+      },
+      {
+       "pl": "grzebień międzykrętarzowy",
+       "la": "crista intertrochanterica",
+       "en": "Intertrochanteric crest"
+      },
+      {
+       "pl": "kresa międzykrętarzowa",
+       "la": "linea intertrochanterica",
+       "en": "Intertrochanteric line"
+      },
+      {
+       "pl": "kłykcie kości udowej",
+       "la": "condyli ossis femoris",
+       "en": "~Condyles of femur",
+       "spl": [
+        "kłykcie"
+       ]
+      },
+      {
+       "pl": "dół międzykłykciowy",
+       "la": "fossa intercondylaris",
+       "en": "Intercondylar fossa"
+      },
+      {
+       "pl": "kresa międzykłykciowa",
+       "la": "linea intercondylaris",
+       "en": "Intercondylar line"
+      },
+      {
+       "pl": "powierzchnia rzepkowa",
+       "la": "facies patellaris",
+       "en": "Patellar surface of femur"
+      },
+      {
+       "pl": "pole nadrzepkowe",
+       "la": "fossa suprapatellaris",
+       "en": "~Suprapatellar fossa"
+      },
+      {
+       "pl": "bruzda podkolanowa",
+       "la": "sulcus popliteus",
+       "en": "Groove for popliteus muscle"
+      },
+      {
+       "pl": "ostroga udowa",
+       "la": "calcar femorale",
+       "en": "~Femoral spur"
+      },
+      {
+       "pl": "rzepka",
+       "la": "patella",
+       "en": "Patella"
+      },
+      {
+       "pl": "powierzchnia stawowa rzepki",
+       "la": "facies articularis",
+       "en": "Articular surface of patella",
+       "spl": [
+        "powierzchnia stawowa"
+       ]
+      },
+      {
+       "pl": "podstawa rzepki",
+       "la": "basis patellae",
+       "en": "Base of patella"
+      },
+      {
+       "pl": "wierzchołek rzepki",
+       "la": "apex patellae",
+       "en": "Apex of patella"
+      }
+     ]
+    },
+    {
+     "id": "kd-kosci-piszczel",
+     "name": "Kości goleni",
+     "src": "Bochenek, t. I, s. 552–563",
+     "items": [
+      {
+       "pl": "goleń",
+       "la": "crus",
+       "en": "Leg",
+       "spl": [
+        "podudzie"
+       ]
+      },
+      {
+       "pl": "przestrzeń międzykostna goleni",
+       "la": "spatium interosseum cruris",
+       "en": "~Interosseous space of leg"
+      },
+      {
+       "pl": "kość piszczelowa",
+       "la": "tibia",
+       "en": "Tibia",
+       "spl": [
+        "piszczel"
+       ]
+      },
+      {
+       "pl": "trzon kości piszczelowej",
+       "la": "corpus tibiae",
+       "en": "Body of tibia"
+      },
+      {
+       "pl": "guzowatość piszczeli",
+       "la": "tuberositas tibiae",
+       "en": "Tibial tuberosity"
+      },
+      {
+       "pl": "kresa mięśnia płaszczkowatego",
+       "la": "linea musculi solei",
+       "en": "Soleal line"
+      },
+      {
+       "pl": "powierzchnie stawowe górne",
+       "la": "facies articulares superiores",
+       "en": "Superior articular surfaces of tibia"
+      },
+      {
+       "pl": "kłykieć przyśrodkowy kości piszczelowej",
+       "la": "condylus medialis",
+       "en": "Medial condyle of tibia",
+       "spl": [
+        "kłykieć przyśrodkowy"
+       ]
+      },
+      {
+       "pl": "kłykieć boczny kości piszczelowej",
+       "la": "condylus lateralis",
+       "en": "Lateral condyle of tibia",
+       "spl": [
+        "kłykieć boczny"
+       ]
+      },
+      {
+       "pl": "wyniosłość międzykłykciowa",
+       "la": "eminentia intercondylaris",
+       "en": "Intercondylar eminence"
+      },
+      {
+       "pl": "guzek międzykłykciowy przyśrodkowy",
+       "la": "tuberculum intercondylare mediale",
+       "en": "Medial intercondylar tubercle"
+      },
+      {
+       "pl": "guzek międzykłykciowy boczny",
+       "la": "tuberculum intercondylare laterale",
+       "en": "Lateral intercondylar tubercle"
+      },
+      {
+       "pl": "pole międzykłykciowe przednie",
+       "la": "area intercondylaris anterior",
+       "en": "Anterior intercondylar area"
+      },
+      {
+       "pl": "pole międzykłykciowe tylne",
+       "la": "area intercondylaris posterior",
+       "en": "Posterior intercondylar area"
+      },
+      {
+       "pl": "brzeg podpanewkowy",
+       "la": "margo infraglenoidalis",
+       "en": "~Infraglenoid margin of tibia"
+      },
+      {
+       "pl": "powierzchnia stawowa strzałkowa",
+       "la": "facies articularis fibularis",
+       "en": "Fibular articular facet"
+      },
+      {
+       "pl": "wcięcie strzałkowe",
+       "la": "incisura fibularis",
+       "en": "Fibular notch"
+      },
+      {
+       "pl": "kostka przyśrodkowa",
+       "la": "malleolus medialis",
+       "en": "Medial malleolus"
+      },
+      {
+       "pl": "powierzchnia stawowa kostki przyśrodkowej",
+       "la": "facies articularis malleoli",
+       "en": "Articular facet of medial malleolus",
+       "spl": [
+        "powierzchnia stawowa kostki"
+       ]
+      },
+      {
+       "pl": "bruzda kostkowa",
+       "la": "sulcus malleolaris",
+       "en": "Malleolar groove of tibia"
+      },
+      {
+       "pl": "powierzchnia stawowa dolna",
+       "la": "facies articularis inferior",
+       "en": "Inferior articular surface of tibia"
+      },
+      {
+       "pl": "tyłopochylenie piszczeli",
+       "la": "retroversio tibiae",
+       "en": "~Retroversion of tibia"
+      },
+      {
+       "pl": "skręcenie piszczeli",
+       "la": "torsio tibiae",
+       "en": "~Torsion of tibia"
+      },
+      {
+       "pl": "strzałka",
+       "la": "fibula",
+       "en": "Fibula"
+      },
+      {
+       "pl": "trzon strzałki",
+       "la": "corpus fibulae",
+       "en": "Body of fibula"
+      },
+      {
+       "pl": "grzebień przyśrodkowy",
+       "la": "crista medialis",
+       "en": "Medial crest of fibula"
+      },
+      {
+       "pl": "głowa strzałki",
+       "la": "caput fibulae",
+       "en": "Head of fibula"
+      },
+      {
+       "pl": "wierzchołek głowy strzałki",
+       "la": "apex capitis fibulae",
+       "en": "Apex of head of fibula",
+       "spl": [
+        "wierzchołek"
+       ]
+      },
+      {
+       "pl": "powierzchnia stawowa głowy strzałki",
+       "la": "facies articularis capitis fibulae",
+       "en": "Articular facet of head of fibula",
+       "spl": [
+        "powierzchnia stawowa"
+       ]
+      },
+      {
+       "pl": "szyjka strzałki",
+       "la": "collum fibulae",
+       "en": "Neck of fibula"
+      },
+      {
+       "pl": "kostka boczna",
+       "la": "malleolus lateralis",
+       "en": "Lateral malleolus"
+      },
+      {
+       "pl": "dół kostki bocznej",
+       "la": "fossa malleoli lateralis",
+       "en": "Malleolar fossa"
+      }
+     ]
+    },
+    {
+     "id": "kd-kosci-skokowa",
+     "name": "Kości stopy",
+     "src": "Bochenek, t. I, s. 562–577",
+     "items": [
+      {
+       "pl": "stęp",
+       "la": "tarsus",
+       "en": "~Tarsus"
+      },
+      {
+       "pl": "kość skokowa",
+       "la": "talus",
+       "en": "Talus"
+      },
+      {
+       "pl": "trzon kości skokowej",
+       "la": "corpus tali",
+       "en": "Body of talus",
+       "spl": [
+        "trzon"
+       ]
+      },
+      {
+       "pl": "powierzchnia górna",
+       "la": "facies superior",
+       "en": "Superior facet of talus"
+      },
+      {
+       "pl": "bloczek kości skokowej",
+       "la": "trochlea tali",
+       "en": "Trochlea of talus",
+       "spl": [
+        "bloczek"
+       ]
+      },
+      {
+       "pl": "powierzchnia kostkowa boczna",
+       "la": "facies malleolaris lateralis",
+       "en": "Lateral malleolar facet"
+      },
+      {
+       "pl": "wyrostek boczny kości skokowej",
+       "la": "processus lateralis tali",
+       "en": "Lateral process of talus",
+       "spl": [
+        "wyrostek boczny"
+       ]
+      },
+      {
+       "pl": "powierzchnia kostkowa przyśrodkowa",
+       "la": "facies malleolaris medialis",
+       "en": "Medial malleolar facet"
+      },
+      {
+       "pl": "wyrostek tylny kości skokowej",
+       "la": "processus posterior tali",
+       "en": "Posterior process of talus",
+       "spl": [
+        "wyrostek tylny"
+       ]
+      },
+      {
+       "pl": "bruzda ścięgna zginacza długiego palucha",
+       "la": "sulcus tendinis musculi flexoris hallucis longi",
+       "en": "Groove for tendon of flexor hallucis longus of talus"
+      },
+      {
+       "pl": "guzek przyśrodkowy wyrostka tylnego kości skokowej",
+       "la": "tuberculum mediale",
+       "en": "Medial tubercle",
+       "spl": [
+        "guzek przyśrodkowy"
+       ]
+      },
+      {
+       "pl": "guzek boczny wyrostka tylnego kości skokowej",
+       "la": "tuberculum laterale",
+       "en": "Lateral tubercle",
+       "spl": [
+        "guzek boczny"
+       ]
+      },
+      {
+       "pl": "powierzchnia stawowa piętowa tylna",
+       "la": "facies articularis calcanea posterior",
+       "en": "Posterior calcaneal articular facet"
+      },
+      {
+       "pl": "powierzchnia stawowa piętowa środkowa",
+       "la": "facies articularis calcanea media",
+       "en": "Middle facet for calcaneus"
+      },
+      {
+       "pl": "powierzchnia stawowa piętowa przednia",
+       "la": "facies articularis calcanea anterior",
+       "en": "Anterior facet for calcaneus"
+      },
+      {
+       "pl": "bruzda kości skokowej",
+       "la": "sulcus tali",
+       "en": "Talar sulcus"
+      },
+      {
+       "pl": "zatoka stępu",
+       "la": "sinus tarsi",
+       "en": "Tarsal sinus"
+      },
+      {
+       "pl": "szyjka kości skokowej",
+       "la": "collum tali",
+       "en": "Neck of talus"
+      },
+      {
+       "pl": "głowa kości skokowej",
+       "la": "caput tali",
+       "en": "Head of talus"
+      },
+      {
+       "pl": "powierzchnia stawowa łódkowa",
+       "la": "facies articularis navicularis",
+       "en": "Navicular articular surface"
+      },
+      {
+       "pl": "kość piętowa",
+       "la": "calcaneus",
+       "en": "Calcaneus",
+       "sla": [
+        "os calcis"
+       ]
+      },
+      {
+       "pl": "powierzchnia stawowa skokowa tylna",
+       "la": "facies articularis talaris posterior",
+       "en": "Posterior talar articular surface"
+      },
+      {
+       "pl": "bruzda kości piętowej",
+       "la": "sulcus calcanei",
+       "en": "Calcaneal sulcus"
+      },
+      {
+       "pl": "powierzchnia stawowa skokowa środkowa",
+       "la": "facies articularis talaris media",
+       "en": "Middle talar articular surface"
+      },
+      {
+       "pl": "powierzchnia stawowa skokowa przednia",
+       "la": "facies articularis talaris anterior",
+       "en": "Anterior talar articular surface"
+      },
+      {
+       "pl": "podpórka kości skokowej",
+       "la": "sustentaculum tali",
+       "en": "Sustentaculum tali"
+      },
+      {
+       "pl": "guz piętowy",
+       "la": "tuber calcanei",
+       "en": "Calcaneal tuberosity"
+      },
+      {
+       "pl": "wyrostek boczny guza piętowego",
+       "la": "processus lateralis tuberis calcanei",
+       "en": "Lateral process of calcaneal tuberosity"
+      },
+      {
+       "pl": "wyrostek przyśrodkowy guza piętowego",
+       "la": "processus medialis tuberis calcanei",
+       "en": "Medial process of calcaneal tuberosity"
+      },
+      {
+       "pl": "guzek piętowy",
+       "la": "tuberculum calcanei",
+       "en": "Calcaneal tubercle"
+      },
+      {
+       "pl": "powierzchnia stawowa sześcienna",
+       "la": "facies articularis cuboidea",
+       "en": "Articular surface for cuboid"
+      },
+      {
+       "pl": "bloczek strzałkowy",
+       "la": "trochlea peronealis",
+       "en": "Fibular trochlea",
+       "sla": [
+        "trochlea fibularis"
+       ]
+      },
+      {
+       "pl": "bruzda ścięgien mięśni strzałkowych",
+       "la": "sulcus tendinum musculorum peroneorum",
+       "en": "~Groove for tendons of fibular muscles"
+      },
+      {
+       "pl": "kość łódkowata",
+       "la": "os naviculare",
+       "en": "Navicular bone"
+      },
+      {
+       "pl": "kości klinowate",
+       "la": "ossa cuneiformia",
+       "en": "~Cuneiform bones"
+      },
+      {
+       "pl": "kość klinowata przyśrodkowa",
+       "la": "os cuneiforme mediale",
+       "en": "Medial cuneiform bone"
+      },
+      {
+       "pl": "kość klinowata pośrednia",
+       "la": "os cuneiforme intermedium",
+       "en": "Intermediate cuneiform bone"
+      },
+      {
+       "pl": "kość klinowata boczna",
+       "la": "os cuneiforme laterale",
+       "en": "Lateral cuneiform bone"
+      },
+      {
+       "pl": "kość sześcienna",
+       "la": "os cuboideum",
+       "en": "Cuboid bone"
+      },
+      {
+       "pl": "guzowatość kości sześciennej",
+       "la": "tuberositas ossis cuboidei",
+       "en": "Tuberosity of cuboid bone"
+      },
+      {
+       "pl": "bruzda ścięgna mięśnia strzałkowego długiego",
+       "la": "sulcus tendinis musculi peronei longi",
+       "en": "Groove for tendon of fibularis longus muscle of cuboid bone"
+      },
+      {
+       "pl": "śródstopie",
+       "la": "metatarsus",
+       "en": "Metatarsus"
+      },
+      {
+       "pl": "kości śródstopia",
+       "la": "ossa metatarsalia",
+       "en": "Metatarsal bones"
+      },
+      {
+       "pl": "trzony kości śródstopia",
+       "la": "corpora ossium metatarsalium",
+       "en": "~Bodies of metatarsal bones"
+      },
+      {
+       "pl": "podstawy kości śródstopia",
+       "la": "bases",
+       "en": "~Bases of metatarsal bones",
+       "spl": [
+        "podstawy"
+       ]
+      },
+      {
+       "pl": "guzowatość kości I śródstopia",
+       "la": "tuberositas ossis metatarsalis I",
+       "en": "Tuberosity of first metatarsal bone"
+      },
+      {
+       "pl": "guzowatość kości V śródstopia",
+       "la": "tuberositas ossis metatarsalis V",
+       "en": "Tuberosity of fifth metatarsal bone"
+      },
+      {
+       "pl": "głowy kości śródstopia",
+       "la": "capita",
+       "en": "~Heads of metatarsal bones",
+       "spl": [
+        "głowy"
+       ]
+      },
+      {
+       "pl": "kości palców stopy",
+       "la": "ossa digitorum pedis",
+       "en": "Phalanges of foot"
+      },
+      {
+       "pl": "paluch",
+       "la": "hallux",
+       "en": "Great toe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kd-stawy",
+   "name": "Połączenia kończyny dolnej",
+   "icon": "kd-joint",
+   "color": "w",
+   "h": "miednica, biodro, kolano, stopa",
+   "lead": "Połączenia miednicy i miednica jako całość, staw biodrowy, kolanowy, połączenia kości goleni i stopy.",
+   "sections": [
+    {
+     "id": "kd-stawy-miednica",
+     "name": "Połączenia miednicy i miednica jako całość",
+     "src": "Bochenek, t. I, s. 526–541",
+     "items": [
+      {
+       "pl": "spojenie łonowe",
+       "la": "symphysis pubica",
+       "en": "Pubic symphysis"
+      },
+      {
+       "pl": "krążek międzyłonowy",
+       "la": "discus interpubicus",
+       "en": "Interpubic disc"
+      },
+      {
+       "pl": "kąt podłonowy",
+       "la": "angulus subpubicus",
+       "en": "Subpubic angle"
+      },
+      {
+       "pl": "łuk łonowy",
+       "la": "arcus pubis",
+       "en": "Pubic arch"
+      },
+      {
+       "pl": "więzadło łonowe górne",
+       "la": "ligamentum pubicum superius",
+       "en": "Superior pubic ligament"
+      },
+      {
+       "pl": "więzadło łonowe łukowate",
+       "la": "ligamentum arcuatum pubis",
+       "en": "Inferior pubic ligament"
+      },
+      {
+       "pl": "staw krzyżowo-biodrowy",
+       "la": "articulatio sacroiliaca",
+       "en": "Sacro-iliac joint"
+      },
+      {
+       "pl": "więzadła krzyżowo-biodrowe brzuszne",
+       "la": "ligamenta sacroiliaca ventralia",
+       "en": "Anterior sacro-iliac ligament"
+      },
+      {
+       "pl": "więzadła krzyżowo-biodrowe grzbietowe",
+       "la": "ligamenta sacroiliaca dorsalia",
+       "en": "Posterior sacro-iliac ligament"
+      },
+      {
+       "pl": "więzadło krzyżowo-biodrowe grzbietowe krótkie",
+       "la": "ligamentum sacroiliacum dorsale breve",
+       "en": "~Short posterior sacro-iliac ligament"
+      },
+      {
+       "pl": "więzadło krzyżowo-biodrowe grzbietowe długie",
+       "la": "ligamentum sacroiliacum dorsale longum",
+       "en": "~Long posterior sacro-iliac ligament"
+      },
+      {
+       "pl": "więzadła krzyżowo-biodrowe międzykostne",
+       "la": "ligamenta sacroiliaca interossea",
+       "en": "Interosseous sacro-iliac ligament"
+      },
+      {
+       "pl": "więzadło biodrowo-lędźwiowe",
+       "la": "ligamentum iliolumbale",
+       "en": "Iliolumbar ligament"
+      },
+      {
+       "pl": "więzadło krzyżowo-guzowe",
+       "la": "ligamentum sacrotuberale",
+       "en": "Sacrotuberous ligament"
+      },
+      {
+       "pl": "wyrostek sierpowaty",
+       "la": "processus falciformis",
+       "en": "Falciform process"
+      },
+      {
+       "pl": "więzadło krzyżowo-kolcowe",
+       "la": "ligamentum sacrospinale",
+       "en": "Sacrospinous ligament"
+      },
+      {
+       "pl": "otwór kulszowy większy",
+       "la": "foramen ischiadicum majus",
+       "en": "Greater sciatic foramen"
+      },
+      {
+       "pl": "otwór kulszowy mniejszy",
+       "la": "foramen ischiadicum minus",
+       "en": "Lesser sciatic foramen"
+      },
+      {
+       "pl": "błona zasłonowa",
+       "la": "membrana obturatoria",
+       "en": "Obturator membrane"
+      },
+      {
+       "pl": "kanał zasłonowy",
+       "la": "canalis obturatorius",
+       "en": "Obturator canal"
+      },
+      {
+       "pl": "więzadło pachwinowe",
+       "la": "ligamentum inguinale",
+       "en": "Inguinal ligament"
+      },
+      {
+       "pl": "więzadło rozstępowe",
+       "la": "ligamentum lacunare",
+       "en": "Lacunar ligament"
+      },
+      {
+       "pl": "wcięcie biodrowo-łonowe",
+       "la": "incisura iliopubica",
+       "en": "~Iliopubic notch"
+      },
+      {
+       "pl": "rozstęp wspólny",
+       "la": "lacuna communis",
+       "en": "~Common lacuna"
+      },
+      {
+       "pl": "miednica",
+       "la": "pelvis",
+       "en": "Pelvis"
+      },
+      {
+       "pl": "miednica większa",
+       "la": "pelvis major",
+       "en": "Greater pelvis"
+      },
+      {
+       "pl": "miednica mniejsza",
+       "la": "pelvis minor",
+       "en": "Lesser pelvis"
+      },
+      {
+       "pl": "jama miednicy",
+       "la": "cavitas pelvis",
+       "en": "Pelvic cavity"
+      },
+      {
+       "pl": "kanał miednicy",
+       "la": "canalis pelvis",
+       "en": "~Pelvic canal"
+      },
+      {
+       "pl": "otwór górny miednicy",
+       "la": "apertura pelvis superior",
+       "en": "Pelvic inlet",
+       "spl": [
+        "wejście miednicy",
+        "wchód miednicy"
+       ],
+       "sla": [
+        "aditus pelvis"
+       ]
+      },
+      {
+       "pl": "otwór dolny miednicy",
+       "la": "apertura pelvis inferior",
+       "en": "Pelvic outlet",
+       "spl": [
+        "wyjście miednicy",
+        "wychód miednicy"
+       ],
+       "sla": [
+        "exitus pelvis"
+       ]
+      },
+      {
+       "pl": "płaszczyzna wejścia miednicy",
+       "la": "planum aditus pelvis",
+       "en": "~Plane of pelvic inlet",
+       "spl": [
+        "płaszczyzna wchodu miednicy"
+       ]
+      },
+      {
+       "pl": "sprzężna anatomiczna",
+       "la": "conjugata anatomica",
+       "en": "Anatomical conjugate"
+      },
+      {
+       "pl": "wymiar poprzeczny",
+       "la": "diameter transversa",
+       "en": "Transverse diameter"
+      },
+      {
+       "pl": "wymiar skośny",
+       "la": "diameter obliqua",
+       "en": "Oblique diameter"
+      },
+      {
+       "pl": "sprzężna wejścia",
+       "la": "conjugata vera",
+       "en": "Obstetrical conjugate",
+       "sla": [
+        "conjugata obstetrica",
+        "diameter recta"
+       ],
+       "spl": [
+        "wymiar prosty"
+       ]
+      },
+      {
+       "pl": "sprzężna przekątna",
+       "la": "conjugata diagonalis",
+       "en": "Diagonal conjugate",
+       "spl": [
+        "wymiar przekątny"
+       ],
+       "sla": [
+        "diameter diagonalis"
+       ]
+      },
+      {
+       "pl": "płaszczyzna próżni miednicy",
+       "la": "planum amplitudinis pelvis",
+       "en": "~Plane of greatest pelvic dimensions"
+      },
+      {
+       "pl": "płaszczyzna cieśni miednicy",
+       "la": "planum angustiae pelvis",
+       "en": "~Plane of least pelvic dimensions"
+      },
+      {
+       "pl": "płaszczyzna wyjścia miednicy",
+       "la": "planum exitus pelvis",
+       "en": "~Plane of pelvic outlet",
+       "spl": [
+        "płaszczyzna wychodu miednicy"
+       ]
+      },
+      {
+       "pl": "największa szerokość miednicy",
+       "la": "distantia cristarum",
+       "en": "Intercristal distance"
+      },
+      {
+       "pl": "szerokość międzykolcowa miednicy",
+       "la": "distantia spinarum",
+       "en": "Interspinous distance"
+      },
+      {
+       "pl": "szerokość międzykrętarzowa",
+       "la": "distantia trochanterica",
+       "en": "Intertrochanteric distance"
+      },
+      {
+       "pl": "sprzężna zewnętrzna",
+       "la": "conjugata externa",
+       "en": "External conjugate"
+      },
+      {
+       "pl": "oś miednicy",
+       "la": "axis pelvis",
+       "en": "Axis of pelvis"
+      },
+      {
+       "pl": "pochylenie miednicy",
+       "la": "inclinatio pelvis",
+       "en": "Pelvic inclination"
+      }
+     ]
+    },
+    {
+     "id": "kd-stawy-biodrowy",
+     "name": "Staw biodrowy i kolanowy",
+     "src": "Bochenek, t. I, s. 580–597",
+     "items": [
+      {
+       "pl": "staw biodrowy",
+       "la": "articulatio coxae",
+       "en": "Hip joint"
+      },
+      {
+       "pl": "obrąbek panewkowy",
+       "la": "labrum acetabulare",
+       "en": "Acetabular labrum"
+      },
+      {
+       "pl": "więzadło poprzeczne panewki",
+       "la": "ligamentum transversum acetabuli",
+       "en": "Transverse acetabular ligament"
+      },
+      {
+       "pl": "dołek głowy kości udowej",
+       "la": "fovea capitis femoris",
+       "en": "Fovea for ligament of head of femur"
+      },
+      {
+       "pl": "więzadło biodrowo-udowe",
+       "la": "ligamentum iliofemorale",
+       "en": "Iliofemoral ligament"
+      },
+      {
+       "pl": "więzadło łonowo-udowe",
+       "la": "ligamentum pubofemorale",
+       "en": "Pubofemoral ligament"
+      },
+      {
+       "pl": "więzadło kulszowo-udowe",
+       "la": "ligamentum ischiofemorale",
+       "en": "Ischiofemoral ligament"
+      },
+      {
+       "pl": "warstwa okrężna",
+       "la": "zona orbicularis",
+       "en": "Zona orbicularis"
+      },
+      {
+       "pl": "więzadło głowy kości udowej",
+       "la": "ligamentum capitis femoris",
+       "en": "Ligament of head of femur",
+       "spl": [
+        "więzadło obłe kości udowej"
+       ],
+       "sla": [
+        "ligamentum teres femoris"
+       ]
+      },
+      {
+       "pl": "staw kolanowy",
+       "la": "articulatio genus",
+       "en": "Knee joint"
+      },
+      {
+       "pl": "łąkotki",
+       "la": "menisci",
+       "en": "~Menisci of knee joint"
+      },
+      {
+       "pl": "łąkotka boczna",
+       "la": "meniscus lateralis",
+       "en": "Lateral meniscus"
+      },
+      {
+       "pl": "łąkotka przyśrodkowa",
+       "la": "meniscus medialis",
+       "en": "Medial meniscus"
+      },
+      {
+       "pl": "więzadło rzepki",
+       "la": "ligamentum patellae",
+       "en": "Patellar ligament"
+      },
+      {
+       "pl": "troczki rzepki",
+       "la": "retinacula patellae",
+       "en": "~Patellar retinacula"
+      },
+      {
+       "pl": "troczek rzepki przyśrodkowy",
+       "la": "retinaculum patellae mediale",
+       "en": "Medial patellar retinaculum"
+      },
+      {
+       "pl": "troczek rzepki boczny",
+       "la": "retinaculum patellae laterale",
+       "en": "Lateral patellar retinaculum"
+      },
+      {
+       "pl": "więzadło poboczne strzałkowe",
+       "la": "ligamentum collaterale fibulare",
+       "en": "Fibular collateral ligament"
+      },
+      {
+       "pl": "więzadło poboczne piszczelowe",
+       "la": "ligamentum collaterale tibiale",
+       "en": "Tibial collateral ligament"
+      },
+      {
+       "pl": "więzadło podkolanowe skośne",
+       "la": "ligamentum popliteum obliquum",
+       "en": "Oblique popliteal ligament"
+      },
+      {
+       "pl": "więzadło podkolanowe łukowate",
+       "la": "ligamentum popliteum arcuatum",
+       "en": "Arcuate popliteal ligament"
+      },
+      {
+       "pl": "troczek więzadła łukowatego",
+       "la": "retinaculum ligamenti arcuati",
+       "en": "~Retinaculum of arcuate ligament"
+      },
+      {
+       "pl": "więzadła krzyżowe kolana",
+       "la": "ligamenta cruciata genus",
+       "en": "~Cruciate ligaments of knee"
+      },
+      {
+       "pl": "więzadło krzyżowe przednie",
+       "la": "ligamentum cruciatum anterius",
+       "en": "Anterior cruciate ligament"
+      },
+      {
+       "pl": "więzadło krzyżowe tylne",
+       "la": "ligamentum cruciatum posterius",
+       "en": "Posterior cruciate ligament"
+      },
+      {
+       "pl": "więzadło poprzeczne kolana",
+       "la": "ligamentum transversum genus",
+       "en": "Transverse ligament of knee"
+      },
+      {
+       "pl": "więzadła łąkotkowo-udowe",
+       "la": "ligamenta meniscofemoralia",
+       "en": "~Meniscofemoral ligaments"
+      },
+      {
+       "pl": "więzadło łąkotkowo-udowe tylne",
+       "la": "ligamentum meniscofemorale posterius",
+       "en": "Posterior meniscofemoral ligament"
+      },
+      {
+       "pl": "więzadło łąkotkowo-udowe przednie",
+       "la": "ligamentum meniscofemorale anterius",
+       "en": "Anterior meniscofemoral ligament"
+      },
+      {
+       "pl": "ciało tłuszczowe podrzepkowe",
+       "la": "corpus adiposum infrapatellare",
+       "en": "Infrapatellar fat pad"
+      },
+      {
+       "pl": "fałdy skrzydłowe",
+       "la": "plicae alares",
+       "en": "Alar folds"
+      },
+      {
+       "pl": "fałd maziowy podrzepkowy",
+       "la": "plica synovialis infrapatellaris",
+       "en": "Infrapatellar synovial fold"
+      },
+      {
+       "pl": "zachyłek podkolanowy",
+       "la": "recessus subpopliteus",
+       "en": "Subpopliteal recess"
+      },
+      {
+       "pl": "kaletka podskórna przedrzepkowa",
+       "la": "bursa subcutanea prepatellaris",
+       "en": "Subcutaneous prepatellar bursa"
+      },
+      {
+       "pl": "kaletka podpowięziowa przedrzepkowa",
+       "la": "bursa subfascialis prepatellaris",
+       "en": "Subfascial prepatellar bursa"
+      },
+      {
+       "pl": "kaletka podścięgnowa przedrzepkowa",
+       "la": "bursa subtendinea prepatellaris",
+       "en": "Subtendinous prepatellar bursa"
+      },
+      {
+       "pl": "kaletka podrzepkowa głęboka",
+       "la": "bursa infrapatellaris profunda",
+       "en": "Deep infrapatellar bursa"
+      },
+      {
+       "pl": "kaletka nadrzepkowa",
+       "la": "bursa suprapatellaris",
+       "en": "Suprapatellar bursa"
+      },
+      {
+       "pl": "kaletka mięśnia półbłoniastego",
+       "la": "bursa musculi semimembranosi",
+       "en": "Semimembranosus bursa"
+      },
+      {
+       "pl": "kaletka podścięgnowa przyśrodkowa mięśnia brzuchatego łydki",
+       "la": "bursa subtendinea musculi gastrocnemii medialis",
+       "en": "Medial subtendinous bursa of gastrocnemius muscle"
+      },
+      {
+       "pl": "kaletka podścięgnowa boczna mięśnia brzuchatego łydki",
+       "la": "bursa subtendinea musculi gastrocnemii lateralis",
+       "en": "Lateral subtendinous bursa of gastrocnemius muscle"
+      }
+     ]
+    },
+    {
+     "id": "kd-stawy-golen",
+     "name": "Połączenia goleni i stopy",
+     "src": "Bochenek, t. I, s. 600–617",
+     "items": [
+      {
+       "pl": "staw piszczelowo-strzałkowy",
+       "la": "articulatio tibiofibularis",
+       "en": "Superior tibiofibular joint"
+      },
+      {
+       "pl": "więzadło przednie głowy strzałki",
+       "la": "ligamentum capitis fibulae anterius",
+       "en": "Anterior ligament of fibular head"
+      },
+      {
+       "pl": "więzadło tylne głowy strzałki",
+       "la": "ligamentum capitis fibulae posterius",
+       "en": "Posterior ligament of fibular head"
+      },
+      {
+       "pl": "więzozrost piszczelowo-strzałkowy",
+       "la": "syndesmosis tibiofibularis",
+       "en": "Tibiofibular syndesmosis"
+      },
+      {
+       "pl": "więzadło piszczelowo-strzałkowe przednie",
+       "la": "ligamentum tibiofibulare anterius",
+       "en": "Anterior tibiofibular ligament"
+      },
+      {
+       "pl": "więzadło piszczelowo-strzałkowe tylne",
+       "la": "ligamentum tibiofibulare posterius",
+       "en": "Posterior tibiofibular ligament"
+      },
+      {
+       "pl": "błona międzykostna goleni",
+       "la": "membrana interossea cruris",
+       "en": "Interosseous membrane of leg"
+      },
+      {
+       "pl": "staw skokowo-goleniowy",
+       "la": "articulatio talocruralis",
+       "en": "Ankle joint",
+       "spl": [
+        "staw skokowy górny"
+       ]
+      },
+      {
+       "pl": "więzadło przyśrodkowe stawu skokowo-goleniowego",
+       "la": "ligamentum mediale",
+       "en": "Medial collateral ligament",
+       "spl": [
+        "więzadło trójgraniaste",
+        "więzadło przyśrodkowe"
+       ],
+       "sla": [
+        "ligamentum deltoideum"
+       ]
+      },
+      {
+       "pl": "część piszczelowo-łódkowa",
+       "la": "pars tibionavicularis",
+       "en": "Tibionavicular ligament"
+      },
+      {
+       "pl": "część piszczelowo-skokowa przednia",
+       "la": "pars tibiotalaris anterior",
+       "en": "Anterior tibiotalar ligament"
+      },
+      {
+       "pl": "część piszczelowo-piętowa",
+       "la": "pars tibiocalcanea",
+       "en": "Tibiocalcaneal ligament"
+      },
+      {
+       "pl": "część piszczelowo-skokowa tylna",
+       "la": "pars tibiotalaris posterior",
+       "en": "Posterior tibiotalar ligament"
+      },
+      {
+       "pl": "więzadło skokowo-strzałkowe przednie",
+       "la": "ligamentum talofibulare anterius",
+       "en": "Anterior talofibular ligament"
+      },
+      {
+       "pl": "więzadło skokowo-strzałkowe tylne",
+       "la": "ligamentum talofibulare posterius",
+       "en": "Posterior talofibular ligament"
+      },
+      {
+       "pl": "więzadło piętowo-strzałkowe",
+       "la": "ligamentum calcaneofibulare",
+       "en": "Calcaneofibular ligament"
+      },
+      {
+       "pl": "staw skokowo-piętowy",
+       "la": "articulatio subtalaris",
+       "en": "Subtalar joint",
+       "spl": [
+        "staw skokowy tylny"
+       ]
+      },
+      {
+       "pl": "więzadło skokowo-piętowe tylne",
+       "la": "ligamentum talocalcaneum posterius",
+       "en": "Posterior talocalcaneal ligament"
+      },
+      {
+       "pl": "więzadło skokowo-piętowe przednie",
+       "la": "ligamentum talocalcaneum anterius",
+       "en": "Anterior talocalcaneal ligament"
+      },
+      {
+       "pl": "więzadło skokowo-piętowe przyśrodkowe",
+       "la": "ligamentum talocalcaneum mediale",
+       "en": "Medial talocalcaneal ligament"
+      },
+      {
+       "pl": "więzadło skokowo-piętowe boczne",
+       "la": "ligamentum talocalcaneum laterale",
+       "en": "Lateral talocalcaneal ligament"
+      },
+      {
+       "pl": "więzadło skokowo-piętowe międzykostne",
+       "la": "ligamentum talocalcaneum interosseum",
+       "en": "Talocalcaneal interosseous ligament"
+      },
+      {
+       "pl": "staw skokowo-piętowo-łódkowy",
+       "la": "articulatio talocalcaneonavicularis",
+       "en": "Talocalcaneonavicular joint",
+       "spl": [
+        "staw skokowy przedni"
+       ]
+      },
+      {
+       "pl": "więzadło piętowo-łódkowe podeszwowe",
+       "la": "ligamentum calcaneonaviculare plantare",
+       "en": "Plantar calcaneonavicular ligament"
+      },
+      {
+       "pl": "więzadło rozdwojone",
+       "la": "ligamentum bifurcatum",
+       "en": "Bifurcate ligament"
+      },
+      {
+       "pl": "więzadło piętowo-łódkowe",
+       "la": "ligamentum calcaneonaviculare",
+       "en": "Calcaneonavicular ligament"
+      },
+      {
+       "pl": "więzadło piętowo-sześcienne",
+       "la": "ligamentum calcaneocuboideum",
+       "en": "Calcaneocuboid ligament"
+      },
+      {
+       "pl": "więzadło skokowo-łódkowe",
+       "la": "ligamentum talonaviculare",
+       "en": "Talonavicular ligament"
+      },
+      {
+       "pl": "staw piętowo-sześcienny",
+       "la": "articulatio calcaneocuboidea",
+       "en": "Calcaneocuboid joint"
+      },
+      {
+       "pl": "więzadło piętowo-sześcienne grzbietowe",
+       "la": "ligamentum calcaneocuboideum dorsale",
+       "en": "Dorsal calcaneocuboid ligament"
+      },
+      {
+       "pl": "więzadło podeszwowe długie",
+       "la": "ligamentum plantare longum",
+       "en": "Long plantar ligament"
+      },
+      {
+       "pl": "więzadło piętowo-sześcienne podeszwowe",
+       "la": "ligamentum calcaneocuboideum plantare",
+       "en": "Plantar calcaneocuboid ligament"
+      },
+      {
+       "pl": "staw poprzeczny stępu",
+       "la": "articulatio tarsi transversa",
+       "en": "Transverse tarsal joint"
+      },
+      {
+       "pl": "staw klinowo-łódkowy",
+       "la": "articulatio cuneonavicularis",
+       "en": "Cuneonavicular joint"
+      },
+      {
+       "pl": "więzadła klinowo-łódkowe grzbietowe",
+       "la": "ligamenta cuneonavicularia dorsalia",
+       "en": "Dorsal cuneonavicular ligaments"
+      },
+      {
+       "pl": "więzadła klinowo-łódkowe podeszwowe",
+       "la": "ligamenta cuneonavicularia plantaria",
+       "en": "Plantar cuneonavicular ligaments"
+      },
+      {
+       "pl": "więzadło sześcienno-łódkowe grzbietowe",
+       "la": "ligamentum cuboideonaviculare dorsale",
+       "en": "Dorsal cuboideonavicular ligament"
+      },
+      {
+       "pl": "więzadło sześcienno-łódkowe podeszwowe",
+       "la": "ligamentum cuboideonaviculare plantare",
+       "en": "Plantar cuboideonavicular ligament"
+      },
+      {
+       "pl": "więzadła międzyklinowe grzbietowe",
+       "la": "ligamenta intercuneiformia dorsalia",
+       "en": "Dorsal intercuneiform ligaments"
+      },
+      {
+       "pl": "więzadła międzyklinowe podeszwowe",
+       "la": "ligamenta intercuneiformia plantaria",
+       "en": "Plantar intercuneiform ligaments"
+      },
+      {
+       "pl": "więzadła międzyklinowe międzykostne",
+       "la": "ligamenta intercuneiformia interossea",
+       "en": "Intercuneiform interosseous ligaments"
+      },
+      {
+       "pl": "więzadło klinowo-sześcienne grzbietowe",
+       "la": "ligamentum cuneocuboideum dorsale",
+       "en": "Dorsal cuneocuboid ligament"
+      },
+      {
+       "pl": "więzadło klinowo-sześcienne podeszwowe",
+       "la": "ligamentum cuneocuboideum plantare",
+       "en": "Plantar cuneocuboid ligament"
+      },
+      {
+       "pl": "więzadło klinowo-sześcienne międzykostne",
+       "la": "ligamentum cuneocuboideum interosseum",
+       "en": "Cuneocuboid interosseous ligament"
+      },
+      {
+       "pl": "stawy stępowo-śródstopne",
+       "la": "articulationes tarsometatarseae",
+       "en": "Tarsometatarsal joints"
+      },
+      {
+       "pl": "więzadła stępowo-śródstopne grzbietowe",
+       "la": "ligamenta tarsometatarsea dorsalia",
+       "en": "Dorsal tarsometatarsal ligaments"
+      },
+      {
+       "pl": "więzadła stępowo-śródstopne podeszwowe",
+       "la": "ligamenta tarsometatarsea plantaria",
+       "en": "Plantar tarsometatarsal ligaments"
+      },
+      {
+       "pl": "więzadła klinowo-śródstopne międzykostne",
+       "la": "ligamenta cuneometatarsea interossea",
+       "en": "Cuneometatarsal interosseous ligaments"
+      },
+      {
+       "pl": "stawy międzyśródstopne",
+       "la": "articulationes intermetatarseae",
+       "en": "Intermetatarsal joints"
+      },
+      {
+       "pl": "więzadła śródstopne grzbietowe",
+       "la": "ligamenta metatarsea dorsalia",
+       "en": "Dorsal metatarsal ligaments"
+      },
+      {
+       "pl": "więzadła śródstopne podeszwowe",
+       "la": "ligamenta metatarsea plantaria",
+       "en": "Plantar metatarsal ligaments"
+      },
+      {
+       "pl": "więzadła śródstopne międzykostne",
+       "la": "ligamenta metatarsea interossea",
+       "en": "Metatarsal interosseous ligaments"
+      },
+      {
+       "pl": "stawy śródstopno-paliczkowe",
+       "la": "articulationes metatarsophalangeae",
+       "en": "Metatarsophalangeal joints"
+      },
+      {
+       "pl": "blaszki włóknisto-chrzęstne podeszwowe",
+       "la": "laminae fibrocartilagineae plantares",
+       "en": "~Plantar fibrocartilaginous plates"
+      },
+      {
+       "pl": "więzadła podeszwowe stawów śródstopno-paliczkowych",
+       "la": "ligamenta plantaria",
+       "en": "Plantar metatarsophalangeal ligaments",
+       "spl": [
+        "więzadła podeszwowe"
+       ]
+      },
+      {
+       "pl": "więzadła poprzeczne głębokie śródstopia",
+       "la": "ligamenta metatarsea transversa profunda",
+       "en": "Deep transverse metatarsal ligament"
+      },
+      {
+       "pl": "stawy międzypaliczkowe stopy",
+       "la": "articulationes interphalangeae pedis",
+       "en": "Interphalangeal joints of foot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kd-miesnie",
+   "name": "Mięśnie kończyny dolnej",
+   "icon": "kd-muscle",
+   "color": "s",
+   "h": "biodro, udo, goleń, stopa",
+   "lead": "Mięśnie obręczy kończyny dolnej, uda, goleni i stopy z powięziami, troczkami, pochewkami, kaletkami i kanałami.",
+   "sections": [
+    {
+     "id": "kd-miesnie-biodro",
+     "name": "Mięśnie obręczy kończyny dolnej",
+     "src": "Bochenek, t. I, s. 854–867",
+     "items": [
+      {
+       "pl": "mięsień biodrowo-lędźwiowy",
+       "la": "musculus iliopsoas",
+       "en": "Iliopsoas muscle"
+      },
+      {
+       "pl": "mięsień lędźwiowy większy",
+       "la": "musculus psoas major",
+       "en": "Psoas major"
+      },
+      {
+       "pl": "kaletka biodrowo-łonowa",
+       "la": "bursa iliopectinea",
+       "en": "Iliopectineal bursa"
+      },
+      {
+       "pl": "mięsień lędźwiowy mniejszy",
+       "la": "musculus psoas minor",
+       "en": "Psoas minor"
+      },
+      {
+       "pl": "mięsień biodrowy",
+       "la": "musculus iliacus",
+       "en": "Iliacus muscle"
+      },
+      {
+       "pl": "kaletka biodrowa podścięgnowa",
+       "la": "bursa subtendinea iliaca",
+       "en": "Subtendinous bursa of iliacus"
+      },
+      {
+       "pl": "mięsień pośladkowy wielki",
+       "la": "musculus gluteus maximus",
+       "en": "Gluteus maximus muscle"
+      },
+      {
+       "pl": "dołek krętarzowy",
+       "la": "fovea trochanterica",
+       "en": "~Trochanteric dimple"
+      },
+      {
+       "pl": "bruzda pośladkowa",
+       "la": "sulcus glutealis",
+       "en": "Gluteal fold"
+      },
+      {
+       "pl": "kaletka kulszowa",
+       "la": "bursa ischiadica musculi glutei maximi",
+       "en": "Sciatic bursa of gluteus maximus muscle"
+      },
+      {
+       "pl": "kaletka podskórna krzyżowa",
+       "la": "bursa subcutanea sacralis",
+       "en": "~Subcutaneous sacral bursa"
+      },
+      {
+       "pl": "kaletka podskórna guziczna",
+       "la": "bursa subcutanea coccygea",
+       "en": "~Subcutaneous coccygeal bursa"
+      },
+      {
+       "pl": "kaletka krętarzowa podskórna",
+       "la": "bursa trochanterica subcutanea",
+       "en": "Subcutaneous trochanteric bursa"
+      },
+      {
+       "pl": "kaletka krętarzowa mięśnia pośladkowego wielkiego",
+       "la": "bursa trochanterica musculi glutei maximi",
+       "en": "Trochanteric bursa of gluteus maximus muscle"
+      },
+      {
+       "pl": "kaletki pośladkowo-udowe",
+       "la": "bursae gluteofemorales",
+       "en": "Intermuscular gluteal bursae"
+      },
+      {
+       "pl": "naprężacz powięzi szerokiej",
+       "la": "musculus tensor fasciae latae",
+       "en": "Tensor fasciae latae"
+      },
+      {
+       "pl": "pasmo biodrowo-piszczelowe",
+       "la": "tractus iliotibialis",
+       "en": "Iliotibial tract"
+      },
+      {
+       "pl": "mięsień pośladkowy średni",
+       "la": "musculus gluteus medius",
+       "en": "Gluteus medius muscle"
+      },
+      {
+       "pl": "mięsień pośladkowy mały",
+       "la": "musculus gluteus minimus",
+       "en": "Gluteus minimus muscle"
+      },
+      {
+       "pl": "mięsień gruszkowaty",
+       "la": "musculus piriformis",
+       "en": "Piriformis muscle"
+      },
+      {
+       "pl": "zasłaniacz wewnętrzny",
+       "la": "musculus obturator internus",
+       "en": "Obturator internus"
+      },
+      {
+       "pl": "mięsień bliźniaczy górny",
+       "la": "musculus gemellus superior",
+       "en": "Superior gemellus muscle"
+      },
+      {
+       "pl": "mięsień bliźniaczy dolny",
+       "la": "musculus gemellus inferior",
+       "en": "Inferior gemellus muscle"
+      },
+      {
+       "pl": "mięsień czworoboczny uda",
+       "la": "musculus quadratus femoris",
+       "en": "Quadratus femoris muscle"
+      },
+      {
+       "pl": "zasłaniacz zewnętrzny",
+       "la": "musculus obturator externus",
+       "en": "Obturator externus"
+      }
+     ]
+    },
+    {
+     "id": "kd-miesnie-udo-przod",
+     "name": "Udo – mięśnie, powięzie, topografia",
+     "src": "Bochenek, t. I, s. 868–911",
+     "items": [
+      {
+       "pl": "mięsień krawiecki",
+       "la": "musculus sartorius",
+       "en": "Sartorius muscle"
+      },
+      {
+       "pl": "gęsia stopa ścięgnista",
+       "la": "pes anserinus",
+       "en": "Pes anserinus"
+      },
+      {
+       "pl": "mięsień czworogłowy uda",
+       "la": "musculus quadriceps femoris",
+       "en": "Quadriceps femoris muscle"
+      },
+      {
+       "pl": "mięsień prosty uda",
+       "la": "musculus rectus femoris",
+       "en": "Rectus femoris muscle"
+      },
+      {
+       "pl": "mięsień obszerny boczny",
+       "la": "musculus vastus lateralis",
+       "en": "Vastus lateralis muscle"
+      },
+      {
+       "pl": "mięsień obszerny przyśrodkowy",
+       "la": "musculus vastus medialis",
+       "en": "Vastus medialis muscle"
+      },
+      {
+       "pl": "mięsień obszerny pośredni",
+       "la": "musculus vastus intermedius",
+       "en": "Vastus intermedius muscle"
+      },
+      {
+       "pl": "mięsień stawowy kolana",
+       "la": "musculus articularis genus",
+       "en": "Articularis genus muscle"
+      },
+      {
+       "pl": "kaletka mięśnia prostego uda",
+       "la": "bursa musculi recti femoris",
+       "en": "~Bursa of rectus femoris muscle"
+      },
+      {
+       "pl": "mięsień grzebieniowy",
+       "la": "musculus pectineus",
+       "en": "Pectineus muscle"
+      },
+      {
+       "pl": "mięsień smukły",
+       "la": "musculus gracilis",
+       "en": "Gracilis muscle"
+      },
+      {
+       "pl": "przywodziciel długi",
+       "la": "musculus adductor longus",
+       "en": "Adductor longus"
+      },
+      {
+       "pl": "przywodziciel krótki",
+       "la": "musculus adductor brevis",
+       "en": "Adductor brevis"
+      },
+      {
+       "pl": "przywodziciel wielki",
+       "la": "musculus adductor magnus",
+       "en": "Adductor magnus"
+      },
+      {
+       "pl": "przywodziciel najmniejszy",
+       "la": "musculus adductor minimus",
+       "en": "Adductor minimus"
+      },
+      {
+       "pl": "mięsień półścięgnisty",
+       "la": "musculus semitendinosus",
+       "en": "Semitendinosus muscle"
+      },
+      {
+       "pl": "kaletka górna mięśnia dwugłowego uda",
+       "la": "bursa musculi bicipitis femoris superior",
+       "en": "Superior bursa of biceps femoris muscle"
+      },
+      {
+       "pl": "mięsień półbłoniasty",
+       "la": "musculus semimembranosus",
+       "en": "Semimembranosus muscle"
+      },
+      {
+       "pl": "gęsia stopa głęboka",
+       "la": "pes anserinus profundus",
+       "en": "~Deep pes anserinus"
+      },
+      {
+       "pl": "mięsień dwugłowy uda",
+       "la": "musculus biceps femoris",
+       "en": "Biceps femoris muscle"
+      },
+      {
+       "pl": "kaletka podścięgnowa dolna mięśnia dwugłowego uda",
+       "la": "bursa subtendinea musculi bicipitis femoris inferior",
+       "en": "Inferior subtendinous bursa of biceps femoris muscle"
+      },
+      {
+       "pl": "powięź biodrowa",
+       "la": "fascia iliaca",
+       "en": "Iliac fascia"
+      },
+      {
+       "pl": "powięź biodrowo-łonowa",
+       "la": "fascia iliopectinea",
+       "en": "~Iliopectineal fascia"
+      },
+      {
+       "pl": "łuk biodrowo-łonowy",
+       "la": "arcus iliopectineus",
+       "en": "Iliopectineal arch"
+      },
+      {
+       "pl": "rozstęp mięśni",
+       "la": "lacuna musculorum",
+       "en": "Muscular space"
+      },
+      {
+       "pl": "rozstęp naczyń",
+       "la": "lacuna vasorum",
+       "en": "Vascular space"
+      },
+      {
+       "pl": "pierścień udowy",
+       "la": "annulus femoralis",
+       "en": "Femoral ring",
+       "sla": [
+        "annulus femoralis profundus"
+       ]
+      },
+      {
+       "pl": "przegroda udowa",
+       "la": "septum femorale",
+       "en": "Femoral septum"
+      },
+      {
+       "pl": "powięź pośladkowa",
+       "la": "fascia glutea",
+       "en": "~Gluteal fascia"
+      },
+      {
+       "pl": "powięź szeroka",
+       "la": "fascia lata",
+       "en": "Fascia lata"
+      },
+      {
+       "pl": "powięź sitowata",
+       "la": "fascia cribrosa",
+       "en": "Cribriform fascia"
+      },
+      {
+       "pl": "brzeg sierpowaty",
+       "la": "margo falciformis",
+       "en": "Falciform margin of saphenous hiatus"
+      },
+      {
+       "pl": "róg górny",
+       "la": "cornu superius",
+       "en": "Superior horn of falciform margin"
+      },
+      {
+       "pl": "róg dolny",
+       "la": "cornu inferius",
+       "en": "Inferior horn of falciform margin"
+      },
+      {
+       "pl": "rozwór odpiszczelowy",
+       "la": "hiatus saphenus",
+       "en": "Saphenous hiatus"
+      },
+      {
+       "pl": "pierścień udowy powierzchowny",
+       "la": "annulus femoralis superficialis",
+       "en": "~Superficial femoral ring"
+      },
+      {
+       "pl": "przegroda międzymięśniowa przyśrodkowa uda",
+       "la": "septum intermusculare femoris mediale",
+       "en": "Medial femoral intermuscular septum"
+      },
+      {
+       "pl": "przegroda międzymięśniowa boczna uda",
+       "la": "septum intermusculare femoris laterale",
+       "en": "Lateral femoral intermuscular septum"
+      },
+      {
+       "pl": "trójkąt udowy",
+       "la": "trigonum femorale",
+       "en": "Femoral triangle"
+      },
+      {
+       "pl": "dół biodrowo-łonowy",
+       "la": "fossa iliopectinea",
+       "en": "~Iliopectineal fossa"
+      },
+      {
+       "pl": "kanał przywodzicieli",
+       "la": "canalis adductorius",
+       "en": "Adductor canal"
+      },
+      {
+       "pl": "blaszka ścięgnista kanału przywodzicieli",
+       "la": "lamina vastoadductoria",
+       "en": "Vasto-adductor membrane",
+       "spl": [
+        "blaszka ścięgnista"
+       ]
+      },
+      {
+       "pl": "rozwór ścięgnisty przywodzicieli",
+       "la": "hiatus tendineus adductorius",
+       "en": "Adductor hiatus"
+      },
+      {
+       "pl": "kanał udowy",
+       "la": "canalis femoralis",
+       "en": "Femoral canal"
+      },
+      {
+       "pl": "dół podkolanowy",
+       "la": "fossa poplitea",
+       "en": "Popliteal fossa"
+      },
+      {
+       "pl": "powięź podkolanowa",
+       "la": "fascia poplitea",
+       "en": "Popliteal fascia"
+      }
+     ]
+    },
+    {
+     "id": "kd-miesnie-golen",
+     "name": "Goleń – mięśnie, powięź i troczki",
+     "src": "Bochenek, t. I, s. 892–919",
+     "items": [
+      {
+       "pl": "mięsień piszczelowy przedni",
+       "la": "musculus tibialis anterior",
+       "en": "Tibialis anterior muscle"
+      },
+      {
+       "pl": "prostownik długi palców",
+       "la": "musculus extensor digitorum longus",
+       "en": "Extensor digitorum longus"
+      },
+      {
+       "pl": "mięsień strzałkowy trzeci",
+       "la": "musculus peroneus tertius",
+       "en": "Fibularis tertius muscle",
+       "sla": [
+        "musculus fibularis tertius"
+       ]
+      },
+      {
+       "pl": "prostownik długi palucha",
+       "la": "musculus extensor hallucis longus",
+       "en": "Extensor hallucis longus"
+      },
+      {
+       "pl": "mięsień strzałkowy długi",
+       "la": "musculus peroneus longus",
+       "en": "Fibularis longus muscle",
+       "sla": [
+        "musculus fibularis longus"
+       ]
+      },
+      {
+       "pl": "mięsień strzałkowy krótki",
+       "la": "musculus peroneus brevis",
+       "en": "Fibularis brevis muscle",
+       "sla": [
+        "musculus fibularis brevis"
+       ]
+      },
+      {
+       "pl": "mięsień trójgłowy łydki",
+       "la": "musculus triceps surae",
+       "en": "Triceps surae muscle"
+      },
+      {
+       "pl": "mięsień brzuchaty łydki",
+       "la": "musculus gastrocnemius",
+       "en": "Gastrocnemius muscle"
+      },
+      {
+       "pl": "ścięgno piętowe",
+       "la": "tendo calcaneus",
+       "en": "Calcaneal tendon",
+       "sla": [
+        "tendo Achillis"
+       ]
+      },
+      {
+       "pl": "kaletka ścięgna piętowego",
+       "la": "bursa tendinis calcanei",
+       "en": "Subtendinous calcaneal bursa"
+      },
+      {
+       "pl": "mięsień płaszczkowaty",
+       "la": "musculus soleus",
+       "en": "Soleus muscle"
+      },
+      {
+       "pl": "łuk ścięgnisty mięśnia płaszczkowatego",
+       "la": "arcus tendineus musculi solei",
+       "en": "Tendinous arch of soleus muscle",
+       "spl": [
+        "łuk ścięgnisty"
+       ]
+      },
+      {
+       "pl": "mięsień podeszwowy",
+       "la": "musculus plantaris",
+       "en": "Plantaris muscle"
+      },
+      {
+       "pl": "mięsień podkolanowy",
+       "la": "musculus popliteus",
+       "en": "Popliteus muscle"
+      },
+      {
+       "pl": "zginacz długi palców",
+       "la": "musculus flexor digitorum longus",
+       "en": "Flexor digitorum longus"
+      },
+      {
+       "pl": "mięsień piszczelowy tylny",
+       "la": "musculus tibialis posterior",
+       "en": "Tibialis posterior muscle"
+      },
+      {
+       "pl": "zginacz długi palucha",
+       "la": "musculus flexor hallucis longus",
+       "en": "Flexor hallucis longus"
+      },
+      {
+       "pl": "powięź goleni",
+       "la": "fascia cruris",
+       "en": "Crural fascia"
+      },
+      {
+       "pl": "troczek górny prostowników",
+       "la": "retinaculum musculorum extensorum superius",
+       "en": "Superior extensor retinaculum of ankle",
+       "spl": [
+        "więzadło poprzeczne goleni"
+       ],
+       "sla": [
+        "ligamentum transversum cruris"
+       ]
+      },
+      {
+       "pl": "troczek dolny prostowników",
+       "la": "retinaculum musculorum extensorum inferius",
+       "en": "Inferior extensor retinaculum of ankle",
+       "spl": [
+        "więzadło krzyżowe goleni"
+       ],
+       "sla": [
+        "ligamentum cruciatum cruris"
+       ]
+      },
+      {
+       "pl": "więzadło procowate",
+       "la": "ligamentum fundiforme",
+       "en": "~Fundiform ligament"
+      },
+      {
+       "pl": "troczki mięśni strzałkowych",
+       "la": "retinacula musculorum peroneorum",
+       "en": "~Fibular retinacula",
+       "sla": [
+        "retinacula musculorum fibularium"
+       ]
+      },
+      {
+       "pl": "troczek górny mięśni strzałkowych",
+       "la": "retinaculum musculorum peroneorum superius",
+       "en": "Superior fibular retinaculum",
+       "sla": [
+        "retinaculum musculorum fibularium superius"
+       ]
+      },
+      {
+       "pl": "troczek dolny mięśni strzałkowych",
+       "la": "retinaculum musculorum peroneorum inferius",
+       "en": "Inferior fibular retinaculum",
+       "sla": [
+        "retinaculum musculorum fibularium inferius"
+       ]
+      },
+      {
+       "pl": "troczek zginaczy goleni",
+       "la": "retinaculum musculorum flexorum",
+       "en": "Flexor retinaculum of ankle",
+       "spl": [
+        "troczek zginaczy"
+       ]
+      },
+      {
+       "pl": "kanał kostki przyśrodkowej",
+       "la": "canalis malleolaris",
+       "en": "~Malleolar canal"
+      },
+      {
+       "pl": "przegroda międzymięśniowa przednia goleni",
+       "la": "septum intermusculare cruris anterius",
+       "en": "Anterior intermuscular septum of leg"
+      },
+      {
+       "pl": "przegroda międzymięśniowa tylna goleni",
+       "la": "septum intermusculare cruris posterius",
+       "en": "Posterior intermuscular septum of leg"
+      }
+     ]
+    },
+    {
+     "id": "kd-miesnie-pochewki",
+     "name": "Stopa – mięśnie, powięzie i pochewki ścięgien",
+     "src": "Bochenek, t. I, s. 912–933",
+     "items": [
+      {
+       "pl": "pochewka maziowa ścięgna mięśnia piszczelowego przedniego",
+       "la": "vagina synovialis tendinis musculi tibialis anterioris",
+       "en": "Tendon sheath of tibialis anterior muscle"
+      },
+      {
+       "pl": "pochewka maziowa ścięgna prostownika długiego palucha",
+       "la": "vagina synovialis tendinis musculi extensoris hallucis longi",
+       "en": "Tendon sheath of extensor hallucis longus"
+      },
+      {
+       "pl": "pochewka maziowa ścięgien prostownika długiego palców stopy",
+       "la": "vagina synovialis tendinum musculi extensoris digitorum pedis longi",
+       "en": "Tendon sheath of extensor digitorum longus"
+      },
+      {
+       "pl": "pochewka goleniowo-stępowa",
+       "la": "vagina synovialis musculorum peroneorum communis",
+       "en": "Common tendon sheath of fibularis muscles",
+       "sla": [
+        "vagina synovialis musculorum fibularium communis"
+       ]
+      },
+      {
+       "pl": "pochewka podeszwowa ścięgna mięśnia strzałkowego długiego",
+       "la": "vagina synovialis tendinis musculi peronei longi plantaris",
+       "en": "Plantar tendon sheath of fibularis longus muscle",
+       "spl": [
+        "pochewka podeszwowa"
+       ]
+      },
+      {
+       "pl": "pochewka maziowa ścięgna mięśnia piszczelowego tylnego",
+       "la": "vagina synovialis tendinis musculi tibialis posterioris",
+       "en": "Tendon sheath of tibialis posterior muscle"
+      },
+      {
+       "pl": "pochewka maziowa ścięgien zginacza długiego palców stopy",
+       "la": "vagina synovialis tendinum musculi flexoris digitorum pedis longi",
+       "en": "Tendon sheath of flexor digitorum longus"
+      },
+      {
+       "pl": "pochewka maziowa ścięgna zginacza długiego palucha",
+       "la": "vagina synovialis tendinis musculi flexoris hallucis longi",
+       "en": "Tendon sheath of flexor hallucis longus"
+      },
+      {
+       "pl": "pochewki palcowe stopy",
+       "la": "vaginae synoviales tendinum digitorum pedis",
+       "en": "Synovial sheaths of toes",
+       "spl": [
+        "pochewki palcowe"
+       ]
+      },
+      {
+       "pl": "pochewki włókniste palców stopy",
+       "la": "vaginae fibrosae",
+       "en": "Fibrous sheaths of toes",
+       "spl": [
+        "pochewki włókniste"
+       ]
+      },
+      {
+       "pl": "wyniosłość podeszwowa przyśrodkowa",
+       "la": "eminentia plantaris medialis",
+       "en": "~Medial plantar eminence"
+      },
+      {
+       "pl": "wyniosłość podeszwowa boczna",
+       "la": "eminentia plantaris lateralis",
+       "en": "~Lateral plantar eminence"
+      },
+      {
+       "pl": "wyniosłość podeszwowa pośrednia",
+       "la": "eminentia plantaris intermedia",
+       "en": "~Intermediate plantar eminence"
+      },
+      {
+       "pl": "prostownik krótki palców",
+       "la": "musculus extensor digitorum brevis",
+       "en": "Extensor digitorum brevis"
+      },
+      {
+       "pl": "prostownik krótki palucha",
+       "la": "musculus extensor hallucis brevis",
+       "en": "Extensor hallucis brevis"
+      },
+      {
+       "pl": "odwodziciel palucha",
+       "la": "musculus abductor hallucis",
+       "en": "Abductor hallucis"
+      },
+      {
+       "pl": "zginacz krótki palucha",
+       "la": "musculus flexor hallucis brevis",
+       "en": "Flexor hallucis brevis"
+      },
+      {
+       "pl": "przywodziciel palucha",
+       "la": "musculus adductor hallucis",
+       "en": "Adductor hallucis"
+      },
+      {
+       "pl": "zginacz krótki palców",
+       "la": "musculus flexor digitorum brevis",
+       "en": "Flexor digitorum brevis"
+      },
+      {
+       "pl": "mięsień czworoboczny podeszwy",
+       "la": "musculus quadratus plantae",
+       "en": "Quadratus plantae muscle",
+       "spl": [
+        "zginacz dodatkowy"
+       ],
+       "sla": [
+        "musculus flexor accessorius"
+       ]
+      },
+      {
+       "pl": "mięśnie międzykostne podeszwowe",
+       "la": "musculi interossei plantares",
+       "en": "Plantar interossei muscles"
+      },
+      {
+       "pl": "odwodziciel palca małego stopy",
+       "la": "musculus abductor digiti minimi",
+       "en": "Abductor digiti minimi of foot",
+       "spl": [
+        "odwodziciel palca małego"
+       ]
+      },
+      {
+       "pl": "zginacz krótki palca małego stopy",
+       "la": "musculus flexor digiti minimi brevis",
+       "en": "Flexor digiti minimi of foot",
+       "spl": [
+        "zginacz krótki palca małego"
+       ]
+      },
+      {
+       "pl": "przeciwstawiacz palca małego stopy",
+       "la": "musculus opponens digiti minimi",
+       "en": "Opponens digiti minimi muscle of foot",
+       "spl": [
+        "przeciwstawiacz palca małego"
+       ]
+      },
+      {
+       "pl": "mięśnie glistowate stopy",
+       "la": "musculi lumbricales",
+       "en": "Lumbrical muscles of foot",
+       "spl": [
+        "mięśnie glistowate"
+       ]
+      },
+      {
+       "pl": "mięśnie międzykostne grzbietowe stopy",
+       "la": "musculi interossei dorsales",
+       "en": "Dorsal interossei muscles of foot",
+       "spl": [
+        "mięśnie międzykostne grzbietowe"
+       ]
+      },
+      {
+       "pl": "powięź grzbietowa powierzchowna stopy",
+       "la": "fascia dorsalis pedis superficialis",
+       "en": "~Superficial dorsal fascia of foot"
+      },
+      {
+       "pl": "powięź grzbietowa głęboka stopy",
+       "la": "fascia dorsalis pedis profunda",
+       "en": "~Deep dorsal fascia of foot"
+      },
+      {
+       "pl": "powięź podeszwowa głęboka stopy",
+       "la": "fascia plantaris pedis profunda",
+       "en": "~Deep plantar fascia of foot"
+      },
+      {
+       "pl": "powięź podeszwowa powierzchowna stopy",
+       "la": "fascia plantaris pedis superficialis",
+       "en": "~Superficial plantar fascia of foot"
+      },
+      {
+       "pl": "rozcięgno podeszwowe",
+       "la": "aponeurosis plantaris",
+       "en": "Plantar aponeurosis"
+      },
+      {
+       "pl": "więzadło poprzeczne powierzchowne śródstopia",
+       "la": "ligamentum metatarseum transversum superficiale",
+       "en": "Superficial transverse metatarsal ligament",
+       "spl": [
+        "więzadło pływackie"
+       ],
+       "sla": [
+        "ligamentum natatorium"
+       ]
+      },
+      {
+       "pl": "podłużne przegrody",
+       "la": "septa plantaria",
+       "en": "~Plantar septa"
+      },
+      {
+       "pl": "bruzda podeszwowa przyśrodkowa",
+       "la": "sulcus plantaris medialis",
+       "en": "~Medial plantar groove"
+      },
+      {
+       "pl": "bruzda podeszwowa boczna",
+       "la": "sulcus plantaris lateralis",
+       "en": "~Lateral plantar groove"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

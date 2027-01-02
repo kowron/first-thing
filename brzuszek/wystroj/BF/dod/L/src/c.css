@@ -1,0 +1,70 @@
+/* ---------- strona główna Łaciny ---------- */
+.pal-z{--p1:#4d3400;--p2:#b47a0c;--p3:#eeae1f;--p4:#f8d680;--p5:#ffe9a8;--pg:#eeae1f}
+/* kafelki światów */
+body .tiles{padding-top:20px;margin-top:-14px}
+body .tile .ic{position:relative;background:none;transition:none}body .tile[aria-pressed="true"] .ic{background:none;transform:none}
+.l-kaf{left:-12px;top:-21px;width:70px;height:70px;transition:rotate .6s var(--spring)}
+.l-kaf .l-gs{transition:rotate .7s var(--ease)}
+.tile[aria-pressed="true"] .l-kaf{rotate:-6deg;scale:1.08}
+body .tile .tb{height:9px;margin-bottom:-4px;border-radius:0;background:color-mix(in srgb,var(--c) 17%,var(--paper));-webkit-mask:radial-gradient(ellipse 50% 66% at 50% 66%,#000 96%,transparent) 0 0/9.8px 100% round,linear-gradient(#000,#000) 0 100%/100% 36% no-repeat;mask:radial-gradient(ellipse 50% 66% at 50% 66%,#000 96%,transparent) 0 0/9.8px 100% round,linear-gradient(#000,#000) 0 100%/100% 36% no-repeat}
+body .tile .tb i{border-radius:0}
+@media (hover:hover){.tile:hover .l-gs{rotate:16deg}}
+@media (min-width:700px){body .tiles{padding-top:0;margin-top:0}.l-kaf{left:-14px;top:-25px;width:76px;height:76px}}
+/* brzuszek */
+body .bigring .wym{filter:none;animation:none;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px)}
+.l-br .t0{fill:color-mix(in srgb,var(--w4) 26%,var(--paper))}.l-br .t1{fill:none;stroke:color-mix(in srgb,var(--w1) 16%,transparent);stroke-width:14}
+body .l-br .fg{transform:translateY(calc(var(--lv,980)*1px));transition:transform 1.5s var(--ease)}
+.l-br .f1{fill:var(--w3)}.l-br .f2{fill:var(--w5)}.l-br .fs{fill:color-mix(in srgb,var(--w3) 45%,#fff)}.l-br .fg path{fill-rule:evenodd}
+.l-br .f1{animation:l-fal 5s ease-out both}.l-br .f2{animation:l-fal 6s ease-out reverse both}
+@keyframes l-fal{from{transform:translateX(-450px)}to{transform:none}}
+body .bigring .ctr{padding-top:2px}
+@media (max-width:400px){body .bigring .ctr>span{font-size:9.5px;letter-spacing:.07em}}
+/* legenda: te same płatki co w gwieździe */
+body .stat i{width:11px;height:15px;margin:-1.5px 0;border-radius:50% 50% 46% 46%/64% 64% 36% 36%;box-shadow:none;background:var(--w4)}
+body .lleg i{width:9px;height:12px;border-radius:50% 50% 46% 46%/64% 64% 36% 36%;background:var(--w4)}
+body .stat i.k,body .lleg i.m{border-radius:50% 50% 46% 46%/64% 64% 36% 36%;background:radial-gradient(ellipse 21% 27% at 50% 50%,var(--paper) 90%,transparent) var(--w2)}
+body .stat i.m,body .lleg i.f{background:radial-gradient(ellipse 15% 18% at 50% 54%,var(--paper) 90%,transparent) var(--gold)}
+/* punkt kontrolny w „Naucz się” */
+body .lbar{height:15px;border-radius:0;background:none}body .lbar i,.lbar:after{-webkit-mask:radial-gradient(ellipse 50% 66% at 50% 66%,#000 96%,transparent) 0 0/10px 100% round,linear-gradient(#000,#000) 0 100%/100% 36% no-repeat;mask:radial-gradient(ellipse 50% 66% at 50% 66%,#000 96%,transparent) 0 0/10px 100% round,linear-gradient(#000,#000) 0 100%/100% 36% no-repeat}
+.lbar:after{content:"";flex:1 1 0;background:color-mix(in srgb,var(--w4) 60%,var(--paper))}
+.chk{position:relative}.l-chk{right:16px;top:-22px;width:66px;height:66px}
+/* nazwy jako listki; opanowane mają nacięty nerw */
+body .matrix i.k{background:linear-gradient(to top right,transparent 45%,color-mix(in srgb,var(--w5) 80%,var(--good)) 46% 54%,transparent 55%) var(--good)}
+body .matrix i.k:nth-child(even){background:linear-gradient(to top left,transparent 45%,color-mix(in srgb,var(--w5) 80%,var(--good)) 46% 54%,transparent 55%) var(--good)}
+/* działy */
+.l-rg .l-gw{inset:-6px;width:auto;height:auto}body .l-rg svg{transform:none}
+body .l-rg>span:not(.l-gw){font-size:11.5px;color:var(--ink)}
+.sec[aria-pressed="true"] .l-rg .l-gs{rotate:12deg}.l-rg .l-gs{transition:rotate .6s var(--ease)}
+body .sec .dots i{border-radius:0 70% 0 70%}body .sec .dots i:nth-child(even){border-radius:70% 0 70% 0}
+/* szufladka */
+body .zic.l-sz{width:56px;height:50px;margin-right:-6px;border-radius:0;background:none;position:relative}
+.l-sz svg{position:absolute;left:-9px;bottom:-7px;width:67px;height:auto;overflow:visible}.l-sz path{fill-rule:evenodd}
+/* jak ćwiczysz: mała fiszka z koronką */
+body .art.cards i:nth-child(2){background:radial-gradient(circle at 50% 0,var(--w4) 3.1px,transparent 3.6px) 0 7px/7px 5px repeat-x,linear-gradient(var(--w4) 7px,transparent 0) var(--paper)}
+body .art.cards i:nth-child(2):after{top:17px;box-shadow:0 9px 0 var(--line2)}
+
+/* ---------- wynik ---------- */
+body .res .bigring .wym{inset:auto;top:-28px;left:-20px;width:calc(100% + 40px);height:calc(100% + 40px)}
+.l-cia{fill:none;stroke:#7a5000;stroke-width:13;stroke-dasharray:22 17;stroke-linecap:round}
+.l-wy .l-pt{animation:l-pt .5s cubic-bezier(.3,1.5,.5,1) calc(var(--i)*16ms + .12s) both}
+@keyframes l-pt{from{transform:scale(.72);opacity:0}to{transform:none;opacity:1}}
+.mlist .mrow{position:relative}
+.mlist h3.z~.mrow:before,.mlist h3.ok~.mrow:before{content:"";position:absolute;left:5px;top:50%;width:8px;height:12px;margin-top:-6px;border-radius:50% 50% 46% 46%/64% 64% 36% 36%;background:var(--gold)}
+.mlist h3.ok~.mrow:before{background:radial-gradient(ellipse 21% 27% at 50% 50%,var(--paper) 90%,transparent) var(--good)}
+
+/* ---------- plansza między zestawami ---------- */
+@media (max-width:374.9px){body .intro b{font-size:14.8vw}}
+body .l-in:before{left:0;right:0;top:0;bottom:auto;width:auto;aspect-ratio:auto;height:calc(var(--sat) + 40px);border-radius:0;rotate:none;transform-origin:50% 0;background:var(--w5);animation-name:l-kot;animation-duration:.5s;-webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 21px) no-repeat,var(--l-kr) 50% 100%/40px 22px round no-repeat;mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 21px) no-repeat,var(--l-kr) 50% 100%/40px 22px round no-repeat}
+body .l-in:after{display:none}
+@keyframes l-kot{from{transform:translateY(-100%)}to{transform:none}}
+.l-wsch{position:absolute;left:50%;bottom:calc(var(--r)*.44);width:0;height:0}
+.l-wsch svg{position:absolute;overflow:visible}
+.l-wsch .l-tyl{left:calc(var(--r)*-1.06);bottom:calc(var(--r)*-1.06);width:calc(var(--r)*2.12);height:calc(var(--r)*2.12);animation:l-tgw .7s cubic-bezier(.2,.9,.3,1) both}
+.l-wsch .n{fill:color-mix(in srgb,var(--w2) 62%,var(--w1))}.l-wsch .k{fill:var(--w3)}.l-wsch .m{fill:var(--gold)}.l-wsch .c{fill:var(--w5)}.l-wsch .d{fill:color-mix(in srgb,var(--w2) 78%,var(--w1))}
+.l-wsch .l-wo{left:calc(var(--r)*-.70);bottom:calc(var(--r)*-.62);width:calc(var(--r)*1.4);height:calc(var(--r)*1.4);animation:pop .5s var(--spring) .12s both}
+.l-wo path{fill-rule:evenodd}
+
+/* cały dział opanowany */
+.l-swi{position:fixed;z-index:69;left:50%;bottom:calc(196px + env(safe-area-inset-bottom,0px));width:132px;height:132px;margin-left:-66px;pointer-events:none;animation:l-swi 2.2s var(--ease) both}
+.l-swi .l-gw{inset:0}.l-swi .l-gs{animation:wq-sun .8s cubic-bezier(.22,1.1,.36,1) both}
+@keyframes l-swi{0%{opacity:0;transform:translateY(30px) scale(.6)}14%{opacity:1;transform:none}84%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12px) scale(.94)}}

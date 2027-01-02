@@ -1,0 +1,10 @@
+// ile pozycji mieści się na karcie bez przewijania: podmienia listę jednej karty na n pozycji (nazwa, łacina i uwaga jak w prawdziwych)
+const { chromium } = require('playwright'); const f = process.argv[2];
+(async () => { const b = await chromium.launch();
+  for (const [n, w, h] of [['poziom', 1280, 800], ['pion', 800, 1280], ['komputer', 1440, 900]]) for (const ile of [8, 10, 12, 14, 16, 18, 20, 24]) {
+    const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1.5 });
+    await p.addInitScript(ile => { let v; Object.defineProperty(window, 'NERWOWY_WYM', { configurable: true, get: () => v, set: x => { const k = x.secs[0].decks.flatMap(d => d.cards).find(k => k.id === 'z-zatoki'), st = k.items.filter(i => !i[3]); k.items = Array.from({ length: ile }, (_, i) => st[i % st.length]); v = x; } }); }, ile);
+    await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready); await p.click('#z-wymienianka'); await p.waitForTimeout(150); await p.evaluate(() => document.querySelector('[data-v="card:z-zatoki"]').click()); await p.waitForTimeout(350); await p.evaluate(() => document.querySelector('[data-wym=pokaz]').click()); await p.waitForTimeout(250);
+    const r = await p.evaluate(() => { const a = document.querySelector('.wym-karta'), t = document.querySelector('.wym-tyl').getBoundingClientRect(); return { sk: a.style.getPropertyValue('--sk'), kl: a.classList.contains('wym-trzy') ? 3 : 2, dol: Math.round(t.bottom), pismo: getComputedStyle(document.querySelector('.wym-odkryta b')).fontSize, h: innerHeight, dno: getComputedStyle(document.querySelector('.wym-dok')).position === 'fixed' ? innerHeight - document.querySelector('.wym-dok').getBoundingClientRect().top : 0 }; });
+    console.log(n, 'pozycji', ile, '| pismo', r.pismo, '| kolumny', r.kl, '| dół listy', r.dol, 'z', r.h - Math.round(r.dno), r.dol <= r.h - r.dno ? 'mieści się' : 'PRZEWIJANIE'); if (process.argv[3] && (ile === 16 || ile === 20)) await p.screenshot({ path: `${process.argv[3]}/dl-${n}-${ile}.png` }); await p.close(); }
+  await b.close(); })();

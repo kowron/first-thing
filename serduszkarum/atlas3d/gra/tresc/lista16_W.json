@@ -1,0 +1,734 @@
+[
+ {
+  "id": "J16-W001",
+  "str": "457",
+  "fakt": "Wyspa trzustkowa (Langerhansa) to zwarta, kulista albo owalna grupa komórek dokrewnych.",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W002",
+  "str": "457",
+  "fakt": "Wyspy tkwią między pęcherzykami zewnątrzwydzielniczej części trzustki.",
+  "waga": 1,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W003",
+  "str": "457",
+  "fakt": "Typowa wyspa ma od 100 do 200 µm średnicy.",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W004",
+  "str": "457",
+  "fakt": "W przeciętnej wyspie jest kilkaset komórek.",
+  "waga": 2,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W005",
+  "str": "457",
+  "fakt": "Zdarzają się wysepki złożone tylko z kilku komórek.",
+  "waga": 2,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W006",
+  "str": "457",
+  "fakt": "W całej trzustce jest więcej niż milion wysp.",
+  "waga": 1,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W007",
+  "str": "457",
+  "fakt": "Najwięcej wysp leży w wąskim rejonie ogona trzustki.",
+  "waga": 1,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W008",
+  "str": "457",
+  "fakt": "Wyspy łącznie to zaledwie 1–2% objętości całego narządu.",
+  "waga": 1,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W009",
+  "str": "457",
+  "fakt": "Każdą wyspę odgradza od sąsiednich pęcherzyków bardzo cienka torebka z włókien siateczkowych.",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W010",
+  "str": "457",
+  "fakt": "Wyspy i pęcherzyki mają wspólny początek: nabłonkowe zawiązki endodermy rozwijającego się jelita.",
+  "waga": 2,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 1: czym są i gdzie leżą"
+ },
+ {
+  "id": "J16-W011",
+  "str": "457",
+  "fakt": "Komórki wysp są wielokątne albo zaokrąglone.",
+  "waga": 2,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 2: komórki i naczynia"
+ },
+ {
+  "id": "J16-W012",
+  "str": "457",
+  "fakt": "Komórki wysp są mniejsze i bledsze od otaczających komórek pęcherzykowych.",
+  "waga": 1,
+  "karta": "k-20-wyspa",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 2: komórki i naczynia"
+ },
+ {
+  "id": "J16-W013",
+  "str": "457",
+  "fakt": "Komórki wyspy tworzą pasma przedzielone włosowatymi naczyniami okienkowymi.",
+  "waga": 1,
+  "karta": "k-20-okienka",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 2: komórki i naczynia"
+ },
+ {
+  "id": "J16-W014",
+  "str": "457",
+  "fakt": "Po zwykłych i trójbarwnych barwieniach większość komórek wysp jest kwaso- lub zasadochłonna i ma w cytoplazmie drobne ziarenka.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 3: barwienia i ultrastruktura"
+ },
+ {
+  "id": "J16-W015",
+  "str": "457",
+  "fakt": "W mikroskopie elektronowym komórki wysp mają wygląd typowy dla komórek intensywnie wydzielających polipeptydy.",
+  "waga": 2,
+  "karta": "k-20-komorki-b",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 3: barwienia i ultrastruktura"
+ },
+ {
+  "id": "J16-W016",
+  "str": "457",
+  "fakt": "Ziarna wydzielnicze różnych komórek różnią się rozmiarem, kształtem i gęstością dla elektronów.",
+  "waga": 2,
+  "karta": "k-20-komorki-b",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 3: barwienia i ultrastruktura"
+ },
+ {
+  "id": "J16-W017",
+  "str": "457",
+  "fakt": "Rodzaje komórek wysp najłatwiej rozpoznaje się i bada metodami immunohistochemicznymi.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "WYSPY TRZUSTKOWE, akapit 3: barwienia i ultrastruktura"
+ },
+ {
+  "id": "J16-W018",
+  "str": "457",
+  "fakt": "Komórki alfa (A) uwalniają przede wszystkim glukagon.",
+  "waga": 1,
+  "karta": "k-20-komorki-a",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W019",
+  "str": "457",
+  "fakt": "Komórki A leżą zwykle na obrzeżu wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-a",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W020",
+  "str": "457",
+  "fakt": "Komórki beta (B) wytwarzają insulinę.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W021",
+  "str": "457",
+  "fakt": "Nazwa insuliny pochodzi od łacińskiego insula, czyli wyspa.",
+  "waga": 3,
+  "karta": "k-20-komorki-b",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W022",
+  "str": "457",
+  "fakt": "Komórek B jest w wyspie najwięcej.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W023",
+  "str": "457",
+  "fakt": "Komórki B zajmują głównie środek wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W024",
+  "str": "457",
+  "fakt": "Komórki delta (D) wydzielają somatostatynę.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W025",
+  "str": "457",
+  "fakt": "Komórki D są rozsiane po wyspie.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W026",
+  "str": "457",
+  "fakt": "Komórek D jest wyraźnie mniej niż A i B.",
+  "waga": 2,
+  "karta": "k-20-komorki-d",
+  "gdzie": "wyliczenie komórek A, B, D"
+ },
+ {
+  "id": "J16-W027",
+  "str": "457",
+  "fakt": "Czwarty, rzadszy rodzaj to komórki PP, które wydzielają polipeptyd trzustkowy.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "akapit o komórkach PP i enteroendokrynowych"
+ },
+ {
+  "id": "J16-W028",
+  "str": "457",
+  "fakt": "Komórki PP częściej trafiają się w wyspach głowy trzustki.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "akapit o komórkach PP i enteroendokrynowych"
+ },
+ {
+  "id": "J16-W029",
+  "str": "457",
+  "fakt": "W wyspach bywa też po kilka komórek enteroendokrynowych podobnych do jelitowych.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "akapit o komórkach PP i enteroendokrynowych"
+ },
+ {
+  "id": "J16-W030",
+  "str": "457",
+  "fakt": "Takie komórki siedzą również w pęcherzykach i przewodach trzustki i wydzielają inne hormony działające na układ pokarmowy.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "akapit o komórkach PP i enteroendokrynowych"
+ },
+ {
+  "id": "J16-W031",
+  "str": "457",
+  "fakt": "Komórki enterochromochłonne z wysp i drobnych przewodów trzustki należą, z podobnymi komórkami jelita i dróg oddechowych, do rozproszonego układu neuroendokrynowego.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "ROZPROSZONY UKŁAD NEUROENDOKRYNOWY, zdanie o trzustce"
+ },
+ {
+  "id": "J16-W032",
+  "str": "457",
+  "fakt": "O pracy komórek A i B decyduje głównie poziom glukozy we krwi względem prawidłowego.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W033",
+  "str": "457",
+  "fakt": "Prawidłowe stężenie glukozy na czczo to 70 mg/dl.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W034",
+  "str": "457",
+  "fakt": "Gdy glukozy przybywa, komórki B wypuszczają insulinę.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W035",
+  "str": "457",
+  "fakt": "Wysoka glukoza hamuje też wydzielanie glukagonu przez komórki A.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W036",
+  "str": "457",
+  "fakt": "Gdy glukozy ubywa, komórki A uwalniają glukagon.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W037",
+  "str": "457",
+  "fakt": "Przeciwne działanie obu hormonów pozwala precyzyjnie pilnować cukru we krwi i utrzymać homeostazę.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W038",
+  "str": "457",
+  "fakt": "Insulina, glukagon i somatostatyna działają też parakrynnie, regulując wydzielanie w obrębie wyspy.",
+  "waga": 1,
+  "karta": "k-20-krew-z-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W039",
+  "str": "457",
+  "fakt": "Hormony wysp wpływają również na pracę sąsiednich komórek pęcherzykowych.",
+  "waga": 1,
+  "karta": "k-20-krew-z-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W040",
+  "str": "457",
+  "fakt": "Mniej więcej co dziesiąta komórka A, B lub D ma tuż przy sobie zakończenie nerwu współczulnego albo przywspółczulnego.",
+  "waga": 2,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W041",
+  "str": "457",
+  "fakt": "Te zakończenia mogą brać udział w sterowaniu wydzielaniem insuliny i glukagonu.",
+  "waga": 2,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W042",
+  "str": "457",
+  "fakt": "Sygnał nerwowy przekazywany jest dalej do innych komórek wyspy przez złącza szczelinowe (neksusy), przenoszące jony i metabolity.",
+  "waga": 2,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W043",
+  "str": "457",
+  "fakt": "Układ współczulny nasila wydzielanie glukagonu, a hamuje wydzielanie insuliny.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W044",
+  "str": "457",
+  "fakt": "Układ przywspółczulny zwiększa wydzielanie i glukagonu, i insuliny.",
+  "waga": 1,
+  "karta": "k-20-hormony-wyspy",
+  "gdzie": "akapity o regulacji i unerwieniu"
+ },
+ {
+  "id": "J16-W045",
+  "str": "457",
+  "fakt": "W cukrzycy insulina przestaje działać, komórki nie mogą pobierać glukozy i rośnie jej stężenie we krwi (hiperglikemia).",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W046",
+  "str": "457",
+  "fakt": "Cukrzyca typu 1 to cukrzyca zależna od insuliny (IDDM).",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W047",
+  "str": "457",
+  "fakt": "Typ 1 wynika z utraty komórek B niszczonych przez własny układ odpornościowy.",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W048",
+  "str": "457",
+  "fakt": "Typ 1 leczy się regularnymi zastrzykami z insuliny.",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W049",
+  "str": "457",
+  "fakt": "Cukrzyca typu 2 to cukrzyca niezależna od insuliny (NIDDM).",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W050",
+  "str": "457",
+  "fakt": "W typie 2 komórki B są, ale nie dają rady wytworzyć dość insuliny przy wysokim cukrze.",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W051",
+  "str": "457",
+  "fakt": "W typie 2 docelowe komórki w tkankach są oporne albo nie odpowiadają na insulinę.",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W052",
+  "str": "457",
+  "fakt": "Typ 2 często towarzyszy otyłości.",
+  "waga": 1,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W053",
+  "str": "457",
+  "fakt": "Na początek typu 2 duży wpływ mają słabo jeszcze poznane, wieloczynnikowe uwarunkowania genetyczne.",
+  "waga": 2,
+  "karta": "k-20-cukrzyca",
+  "gdzie": "ramka kliniczna: cukrzyca"
+ },
+ {
+  "id": "J16-W054",
+  "str": "458",
+  "fakt": "Na preparacie wyspy to blade, zwarte skupiska komórek otoczone zewnątrzwydzielniczymi pęcherzykami.",
+  "waga": 2,
+  "karta": "k-20-wyspy-gdzie",
+  "gdzie": "ryc. 20-17, podpis główny"
+ },
+ {
+  "id": "J16-W055",
+  "str": "458",
+  "fakt": "Zdjęcie 20-17a: barwienie HE, powiększenie 12,5×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 20-17a i podpis",
+  "dlaczego": "dane techniczne zdjęcia (barwienie, powiększenie), nic o budowie"
+ },
+ {
+  "id": "J16-W056",
+  "str": "458",
+  "fakt": "Do każdej wyspy wnika po kilka tętniczek.",
+  "waga": 1,
+  "karta": "k-20-naczynia-wyspy",
+  "gdzie": "ryc. 20-17b i podpis"
+ },
+ {
+  "id": "J16-W057",
+  "str": "458",
+  "fakt": "Tętniczki rozgałęziają się wśród komórek obwodu wyspy na włosowate naczynia okienkowe.",
+  "waga": 1,
+  "karta": "k-20-naczynia-wyspy",
+  "gdzie": "ryc. 20-17b i podpis"
+ },
+ {
+  "id": "J16-W058",
+  "str": "458",
+  "fakt": "Przed wyjściem z wyspy naczynia włosowate schodzą się w jej środku.",
+  "waga": 1,
+  "karta": "k-20-naczynia-wyspy",
+  "gdzie": "ryc. 20-17b i podpis"
+ },
+ {
+  "id": "J16-W059",
+  "str": "458",
+  "fakt": "Odprowadzające naczynia włosowate niosą krew z wyspy do pęcherzyków, które ją otaczają.",
+  "waga": 1,
+  "karta": "k-20-krew-z-wyspy",
+  "gdzie": "ryc. 20-17b i podpis"
+ },
+ {
+  "id": "J16-W060",
+  "str": "458",
+  "fakt": "Ten lokalny obieg krwi pozwala niektórym hormonom wyspy pomagać w sterowaniu wydzielaniem innych komórek wyspy i sąsiednich pęcherzyków.",
+  "waga": 1,
+  "karta": "k-20-krew-z-wyspy",
+  "gdzie": "ryc. 20-17b i podpis"
+ },
+ {
+  "id": "J16-W061",
+  "str": "458",
+  "fakt": "Zdjęcie 20-17b: barwienie HE, powiększenie 40×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 20-17b i podpis",
+  "dlaczego": "dane techniczne zdjęcia (barwienie, powiększenie), nic o budowie"
+ },
+ {
+  "id": "J16-W062",
+  "str": "458",
+  "fakt": "W barwieniu HE komórki wyspy wyglądają podobnie, choć mogą różnić się wielkością i stopniem zasadochłonności.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "ryc. 20-17c i podpis"
+ },
+ {
+  "id": "J16-W063",
+  "str": "458",
+  "fakt": "Na preparacie HE w wyspie widać też naczynia włosowate.",
+  "waga": 2,
+  "karta": "k-20-okienka",
+  "gdzie": "ryc. 20-17c i podpis"
+ },
+ {
+  "id": "J16-W064",
+  "str": "458",
+  "fakt": "Zdjęcie 20-17c: barwienie HE, powiększenie 55×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 20-17c i podpis",
+  "dlaczego": "dane techniczne zdjęcia (barwienie, powiększenie), nic o budowie"
+ },
+ {
+  "id": "J16-W065",
+  "str": "458",
+  "fakt": "Po barwieniu zmodyfikowaną fuksyną aldehydową ziarna komórek A z obwodu są intensywnie brązowopurpurowe.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "ryc. 20-17d i podpis"
+ },
+ {
+  "id": "J16-W066",
+  "str": "458",
+  "fakt": "W tej metodzie ziarna komórek B ze środka wyspy wychodzą brązowopomarańczowe.",
+  "waga": 2,
+  "karta": "k-20-komorki-b",
+  "gdzie": "ryc. 20-17d i podpis"
+ },
+ {
+  "id": "J16-W067",
+  "str": "458",
+  "fakt": "Tkanka łączna siateczkowa z torebki wyspy i spod naczyń włosowatych barwi się w tym preparacie na zielono.",
+  "waga": 2,
+  "karta": "k-20-okienka",
+  "gdzie": "ryc. 20-17d i podpis"
+ },
+ {
+  "id": "J16-W068",
+  "str": "458",
+  "fakt": "Przeciwciała przeciw poszczególnym hormonom pozwalają bezbłędnie wskazać każdy rodzaj komórki wyspy.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "ryc. 20-17d i podpis"
+ },
+ {
+  "id": "J16-W069",
+  "str": "458",
+  "fakt": "Zdjęcie 20-17d: zmodyfikowana fuksyna aldehydowa z jasną zielenią, powiększenie 300×.",
+  "waga": 3,
+  "karta": null,
+  "gdzie": "ryc. 20-17d i podpis",
+  "dlaczego": "dane techniczne zdjęcia (barwienie, powiększenie), nic o budowie"
+ },
+ {
+  "id": "J16-W070",
+  "str": "458",
+  "fakt": "Schemat pokazuje cztery główne komórki: A od glukagonu, B od insuliny, D od somatostatyny i PP od polipeptydu trzustkowego.",
+  "waga": 2,
+  "karta": "k-20-wyspa",
+  "gdzie": "ryc. 20-17e (schemat)"
+ },
+ {
+  "id": "J16-W071",
+  "str": "459",
+  "fakt": "Komórki A to ok. 20% komórek wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-a",
+  "gdzie": "tab. 20-4, wiersz komórek A"
+ },
+ {
+  "id": "J16-W072",
+  "str": "459",
+  "fakt": "Glukagon jest polipeptydem o masie 3500 Da.",
+  "waga": 2,
+  "karta": "k-20-komorki-a",
+  "gdzie": "tab. 20-4, wiersz komórek A"
+ },
+ {
+  "id": "J16-W073",
+  "str": "459",
+  "fakt": "Glukagon uwalnia z tkanek zapasy energii, rozkładając glikogen (glikogenoliza) i tłuszcze (lipoliza).",
+  "waga": 1,
+  "karta": "k-20-komorki-a",
+  "gdzie": "tab. 20-4, wiersz komórek A"
+ },
+ {
+  "id": "J16-W074",
+  "str": "459",
+  "fakt": "Glukagon podnosi stężenie glukozy we krwi.",
+  "waga": 1,
+  "karta": "k-20-komorki-a",
+  "gdzie": "tab. 20-4, wiersz komórek A"
+ },
+ {
+  "id": "J16-W075",
+  "str": "459",
+  "fakt": "Komórki B to ok. 70% komórek wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "tab. 20-4, wiersz komórek B"
+ },
+ {
+  "id": "J16-W076",
+  "str": "459",
+  "fakt": "Insulina to dimer dwóch łańcuchów spiętych mostkami dwusiarczkowymi, o masie 5700–6000 Da (tabela nazywa je α i β, powszechnie przyjęte nazwy to A i B – karta liter nie podaje).",
+  "waga": 2,
+  "karta": "k-20-komorki-b",
+  "gdzie": "tab. 20-4, wiersz komórek B"
+ },
+ {
+  "id": "J16-W077",
+  "str": "459",
+  "fakt": "Insulina działa na wiele tkanek i sprawia, że glukoza wchodzi do komórek.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "tab. 20-4, wiersz komórek B"
+ },
+ {
+  "id": "J16-W078",
+  "str": "459",
+  "fakt": "Insulina obniża stężenie glukozy we krwi.",
+  "waga": 1,
+  "karta": "k-20-komorki-b",
+  "gdzie": "tab. 20-4, wiersz komórek B"
+ },
+ {
+  "id": "J16-W079",
+  "str": "459",
+  "fakt": "Komórki D stanowią 5–10% komórek wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "tab. 20-4, wiersz komórek D"
+ },
+ {
+  "id": "J16-W080",
+  "str": "459",
+  "fakt": "Somatostatyna jest polipeptydem o masie 1650 Da.",
+  "waga": 2,
+  "karta": "k-20-komorki-d",
+  "gdzie": "tab. 20-4, wiersz komórek D"
+ },
+ {
+  "id": "J16-W081",
+  "str": "459",
+  "fakt": "Somatostatyna działa miejscowo, parakrynnie: hamuje wydzielanie innych hormonów wyspy.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "tab. 20-4, wiersz komórek D"
+ },
+ {
+  "id": "J16-W082",
+  "str": "459",
+  "fakt": "Somatostatyna hamuje też uwalnianie hormonu wzrostu (GH) i tyreotropiny (TSH) z gruczołowej części przysadki.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "tab. 20-4, wiersz komórek D"
+ },
+ {
+  "id": "J16-W083",
+  "str": "459",
+  "fakt": "Somatostatyna hamuje wydzielanie kwasu solnego przez komórki okładzinowe żołądka.",
+  "waga": 1,
+  "karta": "k-20-komorki-d",
+  "gdzie": "tab. 20-4, wiersz komórek D"
+ },
+ {
+  "id": "J16-W084",
+  "str": "459",
+  "fakt": "Komórki PP są w wyspach rzadkie.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W085",
+  "str": "459",
+  "fakt": "Polipeptyd trzustkowy ma masę 4200 Da.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W086",
+  "str": "459",
+  "fakt": "Polipeptyd trzustkowy pobudza komórki główne żołądka.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W087",
+  "str": "459",
+  "fakt": "Polipeptyd trzustkowy hamuje wydzielanie żółci.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W088",
+  "str": "459",
+  "fakt": "Polipeptyd trzustkowy hamuje wydzielanie wodorowęglanów i enzymów trzustki.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W089",
+  "str": "459",
+  "fakt": "Polipeptyd trzustkowy osłabia ruchy jelit.",
+  "waga": 1,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "tab. 20-4, wiersz komórek PP"
+ },
+ {
+  "id": "J16-W090",
+  "str": "458",
+  "fakt": "Na schemacie komórki D leżą także w głębi wyspy, między komórkami B, a nie tylko przy brzegu.",
+  "waga": 2,
+  "karta": "k-20-komorki-d",
+  "gdzie": "ryc. 20-17e (schemat)"
+ },
+ {
+  "id": "J16-W091",
+  "str": "458",
+  "fakt": "Na schemacie nieliczne komórki PP narysowano na brzegu wyspy.",
+  "waga": 2,
+  "karta": "k-20-komorki-pp",
+  "gdzie": "ryc. 20-17e (schemat)"
+ }
+]

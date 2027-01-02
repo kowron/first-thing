@@ -1,0 +1,135 @@
+{
+ "pokrycie_proc": 97.9,
+ "jak_liczone": "Skany pdf 362–367 (s. 351–356) czytane od nowa. Z listy 142 pozycji 141 merytorycznych (E142 to dane techniczne zdjęć). Doliczony 1 drobny fakt spoza listy (piramidowe są też komórki śluzowe). Z 142 faktów w kartach jest 139: brak E013 i faktu o kształcie komórek śluzowych, E115 tylko częściowo (liczony jako brak). 139/142 = 97,9%.",
+ "flagi": [
+  {
+   "id": "k-16-slina-sklad",
+   "co": "[błąd merytoryczny, ważny] wi: „Każda jednostka wydzielnicza składa się z trzech rodzajów komórek nabłonkowych: surowiczych, śluzowych i mioepitelialnych.” Nieprawda i sprzeczne z kartą przyusznicy (same pęcherzyki surowicze, bez komórek śluzowych). Poprawić np.: „Jednostki wydzielnicze ślinianek budują trzy rodzaje komórek (nie w każdej jednostce są wszystkie)”.",
+   "ksiazka": "„Ślinowe jednostki wydzielnicze są tworzone przez trzy typy komórek nabłonkowych” – o całym zbiorze jednostek; przyuszna ma wyłącznie pęcherzyki surowicze (s. 354, ryc. 16-3).",
+   "strona": "351, 354"
+  },
+  {
+   "id": "k-16-slinianka-przyuszna",
+   "co": "[przekręcenie, średnie] tytuł „Przyusznica: sama surowica”. Surowica to płyn krwi (serum), nie wydzielina surowicza. Poprawić np.: „Przyusznica: tylko pęcherzyki surowicze”.",
+   "ksiazka": "Przyuszna to gruczoł surowiczy z samych pęcherzyków surowiczych; o surowicy nie ma mowy.",
+   "strona": "354"
+  },
+  {
+   "id": "k-16-glowne-gruczoly-slinowe",
+   "co": "[brak w karcie, małe] J16-E115 przypisany tu, a karta nie wspomina mięśnia żuchwowo-gnykowego (między śliniankami a dnem jamy ustnej; jest tylko w karcie B) ani względnych wielkości poza „najmniejsza”. Dopisać jedno zdanie w wi.",
+   "ksiazka": "Ryc. 16-1: podpisany mięsień żuchwowo-gnykowy, położenie i względne rozmiary ślinianek.",
+   "strona": "352"
+  },
+  {
+   "id": "k-16-glowne-gruczoly-slinowe",
+   "co": "[dopisek spoza źródła, małe] wi: „przyuszna długi [przewód] … a dwie pozostałe uchodzą na dnie” – Junqueira nie nazywa przewodu przyusznicy długim; u Bochenka ma 3–5 cm, a podszczękowy 5–6 cm. Usunąć słowo „długi”.",
+   "ksiazka": "Ryc. 16-1: tylko przebieg przewodów, bez długości.",
+   "strona": "352"
+  },
+  {
+   "id": "k-16-slina-czynnosc",
+   "co": "[brak informacji, małe] J16-E013 przypisany tu, a ani ta, ani żadna inna karta nie mówi, że ślinianki to gruczoły zewnątrzwydzielnicze (egzokrynne). Dopisać w wi.",
+   "ksiazka": "„Gruczoły wydzielania zewnętrznego (egzokrynne) w jamie ustnej wytwarzają ślinę”.",
+   "strona": "351"
+  },
+  {
+   "id": "k-16-slina-czynnosc",
+   "co": "[język, małe] wi: „Zwilża i poślizguje jedzenie” – nie ma takiego czasownika w tym sensie. Poprawić: „zwilża jedzenie i śluzówkę i daje im poślizg”.",
+   "ksiazka": "„zwilżenie i lubrykacja przyjętego pokarmu oraz błony śluzowej”.",
+   "strona": "351"
+  },
+  {
+   "id": "k-16-polksiezyc",
+   "co": "[sprzeczność w polu swiat, średnie jeśli zostanie zbudowane] swiat: „przy lekkim drgnięciu komórki śluzowe pęcznieją i czapeczka wyraźniej się odsuwa” – pokazuje obrzęk w żywym gruczole, a to zjawisko z obróbki preparatu (tak mówi sama karta). Usunąć z opisu świata albo pokazać jako wyraźnie oznaczony „tak robi to preparat”.",
+   "ksiazka": "Półksiężyce powstają przynajmniej częściowo sztucznie, przez obrzmienie komórek śluzowych podczas przygotowywania skrawka (ryc. 16-5a).",
+   "strona": "355"
+  },
+  {
+   "id": "k-16-polksiezyc",
+   "co": "[język, małe] wi: „obrzmiewają nierównomiernie, bardziej niż inne” – niejasne, „niż które inne?”. Poprawić: „sąsiednie komórki śluzowe puchną nieproporcjonalnie mocno”.",
+   "ksiazka": "„z powodu nieproporcjonalnego obrzmienia przyległych komórek śluzowych”.",
+   "strona": "355"
+  },
+  {
+   "id": "k-16-kanaliki-miedzykomorkowe",
+   "co": "[spójność trasy, małe, do sprawdzenia w świecie] wi: „do wstawki, którą poznasz za chwilę, idąc w stronę jamy ustnej” – idąc w głąb gruczołu pod prąd śliny, gracz mija wstawkę przed pęcherzykiem. Poprawić np.: „do wstawki, którą spotkasz, wracając ku ujściu”.",
+   "ksiazka": "Wydzielina płynie: pęcherzyk → wstawka → przewód prążkowany (kolejność się zgadza, chodzi tylko o „poznasz za chwilę”).",
+   "strona": "353"
+  },
+  {
+   "id": "k-16-slinotok",
+   "co": "[zdanie bez źródła, małe] ostatnie zdanie wi („ilość śliny to czuły sygnał … potrafią mówić lekarzowi”) nie pochodzi z książki, a karta ma znak Junqueiry. Usunąć.",
+   "ksiazka": "Ramka kliniczna: tylko lista stanów, którym towarzyszy ślinotok.",
+   "strona": "353"
+  },
+  {
+   "id": "k-16-male-slinianki",
+   "co": "[język, małe] wi: „na języku, znane z języka jako gruczoły von Ebnera” – dublet. Poprawić: „na języku (gruczoły von Ebnera)”.",
+   "ksiazka": "„małych surowiczych gruczołów u podstawy brodawek okolonych”.",
+   "strona": "355"
+  },
+  {
+   "id": "k-16-wstawka-slinianki",
+   "co": "[znacznik źródła, małe] str „352–353”; sześcienne komórki i łączenie wstawek w przewód prążkowany są w tekście na s. 354. Ma być „352–354”.",
+   "ksiazka": "Zdanie o wstawkach zaczyna się na s. 353 i kończy na s. 354.",
+   "strona": "353–354"
+  },
+  {
+   "id": "k-16-komorka-prazkowana",
+   "co": "[znacznik źródła, małe] str „352, 356”, a ostatnie zdanie wi (IgA i komponenta sekrecyjna) pochodzi ze s. 354. Ma być „352, 354, 356”.",
+   "ksiazka": "IgA i komponenta sekrecyjna: s. 354.",
+   "strona": "354"
+  },
+  {
+   "id": "k-16-slina-sklad",
+   "co": "[znacznik źródła, małe] str „351–353”, a tabela (2/3 śliny, półksiężyce, cewki podjęzykowej) korzysta ze s. 354–355. Ma być „351–355”.",
+   "ksiazka": "Cechy poszczególnych ślinianek: s. 354–355.",
+   "strona": "354–355"
+  },
+  {
+   "id": "k-16-lizozym-slina",
+   "co": "[znacznik źródła, małe] str „354”, a zdanie o lizozymie ślinianki podjęzykowej jest na s. 355 (laktoferyna: s. 351). Ma być „351, 354–355”.",
+   "ksiazka": "„Nieliczne komórki surowicze dodają do wydzieliny amylazę i lizozym” – s. 355.",
+   "strona": "355"
+  },
+  {
+   "id": "k-16-suchosc-w-ustach",
+   "co": "[znacznik źródła, małe] str „351”, a ostatnie zdanie wi (suchość przez układ współczulny) jest ze s. 354. Ma być „351, 354”.",
+   "ksiazka": "Stymulacja współczulna wywołuje suchość w ustach: s. 354.",
+   "strona": "354"
+  },
+  {
+   "id": "k-16-torebka-slinianek",
+   "co": "[znacznik źródła, małe] str „351”, a zdania o zbieganiu przewodów w przewody międzypłacikowe pochodzą ze s. 354. Ma być „351, 354”.",
+   "ksiazka": "Przewody międzypłacikowe: s. 354.",
+   "strona": "354"
+  },
+  {
+   "id": "k-16-resorpcja-sodu",
+   "co": "[niespójne pola, małe] la „ductus striatus” (nazwa struktury), a en „Sodium reabsorption” (nazwa procesu) przy tytule „Sód wraca do ciała”. Dać en „Striated duct” albo łacinę procesu.",
+   "ksiazka": "Przewody prążkowane resorbują Na+.",
+   "strona": "354"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "Ślinianki to gruczoły wydzielania zewnętrznego (egzokrynne) – jest na liście (J16-E013), nie ma w żadnej karcie; dopisać w k-16-slina-czynnosc.",
+   "strona": "351"
+  },
+  {
+   "fakt": "Mięsień żuchwowo-gnykowy między śliniankami a dnem jamy ustnej (J16-E115) – brak w kartach J; dopisać w k-16-glowne-gruczoly-slinowe.",
+   "strona": "352"
+  },
+  {
+   "fakt": "Części wydzielnicze budują PIRAMIDOWE komórki surowicze i śluzowe (podpis ryc. 16-2) – o kształcie piramidy mówi się tylko przy surowiczych; brak na liście i w k-16-komorki-sluzowe.",
+   "strona": "352"
+  }
+ ],
+ "sprawdzone_bez_uwag": [
+  "liczby 6,5–6,9, ok. 10%, ok. 90%, 0,75–1,50 l, 2/3 – zgodne ze skanami (90% potwierdzone na s. 352)",
+  "karty B (przewody) zgodne z Bochenkiem t. III s. 87–93",
+  "brak przepisanych całych zdań (kontrola ciągów 4–5 słów: tylko zwroty i terminy)",
+  "limity słów i odsyłacze polacz poprawne",
+  "ryc. 16-6 (s. 356) ujęta"
+ ]
+}

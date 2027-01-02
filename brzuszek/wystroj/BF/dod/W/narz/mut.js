@@ -1,0 +1,8 @@
+// ile pytań ma przygaszoną gwiozdę (tekst na niej) i jak duża jest gwiozda: WER=W node dod/W/narz/mut.js "320x640,390x844,820x1180,1280x860"
+const chromium=require('playwright')[process.env.WK?'webkit':'chromium'];const path=require('path');
+const SITE=path.resolve(__dirname,'../../../out/'+(process.env.WER||'W')+'/site/index.html');
+(async()=>{const b=await chromium.launch();for(const s of process.argv[2].split(',')){const [w,h]=s.split('x').map(Number),ctx=await b.newContext({viewport:{width:w,height:h},reducedMotion:'reduce',isMobile:w<900,hasTouch:w<900}),pg=await ctx.newPage();pg.on('pageerror',e=>console.log('BŁĄD',e.message));
+ await pg.addInitScript(l=>{['naczyniarum','brzuszek'].forEach(x=>localStorage.setItem(x+':lang',l))},process.env.LANG0||'la');await pg.goto('file://'+SITE+'#bazum-pok');await pg.waitForTimeout(700);
+ const r=await pg.evaluate(async()=>{const ids=[];for(const s of ['pok','mp']){location.hash='bazum-'+s;await new Promise(r=>setTimeout(r,60));document.querySelectorAll('.bzr[data-v]').forEach(x=>ids.push(x.getAttribute('data-v')))}const o=[];
+  for(const i of ids){location.hash='bazum/'+i;await new Promise(r=>setTimeout(r,12));const y=document.querySelector('.wyc'),u=y&&y.querySelector('.w-sun');o.push([i,!y?'brak':y.classList.contains('pal-c')?'przygaszona':'ok',u?Math.round(u.getBoundingClientRect().width):0,document.documentElement.scrollWidth-innerWidth])}return o});
+ const m=r.filter(x=>x[1]!=='ok'),z=r.map(x=>x[2]).sort((a,b)=>a-b);console.log(s,'pytań',r.length,'przygaszonych',m.length,'średnica min/med/max',z[0],z[z.length>>1],z[z.length-1],'w bok',Math.max(...r.map(x=>x[3])),m.slice(0,8).map(x=>x[0]).join(' '));await ctx.close()}await b.close()})();

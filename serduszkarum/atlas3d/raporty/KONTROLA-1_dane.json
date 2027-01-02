@@ -1,0 +1,26 @@
+[
+ {
+  "id": "t-lzowa",
+  "pole": "i",
+  "jest": "(brak wzmianki o gałęziach oponowych i jarzmowych)",
+  "ma_byc": "dopisać na końcu: „Oddaje też gg. oponowe (przez szczelinę oczodołową górną lub własny kanalik w skrzydle większym; zespolenie z t. oponową środkową) i gg. jarzmowe (przez szczelinę oczodołową dolną oraz otwory kości jarzmowej).”",
+  "strona": "270–271",
+  "ok": true
+ },
+ {
+  "id": "t-tarczowa-gorna",
+  "pole": "i",
+  "jest": "(propozycja regionu głowa: dopisać gg. gruczołowe)",
+  "ma_byc": "bez zmian – gg. gruczołowe mają już własny węzeł t-tarczowa-gorna--gg-gruczolowe",
+  "strona": "286",
+  "ok": false
+ },
+ {
+  "id": "t-szyjna-wewnetrzna",
+  "pole": "i",
+  "jest": "(brak wzmianki o zatoce t. szyjnej)",
+  "ma_byc": "dopisać po słowach o początku: „Miejsce podziału t. szyjnej wspólnej jest zwykle poszerzone (zatoka t. szyjnej).”",
+  "strona": "264",
+  "ok": true
+ }
+]

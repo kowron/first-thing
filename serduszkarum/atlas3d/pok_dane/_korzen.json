@@ -1,0 +1,280 @@
+{
+ "v": 1,
+ "tytul": "Układ trawienny",
+ "zrodlo": "A. Bochenek, M. Reicher, Anatomia człowieka, t. III (wyd. 1955)",
+ "regiony": {
+  "usta": "Jama ustna i gardło",
+  "jezyk": "Język",
+  "podniebienie": "Podniebienie",
+  "gardlo": "Gardło",
+  "zeby": "Zęby",
+  "slinianki": "Gruczoły ślinowe",
+  "przelyk": "Przełyk",
+  "zoladek": "Żołądek",
+  "cienkie": "Jelito cienkie",
+  "grube": "Jelito grube",
+  "odbytnica": "Odbytnica i odbyt",
+  "watroba": "Wątroba",
+  "zolc": "Drogi żółciowe",
+  "trzustka": "Trzustka",
+  "otrzewna": "Otrzewna",
+  "sledziona": "Śledziona",
+  "pok": "Cały układ"
+ },
+ "drzewo": {
+  "id": "p-uklad-pokarmowy",
+  "n": "układ trawienny",
+  "la": "systema digestorium",
+  "typ": "uklad",
+  "r": "pok",
+  "s": "20–21",
+  "i": "Trzy części: przewód pokarmowy (rura od szpary ustnej do odbytu), gruczoły położone na zewnątrz jego ściany (duże gruczoły ślinowe, wątroba, trzustka) i otrzewna. Przewód dzieli się na jelito głowowe (jama ustna, gardło) i tułowiowe: przednie (przełyk, żołądek), środkowe, czyli cienkie (dwunastnica, jelito czcze, jelito kręte), i tylne, czyli grube (jelito ślepe, okrężnica, odbytnica).",
+  "c": [
+   {
+    "id": "p-jama-ustna",
+    "n": "jama ustna",
+    "la": "cavum oris",
+    "typ": "narzad",
+    "r": "usta",
+    "s": "30–38",
+    "reg": "usta",
+    "c": [
+     {
+      "id": "p-zeby",
+      "n": "zęby",
+      "la": "dentes",
+      "typ": "grupa",
+      "r": "zeby",
+      "s": "38–84",
+      "reg": "zeby",
+      "c": []
+     },
+     {
+      "id": "p-jezyk",
+      "n": "język",
+      "la": "lingua",
+      "typ": "narzad",
+      "r": "jezyk",
+      "s": "99–119",
+      "reg": "usta",
+      "c": []
+     },
+     {
+      "id": "p-podniebienie",
+      "n": "podniebienie",
+      "la": "palatum",
+      "typ": "narzad",
+      "r": "podniebienie",
+      "s": "120–133",
+      "reg": "usta",
+      "c": []
+     },
+     {
+      "id": "p-slinianki",
+      "n": "gruczoły ślinowe",
+      "la": "glandulae salivales",
+      "typ": "grupa",
+      "r": "slinianki",
+      "s": "84–99",
+      "reg": "zeby",
+      "c": []
+     }
+    ]
+   },
+   {
+    "id": "p-gardlo",
+    "n": "gardło",
+    "la": "pharynx",
+    "typ": "narzad",
+    "r": "gardlo",
+    "s": "134–157",
+    "reg": "usta",
+    "c": []
+   },
+   {
+    "id": "p-przelyk",
+    "n": "przełyk",
+    "la": "oesophagus",
+    "typ": "narzad",
+    "r": "przelyk",
+    "s": "157–166",
+    "reg": "zoladek",
+    "c": []
+   },
+   {
+    "id": "p-zoladek",
+    "n": "żołądek",
+    "la": "ventriculus",
+    "typ": "narzad",
+    "r": "zoladek",
+    "s": "222–244",
+    "reg": "zoladek",
+    "c": []
+   },
+   {
+    "id": "p-jelito-cienkie",
+    "n": "jelito cienkie",
+    "la": "intestinum tenue",
+    "typ": "narzad",
+    "r": "cienkie",
+    "s": "245–268",
+    "reg": "zoladek",
+    "c": [
+     {
+      "id": "p-dwunastnica",
+      "n": "dwunastnica",
+      "la": "duodenum",
+      "typ": "narzad",
+      "r": "cienkie",
+      "s": "246–252",
+      "reg": "zoladek",
+      "c": []
+     },
+     {
+      "id": "p-jelito-czcze",
+      "n": "jelito czcze",
+      "la": "intestinum jejunum",
+      "typ": "narzad",
+      "r": "cienkie",
+      "s": "252–265",
+      "reg": "zoladek",
+      "c": []
+     },
+     {
+      "id": "p-jelito-krete",
+      "n": "jelito kręte",
+      "la": "intestinum ileum",
+      "typ": "narzad",
+      "r": "cienkie",
+      "s": "252–265",
+      "reg": "zoladek",
+      "c": []
+     }
+    ]
+   },
+   {
+    "id": "p-jelito-grube",
+    "n": "jelito grube",
+    "la": "intestinum crassum",
+    "typ": "narzad",
+    "r": "grube",
+    "s": "268–299",
+    "reg": "grube",
+    "c": [
+     {
+      "id": "p-jelito-slepe",
+      "n": "jelito ślepe",
+      "la": "intestinum caecum",
+      "typ": "narzad",
+      "r": "grube",
+      "s": "269–273",
+      "reg": "grube",
+      "c": []
+     },
+     {
+      "id": "p-wyrostek-robaczkowy",
+      "n": "wyrostek robaczkowy",
+      "la": "processus vermiformis",
+      "typ": "narzad",
+      "r": "grube",
+      "s": "273–275, 298",
+      "reg": "grube",
+      "c": []
+     },
+     {
+      "id": "p-okreznica",
+      "n": "okrężnica",
+      "la": "colon",
+      "typ": "narzad",
+      "r": "grube",
+      "s": "277–287",
+      "reg": "grube",
+      "c": []
+     },
+     {
+      "id": "p-odbytnica",
+      "n": "odbytnica",
+      "la": "rectum",
+      "typ": "narzad",
+      "r": "odbytnica",
+      "s": "287–298",
+      "reg": "grube",
+      "c": []
+     }
+    ]
+   },
+   {
+    "id": "p-watroba",
+    "n": "wątroba",
+    "la": "hepar",
+    "typ": "narzad",
+    "r": "watroba",
+    "s": "299–321",
+    "reg": "watroba",
+    "c": []
+   },
+   {
+    "id": "p-drogi-zolciowe",
+    "n": "drogi żółciowe",
+    "la": "ductus biliferi",
+    "typ": "grupa",
+    "r": "zolc",
+    "s": "323–334",
+    "reg": "watroba",
+    "c": [
+     {
+      "id": "p-pecherzyk-zolciowy",
+      "n": "pęcherzyk żółciowy",
+      "la": "vesica fellea",
+      "typ": "narzad",
+      "r": "zolc",
+      "s": "325–332",
+      "reg": "watroba",
+      "c": []
+     }
+    ]
+   },
+   {
+    "id": "p-trzustka",
+    "n": "trzustka",
+    "la": "pancreas",
+    "typ": "narzad",
+    "r": "trzustka",
+    "s": "334–347",
+    "reg": "watroba",
+    "c": []
+   },
+   {
+    "id": "p-otrzewna",
+    "n": "otrzewna",
+    "la": "peritoneum",
+    "typ": "narzad",
+    "r": "otrzewna",
+    "s": "167–222",
+    "reg": "otrzewna",
+    "c": []
+   },
+   {
+    "id": "p-sledziona",
+    "n": "śledziona",
+    "la": "lien",
+    "typ": "narzad",
+    "r": "sledziona",
+    "s": "",
+    "reg": "watroba",
+    "c": []
+   },
+   {
+    "id": "p-sciana-przewodu",
+    "n": "ściana przewodu pokarmowego",
+    "la": "tunicae",
+    "typ": "grupa",
+    "r": "zoladek",
+    "s": "13–20",
+    "i": "Od światła ku obwodowi: błona śluzowa z tkanką podśluzową, błona mięśniowa (warstwa okrężna wewnątrz, podłużna na zewnątrz) i błona surowicza z tkanką podsurowiczą, a poza jamą brzuszną błona zewnętrzna.",
+    "reg": "zoladek",
+    "c": []
+   }
+  ]
+ }
+}

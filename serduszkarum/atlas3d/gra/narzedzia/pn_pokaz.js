@@ -1,0 +1,4 @@
+// „Pokaż w świecie”: przed, źle, dobrze; ID=karty (miejsca)
+module.exports = async P => { const { g, kl, zdj, tap, log, p } = P; for (const id of process.env.ID.split(',')) { await g(id => { g.P.ust.pytania = true; return zbierz(id) }, id); await kl(6); await tap('.gra>.gra-karta.cala.w:not(.gra-nau):not(.odL):not(.odP) .gra-zam'); await kl(10);
+  const q = await g(() => { const N = g.P.nau._; if (g.P.nau.otwarte) g.P.nau.zamknij(); kl(2); const q = N.pokazPytanie(); if (q) N.runda('miejsce', [q]); return q && q.n }); log(id, JSON.stringify(q)); if (!q) continue; await kl(20); await p.waitForTimeout(400); await zdj('przed_' + id);
+  const c = await g(() => { const G = g.P.G; return [G.clientWidth * .12, G.clientHeight * .85] }); await g(c => g.P.nau._.stuk(...c), c); log(await g(() => JSON.stringify([g.P.nau._.st, g.P.nau._.R?.L[0].wyj]))); await kl(40); await p.waitForTimeout(400); await zdj('zle_' + id); await g(() => { g.P.nau.zamknij() }); await kl(3) } };

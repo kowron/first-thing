@@ -1,0 +1,55 @@
+[
+ {
+  "id": "k-jc-auerbach",
+  "zast": [
+   "k-jc-auerbach",
+   "k-jc-miesniowa",
+   "k-jc-surowicza",
+   "k-d-sploty"
+  ],
+  "powod": "powtórka: sploty i błonę surowiczą opracowuje część A; ruch kosmków (Meissner) jest w k-jc-blaszka",
+  "temat_zyje_w": "k-ogol-uklad-jelitowy"
+ },
+ {
+  "id": "k-d-zastawka",
+  "zast": [
+   "k-d-zastawka",
+   "k-d-grube"
+  ],
+  "powod": "temat z poziomu szkoły (ogólny podział jelita grubego); trudniejsze fakty przeniesione do k-d-sluzowka",
+  "temat_zyje_w": "k-d-sluzowka"
+ },
+ {
+  "id": "k-d-tab-przelyk",
+  "zast": [
+   "k-d-tab-przelyk"
+  ],
+  "powod": "powtórka: przełyk opracowuje część B",
+  "temat_zyje_w": "k-przelyk-wejscie"
+ },
+ {
+  "id": "k-d-jezyk-rogi",
+  "zast": [
+   "k-d-jezyk-rogi"
+  ],
+  "powod": "powtórka: brodawki języka opracowuje część A",
+  "temat_zyje_w": "k-jezyk-nitkowate"
+ },
+ {
+  "id": "k-d-zeby",
+  "zast": [
+   "k-d-zeby"
+  ],
+  "powod": "powtórka: zębinę opracowuje część A",
+  "temat_zyje_w": "k-zab-zebina"
+ },
+ {
+  "id": "k-d-b12",
+  "zast": [
+   "k-d-b12",
+   "k-d-tab-zoladek"
+  ],
+  "powod": "powtórka: komórkę okładzinową i witaminę B12 opracowuje część B",
+  "temat_zyje_w": "k-czynnik-wewnetrzny"
+ }
+]

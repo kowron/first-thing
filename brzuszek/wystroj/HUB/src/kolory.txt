@@ -1,0 +1,66 @@
+// nazwa | jasny motyw (zmierzch) | ciemny motyw (głęboka noc)
+ink | #fff8ea | #f4ecdc
+mut | #dbe3f5 | #b9c5e0
+sky0 | #0a1342 | #040a1f
+sky1 | #132360 | #081434
+sky2 | #26407f | #0c1b45
+h4 | #26407f | #0c1b45
+h3 | #4a5d9f | #102555
+h2 | #8579b1 | #15306a
+h1 | #c597b3 | #1c4076
+h0 | #ecc3b0 | #2a5a84
+s1 | #ffffff | #e9f0ff
+s2 | #dfe7f8 | #b9c8e8
+s3 | #a9bbe0 | #7f95c6
+gw | .72 | 1
+// góry: półton, cień, światło, blask (góra | środek | dół), najgłębszy cień
+ga1 | #8f93cb | #44589c
+ga2 | #9a9ccf | #3c5096
+ga3 | #b3a7cf | #324783
+gb1 | #5c68b0 | #26397c
+gb2 | #7079ba | #273c80
+gb3 | #9690c4 | #283f7c
+gc1 | #f7c9bd | #86a1dc
+gc2 | #ecc3c8 | #7690d0
+gc3 | #c9b3d3 | #4a64a6
+gd1 | #ffe9d8 | #cbdcfe
+gd2 | #ffdccf | #afc5f2
+gd3 | #dcc4db | #6883c2
+ge | #4a57a0 | #182a64
+// wzgórza
+wa1 | #cdc3e4 | #3f589c
+wa2 | #a9acd8 | #2b417f
+wb1 | #e6e1f5 | #56709f
+wb2 | #b3b7e0 | #2f4789
+wc1 | #f7f6fe | #6d88c6
+wc2 | #d3d8f0 | #3a5296
+wd | #6d78bb | #1a2c66
+we | #8d99cf | #24397a
+fk | #2b376b | #eaf1ff
+// śnieg na drzewach i dachach
+t1 | #f8f8ff | #c9d8fa
+t2 | #d6dcf4 | #8ea5da
+t3 | #a9b5e0 | #5f79be
+t4 | #8490c9 | #435ba3
+// igły, drewno, kamień
+n1 | #21485a | #12304a
+n2 | #16324a | #0b1f3a
+n3 | #2b2433 | #151428
+w1 | #9a6242 | #70493a
+w2 | #6e402f | #4c2f2c
+w3 | #472a2b | #312029
+w4 | #2c1b26 | #1b1220
+w5 | #d2a878 | #a07c60
+k1 | #8b8fae | #57618d
+k2 | #646a92 | #3c4674
+kc1 | #8a7bb0 | #1c3a76
+kc2 | #475a9c | #2a427c
+kc3 | #7974ad | #22507a
+kc4 | #33468a | #22316a
+sno | .55 | 1
+dym | rgba(248,246,255,.8) | rgba(190,206,244,.62)
+zor | none | block
+puf | #fbf8ff | #cfdcfb
+ods | #f0a92e | #ffd980
+odo | #a86a10 | #ffe9b8
+puc | #8a90cc | #5b78bf

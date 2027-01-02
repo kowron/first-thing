@@ -1,0 +1,6 @@
+/* ---------- NOTATKI: spis treści ---------- */
+/* nagłówek poza ekranem: kołysanie staje (html.scrolled ustawia wyScroll) */
+html.scrolled .wyc .wyq{animation-play-state:paused}
+.mi.n-wch{animation:fade .35s ease both}
+.ntchr .pp{position:relative}
+.ntchr.kn .pp:after{content:"";position:absolute;right:2px;top:17px;width:15px;height:8px;border:solid var(--good);border-width:0 0 2.6px 2.6px;border-radius:1px;rotate:-45deg;scale:.86}

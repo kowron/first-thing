@@ -1,0 +1,2 @@
+// zrzut dowolnego pliku html: node str.js plik.html wyj.png szer wys [dpr]
+const {chromium}=require('playwright');(async()=>{const [f,o,w,h,d]=process.argv.slice(2);const b=await chromium.launch(),p=await b.newPage({viewport:{width:+w,height:+h},deviceScaleFactor:+(d||2)});p.on('pageerror',e=>console.log('BŁĄD',e.message));p.on('console',m=>console.log(m.text().slice(0,300)));await p.goto('file://'+require('path').resolve(f));await p.waitForTimeout(400);await p.screenshot({path:o});await b.close()})();

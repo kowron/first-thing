@@ -1,0 +1,177 @@
+[
+ {
+  "id": "p-ogol-surowicza-4",
+  "rodzaj": "blad",
+  "co": "Dwie odpowiedzi fałszywe. Klucz: A. Obronić można też B („przełyk nie ma błony surowiczej”), bo dolny koniec przełyku pokrywa błona surowicza. Poprawić B, np. „przełyk na większości długości pokryty jest przydanką”.",
+  "ksiazka": "Tab. 15-2, przełyk: „Przydanka, z wyjątkiem końca dolnego pokrytego błoną surowiczą”; podsumowanie: „Większość warstwy zewnętrznej stanowi przydanka”.",
+  "strona": "347, 348"
+ },
+ {
+  "id": "k-ogol-surowicza",
+  "rodzaj": "blad",
+  "co": "Zdania „Przełyk: przydanka, nie surowicza” i „Zamiast surowiczej ma więc grubą przydankę” są bez wyjątku z tabeli (komórka tabeli, możliwe pytanie). Karta przeczy też k-przelyk-gruczoly („błonę surowiczą ma tylko krótki odcinek brzuszny”). Dopisać: dolny koniec przełyku ma surowiczą.",
+  "ksiazka": "Tab. 15-2: przełyk ma przydankę, z wyjątkiem dolnego końca pokrytego błoną surowiczą.",
+  "strona": "347, 348"
+ },
+ {
+  "id": "p-ogol-sluzowka-1",
+  "rodzaj": "blad",
+  "co": "F („limfocyty i miocyty gładkie”) ma klucz „tylko blaszka właściwa”, ale podśluzówka też zawiera dużo tkanki chłonnej, więc limfocyty. Sama karta mówi: „limfocyty mogą być po obu stronach granicy”. Zmienić F na same „gładkie komórki mięśniowe (miocyty)”.",
+  "ksiazka": "Podśluzówka „zawiera ona również gruczoły i znaczącą ilość tkanki chłonnej”.",
+  "strona": "314"
+ },
+ {
+  "id": "k-zab-szczelina",
+  "rodzaj": "blad",
+  "co": "„przez zredukowany nabłonek szkliwa lub oszkliwie (cienką błonkę na szkliwie)”: glosa jest wymyślona i myląca. „Lub oszkliwie” to druga nazwa tego samego zredukowanego nabłonka, a książka mówi o jego grubej błonie podstawnej, nie o cienkiej błonce.",
+  "ksiazka": "„za pomocą zredukowanego nabłonka szkliwa lub oszkliwia, do którego grubej błony podstawnej komórki nabłonka przymocowane są (...) hemidesmosomów”.",
+  "strona": "325"
+ },
+ {
+  "id": "p-zab-pochodzenie-1",
+  "rodzaj": "blad",
+  "co": "C mówi o „komórkach szkliwa”, a szkliwo jest bezkomórkowe (tak uczy k-zab-szkliwo). Do tego C powtarza A (ameloblasty), a D powtarza B (odontoblasty), więc dwie pozycje nic nie dodają. Zastąpić C i D np. „większość tkanek miazgi” i „komórki cementu” (wtedy potrzebne trzecie i czwarte źródło).",
+  "ksiazka": "Ameloblasty z ektodermy, odontoblasty z grzebienia nerwowego, miazga w większości z mezodermy, cement z mezenchymy wokół narządu szkliwotwórczego.",
+  "strona": "321, 324"
+ },
+ {
+  "id": "p-zab-czucie-3",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Krok B „zmienia się stan płynu w kanaliku” (i „Płyn przekazuje zmianę”) nie ma w książce; to dorobiony etap. Usunąć B albo cały układ zastąpić pytaniem A–D.",
+  "ksiazka": "„Takie bodźce mogą oddziaływać na płyn wewnątrzkanalikowy, pobudzając włókna nerwowe, co prowadzi do ich percepcji w obrębie zęba”.",
+  "strona": "321"
+ },
+ {
+  "id": "k-zab-zebina",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "„Twardsze od zębiny jest tylko szkliwo” – książka tego nie mówi (nie porównuje zębiny z cementem ani z innymi tkankami). Usunąć zdanie.",
+  "ksiazka": "Zębina jest twardsza od kości; szkliwo to najtwardszy składnik ciała.",
+  "strona": "321"
+ },
+ {
+  "id": "k-jezyk-smaki",
+  "rodzaj": "brak-faktu",
+  "co": "Brak tego, co wywołuje smak słodki, gorzki i umami (są tylko Na+ i H+). Odsiane jako „liceum” (fakty A-161–163), ale alkaloidy, toksyny i kwas asparaginowy to typowy drobiazg na test; fiszka 415020 to ma. Dopisać jedną linijkę do tabeli.",
+  "ksiazka": "Słodki: cukry i związki pokrewne; gorzki: alkaloidy i niektóre toksyny; umami: aminokwasy, np. glutaminowy i asparaginowy.",
+  "strona": "320"
+ },
+ {
+  "id": "k-zab-zebina",
+  "rodzaj": "brak-faktu",
+  "co": "Brak zdania, że zębina to większość masy zęba i otacza komorę zęba (nie ma go też w spisie faktów; fiszka 151310).",
+  "ksiazka": "„Większość masy zęba zbudowana jest z innej, zmineralizowanej tkanki – zębiny, która otacza wewnętrzną komorę zęba”.",
+  "strona": "320"
+ },
+ {
+  "id": "k-jezyk-kapelusze",
+  "rodzaj": "niejasne",
+  "co": "Sprzeczność dla czytelnika: tu „kubków jest niewiele”, a k-jezyk-gdzie-kubki i p-jezyk-gdzie-kubki-2 mówią „sporo”. Książka sama się różni (tekst: „wiele”, podpis ryc. 15-5a: „niewielka liczba”). Napisać o tym wprost w jednej karcie, jak przy rogowaceniu, albo usunąć „niewiele”.",
+  "ksiazka": "Tekst: „Wiele innych kubków znajduje się na brodawkach grzybowatych i liściastych”; podpis ryc. 15-5a: grzybowate „mają niewielką liczbę kubków”.",
+  "strona": "319"
+ },
+ {
+  "id": "k-jezyk-kapelusze",
+  "rodzaj": "niejasne",
+  "co": "„Są uniesieniami tkanki łącznej pod nabłonkiem płaskim” – zdanie bez sensu dla studenta; powinno być: uniesienia tkanki łącznej pokryte nabłonkiem wielowarstwowym płaskim.",
+  "ksiazka": "Podpis ryc. 15-5a: oba typy to uniesienia tkanki łącznej pokryte nabłonkiem wielowarstwowym płaskim.",
+  "strona": "319"
+ },
+ {
+  "id": "k-jezyk-gdzie-kubki",
+  "rodzaj": "niejasne",
+  "co": "„Wiele kubków leży więc także poza rowkami okolonych” – nie wiadomo, co z czego wynika ani o które miejsca chodzi.",
+  "ksiazka": "Kubki są na okolonych, grzybowatych, liściastych oraz na grzbiecie i bokach języka poza brodawkami.",
+  "strona": "319"
+ },
+ {
+  "id": "k-jezyk-gdzie-kubki",
+  "rodzaj": "powtorzenie",
+  "co": "Kuleczka w większości powtarza inne: nitkowate bez kubków (k-jezyk-nitkowate), najwięcej na okolonych i płukanie (k-jezyk-okolone), kubki na grzybowatych i liściastych (k-jezyk-kapelusze). Nowe są tylko: ok. 250 na brodawkę i kubki poza brodawkami – przenieść do k-jezyk-okolone i k-jezyk-kubek.",
+  "ksiazka": "Jeden akapit o rozmieszczeniu kubków.",
+  "strona": "319"
+ },
+ {
+  "id": "p-zab-czucie-1",
+  "rodzaj": "niejasne",
+  "co": "C „obchodząc wypustki odontoblastów” można czytać jako „wzdłuż/dookoła”, czyli jako prawdę. Napisać „omijając i nie stykając się z wypustkami” albo inny błąd.",
+  "ksiazka": "Włókna wnikają w kanaliki wzdłuż wypustek odontoblastów.",
+  "strona": "321"
+ },
+ {
+  "id": "p-usta-warga-wewnatrz-1",
+  "rodzaj": "niejasne",
+  "co": "ZA ŁATWE (poziom P0): C, D, E (gruczoły potowe, włosy z łojowymi, naskórek i skóra właściwa -> strona zewnętrzna) widać bez czytania karty. To samo B i C w p-usta-warga-wewnatrz-3. Zamienić na cechy różniące czerwień, wnętrze i skórę (rogowacenie, gruczoły).",
+  "ksiazka": "Czerwień: cienki rogowaciejący, bez ślinowych i potowych; wnętrze: gruby nierogowaciejący, małe ślinowe.",
+  "strona": "317–318"
+ },
+ {
+  "id": "p-zab-szkliwo-3",
+  "rodzaj": "niejasne",
+  "co": "ZA ŁATWE (poziom P0): B „z fluoroapatytem łatwiej rozpuszcza się w kwasach” każdy odrzuci; tak samo C w p-zab-szkliwo-2 („fluorki osłabiają”). Zastąpić drobiazgiem, np. „wbudowywane lub tylko adsorbowane”, „bardzo mało białek / brak białek”.",
+  "ksiazka": "Jony mogą być wbudowywane lub zaadsorbowane przez kryształy; białek bardzo niewiele, kolagenu wcale.",
+  "strona": "321"
+ },
+ {
+  "id": "p-jezyk-zakazenia-3",
+  "rodzaj": "niejasne",
+  "co": "ZA ŁATWE, odpowiedzi niepodobne: błędna/kluczowa widoczna bez wiedzy tu (A „zakażenie drożdżakiem” przy wirusie) oraz w: p-gardlo-migdalek-jezykowy-3 B („zapobiega wszystkim zakażeniom”), p-zab-cement-1 D (szkliwo w przyzębiu), p-zab-miazga-1 D (kość gąbczasta), p-zab-czucie-1 D (receptory w szkliwie), p-ogol-uklad-jelitowy-1 B (pojedynczy neuron), p-zab-zebina-4 (A „kolagen typu I” i B „brak kolagenu” wykluczają się), p-zab-rozwoj-dzwon-3 D (32 mleczne).",
+  "ksiazka": "Na kolokwium A–D różnią się jednym szczegółem.",
+  "strona": "317–325"
+ },
+ {
+  "id": "p-jezyk-kubek-2",
+  "rodzaj": "niejasne",
+  "co": "ZA ŁATWE: kolejność wynika z samej logiki, bez wiedzy. Tak samo p-zab-miazga-2 (otwór -> kanał -> komora) i p-jezyk-smaki-3 (wiązanie -> depolaryzacja -> włókno -> mózg). Usunąć albo zamienić na A–D ze szczegółem.",
+  "ksiazka": "Szczegóły do pytania: por 2 µm, synapsy z komórkami zmysłowymi, kanały kontra białko G.",
+  "strona": "320–321"
+ },
+ {
+  "id": "p-usta-sluzowka-wyscielajaca-3",
+  "rodzaj": "niejasne",
+  "co": "Typ „oceń” z samymi prawdami: wystarczy zaznaczyć wszystko. Tak jest w 8 pytaniach: też p-zab-ameloblasty-2, p-zab-ozebna-2, p-zab-wypustki-2, p-ogol-uklad-jelitowy-2, p-ogol-surowicza-2, p-ogol-malt-3, p-ogol-hirschsprung-3. W każdym zamienić jedno zdanie na prawie prawdziwe.",
+  "ksiazka": "Błędne odpowiedzi prawie prawdziwe (GRA.md, „Jak wygląda kolokwium”).",
+  "strona": "314–325"
+ },
+ {
+  "id": "p-zab-rozwoj-warstwy-2",
+  "rodzaj": "pytanie",
+  "co": "B (pęcherzyki macierzy przy mineralizacji prezębiny) nie da się ocenić z karty pytania (k-zab-rozwoj-warstwy tego nie mówi); jest tylko w k-zab-zebina. Przenieść pytanie lub zmienić B.",
+  "ksiazka": "Mineralizacja prezębiny obejmuje sekrecję pęcherzyków macierzy.",
+  "strona": "321"
+ },
+ {
+  "id": "p-jezyk-nitkowate-2",
+  "rodzaj": "pytanie",
+  "co": "D pyta, do czego „podsumowanie” zalicza okolone – kolokwium pyta o fakt, nie o układ książki. Przeformułować: „Nitkowate mają nabłonek rogowaciejący, a okolone nierogowaciejący”.",
+  "ksiazka": "Nitkowate: nabłonek rogowaciejący; liściaste, grzybowate i okolone: nierogowaciejący.",
+  "strona": "348"
+ },
+ {
+  "id": "k-ogol-hirschsprung",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Tytuł „Bezzwojowe jelito” – słowa „bezzwojowe” nie ma w książce, a przy Chagasie dotyczy to całego przewodu, nie tylko jelita. Proponowany tytuł: „Brak splotów: Hirschsprung i Chagas”.",
+  "ksiazka": "„brak jest splotów jelitowych układu nerwowego lub są one poważnie uszkodzone”.",
+  "strona": "316–317"
+ },
+ {
+  "id": "k-jezyk-gdzie-kubki (i wszystkie karty J)",
+  "rodzaj": "powtorzenie",
+  "co": "W każdej karcie ta sama treść idzie 3–4 razy: kr, akapity, „Szczegóły na kolokwium”, punkty, tabela. „Szczegóły na kolokwium” to prawie w całości powtórka akapitów wyżej – skrócić do różnic, których wyżej nie ma, albo usunąć; karty będą o ok. 1/4 krótsze.",
+  "ksiazka": "Użytkownik: kuleczki nie mogą się powtarzać, więcej treści zamiast powtórek.",
+  "strona": "314–325"
+ },
+ {
+  "id": "k-gardlo-migdalek-jezykowy",
+  "rodzaj": "powtorzenie",
+  "co": "Powtórki między kuleczkami: akapit „Otoczenie” to kopia k-usta-sluzowka-wyscielajaca; sploty i brak splotów powtarzają się w k-ogol-sluzowka, k-ogol-uklad-jelitowy i k-ogol-hirschsprung; „odontoblasty żyją całe życie, ameloblasty giną” w k-zab-pochodzenie, -odontoblasty, -miazga, -ameloblasty.",
+  "ksiazka": "Każdy fakt raz.",
+  "strona": "314–325"
+ },
+ {
+  "id": "k-usta-tab … k-zab-tab (10 tabliczek z Bochenka)",
+  "rodzaj": "pytanie",
+  "co": "Tabliczki (nie kuleczki) mają treść na poziomie szkoły podstawowej, np. „Jama ustna: początek przewodu pokarmowego, od szpary ustnej do cieśni gardła”, „Gardło: tu krzyżują się drogi pokarmu i powietrza” – zbliżone do przykładu, którego użytkownik nie chce. Źródło Bochenek jest dozwolone dla tabliczek; do decyzji, czy skrócić do samej nazwy.",
+  "ksiazka": "Spoza rozdz. 15 i 16 (Bochenek, oznaczone osobno).",
+  "strona": "-"
+ }
+]

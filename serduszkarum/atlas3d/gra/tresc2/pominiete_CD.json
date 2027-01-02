@@ -1,0 +1,163 @@
+[
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Wstęp i ogólny plan jelita cienkiego: długość, trzy odcinki, do czego służy",
+  "powod": "Wiedza ze szkoły (P0–P2).",
+  "fakty": [
+   "CD-019",
+   "CD-020",
+   "CD-021",
+   "CD-062",
+   "CD-279"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Fałdy, kosmki i mikrokosmki „zwiększają powierzchnię”; samo istnienie lakteala",
+  "powod": "Licealne rozszerzenie (P1–P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "CD-037",
+   "CD-044",
+   "CD-046",
+   "CD-057"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Cztery warstwy ściany, warstwa okrężna i podłużna, perystaltyka",
+  "powod": "Wiedza licealna (P2).",
+  "fakty": [
+   "CD-043",
+   "CD-048",
+   "CD-049",
+   "CD-161"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Trawienie i wchłanianie na poziomie matury: co tną enzymy, cukry i aminokwasy do krwi, micele, chylomikrony do limfy",
+  "powod": "Wiedza licealna (P1–P2).",
+  "fakty": [
+   "CD-065",
+   "CD-066",
+   "CD-069",
+   "CD-071",
+   "CD-072",
+   "CD-079"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Ogólna rola komórek kubkowych i śluzu (ochrona, zwilżanie, zobojętnianie)",
+  "powod": "Wiedza licealna (P2).",
+  "fakty": [
+   "CD-089",
+   "CD-092",
+   "CD-155",
+   "CD-156"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Rozmiary: kosmki, mikrokosmki, micele, chylomikrony",
+  "powod": "Na kolokwium o rozmiary nie pytają.",
+  "fakty": [
+   "CD-028",
+   "CD-053",
+   "CD-073",
+   "CD-117"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Obraz z mikroskopu elektronowego przerobu tłuszczu, schemat tętniczki i żyłki, barwienia zdjęć",
+  "powod": "Same podpisy rycin, temat poboczny.",
+  "fakty": [
+   "CD-110",
+   "CD-111",
+   "CD-112",
+   "CD-153",
+   "CD-199"
+  ]
+ },
+ {
+  "narzad": "jelito cienkie",
+  "temat": "Budowa błony surowiczej jelita cienkiego (mezotelium, krezka)",
+  "powod": "Powtórka: błonę surowiczą opracowuje część A.",
+  "fakty": [
+   "CD-165",
+   "CD-166",
+   "CD-197"
+  ]
+ },
+ {
+  "narzad": "jelito grube",
+  "temat": "Wstęp: czynność, podział na części, kątnica, zastawka krętniczo-kątnicza",
+  "powod": "Wiedza ze szkoły (P0–P2).",
+  "fakty": [
+   "CD-179",
+   "CD-180",
+   "CD-181",
+   "CD-182",
+   "CD-217",
+   "CD-218",
+   "CD-286"
+  ]
+ },
+ {
+  "narzad": "jelito grube",
+  "temat": "Śluz, błonnik, wyrostek jako przedłużenie kątnicy, cztery warstwy",
+  "powod": "Wiedza licealna (P2).",
+  "fakty": [
+   "CD-194",
+   "CD-212",
+   "CD-219",
+   "CD-232"
+  ]
+ },
+ {
+  "narzad": "jelito grube",
+  "temat": "Pochodzenie nazwy haustra, opisy przekrojów i barwień okrężnicy",
+  "powod": "Ciekawostka i podpisy rycin, najmniej ważne.",
+  "fakty": [
+   "CD-188",
+   "CD-254",
+   "CD-259"
+  ]
+ },
+ {
+  "narzad": "jelito grube",
+  "temat": "Etykiety anatomiczne ryciny: zgięcia, krezki, tętnice krezkowe",
+  "powod": "Anatomia z podpisów ryciny, nie histologia.",
+  "fakty": [
+   "CD-223"
+  ]
+ },
+ {
+  "narzad": "kanał odbytu",
+  "temat": "Zastawka odbytu, mięsień dźwigacz odbytu, eponim słupów",
+  "powod": "Same etykiety i nazwa zwyczajowa, temat poboczny.",
+  "fakty": [
+   "CD-224",
+   "CD-228"
+  ]
+ },
+ {
+  "narzad": "kanał odbytu",
+  "temat": "Położenie i długość kanału, wydalanie przez skurcz mięśni",
+  "powod": "Wiedza szkolna i rozmiar.",
+  "fakty": [
+   "CD-225",
+   "CD-229",
+   "CD-243"
+  ]
+ },
+ {
+  "narzad": "kanał odbytu",
+  "temat": "Limfocyty w blaszce właściwej przy granicy nabłonków",
+  "powod": "Drobiazg tylko z podpisu ryciny.",
+  "fakty": [
+   "CD-265"
+  ]
+ }
+]

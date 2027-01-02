@@ -1,0 +1,59 @@
+{
+ "bp3d": {
+  "n": "Kości, mięśnie, narządy, skóra i mózg: BodyParts3D, © The Database Center for Life Science",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/",
+  "zmiany": "uproszczone siatki, kolory, podział i nazwy"
+ },
+ "bp43": {
+  "n": "Nerwy głowy i szyi: BodyParts3D 4.3 (Anatomography), Copyright© 2008 ライフサイエンス統合データベースセンター",
+  "lic": "CC BY-SA 2.1 JP",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+  "url": "https://lifesciencedb.jp/bp3d/",
+  "zmiany": "z siatek wyznaczone osie i grubości nerwów, wygładzenie, połączenie z resztą układu; pliki nerwy-*bp43* na tej samej licencji"
+ },
+ "za": {
+  "n": "Z-Anatomy – The libre 3D atlas of anatomy (Gauthier Kervyn i in.), na podstawie BodyParts3D; migawka z 16.12.2026",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "zmiany": "przeniesienie do układu ciała atlasu, osie i grubości wyznaczone z siatek, wygładzenie; pliki *-za* na tej samej licencji"
+ },
+ "o3d": {
+  "n": "Open3DModel (AnatomyTOOL.org), na podstawie Z-Anatomy i BodyParts3D",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://anatomytool.org/open3dmodel-about",
+  "zmiany": "przeniesienie do układu ciała atlasu, odbicie na lewą stronę, osie i grubości wyznaczone z siatek; pliki *-o3d* na tej samej licencji"
+ },
+ "allen": {
+  "n": "Wnętrze mózgowia i zakręty: Allen Human Reference Atlas – 3D, 2020 (Ding i in.), RRID:SCR_017764, v1.0.0, © Allen Institute for Brain Science",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/",
+  "zmiany": "wpasowanie w głowę postaci, wygładzone i uproszczone siatki policzone z etykiet, dodany podział istoty białej (torebki, blaszki rdzenne, wieniec promienisty), rysunki przekrojów, kolory, nazwy; pliki *-allen*"
+ },
+ "aan": {
+  "n": "Drobne jądra pnia: Harvard Ascending Arousal Network Atlas 2.0 (Edlow, Kinney i in.), doi:10.5061/dryad.zw3r228d2",
+  "lic": "CC0 1.0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "url": "https://doi.org/10.5061/dryad.zw3r228d2",
+  "zmiany": "siatki z wokseli, wpasowanie w głowę postaci, wygładzenie, uproszczenie; pliki *-aan*"
+ },
+ "openear": {
+  "n": "Ucho (spacer i okolice ucha): D. Sieber i in., „The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing”, doi:10.1038/sdata.2018.297; dane doi:10.5281/zenodo.1473724",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://zenodo.org/records/1473724",
+  "zmiany": "obrót do ustawienia anatomicznego, uproszczenie i wygładzenie siatek, podział na nazwane części; dobudowane: jama bębenkowa z sześcioma ścianami, jama sutkowa, ujście trąbki, część chrzęstna przewodu, stawy, więzadła i mięśnie kosteczek, splot bębenkowy, rzeźba przedsionka, blaszka spiralna i wrzecionko, sąsiedzi za ścianami, kolory; w okolicy „Ucho” kość skroniowa z segmentacji tomografii tego samego preparatu, z wyciętym oknem oraz dorzeźbioną łuską, częścią tylną i wyrostkami",
+  "spacer": 1
+ },
+ "three": {
+  "n": "Rysowanie spaceru po uchu: biblioteka three.js, © three.js authors",
+  "lic": "MIT",
+  "licUrl": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+  "url": "https://threejs.org",
+  "spacer": 1
+ }
+}

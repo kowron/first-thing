@@ -1,0 +1,13 @@
+# WZORZEC – dziennik
+- 15:25 UTC start; plan i brief przeczytane.
+- 15:35 Fakty zebrane: s. 338-359. UWAGA: w brz56/zrodla/tekst BRAK stron t5 200-239, 320-359, 421-524 -> uzywac t5_ocr/N.txt (szukac po naglowku strony; s.358 = 201.txt, czasem dwie strony w jednym pliku) + obraz strony strony/t5_sNNN.png do kontroli.
+- 15:31 lib/atlaslib.py (Plotno + Tablica) napisana, nietestowana
+- 15:34 src/reka.py pierwsza wersja (podklad+naczynia)
+- 15:37 silnik/atlas.js, atlas.css, proba.html, lib/podglad.js napisane
+- 15:39 pierwszy zrzut z silnika dobry; runda 2: zasłanianie kształtem (pod=), gałązki, podpisy
+- 15:42 runda 3: tablica reka wygląda bardzo dobrze; poprawiam przygaszanie i podpisy; dalej: spis.json, sprawdz.py, KONTRAKT, BRIEF, FUNKCJE
+- 15:43 lib/sprawdz.py + kontrola.js napisane; teraz spis.json
+- 15:44 spis.json (319 id -> 28 tablic), sprawdz.py działa; zostało: telefon-podpisy, KONTRAKT, BRIEF, FUNKCJE
+- 15:45 reka gotowa na 95%; piszę KONTRAKT/BRIEF/FUNKCJE
+- 15:46 KONTRAKT.md, BRIEF_RYSOWNIK.md, FUNKCJE.md napisane; zostało: ostatnie sprawdzenie reki, test palców/klawiatury
+- 15:48 KONIEC etapu 0: reka 0 błędów, testy silnika OK, dokumenty gotowe. Podglądy: podglad/reka_{pc,tel}.png, *_zbl.png (wybrany łuk głęboki).

@@ -1,0 +1,2 @@
+// Zrobione przez malarz/drogi.py – nie poprawiać ręcznie (Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany).
+export default { id: "polkula-wzgorze", zdjecie: { g: [-359.0, -454.0, 129.0, 189.0] }, bezOdbicia: 1, mm: 5, sylw: [[[16,-30],[-61,-30],[-65,-28],[-70,-17],[-70,30],[-68,43],[-64,48],[-60,58],[-53,67],[-46,70],[-40,76],[-31,81],[-22,82],[-12,86],[-4,83],[-1,76],[-1,49],[0,75],[2,81],[5,85],[10,86],[18,83],[19,-27]]], pole: [-359.0, -454.0, 129.0, 189.0], drogi: {}, pola: [] };

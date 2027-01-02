@@ -1,0 +1,5 @@
+/* Obraz stoi osobno, bez var() w tej samej deklaracji: wartość z var() przeglądarka rozbiera od nowa przy każdym elemencie, razem z całym obrazem w środku. */
+/* Znaki tematów (medaliony): małe .zn z jednego wspólnego obrazu, duże .zd. Reguły .zd-<id> dopisuje zbuduj.py z plików grafika/znaki/*.webp. */
+.zn { --w: 52px; flex: none; display: block; width: var(--w); aspect-ratio: 128 / 102; background-image: url(grafika/znaki_male.webp);
+  background-position: calc(var(--k)/(var(--kolumn) - 1)*100%) calc(var(--r)/(var(--rzedow) - 1)*100%); background-size: calc(var(--kolumn)*100%) calc(var(--rzedow)*100%); }
+.zd { --w: 180px; flex: none; display: block; width: var(--w); aspect-ratio: 5 / 4; background-size: 100% 100%; border-radius: 50%; box-shadow: 0 16px 22px -14px rgba(58,34,108,.55); }

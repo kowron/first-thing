@@ -1,0 +1,191 @@
+{
+ "pokrycie_proc": 95.6,
+ "flagi": [
+  {
+   "id": "k-dokrewne-ln",
+   "co": "[błąd merytoryczny, ważne] kr: „Hormony L pobudzają też insulinę i gaszą głód” – przypisuje oba działania także peptydowi YY. Insulinę pobudza i głód hamuje tylko GLP-1.",
+   "ksiazka": "Junqueira tab. 15-1: GLP-1 – pobudza insulinę, hamuje HCl i poczucie głodu; peptyd YY – pobudza wchłanianie wody i elektrolitów w jelicie grubym, hamuje HCl.",
+   "strona": "334"
+  },
+  {
+   "id": "k-przelyk-nablonek",
+   "co": "[błąd merytoryczny, ważne] wi: „Za wpustem posadzka zmieni się nagle w jedną warstwę wysokich komórek” – zmiana jest w połączeniu przełykowo-żołądkowym, przed wpustem (wpust to już żołądek). Sprzeczne z k-wpust-granica.",
+   "ksiazka": "Junqueira: ostre przejście nabłonka w połączeniu przełykowo-żołądkowym (tekst s. 327, ryc. 15-14b); wpust to strefa żołądka za przełykiem (s. 326).",
+   "strona": "326–328"
+  },
+  {
+   "id": "k-dokrewne-nazwy",
+   "co": "[uogólnienie wprowadzające w błąd] kr „Nazywa się je pierwszą literą głównego hormonu” przy tytule „EC, G, D”: EC to enterochromaffin (nie litera hormonu), D wydziela somatostatynę. Ponadto wi rozdziela „mikroskop elektronowy” i „tkanki traktowane solami” – w książce to jedno (TEM na tkankach po solach chromu/srebra). Zdanie o literze złagodzić (nie zawsze się zgadza, jak w tab. 15-1).",
+   "ksiazka": "Junqueira: nazwy od pierwszej litery głównego hormonu (tak w tekście), ale tab. 15-1: D – somatostatyna, I – CCK; EC = enterochromaffin.",
+   "strona": "333–334"
+  },
+  {
+   "id": "k-komorki-szyjki",
+   "co": "[sprzeczność w karcie] wi: „Ich śluz jest mniej zasadowy … na schemacie gruczołu podpisano go jako płyn kwaśny” – czytelnik nie wie, co prawdziwe; odwołanie do schematu, którego nie widzi. Zostawić wersję z tekstu albo jasno nazwać rozbieżność (i nie odsyłać do schematu).",
+   "ksiazka": "Junqueira tekst: śluz mniej alkaliczny niż powierzchniowy (s. 330); ryc. 15-17d: „wydziela kwaśny płyn zawierający śluz”.",
+   "strona": "330"
+  },
+  {
+   "id": "k-pobudzenie",
+   "co": "[przekręcenie sensu, ważne] kr: „Komórki okładzinowe rozkręcają nerwy przywspółczulne oraz histamina i gastryna…” – czyta się, że to komórki okładzinowe pobudzają nerwy. Ma być odwrotnie (np. „Komórki okładzinowe są pobudzane przez…”).",
+   "ksiazka": "Junqueira: aktywność komórek okładzinowych stymulują unerwienie przywspółczulne oraz (parakrynnie) histamina i gastryna.",
+   "strona": "332"
+  },
+  {
+   "id": "k-zoladek-miesniaki",
+   "co": "[niezrozumiałe zdanie] wi: „Spośród guzów nowotworowych żołądka i jelita cienkiego należą do nich najczęściej spotykane.”",
+   "ksiazka": "Junqueira (ramka): mięśniaki to najczęstszy rodzaj guzów nowotworowych żołądka i jelita cienkiego.",
+   "strona": "335"
+  },
+  {
+   "id": "k-dokrewne-typy",
+   "co": "[język] wi: „w jelitach występują z wieloma innymi hormonami” – niejasne; chodzi o to, że w jelitach są też komórki wydzielające wiele innych hormonów.",
+   "ksiazka": "Junqueira: różne komórki enteroendokrynowe wydzielające odmienne hormony są także w błonie śluzowej jelit.",
+   "strona": "333"
+  },
+  {
+   "id": "k-zoladek-wrzody",
+   "co": "[zdanie przepisane] wi, pierwsze zdanie („Wrzody żołądka i dwunastnicy to bolesne ubytki błony śluzowej, które mogą sięgać głębszych warstw ściany”) oraz końcówka o „wytwarzaniu albo wydzielaniu śluzu i jonów wodorowęglanowych” – prawie dosłownie z ramki.",
+   "ksiazka": "Junqueira, ramka o wrzodach.",
+   "strona": "327"
+  },
+  {
+   "id": "k-zoladek-nablonek",
+   "co": "[zdanie przepisane] wi: „wyściela nabłonek jednowarstwowy walcowaty, który wpukla się głęboko w blaszkę właściwą” – prawie dosłownie.",
+   "ksiazka": "Junqueira: „Powierzchnia błony śluzowej żołądka pokryta jest jednowarstwowym nabłonkiem walcowatym, który wpukla się głęboko do blaszki właściwej.”",
+   "strona": "327"
+  },
+  {
+   "id": "k-boch-zwezenie-gorne",
+   "co": "[zdanie przepisane + strona] kr „Leży w przejściu gardła w przełyk…” jak w książce; C6 nie pochodzi ze s. 159–160, tylko ze s. 157 – dopisać 157 do str.",
+   "ksiazka": "Bochenek t. III: „Zwężenie górne leży w przejściu gardła w przełyk. Jest to najwęższe miejsce” (s. 160); początek przełyku na wys. C6 (s. 157).",
+   "strona": "III 157, 160"
+  },
+  {
+   "id": "k-boch-zwezenie-srodkowe",
+   "co": "[zdanie przepisane, drobne] kr powtarza szyk książki („aorta … od lewej i od tyłu, a lewe oskrzele od przodu obejmują przełyk”).",
+   "ksiazka": "Bochenek t. III, zwężenie środkowe.",
+   "strona": "III 160"
+  },
+  {
+   "id": "k-zoladek-surowicza",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na mikrofotografii ściany dna jest to cienka linia oznaczona literą S na samym brzegu”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-15.",
+   "strona": "329"
+  },
+  {
+   "id": "k-dokrewne-g",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „jak pokazuje schemat w książce”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-17d.",
+   "strona": "330"
+  },
+  {
+   "id": "k-zoladek-czesci",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na rycinie żołądka widać też krzywiznę…”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-14a.",
+   "strona": "328"
+  },
+  {
+   "id": "k-zoladek-warstwy",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na mikrofotografii ściany dna można porównać ich grubość” (sama grubość nie jest podana). W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-15.",
+   "strona": "329"
+  },
+  {
+   "id": "k-zoladek-blaszka-miesniowa",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na mikrofotografii ściany dna widać ją…”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-15.",
+   "strona": "329"
+  },
+  {
+   "id": "k-zoladek-faldy",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na preparacie przez dno widać…”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-15.",
+   "strona": "329"
+  },
+  {
+   "id": "k-zoladek-sploty",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi zaczyna się od „Na schemacie ściany żołądka widać”. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-14c.",
+   "strona": "328"
+  },
+  {
+   "id": "k-dokrewne-dno",
+   "co": "[odsyłacz do ryciny, której gracz nie ma] wi: „Na zdjęciu przekroju gruczołu taka komórka jest typu zamkniętego”; przy okazji cecha jednej komórki z TEM rozciągnięta (kr) na komórki serotoninowe. W grze nie ma tego obrazu (brak pola preparat); opisać to, co widać w świecie, bez „na zdjęciu/rycinie/schemacie”.",
+   "ksiazka": "Junqueira ryc. 15-20: pokazana komórka enteroendokrynowa (E) jest typu zamkniętego; książka nie mówi, że to komórka serotoninowa.",
+   "strona": "333"
+  },
+  {
+   "id": "k-przelyk-gruczoly-wpustowe",
+   "co": "[uwaga redakcyjna w karcie gracza] wi: „Uwaga dla dociekliwych: tekst podręcznika umieszcza je…, natomiast na zdjęciu…” – do przepisania na zwykły opis (rozbieżność zostawić w dzienniku).",
+   "ksiazka": "Junqueira: tekst s. 325 (w błonie śluzowej) kontra ryc. 15-14b (poniżej blaszki właściwej i mięśniowej).",
+   "strona": "325, 328"
+  },
+  {
+   "id": "k-dokrewne-nazwy",
+   "co": "[odsyłacz do książki] wi: „omawianego w rozdziale 20” – w grze nie ma rozdziału 20.",
+   "ksiazka": "Junqueira s. 333.",
+   "strona": "333"
+  },
+  {
+   "id": "k-wpust-granica",
+   "co": "[nazwa, drobne] „śluzowe gruczoły wpustowe” bez „przełyku” – mylą się z gruczołami wpustowymi żołądka (osobna karta).",
+   "ksiazka": "Junqueira ryc. 15-14b: gruczoły śluzowe wpustu przełyku (ECG, esophageal cardiac gland).",
+   "strona": "328"
+  },
+  {
+   "id": "k-odzwiernik-lejek",
+   "co": "[numer strony] str „326”, a zdanie o braku komórek wytwarzających kwas pochodzi ze s. 334.",
+   "ksiazka": "Junqueira: w gruczołach wpustowych i odźwiernikowych nie ma komórek okładzinowych.",
+   "strona": "326, 334"
+  },
+  {
+   "id": "k-kwas-zasadowa",
+   "co": "[łacina spoza książek, drobne] „transportus bicarbonatis” (tak samo „regulatio secretionis acidi” w k-pobudzenie i „secretio acidi hydrochlorici” w k-kwas-etapy) – wymyślone nazwy procesów; lepiej zostawić la puste.",
+   "ksiazka": "Junqueira i Bochenek nie podają tych nazw.",
+   "strona": "332"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "J15-B026: Preparat ryc. 15-12: powiększenia 10× (a) i 65× (b), barwienie HE. (bez karty: dane techniczne preparatu, nie wiedza o miejscu)",
+   "strona": "326"
+  },
+  {
+   "fakt": "J15-B032: Preparat ryc. 15-13: powiększenia 40× (a) i 200× (b), barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "327"
+  },
+  {
+   "fakt": "J15-B083: Preparat ryc. 15-14b: powiększenie 60×, barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "328"
+  },
+  {
+   "fakt": "J15-B091: Preparat ryc. 15-14d: powiększenie 60×, barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "328"
+  },
+  {
+   "fakt": "J15-B098: Preparat ryc. 15-15: powiększenie 12×, barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "329"
+  },
+  {
+   "fakt": "J15-B104: Preparat ryc. 15-16: powiększenia 600× (SEM) i 200× (HE). (bez karty: dane techniczne preparatu)",
+   "strona": "329"
+  },
+  {
+   "fakt": "J15-B137: Preparaty ryc. 15-17 b, c: powiększenie 200×, barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "330"
+  },
+  {
+   "fakt": "J15-B147: Zdjęcie ryc. 15-18a: powiększenie 10 200×; źródło: S. Ito, Harvard Medical School. (bez karty: dane techniczne i autorstwo zdjęcia)",
+   "strona": "331"
+  },
+  {
+   "fakt": "J15-B195: Zdjęcie ryc. 15-20: powiększenie 1200×. (bez karty: dane techniczne zdjęcia)",
+   "strona": "333"
+  },
+  {
+   "fakt": "J15-B225: Preparat ryc. 15-21: powiększenie 140×, barwienie HE. (bez karty: dane techniczne preparatu)",
+   "strona": "335"
+  }
+ ]
+}

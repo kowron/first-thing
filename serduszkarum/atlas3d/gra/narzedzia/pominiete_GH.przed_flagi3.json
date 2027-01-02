@@ -1,0 +1,130 @@
+[
+ {
+  "narzad": "wątroba",
+  "temat": "Którędy krew żyły wrotnej przychodzi i którędy odpływa",
+  "powod": "Matura rozszerzona (P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "GH-018",
+   "GH-076"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Drobne uwagi widoczne wyłącznie przy rycinach i schematach (wielkość i liczba komórek na zdjęciu, powtórzone drogi na schemacie hepatocytu)",
+  "powod": "Na kolokwium o podpisy rycin nie pytają.",
+  "fakty": [
+   "GH-063",
+   "GH-108",
+   "GH-126",
+   "GH-127",
+   "GH-128",
+   "GH-140",
+   "GH-141",
+   "GH-143"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Tło raka wątroby znane ze szkoły (WZW typu B i C, marskość)",
+  "powod": "Matura rozszerzona (P2); w karcie tylko pół zdania.",
+  "fakty": [
+   "GH-190"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Wstęp: gdzie leży wątroba, płaty, że wytwarza żółć i jest łącznikiem z krwią",
+  "powod": "Wiedza ze szkoły (P0–P2); położenie pokazują też tabliczki.",
+  "fakty": [
+   "GH-006",
+   "GH-008",
+   "GH-009",
+   "GH-014",
+   "GH-015",
+   "GH-016",
+   "GH-021",
+   "GH-038",
+   "GH-114"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Lista zadań metabolicznych na poziomie matury (białka osocza, glukoneogeneza, mocznik, odtruwanie, glikogen, krople tłuszczu, magazyn żelaza, mitochondria, sprzątanie przez makrofagi, bilirubina z hemu)",
+  "powod": "Matura rozszerzona (P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "GH-022",
+   "GH-024",
+   "GH-025",
+   "GH-026",
+   "GH-027",
+   "GH-028",
+   "GH-031",
+   "GH-032",
+   "GH-066",
+   "GH-115",
+   "GH-122",
+   "GH-139",
+   "GH-153"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Rozmiary płacika i kanalików",
+  "powod": "Na kolokwium o rozmiary nie pytają.",
+  "fakty": [
+   "GH-039",
+   "GH-088",
+   "GH-089"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Techniki i barwienia widoczne tylko na zdjęciach (tusz indyjski u szczura, sole srebra, Mallory, obrazy TEM i SEM)",
+  "powod": "Same podpisy rycin, temat poboczny wobec budowy i czynności.",
+  "fakty": [
+   "GH-092",
+   "GH-095",
+   "GH-109",
+   "GH-125"
+  ]
+ },
+ {
+  "narzad": "wątroba",
+  "temat": "Uwaga tłumacza o otoczce przewodu na schemacie 16-17",
+  "powod": "Poprawka do rysunku, nie wiedza do zapamiętania.",
+  "fakty": [
+   "GH-146"
+  ]
+ },
+ {
+  "narzad": "drogi żółciowe i pęcherzyk",
+  "temat": "Szkolny schemat: żółć z wątroby do pęcherzyka i dwunastnicy, zagęszczanie jako cel, kamienie jako hasło",
+  "powod": "Matura rozszerzona (P2); w kartach najwyżej pół zdania.",
+  "fakty": [
+   "GH-204",
+   "GH-205",
+   "GH-222",
+   "GH-228",
+   "GH-240",
+   "GH-247"
+  ]
+ },
+ {
+  "narzad": "drogi żółciowe i pęcherzyk",
+  "temat": "Kształt i przymocowanie pęcherzyka",
+  "powod": "Wiedza ze szkoły; miejsce pokazuje tabliczka.",
+  "fakty": [
+   "GH-212"
+  ]
+ },
+ {
+  "narzad": "drogi żółciowe i pęcherzyk",
+  "temat": "Pęcherzyk i CCK na poziomie matury (CCK kurczy, tłuszcz pobudza, żółć płynie przy jedzeniu)",
+  "powod": "Matura rozszerzona (P2); w karcie tylko pół zdania dla łączności.",
+  "fakty": [
+   "GH-223",
+   "GH-225",
+   "GH-251"
+  ]
+ }
+]

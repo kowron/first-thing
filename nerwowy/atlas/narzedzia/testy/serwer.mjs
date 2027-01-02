@@ -1,0 +1,4 @@
+// Mały serwer plików do testów: node narzedzia/testy/serwer.mjs KATALOG PORT
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const [,, kat, port] = process.argv, T = { '.html':'text/html; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.css':'text/css', '.json':'application/json', '.webp':'image/webp', '.woff2':'font/woff2', '.svg':'image/svg+xml', '.png':'image/png' };
+http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); let f = path.join(kat, u); if (u.endsWith('/')) f += 'index.html'; fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); r.end('nie ma'); return; } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' }); r.end(b); }); }).listen(+port, () => console.log('serwer', kat, port));

@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "z-ledzwiowa-wstepujaca-prawa",
+  "pole": "s",
+  "jest": "506, 530, 545",
+  "ma_byc": "506, 529, 544",
+  "strona": "506, 529, 544",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-ledzwiowa-wstepujaca-lewa",
+  "pole": "s",
+  "jest": "507, 530",
+  "ma_byc": "507, 529, 544",
+  "strona": "507, 529, 544",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-ledzwiowe",
+  "pole": "s",
+  "jest": "528, 530",
+  "ma_byc": "528–529",
+  "strona": "528–529",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-glowna-dolna",
+  "pole": "s",
+  "jest": "526–530",
+  "ma_byc": "526–528",
+  "strona": "526–528",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nerkowa-prawa",
+  "pole": "s",
+  "jest": "530, 531",
+  "ma_byc": "529–530",
+  "strona": "529–530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nerkowa-lewa",
+  "pole": "s",
+  "jest": "530, 531",
+  "ma_byc": "529–530",
+  "strona": "529–530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nadnerczowa-lewa",
+  "pole": "s",
+  "jest": "531",
+  "ma_byc": "530",
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nadnerczowa-prawa",
+  "pole": "s",
+  "jest": "528, 531",
+  "ma_byc": "530",
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-jadrowa-lewa",
+  "pole": "s",
+  "jest": "531",
+  "ma_byc": "530",
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-jadrowa-prawa",
+  "pole": "s",
+  "jest": "531",
+  "ma_byc": "530",
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-krezkowa-gorna",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-jelita-czczego-i-kretego",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-kretniczo-okreznicza",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wyrostka-robaczkowego",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-okreznicza-prawa",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-okreznicza-srodkowa",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowo-sieciowa-prawa",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-tdg-przednia",
+  "pole": "s",
+  "jest": "539, 543",
+  "ma_byc": "538, 542",
+  "strona": "538, 542",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-trzustkowo-dwunastnicza-dolna",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-km-g--trzustkowe",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-sledzionowa",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538–539",
+  "strona": "538–539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-sl--trzustkowe",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowe-krotkie",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538",
+  "strona": "538",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowo-sieciowa-lewa",
+  "pole": "s",
+  "jest": "539",
+  "ma_byc": "538–539",
+  "strona": "538–539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-krezkowa-dolna",
+  "pole": "s",
+  "jest": "540",
+  "ma_byc": "539",
+  "strona": "539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-esicze",
+  "pole": "s",
+  "jest": "540",
+  "ma_byc": "539",
+  "strona": "539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-okreznicza-lewa",
+  "pole": "s",
+  "jest": "540",
+  "ma_byc": "539",
+  "strona": "539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-odbytnicza-gorna",
+  "pole": "s",
+  "jest": "536, 540, 544",
+  "ma_byc": "535, 539, 543",
+  "strona": "535, 539, 543",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna--boczne",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540–542",
+  "strona": "540–542",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowa-lewa",
+  "pole": "s",
+  "jest": "541, 544",
+  "ma_byc": "540, 543",
+  "strona": "540, 543",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowa-prawa",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540",
+  "strona": "540",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-przedodzwiernikowa",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540",
+  "strona": "540",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-tdg-tylna",
+  "pole": "s",
+  "jest": "539, 542",
+  "ma_byc": "538, 541",
+  "strona": "538, 541",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-pecherzykowa",
+  "pole": "s",
+  "jest": "543",
+  "ma_byc": "542",
+  "strona": "542",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna--koncowe",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540",
+  "strona": "540",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna--g-prawa",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540",
+  "strona": "540",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna--g-lewa",
+  "pole": "s",
+  "jest": "541",
+  "ma_byc": "540",
+  "strona": "540",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-przypepkowe",
+  "pole": "s",
+  "jest": "543, 544",
+  "ma_byc": "542–543",
+  "strona": "542–543",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-przelykowe",
+  "pole": "s",
+  "jest": "507, 544",
+  "ma_byc": "507, 543",
+  "strona": "507, 543",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna--poczatkowe",
+  "pole": "s",
+  "jest": "538, 539",
+  "ma_byc": "537–539",
+  "strona": "537–539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-dolna",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Z t. nerkowej; stromo ku górze wzdłuż odnogi przepony do nadnercza, gdzie rozgałęzia się i zespala z pozostałymi tt. nadnerczowymi.",
+  "strona": "369",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "t-ledzwiowa-najnizsza",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Parzysta gałąź t. krzyżowej pośrodkowej; na 5. kręgu lędźwiowym, jak pozostałe tt. lędźwiowe, tylko słabsza. Oddaje gałąź grzbietową i rdzeniową. Zespala się z gałęzią lędźwiową t. biodrowo-lędźwiowej.",
+  "strona": "390",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-wrotna",
+  "pole": "i",
+  "jest": "Za szyjką trzustki z połączenia ż. krezkowej górnej ze śledzionową; za częścią górną dwunastnicy; w więzadle wątrobowo-dwunastniczym ku tyłowi od przewodu żółciowego wspólnego i t. wątrobowej; we wnęce wątroby dzieli się na gałąź prawą i lewą. Długość 8–10 cm. Bez zastawek.",
+  "ma_byc": "Za szyjką trzustki z połączenia ż. krezkowej górnej ze śledzionową; za częścią górną dwunastnicy; w więzadle wątrobowo-dwunastniczym ku tyłowi od przewodu żółciowego wspólnego i t. wątrobowej; we wnęce wątroby dzieli się na gałąź prawą i lewą. Długość 8–10 cm, średnica 15–20 mm. Bez zastawek.",
+  "strona": "537",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-uklad-wrotny",
+  "pole": "i",
+  "jest": "Krew nieparzystych narządów jamy brzusznej przez ż. wrotną, sieć włosowatą wątroby i żż. wątrobowe do ż. głównej dolnej.",
+  "ma_byc": "Krew nieparzystych narządów jamy brzusznej przez ż. wrotną, sieć włosowatą wątroby i żż. wątrobowe do ż. głównej dolnej. Zespolenia z żyłami głównymi: przełykowe, odbytnicze, pępkowe i zaotrzewnowe (zespół Retziusa). Żż. wrotne dodatkowe (sieciowe, pęcherzykowe głębokie, przeponowe, przypępkowe) wchodzą wprost do miąższu wątroby.",
+  "strona": "542–543",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-tdg-przednia",
+  "pole": "i",
+  "jest": "Przed głową trzustki, między nią a dwunastnicą.",
+  "ma_byc": "Przed głową trzustki, między nią a dwunastnicą; do ż. żołądkowo-sieciowej prawej.",
+  "strona": "538, 542",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-krezkowa-dolna",
+  "pole": "i",
+  "jest": "Najsłabszy korzeń; przedłużenie ż. odbytniczej górnej. Wzdłuż lewego obwodu t. krezkowej dolnej, krzyżuje od przodu ż. biodrową wspólną lewą; zaotrzewnowo prawie pionowo ku górze przy zgięciu dwunastniczo-czczym; za trzustką zwykle do ż. śledzionowej.",
+  "ma_byc": "Najsłabszy korzeń; przedłużenie ż. odbytniczej górnej. Wzdłuż lewego obwodu t. krezkowej dolnej, krzyżuje od przodu ż. biodrową wspólną lewą; zaotrzewnowo prawie pionowo ku górze przy zgięciu dwunastniczo-czczym; za trzustką zwykle do ż. śledzionowej, rzadziej do ż. krezkowej górnej albo do kąta ich połączenia.",
+  "strona": "539",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "(brak id)",
+  "pole": "nowa struktura",
+  "jest": null,
+  "ma_byc": "ż. przeponowa górna (v. phrenica, towarzyszy t. przeponowej górnej) – dopływ ścienny ż. nieparzystej",
+  "strona": "507",
+  "uwaga": "nie ma jej w danych; do decyzji osoby składającej",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-skosna-przedsionka",
+  "pole": "i",
+  "jest": "Na tylnej ścianie przedsionka lewego; pozostałość lewego rogu zatoki żylnej; bez zastawki ujściowej.",
+  "ma_byc": "Zaczyna się do przodu od ż. płucnej dolnej lewej na bocznej powierzchni przedsionka lewego, zbiega skośnie w dół i w prawo do lewego końca zatoki; pozostałość lewego rogu zatoki żylnej; bez zastawki ujściowej.",
+  "strona": "178–179",
+  "zrodlo": "Z4",
+  "ok": true
+ },
+ {
+  "id": "z-brzezna-lewa",
+  "pole": "i",
+  "jest": "Wzdłuż lewego brzegu serca.",
+  "ma_byc": "Wzdłuż lewego brzegu serca; występuje mniej więcej w 20–25% przypadków.",
+  "strona": "179",
+  "zrodlo": "Z4",
+  "ok": true
+ },
+ {
+  "id": "z-przednie-serca",
+  "pole": "i",
+  "jest": "3–4 na przedniej ścianie komory prawej; przekraczają bruzdę wieńcową i uchodzą wprost do przedsionka prawego.",
+  "ma_byc": "3–4 (nieraz mniej) na przedniej ścianie komory prawej; biegną ku górze prawie równolegle, przekraczają bruzdę wieńcową i uchodzą wprost do przedsionka prawego (nieraz do ż. małej serca). Najsilniejsza, wzdłuż brzegu prawego serca, bywa wyodrębniana jako ż. brzeżna prawa (20–25%).",
+  "strona": "179",
+  "zrodlo": "Z4",
+  "ok": true,
+  "uwaga": "sprawdzone na skanie s. 179: „w liczbie 3 lub 4, nieraz mniej liczne”"
+ },
+ {
+  "id": "z-splot-wiciowaty",
+  "pole": "s",
+  "jest": "531",
+  "ma_byc": "530",
+  "strona": "530",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-biodrowa-wspolna-prawa",
+  "pole": "s",
+  "jest": "532",
+  "ma_byc": "530–531",
+  "strona": "530–531",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-krzyzowa-posrodkowa",
+  "pole": "s",
+  "jest": "532",
+  "ma_byc": "531",
+  "strona": "531",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-krzyzowy",
+  "pole": "s",
+  "jest": "532, 535",
+  "ma_byc": "531, 534",
+  "strona": "531, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-biodrowa-wewnetrzna",
+  "pole": "s",
+  "jest": "532–536",
+  "ma_byc": "532–533",
+  "strona": "532–533",
+  "zrodlo": "Z5",
+  "ok": false,
+  "uwaga": "jest dobrze: opis żyły s. 532–533, jej dopływy do s. 536 – zostawić 532–536"
+ },
+ {
+  "id": "z-bw--scienne",
+  "pole": "s",
+  "jest": "534",
+  "ma_byc": "533",
+  "strona": "533",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-biodrowo-ledzwiowa",
+  "pole": "s",
+  "jest": "534, 535",
+  "ma_byc": "531, 533–534",
+  "strona": "531, 533–534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-krzyzowe-boczne",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-posladkowe-dolne",
+  "pole": "s",
+  "jest": "519, 535",
+  "ma_byc": "519, 534",
+  "strona": "519, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-posladkowe-gorne",
+  "pole": "s",
+  "jest": "517, 518",
+  "ma_byc": "517, 518, 534",
+  "strona": "517, 518, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-zaslonowe",
+  "pole": "s",
+  "jest": "533, 535",
+  "ma_byc": "532, 534",
+  "strona": "532, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-bw--trzewne",
+  "pole": "s",
+  "jest": "534, 535",
+  "ma_byc": "533, 534",
+  "strona": "533, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-sromowa-wewnetrzna",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-glebokie-pracia",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-opuszki-pracia",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-mosznowe-tylne",
+  "pole": "s",
+  "jest": "535",
+  "ma_byc": "534",
+  "strona": "534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-odbytnicze-dolne",
+  "pole": "s",
+  "jest": "535, 536",
+  "ma_byc": "534, 535",
+  "strona": "534, 535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowa-pracia",
+  "pole": "s",
+  "jest": "535, 536",
+  "ma_byc": "534, 535",
+  "strona": "534, 535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-odbytnicze-srodkowe",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-odbytniczy",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-pecherzowe",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-pecherzowy",
+  "pole": "s",
+  "jest": "536",
+  "ma_byc": "535",
+  "strona": "535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-sterczowy",
+  "pole": "s",
+  "jest": "536, 537",
+  "ma_byc": "535, 536",
+  "strona": "535, 536",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-maciczne",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-maciczny",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-pochwowy",
+  "pole": "s",
+  "jest": "537",
+  "ma_byc": "536",
+  "strona": "536",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-okalajaca-biodro-gleboka",
+  "pole": "s",
+  "jest": "533",
+  "ma_byc": "532",
+  "strona": "532",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-nabrzuszna-dolna",
+  "pole": "s",
+  "jest": "533, 545",
+  "ma_byc": "532, 544",
+  "strona": "532, 544",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-dzwigacza-jadra",
+  "pole": "s",
+  "jest": "533",
+  "ma_byc": "532",
+  "strona": "532",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-nabrzuszna-powierzchowna",
+  "pole": "s",
+  "jest": "517, 545",
+  "ma_byc": "517, 544",
+  "strona": "517, 544",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowe-powierzchowne-pracia",
+  "pole": "s",
+  "jest": "517, 536",
+  "ma_byc": "517, 535",
+  "strona": "517, 535",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-splot-wiciowaty",
+  "pole": "rodzic (uwaga, nie zmiana)",
+  "jest": "tylko z-jadrowa-prawa",
+  "ma_byc": "splot jest po obu stronach; na tablicy pachwina (strona lewa) uchodzi do z-jadrowa-lewa",
+  "strona": "530",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-piersiowo-nabrzuszne",
+  "pole": "s",
+  "jest": "504, 545",
+  "ma_byc": "504, 544",
+  "strona": "504, 544",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-osierdziowo-przeponowe",
+  "pole": "s",
+  "jest": "503, 545",
+  "ma_byc": "503, 544",
+  "strona": "503, 544",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nabrzuszne-gorne",
+  "pole": "s",
+  "jest": "503, 533, 545",
+  "ma_byc": "503, 504, 532, 544",
+  "strona": "503, 504, 532, 544",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-zebrowo-pachowe",
+  "pole": "s",
+  "jest": "491, 507",
+  "ma_byc": "491, 504, 507",
+  "strona": "491, 504, 507",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-brzezna-lewa",
+  "pole": "s",
+  "jest": "178",
+  "ma_byc": "178, 179",
+  "strona": "178, 179",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-skosna-przedsionka",
+  "pole": "s",
+  "jest": "178",
+  "ma_byc": "178–179",
+  "strona": "178–179",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nieparzysta-krotka-dodatkowa",
+  "pole": "s",
+  "jest": "507, 508",
+  "ma_byc": "507–509",
+  "strona": "507–509",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-przedsionek-prawy",
+  "pole": "s",
+  "jest": "190, 462",
+  "ma_byc": "177, 460, 462",
+  "strona": "177, 460, 462",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nieparzysta",
+  "pole": "s",
+  "jest": "506–509",
+  "ma_byc": "222, 506–509, 513",
+  "strona": "222, 506–509, 513",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nieparzysta-krotka-dodatkowa",
+  "pole": "i",
+  "jest": "Z góry na dół po lewej stronie górnych kręgów piersiowych; przyjmuje kilka górnych żż. międzyżebrowych tylnych lewych; do ż. nieparzystej krótkiej albo na wysokości Th7 wprost do nieparzystej.",
+  "ma_byc": "Z góry na dół po lewej stronie górnych kręgów piersiowych; przyjmuje kilka górnych żż. międzyżebrowych tylnych lewych oraz żż. oskrzelowe i śródpiersiowe; do ż. nieparzystej krótkiej albo na wysokości Th7 wprost do nieparzystej. Górnym końcem może się łączyć z ż. ramienno-głowową lewą.",
+  "strona": "508–509",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-rg--piersiowe",
+  "pole": "d",
+  "jest": "4 + drobne",
+  "ma_byc": "3 + drobne",
+  "strona": "503–504",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowa-pracia",
+  "pole": "i",
+  "jest": "Nieparzysta, pośrodkowo pod powięzią głęboką między tt. grzbietowymi prącia; pod spojeniem do miednicy; do splotu sterczowego i do żż. sromowych wewnętrznych.",
+  "ma_byc": "Nieparzysta, pośrodkowo pod powięzią głęboką między tt. grzbietowymi prącia; pod spojeniem do miednicy; do splotu sterczowego i do żż. sromowych wewnętrznych. Zbiera krew z żołędzi i z żż. okalających prącie (8–10). Ż. grzbietowa łechtaczki: do ż. sromowej wewnętrznej i do splotu pęcherzowego.",
+  "strona": "534–535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-srodkowa-serca",
+  "pole": "i",
+  "jest": "W bruździe międzykomorowej tylnej od koniuszka do podstawy; zespala się z ż. wielką.",
+  "ma_byc": "W bruździe międzykomorowej tylnej od koniuszka do podstawy; zespala się z ż. wielką. Uchodzi do zatoki z prawej strony, przyśrodkowo od ż. małej.",
+  "strona": "178",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-tylna-komory-lewej",
+  "pole": "i",
+  "jest": "Na powierzchni tylnej komory lewej; do lewego końca zatoki.",
+  "ma_byc": "Na powierzchni tylnej komory lewej; do lewego końca zatoki. Gdy zatoka jest krótka (ok. 20%) – do ż. wielkiej.",
+  "strona": "178",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-glowna-dolna",
+  "pole": "i",
+  "jest": "Z połączenia obu żż. biodrowych wspólnych przed chrząstką L4/L5, 1–2 cm poniżej podziału aorty. Po prawej stronie aorty brzusznej, w bruździe ż. głównej wątroby, przez otwór ż. głównej w środku ścięgnistym przepony; ok. 2,5 cm w klatce; do tylno-dolnej części przedsionka prawego. Długość 22–25 cm.",
+  "ma_byc": "Z połączenia obu żż. biodrowych wspólnych przed chrząstką L4/L5, 1–2 cm poniżej podziału aorty. Po prawej stronie aorty brzusznej, w bruździe ż. głównej wątroby, przez otwór ż. głównej w środku ścięgnistym przepony; ok. 2,5 cm w klatce; do tylno-dolnej części przedsionka prawego. Długość 22–25 cm. Średnica od 20–22 mm u początku do 30–32 mm u ujścia.",
+  "strona": "526–527",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "(brak id)",
+  "pole": "nowa struktura",
+  "jest": null,
+  "ma_byc": "ż. brzeżna prawa (v. marginalis dextra) – najsilniejsza z żż. przednich serca, wzdłuż brzegu prawego serca (20–25%); dziś tylko w opisie z-przednie-serca",
+  "strona": "179",
+  "uwaga": "niekonieczne: książka opisuje je jednym zdaniem; decyzja osoby składającej",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "(brak id)",
+  "pole": "nowa struktura",
+  "jest": null,
+  "ma_byc": "żż. okalające prącie (vv. circumflexae penis) – 8–10, z tętnicami, poprzecznie na boku ciał jamistych do ż. grzbietowej prącia; na tablicy krocze narysowane jako część z-grzbietowa-pracia z własnym podpisem",
+  "strona": "535",
+  "uwaga": "niekonieczne: książka opisuje je jednym zdaniem; decyzja osoby składającej",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "(brak id)",
+  "pole": "nowa struktura",
+  "jest": null,
+  "ma_byc": "żż. pochwowe – odpływ splotu pochwowego do żż. macicznych lub wprost do ż. biodrowej wewnętrznej; dziś w opisie z-splot-pochwowy",
+  "strona": "536",
+  "uwaga": "niekonieczne: książka opisuje je jednym zdaniem; decyzja osoby składającej",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-otoczki",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-piersiowe-wewnetrzne"
+  ],
+  "strona": "504",
+  "zrodlo": "Z4",
+  "ok": true
+ },
+ {
+  "id": "z-piersiowe-wewnetrzne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-otoczki"
+  ],
+  "strona": "504",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyzebrowe-przednie",
+  "pole": "zesp",
+  "jest": [
+   "z-miedzyzebrowe-tylne"
+  ],
+  "ma_byc": [
+   "z-miedzyzebrowe-tylne",
+   "z-miedzyzebrowe-tylne-lewe"
+  ],
+  "strona": "507",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nieparzysta",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-nerkowa-prawa"
+  ],
+  "strona": "530",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-ledzwiowa-wstepujaca-prawa",
+  "pole": "zesp",
+  "jest": [
+   "z-ledzwiowe"
+  ],
+  "ma_byc": [
+   "z-ledzwiowe",
+   "z-biodrowo-ledzwiowa"
+  ],
+  "strona": "529",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyzebrowe-tylne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-miedzyzebrowe-przednie",
+   "z-zebrowo-pachowe"
+  ],
+  "strona": "507, 491",
+  "zrodlo": "Z3+KZ2",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ },
+ {
+  "id": "z-nieparzysta-krotka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-nerkowa-lewa"
+  ],
+  "strona": "530",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-ledzwiowa-wstepujaca-lewa",
+  "pole": "zesp",
+  "jest": [
+   "z-biodrowo-ledzwiowa"
+  ],
+  "ma_byc": [
+   "z-biodrowo-ledzwiowa",
+   "z-ledzwiowe"
+  ],
+  "strona": "529",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-miedzyzebrowe-tylne-lewe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-miedzyzebrowe-przednie"
+  ],
+  "strona": "507",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nieparzysta-krotka-dodatkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-miedzyzebrowa-gorna-lewa"
+  ],
+  "strona": "504, 508",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-przeponowe-dolne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-zoladkowa-lewa",
+   "z-osierdziowo-przeponowe"
+  ],
+  "strona": "543, 544",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-ledzwiowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-ledzwiowa-wstepujaca-prawa",
+   "z-ledzwiowa-wstepujaca-lewa"
+  ],
+  "strona": "529",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-zoladkowa-lewa",
+  "pole": "zesp",
+  "jest": [
+   "z-przelykowe",
+   "z-zoladkowa-prawa"
+  ],
+  "ma_byc": [
+   "z-przelykowe",
+   "z-zoladkowa-prawa",
+   "z-przeponowe-dolne"
+  ],
+  "strona": "543, 544",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-nerkowa-prawa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-nieparzysta"
+  ],
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-nerkowa-lewa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-nieparzysta-krotka"
+  ],
+  "strona": "530",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "z-splot-wiciowaty",
+  "pole": "zesp",
+  "jest": [
+   "z-dzwigacza-jadra"
+  ],
+  "ma_byc": [
+   "z-dzwigacza-jadra",
+   "z-splot-maciczny"
+  ],
+  "strona": "536",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-krzyzowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-odbytniczy",
+   "z-splot-pecherzowy"
+  ],
+  "strona": "531, 535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-biodrowo-ledzwiowa",
+  "pole": "zesp",
+  "jest": [
+   "z-ledzwiowa-wstepujaca-lewa",
+   "z-okalajaca-biodro-gleboka"
+  ],
+  "ma_byc": [
+   "z-ledzwiowa-wstepujaca-lewa",
+   "z-okalajaca-biodro-gleboka",
+   "z-krzyzowe-boczne",
+   "z-ledzwiowa-wstepujaca-prawa"
+  ],
+  "strona": "534, 529",
+  "zrodlo": "Z5+KZ2",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ },
+ {
+  "id": "z-krzyzowe-boczne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-biodrowo-ledzwiowa"
+  ],
+  "strona": "534",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-posladkowe-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-posladkowe-dolne"
+  ],
+  "strona": "518, 534",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-posladkowe-dolne",
+  "pole": "zesp",
+  "jest": [
+   "z-przeszywajace-uda"
+  ],
+  "ma_byc": [
+   "z-przeszywajace-uda",
+   "z-posladkowe-gorne",
+   "z-okalajace-udo-przysrodkowe"
+  ],
+  "strona": "519",
+  "zrodlo": "Z5",
+  "ok": true
+ },
+ {
+  "id": "z-sromowa-wewnetrzna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-grzbietowa-pracia",
+   "z-splot-sterczowy"
+  ],
+  "strona": "534, 536",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowa-pracia",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-sterczowy"
+  ],
+  "ma_byc": [
+   "z-splot-sterczowy",
+   "z-grzbietowe-powierzchowne-pracia",
+   "z-sromowa-wewnetrzna"
+  ],
+  "strona": "535, 534",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-odbytniczy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-krzyzowy",
+   "z-splot-pecherzowy",
+   "z-splot-sterczowy",
+   "z-splot-maciczny",
+   "z-splot-pochwowy"
+  ],
+  "strona": "531, 535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-pecherzowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-krzyzowy",
+   "z-splot-sterczowy",
+   "z-splot-maciczny",
+   "z-splot-pochwowy",
+   "z-splot-odbytniczy"
+  ],
+  "strona": "531, 535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-sterczowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-sromowa-wewnetrzna",
+   "z-grzbietowa-pracia",
+   "z-splot-odbytniczy",
+   "z-splot-pecherzowy"
+  ],
+  "strona": "536, 535, 531",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-maciczny",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-wiciowaty",
+   "z-splot-pochwowy",
+   "z-splot-odbytniczy",
+   "z-splot-pecherzowy"
+  ],
+  "strona": "536, 531, 535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-pochwowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-odbytniczy",
+   "z-splot-pecherzowy",
+   "z-splot-maciczny"
+  ],
+  "strona": "531, 535, 536",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowe-powierzchowne-pracia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-grzbietowa-pracia"
+  ],
+  "strona": "535",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "z-wielka-serca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-srodkowa-serca"
+  ],
+  "strona": "178",
+  "zrodlo": "Z4",
+  "ok": true
+ },
+ {
+  "id": "z-srodkowa-serca",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-wielka-serca"
+  ],
+  "strona": "178",
+  "zrodlo": "Z4",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-gorna",
+  "pole": "zesp",
+  "jest": [
+   "t-nadnerczowa-srodkowa"
+  ],
+  "ma_byc": [
+   "t-nadnerczowa-srodkowa",
+   "t-nadnerczowa-dolna"
+  ],
+  "strona": "369",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-srodkowa",
+  "pole": "zesp",
+  "jest": [
+   "t-nadnerczowa-gorna"
+  ],
+  "ma_byc": [
+   "t-nadnerczowa-gorna",
+   "t-nadnerczowa-dolna"
+  ],
+  "strona": "369",
+  "zrodlo": "KZ2",
+  "ok": true
+ },
+ {
+  "id": "t-nadnerczowa-dolna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-nadnerczowa-gorna",
+   "t-nadnerczowa-srodkowa"
+  ],
+  "strona": "369",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "t-ledzwiowa-najnizsza",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "t-biodrowo-ledzwiowa"
+  ],
+  "strona": "390",
+  "zrodlo": "Z3",
+  "ok": true
+ },
+ {
+  "id": "t-biodrowo-ledzwiowa",
+  "pole": "zesp",
+  "jest": [
+   "tt-ledzwiowe",
+   "t-okalajaca-biodro-gleboka"
+  ],
+  "ma_byc": [
+   "tt-ledzwiowe",
+   "t-okalajaca-biodro-gleboka",
+   "t-ledzwiowa-najnizsza"
+  ],
+  "strona": "390",
+  "zrodlo": "KZ2",
+  "ok": true
+ }
+]

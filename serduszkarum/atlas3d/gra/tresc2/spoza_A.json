@@ -1,0 +1,298 @@
+[
+ {
+  "karta": "k-ogol-sklad",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "drogi cukrów/aminokwasów (krew) i tłuszczów (chylomikrony, chłonka)",
+   "gastryna, sekretyna, cholecystokinina i ich działanie"
+  ]
+ },
+ {
+  "karta": "k-usta-warga-wewnatrz",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "mięsień okrężny ust",
+   "gruczoły wargowe przeważnie śluzowe",
+   "brak warstwy ziarnistej i rogowej"
+  ]
+ },
+ {
+  "karta": "k-usta-czerwien",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "wysokie brodawki łącznotkankowe",
+   "latencja HSV-1 w zwoju trójdzielnym",
+   "próba Tzancka: komórki wielojądrowe, wtręty"
+  ]
+ },
+ {
+  "karta": "k-usta-nablonek",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "desmosomy/hemidesmosomy",
+   "komórki Langerhansa, ziarna Birbecka",
+   "tabela: warstwa ziarnista i jądra w trzech odmianach"
+  ]
+ },
+ {
+  "karta": "k-usta-sluzowka-wyscielajaca",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "włókna sprężyste",
+   "śluzówka wyspecjalizowana",
+   "znieczulenie w podniebieniu twardym"
+  ]
+ },
+ {
+  "karta": "k-jezyk-grzbiet",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "trzy płaszczyzny włókien, adipocyty",
+   "unerwienie XII i X (podniebienno-językowy)"
+  ]
+ },
+ {
+  "karta": "k-jezyk-nitkowate",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "rozszczepione kolce w HE",
+   "liściaste: gruczoły surowicze, język królika",
+   "zanik brodawek przy niedoborze B12, folianów, żelaza"
+  ]
+ },
+ {
+  "karta": "k-jezyk-okolone",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "unerwienie IX",
+   "lipaza językowa działa w żołądku",
+   "obraz komórek surowiczych"
+  ]
+ },
+ {
+  "karta": "k-jezyk-kubek",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "kubki na podniebieniu miękkim, nagłośni, w gardle",
+   "bledsze od otoczenia w HE"
+  ]
+ },
+ {
+  "karta": "k-jezyk-komorki",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "typy I, II, III; CALHM1/3; serotonina",
+   "smak po oparzeniu, chemio- i radioterapii"
+  ]
+ },
+ {
+  "karta": "k-jezyk-smaki",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "ENaC, OTOP1, T1R2/T1R3, T1R1/T1R3, ok. 25 T2R",
+   "gustducyna, PLC beta2, IP3, TRPM5, ATP",
+   "nerwy VII, IX, X; jądro pasma samotnego"
+  ]
+ },
+ {
+  "karta": "k-jezyk-zakazenia",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "antybiotyki i sterydy wziewne",
+   "PAS, pseudostrzępki",
+   "leukoplakia włochata i HIV, stan przedrakowy"
+  ]
+ },
+ {
+  "karta": "k-zab-uzebienie",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "zatrzymane trzecie trzonowce",
+   "lakowanie pierwszych trzonowców",
+   "szacowanie wieku"
+  ]
+ },
+ {
+  "karta": "k-zab-budowa",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "falista granica szkliwo-zębina",
+   "trzy typy połączenia cement-szkliwo"
+  ]
+ },
+ {
+  "karta": "k-zab-szkliwo",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "krytyczne pH 5,5 i 4,5",
+   "przekrój jak dziurka od klucza",
+   "linie Retziusa"
+  ]
+ },
+ {
+  "karta": "k-zab-ameloblasty",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "enamelina, ameloblastyna, MMP-20, KLK4",
+   "amelogenesis imperfecta"
+  ]
+ },
+ {
+  "karta": "k-zab-rozwoj-dzwon",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "stadia pąk, czapeczka",
+   "BMP, FGF, Wnt, Shh",
+   "miazga z mezenchymy grzebienia nerwowego (wbrew zdaniu podręcznika)"
+  ]
+ },
+ {
+  "karta": "k-zab-rozwoj-warstwy",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "nazwa siateczka gwiaździsta",
+   "pochewka Hertwiga, wysepki Malasseza, torbiele"
+  ]
+ },
+ {
+  "karta": "k-zab-cement",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "kolagen typu I w cemencie, brak kanałów Haversa",
+   "cement bezkomórkowy/komórkowy",
+   "ortodoncja"
+  ]
+ },
+ {
+  "karta": "k-zab-ozebna",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "kolagen typu I, skośne pęczki",
+   "szkorbut i hydroksylacja"
+  ]
+ },
+ {
+  "karta": "k-zab-szczelina",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "szybka odnowa nabłonka łączącego, neutrofile",
+   "sonda periodontologiczna, kieszonka"
+  ]
+ },
+ {
+  "karta": "k-zab-miazga",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "strefa Weila, strefa bogatokomórkowa, splot Raschkowa",
+   "pulpitis i leczenie kanałowe"
+  ]
+ },
+ {
+  "karta": "k-zab-odontoblasty",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "położenie jądra i organelli",
+   "zębina naprawcza"
+  ]
+ },
+ {
+  "karta": "k-zab-zebina",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "DSPP, dentinogenesis imperfecta",
+   "linie von Ebnera, zębina międzykulista",
+   "odontoblasty nie zostają zamurowane"
+  ]
+ },
+ {
+  "karta": "k-zab-wypustki",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "zębina okołokanalikowa i sklerotyczna",
+   "droga próchnicy"
+  ]
+ },
+ {
+  "karta": "k-zab-czucie",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "teoria hydrodynamiczna, włókna A-delta i C",
+   "leczenie nadwrażliwości, znieczulenie",
+   "rola odontoblastów jako receptorów (hipoteza)"
+  ]
+ },
+ {
+  "karta": "k-gardlo-migdalek-jezykowy",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "budowa migdałka, krypty i gruczoły, pierścień Waldeyera",
+   "gorączka reumatyczna, kłębuszkowe zapalenie nerek, penicylina"
+  ]
+ },
+ {
+  "karta": "k-gardlo-sluzowka",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "nosogardło: nabłonek oddechowy",
+   "brak blaszki mięśniowej, błona sprężysta",
+   "układ mięśni gardła, przydanka"
+  ]
+ },
+ {
+  "karta": "k-ogol-warstwy",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "mezotelium a przydanka",
+   "rak przełyku i zespolenia"
+  ]
+ },
+ {
+  "karta": "k-ogol-sluzowka",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "gruczoły podśluzowe tylko w przełyku i dwunastnicy",
+   "inwazja przez blaszkę mięśniową w raku jelita grubego"
+  ]
+ },
+ {
+  "karta": "k-ogol-miesniowka",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "neksusy, wygląd na przekroju",
+   "segmentacja",
+   "warstwa skośna żołądka, taśmy, zwieracze"
+  ]
+ },
+ {
+  "karta": "k-ogol-uklad-jelitowy",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "funkcje splotu Meissnera",
+   "odruch perystaltyczny: ACh, substancja P, NO, VIP",
+   "komórki Cajala, c-Kit, GIST"
+  ]
+ },
+ {
+  "karta": "k-ogol-surowicza",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "mikrokosmki mezotelium, płyn",
+   "węzły w krezce, zrosty, międzybłoniak"
+  ]
+ },
+ {
+  "karta": "k-ogol-malt",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "plazmocyty, łańcuch J, pIgR"
+  ]
+ },
+ {
+  "karta": "k-ogol-hirschsprung",
+  "uwaga": "wiedza ogólna, nie z Junqueiry s. 314–325 – do kontroli",
+  "twierdzenia": [
+   "RET, odcinek odbytniczo-esiczy, smółka, biopsja, AChE",
+   "pluskwiaki, serce, Ameryka Łacińska"
+  ]
+ }
+]

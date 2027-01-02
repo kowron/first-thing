@@ -1,0 +1,2 @@
+// Zrobione przez malarz/drogi.py – nie poprawiać ręcznie (Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany).
+export default { id: "mozgowie-z-gory", zdjecie: { g: [-273.0, -73.0, 273.0, 445.0] }, bezOdbicia: 1, mm: 4, sylw: [[[16,-108],[9,-107],[0,-95],[-11,-108],[-21,-108],[-28,-105],[-45,-93],[-51,-85],[-56,-73],[-63,-66],[-66,-59],[-66,-4],[-58,12],[55,13],[59,10],[65,-3],[65,-61],[60,-70],[55,-74],[50,-86],[43,-94],[28,-105]]], pole: [-273.0, -73.0, 273.0, 445.0], drogi: {}, pola: [] };

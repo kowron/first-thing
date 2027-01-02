@@ -1,0 +1,61 @@
+/* ---------- wycinanka ludowa: motywy z naklejanego papieru (WY) ---------- */
+.pal-m{--p1:#0f3d2b;--p2:#17814f;--p3:#5cc48a;--p4:#a9e2bd;--p5:#c8f26a;--pg:#eeae1f}
+.pal-t{--p1:#0c3b1f;--p2:#1b8f40;--p3:#6cc66a;--p4:#b5e3a3;--p5:#d6f36b;--pg:#eeae1f}
+.pal-k{--p1:#2a3b0b;--p2:#5f8f12;--p3:#a3c940;--p4:#d3e88f;--p5:#eef76a;--pg:#eeae1f}
+.pal-p{--p1:#073a35;--p2:#0d7a68;--p3:#4fb8a0;--p4:#a8dccd;--p5:#c8f26a;--pg:#eeae1f}
+.pal-s{--p1:#093543;--p2:#0e7a93;--p3:#59bdd0;--p4:#b0e0e8;--p5:#ffe066;--pg:#eeae1f}
+.pal-w{--p1:#3a1146;--p2:#862d99;--p3:#c86fd3;--p4:#ecc0ee;--p5:#ff8fb8;--pg:#eeae1f}
+.pal-c{--p1:color-mix(in srgb,var(--band) 72%,var(--w2));--p2:color-mix(in srgb,var(--band) 80%,var(--w2));--p3:color-mix(in srgb,var(--band) 72%,var(--w3));--p4:color-mix(in srgb,var(--band) 60%,#fff);--p5:color-mix(in srgb,var(--band) 58%,var(--w5));--pg:color-mix(in srgb,var(--band) 55%,#eeae1f)}
+[class*=pal-]{--p6:#fffdf3;--p7:color-mix(in srgb,var(--p1) 72%,#000)}
+.pal-c{--p6:color-mix(in srgb,var(--band) 45%,#fff);--p7:var(--p1)}.wyc.pal-c .ys{opacity:.05}
+.ys{fill:#03150c;opacity:.2}
+.y1 .ye{fill:color-mix(in srgb,var(--p1) 78%,#fff)}.y2 .ye{fill:color-mix(in srgb,var(--p2) 66%,#fff)}.y3 .ye{fill:color-mix(in srgb,var(--p3) 55%,#fff)}.y4 .ye{fill:color-mix(in srgb,var(--p4) 40%,#fff)}.y5 .ye{fill:color-mix(in srgb,var(--p5) 40%,#fff)}.y6 .ye{fill:#fff}.y7 .ye{fill:var(--p1)}.yg .ye{fill:#ffd97a}
+.wyq{position:absolute;overflow:visible;rotate:var(--r);translate:calc(var(--mx,0px)*var(--d,0)) calc(var(--my,0px)*var(--d,0));animation:wy-sway var(--t) ease-in-out calc(var(--ph,0s) - var(--i)*1.7s) infinite alternate}
+.wyq path,.wym path{fill-rule:evenodd}
+.wyc.wyl .wyb{left:0;right:auto;width:100%}
+.wyc.wyl:after{content:"";position:absolute;inset:0;background:var(--grain2);pointer-events:none}
+.wyc:not(.still) .wyq{animation:wy-sway var(--t) ease-in-out calc(var(--ph,0s) - var(--i)*1.7s) infinite alternate,wq-open .8s cubic-bezier(.22,1.25,.36,1) var(--j) backwards}
+.wyc:not(.still) .wyq.w-sun{animation:wq-sun 1.1s cubic-bezier(.22,1.1,.36,1) backwards}
+.wyq.w-sun,.wyq.w-wiadro,.wyq.w-wiadro_t,.wyq.w-fill{animation:none}
+@keyframes wq-open{from{scale:0 1}to{scale:1 1}}
+@keyframes wq-sun{from{scale:.2;rotate:-40deg}to{scale:1;rotate:0deg}}
+/* spis treści: serwetka z narządem w wolnym miejscu wiersza – telefon i tablet pod numerem, szeroki ekran na marginesie */
+.ntchr{position:relative}
+.ntchr .mi{position:absolute;left:-13px;top:46px;width:62px;height:62px}
+.wym{position:absolute;inset:0;width:100%;height:100%;overflow:visible;display:block}
+.mi-s,.mi-o{transition:rotate .7s var(--ease),scale .45s var(--spring)}
+@media (max-width:359.9px){.ntchr .mi{width:46px;height:46px;top:44px}}
+@media (min-width:600px) and (max-width:1039.9px){.ntchr .mi{left:-6px;top:46px;width:54px;height:54px}}
+@media (min-width:1040px){.ntchr .mi{left:-108px;top:50%;width:88px;height:88px;margin-top:-44px}}
+@media (hover:hover){.ntchr:hover .mi-s{rotate:30deg}.ntchr:hover .mi-o{scale:1.07}}
+/* nagroda: stan spoczynku = gwiozda rozłożona; ruch dokładają animacje */
+.nag{position:fixed;z-index:24;width:0;height:0;pointer-events:none}
+.nag svg{position:absolute;overflow:visible;display:block}
+.nag path{fill-rule:evenodd}
+.nag .nk{position:absolute;left:0;top:0;animation:nk-in .46s cubic-bezier(.25,1.3,.45,1) both,nk-out .34s cubic-bezier(.6,0,.9,.4) 2.36s forwards}
+.nag .fa{position:absolute;left:0;top:0;width:0;height:0;rotate:var(--a);will-change:rotate;animation:fa-op .84s cubic-bezier(.35,.9,.3,1) .26s both,fa-cl .34s cubic-bezier(.6,0,.8,.5) 2.2s forwards}
+.nag .fa.me{z-index:1}
+.nag .me .pt{animation:me-old .4s cubic-bezier(.3,.6,.4,1) 1.36s both}
+.nag .me .nw{animation:me-new .5s cubic-bezier(.3,1.7,.45,1) 1.36s both}
+.nag .srd{position:absolute;left:0;top:0;width:0;height:0;z-index:2;perspective:560px;animation:sr-in .42s cubic-bezier(.3,1.4,.45,1) .74s both,sr-out .2s ease-in 2.16s forwards}
+.nag .srd .hf{overflow:hidden}
+.nag .hf.l{transform-origin:100% 50%;animation:hf-l .52s cubic-bezier(.25,1.2,.4,1) .92s both}.nag .hf.r{transform-origin:0 50%;animation:hf-r .52s cubic-bezier(.25,1.2,.4,1) .92s both}
+.nag .sk{position:absolute;z-index:3;width:var(--z);height:calc(var(--z)*1.7);margin:calc(var(--z)*-.85) 0 0 calc(var(--z)*-.5);border-radius:50% 50% 50% 50%/70% 70% 30% 30%;background:var(--k);opacity:0;animation:sk .8s cubic-bezier(.15,.6,.45,1) 1.36s}
+.nag .lb{position:absolute;z-index:3;left:-78px;top:104px;width:156px;height:36px;display:grid;place-items:center;animation:lb .44s cubic-bezier(.3,1.35,.45,1) 1.06s both,sr-out .2s ease-in 2.2s forwards}
+.nag .lb:before{content:"";position:absolute;inset:0;background:var(--p1);clip-path:polygon(0 0,100% 0,93% 50%,100% 100%,0 100%,7% 50%)}
+.nag .lb:after{content:"";position:absolute;inset:4px 14px;border-block:1.5px dashed color-mix(in srgb,var(--p5) 70%,transparent)}
+.nag .lb span{position:relative;font:800 14.5px/1 var(--sans);color:#fffdf3;letter-spacing:.01em}
+@keyframes nk-in{from{transform:translateY(150px) scale(.42)}to{transform:none}}
+@keyframes nk-out{to{transform:translateY(170px) scale(.5)}}
+@keyframes fa-op{from{rotate:0deg}to{rotate:var(--a)}}
+@keyframes fa-cl{from{rotate:var(--a)}to{rotate:0deg}}
+@keyframes sr-in{from{scale:0}to{scale:1}}
+@keyframes sr-out{to{scale:0}}
+@keyframes hf-l{from{transform:rotateY(94deg)}to{transform:none}}
+@keyframes hf-r{from{transform:rotateY(-94deg)}to{transform:none}}
+@keyframes me-old{0%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-34px) scale(.7)}}
+@keyframes me-new{0%{opacity:0;transform:translateY(-16px) scale(1.16)}30%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes sk{0%{opacity:1;transform:none}65%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--o))}}
+@keyframes lb{from{scale:0 1;opacity:0}to{scale:1 1;opacity:1}}
+@media (prefers-reduced-motion:reduce){.nag .me .pt{opacity:0}.nag .sk{display:none}}
+@media print{.wyc,.nag,.ntchr .mi{display:none!important}}

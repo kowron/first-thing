@@ -1,0 +1,9 @@
+// Budowanie silnika: node silnik/buduj.mjs [--proba] [--mapa]   → silnik/wyjscie/atlas3d.js (iife, globalnie Atlas3D)
+import { build } from 'esbuild'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import zlib from 'zlib';
+const D = path.dirname(fileURLToPath(import.meta.url)), T3 = path.dirname(D), proba = process.argv.includes('--proba') || !fs.existsSync(T3 + '/cialo/materialy.js') || !fs.existsSync(T3 + '/cialo/dekoder.js'), wy = D + (proba ? '/proba/atlas3d.js' : '/wyjscie/atlas3d.js');
+// do materiałów ciała trafia tylko to, czego używają z three (dzięki temu reszta biblioteki odpada z pakietu)
+const zrodlo = fs.readFileSync(proba ? D + '/atlas3d_src/proba.js' : T3 + '/cialo/materialy.js', 'utf8'), uz = [...new Set([...zrodlo.matchAll(/\bT\.([A-Z]\w+)/g)].map(m => m[1]))], czesci = `import {${uz}} from 'three';export const T0={${uz}};`;
+const modul = czesci + (proba ? `export * from '${D}/atlas3d_src/proba.js'` : `export {rozpakuj,rozprez} from '${T3}/cialo/dekoder.js';export {geometria,materialy} from '${T3}/cialo/materialy.js'`);
+await build({ entryPoints: [D + '/atlas3d_src/main.js'], bundle: true, minify: true, format: 'iife', globalName: 'Atlas3D', target: ['es2021', 'safari15'], outfile: wy, legalComments: 'none', sourcemap: process.argv.includes('--mapa') ? 'inline' : false, logLevel: 'warning', nodePaths: [T3 + '/node_modules'],
+  banner: { js: '/* Atlas tętnic 3D – silnik. three.js (MIT). Ciało: BodyParts3D, © The Database Center for Life Science, CC BY 4.0 */' }, plugins: [{ name: 'cialo', setup(b) { b.onResolve({ filter: /^cialo-modul$/ }, () => ({ path: 'cialo-modul', namespace: 'cialo' })); b.onLoad({ filter: /.*/, namespace: 'cialo' }, () => ({ contents: modul, resolveDir: D })); } }] });
+const k = fs.readFileSync(wy); console.log(wy, Math.round(k.length / 1024) + ' KB, gzip', Math.round(zlib.gzipSync(k).length / 1024) + ' KB', proba ? '(ciało zastępcze)' : '');

@@ -1,0 +1,2 @@
+/* atlas 3D w Serduszkarum: przyciski „+” i „−” (gladzik.css) z równymi rogami, jak dolny pasek tego działu */
+.a3:not([data-sk])[data-u=pc] .a3-zb{border-radius:18px}.a3:not([data-sk])[data-u=pc] .a3-dok .a3-zb .a3-ik{border-radius:15px}

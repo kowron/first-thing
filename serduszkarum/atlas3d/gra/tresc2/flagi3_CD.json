@@ -1,0 +1,268 @@
+[
+ {
+  "id": "p-d-slupy-1",
+  "rodzaj": "blad",
+  "co": "Oznaczone F („wszystkie są niepoprawne”), a C („Słupy to podłużne fałdy śluzówki odbytnicy”) da się obronić: tabela 15-2 pisze dosłownie „słupy odbytnicy”, a pominięcie podśluzówki nie czyni zdania fałszywym. Poprawka: C np. „podłużne fałdy błony mięśniowej kanału odbytu” albo „okrężne fałdy śluzówki kanału odbytu”.",
+  "ksiazka": "Tab. 15-2, kanał odbytu: „podłużne słupy odbytnicy”; s. 345: „Błona śluzowa i podśluzowa kanału odbytu tworzy kilka podłużnych fałdów – słupy odbytu”.",
+  "strona": "345, 347"
+ },
+ {
+  "id": "p-d-odbytnica-1",
+  "rodzaj": "blad",
+  "co": "B („Płaski wielowarstwowy nagle przechodzi w walcowaty”) da się obronić przy patrzeniu od strony odbytu, więc broni się też E („B i C”). Dopisać w pytaniu kierunek: „idąc od odbytnicy w stronę odbytu”.",
+  "ksiazka": "W połączeniu odbytowo-odbytniczym nabłonek jednowarstwowy walcowaty odbytnicy zostaje zastąpiony przez wielowarstwowy płaski.",
+  "strona": "345, 349"
+ },
+ {
+  "id": "k-jc-mikrokosmki",
+  "rodzaj": "blad",
+  "co": "„mikrokosmki pokazuje dopiero mikroskop elektronowy” – tego w książce nie ma, a podpis ryc. 15-24b mówi, że przy 500× (mikroskop świetlny) poszczególne mikrokosmki są lepiej widoczne. Usunąć to zdanie.",
+  "ksiazka": "Ryc. 15-24b: „Przy większym powiększeniu poszczególne mikrokosmki enterocytów są lepiej widoczne, a prążkowany charakter rąbka staje się oczywisty. (Powiększenie: 500×)”.",
+  "strona": "338"
+ },
+ {
+  "id": "k-jc-kosmek-naczynia",
+  "rodzaj": "spoza-rozdzialow",
+  "co": "Akapit „Na przekroju” opisuje wygląd kosmka przeciętego w poprzek („owalna wyspa: pierścień komórek... z laktealem w okolicy środka”). Takiego opisu nie ma w rozdz. 15. Usunąć.",
+  "ksiazka": "Jest tylko: rdzeń z tkanki łącznej luźnej, porowate naczynia włosowate i „centralnie położone” włosowate naczynie limfatyczne.",
+  "strona": "335–336"
+ },
+ {
+  "id": "k-dwie-drogi (część B; fakty CD-149–151)",
+  "rodzaj": "brak-faktu",
+  "co": "Z podpisu ryc. 15-27 nie ma nigdzie w kartach: drogą parakrynną peptydy wiążą się z receptorami pobliskich zakończeń nerwowych, włókien mięśni gładkich lub innych komórek; brakuje też „żółci” wśród tego, czym sterują hormony. Dopisać w k-jc-dokrewne (odsyła do sąsiednich kart, które tego nie mają) albo w k-dwie-drogi.",
+  "ksiazka": "Ryc. 15-27: „dostają się do naczyń włosowatych (droga endokrynna) lub wiążą się z receptorami pobliskich zakończeń nerwowych, włókien mięśni gładkich lub innych komórek (droga parakrynna)... regulując wydzielanie enzymów, HCl, żółci...”.",
+  "strona": "341"
+ },
+ {
+  "id": "k-d-wyrostek",
+  "rodzaj": "powtorzenie",
+  "co": "Karta w większości powtarza k-jc-malt (kępki Peyera, komórki M) i k-d-malt (grudki okrężnicy, bakterie). Jej jedyny własny temat (wyrostek należy do MALT) to poziom liceum i sam plik pominiete_CD mówi, że ten temat wyrzucono. Usunąć kartę, a „minimalne wchłanianie, istotny składnik MALT” dać jednym zdaniem w k-d-malt.",
+  "ksiazka": "„Wyrostek robaczkowy wykazuje minimalną funkcję absorpcyjną, ale stanowi istotny składnik tkanki MALT”. granica.md: NIE pisz „wyrostek ma tkankę limfatyczną”.",
+  "strona": "343"
+ },
+ {
+  "id": "k-d-kolonocyt-enterocyt",
+  "rodzaj": "powtorzenie",
+  "co": "Nie wnosi nic nowego: wszystko jest w k-d-kolonocyt, k-jc-enterocyt, k-jc-mikrokosmki, k-jc-cukry-bialka i k-jc-macierzyste. Usunąć albo scalić z k-d-kolonocyt (zostawić samą tabelę różnic).",
+  "ksiazka": "Mikrokosmki nieregularne i rozszerzone przestrzenie (s. 342, 346); rąbek z glikokaliksem (s. 337).",
+  "strona": "337, 342, 346"
+ },
+ {
+  "id": "k-d-tab-cienkie",
+  "rodzaj": "powtorzenie",
+  "co": "Gruczoły Brunnera, fałdy w czczym, kępki Peyera i komórki M powtórzone z k-jc-brunner, k-jc-faldy, k-jc-malt. Jeśli karta zostaje jako porównawcza, skrócić do tabeli i kilku zdań z tym, co nowe (tab. 15-2: mięśniówka bez cech różnicujących, kępki „możliwe”).",
+  "ksiazka": "Tab. 15-2.",
+  "strona": "347"
+ },
+ {
+  "id": "k-jc-blaszka, k-jc-dwie-drogi",
+  "rodzaj": "powtorzenie",
+  "co": "Ruch kosmków i przepychanie chłonki („Co popycha chłonkę” w dwie-drogi) oraz kępki Peyera („Co jeszcze w niej tkwi” w blaszce) są w dwóch kartach. Zostawić ruch w k-jc-blaszka, kępki w k-jc-malt.",
+  "ksiazka": "Jeden akapit w książce.",
+  "strona": "340"
+ },
+ {
+  "id": "karty C i D – działy „Szczegóły na kolokwium”",
+  "rodzaj": "powtorzenie",
+  "co": "W większości kart C i D ten dział mówi jeszcze raz to samo co akapity wyżej i punkty (po 3 razy ten sam fakt; najbardziej k-d-uchylki, k-d-kolonocyt, k-d-gruczoly, k-jc-chylomikrony, k-jc-paneth). Użytkownik skarżył się na powtórzenia: zostawić w tym dziale tylko pułapki typu „A to nie B”.",
+  "ksiazka": "UWAGI użytkownika: „Kuleczki nie mogą się powtarzać... powtarzają się informacje”.",
+  "strona": "335–345"
+ },
+ {
+  "id": "k-jc-brunner",
+  "rodzaj": "niejasne",
+  "co": "„Tekst książki prowadzi je do krypt jelitowych, a pod ryciną opisano ujścia do światła” – student nie wie, co ma zapamiętać. Napisać prosto: przewody uchodzą do krypt / do światła między kryptami.",
+  "ksiazka": "s. 342 tekst: „uchodzą do krypt jelitowych”; ryc. 15-29: „uchodzi do światła jelita pomiędzy małymi kryptami”.",
+  "strona": "342"
+ },
+ {
+  "id": "k-jc-faldy, k-jc-dokrewne, k-jc-tluszcze, k-jc-chylomikrony, k-d-odbytnica",
+  "rodzaj": "niejasne",
+  "co": "Zdania o samej grze zamiast wiedzy („mówi osobna karta”, „opisują sąsiednie karty”, „to temat osobnej karty”). Usunąć. Podobnie zbędne „w podręczniku”, „pod ryciną”, „w tabeli”, „przypis tłumacza” w k-jc-tluszcze, k-jc-paneth, k-d-slupy, k-d-uchylki, k-d-tab-cienkie, k-jc-crohn.",
+  "ksiazka": "—",
+  "strona": "337–346"
+ },
+ {
+  "id": "k-d-odbytnica",
+  "rodzaj": "niejasne",
+  "co": "Skrót zapowiada: „Zmienia się także rzeźba i mięśniówka”, a w karcie o mięśniówce nie ma nic (zwieracz wewnętrzny jest w k-d-slupy). Dopisać jedno zdanie o pogrubiałej warstwie okrężnej albo usunąć zapowiedź.",
+  "ksiazka": "Tab. 15-2: „Pogrubiała okrężna warstwa wewnętrzna tworzy zwieracz wewnętrzny”.",
+  "strona": "347"
+ },
+ {
+  "id": "p-d-uchylki-3",
+  "rodzaj": "niejasne",
+  "co": "„Zapalenie uchyłków może wywołać uwięźnięty kał” można czytać w obie strony. Lepiej: „Kał uwięźnięty w uchyłku może wywołać zapalenie uchyłków”.",
+  "ksiazka": "„Jeśli kał zostanie unieruchomiony w obrębie uchyłków, może to spowodować miejscowy odczyn zapalny”.",
+  "strona": "345"
+ },
+ {
+  "id": "p-d-gruczoly-3",
+  "rodzaj": "niejasne",
+  "co": "Pytanie „Której komórki nie wymienia się w gruczołach okrężnicy?” sprawdza, czego książka nie napisała, a nie wiedzę o jelicie. Przerobić na „Która komórka leży w kryptach jelita cienkiego, a nie należy do typowego składu gruczołu okrężnicy?” albo na porównanie położenia komórek macierzystych.",
+  "ksiazka": "Tab. 15-2: jelito grube – komórki kubkowe i absorpcyjne; Panetha przy jelicie cienkim.",
+  "strona": "342, 347"
+ },
+ {
+  "id": "p-jc-paneth-3",
+  "rodzaj": "przepisane",
+  "co": "To pytanie 4 z testu na końcu rozdziału z tymi samymi czterema odpowiedziami (cieńszy glikokaliks, mniej śluzu, więcej bakterii, słabszy rozkład tłuszczów). Pytań z książki nie przepisujemy: zmienić ujęcie.",
+  "ksiazka": "Test, pyt. 4 (s. 349).",
+  "strona": "349"
+ },
+ {
+  "id": "p-d-kolonocyt-3",
+  "rodzaj": "przepisane",
+  "co": "Prawie dosłownie pytanie 6 z testu (ten sam trzon i odpowiedzi: dwunastnica, jelito kręte, kanał odbytu, okrężnica). Do tego „wodę odbiera jelito grube” to poziom podstawówki. Usunąć.",
+  "ksiazka": "Test, pyt. 6 (s. 349); granica.md: NIE pisz „wchłania wodę i sole”.",
+  "strona": "349"
+ },
+ {
+  "id": "p-d-tasmy-1",
+  "rodzaj": "przepisane",
+  "co": "To pytanie 3 z testu („w której warstwie leżą taśmy”). Przerobić np. na „która warstwa mięśni i jaki rodzaj mięśni tworzą taśmy” z odpowiedziami różniącymi się jednym słowem.",
+  "ksiazka": "Test, pyt. 3 (s. 349).",
+  "strona": "349"
+ },
+ {
+  "id": "p-d-wyrostek-1, p-d-wyrostek-2, p-d-wyrostek-3",
+  "rodzaj": "pytanie",
+  "co": "Poziom P0–P2: wyrostek ma tkankę limfatyczną, należy do jelita grubego, jest przedłużeniem kątnicy. W p-d-wyrostek-3 zdania A i B to szkoła podstawowa. Usunąć razem z kartą k-d-wyrostek.",
+  "ksiazka": "granica.md: NIE pisz „wyrostek ma tkankę limfatyczną”.",
+  "strona": "343–344"
+ },
+ {
+  "id": "p-jc-dwie-drogi-2, p-jc-dwie-drogi-3, p-jc-dwie-drogi-1",
+  "rodzaj": "pytanie",
+  "co": "Poziom P1–P2 (cukry i aminokwasy do krwi, chylomikrony do limfy), a pominiete_CD mówi, że właśnie to wyrzucono. Pytać o to, co ponad liceum: glicerol i krótkie/średnie kwasy tłuszczowe do krwi, „większość” chylomikronów, porowate naczynia. W k-jc-dwie-drogi część o cukrach i aminokwasach skrócić do pół zdania.",
+  "ksiazka": "granica.md: NIE pisz „glukoza i aminokwasy do krwi; tłuszcze jako chylomikrony do limfy”; ryc. 15-25b.",
+  "strona": "339"
+ },
+ {
+  "id": "p-jc-cukry-bialka-2",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: kolejność (rozcięcie, wejście, przejście, wyjście, naczynie) wynika z samej logiki, bez wiedzy. Usunąć albo zastąpić pytaniem o rodzaj transportu i powierzchnię wyjścia.",
+  "ksiazka": "s. 337.",
+  "strona": "337"
+ },
+ {
+  "id": "p-jc-cukry-bialka-3",
+  "rodzaj": "pytanie",
+  "co": "Zdania zdradzają odpowiedź słowami „z miceli” i „w triglicerydy” (od razu widać, że lipidy). Zostawić same mechanizmy: dyfuzja bierna, transport aktywny, przebudowa w SER, wyjście podstawne/boczne.",
+  "ksiazka": "s. 337–338.",
+  "strona": "337–338"
+ },
+ {
+  "id": "p-jc-blaszka-3",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe i sporne: odpowiedź zdradza słowo „podśluzówki” w opcji „gruczoły dwunastnicze podśluzówki”, a same gruczoły sięgają też do błony śluzowej (nad blaszkę mięśniową). Zastąpić podobnymi elementami, np. splot Meissnera jako jedyny nienależący.",
+  "ksiazka": "„Część bliższa dwunastnicy zawiera w błonie śluzowej i podśluzowej... gruczołów”; ryc. 15-29: mogą rozciągać się ponad blaszkę mięśniową.",
+  "strona": "340, 342"
+ },
+ {
+  "id": "p-jc-kosmek-naczynia-2",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: „gruczoły dwunastnicze” w rdzeniu kosmka widać jako złą bez wiedzy. Dać podobne kandydatury, np. „miocyty poprzecznie prążkowane” obok gładkich, limfocytów, plazmocytów.",
+  "ksiazka": "s. 335.",
+  "strona": "335"
+ },
+ {
+  "id": "p-d-uchylki-2",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: „niedobór komórek Panetha” jako przyczyna uchyłkowatości odstaje od reszty. Dać np. „biegunka”, „dieta”, „długie siedzenie” (przyczyny żylaków, nie uchyłków).",
+  "ksiazka": "s. 345, dwie ramki kliniczne.",
+  "strona": "345"
+ },
+ {
+  "id": "p-d-malt-1",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: każdy wie ze szkoły, że w jelicie grubym jest dużo bakterii; „kosmki”, „Panetha”, „wirusy” odpadają bez wiedzy. Usunąć albo pytać o to, gdzie sięgają grudki (blaszka właściwa, często podśluzówka).",
+  "ksiazka": "s. 343.",
+  "strona": "343"
+ },
+ {
+  "id": "p-d-malt-3",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: „tylko w błonie mięśniowej” widać jako fałsz. Dać „Grudki nie przekraczają blaszki mięśniowej śluzówki”.",
+  "ksiazka": "„Grudki chłonne często rozciągają się aż do błony podśluzowej”.",
+  "strona": "343"
+ },
+ {
+  "id": "p-d-kolonocyt-enterocyt-2, p-d-kolonocyt-enterocyt-3",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: „obecność jądra komórkowego”, „walcowaty kształt” oraz „obie komórki powstają z limfocytów” odpadają bez wiedzy. Usunąć albo dać odpowiedzi różniące się jednym szczegółem (rąbek, glikokaliks, enzymy, przestrzenie boczne).",
+  "ksiazka": "s. 342, 346.",
+  "strona": "342"
+ },
+ {
+  "id": "p-d-kolonocyt-2",
+  "rodzaj": "pytanie",
+  "co": "Poziom podstawówki (B: „pobierają wodę i elektrolity”), D („wyłącznie wydzielnicza”) absurdalne. Pytać o sód (czynnie, z powierzchni boczno-podstawnej) i wodę (biernie).",
+  "ksiazka": "Ryc. 15-33d.",
+  "strona": "346"
+ },
+ {
+  "id": "p-d-sluzowka-3",
+  "rodzaj": "pytanie",
+  "co": "Poziom szkoły (jelito grube jest dużo krótsze od cienkiego); A i D widać jako złe, a „dokładnie jedna czwarta” mieści się w „mniej niż jedna trzecia”. Usunąć albo pytać o średnicę 6–7 cm i jedyne większe fałdy.",
+  "ksiazka": "s. 342.",
+  "strona": "342"
+ },
+ {
+  "id": "p-d-rak-1, p-d-rak-3",
+  "rodzaj": "pytanie",
+  "co": "Poziom P1–P2 (rak z polipa, kolonoskopia) i zbyt odstające błędne odpowiedzi (żylak, „oglądanie kanału odbytu”). Zostawić p-d-rak-2, a tu pytać o typ (gruczolakorak) i odcinki polipów z zamienioną jedną nazwą.",
+  "ksiazka": "granica.md: NIE pisz „kolonoskopia, rak jelita grubego”.",
+  "strona": "343"
+ },
+ {
+  "id": "p-jc-mikrokosmki-3",
+  "rodzaj": "pytanie",
+  "co": "Poziom P2 (filamenty aktynowe w mikrokosmkach to typowe rozszerzenie), a miocyty i rzęska jako dystraktory są łatwe. Zastąpić pytaniem o liczby: 3000 na komórkę, 200 mln/mm², mnożniki.",
+  "ksiazka": "s. 337.",
+  "strona": "337"
+ },
+ {
+  "id": "p-jc-enterocyt-2",
+  "rodzaj": "pytanie",
+  "co": "Poziom P0–P2: rąbek to mikrokosmki (nie rzęski), leży na szczycie. Zostawić co najwyżej jako jedno zdanie o glikokaliksie z enzymami.",
+  "ksiazka": "granica.md: mikrokosmki i typy nabłonków to liceum.",
+  "strona": "337"
+ },
+ {
+  "id": "p-jc-enterocyt-1",
+  "rodzaj": "pytanie",
+  "co": "Za łatwe: „niska walcowata” i „wysoka sześcienna” są sprzeczne same w sobie, więc odpadają bez wiedzy; walcowaty kształt to liceum. Usunąć albo pytać o jądro, mitochondria, barwienie PAS.",
+  "ksiazka": "s. 335, 338.",
+  "strona": "335"
+ },
+ {
+  "id": "p-jc-tluszcze-2, p-jc-tluszcze-3",
+  "rodzaj": "pytanie",
+  "co": "Poziom liceum i zbyt łatwe („sole żółciowe rozkładają tłuszcz na cukry proste”; synteza triglicerydów jako jedyna czynność wewnątrz komórki). Pytać o różnice: SER a RER a Golgi, lipazy żołądkowe i trzustkowe, dyfuzja i transport błonowy.",
+  "ksiazka": "s. 337–339.",
+  "strona": "337–338"
+ },
+ {
+  "id": "p-jc-faldy-2",
+  "rodzaj": "pytanie",
+  "co": "D („krypty otwarte w błonie surowiczej”) i A („na szczytach kosmków”) odpadają bez wiedzy. Dać podobne: „proste cewkowe / rozgałęzione cewkowe / proste pęcherzykowe”, „między kosmkami”.",
+  "ksiazka": "„proste, cewkowe gruczoły jelitowe (krypty)”.",
+  "strona": "335, 348"
+ },
+ {
+  "id": "p-jc-blaszka-2, p-jc-paneth-4, p-jc-crohn-2, p-jc-crohn-3",
+  "rodzaj": "pytanie",
+  "co": "Fałszywe zdania to zwykłe odwrócenia sensu („zmniejsza wydajność”, „wzmacniają błonę drobnoustrojów”, „zwiększa wchłanianie”, „nie powoduje biegunki”) – widać je bez wiedzy. Zamienić po jednym szczególe: splot, mięśniówka, składnik ziarnistości, odcinek jelita.",
+  "ksiazka": "Kolokwium: błędne odpowiedzi prawie prawdziwe (GRA.md).",
+  "strona": "335, 338, 340, 342"
+ },
+ {
+  "id": "p-jc-brunner-2",
+  "rodzaj": "pytanie",
+  "co": "Dwie z czterech odpowiedzi (6,1–7,0 i 7,0–7,4) odpadają samym „śluz jest zasadowy”. Dać zakresy bliskie: 7,1–8,0 / 8,1–9,3 / 7,6–8,8 / 9,4–10,5.",
+  "ksiazka": "pH 8,1–9,3.",
+  "strona": "342"
+ }
+]

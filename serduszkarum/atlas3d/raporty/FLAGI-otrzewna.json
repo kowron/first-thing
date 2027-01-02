@@ -1,0 +1,381 @@
+{
+ "sprawdzone": 107,
+ "flagi": [
+  {
+   "id": "p-wiezadlo-zoladkowo-sledzionowe",
+   "waga": "blad",
+   "co": "nacz: obok żołądkowo-sieciowych lewych są tt./żż. żołądkowe krótkie (tt-zoladkowe-krotkie, z-zoladkowe-krotkie); po „Tętnice/Żyły” świecą w tym więzadle.",
+   "ksiazka": "„W więzadle przeponowo-żołądkowym biegną naczynia żołądkowe krótkie, w więzadle zaś żołądkowo-śledzionowym naczynia żołądkowo-sieciowe lewe”; tt. żołądkowe krótkie „biegną w więzadle przeponowo-żołądkowym” (s. 242). Usunąć krótkie z tego węzła (zostają przy przeponowo-żołądkowym).",
+   "strona": "210, 231, 242"
+  },
+  {
+   "id": "p-wiezadlo-szerokie-macicy",
+   "waga": "blad",
+   "co": "„Tętnice” na postaci męskiej pokazują naczynia męskie: t. jądrowe do moszny i t. nasieniowodu (podpisy „t. jądrowa / t. jajnikowa”, „t. nasieniowodu / t. maciczna”), bez macicy i więzadła; „Żyły” tak samo (ż. jądrowa / jajnikowa). To samo grozi p-wiezadlo-wieszadlowe-jajnika.",
+   "ksiazka": "Więzadło szerokie i wieszadłowe to struktury kobiece; „zawiera naczynia jajnikowe” (s. 184–185). Dać naczynia w modelu miednicy żeńskiej albo zostawić same zdania, bez świecenia naczyń męskich.",
+   "strona": "184–185"
+  },
+  {
+   "id": "p-torba-sciana-tylna",
+   "waga": "blad",
+   "co": "W scenie świecą na niebiesko obie nerki (prawa także), jako część ściany tylnej torby.",
+   "ksiazka": "„ścianę tylną tworzą: powierzchnie przednie 1) lewego nadnercza, 2) odcinka górnego lewej nerki, 3) trzustki” oraz krezka i okrężnica poprzeczna; prawej nerki tu nie ma.",
+   "strona": "176, 210"
+  },
+  {
+   "id": "p-siec-mniejsza-brzeg-wolny",
+   "waga": "blad",
+   "co": "Linia wolnego brzegu (żółty pręt) biegnie w poprzek PRZEDNIEJ powierzchni części górnej dwunastnicy i zwisa poniżej niej.",
+   "ksiazka": "Brzeg należy do więzadła wątrobno-dwunastniczego, które dochodzi „do górnej części dwunastnicy” i ogranicza otwór sieciowy od przodu; linia powinna kończyć się na górnym obwodzie dwunastnicy.",
+   "strona": "174, 208–209"
+  },
+  {
+   "id": "p-fald-odbytniczo-maciczny",
+   "waga": "blad",
+   "co": "Po wyborze nie widać żadnych dwóch fałdów: kreska podpisu trafia w wielką beżową płachtę więzadła szerokiego, fałdy (bar „blona”) zlewają się z nią.",
+   "ksiazka": "„bocznie z obu stron jest ograniczone fałdami odbytniczo-macicznymi (plicae rectouterinae)” – potrzebne dwa osobne, wyraźne sierpy, więzadło szerokie przygaszone.",
+   "strona": "184"
+  },
+  {
+   "id": "p-otwor-sieciowy",
+   "waga": "podejrzane",
+   "co": "Widać tylko żółty pierścień ze strzałką przed/nad początkiem dwunastnicy; brak wszystkich pozostałych granic (więzadło wątrobno-dwunastnicze z żyłą wrotną, wyrostek ogoniasty, ż. główna dolna). Pierścień wygląda na wiszący w powietrzu. Podpisy „zachyłek śledzionowy/górny, fałd żołądkowo-trzustkowy” stoją na śledzionie.",
+   "ksiazka": "Otwór ograniczają: od przodu wolny brzeg więzadła z żyłą wrotną, od góry wyrostek ogoniasty, od tyłu ż. główna dolna, od dołu zgięcie górne dwunastnicy.",
+   "strona": "209"
+  },
+  {
+   "id": "p-fald-kretniczo-katniczy-gorny",
+   "waga": "blad",
+   "co": "Fałd (i zachyłek krętniczo-kątniczy górny) wisi na tylnej ścianie wyraźnie powyżej kikuta okrężnicy i jelita krętego, nie dotyka krezki ani kątnicy.",
+   "ksiazka": "„biegnie od krezki jelita cienkiego i gubi się w dolnej części jelita ślepego, wytwarzając ścianę przednią zachyłka, którego otwór kieruje się w stronę lewą”. Otwór pierścienia zwrócony do przodu, nie w lewo.",
+   "strona": "214–215"
+  },
+  {
+   "id": "p-zachylek-przeponowo-watrobny",
+   "waga": "podejrzane",
+   "co": "Stożek sterczy z przedniej powierzchni wątroby na zewnątrz, bez przepony i więzadła trójkątnego; w scenie „zachyłki otrzewnej” wisi osobno jako drobne kółko wysoko nad ścianą.",
+   "ksiazka": "„kieszonka ... położona między przeponą a wątrobą”, przy więzadle trójkątnym lewym, do przodu lub do tyłu od niego.",
+   "strona": "217"
+  },
+  {
+   "id": "p-zachylek-zadwunastniczy",
+   "waga": "wyglad",
+   "co": "Poziomy stożek za częścią poziomą, otwór patrzy w lewo (nie w dół), ok. 6,5 cm.",
+   "ksiazka": "„otworem swym skierowany ku dołowi i w stronę lewą. Głębokość wynosi około 8–10 cm”, za częścią wstępującą (i poziomą).",
+   "strona": "214"
+  },
+  {
+   "id": "p-polozenie-narzadow",
+   "waga": "podejrzane",
+   "co": "Widać tylko dwie barwy (wewnątrz- i wtórnie zewnątrzotrzewnowe), nerek/nadnerczy/moczowodów (zewnątrzotrzewnowe) nie widać i nie mają podpisu; nie ma trzech przekrojów obiecanych w „gdzie”. Na telefonie podpisy „wewnątrzotrzewnowe” i „wtórnie zewnątrzotrzewnowe” są obcięte na brzegach ekranu.",
+   "ksiazka": "Trzy rodzaje położenia: wewnątrz-, zewnątrz- i wtórnie zewnątrzotrzewnowe (ryc. 121).",
+   "strona": "170–171"
+  },
+  {
+   "id": "p-polozenie-wewnatrzotrzewnowe",
+   "waga": "wyglad",
+   "co": "Podpisy dwóch pozostałych rodzajów położenia wskazują puste miejsca albo cudze narządy (np. „położenie wewnątrzotrzewnowe” na nadnerczu w widoku zewnątrzotrzewnowych).",
+   "ksiazka": "Położenia rozróżnia się wg pokrycia otrzewną; nadnercza leżą zewnątrzotrzewnowo.",
+   "strona": "170–171"
+  },
+  {
+   "id": "p-polozenie-zewnatrzotrzewnowe",
+   "waga": "wyglad",
+   "co": "Podpisy dwóch pozostałych rodzajów położenia wskazują puste miejsca albo cudze narządy (np. „położenie wewnątrzotrzewnowe” na nadnerczu w widoku zewnątrzotrzewnowych).",
+   "ksiazka": "Położenia rozróżnia się wg pokrycia otrzewną; nadnercza leżą zewnątrzotrzewnowo.",
+   "strona": "170–171"
+  },
+  {
+   "id": "p-polozenie-wtornie-zewnatrzotrzewnowe",
+   "waga": "wyglad",
+   "co": "Podpisy dwóch pozostałych rodzajów położenia wskazują puste miejsca albo cudze narządy (np. „położenie wewnątrzotrzewnowe” na nadnerczu w widoku zewnątrzotrzewnowych); przy dwunastnicy sterczy cienki ostry skrawek siatki.",
+   "ksiazka": "Położenia rozróżnia się wg pokrycia otrzewną; nadnercza leżą zewnątrzotrzewnowo.",
+   "strona": "170–171"
+  },
+  {
+   "id": "p-krezki-ogolnie",
+   "waga": "podejrzane",
+   "co": "Po wyborze tylko trzy małe schematy wiszące przed kręgosłupem, bez podpisów (na krezce / za otrzewną / przyrośnięty); prawdziwe krezki (jelita cienkiego, poprzecznicy, esicy, żołądka) nie świecą, choć tak mówi „gdzie”.",
+   "ksiazka": "„Po ukończonym rozwoju zachowuje się krezka: żołądka, jelita cienkiego, okrężnicy poprzecznej i esowatej”.",
+   "strona": "212, 222"
+  },
+  {
+   "id": "p-blaszka-scienna",
+   "waga": "wyglad",
+   "co": "„Okno” wygląda jak pognieciony worek z kanciastymi słupami w środku (poszarpane); podpisy „jama brzuszna”, „tkanka podsurowicza” leżą na tej samej bryle.",
+   "ksiazka": "Otrzewna ścienna gładko wyściela ściany; „gładka oraz lśniąca”.",
+   "strona": "168, 218"
+  },
+  {
+   "id": "p-jama-brzuszna",
+   "waga": "wyglad",
+   "co": "Jedna nieprzezroczysta niebieska bryła zasłania wszystko; podpisy „jama otrzewnej” i „blaszka trzewna” leżą na niej, „blaszka ścienna” wskazuje jelita pod bryłą.",
+   "ksiazka": "Jama brzuszna i jama otrzewnej nie są identyczne (nerki, aorta w jamie brzusznej poza workiem).",
+   "strona": "172"
+  },
+  {
+   "id": "p-tkanka-podsurowicza",
+   "waga": "wyglad",
+   "co": "Wycinek ściany stoi przed ciałem, a podpisy „jama otrzewnej”, „blaszka ścienna”, „jama brzuszna” wskazują przyciemniony tułów na brzegu kadru, nie warstwy wycinka.",
+   "ksiazka": "Kolejność: otrzewna – tkanka podsurowicza – powięź poprzeczna.",
+   "strona": "218"
+  },
+  {
+   "id": "p-jama-otrzewnej",
+   "waga": "wyglad",
+   "co": "W przekroju jama jest miejscami szeroka na kilka centymetrów (nie „ok. 3 mm”), jelit cienkich w niej nie widać, więc wygląda jak pusta przestrzeń.",
+   "ksiazka": "„w warunkach prawidłowych jest to tylko przestrzeń potencjalna, ponieważ trzewa przylegają do siebie oraz do ścian”.",
+   "strona": "169"
+  },
+  {
+   "id": "p-wtorna-otrzewna-scienna",
+   "waga": "wyglad",
+   "co": "Ściana tylna to prostokątna „szmata” o ostrych krawędziach; w lewym dolnym rogu wisi oderwany kikut okrężnicy (to samo przy polach przyrośnięcia, zachyłkach przyokrężniczych, wyniosłościach).",
+   "ksiazka": "Otrzewna ścienna tylnej ściany (ryc. 127) ciągła od przepony do miednicy.",
+   "strona": "181, 199"
+  },
+  {
+   "id": "p-podzial-jamy-otrzewnej",
+   "waga": "wyglad",
+   "co": "Cztery barwne bryły, podpisane tylko piętro górne i jama miednicy; części prawa i lewa piętra dolnego bez podpisów (pc i telefon).",
+   "ksiazka": "Piętro górne, dolne (części prawa i lewa), jama miedniczna.",
+   "strona": "212–213"
+  },
+  {
+   "id": "p-torba-przedzoladkowa",
+   "waga": "podejrzane",
+   "co": "Opis: „wokół lewego płata wątroby i śledziony”.",
+   "ksiazka": "„Więzadło sierpowate dzieli brzuch gruczołowy na część prawą (torba wątrobna) i lewą (torba przedżołądkowa)” – książka nie wymienia śledziony ani tego zasięgu.",
+   "strona": "213"
+  },
+  {
+   "id": "p-torba-czesc-glowna",
+   "waga": "wyglad",
+   "co": "Płaska niebieska płyta o prostych, ściętych krawędziach – wygląda jak pudełko, nie szczelina.",
+   "ksiazka": "„przestrzeń szczelinowata” za żołądkiem przechodząca w zachyłki śledzionowy i dolny.",
+   "strona": "209–210"
+  },
+  {
+   "id": "p-torba-sieciowa",
+   "waga": "wyglad",
+   "co": "Podpis „zachyłek sieciowy dolny” leży na dwunastnicy (sam zachyłek nie jest w tej scenie widoczny); to samo w scenach przedsionka, ścian i zachyłka śledzionowego.",
+   "ksiazka": "Zachyłek dolny leży w sieci większej poniżej krzywizny większej.",
+   "strona": "210–211"
+  },
+  {
+   "id": "p-fald-zoladkowo-trzustkowy",
+   "waga": "wyglad",
+   "co": "Fałd to prawie same dwie rurki z cienkim paskiem, koniec górny wisi w powietrzu (wpust ukryty); podpisy ukrytych części torby stoją na śledzionie (tak też przy cieśni).",
+   "ksiazka": "„sierpowaty fałd ... rozpięty w płaszczyźnie pośrodkowej na tylnej ścianie jamy brzusznej między trzustką a wpustem żołądka”.",
+   "strona": "176, 209"
+  },
+  {
+   "id": "p-siec-sciana-przednia",
+   "waga": "wyglad",
+   "co": "W przekroju strzałkowym obie „ściany” sieci to jedna cienka kreska (także na telefonie) – nie widać czterech blaszek, różnicy ściana przednia/tylna ani połączenia z żołądkiem i krezką poprzecznicy; dotyczy też p-siec-sciana-tylna.",
+   "ksiazka": "Ryc. 137–138: ściana przednia od krzywizny większej w dół, tylna wstępuje do taśmy sieciowej i krezki poprzecznicy.",
+   "strona": "210–211"
+  },
+  {
+   "id": "p-siec-wieksza",
+   "waga": "wyglad",
+   "co": "Sieć kończy się kilka cm nad spojeniem (opis mówi, że sięga spojenia).",
+   "ksiazka": "„Dobrze rozwinięta sieć większa sięga aż do spojenia kości łonowych oraz ... więzadła pachwinowego”.",
+   "strona": "210"
+  },
+  {
+   "id": "p-siec-wieksza",
+   "waga": "wyglad",
+   "co": "Opis: „nie jest wrażliwa na ból” – unerwienie (poza zakresem); tak samo p-blaszka-scienna „wrażliwa na ból przy dotyku i przecinaniu” i p-blaszka-trzewna „na dotyk i przecięcie nie jest wrażliwa, boli dopiero rozciąganie”.",
+   "ksiazka": "To treść działu „Naczynia i nerwy” (jest też w notatce otrzewna.md – decyzja składającego).",
+   "strona": "219"
+  },
+  {
+   "id": "p-zachylek-przydwunastniczy",
+   "waga": "wyglad",
+   "co": "Zmienność w opisach (poza zakresem): częstości i „u noworodków/dzieci” – zachyłki dwunastniczo-jelitowe (połowa, 3/4), przydwunastniczy, naddwunastniczy (co piąty), zadwunastniczy, krętniczo-kątniczy górny i fałd (50%), pola przyrośnięcia (1/3, 1/4 – p-pole-przyrosniete-*).",
+   "ksiazka": "Książka to podaje; brief pkt 4 wyklucza zmienność.",
+   "strona": "181, 214–215, 282"
+  },
+  {
+   "id": "p-zachylek-dwunastniczo-jelitowy-gorny",
+   "waga": "wyglad",
+   "co": "Wszystkie zachyłki dwunastnicy: dwunastnica to oderwany czerwony kikut (bez zgięcia i jelita czczego), zachyłki to pomarańczowe stożki, fałdy – osobne płatki obok; student nie rozpozna okolicy z ryc. 144.",
+   "ksiazka": "Ryc. 144: zachyłki przy zgięciu dwunastniczo-jelitowym i części wstępującej.",
+   "strona": "213–214"
+  },
+  {
+   "id": "p-zachylek-biodrowo-podpowieziowy",
+   "waga": "wyglad",
+   "co": "Opis: „między powięź biodrową a mięsień biodrowo-lędźwiowy (albo mięsień lędźwiowy mniejszy)” – druga możliwość przekręcona; w modelu brak mięśnia.",
+   "ksiazka": "„między powięzią biodrową a mięśniem lędźwiowo-udowym lub też między nim a mięśniem lędźwiowym małym”.",
+   "strona": "217"
+  },
+  {
+   "id": "p-zachylek-przeponowo-watrobny",
+   "waga": "wyglad",
+   "co": "en „Subphrenic space” to inne pojęcie (przestrzeń podprzeponowa); tak jest też w lacina.json.",
+   "ksiazka": "recessus phrenicohepaticus – potrzebne „~Phrenicohepatic recess”.",
+   "strona": "217"
+  },
+  {
+   "id": "p-fald-katniczy",
+   "waga": "wyglad",
+   "co": "Fałd leży na przednio-bocznej ścianie kątnicy i nie dochodzi do talerza biodrowego.",
+   "ksiazka": "„fałdem otrzewnej (plica caecalis) biegnącym od kątnicy do talerza biodrowego”, ogranicza dół od boku.",
+   "strona": "216"
+  },
+  {
+   "id": "p-zachylki-zakatnicze",
+   "waga": "wyglad",
+   "co": "Trzy stożki wiszą obok kątnicy z przerwą; zachyłki przyokrężnicze to z kolei ledwo widoczne kropki na krawędzi ściany bez okrężnicy.",
+   "ksiazka": "Zakątnicze po prawej stronie kątnicy, przy przyrośnięciu; przyokrężnicze „wzdłuż bocznego obwodu” okrężnicy.",
+   "strona": "216–217"
+  },
+  {
+   "id": "p-wiezadlo-dwunastniczo-nerkowe",
+   "waga": "wyglad",
+   "co": "Maleńki trójkąt od części zstępującej, nie od dolnego końca wolnego brzegu; w scenach sieci mniejszej podpis wisi w pustym miejscu; po wyborze podpis „więzadło wątrobno-okrężnicze” stoi na dwunastnicy.",
+   "ksiazka": "„Z dolnego końca wolnego brzegu więzadła wątrobno-dwunastniczego występuje ... fałd ... do przedniej powierzchni nerki prawej”.",
+   "strona": "209"
+  },
+  {
+   "id": "p-wiezadlo-watrobno-okreznicze",
+   "waga": "wyglad",
+   "co": "Prostokątna kremowa łatka przyklejona z boku pęcherzyka, nie wychodzi z więzadła wątrobno-dwunastniczego; nie wygląda na fałd.",
+   "ksiazka": "„Z powierzchni przedniej więzadła wątrobno-dwunastniczego wznosi się często fałd ... od pęcherzyka żółciowego do części zstępującej dwunastnicy lub ... okrężnicy poprzecznej”.",
+   "strona": "209"
+  },
+  {
+   "id": "p-wiezadlo-przeponowo-zoladkowe",
+   "waga": "wyglad",
+   "co": "Cienki listek nad dnem w powietrzu (bez przepony); pola bez otrzewnej nie widać. Przeponowo-śledzionowe prawie całe schowane za śledzioną w widoku grupy.",
+   "ksiazka": "Podwójna blaszka z przepony do dna; dwie blaszki ograniczają siodło dna.",
+   "strona": "210, 231"
+  },
+  {
+   "id": "p-wiezadlo-przeponowo-okreznicze",
+   "waga": "wyglad",
+   "co": "Wygląda jak patyk z rozwidleniem, ze szczeliną pod śledzioną – śledziona na nim nie spoczywa.",
+   "ksiazka": "„na jego powierzchni górnej spoczywa dolny koniec śledziony”.",
+   "strona": "180, 210"
+  },
+  {
+   "id": "p-wiezadlo-zoladkowo-okreznicze",
+   "waga": "wyglad",
+   "co": "Przy lewym brzegu żołądka wisi osobny żółty trójkątny skrawek.",
+   "ksiazka": "Więzadło jest jedną płytą między krzywizną większą a okrężnicą poprzeczną.",
+   "strona": "211"
+  },
+  {
+   "id": "p-siec-czesc-zbita",
+   "waga": "wyglad",
+   "co": "Po wyborze to ledwo widoczny skrawek przy wpuście; „wiotka” jest za to pełną niebieską płytą – nic przez nią nie prześwieca.",
+   "ksiazka": "Część górna dochodzi do przełyku i górnego odcinka krzywizny; przez wiotką „prześwieca płat ogoniasty i guz sieciowy trzustki”.",
+   "strona": "208"
+  },
+  {
+   "id": "p-wiezadla-zoladka-sledziony",
+   "waga": "wyglad",
+   "co": "Nazwa „więzadła śledziony i okrężnicy” pomija żołądek, choć grupa to głównie więzadła żołądka.",
+   "ksiazka": "„więzadła żołądka”: przeponowo-żołądkowe, żołądkowo-śledzionowe (s. 231).",
+   "strona": "231"
+  },
+  {
+   "id": "p-plamy-mleczne",
+   "waga": "wyglad",
+   "co": "Kropki rozsiane równomiernie po całej sieci, naczyń ani zrazików tłuszczu w scenie nie ma.",
+   "ksiazka": "„Wzdłuż naczyń układają się zraziki tkanki tłuszczowej i małe ... skupiska ... plamy mleczne”.",
+   "strona": "211"
+  },
+  {
+   "id": "p-zaglebienie-odbytniczo-pecherzowe",
+   "waga": "podejrzane",
+   "co": "nacz: tt. pęcherzowe górne i odbytnicza górna jako unaczynienie zagłębienia; w przekroju brak linii otrzewnej i spojenia łonowego (także w p-przestrzen-przedpecherzowa – przestrzeń „między spojeniem a pęcherzem” bez spojenia).",
+   "ksiazka": "Książka mówi ogólnie, że otrzewna trzewna dostaje gałęzie „oplatające dany narząd”; tych dwóch dla zagłębienia nie wymienia. Ryc. 128 pokazuje spojenie.",
+   "strona": "184–185, 218"
+  },
+  {
+   "id": "p-zachylki-przyodbytnicze",
+   "waga": "wyglad",
+   "co": "Dwie duże pękate bryły obok i powyżej kikuta odbytnicy, oderwane od otrzewnej.",
+   "ksiazka": "„kieszonkowate wypuklenia otrzewnej” po obu stronach, płytkie, znikają przy wypełnieniu.",
+   "strona": "289"
+  },
+  {
+   "id": "p-zaglebienie-pecherzowo-maciczne",
+   "waga": "wyglad",
+   "co": "Model żeński: zagłębienia to pełne pomarańczowe bryłki (przednia przed macicą jak klocek), więzadło szerokie jak wielka fałdowana kotara, brak odbytnicy; narządy żeńskie wstawione w męską postać; w p-zaglebienie-odbytniczo-maciczne podpis „więzadło szerokie” leży na pęcherzu.",
+   "ksiazka": "Ryc. 129: zagłębienia jako kieszenie otrzewnej między pęcherzem, macicą i odbytnicą.",
+   "strona": "184–186"
+  },
+  {
+   "id": "p-otrzewna-przedniej-sciany",
+   "waga": "podejrzane",
+   "co": "Obiecane w „gdzie” pół ściany bez otrzewnej (więzadło pępkowe boczne, naczynia nabrzuszne) nie istnieje; brak pęcherza, pępka i więzadła obłego idącego ku górze. Fałdy niewybrane są prawie niewidoczne.",
+   "ksiazka": "Ryc. 130: „po lewej stronie rysunku odpreparowana otrzewna”; „Ku górze od pępka do wątroby kieruje się więzadło obłe”.",
+   "strona": "185–187"
+  },
+  {
+   "id": "p-fald-pepkowy-boczny",
+   "waga": "podejrzane",
+   "co": "„więzadło pępkowe boczne / ligamentum umbilicale laterale” wpisane jako alias fałdu (inna struktura).",
+   "ksiazka": "Więzadło leży pod fałdem, ryc. 130 pokazuje je osobno po odpreparowaniu otrzewnej.",
+   "strona": "186–187"
+  },
+  {
+   "id": "p-wynioslosci-ledzwiowe",
+   "waga": "wyglad",
+   "co": "Dwa płaskie pomarańczowe płaty ze ściętymi końcami; brak moczowodu, naczyń nasiennych i nasad krezek, które opis wymienia. Wypuklenia nerek też ścięte u góry.",
+   "ksiazka": "„Po stronie prawej ... nasada krezki jelita cienkiego, po lewej u dołu ... nasada krezki esicy. Skośnie ... moczowód; ... krzyżują naczynia nasienne wewnętrzne”.",
+   "strona": "188"
+  },
+  {
+   "id": "p-przestrzen-zaotrzewnowa",
+   "waga": "wyglad",
+   "co": "Bezkształtna żółta bryła z dziurami; podpisy „torba sieciowa”, „krezka”, „fałdy i dołki przedniej ściany” leżą na niej i mylą (na telefonie „torba sieciowa” też; w p-otrzewna-miednicy samotne „torba sieciowa” w rogu telefonu).",
+   "ksiazka": "Przestrzeń zawiera aortę, ż. główną dolną, nerki, moczowody, trzustkę, dwunastnicę, okrężnicę – żadne nie są widoczne.",
+   "strona": "186–187"
+  },
+  {
+   "id": "p-przestrzen-podotrzewnowa",
+   "waga": "wyglad",
+   "co": "Strona s = „186”.",
+   "ksiazka": "Na s. 186 tej nazwy nie ma; według notatki Brzuszka to t. IV s. 179, 411, 423.",
+   "strona": "186"
+  },
+  {
+   "id": "p-polozenie-wtornie-zewnatrzotrzewnowe",
+   "waga": "wyglad",
+   "co": "s = „171, 212”, a zdanie o ostrożnym preparowaniu jest gdzie indziej.",
+   "ksiazka": "„przy ostrożnym preparowaniu zlepione części dają się znowu oddzielić” – s. 192.",
+   "strona": "192"
+  },
+  {
+   "id": "p-okolica-nadpepcza",
+   "waga": "podejrzane",
+   "co": "Opis: „widać tu wątrobę (cały niemal lewy płat)”.",
+   "ksiazka": "Odwrotnie: „Mniejszy lewy płat wypełnia większą część okolicy nadpępcza, a w obręb lewej okolicy podżebrowej sięga tylko do linii sutkowej” – nie „cały niemal”.",
+   "strona": "172"
+  },
+  {
+   "id": "p-okolice-brzucha",
+   "waga": "wyglad",
+   "co": "Okolice to płaskie nieprzezroczyste płyty zawieszone w głębi (nie na przedniej ścianie), zasłaniają narządy – nie widać rzutu.",
+   "ksiazka": "Okolice na przedniej ścianie brzucha; po jej usunięciu widać w nich wątrobę i żołądek.",
+   "strona": "172–173"
+  }
+ ],
+ "braki": [
+  {
+   "n": "więzadło pępkowe boczne (ligamentum umbilicale laterale) – osobny węzeł i bryła",
+   "strona": "186–187",
+   "opis": "Jest tylko aliasem fałdu pępkowego bocznego; na modelu go nie ma (ryc. 130)."
+  },
+  {
+   "n": "umocowanie narządów jamy brzusznej (czynniki utrwalające: więzadła, ściany, napięcie płucne i powłok, przyleganie)",
+   "strona": "220–221",
+   "opis": "Dział „Statyka i dynamika” nie ma żadnego węzła ani zdania w drzewie regionu (do decyzji; ogólne, nie struktura)."
+  }
+ ]
+}

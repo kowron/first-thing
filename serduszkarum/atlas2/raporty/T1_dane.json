@@ -1,0 +1,163 @@
+[
+ {
+  "id": "g-miedzykomorowa-przednia",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "173",
+  "strona": "173",
+  "ok": true
+ },
+ {
+  "id": "g-okalajaca",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "173",
+  "strona": "173",
+  "ok": true
+ },
+ {
+  "id": "g-miedzykomorowa-tylna",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "173–174",
+  "strona": "173–174",
+  "ok": true
+ },
+ {
+  "id": "g-miedzykomorowa-przednia",
+  "pole": "i",
+  "jest": "W bruździe międzykomorowej przedniej do wcięcia koniuszka.",
+  "ma_byc": "W bruździe międzykomorowej przedniej do wcięcia koniuszka. Gałązki: prawe do komory prawej (wśród nich gałązka stożka tętniczego, zespala się z taką samą gałązką t. wieńcowej prawej), 4–6 lewych do komory lewej i gałęzie przegrodowe przednie (ok. 10).",
+  "strona": "173",
+  "ok": true
+ },
+ {
+  "id": "g-okalajaca",
+  "pole": "i",
+  "jest": "W bruździe wieńcowej w lewo, potem na powierzchni przeponowej.",
+  "ma_byc": "Początkowo pod uszkiem lewym; w bruździe wieńcowej w lewo, potem na powierzchni przeponowej w prawo. Najczęściej (85%) nie dochodzi do bruzdy międzykomorowej tylnej i kończy się, zstępując. Gałązki wstępujące do przedsionka lewego, zstępujące do komory lewej.",
+  "strona": "173",
+  "ok": true
+ },
+ {
+  "id": "g-miedzykomorowa-tylna",
+  "pole": "i",
+  "jest": "W bruździe międzykomorowej tylnej do wcięcia koniuszka.",
+  "ma_byc": "W bruździe międzykomorowej tylnej do wcięcia koniuszka. Gałązki do obu komór i gałęzie przegrodowe tylne (7–12).",
+  "strona": "173–174",
+  "ok": true
+ },
+ {
+  "id": "t-wiencowa-prawa",
+  "pole": "i",
+  "jest": "Początek: prawa zatoka aorty. W bruździe wieńcowej w prawo, potem na powierzchni przeponowej; zstępuje w bruździe międzykomorowej tylnej.",
+  "ma_byc": "Początek: prawa zatoka aorty. Najpierw między uszkiem prawym a stożkiem tętniczym; w bruździe wieńcowej w prawo, potem na powierzchni przeponowej w lewo; zstępuje w bruździe międzykomorowej tylnej. Druga gałąź biegnie dalej w bruździe wieńcowej.",
+  "strona": "173",
+  "ok": true
+ },
+ {
+  "id": "aorta-piersiowa",
+  "pole": "s",
+  "jest": "360–365",
+  "ma_byc": "247, 360–365",
+  "strona": "247 (przebieg i położenie), 360–365 (gałęzie)",
+  "ok": true
+ },
+ {
+  "id": "gg-oskrzelowe",
+  "pole": "i",
+  "jest": "Przeważnie 2 lewe i 1 prawa; z górnego odcinka; po tylnej stronie oskrzeli.",
+  "ma_byc": "Przeważnie 2 lewe (zwykle wspólnym pniem) i 1 prawa (samodzielnie); z początkowego odcinka; po tylnej stronie oskrzeli.",
+  "strona": "360",
+  "ok": true
+ },
+ {
+  "id": "gg-oskrzelowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "360",
+  "strona": "360",
+  "ok": true
+ },
+ {
+  "id": "gg-przelykowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "4–7; z prawej i przedniej powierzchni aorty, skośnie ku dołowi do przełyku. Górne zespalają się z gałęziami t. tarczowej dolnej, dolne z gałęziami przełykowymi t. żołądkowej lewej.",
+  "strona": "360",
+  "ok": true
+ },
+ {
+  "id": "gg-przelykowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "360",
+  "strona": "360",
+  "ok": true
+ },
+ {
+  "id": "gg-srodpiersiowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "361",
+  "strona": "361",
+  "ok": true
+ },
+ {
+  "id": "gg-osierdziowe",
+  "pole": "i",
+  "jest": null,
+  "ma_byc": "Nieliczne, drobne; w tylnej ścianie osierdzia.",
+  "strona": "361",
+  "ok": true
+ },
+ {
+  "id": "gg-osierdziowe",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "361",
+  "strona": "361",
+  "ok": true
+ },
+ {
+  "id": "tt-przeponowe-gorne",
+  "pole": "i",
+  "jest": "Górna powierzchnia przepony.",
+  "ma_byc": "Drobne, z dolnego odcinka aorty piersiowej; na górnej powierzchni części lędźwiowej przepony. Zespalają się z t. mięśniowo-przeponową i osierdziowo-przeponową.",
+  "strona": "361",
+  "ok": true
+ },
+ {
+  "id": "tt-przeponowe-gorne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "361",
+  "strona": "361",
+  "ok": true
+ },
+ {
+  "id": "tt-miedzyzebrowe-tylne",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "361–364",
+  "strona": "361–364",
+  "ok": true
+ },
+ {
+  "id": "t-podzebrowa",
+  "pole": "s",
+  "jest": null,
+  "ma_byc": "364",
+  "strona": "364",
+  "ok": true
+ },
+ {
+  "id": "t-podzebrowa",
+  "pole": "i",
+  "jest": "Pod XII żebrem.",
+  "ma_byc": "Ostatnia para tętnic odcinkowych: pod XII żebrem, za łukiem lędźwiowo-żebrowym bocznym przepony, do ściany brzucha.",
+  "strona": "364",
+  "ok": false,
+  "uwaga": "książka: POD łukiem lędźwiowo-żebrowym bocznym; patrz K1_dane.json"
+ }
+]

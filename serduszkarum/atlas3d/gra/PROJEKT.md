@@ -1,0 +1,140 @@
+# GRA „Spacer po przewodzie pokarmowym” – projekt (WZOR, potem SCALENIE, 23.12)
+Cała trasa rozdziału 15 w jednej grze, w obie strony, bez ekranów ładowania: wargi → gardło → przełyk → wpust → żołądek → odźwiernik → dwunastnica → czcze → kręte → zastawka → jelito grube → odbyt, do tego wyrostek i 14 zejść w głąb ściany.
+**Budowa:** `node gra/narzedzia/buduj_gre.mjs` → `podglad/calosc.out.js` i taki sam `podglad/gra.out.js` (window.GRA, window.DANE); strona próbna `podglad/calosc.html`. Po zmianie torów, krain albo rozmieszczenia kart najpierw `node gra/narzedzia/trasa_licz.mjs --braki` (→ `trasa_licz.json`: kąty, miejsca na mapie, spis kart w mikroświatach, lista kart bez miejsca).
+
+## 0. Jak to jest złożone (stan po scaleniu)
+- **Duże światy** (`swiat/calosc.js`): `gora` (wargi → wpust), `cienkie` (żołądek + dwunastnica + czcze + kręte w JEDNEJ rurze), `grube`, `wyrostek` – wspólne milimetry atlasu. Wspólne API: `ru, g, K, karty, wejscia, wsp, przystanki, zapis, groza, kraina(s), ramka(w), otworz, zblizenie, rytm(S,g,dt), pchnij(g,S,dt), rysuj(e), dobuduj(s, ms, przód, tył, kier), unos?(g)`. Start buduje tylko `gora`; reszta dołącza się krokami w tle (`J.krok()`), a od razu (`J.dolacz()`), gdy ktoś skacze z mapy.
+- **Przejścia** (napisane od nowa 23.12, noc; `silnik/droga.js` + `przejdz`, `krokPrzej`, `zwieracz` w gra.js): każde przejście to krótka droga środkiem światła, którą idzie gracz (gałka w przód – dalej, w tył – z powrotem, bez gałki narząd sam powoli przesuwa). Oba odcinki są cały czas narysowane, wielkość zmienia się w sposób ciągły, nazwa zmienia się cicho. `J.przejscia` podaje `przez` (punkty w mm), `obr` (który z nich jest środkiem obręczy), `s, x`, `T`; `gladko` = zwykłe połączenie rur. **Zwieracze w środku rury:** `sw.zwieracze = [{id, s, w, zamk, nisko?, gotowy?}]`, a samą obręcz rysuje `obrecz(...)` w falach rury: zamknięta, obejmuje kulkę, zostaje szersza do chwili, gdy przejedzie kamera (`S.po`), potem się zamyka. Kamera w zwieraczu jedzie osią rury (`S.przej.os`), poza tym tą samą drogą za maskotką. **Ujścia ślinianek i brodawka mniejsza** to prawdziwe otwory: `UJSCIA` w usta-material.js, `uDziury` w ścianie dwunastnicy, `otwB` = otwarty koniec przewodu w ciag.js. **Ściana między komórkami** (brama 'blona': wątroba, trzustka, okolica ślinianki; 24.12, bez dawnej zasłony): oba światy są narysowane cały czas, a w ścianie otwiera się otwór (`KOLO.uOtw…` w gra.js wycina ściany obu światów wzdłuż drogi, promień 1,3 mniejszej maskotki, środek = punkt `obr` drogi, więc `obr` musi leżeć na ścianie); mgła ma w tych przejściach stałą gęstość na milimetr; `zeSzczelina(świat, barwa)` podaje już tylko barwę brzegu otworu. Arkusze klatek co 0,2 s ze wszystkich przejść: `narzedzia/prz_wszystkie.sh budowa tel ["nazwy"]` → podglad/prz/*.jpg.
+- **Wycinanie (KOLO):** wycina tylko to, co jest między kamerą a maskotką; podłoże (poniżej płaszczyzny stóp, do 1,4 wysokości od maskotki – `uKoloN`, `uKoloP`) zostaje całe; działa także w przejściach. Przezroczysty materiał, który ma dać się wycinać: `material.userData.wytnij = 1`. Gdy ściana przysuwa kamerę, punkt nad głową się obniża, więc maskotka nie wypada pod dolny brzeg obrazu.
+- **Nagłośnia:** listek liczony w `usta_siatka.py` (obrys i zagięcie z siatki atlasu, ok. 1,5 mm grubości, brzeg wolny ku górze, za nasadą języka), fałdy językowo-nagłośniowe i nalewkowo-nagłośniowy w `usta_pole.py`; to samo gięcie przy połykaniu w czterech miejscach: usta-material.js, fizyka.js, usta_mapy.mjs, usta_siatka.py.
+- **Mikroświaty** (`swiat/mikro.js`): moduł `{id, n, jedn, lataR, nastroj|nastroje, podpis, powrot, wroc, koniec, zbuduj(jakosc, wejscie, rodzic, telefon) → {id?, koniec?, ru, g, karty, wejscia, kraina(s), mat?, rysuj?, rytm?, groza?, zapis?}}`. Odmiana przez `wariant` w wejściu (gruczoł: dno | odzwiernik | wpust; ściana: cienkie | grube | zoladek).
+- **Budowa w tle** (`silnik/pozniej.js`): ciężkie siatki odkłada się przez `siatkaPozniej(obiekt, () => generator)`; mikroświat przed maskotką powstaje po kilka ms na klatkę.
+- **Tekstury** (`silnik/kafle.js`): liczone raz w dwóch wątkach w tle; bez wątków – na głównym.
+- **Strażnik jakości** (`silnik/jakosc.js`): poniżej 40 kl./s schodzi po 6 stopniach (rozdzielczość, trójkąty, warstwy futra, drobinki), wraca powoli.
+- **Karty:** miejsca w plikach krain albo w `tresc/rozmieszczenie.json` (żołądek, dwunastnica, gruczoły, ściana żołądka); treść `tresc/karty14_*.json`, `karty15_*.json`; zdjęcia preparatów `panel/preparaty.json` (przypięcie przez pole `karty`; ryc. 5c = rogówka, z ostrzeżeniem w tytule i opisie).
+- **Kuleczki i tematy** (`tematy.js`, `panel/tematy.js`, `panel/tematy-lista.js`, `tematy.css`): karty Junqueiry leżą tylko w spokojnych miejscach policzonych regułą `node gra/narzedzia/tematy_licz.mjs [--2] [--raport]` → `tresc/rozmieszczenie_tematy.json` (puścić po zmianie torów, krain, zagrożeń albo kart, po trasa_licz.mjs). Pole `karty` krain to dalej miejsce struktury, z którego reguła liczy. Reguła: szeroko, sucho, płasko, poza zagrożeniami, zwieraczami, bramami i wejściami, najwyżej 6 kuleczek; dysze kwasu i chmurki IgA w zasięgu usuwa, teren makrofaga przycina. W grze: `S.spokoj` 0–1 (nic nie szkodzi i nie pcha, fale gasną), zegar świata `S.tw`/`S.tempo` (stoi przy otwartej karcie; `rytm`, `pchnij` i zagrożenia dostają go jako `S.t`), zbieranie z bliska (1,12 wysokości), kolejka kart (Q = następna), temat zaliczony po komplecie (`brzuszek:gra:tematy`; liczą się też karty odkryte dawniej). Tematy: klawisz T, licznik przy nazwie, dziennik, mapa.
+- **Kamera** (gra.js, `kamera`, napisana od nowa 23.12, 23:00; zasada użytkownika: „robi to, co palec, i nic od siebie”): kierunek = `c.yaw`, `c.pit`, zmienia je tylko `P.we.dx/dy` (palec, mysz) w tej samej klatce, ±80° w pionie, 360° w bok, bez powrotu, dociągania i poprawek; rama `qR` (klatkaRury) obraca się tylko z ruchem maskotki. Kamera stoi na promieniu cofniętym z punktu nad głową (`c.h`); przeszkoda tylko skraca odległość `c.q` (`wolne`, pytanie do fizyki `FZ.droga`), skracanie w 2–4 klatki, wydłużanie łagodne. Bliżej niż 1,2 maskotka blednie, poniżej 0,6 znika. To, co ją zasłania, wycina miękkie koło `KOLO` (dopisane przez onBeforeCompile do każdego nieprzezroczystego materiału sceny; kosmki kładą się same). W przejściach reżyserowany kąt + ruch palca (`z.uy`). Gdy palec jest na ekranie (`P.we.palec`), nic ciężkiego nie liczy się w tle. Panel kuleczki przesuwa obraz (`P.zKarta` → `c.bok`), nie kąt. Sprawdzian: `pt_kamera.js poz|tab|pc [obraz] [szczegoly]` (≤ 2° różnicy; „kamera w ścianie” = promień do kamery przecina narysowany trójkąt), `pt_zywa.js tab` (prawdziwe zdarzenia palca), `pt_plyn.js`.
+- **Kuleczka = cała karta** (`panel/karta.js`, `tematy.css`): po zebraniu okienko z prawej, ok. 2/7 powierzchni ekranu, z całym tekstem (wstęp, akapity, punkty, tabela, klinika, zdjęcie), „+1” i licznikiem tematu; strzałki do poprzednich, „Idę dalej” (Q) albo odejście; świat stoi (S.tempo 0), rozglądać się można. Pasek po odejściu otwiera pełne okno. Tabliczki Bochenka zostają krótkie.
+- **Zagęszczone karty (tresc2):** litery części w `narzedzia/tresc2.json` (wtyczka podmienia karty15/16), potem `tematy_licz.mjs --2` (stare karty: `T2= MAKS=6 node …`) i budowa; pole `zast` przenosi miejsca, kolejność, preparaty, odnośniki i postęp graczy. Każda karta ma jedną kuleczkę (świat z największą liczbą dawnych kart). Sprawdzian `pt_karty.js`. Uwaga: przy starych kartach kuleczka k-zoladek-warstwy ma miejsce poprawione ręcznie (87.74, 6.1) – po ponownym policzeniu sprawdzić, czy da się do niej dojść.
+- **Jama ustna i gardło:** `narzedzia/usta_wszystko.sh` (pole → siatka → mapy), potem `podpisy_licz.mjs` i tematy. Struktury na ścianach gardła wyrastają ze ściany i w niej zanikają (dział „struktury na ścianach gardła” w usta_pole.py). `pt_konce.js` szuka w światach struktur oderwanych od ściany i otwartych końców. Budowa próbna: `pt_buduj.sh nazwa` → cache/pt/nazwa; zrzuty: `pt_zdj.sh`.
+- **Ruch przy ścianie:** `Rura.y` zwraca pierwsze przecięcie od podłogi, gdy fałd podłużny zawija się nad maskotkę; boczna granica z promienia pod kątem 1,2 i 1,42 rad; stopień w górę najwyżej 0,36 wysokości (w sali 0,55); wysokość na ziemi wygładzona.
+- **Poziom** (`panel/obrot.js`): przy pionowym trzymaniu cała gra obrócona o 90°; zdarzenia dotyku zawsze przez `Ob.punkt(ev)`. **Mysz** (`panel/mysz.js`): chwytanie kursora, w ramce bez zgody przeciąganie.
+- **Zagrożenia i zapis:** `wyzwania.js`, `wrogowie/*` (opis w USTALENIA.md). `X.latwo(id)`: pierwsze miejsce danego rodzaju zagrożenia 0,65, drugie 0,3 (pamięć `brzuszek:gra:spotkania`), po 2 przegranych w jednym miejscu 0,5, po 3 – 1.
+- **Z atlasu:** `GRA.otworz(el, {...DANE, start: {tor, s, mm}, na: {wyjdz(m)}})`, `GRA.obrot()`, `zamknij()` (można dwa razy).
+**Próby** (`gra/narzedzia/`): `calosc_bot.js poz|tab|pc droga|wstecz|zejscia`, `calosc_karty.js`, `calosc_kamera.js`, `calosc_przegrana.js`, `calosc_pamiec.js`, `calosc_obrot.js`, `calosc_mysz2.js`, `calosc_czas.js`, `mikro_czas.mjs`, `wyz_bot.js`; `calosc_kamera.js poz zaslona|slad=…|zdj=…|tylko=…`, `calosc_bot.js … utkniecia|trzy`, `calosc_uklad.js`, `calosc_oczami.js` (zwykły spacer ze zrzutami), `calosc_bot.js … kuleczki|postoj` (komplet na piechotę; 9 s w każdym spokojnym miejscu), `kul_panel.js poz|tab|pc`, `kul_zrzuty.js poz [wzór] [co ile]`, `calosc_wyciek.js`, `calosc_js.js` (jednorazowe pytanie do żywej gry); z atlasu: `gra/wejscie/zrzut.js tel gra/wejscie/sceny/k.txt`; zrzuty: `cs.sh tel|tab|pc nazwa kolumny szer "js@@js"`.
+
+## 0b. Wersja 2: przewód + narządy rozdziału 16 (SCALENIE2)
+- **Przełącznik budowania:** wersja 1 = `node gra/narzedzia/buduj_gre.mjs` (→ gra.out.js, bez zmian), wersja 2 = `node gra/narzedzia/buduj_gre2.mjs` (→ `podglad/calosc2.out.js`, strona `calosc2.html`). Ten sam silnik i panel; różnice nakłada przy budowaniu wtyczka `narzedzia/w2_wtyczka.mjs` z listy `narzedzia/w2_latki.mjs` (stary tekst → nowy). Łatka, która nie pasuje do zmienionego pliku, przerywa budowę – wtedy popraw ją w w2_latki.mjs.
+- **Po zmianie torów, krain, zagrożeń albo kart:** `trasa_licz2.mjs --braki` (→ trasa_licz2.json, panel/kolej16.json), potem `tematy_licz.mjs --2` (→ tresc/rozmieszczenie_tematy2.json), potem budowa.
+- **Świat** `swiat/calosc2.js`: trasa z calosc.js + części {slinianki, watroba, trzustka}; dołączają się po kroku, gdy maskotka stoi; `J.swiat(id)` buduje tylko tyle, ile trzeba; `x.czesc`, `x.przy`. 26 dużych światów; niewidoczne od 25 s oddają siatki (`zwolnij`). Światy o własnej skali: `korzen.skala ≠ 1`. `zrazik` = sieć korytarzy (`ru.F`, `ru.trzymaj`), karty/zapis/zagrożenia mają `x`.
+- **Połączenia:** jama ustna ⇄ 3 przewody ślinianek ⇄ gruczoły ⇄ okolica ⇄ komórka przewodu prążkowanego; dwunastnica ⇄ brodawka większa ⇄ drogi żółciowe ⇄ pęcherzyk ⇄ nabłonek; drogi żółciowe ⇄ przewód międzypłacikowy ⇄ przestrzeń wrotna ⇄ zatoki ⇄ przestrzeń Dissego ⇄ hepatocyt → kanalik → przewód; bańka ⇄ przewód trzustkowy ⇄ płacik ⇄ wyspa ⇄ naczynie; przewód dodatkowy ⇄ brodawka mniejsza. Przejście przez ścianę: otwór (dział 0, „Ściana między komórkami”), rozwidlenie rur: `dojscie` (watroba-tkanka.js) prowadzi oś prostopadle do otworu.
+- **Panel:** `panel/rozdzial16.js` (krainy dziennika, karty E–H i W, tory, obrysy, narząd w atlasie), `mapa16.json` (`narzedzia/mapa16.py`), wersja 1 ma w zamian `bez16.js`. **Zagrożenia:** `wrogowie/rozdzial16.js` (kupffer, lizozym).
+- **Atlas:** `python3 gra/wejscie/zloz_gre.py --wersja2 [--buduj]` (osie2.json, łatki wejścia `w2_wejscie_latki.json`); atlas musi być zbudowany z `silnik/atlas3d_src/pok.js` z polem `tez` (pokazuje wątrobę, trzustkę i ślinianki, gdy niesie się maskotkę). Strona próbna: `gra/wejscie/strona2.sh` → proba_gra2; scena `sceny/n2.txt`.
+- **Próby** (`W2R=katalog` = zamrożona budowa): `w2_bot.js poz narzady [kuleczki]`, `w2_kamera.js poz [zaslona] narzady`, `w2_programy.js`, `w2_ladowanie.js`, `w2_zagr.js`, `w2_pamiec2.js`, `w2_kroki.js`; po zmianach w calosc_*.js odśwież kopie: `w2_boty.sh`. Zestaw: `logi/w2/lane.sh`.
+
+*Działy 1–9 niżej to opis odcinka wzorcowego; glowna.js, trasa.json „kraina po krainie” i podział pracy są już historią.*
+
+## 0c. Nauka (ZOBACZ → PRZECZYTAJ → PRZYPOMNIJ SOBIE)
+- `nauka.js` (jedna pętla i jedno okienko pytań, światło na strukturze, strzałka, prąd na pustych odcinkach), `panel/nauka-stan.js` (dobór pytań i zapis `brzuszek:gra:nauka`: nowe → prawie → umiem), `panel/nauka-widok.js` (paski rozdziałów 15 i 16), `nauka.css`. Podłączenie: `P.nau` w panel.js, `P.nau.swiat(…)` w gra.js; `P.pyta` = otwarte pytanie (świat stoi).
+- Pytania: `tresc2/pytania_*.json` (wtyczka składa je w jedną listę; `pytania.json` to tylko pusta zapaska), sprawdzian zapisu `node gra/narzedzia/na_pytania.mjs gra/tresc2`. Karta → struktura w świecie: `tresc2/struktury_kart.json` (id z tresc/podpisy.json; pusta lista = nic nie świeci). **Nowe światy: dopisać tam ich struktury.**
+- Pytanie: po 4 kuleczkach albo po 3, gdy w tym miejscu nie ma więcej; kolokwium: w ostatnim miejscu odcinka (od 4 zebranych kart) i jeszcze raz po komplecie. Rytm: `node gra/narzedzia/na_rytm.js poz [--idz]` (żaden odcinek ponad ok. 30 s bez kuleczki albo zejścia); `NA_PUSTE` w tematy_licz.mjs przesuwa karty na puste odcinki. Próby ekranu: `na_proba.js tel|tab|pc katalog sceny.js`.
+
+## 0d. Nowe miejsca i jeden dom każdej karty (WPIĘCIE-NAUKI, 24.12)
+- **12 nowych miejsc:** mikroświaty `nowe-1.js` (las-brodawek, zawiazek-zeba), `nowe-2.js` (pod-sluzem, komorka-okladzinowa, komorka-dokrewna), `nowe-3.js` (enterocyt, splot-nerwowy, miedzy-kolonocytami, sciana-wyrostka); duże światy `zyly`, `siateczka` (watroba.js) i `komorka-trzustkowa` (trzustka.js). Opisy: dziennik/GRA-BUDOWA-1…3.md.
+- **9 miejsc do grania (druga fala, SCALENIE3, 24.12, 3:10):** mikroświaty `nowe-4.js` (pryzmaty-szkliwa i kanalik-zebiny: wejścia we wnętrzu zęba; przelyk-barretta: dolny przełyk), `nowe-5.js` (komorka-glowna-wnetrze: gruczoł żołądkowy), `nowe-6.js` (naczynie-mleczowe: wnętrze kosmka; polip-i-uchylek: okrężnica zstępująca; sploty-odbytu: kanał odbytu); duże światy `kamienie-zolciowe` (z pęcherzyka) i `zyla-wrotna` (z przewodu wątrobowego wspólnego, koniec w zatokach zrazika), oba w watroba.js. Głównie się w nich gra: 1–2 kuleczki na miejsce, przeniesione z gęstych starych miejsc; zero nowych kart. Wpina je `b4_wpnij.py`, `b5_wpnij.py`, `b6_wpnij.py` (można puszczać wiele razy). Opisy: dziennik/GRA-BUDOWA-4…6.md, scalenie: GRA-SCALENIE3.md.
+- **Miejsce do grania** ma znak `graj: true` (moduł), `sw.bezPradu` albo `ru.bezPradu`: na pustych odcinkach nic nie przyspiesza (psułoby skoki), więc odcinki bez kuleczek ponad 30 s są tam zamierzone. Wejście leżące nie na ścianie, tylko na strukturze w środku: pole `R` wejścia (odległość od osi).
+- **Podpisy nowych miejsc:** grupy 4 i 6 niosą je w `tresc/podpisy_b4.json` i `podpisy_B6.json` (wstawia skrypt wpinający), grupa 5 bierze je z żywej gry: `W2R=<budowa> node gra/narzedzia/b5_podpisy.js gra`, potem budowa jeszcze raz. podpisy_licz.mjs ich nie zna (dział 0e).
+- **Sprawdziany całości:** `n3_wejscia.js poz|tab|pc [zdj=katalog]` (21 nowych miejsc: wejście, pierwszy widok, kuleczka, wyjścia z obu końców), `n3_kam.js tab` (gdzie kamera stoi za blisko przy kuleczce), `n3_droga.mjs` (droga w wysokościach maskotki: przed nocą 7474, pierwsza fala +4546, druga +3267).
+- **Zamknięte (rozdz. 14 i 20):** krypta migdałka (brak wpisu w `wejscia` gora.js), wyspa trzustkowa i jej naczynie (`WYSPA = false` w trzustka.js: świat nie powstaje). Pliki światów zostają.
+- **Jeden dom karty:** `tresc2/domy_kart.json` (tworzy `narzedzia/n1_domy.py`): id → [klucz świata, s, x?]. `tematy_licz.mjs --2` szuka spokojnego miejsca najbliżej tego punktu, najwyżej 3 kuleczki w jednym. Pole `karty` światów liczy się w grze już tylko dla tabliczek Bochenka. Kraina karty = nazwa miejsca; do działu dziennika zamienia ją `WNETRZA` (dane.js) i `GRUPY` (rozdzial16.js).
+- **Świecące struktury:** `n1_struktury_popr.py` → struktury_kart.json, sprawdzian `n1_struktury.py`. Światy, w których struktury układają się przy budowaniu (hepatocyt, zrazik, okolica pęcherzyka, komórka prążkowana), podają miejsca podpisów na żywo w `sw.podpisyM`.
+- **Sieć korytarzy** (zrazik, siateczka gładka): znak `ru.trzymaj = true` (miejsce = s i x); bez niego karty, zapis i zagrożenia trafiają na oś.
+- **Wyjście z głębi przyciskiem** zawsze prowadzi na zewnątrz (`S.przej.pewne`), gałka go nie cofa. **Kolokwium** po komplecie albo na końcu odcinka, gdy zebrane jest co najmniej 60% jego kuleczek.
+- **Gardło:** w dołku przed nagłośnią fala połykania przenosi maskotkę bokiem nad zachyłek gruszkowaty (gora.js, `pchnij`), a nie wciska jej w ścianę.
+- **Kolejność po zmianie światów albo kart:** `trasa_licz2.mjs` → `n1_domy.py` → `tematy_licz.mjs --2` → budowa. Sprawdziany: `pt_karty.js`, `na_rytm.js` (duże światy), `n1_rytm_mikro.mjs` (miejsca w głębi), `w2_bot.js poz kuleczki` i `poz narzady kuleczki` (cała gra pieszo z kompletem).
+
+## 0e. Poprawki nocne (24.12, dziennik GRA-POPRAWKI.md)
+- **Skok przy ścianie:** gdy maskotka napiera na ścianę, krótkie stuknięcie daje pełny skok, a kolejne odbijają ją w górę (dawniej tylko przycisk trzymany).
+- **Fala przełyku** gaśnie w pobliżu wejść w ścianę (`pchnij` w gora.js); przyciski tych wejść mają zasięg 4,2.
+- **Podniebienie:** szew i 4 pary fałdów poprzecznych rysuje `mapaFaldow` (usta-material.js); zacienienie z nachylenia, więc nic nie kończy się ostrym czubkiem.
+- **podpisy_licz.mjs wyrzuca podpisy nowych miejsc** (dopisane osobno w `tresc/podpisy.json`: las-brodawek, zawiazek-zeba, zyly, siateczka, enterocyt, splot…). Przed puszczeniem zrobić kopię pliku i po przebiegu przenieść z niej brakujące wpisy (`st`, `m`, `z`).
+- **Mgła zależna od miejsca** w dużym świecie: kraina może mieć `nastroje: [[s, nastrój]…]` (przykład: przewód międzypłacikowy przy ujściu, trzustka.js).
+- Próby: `r1_bot.js poz js "kod@@kod"` albo `js @plik` (bot z funkcjami kl, idz, idzDo, akcja i własnym kodem).
+
+## 0f. Trzecia fala nocy (24.12, budowa n4; dzienniki GRA-SZLIF-A, GRA-SZLIF-B, GRA-SILNIK-N4, GRA-PIERWSZA-GODZINA)
+- **Strażnik płynności** (silnik/jakosc.js) schodzi poniżej ok. 46 kl./s i pamięta stopień do następnej gry; w pauzie na dole linijka „Płynność: … kl./s, najmniej … · grafika … z 6”.
+- **Plama światła pod kuleczkami** (tematy.js, `swiatlo`) gaśnie tam, gdzie podłoga się załamuje (dawniej łamała się w szklane tafle).
+- **Mikrokosmki** (nowe-2-klocki.js, nowe-3-klocki.js): podstawa wtapia się w błonę, a te tuż przy kamerze znikają.
+- Drobiny (wrogowie/wspolne.js) tuż przy kamerze znikają; strumień kwasu ma miękkie końce.
+- **Materiał z `transparent: true`**, który może zasłonić maskotkę albo ma świecić przy karcie, musi mieć `mat.userData.wytnij = mat.userData.swiec = true` (inaczej koło z gra.js go nie wycina, a światło z nauka.js na nim nie działa).
+- **Czwarta fala (budowa n5, próba 13):** jelita, wątroba z drogami żółciowymi, trzustka i ślinianki obejrzane oczami gracza; dzienniki GRA-OCZAMI-JELITA, -WATROBA, -TRZUSTKA (tam też lista tego, co zostało).
+- Po zmianie brył w miejscach grupy 5: `W2R=<budowa> node gra/narzedzia/b5_podpisy.js gra`, potem budowa jeszcze raz.
+
+## 0g. Dzień 24.12 (po próbie 13; dzienniki GRA-KAMERA, -USTA-GARDLO, -UJSCIA, -PYTANIA-PO-SWIECIE, -PYTANIA-S2, -KONTROLA-S2)
+- **Kamera** (silnik/kamera.js, nowy; zastępuje opis z działu 0): kulka z zapasem 0,42 wysokości maskotki, ślizga się po ścianach; kierunek ustawia tylko palec. Bryły bliżej niż ok. 1–1,4 rozpływają się. Zmiana rozmiaru okna rysuje klatkę od razu (dawniej zostawało puste płótno). Sprawdzian: narzedzia/kam_ucieka.js, kam_wsz.sh.
+- **Nagłośnia** stoi osobno za językiem: rów z dołkami nagłośniowymi, fałd pośrodkowy, dopiero dalej liść.
+- **Fizyka:** na stromym boku maskotka bez gałki stoi, na krawędzi zatrzymuje się na 0,4 s.
+- **Boczne ujścia** (swiat/ujscie.js): lejek zrośnięty ze ścianą, zwężony; żadnych nowych tuneli (decyzja użytkownika). Miejsca w wątrobie nazywają się „Wątroba · …”.
+- **Pytania:** żadnych w trakcie chodzenia; po każdym świecie (13) 5 pytań, zaliczenie od 4 + komplet kuleczek. Trudne pytania na koniec świata: tresc2/pytania_S2.json (źródłem jest ten plik, nie cache/pyt2).
+
+## 1. Pomysł techniczny (dlaczego można zmniejszyć się 500 razy bez cięcia)
+- **Rysujemy zawsze w jednostkach maskotki**: stoi w punkcie (0,0,0) i ma wysokość 1, a cały świat jest dzielony przez jej skalę `k` [mm]. Pozycje liczy JavaScript w liczbach podwójnej dokładności, karta graficzna dostaje już małe liczby. Dlatego przejście z 4 mm do 8 µm jest zwykłym ruchem.
+- **`silnik/rura.js`**: świat to rury zamknięte dookoła. Punkt = (s wzdłuż osi, kąt `th`: 0 = podłoga, + w prawo, wysokość). Rama (T przód, B prawo, U góra) jest przenoszona równolegle, więc „dół” zawsze jest dolną ścianą. `R(s,th)` = promień − `relief` z falami; ta sama funkcja daje siatkę, kolizje i kamerę. `fale[4]` = zwężenia ruchome (perystaltyka, zwieracze), liczone też w cieniowaniu.
+- **`swiat/glowna.js`** składa odcinki `trasa.json` w JEDNĄ rurę; krainy mieszają się na 5 mm, więc nie ma granic.
+- **Mikroświaty** (gruczoł, krypta, warstwy ściany) to osobne rury w skali 1 jednostka = maskotka (≈ 8 µm), zakotwiczone w trójkącie ściany; łata śluzówki z dołeczkami łączy obie skale.
+
+## 2. Ruch, kamera, sterowanie
+| Co | Wartość |
+|---|---|
+| chód / bieg / pływanie | 3,1 / 5,6 / 2,7 wysokości na sekundę |
+| skok | 1,7 wysokości; powtórzony w 0,45 s to niższy „hops”; bufor 0,16 s i 0,12 s po zejściu z krawędzi |
+| stromo | do 69° wchodzi, stromiej ześlizguje się |
+| kamera | 3,4 za maskotką (1,7–5,5 kółkiem), sama wraca za plecy po 1,1 s; ślizga się po ścianie (`dosun`), unosi się nad fałdem, który zasłania; przy zwieraczu podjeżdża |
+| komputer | WASD/strzałki, mysz, spacja, Shift, C, E = wejście, F = „więcej” |
+| dotyk | lewa połowa = gałka tam, gdzie kciuk; prawa = kamera; duży „Skok”, „Nurkuj” tylko w płynie, przycisk wejścia tylko w zasięgu |
+
+**Skala:** `miara(u)` = ile wysokości maskotki ma promień światła. Brief mówi ok. 5; w wielkiej jamie żołądka dałem 8,6–7,4 (hala robi wrażenie, a spacer trwa dłużej), w kanale odźwiernika 4,4, w dwunastnicy 5,2–6,2, w gruczole 2,6–4.
+
+## 3. Wygląd
+- **Podciągnięcie wyglądu (WYGLĄD, 23.12, noc)** – wspólne dla wszystkich materiałów, `GLSL_SW` w silnik/tkanka.js: cień w zagłębieniach ciepły i nasycony (nie szary), szeroki mokry połysk, kontrast `uKontr` (nie gasi najciemniejszych miejsc), mgła ciemniejsza u dołu, a w dali płyną w niej miękkie smugi (te same na ścianach i na tle). Tło (`tlo`) rysuje się po ścianach, tylko tam, gdzie nic go nie zasłania – to spłaca koszt reszty.
+- **Zasada barw nowej krainy:** `uMgla` = ciemna, nasycona barwa tkanki (np. #b34a50), nigdy jasny róż ani krem; `uGlow` ciepłe światło w głębi; `uGest` .017 w szerokich przewodach, ok. .03–.04 gdzie indziej. Płyn (ślina, sok, żółć) = przejrzysta, lśniąca powłoka, nie farba. Zrzuty porównawcze: `narzedzia/wyg.sh budowa lista katalog kolumny szer` (lista miejsc: podglad/wyg/lista.json), czas klatki dwóch budów: `narzedzia/wyg_czas.js A B`.
+- Jedno światło kierunkowe, latarenka nad maskotką, otoczenie góra/dół, prześwit (czerwień w cieniu), mokry połysk, mgła z poświatą w głębi. Barwy krainy w `nastroj`; przejście samo się miesza.
+- Mapy powierzchni (`kafle.js`) liczą się raz przy starcie, zero plików. Nowa kraina wybiera kafel i barwy, nie pisze własnego światła.
+- Prawdziwe proporcje: pola żołądkowe 2–5 mm, dołeczki co ok. 0,16 mm, kosmki 0,5–1,4 mm (do pasa maskotki, rozchylają się przed nią), fałdy okrężne co 6–10 mm, gruczoł z komórek 10–20 µm. Uproszczone świadomie: gruczoł krótszy (ok. 0,5 zamiast ok. 1 mm) i z szerszym światłem, kosmki rzadsze niż w naturze, na dole fałdy okrężne niższe, żeby dało się iść.
+- Barwy komórek jak w H+E: okładzinowe różowe z jądrem w środku, główne fioletowe z ziarnami, śluzowe jasne, macierzyste niebieskawe, dokrewne złote.
+- **Zakaz:** cięcia ścian, okna, pustka za ścianą. Każda rura ma zamknięte końce; tło za mgłą ma jej barwę.
+
+## 4. Karty
+Znak źródła zawsze w lewym górnym rogu: **Junqueira** = fioletowa zakładka z komórką, jasna zaokrąglona karta, przycisk „Więcej”; **Bochenek** = ciemnozielona tabliczka z pinezką, bez „więcej”. W świecie: fioletowa / zielona kropla. Karta wyskakuje w promieniu 3,6 wysokości, na telefonie po 8 s zwija się do paska. „Więcej” zatrzymuje grę. Treść bierze się z `tresc/karty15_*.json`, miejsca z `tresc/rozmieszczenie.json`: `{karta, kraina, u (0–1 wzdłuż krainy), th}` albo `{karta, swiat:'gruczol|sciana', s, th}`.
+
+## 5. Przeszkody z czynności narządu (wzór: `ruch` w odzwiernik.js, `rytm()` w gra.js)
+Co 11 s fala idzie przez część odźwiernikową, tuż przed nią zwieracz otwiera się na ok. 3 s. Zamknięty: miękkie odbicie. Kto jest w środku przy zamykaniu, zostaje wypchnięty dalej – nikt nie utyka, nie ma kar. Brodawka co 6,5 s wypuszcza porcję żółci (wejście do przewodu: wersja 2).
+
+## 6. Budżet i pomiary (23.12)
+Granice: telefon ≤ 200 tys. trójkątów i ≤ 60 rysowań, komputer ≤ 340 tys. i ≤ 85; praca procesora ≤ 2 ms na klatkę. Rozdzielczość sama schodzi i wraca zależnie od płynności.
+
+| Zmierzone | żołądek | odźwiernik | dwunastnica | gruczoł | podśluzowa |
+|---|---|---|---|---|---|
+| telefon: trójkąty / rysowania | 40–47 tys. / 19 | 75–80 tys. / 45 | 177–185 tys. / 57 | 29 tys. / 16 | 47 tys. / 15 |
+| tablet | 74–84 tys. / 21 | 101 tys. / 45 | 199 tys. / 56 | – | – |
+| komputer | 115–180 tys. / 32 | 168–182 tys. / 64 | 250–337 tys. / 81 | 100–165 tys. / 22 | 130–170 tys. / 19 |
+
+Procesor 0,3–1 ms na klatkę (przy obciążonym komputerze do 2,2). Klatki są tu mierzone na grafice PROGRAMOWEJ (390×780): gra 5,6–7,8 na sekundę, opublikowany atlas przy obracaniu 6,0 – czyli podobny ciężar. **Na prawdziwym telefonie jeszcze nie sprawdzone.** Start: 0,7 s liczenia + przygotowanie materiałów. Paczka 334 KB po spakowaniu (z three.js, maskotką i kartami; bez drugiego three.js w atlasie będzie mniejsza).
+
+## 7. Jak dodać krainę (kontrakt)
+Plik `swiat/<kraina>.js`: `{id, n, miara(u), gest, ln, margines, nastroj, relief(s,th,w) mm, przekroj?, barwa(s,th,i,k,m,w), material(o), plyn?, rozsiew?, karty, wejscia, ruch?}`; `w` = {s0, s1, u, r, k, …}. Wzory: gładka z fałdami i płynem = dno-trzon; zwieracz = odzwiernik; kosmki i brodawka = dwunastnica; tunel z komórek = gruczol-zoladkowy; warstwy = sciana-zoladka. Wpis w `trasa.json` i w `KRAINY` (gra.js).
+
+Uwaga na zakręty: promień po wewnętrznej stronie nie może przekroczyć promienia zakrętu osi, inaczej ściana zawija się w siebie; pilnuje tego `R0`, a sprawdza `narzedzia/sceny/zawijanie.txt` (druga lista ma być pusta).
+
+## 8. Podział reszty pracy
+**Sonnet (każde z miarą):**
+1. *Krainy proste* (po jednej): przelyk, wpust, czcze, krete, katnica, wyrostek, okreznica, odbytnica, gardlo. Miara: `zywa.js` bez błędów na trzech ekranach, budżet z pkt 6, bot z `narzedzia/sceny/bot.txt` 24 tys. kroków: 0 NaN, kamera poza ścianą < 0,5% klatek, maskotka przechodzi od końca do końca; 6 zrzutów na ekran.
+2. *Mikroświaty z gotowych klocków:* krypta jelitowa, gruczoł przełykowy, gruczoł jelita grubego, kubek smakowy. Miara: rodzaje komórek, kolejność i udział zgodne z listą Junqueiry (tabelka: komórka – strona – gdzie).
+3. *Rozmieszczenie kart:* wszystkie karty rozdziału, odstęp ≥ 3,5 wysokości, żadna w ścianie. Miara: 100% kart wag 1–2 na trasie, spis braków.
+4. *Dziennik miejsc, ustawienia, preparaty w karcie, wersja angielska.*
+5. *Testy i galerie* na 390×780, 820×1180, 1280×800.
+**Opus:** jama ustna (nie jest zwykłą rurą: język, zęby, podniebienie), skrzyżowanie w gardle, wejście z przełyku z boku żołądka, zastawka krętniczo-kątnicza, składanie całości, osadzenie w atlasie, ocena wrażenia.
+
+## 9. Do rozstrzygnięcia
+- Trasa z przełyku wchodzi do żołądka Z BOKU (wpust), a dno jest ślepą kopułą; potrzebne wejście boczne o tej samej skali (mechanizm przejścia „p” w gra.js już to umie).
+- Odcinki długie (jelito kręte 1,3 m w modelu): przelot z falą albo skrót z mapy.

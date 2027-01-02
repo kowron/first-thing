@@ -1,0 +1,11 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Układ pokarmowy 3D – sam silnik</title>
+<link rel="stylesheet" href="/narz/fonts.css"><style>html,body{margin:0;height:100%;font-family:'Jakarta Var',system-ui,sans-serif;background:#1d1311}#a{position:absolute;inset:0}</style><body><div id="a"></div><script src="wyjscie/atlas3d.js"></script><script>
+/* sam silnik z układem pokarmowym, bez panelu: node silnik/serwer3d.js → http://localhost:8767/silnik/pok_proba.html?m=dzien */
+const q=new URLSearchParams(location.search),j=u=>fetch(u).then(r=>r.json()),D={},spl=(n,od,r)=>{r=n.r||r;D[n.id]={id:n.id,n:n.n,la:n.la,typ:n.typ,od,r,s:n.s};(n.c||[]).forEach(c=>spl(c,n.id,r))};
+const PL={t:'/dane3d.json',z:'/dane3d_zyly.json'},DR={};
+/* naczynia narządu nad szklistym narządem: nacz('p-zoladek','t') – tętnice, 'z' – żyły; nacz(null) – powrót */
+window.nacz=async(id,u,str)=>{if(!id)return A3.unaczynienie(null);const q=window.NACZ[id];if(!q||!q[u])throw new Error('brak pola nacz.'+u+' przy '+id);return A3.unaczynienie(id,u,{ids:q[u],str,dane:j(PL[u]),drzewo:DR[u]})};
+window.gotowe=Promise.all([j('/dane3d_pok.json'),j('/mapa_pok.json'),j('/dane/mapa_tetnic.json'),j('/dane/mapa_zyl.json')]).then(async([d,m,mt,mz])=>{spl(m.drzewo,null,'pok');for(const [u,q] of [['t',mt],['z',mz]]){const W=DR[u]={};(function w(n,od,r){r=n.r||r;W[n.id]={id:n.id,n:n.n,la:n.la,typ:n.typ,od,r,u:n.u,w:n.w,s:n.s};D[n.id]=W[n.id];(n.c||[]).forEach(c=>w(c,n.id,r))})(q.drzewo,null,'klatka')}
+window.NACZ=d.nacz||{};const tylko={t:new Set(['aorta-brzuszna','aorta-piersiowa','luk-aorty']),z:new Set(['z-wrotna','z-wrotna--g-prawa','z-wrotna--g-lewa','z-watrobowe','z-glowna-dolna','z-glowna-gorna'])};for(const i in NACZ)for(const u of ['t','z'])for(const x of NACZ[i][u]||[])tylko[u].add(x);
+window.A3=await Atlas3D.otworz(document.getElementById('a'),{dane:d,drzewo:D,uklad:'p',tylko,cialo:'/cialo/wyjscie/',motyw:q.get('m')||'noc',wejscie:false,nazwa:i=>D[i]?D[i].n:i,na:{blad:e=>console.error('silnik',e)}});if(q.get('id'))A3.wybierz(q.get('id'));return 1});
+</script></body></html>

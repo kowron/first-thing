@@ -1,0 +1,26 @@
+const {chromium}=require('playwright');
+const site=process.argv[2];
+(async()=>{const b=await chromium.launch();let bad=0;const ok=(c,m)=>{console.log((c?'  ok  ':'  ZLE ')+m);if(!c)bad++};
+  const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+  await p.goto('file://'+site+'/index.html');await p.waitForTimeout(400);
+  const lb=await p.$('#langbox [data-v=la]'); if(lb&&await lb.isVisible()){await lb.click();await p.waitForTimeout(200);}
+  await p.evaluate(()=>{location.hash='#notatki/watroba'});await p.waitForTimeout(900);
+  await p.evaluate(()=>{const L=[...document.querySelectorAll('.nts .ntb li[data-an]')];const li=L[6];li.id='T_LI';li.scrollIntoView({block:'center'})});await p.waitForTimeout(400);
+  const bb=await (await p.$('#T_LI')).boundingBox();await p.mouse.move(bb.x+60,bb.y+8);await p.waitForTimeout(250);await p.click('.anp.on');await p.waitForTimeout(400);
+  ok(await p.evaluate(()=>document.querySelector('.ann.ed').classList.contains('m-txt')),'na komputerze edytor otwiera się w trybie tekstu');
+  await p.keyboard.type('test dopisku');await p.waitForTimeout(100);
+  await p.click('.ann.ed [data-m=pen]');await p.waitForTimeout(200);
+  ok(await p.evaluate(()=>{const t=document.querySelector('.ann.ed .an-tx');return t.readOnly&&document.activeElement!==t}),'w trybie pióra pole tekstu jest tylko do odczytu i bez fokusu');
+  const r=await p.evaluate(()=>{const c=document.querySelector('.ann.ed canvas').getBoundingClientRect();return {x:c.left,y:c.top,w:c.width,h:c.height}});
+  const y0=await p.evaluate(()=>scrollY);
+  await p.mouse.move(r.x+30,r.y+30);await p.mouse.down();for(let i=1;i<12;i++)await p.mouse.move(r.x+30+i*12,r.y+30+i*5);await p.mouse.up();await p.waitForTimeout(500);
+  const st=await p.evaluate(()=>{const A=JSON.parse(localStorage.getItem('naczyniarum:ann:v1')||'{}');let n=0,t='';for(const k in A){if(A[k].s)n+=A[k].s.length;if(A[k].t)t=A[k].t}return {n,t}});
+  ok(st.n===1&&st.t==='test dopisku','mysz rysuje, tekst zapisany ('+JSON.stringify(st)+')');
+  ok(await p.evaluate(()=>scrollY)===y0,'strona stoi');
+  await p.click('.ann.ed [data-m=txt]');await p.waitForTimeout(200);
+  ok(await p.evaluate(()=>{const t=document.querySelector('.ann.ed .an-tx');return !t.readOnly&&document.activeElement===t}),'powrót do tekstu: pole edytowalne z fokusem');
+  await p.click('.ann.ed [data-a=done]');await p.waitForTimeout(300);
+  ok(await p.evaluate(()=>{const a=document.querySelector('#T_LI .ann');return !!a&&!!a.querySelector('.an-t')&&!!a.querySelector('svg path')}),'gotowy dopisek: tekst + rysunek');
+  await p.screenshot({path:'/tmp/claude-0/-home-user-first-thing/28cfb462-898a-5a47-9987-4e8b1adeccaa/scratchpad/brz/work/an_desk.png',clip:{x:bb.x-40,y:Math.max(0,bb.y-30),width:760,height:300}});
+  ok(errs.length===0,'brak błędów JS '+JSON.stringify(errs));
+  console.log(bad?'NIEZALICZONE '+bad:'WSZYSTKO OK');await b.close()})();

@@ -1,0 +1,590 @@
+[
+ {
+  "id": "b-przewod-watrobowy",
+  "zr": "B",
+  "kraina": "przewod-watrobowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Przewód wątrobowy wspólny, odcinek dolny",
+   "swiat": "zolc",
+   "u": 0.8
+  },
+  "t": "Przewód wątrobowy wspólny – gdzie jesteś",
+  "la": "ductus hepaticus communis",
+  "en": "Common hepatic duct",
+  "kr": "Biegnie w więzadle wątrobno-dwunastniczym, po przednio-bocznej stronie żyły wrotnej.",
+  "str": "III 323–324"
+ },
+ {
+  "id": "b-przewod-zolciowy",
+  "zr": "B",
+  "kraina": "przewod-zolciowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Górny odcinek przewodu żółciowego wspólnego",
+   "swiat": "zolc",
+   "u": 0.93
+  },
+  "t": "Przewód żółciowy wspólny – gdzie jesteś",
+  "la": "ductus choledochus",
+  "en": "Bile duct",
+  "kr": "Biegnie za częścią górną dwunastnicy, dalej w bruździe między głową trzustki a częścią zstępującą (często w miąższu trzustki), a na końcu przebija ścianę tej części.",
+  "str": "III 324–325"
+ },
+ {
+  "id": "k-16-przewod-zolciowy",
+  "zr": "J",
+  "kraina": "przewod-zolciowy",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Tuż poniżej ujścia przewodu pęcherzykowego",
+   "swiat": "zolc",
+   "u": 0.8
+  },
+  "t": "Ściana przewodów pozawątrobowych",
+  "la": "ductus choledochus, ductus cysticus",
+  "en": "Wall of the extrahepatic bile ducts",
+  "kr": "Przewody wątrobowe, pęcherzykowy i żółciowy wspólny mają jednowarstwowy walcowaty nabłonek z cholangiocytów, cienką blaszkę właściwą i podśluzówkę oraz cienką mięśniówkę gładką, grubiejącą ku dwunastnicy. Gruczoły śluzowe leżą tylko w niektórych obszarach pęcherzykowego.",
+  "wi": "## Wspólny plan\nTrzy grupy dużych dróg, czyli przewody wątrobowe, przewód pęcherzykowy i przewód żółciowy wspólny, zbudowane są podobnie. Od strony światła leży błona śluzowa z jednym rzędem walcowatych cholangiocytów. Te komórki są podobne do tworzących drobne przewody w głębi wątroby.\n\n## Pod nabłonkiem\nBlaszka właściwa, czyli luźna tkanka łączna tuż pod nabłonkiem, oraz błona podśluzowa są stosunkowo cienkie. Całość otacza niewielka warstwa mięśni gładkich.\n\n## Wyróżnik przewodu pęcherzykowego\nW niektórych jego obszarach leżą gruczoły śluzowe. Są śluzowe, a nie surowicze, i nie ciągną się na całej długości. To jedyna cecha, która odróżnia go od pozostałych dużych dróg; reszta ściany ma ten sam plan. Przewód ten łączy się z wątrobowym wspólnym, a nie z prawym czy lewym osobno.\n\n## Ku dołowi\nIm bliżej dwunastnicy, tym warstwa mięśniowa staje się grubsza. W ścianie brodawki dwunastniczej tworzy zwieracz, który reguluje dopływ żółci do jelita cienkiego.\n\n## Szczegóły na kolokwium\nTe przewody mają podśluzówkę, choć cienką; w ścianie pęcherzyka żółciowego takiej warstwy się nie wyróżnia. Nabłonek jest jednowarstwowy walcowaty, a nie wielorzędowy czy przejściowy. Mięśnie są gładkie, nie szkieletowe, i najsilniejsze na końcu drogi, nie przy wątrobie. Kierunek pogrubienia łatwo zapamiętać: ku jelitu.",
+  "punkty": [
+   "nabłonek jednowarstwowy walcowaty (cholangiocyty)",
+   "cienka blaszka właściwa i podśluzówka",
+   "cienka mięśniówka gładka",
+   "gruczoły śluzowe: niektóre obszary przewodu pęcherzykowego",
+   "grubsza ku dwunastnicy, zwieracz w brodawce"
+  ],
+  "tab": [
+   [
+    "Warstwa",
+    "Cecha"
+   ],
+   [
+    "nabłonek",
+    "jednowarstwowy walcowaty"
+   ],
+   [
+    "blaszka właściwa i podśluzówka",
+    "cienkie"
+   ],
+   [
+    "mięśniówka",
+    "cienka; grubsza przy dwunastnicy"
+   ],
+   [
+    "gruczoły śluzowe",
+    "tylko w niektórych obszarach pęcherzykowego"
+   ]
+  ],
+  "str": "368–369",
+  "polacz": [
+   "k-16-pecherzyk",
+   "k-16-banka",
+   "k-16-cholangiocyty"
+  ],
+  "swiat": "W bocznej ścianie duży otwór przewodu pęcherzykowego z drugą, ciemniejszą strużką; obie mieszają się i płyną w dół; przez ścianę prześwitują okrężne włókna mięśni, ku dołowi coraz gęstsze.",
+  "zast": [
+   "k-16-przewod-zolciowy",
+   "k-16-przewody-warstwy",
+   "k-16-przewod-pecherzykowy"
+  ]
+ },
+ {
+  "id": "k-16-cholangiocyty",
+  "zr": "J",
+  "kraina": "przewod-zolciowy",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Ściana przewodu z bliska",
+   "swiat": "zolc",
+   "u": 0.56
+  },
+  "t": "Cholangiocyty: nabłonek dróg żółci",
+  "la": "cholangiocyti",
+  "en": "Cholangiocytes",
+  "kr": "Cholangiocyty to komórki sześcienne lub walcowate, które jedną warstwą wyściełają wszystkie drogi żółci poza kanalikami żółciowymi. W pęcherzyku są walcowate i wyspecjalizowane w pobieraniu wody.",
+  "wi": "## Kto to\nTak nazywa się komórki nabłonka dróg żółciowych. Pojedyncza ich warstwa pokrywa od środka wszystkie przewody, którymi płynie żółć, a także pęcherzyk. Wyjątkiem są kanaliki żółciowe, zbudowane z samych błon hepatocytów. W przestrzeni wrotnej nabłonek otacza dodatkowo pochewka tkanki łącznej, a w drogach poza wątrobą także cienkie mięśnie gładkie.\n\n## Kształt na trasie\nW kanalikach Heringa są sześcienne. W przewodach międzypłacikowych sześcienne lub walcowate. W przewodach poza wątrobą są walcowate, czasem niskie aż do sześciennych, podobne do tych z drobnych rurek w miąższu. Wszystkie są więc do siebie podobne i różnią się głównie wysokością.\n\n## W pęcherzyku\nTutaj walcowate cholangiocyty mają dodatkową specjalność: wyciągają wodę z żółci, dzięki czemu staje się ona bardziej stężona. Mają tam mikrokosmki i wyraźne mitochondria, a między sobą duże przestrzenie.\n\n## Szczegóły na kolokwium\nSłowo „wszystkie” obejmuje także pęcherzyk, a jedynym wyjątkiem pozostają kanaliki. Warstwa jest zawsze jedna. Nabłonki wielowarstwowe pojawiają się w dużych przewodach ślinianek, ale nie w drogach żółciowych. Odpowiedź o komórkach płaskich również jest błędna: tu występują tylko sześcienne i walcowate.",
+  "punkty": [
+   "jedna warstwa: sześcienne lub walcowate",
+   "wszystkie drogi poza kanalikami",
+   "Hering: sześcienne",
+   "pęcherzyk: walcowate, pobierają wodę"
+  ],
+  "tab": [
+   [
+    "Odcinek",
+    "Cholangiocyty",
+    "Wokół"
+   ],
+   [
+    "kanalik żółciowy",
+    "brak",
+    "błony dwóch hepatocytów"
+   ],
+   [
+    "kanalik Heringa",
+    "sześcienne",
+    "blisko przestrzeni wrotnej"
+   ],
+   [
+    "przewód międzypłacikowy",
+    "sześcienne lub walcowate",
+    "pochewka tkanki łącznej"
+   ],
+   [
+    "przewody poza wątrobą",
+    "walcowate, bywają niskie",
+    "cienkie warstwy łączne i mięśnie gładkie"
+   ],
+   [
+    "pęcherzyk",
+    "walcowate, pobierają wodę",
+    "unaczyniona blaszka, cienkie mięśnie"
+   ]
+  ],
+  "str": "364, 368–369, 371",
+  "polacz": [
+   "k-16-pecherzyk-sciana",
+   "k-16-hering",
+   "k-16-przewod-zolciowy"
+  ],
+  "swiat": "Równy bruk z jednej warstwy niskich, wielokątnych komórek z okrągłymi jądrami; jedna lekko podświetlona, z podpisem „cholangiocyt”; bliżej pęcherzyka komórki stają się wyższe.",
+  "zast": [
+   "k-16-cholangiocyty"
+  ]
+ },
+ {
+  "id": "b-przewod-pecherzykowy",
+  "zr": "B",
+  "kraina": "przewod-pecherzykowy",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Na początku przewodu pęcherzykowego, od strony przewodu wspólnego",
+   "swiat": "pecherzyk",
+   "u": 0.88
+  },
+  "t": "Przewód pęcherzykowy – gdzie jesteś",
+  "la": "ductus cysticus",
+  "en": "Cystic duct",
+  "kr": "Prowadzi od szyjki pęcherzyka do przewodu wątrobowego, zwykle łącząc się z jego prawą stroną.",
+  "str": "III 329–330"
+ },
+ {
+  "id": "b-pecherzyk-zolciowy",
+  "zr": "B",
+  "kraina": "pecherzyk",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "Przy brzegu jeziora żółci",
+   "swiat": "pecherzyk",
+   "u": 0.8
+  },
+  "t": "Pęcherzyk żółciowy – gdzie jesteś",
+  "la": "vesica fellea",
+  "en": "Gallbladder",
+  "kr": "Leży na dolnej powierzchni wątroby, między płatem prawym a czworobocznym, a jego dno wystaje spod brzegu wątroby.",
+  "str": "III 325–326"
+ },
+ {
+  "id": "k-16-pecherzyk",
+  "zr": "J",
+  "kraina": "pecherzyk",
+  "miejsce": {
+   "typ": "zachylek",
+   "opis": "Wnętrze zbiornika nad jeziorem żółci",
+   "swiat": "pecherzyk",
+   "u": 0.7
+  },
+  "t": "Pęcherzyk i hormony z jelita",
+  "la": "vesica biliaris (fellea); cholecystokininum",
+  "en": "Gallbladder and cholecystokinin",
+  "kr": "Pęcherzyk mieści 30–50 ml zagęszczonej żółci. Do skurczu pobudza go cholecystokinina z komórek I jelita cienkiego, a sekretyna z komórek S wzmaga w nim wydzielanie wody i wodorowęglanów.",
+  "wi": "## Zbiornik\nPrzechowuje od 30 do 50 ml skoncentrowanej żółci i trzyma ją w gotowości. Dzięki temu dwunastnica może dostać większą porcję wtedy, gdy są w niej tłuszcze do strawienia. Po skurczu płyn rusza przewodem pęcherzykowym, a dalej żółciowym wspólnym do dwunastnicy.\n\n## Sygnał do opróżnienia\nMięśniówkę kurczy cholecystokinina (CCK). Uwalniają ją komórki enteroendokrynne jelita cienkiego, w tym dwunastnicy, oznaczane literą I. Ten sam hormon pobudza też trzustkę do wydzielania enzymów. Bodźcem dla komórek I są tłuszcze pokarmowe, które dotarły do jelita cienkiego.\n\n## Drugi hormon\nNa pęcherzyk działa również sekretyna, wytwarzana przez komórki S. Pobudza ona wydzielanie wody i jonów wodorowęglanowych, i to zarówno w trzustce, jak i właśnie w pęcherzyku żółciowym. Oba sygnały pochodzą więc z jelita, które w ten sposób steruje narządami leżącymi obok niego.\n\n## Szczegóły na kolokwium\nUsunięcie narządu bywa konieczne z powodu jego niedrożności lub przewlekłego stanu zapalnego. Żółć płynie wówczas z wątroby bezpośrednio do jelit, co pociąga za sobą kilka poważnych następstw dla przebiegu trawienia. Liter nie zamieniaj: I odpowiada za CCK i skurcz, S za sekretynę oraz wodę z wodorowęglanami.",
+  "punkty": [
+   "pojemność 30–50 ml",
+   "CCK z komórek I: skurcz i enzymy trzustki",
+   "sekretyna z komórek S: woda i HCO3−",
+   "usunięcie: niedrożność, przewlekłe zapalenie"
+  ],
+  "tab": [
+   [
+    "Hormon",
+    "Komórki",
+    "Działanie"
+   ],
+   [
+    "CCK",
+    "I",
+    "skurcz pęcherzyka, enzymy trzustki"
+   ],
+   [
+    "sekretyna",
+    "S",
+    "woda i HCO3− w trzustce i pęcherzyku"
+   ]
+  ],
+  "str": "334, 369, 371",
+  "polacz": [
+   "k-16-pecherzyk-sciana",
+   "k-16-zageszczanie",
+   "k-16-przewod-zolciowy"
+  ],
+  "swiat": "Baniasta komora zwężająca się ku wylotowi, na dnie jezioro ciemnozłotej żółci; ze ścianowych naczyń nadpływają świecące kropki hormonu i cała komora zaciska się, a jezioro jedną falą rusza ku przewodowi.",
+  "zast": [
+   "k-16-pecherzyk",
+   "k-16-cck"
+  ]
+ },
+ {
+  "id": "k-16-pecherzyk-sciana",
+  "zr": "J",
+  "kraina": "pecherzyk",
+  "miejsce": {
+   "typ": "warstwa",
+   "opis": "Ściana z prześwitującą plecionką mięśni",
+   "swiat": "pecherzyk",
+   "u": 0.55
+  },
+  "t": "Ściana pęcherzyka: co jest, czego brak",
+  "la": "tunicae vesicae felleae",
+  "en": "Gallbladder wall and mucosa",
+  "kr": "Ścianę pęcherzyka tworzą pofałdowana śluzówka z walcowatym nabłonkiem, cienka mięśniówka o pęczkach w kilku kierunkach oraz przydanka od strony wątroby lub surowicza na wolnej powierzchni.",
+  "wi": "## Od środka\nBłona śluzowa to jednowarstwowy nabłonek walcowaty i blaszka właściwa, bardzo dobrze unaczyniona. Układa się w liczne fałdy, które mocno powiększają powierzchnię. Najlepiej widać je, gdy narząd jest pusty. Nabłonek ten jest wyspecjalizowany w pobieraniu wody, a naczynia blaszki właściwej ją odbierają.\n\n## Mięśnie\nPod śluzówką leży cienka błona mięśniowa. Jej pęczki biegną w różnych kierunkach, a nie w dwóch porządnych warstwach, dzięki czemu skurcz ściska worek ze wszystkich stron i ułatwia jego opróżnienie.\n\n## Okrywa\nZewnętrzna warstwa zależy od sąsiedztwa. Tam, gdzie pęcherzyk styka się z wątrobą, jest to przydanka z tkanki łącznej. Na powierzchni odsłoniętej znajduje się błona surowicza. Idąc od światła, mijasz więc kolejno fałdy z nabłonkiem, tkankę pod nim, mięśnie i tkankę okrywającą.\n\n## Szczegóły na kolokwium\nW ścianie nie wyróżnia się błony podśluzowej, więc tym bardziej nie może być ona gruba. Surowicza nie pokrywa narządu w całości. Komórki nabłonka wytwarzają śluz, co widać po ziarnistościach przy ich szczycie. Pęcherzyk nie rozcieńcza więc żółci, lecz ją zagęszcza, pobierając z niej wodę, a nie całą zawartość.",
+  "punkty": [
+   "śluzówka: nabłonek walcowaty i unaczyniona blaszka właściwa",
+   "fałdy najlepiej widoczne w pustym",
+   "mięśnie cienkie, w kilku kierunkach",
+   "przydanka przy wątrobie, surowicza na wolnej stronie",
+   "brak podśluzówki; wydziela śluz"
+  ],
+  "tab": [
+   [
+    "Warstwa",
+    "Cecha"
+   ],
+   [
+    "śluzówka",
+    "fałdy, walcowaty nabłonek, naczynia"
+   ],
+   [
+    "mięśniówka",
+    "cienka, włókna w kilku kierunkach"
+   ],
+   [
+    "przydanka",
+    "od strony wątroby"
+   ],
+   [
+    "surowicza",
+    "powierzchnia wolna"
+   ]
+  ],
+  "str": "369–371",
+  "polacz": [
+   "k-16-pompy-sodowe",
+   "k-16-pecherzyk",
+   "k-16-cholangiocyty"
+  ],
+  "swiat": "Las wysokich, siatkowatych fałdów z drobnymi grudkami śluzu na grzbietach; pod śluzówką prześwituje skrzyżowana plecionka włókien mięśniowych, a po jednej stronie ciemnobrązowy zarys wątroby.",
+  "zast": [
+   "k-16-pecherzyk-sciana",
+   "k-16-pecherzyk-nablonek"
+  ]
+ },
+ {
+  "id": "k-16-zageszczanie",
+  "zr": "J",
+  "kraina": "pecherzyk",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Kamyki na dnie, obok jeziora żółci",
+   "swiat": "pecherzyk",
+   "u": 0.28
+  },
+  "t": "Kamienie żółciowe: dwa rodzaje",
+  "la": "cholelithiasis",
+  "en": "Gallstones",
+  "kr": "Kamienie powstają zwykle z żółci przeładowanej którymś składnikiem. Najczęstsze są cholesterolowe, a brązowe lub czarne pigmentowe biorą się z niesprzężonej bilirubiny, na przykład przy przewlekłej hemolizie.",
+  "wi": "## Skąd kamień\nOdciąganie wody w pęcherzyku zagęszcza wszystko, co zostaje w żółci, i bierze udział w powstawaniu kamieni. Kamica (cholelithiasis) rozwija się zwykle wtedy, gdy żółć już wcześniej zawiera nadmiar któregoś ze swoich prawidłowych składników. Złogi tworzą się w pęcherzyku albo w przewodach. Same w sobie są to zwykłe części żółci i dopiero ich nadmiar sprawia kłopot.\n\n## Cholesterolowe\nGdy żółć jest przesycona cholesterolem, mogą z niej wytrącać się kamienie cholesterolowe. To najczęstsza postać tej choroby. Ten lipid należy do stałych składników żółci i w pęcherzyku zagęszcza się razem z resztą.\n\n## Pigmentowe\nDrugi rodzaj ma barwę brązową lub czarną. Sprzyja mu nadmiar bilirubiny niesprzężonej, czyli pozbawionej glukuronianu. Taki nadmiar może wynikać z przewlekłej hemolizy, to znaczy długotrwałego rozpadu krwinek, jak w anemii sierpowatej.\n\n## Szczegóły na kolokwium\nSkutkiem kamieni może być niedrożność dróg żółciowych, ale częściej dochodzi do zapalenia pęcherzyka (cholecystitis), ostrego albo przewlekłego. Dwie typowe pułapki to zamiana bilirubiny niesprzężonej na sprzężoną oraz wskazanie kamieni pigmentowych jako najczęstszych. Cholesterol łącz więc ze słowem „najczęstsze”, a hemolizę z kamieniami pigmentowymi.",
+  "punkty": [
+   "nadmiar prawidłowych składników żółci",
+   "cholesterolowe: najczęstsze",
+   "pigmentowe: brązowe lub czarne, bilirubina niesprzężona",
+   "przewlekła hemoliza, np. anemia sierpowata",
+   "częściej zapalenie niż niedrożność"
+  ],
+  "tab": [
+   [
+    "Kamień",
+    "Nadmiar",
+    "Cecha"
+   ],
+   [
+    "cholesterolowy",
+    "cholesterol",
+    "najczęstszy"
+   ],
+   [
+    "pigmentowy",
+    "niesprzężona bilirubina",
+    "brązowy lub czarny"
+   ]
+  ],
+  "str": "370",
+  "polacz": [
+   "k-16-pompy-sodowe",
+   "k-16-bilirubina",
+   "k-16-pecherzyk"
+  ],
+  "swiat": "Przejrzyste kropelki odrywają się od jeziora i znikają w ścianie, żółć za nimi ciemnieje; w spokojnym kącie leżą gładkie żółtawe i ciemnobrązowe kamyki, jeden toczy się ku wylotowi i wraca.",
+  "zast": [
+   "k-16-zageszczanie",
+   "k-16-kamica"
+  ]
+ },
+ {
+  "id": "k-16-pompy-sodowe",
+  "zr": "J",
+  "kraina": "nablonek-pecherzyka",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Boczne błony pełne pomp, mitochondria za ścianą",
+   "swiat": "nablonek",
+   "s": 27
+  },
+  "t": "Jak nabłonek wyciąga wodę z żółci",
+  "la": "antlia natrii; spatia intercellularia",
+  "en": "Sodium pumps and the path of water",
+  "kr": "Pompy Na+ w błonie podstawno-bocznej nabłonka pęcherzyka usuwają sód, a woda z żółci podąża biernie. Z dużych przestrzeni między komórkami szybko zabierają ją włośniczki blaszki właściwej. Przy szczycie komórek leżą ziarnistości ze śluzem.",
+  "wi": "## Wyposażenie\nNa szczycie komórek sterczą mikrokosmki, a w cytoplazmie widać liczne, wyraźne mitochondria. Błony boczne i podstawne są pofałdowane, a między sąsiadkami leżą duże przestrzenie. Taki zestaw cech wskazuje na czynny transport, potrzebny do zagęszczania żółci. U szczytu widać też rozproszone ziarnistości ze śluzem.\n\n## Dwa kroki\nNajpierw działają pompy sodowe w błonie podstawno-bocznej, czyli po bokach i od spodu komórki. Usuwają one jony Na+ na zewnątrz, a energię dają im mitochondria. Dopiero w następstwie woda przemieszcza się z żółci biernie, już bez własnej pompy.\n\n## Trasa wody\nZe światła pęcherzyka woda wchodzi przez mikrokosmki, a wychodzi przez pofałdowane boki do przestrzeni międzykomórkowych. Tam nie zalega: szybko odbierają ją włośniczki blaszki właściwej, tuż pod nabłonkiem.\n\n## Szczegóły na kolokwium\nCzynny jest ruch jonów, bierny ruch wody. Pompy leżą w błonie podstawno-bocznej, a nie w szczytowej, na której są mikrokosmki. Kluczowym jonem jest sód. Wodę odbierają naczynia blaszki właściwej, a nie mięśniówki czy przydanki. Porównanie: przewód prążkowany ślinianki też ma fałdy błony z mitochondriami, lecz tam skutkiem jest lekko hipotoniczna ślina, a w pęcherzyku ubytek wody z żółci.",
+  "punkty": [
+   "mikrokosmki i mitochondria = czynny transport",
+   "pompy Na+ w błonie podstawno-bocznej",
+   "woda idzie biernie za sodem",
+   "duże przestrzenie międzykomórkowe",
+   "odbiór: włośniczki blaszki właściwej",
+   "ziarnistości śluzu przy szczycie"
+  ],
+  "tab": [
+   [
+    "Element",
+    "Rola"
+   ],
+   [
+    "mikrokosmki",
+    "pobieranie wody"
+   ],
+   [
+    "pompy Na+",
+    "czynne usuwanie sodu"
+   ],
+   [
+    "mitochondria",
+    "energia dla pomp"
+   ],
+   [
+    "przestrzenie między komórkami",
+    "przyjmują wodę"
+   ],
+   [
+    "włośniczki blaszki właściwej",
+    "szybko ją zabierają"
+   ]
+  ],
+  "str": "354, 369–370",
+  "polacz": [
+   "k-16-zageszczanie",
+   "k-16-pecherzyk-sciana",
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "Gęsty dywan krótkich paluszków kołysanych prądem, krople wsiąkają między nie; niżej po bokach falujące błony z migającymi niebieskawymi punktami pomp, a za nimi podłużne czerwonawe mitochondria; dalej szeroka, kręta szczelina między komórkami, którą woda spływa ku naczyniu z krwinkami za delikatną błoną.",
+  "zast": [
+   "k-16-pecherzyk-mikrokosmki",
+   "k-16-pompy-sodowe",
+   "k-16-przestrzenie-miedzykomorkowe",
+   "k-16-naczynia-blaszki"
+  ]
+ },
+ {
+  "id": "b-banka",
+  "zr": "B",
+  "kraina": "brodawka",
+  "miejsce": {
+   "typ": "wejscie",
+   "opis": "U wejścia do bańki od strony przewodu",
+   "swiat": "zolc"
+  },
+  "t": "Uchyłek (bańka) Vatera – gdzie jesteś",
+  "la": "ampulla hepatopancreatica (diverticulum Vateri)",
+  "en": "Hepatopancreatic ampulla",
+  "kr": "Tkwi w tylno-przyśrodkowej ścianie części zstępującej dwunastnicy, tuż przed ujściem na brodawce większej.",
+  "str": "III 325"
+ },
+ {
+  "id": "k-16-banka",
+  "zr": "J",
+  "kraina": "brodawka",
+  "miejsce": {
+   "typ": "zachylek",
+   "opis": "Zbiornik z dwoma ujściami, przed zwieraczem",
+   "swiat": "zolc"
+  },
+  "t": "Bańka i zwieracz na brodawce",
+  "la": "ampulla hepatopancreatica; musculus sphincter ampullae hepatopancreaticae",
+  "en": "Hepatopancreatic ampulla and sphincter",
+  "kr": "Przewód żółciowy wspólny i główny trzustkowy łączą się w bańce, która uchodzi na brodawce większej Vatera. Mięśnie brodawki tworzą zwieracz, a dodatkowy przewód trzustkowy kończy się na mniejszej.",
+  "wi": "## Wspólna brama\nPrzewód żółciowy wspólny i główny przewód trzustkowy spotykają się w bańce wątrobowo-trzustkowej. Ta wnika do dwunastnicy w brodawce większej, zwanej brodawką Vatera. Żółć i sok trzustkowy mieszają się więc jeszcze przed wejściem do światła jelita. Przewód główny biegnie przez całą trzustkę i niesie do bańki sok z enzymami trawiennymi.\n\n## Zwieracz\nMięśnie gładkie, wyżej skąpe, w obrębie brodawki dwunastniczej tworzą zwieracz. Reguluje on przepływ żółci do jelita cienkiego: od jego stanu zależy, kiedy płyn może wypłynąć. Mięśniówka grubieje już wcześniej, gdy przewód zbliża się do dwunastnicy, a na samym końcu przybiera postać pierścienia.\n\n## Drugie wyjście\nTrzustka ma jeszcze przewód dodatkowy. Ten nie uchodzi przez bańkę, lecz otwiera się osobno, na brodawce mniejszej dwunastnicy. Jest więc druga, niezależna droga soku trzustkowego do dwunastnicy.\n\n## Szczegóły na kolokwium\nKamienie żółciowe mogą wywołać ostre zapalenie trzustki (osobna karta przy trzustce). Zapamiętaj pary: brodawka większa to bańka i oba płyny, mniejsza to sam przewód dodatkowy. Bańka powstaje z przewodu żółciowego i głównego trzustkowego, a nie pęcherzykowego i dodatkowego.",
+  "punkty": [
+   "bańka: żółciowy wspólny + główny trzustkowy",
+   "brodawka większa (Vatera)",
+   "zwieracz reguluje przepływ żółci",
+   "przewód dodatkowy: brodawka mniejsza",
+   "kamienie mogą wywołać zapalenie trzustki"
+  ],
+  "tab": [
+   [
+    "Brodawka",
+    "Co uchodzi"
+   ],
+   [
+    "większa (Vatera)",
+    "bańka: żółć i sok z przewodu głównego"
+   ],
+   [
+    "mniejsza",
+    "przewód trzustkowy dodatkowy"
+   ]
+  ],
+  "str": "357, 359, 369",
+  "polacz": [
+   "k-16-przewod-zolciowy",
+   "k-16-pecherzyk"
+  ],
+  "swiat": "Rozszerzona komora, z dwóch otworów płyną złota i jasnoniebieska struga, wirują i łączą się; przy wyjściu gruby pierścień gładkich włókien rytmicznie się rozluźnia i zaciska.",
+  "zast": [
+   "k-16-banka",
+   "k-16-zwieracz"
+  ]
+ },
+ {
+  "id": "k-16-przypadek-slinianka",
+  "zr": "J",
+  "kraina": "przewod-prazkowany",
+  "miejsce": {
+   "typ": "sciana",
+   "opis": "Przewód prążkowany przyusznicy, między prążkami a resorpcją",
+   "swiat": "gr-przyuszny",
+   "u": 0.52
+  },
+  "t": "Gdy zapalenie niszczy przyusznicę",
+  "la": "ductus striatus",
+  "en": "Loss of acini and striated ducts",
+  "kr": "Gdy zapalenie niszczy przyusznicę, utrata pęcherzyków odbiera wodnistą ślinę, a utrata przewodów prążkowanych najbardziej zaburza wchłanianie jonów sodu. Skutkiem jest między innymi suchość w ustach.",
+  "wi": "## Gdy znikają pęcherzyki\nPrzyusznica składa się tylko z pęcherzyków surowiczych. To one dają wodnisty płyn z α-amylazą i białkami bogatymi w prolinę. Gdy giną, śliny powstaje za mało i pojawia się suchość w ustach, czyli kserostomia.\n\n## Gdy znikają przewody prążkowane\nBudują je walcowate komórki z fałdami błony podstawno-bocznej i rzędami mitochondriów, widocznymi jako prążki. Odzyskują one z pierwotnej śliny jony sodu, przez co płyn staje się lekko hipotoniczny. Po ich zniszczeniu najbardziej zawodzi właśnie wchłanianie Na+.\n\n## Jak to wygląda w chorobie\nW tkance łącznej między płacikami widać nacieki zapalne, a uszkodzone są naraz pęcherzyki i przewody prążkowane. Gruczoł bywa obrzęknięty. Takiemu zapaleniu mogą towarzyszyć suche oczy, utrata smaku, trudne połykanie, bóle stawów i przeciwciała we krwi: przeciwjądrowe (ANA) oraz czynnik reumatoidalny.\n\n## Szczegóły na kolokwium\nPrzewody ślinianek odzyskują duże ilości sodu i chlorków, ale przy zniszczeniu prążkowanych wskazuje się przede wszystkim sód, a nie wapń czy wodorowęglany. Rozdziel dwa skutki: brak płynu to wina pęcherzyków, zły skład jonowy to wina przewodów. Suche usta mogą mieć też inne przyczyny: świnkę, napromieniowanie i niektóre leki, na przykład przeciwhistaminowe.",
+  "punkty": [
+   "giną pęcherzyki → mniej wodnistej śliny",
+   "giną przewody prążkowane → zaburzone wchłanianie Na+",
+   "przewód prążkowany: fałdy błony i mitochondria",
+   "w biopsji nacieki zapalne między płacikami",
+   "przyusznica: tylko pęcherzyki surowicze"
+  ],
+  "str": "351, 354, 372",
+  "polacz": [
+   "k-16-przewody-prazkowane"
+  ],
+  "swiat": "Odcinek przewodu prążkowanego z przygasłymi prążkami; przy ścianie kilka jasnych komórek zapalnych; kuleczki sodu przepływają dalej zamiast wsiąkać w ścianę; spokojnie, bez grozy.",
+  "zast": [
+   "k-16-przypadek-slinianka"
+  ],
+  "tab": [
+   [
+    "Co ginie",
+    "Co przestaje działać"
+   ],
+   [
+    "pęcherzyki surowicze",
+    "wodnista ślina z α-amylazą"
+   ],
+   [
+    "przewody prążkowane",
+    "odzyskiwanie Na+ ze śliny"
+   ]
+  ]
+ },
+ {
+  "id": "k-16-przypadek-zoltaczka",
+  "zr": "J",
+  "kraina": "siateczka-gladka",
+  "miejsce": {
+   "typ": "spokojne",
+   "opis": "komora sprzęgania, przy ścianie"
+  },
+  "t": "Żółtaczka przy rozbitych płacikach",
+  "la": "icterus",
+  "en": "Jaundice in disorganised lobules",
+  "kr": "Gdy zwłóknienie rozbija układ płacików, hepatocyty tracą właściwe położenie i orientację. Wydalanie bilirubiny do żółci zawodzi i pojawia się żółtaczka, widoczna między innymi jako zażółcenie twardówek (białek oczu).",
+  "wi": "## Po co hepatocytowi kierunek\nHepatocyt ma dwie różne strony. Tą zwróconą do sinusoidu pobiera bilirubinę, która przypływa z albuminą. Drugą, stykającą się z sąsiednim hepatocytem, oddaje do kanalika gotowy glukuronian. Komórka musi więc leżeć we właściwym miejscu blaszki i być właściwie ustawiona.\n\n## Co robi zwłóknienie\nNadmiar tkanki łącznej burzy układ płacików. Hepatocyty tracą swoje miejsce i orientację, więc droga od krwi do kanalika się rwie. Żółtaczka może powstać już przez samo nieprawidłowe wydalanie glukuronianu bilirubiny, a nie tylko wtedy, gdy glukuronian w ogóle nie powstaje.\n\n## Co widać\nZażółcone wydają się twardówki. W surowicy przybywa bilirubiny (prawidłowo jest jej od 0,3 do 1,9 mg/dl), a w badaniach może być też podwyższona aktywność aminotransferazy AST.\n\n## Szczegóły na kolokwium\nO żółtaczce decyduje tu ustawienie hepatocytów, a nie żył środkowych, komórek Kupffera, przestrzeni okołozatokowych czy połączeń sinusoidów. Porównaj z noworodkiem: u niego zawodzi słabo rozwinięta siateczka gładka, czyli sprzęganie, a tutaj architektura. Objaw jest ten sam, ale przyczyna inna, i właśnie o tę różnicę najłatwiej zapytać. Pobieranie bilirubiny należy do strony sinusoidalnej, a oddawanie do szczytowej.",
+  "punkty": [
+   "hepatocyt ma stronę krwi i stronę żółci",
+   "zwłóknienie rozbija płaciki i ustawienie komórek",
+   "bilirubina źle trafia do kanalików → żółtaczka",
+   "norma bilirubiny: od 0,3 do 1,9 mg/dl",
+   "może rosnąć także aktywność AST"
+  ],
+  "str": "362, 367, 372",
+  "polacz": [
+   "k-16-marskosc",
+   "k-16-wymiana",
+   "k-16-bilirubina"
+  ],
+  "swiat": "Od środka komórki: kanalik urywa się w pół drogi, złote krople bilirubiny zawracają ku stronie zatoki; za błoną widać grube, włókniste pasma rozpychające sąsiadów.",
+  "zast": [
+   "k-16-przypadek-zoltaczka"
+  ],
+  "kraina_stara": "hepatocyt",
+  "tab": [
+   [
+    "Żółtaczka",
+    "Co zawodzi"
+   ],
+   [
+    "noworodków",
+    "słabo rozwinięta siateczka gładka"
+   ],
+   [
+    "przy rozbitych płacikach",
+    "położenie i orientacja hepatocytów"
+   ]
+  ]
+ },
+ {
+  "id": "k-16-przypadek-gierke",
+  "zr": "J",
+  "kraina": "hepatocyt",
+  "miejsce": {
+   "typ": "komorka",
+   "opis": "Góra ziaren glikogenu obok zwykłych rozetek",
+   "swiat": "hepatocyt",
+   "s": 20
+  },
+  "t": "Choroba von Gierkego: coraz więcej glikogenu",
+  "la": "morbus von Gierke",
+  "en": "Von Gierke disease",
+  "kr": "W chorobie von Gierkego brakuje glukozo-6-fosfatazy. Dziecko ma powiększone wątrobę i nerki, hipoglikemię i zahamowany wzrost, a w hepatocytach gromadzą się ziarna glikogenu, których przybywa wraz z chorobą.",
+  "wi": "## Magazyn w normie\nHepatocyt pobiera glukozę z przestrzeni okołozatokowej i odkłada ją w ziarnach glikogenu tylko na pewien czas. Gdy organizm potrzebuje cukru, proces się odwraca. W cytoplazmie takie ziarna to drobne, elektronowo gęste skupiska.\n\n## Brakujący enzym\nW chorobie von Gierkego niedobór dotyczy jednego enzymu, a jest nim glukozo-6-fosfataza. Nazwę enzymu trzeba znać dokładnie, bo w pytaniu łatwo ją podmienić na katalazę z peroksysomów albo transferazę glukuronylową z siateczki gładkiej.\n\n## Skutki\nW miarę trwania choroby w hepatocytach przybywa ziaren glikogenu. Powiększają się wątroba i nerki, a we krwi cukru jest za mało (hipoglikemia). U chorego dziecka widać też zahamowany wzrost i zaburzony rozwój. Przybywa więc tego, co normalnie odkłada się tylko na pewien czas.\n\n## Szczegóły na kolokwium\nSprzeczność, która ułatwia zapamiętanie: dużo cukru zamkniętego w magazynie, mało we krwi. Gromadzi się glikogen, a nie tłuszcz jak w stłuszczeniu; nie przybywa też rybosomów ani mitochondriów. Powiększenie dotyczy dwóch narządów, wątroby i nerek. Brakującym enzymem jest fosfataza, a nie transferaza glukuronylowa, która dotyczy bilirubiny.",
+  "punkty": [
+   "niedobór glukozo-6-fosfatazy",
+   "duża wątroba i nerki",
+   "hipoglikemia, zahamowany wzrost",
+   "w hepatocytach: ziarna glikogenu"
+  ],
+  "str": "366, 372",
+  "polacz": [
+   "k-16-glikogen",
+   "k-16-rer"
+  ],
+  "swiat": "Obok zwykłych rozetek glikogenu wznosi się hałda ziaren, która rośnie i spycha inne organella; maskotka może przez nią brnąć jak przez basen z kulkami.",
+  "zast": [
+   "k-16-przypadek-gierke"
+  ]
+ }
+]

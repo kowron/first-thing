@@ -1,0 +1,8 @@
+// Rdzeń kręgowy, zgrubienie lędźwiowe: szerokie rogi, tyle samo istoty szarej co białej. Własny rysunek; porównane z ryc. 58 (t. IV, s. 73).
+import { rdzen } from './_rdzen.js';
+export default rdzen({
+  id: 'rdzen-ledzwiowy', orient: ['rog-tylny-rdzenia-kregowego', 'rog-przedni-rdzenia-kregowego', 'sznur-boczny', 'kanal-srodkowy-rdzenia-kregowego'], nazwa: 'Rdzeń, część lędźwiowa', poziom: 'zgrubienie lędźwiowe', la: 'pars lumbalis', str: '73, 106', siatka: .5, bez: ['jadro-krzyzowe-przywspolczulne', 'jadro-posrednio-boczne', 'rog-boczny-rdzenia-kregowego', 'peczek-klinowaty', 'przegroda-szyjna-posrednia', 'bruzda-posrednia-tylna', 'jadro-czesci-rdzeniowej-nerwu-dodatkowego', 'droga-korowo-rdzeniowa-przednia', 'droga-rdzeniowo-mozdzkowa-tylna', 'jadro-piersiowe', 'peczek-miedzypeczkowy', 'twor-siatkowaty-rdzenia-kregowego'],
+  obrys: [[0, -66], [5, -70], [18, -74], [38, -74], [57, -68], [64, -62], [78, -47], [88, -22], [91, 4], [87, 30], [75, 52], [56, 67], [36, 75], [18, 78], [8, 75], [4, 67], [3, 55], [3, 40], [2.6, 27], [0, 23]],
+  szara: [[0, -6], [9, -7], [16, -12], [21, -22], [26, -34], [32, -46], [41, -56], [51, -60], [59, -54], [59, -44], [53, -32], [48, -21], [46, -11], [50, -3], [60, 3], [70, 12], [75, 24], [74, 37], [66, 48], [54, 53], [46, 51], [40, 48], [34, 49], [27, 46], [21, 38], [17, 26], [12, 14], [0, 10]],
+  dodaj: { 'peczek-smukly': { n: 'pęczek smukły', a: 'cz', k: [[1.5, -70], [5, -76], [22, -81], [47, -79], [61, -73], [55, -66], [44, -53], [34, -39], [25, -24], [14, -10], [1.5, -6]], w: [24, -58] }, 'droga-korowo-rdzeniowa-boczna': { n: 'droga korowo-rdzeniowa boczna', a: 'ru', k: [[74, -54], [90, -52], [108, -34], [114, -14], [100, -6], [82, -10], [68, -22], [66, -40]], w: [92, -30] } },
+});

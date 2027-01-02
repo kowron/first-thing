@@ -1,0 +1,79 @@
+{
+ "pokrycie_proc": 98.9,
+ "jak_liczone": "Skany pdf 366–371 (s. 355–360) czytane od nowa; trzustka to s. 355–359 (zlecenie podawało 354–358: s. 354 to jeszcze ślinianki, a regulacja wydzielania jest na s. 359). Lista 92 faktów: 3 to dane techniczne zdjęć (F082, F085, F092) bez karty – zostaje 89, wszystkie obecne w kartach (89/89 = 100%; wobec całej listy 89/92 = 96,7%). Surowo, bez F064 oddanego w karcie bez zastrzeżenia „część zewnątrzwydzielnicza”: 88/89 = 98,9%. Faktów brakujących na liście nie znalazłem (ryc. 16-6 należy do części E). Liczby i nazwy (1,5 l; enzymy i zymogeny; CCK, sekretyna) zgodne. Ciągów ≥5 słów z Junqueiry w kartach tylko terminy i wyliczenia. Tabliczki B sprawdzone ze skanami Bochenka III s. 252, 335–341.",
+ "flagi": [
+  {
+   "id": "k-16-trzustka-regulacja",
+   "co": "[błąd merytoryczny, średni] kr „Trzustką sterują głównie dwa hormony…”, tytuł i wi nie mówią, że chodzi tylko o część zewnątrzwydzielniczą (wydzielanie soku). Czytelnik zrozumie, że CCK i sekretyna sterują całą trzustką, także wyspami. Lista J16-F064 ma to dobrze. Poprawić np.: „Wydzielaniem soku trzustkowego sterują głównie…”; w wi: „że czas na sok”.",
+   "ksiazka": "Dwa hormony polipeptydowe z jelita cienkiego (i włókna przywspółczulne) regulują aktywność zewnątrzwydzielniczą trzustki.",
+   "strona": "359"
+  },
+  {
+   "id": "k-16-ochrona-samotrawienie",
+   "co": "[błąd merytoryczny w opisie świata, średni] pole swiat: „Któreś ziarno pęka za wcześnie… kuleczki inhibitora z tego samego ziarna…”, a karta stoi we wstawce. W przewodzie nie ma ziaren zymogenu; są w szczytowej części komórek pęcherzykowych. Przenieść obraz do pęcherzyka albo pokazać inhibitor i enzym już wylane i niesione wstawką.",
+   "ksiazka": "Ziarna zymogenu leżą w komórkach pęcherzykowych; inhibitor trypsyny jest pakowany do ziarnistości z trypsynogenem; wstawkę wyściela nabłonek płaski lub niski sześcienny.",
+   "strona": "356–357"
+  },
+  {
+   "id": "k-16-przewody-miedzyplacikowe",
+   "co": "[przekręcenie, drobne] kr: „To większy przewód między płacikami”, wi tuż obok: „mniejszy przewód biegnący w tkance łącznej” – wygląda na sprzeczność. W wi napisać „boczny przewód, większy od wewnątrzpłacikowych, mniejszy od głównego”.",
+   "ksiazka": "Przewody międzypłacikowe są większe od wewnątrzpłacikowych i uchodzą do przewodu głównego.",
+   "strona": "356–357"
+  },
+  {
+   "id": "b-brodawka-mniejsza",
+   "co": "[zdanie przepisane + pominięte zastrzeżenie, drobne] kr powtarza słowo w słowo „2–3 cm powyżej i nieco do przodu od brodawki większej” i pomija, że tej brodawki nie ma u każdego. Przeredagować, np.: „Zwykle (choć nie zawsze) jest; siedzi w części zstępującej dwunastnicy, trochę wyżej i bardziej z przodu niż większa, o 2–3 cm”.",
+   "ksiazka": "Bochenek III 252: brodawka mniejsza występuje „bardzo często” (nie zawsze); zacytowany zwrot o położeniu jest w Bochenku dosłownie (III 252 i 341).",
+   "strona": "III 252, 341"
+  },
+  {
+   "id": "k-20-wyspy-gdzie",
+   "co": "[zdublowane id] ta sama karta istnieje w karty16_F.json (szkic) i karty16_W.json (pełniejsza, inne kr). Usunąć z F albo pilnować, by W było importowane po F. Fakty J16-F078 i F079 wersja W zawiera.",
+   "ksiazka": "Wyspy leżą wśród pęcherzyków; opis pełny w rozdz. 20.",
+   "strona": "356–358"
+  },
+  {
+   "id": "k-20-wyspa",
+   "co": "[zdublowane id] jak wyżej: karta w F i w W; zostać powinna W. Dodatkowo szkic F mówi graczowi „Junqueira odkłada do rozdziału… dwudziestego” – uwaga redakcyjna, nie treść (odpada razem ze szkicem). Fakty J16-F014–F016 wersja W zawiera.",
+   "ksiazka": "Komórki dokrewne w skupiskach różnej wielkości; wyspy opisane w rozdz. 20.",
+   "strona": "356"
+  },
+  {
+   "id": "k-16-trzustka",
+   "co": "[znacznik źródła, drobne] str „355”, a treść wi o większej części zewnątrzwydzielniczej, pęcherzykach i wyspach jest ze s. 356. Dać „355–356”.",
+   "ksiazka": "Na s. 355 tylko: gruczoł mieszany, enzymy i hormony; reszta na s. 356.",
+   "strona": "355–356"
+  },
+  {
+   "id": "k-16-komorki-srodpecherzykowe",
+   "co": "[znacznik źródła, drobne] str „356”, a zdanie o wodorowęglanach z komórek śródpęcherzykowych i podnoszeniu pH pochodzi ze s. 357–358. Dać „356–358”.",
+   "ksiazka": "Wodorowęglany wydzielane przez komórki śródpęcherzykowe i wstawek – s. 357 (ochrona przed samotrawieniem) i ryc. 16-9b na s. 358.",
+   "strona": "356–358"
+  },
+  {
+   "id": "k-16-pecherzyk-trzustkowy",
+   "co": "[znacznik źródła, drobne] zdanie o komórkach mioepitelialnych ślinianek, których skurcz wyciska wydzielinę, nie pochodzi ze s. 356; dopisać stronę ze ślinianek albo rozdz. 4.",
+   "ksiazka": "S. 356 mówi tylko, że pęcherzyki trzustki nie mają komórek mioepitelialnych; czynność tych komórek opisano przy śliniankach i w rozdz. 4.",
+   "strona": "356"
+  },
+  {
+   "id": "k-16-blona-podstawna-trzustki",
+   "co": "[język, drobne] „droga wyprowadziła na jego zewnętrzną stronę” – brakuje „cię”.",
+   "ksiazka": "–",
+   "strona": "356"
+  },
+  {
+   "id": "k-16-wodoroweglany",
+   "co": "[brak pola, drobne] la jest puste (kontrakt: tytuł, la, en). Np. „bicarbonas” albo „succus pancreaticus – hydrogenocarbonates”, zgodnie z zapisem w atlasie.",
+   "ksiazka": "–",
+   "strona": "356"
+  },
+  {
+   "id": "k-16-przewod-trzustkowy",
+   "co": "[uproszczenie, drobne] „Spływa tu sok z całego gruczołu” – obok jest przewód dodatkowy, który odbiera część głowy. Lepiej „z prawie całego gruczołu”.",
+   "ksiazka": "Dwa przewody trzustkowe (ryc. 16-7a); Bochenek III 341: dodatkowy zbiera z przedniej i górnej części głowy.",
+   "strona": "357"
+  }
+ ],
+ "braki": []
+}

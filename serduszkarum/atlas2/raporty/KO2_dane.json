@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "o-zachylek-zebrowo-przeponowy",
+  "pole": "i",
+  "jest": "Sierpowata szczelina między opłucną żebrową a przeponową od nasady wyrostka mieczykowatego do Th12; najgłębszy nieco ku tyłowi od linii pachowej; dno – dolna granica opłucnej; nawet w głębokim wdechu zwykle niecałkowicie wypełniony. Głębokość zmniejsza się do przodu i ku tyłowi (w linii przymostkowej ok. 2 cm). Dwie części: górna – przestrzeń dopełniająca, w którą płuco wsuwa się we wdechu; dolna – opłucna przeponowa i żebrowa stykają się, przedzielone tylko włosowatą szczeliną, w którą płuco przeważnie nie zstępuje.",
+  "ma_byc": "Sierpowata szczelina między opłucną żebrową a przeponową od nasady wyrostka mieczykowatego do Th12; najgłębszy (ok. 8–9 cm) nieco ku tyłowi od linii pachowej; dno – dolna granica opłucnej; nawet w głębokim wdechu zwykle niecałkowicie wypełniony. Głębokość zmniejsza się do przodu i ku tyłowi (w linii przymostkowej ok. 2 cm, przy kręgosłupie ok. 3 cm). Dwie części: górna – przestrzeń dopełniająca, w którą płuco wsuwa się we wdechu; dolna – opłucna przeponowa i żebrowa stykają się, przedzielone tylko włosowatą szczeliną, w którą płuco przeważnie nie zstępuje.",
+  "strona": "143",
+  "rodzaj": "tresc"
+ },
+ {
+  "id": "o-dolna-linia-graniczna",
+  "pole": "i",
+  "jest": "W linii sutkowej – 7. przestrzeń międzyżebrowa, w linii pachowej – 9. przestrzeń (10. żebro), w linii łopatkowej – 11. żebro, do kręgosłupa na wysokości Th12; po lewej nieco niżej. Z tyłu krzyżuje 11. i 12. żebro.",
+  "ma_byc": "Od przyczepu mostkowego 6. chrząstki żebrowej (po lewej nieco bardziej bocznie). W linii sutkowej – 7. przestrzeń międzyżebrowa, w linii pachowej – 9. przestrzeń (10. żebro), w linii łopatkowej – 11. żebro, do kręgosłupa na wysokości Th12; po lewej nieco niżej. Z tyłu krzyżuje 11. i 12. żebro.",
+  "strona": "152",
+  "rodzaj": "tresc"
+ },
+ {
+  "id": "o-szczelina-skosna",
+  "pole": "i",
+  "jest": "W obu płucach: z tyłu na wysokości wyrostka kolczystego Th3 – krzyżuje brzeg tylny ok. 6 cm poniżej szczytu (linia międzygrzebieniowa, wysokość rozdwojenia tchawicy), ku dołowi i do przodu do brzegu dolnego w linii przymostkowej na 6. żebrze; na powierzchni śródpiersiowej rozpoczyna się na górno-tylnym brzegu wnęki, a kończy na jej dolnym brzegu (opis płuca lewego; na prawym przebiega na ogół podobnie).",
+  "ma_byc": "W obu płucach: z tyłu na wysokości wyrostka kolczystego Th3 – krzyżuje brzeg tylny ok. 6 cm poniżej szczytu (linia międzygrzebieniowa, wysokość rozdwojenia tchawicy), ku dołowi i do przodu do brzegu dolnego w linii przymostkowej na 6. żebrze; na powierzchni śródpiersiowej rozpoczyna się na górno-tylnym brzegu wnęki, a kończy na jej dolnym brzegu (opis płuca lewego; na prawym przebiega na ogół podobnie). W rzucie na klatkę: od wyrostka kolczystego Th3 wzdłuż 4. żebra, linia pachowa – 4. przestrzeń międzyżebrowa, linia sutkowa – 5. przestrzeń, linia przymostkowa – chrząstka 6. żebra.",
+  "strona": "105–106, 154–155",
+  "rodzaj": "tresc"
+ },
+ {
+  "id": "o-szczelina-pozioma",
+  "pole": "i",
+  "jest": "Tylko w płucu prawym, odgałęzienie szczeliny skośnej: od linii pachowej środkowej do przodu równolegle do 4. żebra; przecina brzeg przedni na poziomie końca mostkowego 4. chrząstki żebrowej; na powierzchni śródpiersiowej do przedniego brzegu wnęki. Szczególnie zmienna.",
+  "ma_byc": "Tylko w płucu prawym, odgałęzienie szczeliny skośnej: od linii pachowej środkowej (4. przestrzeń międzyżebrowa) do przodu mniej więcej wzdłuż 4. żebra; przecina brzeg przedni na poziomie końca mostkowego 4. chrząstki żebrowej; na powierzchni śródpiersiowej do przedniego brzegu wnęki. Szczególnie zmienna.",
+  "strona": "106, 155",
+  "rodzaj": "tresc"
+ },
+ {
+  "id": "o-brzeg-przedni",
+  "pole": "i",
+  "jest": "Cienki, prawie ostry, krótki; po prawej prawie pionowy, po lewej z wcięciem sercowym. Podczas wdechu wypełnia zachyłek żebrowo-śródpiersiowy przedni (po lewej poniżej 4. żebra niecałkowicie).",
+  "ma_byc": "Cienki, prawie ostry, krótki; po prawej prawie pionowy, po lewej z wcięciem sercowym. W rzucie (wydech): prawy – wzdłuż prawego brzegu mostka od 2. do 6. chrząstki żebrowej; lewy – nieco przyśrodkowo od brzegu mostka do 4. chrząstki, dalej wcięciem sercowym do 6. chrząstki. Podczas wdechu wypełnia zachyłek żebrowo-śródpiersiowy przedni (po lewej poniżej 4. żebra niecałkowicie).",
+  "strona": "95, 152–154",
+  "rodzaj": "tresc"
+ },
+ {
+  "id": "o-uklad-oddechowy",
+  "pole": "s",
+  "jest": "1–2",
+  "ma_byc": "2–3",
+  "strona": "2–3",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-drogi-gorne",
+  "pole": "s",
+  "jest": "2, 4–5",
+  "ma_byc": "2–4",
+  "strona": "2–4",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-drogi-dolne",
+  "pole": "s",
+  "jest": "2",
+  "ma_byc": "2–3",
+  "strona": "2–3",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tchawica",
+  "pole": "s",
+  "jest": "66, 69",
+  "ma_byc": "67–70, 81",
+  "strona": "67–70, 81",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-czesc-piersiowa",
+  "pole": "s",
+  "jest": "78, 81",
+  "ma_byc": "78–79",
+  "strona": "78–79",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-chrzastki-tchawicze",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71–72",
+  "strona": "71–72",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wiezadla-obraczkowe",
+  "pole": "s",
+  "jest": "73, 81",
+  "ma_byc": "72, 81",
+  "strona": "72, 81",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-sciana-bloniasta",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "70–73, 81",
+  "strona": "70–73, 81",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-miesien-tchawiczy",
+  "pole": "s",
+  "jest": "73",
+  "ma_byc": "72–73",
+  "strona": "72–73",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-blona-sluzowa-tchawicy",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71, 73",
+  "strona": "71, 73",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-gruczoly-tchawicze",
+  "pole": "s",
+  "jest": "73, 75",
+  "ma_byc": "73–74",
+  "strona": "73–74",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-blona-wloknista-tchawicy",
+  "pole": "s",
+  "jest": "70, 73",
+  "ma_byc": "71–72",
+  "strona": "71–72",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-blona-zewnetrzna-tchawicy",
+  "pole": "s",
+  "jest": "70, 81",
+  "ma_byc": "71, 81",
+  "strona": "71, 81",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-rozdwojenie-tchawicy",
+  "pole": "s",
+  "jest": "69–70",
+  "ma_byc": "68–70, 79",
+  "strona": "68–70, 79",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-kat-rozdwojenia",
+  "pole": "s",
+  "jest": "75",
+  "ma_byc": "74–75",
+  "strona": "74–75",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-ostroga-tchawicy",
+  "pole": "s",
+  "jest": "73, 75",
+  "ma_byc": "72, 75",
+  "strona": "72, 75",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-naczynia-tchawicy",
+  "pole": "s",
+  "jest": "81",
+  "ma_byc": "80–81",
+  "strona": "80–81",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzela-glowne",
+  "pole": "s",
+  "jest": "75, 77–78",
+  "ma_byc": "74–77",
+  "strona": "74–77",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzele-glowne-prawe",
+  "pole": "s",
+  "jest": "77–78",
+  "ma_byc": "76–77, 80",
+  "strona": "76–77, 80",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzele-glowne-lewe",
+  "pole": "s",
+  "jest": "77–78",
+  "ma_byc": "76–77, 80",
+  "strona": "76–77, 80",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-drzewo-oskrzelowe",
+  "pole": "s",
+  "jest": "75, 83",
+  "ma_byc": "74, 82, 96, 98–105, 135",
+  "strona": "74, 82, 96, 98–105, 135",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzela-platowe",
+  "pole": "s",
+  "jest": "77–78, 90",
+  "ma_byc": "77, 101",
+  "strona": "77, 101",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-op-gorne-prawe",
+  "pole": "s",
+  "jest": "77–78, 100–101",
+  "ma_byc": "77, 101, 103",
+  "strona": "77, 101, 103",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-op-srodkowe",
+  "pole": "s",
+  "jest": "77–78, 100–101",
+  "ma_byc": "77, 101, 105",
+  "strona": "77, 101, 105",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-op-dolne-prawe",
+  "pole": "s",
+  "jest": "100–101, 104–105",
+  "ma_byc": "101, 105",
+  "strona": "101, 105",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-op-gorne-lewe",
+  "pole": "s",
+  "jest": "100–103",
+  "ma_byc": "101–103",
+  "strona": "101–103",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-galaz-gorna-l",
+  "pole": "s",
+  "jest": "102–105",
+  "ma_byc": "102–103",
+  "strona": "102–103",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-galaz-dolna-l",
+  "pole": "s",
+  "jest": "104–105",
+  "ma_byc": "103",
+  "strona": "103",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-op-dolne-lewe",
+  "pole": "s",
+  "jest": "100–101, 104–105",
+  "ma_byc": "101, 105",
+  "strona": "101, 105",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-oskrzeliki",
+  "pole": "s",
+  "jest": "100–101, 116–117",
+  "ma_byc": "100, 116–117, 135",
+  "strona": "100, 116–117, 135",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzeliki-koncowe",
+  "pole": "s",
+  "jest": "100–101, 117",
+  "ma_byc": "100, 117",
+  "strona": "100, 117",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-drzewo-pecherzykowe",
+  "pole": "s",
+  "jest": "100–101, 116–117",
+  "ma_byc": "100, 115–116",
+  "strona": "100, 115–116",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oskrzeliki-oddechowe",
+  "pole": "s",
+  "jest": "100–101, 117",
+  "ma_byc": "100, 117",
+  "strona": "100, 117",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-przewodziki-pecherzykowe",
+  "pole": "s",
+  "jest": "100–101, 118–119",
+  "ma_byc": "100, 118",
+  "strona": "100, 118",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-woreczki-pecherzykowe",
+  "pole": "s",
+  "jest": "100–101, 118–119",
+  "ma_byc": "100, 118",
+  "strona": "100, 118",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-pecherzyki-plucne",
+  "pole": "s",
+  "jest": "83, 100–101",
+  "ma_byc": "82, 100, 118–119",
+  "strona": "82, 100, 118–119",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-przegroda-miedzypecherzykowa",
+  "pole": "s",
+  "jest": "100–101",
+  "ma_byc": "100, 118",
+  "strona": "100, 118",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-pluca",
+  "pole": "s",
+  "jest": "81, 86–87",
+  "ma_byc": "81–82, 86–88, 91, 127–128",
+  "strona": "81–82, 86–88, 91, 127–128",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-pluco-prawe",
+  "pole": "s",
+  "jest": "86–87, 89",
+  "ma_byc": "86, 89, 93, 106",
+  "strona": "86, 89, 93, 106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-plat-gorny-p",
+  "pole": "s",
+  "jest": "89, 106–107",
+  "ma_byc": "89, 106",
+  "strona": "89, 106",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-s1-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s2-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s3-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-plat-srodkowy",
+  "pole": "s",
+  "jest": "89, 95",
+  "ma_byc": "89, 106–107",
+  "strona": "89, 106–107",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s4-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 112–113",
+  "strona": "105, 112–113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s5-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 112–113",
+  "strona": "105, 112–113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-plat-dolny-p",
+  "pole": "s",
+  "jest": "89, 95",
+  "ma_byc": "89, 106",
+  "strona": "89, 106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s6-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "105, 113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s7-p",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "105, 113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s8-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s9-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s10-p",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-szczelina-pozioma",
+  "pole": "s",
+  "jest": "89, 106–107",
+  "ma_byc": "89, 106, 108",
+  "strona": "89, 106, 108",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-pluco-lewe",
+  "pole": "s",
+  "jest": "86–87, 89",
+  "ma_byc": "86, 89, 93, 95, 106",
+  "strona": "86, 89, 93, 95, 106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-plat-gorny-l",
+  "pole": "s",
+  "jest": "95, 97",
+  "ma_byc": "89, 106",
+  "strona": "89, 106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s1-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s2-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s3-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-jezyczek",
+  "pole": "s",
+  "jest": "95, 106–107",
+  "ma_byc": "94, 106–107",
+  "strona": "94, 106–107",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s4-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s5-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "103, 112",
+  "strona": "103, 112",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-plat-dolny-l",
+  "pole": "s",
+  "jest": "95, 106–107",
+  "ma_byc": "89, 106",
+  "strona": "89, 106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s6-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "105, 113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s7-l",
+  "pole": "s",
+  "jest": "112–113, 115",
+  "ma_byc": "105, 113",
+  "strona": "105, 113",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s8-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s9-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-s10-l",
+  "pole": "s",
+  "jest": "115",
+  "ma_byc": "105, 114",
+  "strona": "105, 114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wciecie-sercowe",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "95, 134, 153",
+  "strona": "95, 134, 153",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-bruzda-zrgl",
+  "pole": "s",
+  "jest": "93, 97",
+  "ma_byc": "93",
+  "strona": "93",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-szczyt-pluca",
+  "pole": "s",
+  "jest": "93, 95",
+  "ma_byc": "93–94",
+  "strona": "93–94",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-podstawa-pluca",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "94",
+  "strona": "94",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-powierzchnia-zebrowa",
+  "pole": "s",
+  "jest": "90, 93",
+  "ma_byc": "91–92",
+  "strona": "91–92",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-powierzchnia-srodpiersiowa",
+  "pole": "s",
+  "jest": "93, 135",
+  "ma_byc": "92–93, 134",
+  "strona": "92–93, 134",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-czesc-kregowa",
+  "pole": "s",
+  "jest": "93",
+  "ma_byc": "92",
+  "strona": "92",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-czesc-srodpiersiowa-pluca",
+  "pole": "s",
+  "jest": "93",
+  "ma_byc": "92",
+  "strona": "92",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-brzeg-przedni",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "95, 134, 152–154",
+  "strona": "95, 134, 152–154",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-brzeg-tylny",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "95, 134",
+  "strona": "95, 134",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-brzeg-dolny",
+  "pole": "s",
+  "jest": "95, 135",
+  "ma_byc": "95, 134, 154, 162",
+  "strona": "95, 134, 154, 162",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wneka-pluca",
+  "pole": "s",
+  "jest": "89, 93",
+  "ma_byc": "92, 95",
+  "strona": "92, 95",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-korzen-pluca",
+  "pole": "s",
+  "jest": "89, 93",
+  "ma_byc": "88, 95–96",
+  "strona": "88, 95–96",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-szczelina-skosna",
+  "pole": "s",
+  "jest": "89, 104–105",
+  "ma_byc": "88–89, 105–106",
+  "strona": "88–89, 105–106",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wycisk-sercowy",
+  "pole": "s",
+  "jest": "93, 135",
+  "ma_byc": "92–93, 134",
+  "strona": "92–93, 134",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-segmenty",
+  "pole": "s",
+  "jest": "89, 102–103",
+  "ma_byc": "89, 112–114",
+  "strona": "89, 112–114",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zraziki-plucne",
+  "pole": "s",
+  "jest": "89, 115",
+  "ma_byc": "89, 114–115",
+  "strona": "89, 114–115",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-grona",
+  "pole": "s",
+  "jest": "83, 100–101",
+  "ma_byc": "82, 90, 100, 115–116",
+  "strona": "82, 90, 100, 115–116",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-przegrody-miedzyzrazikowe",
+  "pole": "s",
+  "jest": "89–90",
+  "ma_byc": "89–90, 116",
+  "strona": "89–90, 116",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-naczynia-pluc",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "120",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-naczynia-plucne",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "120",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-pien-plucny",
+  "pole": "s",
+  "jest": "121–122, 135",
+  "ma_byc": "120",
+  "strona": "120",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-t-plucna-prawa",
+  "pole": "s",
+  "jest": "78, 121–122",
+  "ma_byc": "77, 79–80, 95, 120–121",
+  "strona": "77, 79–80, 95, 120–121",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-czesc-miedzyplatowa-p",
+  "pole": "s",
+  "jest": "121–123",
+  "ma_byc": "120–121",
+  "strona": "120–121",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-t-plucna-lewa",
+  "pole": "s",
+  "jest": "78, 121–122",
+  "ma_byc": "77, 80, 95, 120–121",
+  "strona": "77, 80, 95, 120–121",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-czesc-miedzyplatowa-l",
+  "pole": "s",
+  "jest": "121–123",
+  "ma_byc": "120–121",
+  "strona": "120–121",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tt-plata-gornego-prawego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-szczytowa-p",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-przednia-p",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-tylna-gorna-p",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-tylna-dolna-p",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tt-plata-srodkowego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-plata-srodkowego",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-boczna",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-przysrodkowa",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-szczytowa-l",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-tylna-l",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "122",
+  "strona": "122",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-przednia-zstepujaca",
+  "pole": "s",
+  "jest": "122–124",
+  "ma_byc": "122–123",
+  "strona": "122–123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-przednia-boczna",
+  "pole": "s",
+  "jest": "122–124",
+  "ma_byc": "122–123",
+  "strona": "122–123",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-tps-jezyczka-gorna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-jezyczka-dolna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tt-platow-dolnych",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-gorna-pd",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-podst-przysrodkowa",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-podst-przednia",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-podst-boczna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-tps-podst-tylna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zz-plucne",
+  "pole": "s",
+  "jest": "124, 135",
+  "ma_byc": "123",
+  "strona": "123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-z-plucna-gorna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "95–96, 123",
+  "strona": "95–96, 123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-z-plucna-dolna",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "95, 123–124",
+  "strona": "95, 123–124",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zz-miedzysegmentowe",
+  "pole": "s",
+  "jest": "112–113, 124",
+  "ma_byc": "112, 123–124",
+  "strona": "112, 123–124",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zms-gorne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "123–124",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zms-plata-srodkowego",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "123–124",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zms-jezyczka",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "123–124",
+  "strona": "123–124",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zz-miedzyzrazikowe",
+  "pole": "s",
+  "jest": "122–123",
+  "ma_byc": "89, 115, 123",
+  "strona": "89, 115, 123",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-naczynia-oskrzelowe",
+  "pole": "s",
+  "jest": "121–122, 124",
+  "ma_byc": "120, 124–125",
+  "strona": "120, 124–125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-gg-oskrzelowe",
+  "pole": "s",
+  "jest": "81, 124",
+  "ma_byc": "80, 124–125",
+  "strona": "80, 124–125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-gg-oskrzelowe-tylne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "80, 124–125",
+  "strona": "80, 124–125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-gg-oskrzelowe-przednie",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "80, 124–125",
+  "strona": "80, 124–125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zz-oskrzelowe",
+  "pole": "s",
+  "jest": "81, 124",
+  "ma_byc": "81, 125",
+  "strona": "81, 125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-naczynia-chlonne-pluc",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "125–127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-oskrzelowo-plucne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125, 127",
+  "strona": "125, 127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-plucne",
+  "pole": "s",
+  "jest": "124",
+  "ma_byc": "125",
+  "strona": "125",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-tchawiczo-oskrzelowe-gorne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "125–127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-tchawiczo-oskrzelowe-dolne",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "125–127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-tchawicze",
+  "pole": "s",
+  "jest": "127",
+  "ma_byc": "126–127",
+  "strona": "126–127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wezly-wiezadla-plucnego",
+  "pole": "s",
+  "jest": "124, 127",
+  "ma_byc": "125–127",
+  "strona": "125–127",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna",
+  "pole": "s",
+  "jest": "137, 139–140",
+  "ma_byc": "136–142, 155–157",
+  "strona": "136–142, 155–157",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-plucna",
+  "pole": "s",
+  "jest": "137, 162",
+  "ma_byc": "137, 142, 155–156",
+  "strona": "137, 142, 155–156",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-scienna",
+  "pole": "s",
+  "jest": "137, 139–140",
+  "ma_byc": "137–138, 156",
+  "strona": "137–138, 156",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-powiez-wewnatrzpiersiowa",
+  "pole": "s",
+  "jest": "139–140",
+  "ma_byc": "136, 138, 156",
+  "strona": "136, 138, 156",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-zebrowa",
+  "pole": "s",
+  "jest": "12–13, 139–140",
+  "ma_byc": "138",
+  "strona": "138",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-kregowa",
+  "pole": "s",
+  "jest": "12–13, 139–140",
+  "ma_byc": "138, 147",
+  "strona": "138, 147",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-przeponowa",
+  "pole": "s",
+  "jest": "139–140, 162",
+  "ma_byc": "138",
+  "strona": "138",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-powiez-przeponowo-oplucnowa",
+  "pole": "s",
+  "jest": "139–140",
+  "ma_byc": "138",
+  "strona": "138",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-oplucna-srodpiersiowa",
+  "pole": "s",
+  "jest": "139–142",
+  "ma_byc": "138–140",
+  "strona": "138–140",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-osklepek-oplucnej",
+  "pole": "s",
+  "jest": "93, 139–140",
+  "ma_byc": "93, 138, 140–141",
+  "strona": "93, 138, 140–141",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-blona-nadoplucnowa",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "140",
+  "strona": "140",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-kat-zebrowo-przeponowy",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "141",
+  "strona": "141",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-kat-przeponowo-srodpiersiowy",
+  "pole": "s",
+  "jest": "141–142, 148–149",
+  "ma_byc": "141, 148",
+  "strona": "141, 148",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-kat-zebrowo-srodpiersiowy-przedni",
+  "pole": "s",
+  "jest": "141–142",
+  "ma_byc": "141, 143",
+  "strona": "141, 143",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-kat-zebrowo-srodpiersiowy-tylny",
+  "pole": "s",
+  "jest": "12–13, 141–142",
+  "ma_byc": "141, 147",
+  "strona": "141, 147",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-jama-oplucnej",
+  "pole": "s",
+  "jest": "129, 137",
+  "ma_byc": "88, 128, 136–137, 162",
+  "strona": "88, 128, 136–137, 162",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zachylek-zebrowo-przeponowy",
+  "pole": "s",
+  "jest": "141–143",
+  "ma_byc": "142–143",
+  "strona": "142–143",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-zachylek-zebrowo-srodpiersiowy-przedni",
+  "pole": "s",
+  "jest": "12–13, 143",
+  "ma_byc": "143, 146–147",
+  "strona": "143, 146–147",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zachylek-zebrowo-srodpiersiowy-tylny",
+  "pole": "s",
+  "jest": "12–13, 141–142",
+  "ma_byc": "147–148",
+  "strona": "147–148",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-zachylek-przeponowo-srodpiersiowy",
+  "pole": "s",
+  "jest": "141–142, 148–149",
+  "ma_byc": "148",
+  "strona": "148",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-przestrzenie-dopelniajace",
+  "pole": "s",
+  "jest": "143–145",
+  "ma_byc": "142–143, 147",
+  "strona": "142–143, 147",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-krezka-pluca",
+  "pole": "s",
+  "jest": "93, 95",
+  "ma_byc": "92, 95, 139–140, 148",
+  "strona": "92, 95, 139–140, 148",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-wiezadlo-plucne",
+  "pole": "s",
+  "jest": "93, 148–149",
+  "ma_byc": "92, 95, 148–149",
+  "strona": "92, 95, 148–149",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-granice-oplucnej",
+  "pole": "s",
+  "jest": "148–151",
+  "ma_byc": "149–155",
+  "strona": "149–155",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-przednia-linia-graniczna",
+  "pole": "s",
+  "jest": "148–151",
+  "ma_byc": "149–152",
+  "strona": "149–152",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-dolna-linia-graniczna",
+  "pole": "s",
+  "jest": "150–152",
+  "ma_byc": "150, 152",
+  "strona": "150, 152",
+  "rodzaj": "dokladniej"
+ },
+ {
+  "id": "o-trojkat-grasiczy",
+  "pole": "s",
+  "jest": "12–13, 150–151",
+  "ma_byc": "146, 151",
+  "strona": "146, 151",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-trojkat-osierdziowy",
+  "pole": "s",
+  "jest": "12–13, 150–151",
+  "ma_byc": "146–147, 151",
+  "strona": "146–147, 151",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-linia-przymostkowa",
+  "pole": "s",
+  "jest": "106–107, 150–151",
+  "ma_byc": "106, 143, 150, 155",
+  "strona": "106, 143, 150, 155",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-linia-sutkowa",
+  "pole": "s",
+  "jest": "150–152",
+  "ma_byc": "150, 152, 154–155",
+  "strona": "150, 152, 154–155",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-linia-pachowa",
+  "pole": "s",
+  "jest": "106–107, 152",
+  "ma_byc": "106, 143, 151–152, 154–155",
+  "strona": "106, 143, 151–152, 154–155",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-linia-lopatkowa",
+  "pole": "s",
+  "jest": "152, 154–155",
+  "ma_byc": "152–154",
+  "strona": "152–154",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-linia-miedzygrzebieniowa",
+  "pole": "s",
+  "jest": "69, 106–107",
+  "ma_byc": "69, 105, 155",
+  "strona": "69, 105, 155",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-srodpiersie",
+  "pole": "s",
+  "jest": "157–158",
+  "ma_byc": "157–158, 162",
+  "strona": "157–158, 162",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-jama-srodpiersiowa-tylna",
+  "pole": "s",
+  "jest": "75, 157",
+  "ma_byc": "157–158",
+  "strona": "157–158",
+  "rodzaj": "blad"
+ },
+ {
+  "id": "o-przegroda-srodpiersiowa",
+  "pole": "s",
+  "jest": "157–158",
+  "ma_byc": "139, 157–158",
+  "strona": "139, 157–158",
+  "rodzaj": "blad"
+ }
+]

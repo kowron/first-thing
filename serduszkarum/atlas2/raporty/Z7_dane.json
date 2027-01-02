@@ -1,0 +1,88 @@
+[
+ {
+  "id": "z-przeszywajace-uda",
+  "pole": "zesp",
+  "jest": [
+   "z-posladkowe-dolne"
+  ],
+  "ma_byc": [
+   "z-posladkowe-dolne",
+   "z-okalajace-udo-przysrodkowe",
+   "z-podkolanowa"
+  ],
+  "strona": "517"
+ },
+ {
+  "id": "z-okalajace-udo-przysrodkowe",
+  "pole": "zesp",
+  "jest": [
+   "z-zaslonowe"
+  ],
+  "ma_byc": [
+   "z-posladkowe-dolne",
+   "z-przeszywajace-uda",
+   "z-zaslonowe"
+  ],
+  "strona": "517"
+ },
+ {
+  "id": "z-okalajace-udo-boczne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-okalajace-udo-przysrodkowe",
+   "z-posladkowe-dolne"
+  ],
+  "strona": "517"
+ },
+ {
+  "id": "z-okalajace-udo-boczne",
+  "pole": "i",
+  "jest": "Z tętnicą.",
+  "ma_byc": "Biegną z tętnicą; zespalają się z żż. przyśrodkowymi okalającymi udo i pośladkowymi dolnymi. Żyły okalające dość często uchodzą wprost do ż. udowej.",
+  "strona": "517"
+ },
+ {
+  "id": "z-udowo-podkolanowa",
+  "pole": "zesp",
+  "jest": [
+   "z-odpiszczelowa"
+  ],
+  "ma_byc": [
+   "z-odpiszczelowa",
+   "z-przeszywajace-uda",
+   "z-posladkowe-dolne"
+  ],
+  "strona": "525–526"
+ },
+ {
+  "id": "z-odpiszczelowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-odstrzalkowa"
+  ],
+  "strona": "525–526"
+ },
+ {
+  "id": "z-odpiszczelowa",
+  "pole": "s",
+  "jest": "522–524",
+  "ma_byc": "522–526",
+  "strona": "522–526 (zespolenia: 525–526)"
+ },
+ {
+  "id": "z-odstrzalkowa",
+  "pole": "s",
+  "jest": "524–525",
+  "ma_byc": "524–526",
+  "strona": "524–526 (zespolenia: 525–526)"
+ },
+ {
+  "id": "z-przeszywajace-goleni",
+  "pole": "i",
+  "jest": "Na goleni od ż. odpiszczelowej i odstrzałkowej w głąb między mięśnie; łączą układ powierzchowny z głębokim.",
+  "ma_byc": "Na goleni od ż. odpiszczelowej i odstrzałkowej w głąb między mięśnie: do żż. piszczelowych przednich i tylnych (od odpiszczelowej) oraz strzałkowych (od odstrzałkowej); łączą układ powierzchowny z głębokim.",
+  "strona": "526"
+ }
+]

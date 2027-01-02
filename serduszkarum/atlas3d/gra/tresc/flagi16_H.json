@@ -1,0 +1,109 @@
+{
+ "pokrycie_proc": 96.6,
+ "jak_liczone": "Lista 118 faktów; 2 bez karty słusznie (H048 dane zdjęć, H118 klucz) – zostaje 116. W kartach formalnie 116/116; po sprawdzeniu treści kart 4 fakty oddane niepełnie (H049, H059, H062, H065): 112/116 = 96,6% (surowo 112/118 = 94,9%). Drobiazgu H067 nie odejmowałem.",
+ "sprawdzone": "Skany pdf 377–383 (s. 366–372) przeczytane od nowa; pdf 362–376 przejrzane pod kątem tabel, ramek i rycin. Na samej liście nie brakuje faktów z części H. W rozdz. 16 nie ma tabel; wszystkie ramki i podpisy rycin poza ryc. 16-19, 16-20 i ramką o kamicy są na listach E–G. 25 kart H (20 J, 5 B) oraz karty E–G, do których odsyła lista; karty B zgodne z Bochenkiem t. III (OCR s. 323–330) poza b-przewod-zolciowy; liczby (30–50 ml, 2,5 i 0,3–1,9 mg/dl, 70 i <60 U/ml, klucz odpowiedzi) zgodne; wszystkie polacz istnieją; z książki dosłownie tylko jeden zwrot 6-wyrazowy (kamica).",
+ "flagi": [
+  {
+   "id": "k-16-przypadek-slinianka",
+   "co": "[przekręcenie, ważne] koniec wi: „najbardziej ucierpi właśnie wchłanianie Na⁺, mniej wody, wodorowęglanów, chlorków czy wapnia” – zdanie czyta się jak „będzie mniej wody, HCO3⁻, Cl⁻ i Ca²⁺”. Poprawić np.: „…wchłanianie Na⁺; woda, wodorowęglany, chlorki i wapń ucierpią w mniejszym stopniu”.",
+   "ksiazka": "Pyt. 9: wchłanianie której substancji zostanie najbardziej zaburzone (a. Na⁺, b. H2O, c. HCO3⁻, d. Cl⁻, e. Ca²⁺); klucz 9a.",
+   "strona": "372"
+  },
+  {
+   "id": "k-16-przypadek-zoltaczka",
+   "co": "[dodana informacja] kr: „Kobieta po latach picia” – książka nie mówi, jak długo pije. Poprawić np.: „Kobieta pijąca codziennie, ze zwłóknieniem…”.",
+   "ksiazka": "„przyznała, że wypija codziennie sześciopak piwa, a podczas weekendów nawet trochę więcej” – o latach nic.",
+   "strona": "372"
+  },
+  {
+   "id": "k-16-przypadek-zoltaczka",
+   "co": "[drobne] (1) wi: „Dlatego w pytaniu chodzi o hepatocyty…” – gracz nie widzi żadnego pytania; napisać „Dlatego winne są hepatocyty, a nie…”. (2) „aminotransferazy” (lm) – książka wymienia jedną, alaninową (i błędnie skraca ją „AST”; AST to asparaginianowa) – bezpiecznie: „podwyższoną aminotransferazę alaninową”. To samo w fakcie J16-H106.",
+   "ksiazka": "„Testy laboratoryjne wykazały podwyższoną aktywność aminotransferazy alaninowej (AST).”",
+   "strona": "372"
+  },
+  {
+   "id": "k-16-slinianka-podjezykowa",
+   "co": "[brak, fakt J16-H059] karta nie mówi o półksiężycach surowiczych w podjęzykowej (k-16-polksiezyc mówi tylko o podżuchwowej). Dopisać zdanie.",
+   "ksiazka": "Podsumowanie: „Ślinianki podjęzykowe są typu mieszanego, ale mają głównie cewki śluzowe, niektóre z półksiężycami surowiczymi.”",
+   "strona": "371"
+  },
+  {
+   "id": "k-16-przewody-slinianek",
+   "co": "[brak, fakt J16-H062] po przewodach międzypłacikowych brak przewodów płatowych (wewnątrzpłatowych i międzypłatowych); karta przeskakuje do przewodu głównego. Nie ma ich w żadnej karcie E–H.",
+   "ksiazka": "„…w większe przewody międzypłacikowe, a te w przewody wewnątrzpłatowe, międzypłatowe, ostatecznie przechodząc w końcowe przewody wydzielnicze.”",
+   "strona": "371"
+  },
+  {
+   "id": "k-20-wyspa",
+   "co": "[brak, fakt J16-H065] ani w wersji F, ani W nie ma informacji, że część zewnątrzwydzielnicza to zdecydowana większość masy trzustki.",
+   "ksiazka": "„Wyspy trzustkowe … są rozproszone w zewnątrzwydzielniczej części trzustki stanowiącej znaczną większość masy tego narządu.”",
+   "strona": "371"
+  },
+  {
+   "id": "k-16-kamica",
+   "co": "[brak + nazwa] (1) nie pada, że kamienie mogą powstawać także w przewodach żółciowych (fakt J16-H049: „w pęcherzyku lub drogach”). (2) „kamienie barwnikowe” – w książce „pigmentowe”; dać obie nazwy. (3) „do ostrego lub przewlekłego zapalenia pęcherzyka” = 6 słów jak w ramce, a całe zdanie ma jej szyk – przeredagować.",
+   "ksiazka": "Ramka: „…w tworzeniu kamieni żółciowych w świetle pęcherzyka żółciowego lub przewodów żółciowych… Brązowe lub czarne kamienie pigmentowe…”",
+   "strona": "370"
+  },
+  {
+   "id": "b-przewod-zolciowy",
+   "co": "[nieścisłość, Bochenek] kr: „z tyłu głowy trzustki” – Bochenek: część trzustkowa leży w bruździe między głową trzustki a częścią zstępującą dwunastnicy, często objęta całkiem tkanką trzustki. Poprawić: „…dalej w bruździe między głową trzustki a częścią zstępującą (często w jej miąższu)…”.",
+   "ksiazka": "Bochenek III 325: „3) Część trzustkowa leży w bruździe między głową trzustki a częścią zstępującą dwunastnicy, bardzo często objęta całkowicie tkanką trzustki.”",
+   "strona": "III 325"
+  },
+  {
+   "id": "k-16-zwieracz",
+   "co": "[znacznik źródła / nazwa] karta J ma łac. „musculus sphincter ampullae (Oddi)” – nazwy Oddiego u Junqueiry na tych stronach nie ma, a pełne miano to „musculus sphincter ampullae hepatopancreaticae”. Usunąć eponim lub skonsultować; wi zaczyna zdanie „Schemat w podręczniku pokazuje…” – gracz schematu nie widzi.",
+   "ksiazka": "Ryc. 16-19: „Bańka wątrobowo-trzustkowa i jej zwieracz”; tekst: „w brodawce dwunastniczej tworzy zwieracz”.",
+   "strona": "369"
+  },
+  {
+   "id": "k-16-cck",
+   "co": "[drobne] (1) pole klin (= ramka kliniczna) zawiera zwykły tekst główny – w rozdziale nie ma ramki o usunięciu pęcherzyka; usunąć klin albo oznaczyć inaczej (to samo: klin w kartach-przypadkach to pytania testowe, nie ramki). (2) „kilka istotnych następstw” łagodzi książkowe „poważnymi konsekwencjami” (w praktyce zwykle łagodne – do decyzji Opusa; można „według podręcznika poważne”).",
+   "ksiazka": "„…skutkuje kilkoma poważnymi konsekwencjami dotyczącymi przebiegu procesu trawienia.”",
+   "strona": "369"
+  },
+  {
+   "id": "k-16-cholangiocyty",
+   "co": "[styl] wi mówi o książce zamiast o ścianie: „tekst opisuje nabłonek jako…, a podpis ryciny dodaje…”. Napisać wprost: „walcowate, miejscami sześcienne lub niskie walcowate”. Podobne odwołania: k-16-zwieracz, k-16-cck („Podręcznik zaznacza”), k-16-przypadek-gierke („Pytanie testowe z podręcznika podsuwa…”).",
+   "ksiazka": "s. 368: „jednowarstwowy nabłonek walcowaty”; ryc. 16-19: „sześciennymi lub niskimi, walcowatymi komórkami”.",
+   "strona": "368–369"
+  },
+  {
+   "id": "k-16-pecherzyk-sciana",
+   "co": "[znacznik stron, drobne] „Grubej podśluzówki brak” pochodzi z pyt. 6 (s. 372), a str = „369–370”. Podobnie k-16-naczynia-blaszki: „dobrze unaczynione” jest z podsumowania (s. 371), str = „370”.",
+   "ksiazka": "Pyt. 6 d: „Ma grubą błonę podśluzową” (fałsz).",
+   "strona": "372, 371"
+  },
+  {
+   "id": "k-16-komorka-pecherzykowa",
+   "co": "[drobne, fakt J16-H067] brak, że jądro jest duże, a kompleksy Golgiego liczne (karta: „okrągłe jądro”, „aparat Golgiego”).",
+   "ksiazka": "„…oraz liczne kompleksy aparatu Golgiego, obfitą RER i duże jądro komórkowe u podstawy.”",
+   "strona": "371"
+  },
+  {
+   "id": "k-20-wyspa",
+   "co": "[techniczne, do SCALENIE] id k-20-wyspa i k-20-wyspy-gdzie występują dwa razy (karty16_F i karty16_W) – import musi wybrać jedną (W jest pełniejsza).",
+   "ksiazka": "–",
+   "strona": "356–358"
+  }
+ ],
+ "braki": [
+  {
+   "fakt": "J16-H049 (częściowo): kamienie mogą powstawać także w przewodach żółciowych",
+   "strona": "370"
+  },
+  {
+   "fakt": "J16-H059 (częściowo): półksiężyce surowicze w śliniance podjęzykowej",
+   "strona": "371"
+  },
+  {
+   "fakt": "J16-H062 (częściowo): przewody płatowe – wewnątrzpłatowe i międzypłatowe – ślinianek",
+   "strona": "371"
+  },
+  {
+   "fakt": "J16-H065 (częściowo): część zewnątrzwydzielnicza stanowi zdecydowaną większość masy trzustki",
+   "strona": "371"
+  }
+ ]
+}

@@ -1,0 +1,2114 @@
+{
+ "wezly": [
+  {
+   "id": "p-zeby",
+   "n": "zęby",
+   "la": "dentes",
+   "en": "Teeth",
+   "typ": "grupa",
+   "s": "38–84",
+   "i": "Dwa łukowate szeregi na granicy przedsionka i jamy ustnej właściwej, osadzone w wyrostkach zębodołowych szczęk i w żuchwie. Chwytają i rozdrabniają pokarm, biorą udział w mowie i są narządem czucia. Człowiek ma zęby różnego kształtu i dwa ich pokolenia: mleczne (20) i stałe (32).",
+   "gdzie": "Łuki w bazie: z 1427–1485, y −183…−126; z człowieka: głowa od przodu i z boku, kość szklista.",
+   "nacz": {
+    "t": [
+     "t-zebodolowa-gorna-tylna",
+     "t-podoczodolowa",
+     "tt-zebodolowe-gorne-przednie",
+     "t-zebodolowa-dolna"
+    ],
+    "z": [
+     "z-zebodolowe-gorne",
+     "z-zebodolowa-dolna",
+     "z-splot-skrzydlowy"
+    ],
+    "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+    "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+    "s": "III 80–81; V 298–299"
+   },
+   "x": [
+    "p-dziasla"
+   ],
+   "c": [
+    {
+     "id": "p-zb-luk-gorny",
+     "n": "łuk zębowy górny",
+     "en": "Maxillary dental arch",
+     "typ": "grupa",
+     "s": "38, 71–73",
+     "i": "Szereg 16 zębów górnych w kształcie połowy elipsy; korony lekko pochylone na zewnątrz, więc łuk wierzchołków korzeni jest węższy niż łuk guzków i krawędzi.",
+     "gdzie": "Wszystkie zęby górne razem; widok od dołu.",
+     "nacz": {
+      "t": [
+       "t-zebodolowa-gorna-tylna",
+       "t-podoczodolowa",
+       "tt-zebodolowe-gorne-przednie"
+      ],
+      "z": [
+       "z-zebodolowe-gorne",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "Zęby tylne: t. zębodołowa górna tylna; przednie: tt. zębodołowe górne przednie od t. podoczodołowej. Zespalają się one w kanalikach ściany szczęki.",
+      "zt": "Do splotu skrzydłowego.",
+      "s": "III 80–81; V 298–299"
+     }
+    },
+    {
+     "id": "p-zb-luk-dolny",
+     "n": "łuk zębowy dolny",
+     "en": "Mandibular dental arch",
+     "typ": "grupa",
+     "s": "38, 71–73",
+     "i": "Szereg 16 zębów dolnych w kształcie paraboli; korony pochylone do wewnątrz, więc łuk wierzchołków korzeni jest szerszy niż łuk guzków.",
+     "gdzie": "Wszystkie zęby dolne; widok od góry.",
+     "nacz": {
+      "t": [
+       "t-zebodolowa-dolna"
+      ],
+      "z": [
+       "z-zebodolowa-dolna",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+      "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+      "s": "III 81; V 298"
+     }
+    },
+    {
+     "id": "p-zb-uzebienie-stale",
+     "n": "zęby stałe",
+     "la": "dentes permanentes",
+     "en": "Permanent teeth",
+     "typ": "grupa",
+     "s": "40–42, 54–63",
+     "i": "Drugie pokolenie zębów: 32, po 8 w każdej ćwiartce (2 siekacze, kieł, 2 przedtrzonowe, 3 trzonowe). Wyrastają od 6. roku życia, częściowo na miejscu zębów mlecznych, częściowo za nimi. Dobrze rozwinięte są żółtawobiałe; dolne o odcień jaśniejsze od górnych.",
+     "gdzie": "Widok główny: oba łuki z przodu i z boku; powierzchnie żucia w osobnej scenie z rozwartymi łukami.",
+     "nacz": {
+      "t": [
+       "t-zebodolowa-gorna-tylna",
+       "t-podoczodolowa",
+       "tt-zebodolowe-gorne-przednie",
+       "t-zebodolowa-dolna"
+      ],
+      "z": [
+       "z-zebodolowe-gorne",
+       "z-zebodolowa-dolna",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+      "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+      "s": "III 80–81; V 298–299"
+     },
+     "c": [
+      {
+       "id": "p-zb-siekacze",
+       "n": "zęby sieczne",
+       "la": "dentes incisivi",
+       "en": "Incisor tooth",
+       "typ": "grupa",
+       "s": "54–56",
+       "i": "Siekacze mają koronę w kształcie dłuta z wąską krawędzią sieczną i jeden korzeń spłaszczony z boków. Powierzchnia wargowa jest prawie czworokątna i wypukła, językowa trójkątna, wklęsła, z guzkiem zębowym przy szyjce. Służą do odgryzania kęsów; w każdej ćwiartce są dwa.",
+       "gdzie": "Po dwa zęby od linii pośrodkowej w każdej ćwiartce; widok od przodu i od strony jamy ustnej.",
+       "nacz": {
+        "t": [
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie",
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-zebodolowa-dolna"
+        ],
+        "tt": "Górne: tt. zębodołowe górne przednie; dolne: t. zębodołowa dolna.",
+        "zt": "Do splotu skrzydłowego.",
+        "s": "III 81; V 298–299"
+       },
+       "c": [
+        {
+         "id": "p-zb-siekacz-gorny-przysrodkowy",
+         "n": "siekacz górny przyśrodkowy",
+         "la": "dens incisivus medialis superior",
+         "en": "~Upper central incisor",
+         "typ": "zab",
+         "s": "55",
+         "i": "Największy z siekaczy, od przodu łopatowaty. Ma jeden stożkowaty korzeń, zwykle lekko odchylony w bok. Wyrzyna się w 7.–8. roku.",
+         "gdzie": "Baza: ząb w x −1…8, y −183…−170, z 1452–1479; pierwszy od linii pośrodkowej w łuku górnym.",
+         "nacz": {
+          "t": [
+           "t-podoczodolowa",
+           "tt-zebodolowe-gorne-przednie"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+          "zt": "Do splotu skrzydłowego.",
+          "s": "III 81; V 299"
+         }
+        },
+        {
+         "id": "p-zb-siekacz-gorny-boczny",
+         "n": "siekacz górny boczny",
+         "la": "dens incisivus lateralis superior",
+         "en": "~Upper lateral incisor",
+         "typ": "zab",
+         "s": "55",
+         "i": "Mniejszy i węższy od przyśrodkowego, z silniej wklęsłą powierzchnią podniebienną i czasem wielkim guzkiem zębowym, za którym może występować dołek – otwór ślepy.",
+         "gdzie": "Baza: x 6…16, y −181…−169, z 1452–1481; drugi od linii pośrodkowej.",
+         "nacz": {
+          "t": [
+           "t-podoczodolowa",
+           "tt-zebodolowe-gorne-przednie"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+          "zt": "Do splotu skrzydłowego.",
+          "s": "III 81; V 299"
+         }
+        },
+        {
+         "id": "p-zb-siekacz-dolny-przysrodkowy",
+         "n": "siekacz dolny przyśrodkowy",
+         "la": "dens incisivus medialis inferior",
+         "en": "~Lower central incisor",
+         "typ": "zab",
+         "s": "55–56",
+         "i": "Najmniejszy z siekaczy. Kąty krawędzi siecznej są po obu stronach ostre, a korzeń prawie pionowy, więc stronę zęba trudno rozpoznać. Styka się tylko z jednym zębem górnym – siekaczem przyśrodkowym.",
+         "gdzie": "Baza: x −1…5, y −179…−160, z 1428–1454; pierwszy w łuku dolnym.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-siekacz-dolny-boczny",
+         "n": "siekacz dolny boczny",
+         "la": "dens incisivus lateralis inferior",
+         "en": "~Lower lateral incisor",
+         "typ": "zab",
+         "s": "55–56",
+         "i": "Większy od dolnego przyśrodkowego (odwrotnie niż w szczęce). Kąt boczny korony jest zaokrąglony, a korzeń zwykle odchylony w bok, więc widać cechę kąta i korzenia.",
+         "gdzie": "Baza: x 4…11, y −178…−161, z 1428–1454.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-zabki-sieczne",
+         "n": "ząbki i listewki siekaczy",
+         "en": "~Mamelons and ridges of incisor",
+         "typ": "czesc",
+         "s": "54",
+         "i": "Na powierzchni wargowej świeżo wyrżniętego siekacza biegną trzy niskie listewki podłużne, a krawędź sieczna ma trzy stępione ząbki, które szybko się ścierają.",
+         "gdzie": "Na siekaczu górnym przyśrodkowym: 3 płytkie pionowe wały od przodu i 3 guzeczki na krawędzi.",
+         "alias": [
+          "ząbki sieczne"
+         ]
+        },
+        {
+         "id": "p-zb-otwor-slepy-siekacza",
+         "n": "otwór ślepy siekacza",
+         "la": "foramen caecum",
+         "en": "~Blind foramen of lateral incisor",
+         "typ": "otwor",
+         "s": "55",
+         "i": "Głęboki dołek, który może występować na powierzchni podniebiennej górnego siekacza bocznego, między wielkim guzkiem zębowym a resztą korony. Zalegają w nim resztki pokarmu i łatwo zaczyna się próchnica.",
+         "gdzie": "Punkt na powierzchni podniebiennej p-zb-siekacz-gorny-boczny, tuż nad szyjką (widok od strony jamy ustnej, od dołu)."
+        }
+       ]
+      },
+      {
+       "id": "p-zb-kly",
+       "n": "kły",
+       "la": "dentes canini",
+       "en": "Canine tooth",
+       "typ": "grupa",
+       "s": "56–57",
+       "i": "Najsilniejsze zęby jednokorzeniowe. Zamiast krawędzi siecznej mają wierzchołek żucia (dens cuspidatus): krótszy odcinek przyśrodkowy spotyka się w nim z dłuższym bocznym. Koronę mają grubą wargowo-językowo, z guzkiem zębowym od strony jamy ustnej.",
+       "gdzie": "Po jednym w ćwiartce, trzeci od linii pośrodkowej, na zakręcie łuku.",
+       "alias": [
+        "dens cuspidatus"
+       ],
+       "c": [
+        {
+         "id": "p-zb-kiel-gorny",
+         "n": "kieł górny",
+         "la": "dens caninus superior",
+         "en": "~Upper canine",
+         "typ": "zab",
+         "s": "56",
+         "i": "Najdłuższy ząb uzębienia (ok. 27 mm). Korona jest mniej więcej pięciokątna, a korzeń mocny, trójkątno-owalny, z podłużnymi rowkami i wierzchołkiem często zagiętym w bok lub ku tyłowi. Wyrzyna się w 11.–13. roku.",
+         "gdzie": "Baza: x 12…21, y −176…−167, z 1453–1485; korzeń sięga najwyżej ze wszystkich.",
+         "nacz": {
+          "t": [
+           "t-podoczodolowa",
+           "tt-zebodolowe-gorne-przednie"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+          "zt": "Do splotu skrzydłowego.",
+          "s": "III 81; V 299"
+         }
+        },
+        {
+         "id": "p-zb-kiel-dolny",
+         "n": "kieł dolny",
+         "la": "dens caninus inferior",
+         "en": "~Lower canine",
+         "typ": "zab",
+         "s": "57",
+         "i": "Ma węższą i dłuższą koronę oraz krótszy korzeń niż kieł górny. Korzeń jest owalny, spłaszczony z boków; szybko ściera się wierzchołek korony.",
+         "gdzie": "Baza: x 8…16, y −174…−158, z 1427–1454.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-wierzcholek-kla",
+         "n": "wierzchołek żucia kła",
+         "en": "~Cusp of canine",
+         "typ": "czesc",
+         "s": "56",
+         "i": "Zamiast krawędzi siecznej kieł ma na wolnym końcu korony ostry wierzchołek (stąd dens cuspidatus). Ramię przyśrodkowe krawędzi jest krótsze od bocznego, a kąt boczny bardziej zaokrąglony.",
+         "gdzie": "Punkt na szczycie korony kła (dolny koniec górnego, górny koniec dolnego), widok od przodu.",
+         "alias": [
+          "wierzchołek żucia"
+         ]
+        },
+        {
+         "id": "p-zb-grzebienie-kla",
+         "n": "grzebienie kła",
+         "en": "~Ridges of canine",
+         "typ": "linia",
+         "s": "56",
+         "i": "Od wierzchołka kła górnego biegnie grzebień dzielący powierzchnię wargową na bardziej wypukłą część przyśrodkową i boczną; wyraźniejszy grzebień ma powierzchnia podniebienna.",
+         "gdzie": "Dwie linie od wierzchołka ku szyjce na p-zb-kiel-gorny (z przodu i od podniebienia)."
+        }
+       ]
+      },
+      {
+       "id": "p-zb-przedtrzonowe",
+       "n": "zęby przedtrzonowe",
+       "la": "dentes praemolares",
+       "en": "Premolar tooth",
+       "typ": "grupa",
+       "s": "57–59",
+       "i": "Przejście od kłów do trzonowców: mają powierzchnię żucia z dwoma guzkami (zęby dwuguzkowe), policzkowym i językowym, rozdzielonymi podłużną bruzdą. Korzeń jest spłaszczony od przodu do tyłu, z rowkami, lekko pochylony ku tyłowi. Przecierają pokarm; w uzębieniu mlecznym ich nie ma.",
+       "gdzie": "Czwarty i piąty ząb od linii pośrodkowej; oglądać z góry/dołu (powierzchnie żucia) i od policzka.",
+       "alias": [
+        "przedtrzonowce",
+        "zęby trzonowe małe",
+        "zęby dwuguzkowe",
+        "dentes bicuspidati"
+       ],
+       "c": [
+        {
+         "id": "p-zb-przedtrzonowy-gorny-1",
+         "n": "pierwszy ząb przedtrzonowy górny",
+         "la": "dens praemolaris primus superior",
+         "en": "~Upper first premolar",
+         "typ": "zab",
+         "s": "58",
+         "i": "Korona ma obwód czworokątny, wydłużony policzkowo-podniebiennie; guzek policzkowy jest wyższy od podniebiennego. Korzeń często dzieli się na policzkowy i podniebienny; kanały są zwykle dwa. Wyrzyna się w 9.–11. roku.",
+         "gdzie": "Baza: x 15…25, y −168…−159, z 1455–1483. Rozdwojony korzeń pokazać.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-przedtrzonowy-gorny-2",
+         "n": "drugi ząb przedtrzonowy górny",
+         "la": "dens praemolaris secundus superior",
+         "en": "~Upper second premolar",
+         "typ": "zab",
+         "s": "58",
+         "i": "Oba guzki są mniej więcej równej wysokości. Korzeń jest zwykle pojedynczy, ale głęboko wyżłobiony.",
+         "gdzie": "Baza: x 18…28, y −161…−154, z 1456–1482.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-przedtrzonowy-dolny-1",
+         "n": "pierwszy ząb przedtrzonowy dolny",
+         "la": "dens praemolaris primus inferior",
+         "en": "~Lower first premolar",
+         "typ": "zab",
+         "s": "58–59",
+         "i": "Obwód korony mniej więcej okrągły. Guzek językowy jest mały i niski, przez co ząb bywa podobny do kła; guzki często łączy grzebień szkliwa dzielący bruzdę na dołek przedni i tylny. Korzeń pojedynczy.",
+         "gdzie": "Baza: x 13…21, y −168…−153, z 1432–1455.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-przedtrzonowy-dolny-2",
+         "n": "drugi ząb przedtrzonowy dolny",
+         "la": "dens praemolaris secundus inferior",
+         "en": "~Lower second premolar",
+         "typ": "zab",
+         "s": "58–59",
+         "i": "Większy od pierwszego, z silniej rozwiniętym guzkiem językowym, tylko nieco niższym od policzkowego. Ma jeden okrągławy, silniejszy korzeń.",
+         "gdzie": "Baza: x 16…24, y −161…−147, z 1432–1456.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-guzek-policzkowy",
+         "n": "guzek policzkowy",
+         "en": "~Buccal cusp",
+         "typ": "czesc",
+         "s": "57",
+         "i": "Guzek powierzchni żucia leżący od strony policzka, w zębach przedtrzonowych górnych i dolnych; wyższy od językowego, tylko w drugim górnym równy. W zębach górnych zachodzi od zewnątrz na zęby dolne.",
+         "gdzie": "Na przedtrzonowcu, strona policzkowa powierzchni żucia."
+        },
+        {
+         "id": "p-zb-guzek-jezykowy",
+         "n": "guzek językowy (podniebienny)",
+         "en": "~Lingual (palatal) cusp",
+         "typ": "czesc",
+         "s": "57",
+         "i": "Guzek od strony jamy ustnej, w zębach przedtrzonowych górnych i dolnych; odpowiednik guzka zębowego siekaczy i kłów. Guzek podniebienny zębów górnych wchodzi w zagłębienie między guzkami zębów dolnych.",
+         "gdzie": "Na przedtrzonowcu, strona językowa/podniebienna.",
+         "alias": [
+          "guzek podniebienny"
+         ]
+        },
+        {
+         "id": "p-zb-bruzda-przedtrzonowca",
+         "n": "bruzda podłużna przedtrzonowca",
+         "en": "~Longitudinal fissure of premolar",
+         "typ": "bruzda",
+         "s": "57",
+         "i": "Biegnie równolegle do łuku zębowego między guzkami, a przy obu końcach rozdwaja się w małe ramiona. Bywa głęboka, z cienkim szkliwem na dnie – tu zwykle zaczyna się próchnica.",
+         "gdzie": "Linia na powierzchni żucia przedtrzonowca, widok od strony żucia."
+        },
+        {
+         "id": "p-zb-listewki-brzezne",
+         "n": "listewki brzeżne szkliwa",
+         "en": "~Marginal ridges",
+         "typ": "czesc",
+         "s": "57",
+         "i": "Dwa wały szkliwa, przedni i tylny, łączące guzek policzkowy z językowym i ograniczające bruzdę.",
+         "gdzie": "Dwie krawędzie z przodu i z tyłu powierzchni żucia przedtrzonowca."
+        }
+       ]
+      },
+      {
+       "id": "p-zb-trzonowe",
+       "n": "zęby trzonowe",
+       "la": "dentes molares",
+       "en": "Molar tooth",
+       "typ": "grupa",
+       "s": "59–63",
+       "i": "Mają najsilniejszą koronę z 3–5 guzkami (zęby wieloguzkowe) i 2–3 korzenie. Guzki zębów górnych i dolnych zazębiają się, co pozwala rozcierać i mleć pokarm; leżą najbliżej przyczepów mięśni żucia, więc powstaje tu największy ucisk. Komora leży głównie w szyjce i ma tyle uchyłków, ile guzków.",
+       "gdzie": "Trzy ostatnie zęby każdej ćwiartki; oglądać z góry/dołu i od policzka.",
+       "alias": [
+        "trzonowce",
+        "zęby trzonowe właściwe",
+        "zęby trzonowe wielkie",
+        "zęby wieloguzkowe",
+        "dentes multicuspidati"
+       ],
+       "c": [
+        {
+         "id": "p-zb-trzonowy-gorny-1",
+         "n": "pierwszy ząb trzonowy górny",
+         "la": "dens molaris primus superior",
+         "en": "~Upper first molar",
+         "typ": "zab",
+         "s": "60–61",
+         "i": "Największy trzonowiec górny: korona romboidalna z czterema guzkami (największy przedni podniebienny, najmniejszy tylny podniebienny) i bruzdą w kształcie poziomej litery H. Trzy korzenie – dwa policzkowe i podniebienny – silnie się rozchodzą. Wyrzyna się w 6.–7. roku.",
+         "gdzie": "Baza: x 18…30, y −154…−143, z 1458–1482. Na wysokości tego i 2. trzonowca górnego jest dno zatoki szczękowej; na 2. górnym trzonowcu – brodawka przyusznicza.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-trzonowy-gorny-2",
+         "n": "drugi ząb trzonowy górny",
+         "la": "dens molaris secundus superior",
+         "en": "~Upper second molar",
+         "typ": "zab",
+         "s": "61",
+         "i": "Często zanika w nim tylny guzek podniebienny i ma trzy guzki. Korzenie są słabsze, mniej rozbieżne i częściej zrośnięte niż w pierwszym. Na wysokości tego zęba uchodzi przewód przyuszniczy.",
+         "gdzie": "Baza: x 18…30, y −145…−135, z 1461–1484.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-trzonowy-dolny-1",
+         "n": "pierwszy ząb trzonowy dolny",
+         "la": "dens molaris primus inferior",
+         "en": "~Lower first molar",
+         "typ": "zab",
+         "s": "62–63",
+         "i": "Zwykle pięć guzków: trzy policzkowe i dwa językowe (mniejsze, ale wyższe); bruzdy tworzą krzyż, a tylne ramię obejmuje piąty guzek. Dwa korzenie, przedni i tylny, spłaszczone od przodu do tyłu i wyżłobione. Pierwszy wyrzynający się ząb stały.",
+         "gdzie": "Baza: x 16…29, y −154…−139, z 1439–1459.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-trzonowy-dolny-2",
+         "n": "drugi ząb trzonowy dolny",
+         "la": "dens molaris secundus inferior",
+         "en": "~Lower second molar",
+         "typ": "zab",
+         "s": "63",
+         "i": "Korona prawie kwadratowa, najczęściej z czterema guzkami rozdzielonymi bruzdą w kształcie krzyża. Korzenie jak w pierwszym, częściej zrośnięte.",
+         "gdzie": "Baza: x 20…32, y −143…−126, z 1444–1463.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-madrosci",
+         "n": "zęby mądrości",
+         "la": "dentes sapientiae",
+         "en": "Third molar tooth",
+         "typ": "grupa",
+         "s": "59, 61, 63",
+         "i": "Trzecie zęby trzonowe: ostatnie w łuku, zwykle zredukowane, wyrzynają się z dużym opóźnieniem albo wcale.",
+         "gdzie": "Grupa: oba trzecie trzonowce (górny i dolny) po obu stronach; bez własnej bryły.",
+         "c": [
+          {
+           "id": "p-zb-trzonowy-gorny-3",
+           "n": "trzeci ząb trzonowy górny (ząb mądrości)",
+           "la": "dens molaris tertius superior",
+           "en": "~Upper third molar",
+           "typ": "zab",
+           "s": "61",
+           "i": "Ząb zwykle zredukowany, najczęściej z trzema guzkami (dwa policzkowe i jeden podniebienny) i trzema korzeniami, które czasami zlewają się w jeden. Ma tylko jednego antagonistę. Wyrzyna się w 18.–35. roku.",
+           "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem górnym, ok. x 19…29, y −136…−127, z 1464–1483; mniejszy od drugiego, korzeń stożkowaty.",
+           "nacz": {
+            "t": [
+             "t-zebodolowa-gorna-tylna"
+            ],
+            "z": [
+             "z-zebodolowe-gorne",
+             "z-splot-skrzydlowy"
+            ],
+            "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+            "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+            "s": "III 80–81; V 298"
+           }
+          },
+          {
+           "id": "p-zb-trzonowy-dolny-3",
+           "n": "trzeci ząb trzonowy dolny (ząb mądrości)",
+           "la": "dens molaris tertius inferior",
+           "en": "~Lower third molar",
+           "typ": "zab",
+           "s": "63",
+           "i": "Mniejszy od drugiego dolnego, ale większy od górnego zęba mądrości; zwykle cztery lub pięć guzków, korzenie bardzo często zlane. W rzadkich przypadkach obrastają kanał żuchwy z naczyniami i nerwem zębodołowym dolnym; usuwanie zęba grozi wtedy silnym krwotokiem.",
+           "gdzie": "BRAK W BAZIE – narysować: za 2. trzonowcem dolnym, ok. x 23…34, y −131…−114, z 1450–1467, lekko pochylony ku przodowi; w gałęzi/trzonie żuchwy.",
+           "nacz": {
+            "t": [
+             "t-zebodolowa-dolna"
+            ],
+            "z": [
+             "z-zebodolowa-dolna",
+             "z-splot-skrzydlowy"
+            ],
+            "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+            "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+            "s": "III 81; V 298"
+           }
+          }
+         ]
+        },
+        {
+         "id": "p-zb-guzek-carabellego",
+         "n": "guzek Carabella",
+         "la": "tuberculum anomale (Carabelli)",
+         "en": "~Cusp of Carabelli",
+         "typ": "czesc",
+         "s": "60",
+         "i": "Dodatkowy mały guzek w przedniej części powierzchni podniebiennej pierwszego trzonowca górnego. Nie sięga powierzchni żucia; od przedniego guzka podniebiennego oddziela go łukowata bruzda.",
+         "gdzie": "Na stronie podniebiennej przedniego guzka p-zb-trzonowy-gorny-1, poniżej powierzchni żucia."
+        },
+        {
+         "id": "p-zb-bruzda-h",
+         "n": "bruzda w kształcie litery H",
+         "en": "~H-shaped fissure",
+         "typ": "bruzda",
+         "s": "60",
+         "i": "Układ bruzd pierwszego trzonowca górnego: poziomo położone H. Ramię poprzeczne przecina listewkę szkliwa łączącą guzek przedni podniebienny z tylnym policzkowym.",
+         "gdzie": "Linie na powierzchni żucia p-zb-trzonowy-gorny-1."
+        },
+        {
+         "id": "p-zb-listewka-skosna",
+         "n": "listewka szkliwna trzonowca górnego",
+         "en": "~Oblique ridge",
+         "typ": "czesc",
+         "s": "60",
+         "i": "Skośny wał szkliwa między guzkiem przednim podniebiennym a tylnym policzkowym pierwszego trzonowca górnego.",
+         "gdzie": "Grzbiet na powierzchni żucia p-zb-trzonowy-gorny-1, przecięty ramieniem bruzdy H."
+        },
+        {
+         "id": "p-zb-bruzda-krzyzowa",
+         "n": "bruzda w kształcie krzyża",
+         "en": "~Cruciform fissure",
+         "typ": "bruzda",
+         "s": "62–63",
+         "i": "Bruzdy trzonowców dolnych: ramię poprzeczne (policzkowo-językowe) i podłużne. Poprzeczne przechodzi na powierzchnie policzkową i językową.",
+         "gdzie": "Linie na powierzchni żucia p-zb-trzonowy-dolny-2."
+        },
+        {
+         "id": "p-zb-guzek-piaty",
+         "n": "piąty (tylny) guzek",
+         "en": "~Distal cusp (hypoconulid)",
+         "typ": "czesc",
+         "s": "62",
+         "i": "Najmniejszy guzek pierwszego trzonowca dolnego, na tylnym końcu powierzchni żucia, przesunięty policzkowo; obejmują go rozdwojone końce bruzdy podłużnej.",
+         "gdzie": "Tył powierzchni żucia p-zb-trzonowy-dolny-1."
+        },
+        {
+         "id": "p-zb-otwor-slepy-trzonowca",
+         "n": "otwór ślepy trzonowca",
+         "la": "foramen caecum",
+         "en": "~Buccal pit",
+         "typ": "otwor",
+         "s": "62–63",
+         "i": "Małe wgłębienie na powierzchni policzkowej trzonowców dolnych, na końcu poprzecznego ramienia bruzdy; miejsce częstej próchnicy.",
+         "gdzie": "Punkt w połowie wysokości korony p-zb-trzonowy-dolny-1, od policzka.",
+         "alias": [
+          "otwór ślepy zęba trzonowego"
+         ]
+        },
+        {
+         "id": "p-zb-dolek-przedni",
+         "n": "dołek przedni",
+         "la": "fovea anterior",
+         "en": "~Anterior pit",
+         "typ": "obszar",
+         "s": "63",
+         "i": "Mały dołek przy przednim brzegu korony, na końcu podłużnego ramienia bruzdy trzonowców dolnych.",
+         "gdzie": "Punkt na powierzchni żucia tuż za przednią krawędzią p-zb-trzonowy-dolny-1."
+        },
+        {
+         "id": "p-zb-korzen-policzkowy-przedni",
+         "n": "korzeń policzkowy przedni",
+         "en": "~Mesiobuccal root",
+         "typ": "czesc",
+         "s": "60–61",
+         "i": "Jeden z trzech korzeni trzonowców górnych, spłaszczony od przodu do tyłu i wyżłobiony; silniejszy od policzkowego tylnego. Jego kanał bardzo często jest rozdwojony.",
+         "gdzie": "p-zb-trzonowy-gorny-1: korzeń od strony policzka, z przodu."
+        },
+        {
+         "id": "p-zb-korzen-policzkowy-tylny",
+         "n": "korzeń policzkowy tylny",
+         "en": "~Distobuccal root",
+         "typ": "czesc",
+         "s": "60–61",
+         "i": "Słabszy z dwóch policzkowych korzeni trzonowców górnych; bywa zrośnięty z podniebiennym.",
+         "gdzie": "p-zb-trzonowy-gorny-1: od policzka, z tyłu."
+        },
+        {
+         "id": "p-zb-korzen-podniebienny",
+         "n": "korzeń podniebienny",
+         "en": "~Palatal root",
+         "typ": "czesc",
+         "s": "58, 60",
+         "i": "Najsilniejszy i najbardziej okrągły korzeń trzonowców górnych, po stronie podniebienia, z podłużnym rowkiem; ma go też rozdwojony pierwszy przedtrzonowiec górny.",
+         "gdzie": "p-zb-trzonowy-gorny-1: od strony podniebienia."
+        },
+        {
+         "id": "p-zb-korzen-przedni",
+         "n": "korzeń przedni (trzonowca dolnego)",
+         "en": "~Mesial root",
+         "typ": "czesc",
+         "s": "62–63",
+         "i": "Spłaszczony od przodu do tyłu i wyżłobiony korzeń trzonowców dolnych; u starszych w pierwszym trzonowcu ma zwykle dwa kanały.",
+         "gdzie": "p-zb-trzonowy-dolny-1: korzeń mezjalny."
+        },
+        {
+         "id": "p-zb-korzen-tylny",
+         "n": "korzeń tylny (trzonowca dolnego)",
+         "en": "~Distal root",
+         "typ": "czesc",
+         "s": "62–63",
+         "i": "Słabszy od przedniego, silniej i równomierniej pochylony ku tyłowi; ma jeden kanał.",
+         "gdzie": "p-zb-trzonowy-dolny-1: korzeń dystalny."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-zb-uzebienie-mleczne",
+     "n": "zęby mleczne",
+     "la": "dentes lactei",
+     "en": "Deciduous teeth",
+     "typ": "grupa",
+     "s": "40, 63–66",
+     "i": "Pierwsze pokolenie: 20 zębów (w ćwiartce 2 siekacze, kieł, 2 trzonowe; przedtrzonowych nie ma), wyrzynających się od 6. do 30. miesiąca i wypadających między 7. a 13. rokiem. Są mniejsze i delikatniejsze od stałych, niebieskawobiałe, ze zgrubiałym brzegiem szkliwa przy szyjce, stoją bardziej pionowo; przy wymianie ich korzenie zanikają.",
+     "gdzie": "OSOBNY WIDOK (nie razem ze stałymi): dwa mniejsze łuki (ok. 0,75 wielkości łuku stałych), po 10 zębów; widok z przodu i od strony żucia. Kolejność wyrzynania: przyśrodkowe, boczne, trzonowy 1, kieł, trzonowy 2.",
+     "alias": [
+      "dentes decidui",
+      "dentes caduci"
+     ],
+     "nacz": {
+      "t": [
+       "t-zebodolowa-gorna-tylna",
+       "t-podoczodolowa",
+       "tt-zebodolowe-gorne-przednie",
+       "t-zebodolowa-dolna"
+      ],
+      "z": [
+       "z-zebodolowe-gorne",
+       "z-zebodolowa-dolna",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+      "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+      "s": "III 80–81; V 298–299"
+     },
+     "c": [
+      {
+       "id": "p-zb-ml-siekacz-gorny-przysrodkowy",
+       "n": "siekacz mleczny górny przyśrodkowy",
+       "la": "dens incisivus medialis superior deciduus",
+       "en": "~Deciduous upper central incisor",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Podobny do stałego, ale mniejszy, z dużym guzkiem zębowym i falistym brzegiem siecznym zamiast trzech ząbków. Korzeń lekko spłaszczony od przodu do tyłu. Wyrzyna się w 6.–9. miesiącu.",
+       "gdzie": "Widok mleczny: 1. ząb od linii pośrodkowej, łuk górny.",
+       "nacz": {
+        "t": [
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+        "zt": "Do splotu skrzydłowego.",
+        "s": "III 81; V 299"
+       }
+      },
+      {
+       "id": "p-zb-ml-siekacz-gorny-boczny",
+       "n": "siekacz mleczny górny boczny",
+       "la": "dens incisivus lateralis superior deciduus",
+       "en": "~Deciduous upper lateral incisor",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Mniejszy od przyśrodkowego, z okrągłym korzeniem i wyraźną cechą krzywizny. Wyrzyna się w 8.–11. miesiącu.",
+       "gdzie": "Widok mleczny: 2. ząb, łuk górny.",
+       "nacz": {
+        "t": [
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+        "zt": "Do splotu skrzydłowego.",
+        "s": "III 81; V 299"
+       }
+      },
+      {
+       "id": "p-zb-ml-siekacz-dolny-przysrodkowy",
+       "n": "siekacz mleczny dolny przyśrodkowy",
+       "la": "dens incisivus medialis inferior deciduus",
+       "en": "~Deciduous lower central incisor",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Mały siekacz z okrągłym korzeniem; zwykle pierwszy ząb, jaki się wyrzyna.",
+       "gdzie": "Widok mleczny: 1. ząb, łuk dolny.",
+       "nacz": {
+        "t": [
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowa-dolna",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+        "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+        "s": "III 81; V 298"
+       }
+      },
+      {
+       "id": "p-zb-ml-siekacz-dolny-boczny",
+       "n": "siekacz mleczny dolny boczny",
+       "la": "dens incisivus lateralis inferior deciduus",
+       "en": "~Deciduous lower lateral incisor",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Ma okrągły korzeń; cecha korzenia nie zawsze jest na nim widoczna.",
+       "gdzie": "Widok mleczny: 2. ząb, łuk dolny.",
+       "nacz": {
+        "t": [
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowa-dolna",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+        "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+        "s": "III 81; V 298"
+       }
+      },
+      {
+       "id": "p-zb-ml-kiel-gorny",
+       "n": "kieł mleczny górny",
+       "la": "dens caninus superior deciduus",
+       "en": "~Deciduous upper canine",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Podobny do stałego, z bardzo wyraźną cechą krzywizny; korzeń okrągły, pochylony ku pierwszemu trzonowcowi. Wyrzyna się dopiero po nim, w 16.–20. miesiącu.",
+       "gdzie": "Widok mleczny: 3. ząb, łuk górny.",
+       "nacz": {
+        "t": [
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "Tt. zębodołowe górne przednie odchodzą od t. podoczodołowej, biegną kanalikami ściany szczęki do korzeni i zespalają się z t. zębodołową górną tylną.",
+        "zt": "Do splotu skrzydłowego.",
+        "s": "III 81; V 299"
+       }
+      },
+      {
+       "id": "p-zb-ml-kiel-dolny",
+       "n": "kieł mleczny dolny",
+       "la": "dens caninus inferior deciduus",
+       "en": "~Deciduous lower canine",
+       "typ": "zab",
+       "s": "63–66",
+       "i": "Podobny do stałego kła dolnego, z wyraźną cechą krzywizny. Korzeń okrągły, pochylony w kierunku pierwszego zęba trzonowego mlecznego.",
+       "gdzie": "Widok mleczny: 3. ząb, łuk dolny.",
+       "nacz": {
+        "t": [
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowa-dolna",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+        "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+        "s": "III 81; V 298"
+       }
+      },
+      {
+       "id": "p-zb-ml-trzonowe",
+       "n": "zęby trzonowe mleczne",
+       "la": "dentes molares decidui",
+       "en": "~Deciduous molar teeth",
+       "typ": "grupa",
+       "s": "66",
+       "i": "Stoją w miejscu przyszłych przedtrzonowców, ale przypominają trzonowce stałe. Korzenie silnie się rozchodzą, bo obejmują zawiązki zębów stałych; komora przechodzi w kanał bez wyraźnej granicy.",
+       "gdzie": "Widok mleczny: 4. i 5. ząb obu łuków.",
+       "c": [
+        {
+         "id": "p-zb-ml-trzonowy-gorny-1",
+         "n": "pierwszy ząb trzonowy mleczny górny",
+         "la": "dens molaris primus superior deciduus",
+         "en": "~Deciduous upper first molar",
+         "typ": "zab",
+         "s": "66",
+         "i": "Korona trójkątna jak przedtrzonowca albo czworokątna, bliższa trzonowcowi; przy szyjce ma guzek boczny. Trzy korzenie: podniebienny i dwa policzkowe. Wyrzyna się w 12.–16. miesiącu.",
+         "gdzie": "Widok mleczny: 4. ząb, łuk górny.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-ml-trzonowy-gorny-2",
+         "n": "drugi ząb trzonowy mleczny górny",
+         "la": "dens molaris secundus superior deciduus",
+         "en": "~Deciduous upper second molar",
+         "typ": "zab",
+         "s": "66",
+         "i": "Układem guzków i korzeni powtarza pierwszy stały trzonowiec górny; często ma guzek Carabella. Wyrzyna się w 20.–30. miesiącu.",
+         "gdzie": "Widok mleczny: 5. ząb, łuk górny.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-gorna-tylna"
+          ],
+          "z": [
+           "z-zebodolowe-gorne",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa górna tylna (od t. szczękowej) wchodzi w otwory na guzie szczęki i kanalikami w kości dochodzi do korzeni; zespala się z tt. zębodołowymi górnymi przednimi.",
+          "zt": "Do żż. zębodołowych górnych i splotu skrzydłowego.",
+          "s": "III 80–81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-ml-trzonowy-dolny-1",
+         "n": "pierwszy ząb trzonowy mleczny dolny",
+         "la": "dens molaris primus inferior deciduus",
+         "en": "~Deciduous lower first molar",
+         "typ": "zab",
+         "s": "66",
+         "i": "Powierzchnia żucia czworokątna, wydłużona, z 4–5 guzkami (dwa językowe, 2–3 niższe policzkowe) i guzkiem bocznym. Dwa korzenie: przedni i tylny.",
+         "gdzie": "Widok mleczny: 4. ząb, łuk dolny.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-ml-trzonowy-dolny-2",
+         "n": "drugi ząb trzonowy mleczny dolny",
+         "la": "dens molaris secundus inferior deciduus",
+         "en": "~Deciduous lower second molar",
+         "typ": "zab",
+         "s": "66",
+         "i": "Prawie jak pierwszy stały trzonowiec dolny: pięć guzków (trzy policzkowe, dwa językowe) i dwa silnie rozbieżne korzenie.",
+         "gdzie": "Widok mleczny: 5. ząb, łuk dolny.",
+         "nacz": {
+          "t": [
+           "t-zebodolowa-dolna"
+          ],
+          "z": [
+           "z-zebodolowa-dolna",
+           "z-splot-skrzydlowy"
+          ],
+          "tt": "T. zębodołowa dolna wchodzi otworem żuchwy do kanału żuchwy i na całej długości oddaje gałązki do zębów, zębodołów i dziąseł.",
+          "zt": "Ż. zębodołowa dolna uchodzi do splotu skrzydłowego.",
+          "s": "III 81; V 298"
+         }
+        },
+        {
+         "id": "p-zb-guzek-boczny",
+         "n": "guzek boczny zęba mlecznego",
+         "la": "tuberculum molare",
+         "en": "~Molar tubercle",
+         "typ": "czesc",
+         "s": "66",
+         "i": "Tępa wyniosłość przy szyjce, na przedniej części powierzchni policzkowej pierwszych trzonowców mlecznych, górnego i dolnego. Na drugim trzonowcu mlecznym dolnym zaznacza się bardzo słabo.",
+         "gdzie": "Na ml-trzonowym 1 (górnym i dolnym), od policzka, z przodu przy szyjce."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-zb-budowa-zeba",
+     "n": "budowa zęba",
+     "en": "~Structure of tooth",
+     "typ": "grupa",
+     "s": "40–41, 51–52",
+     "i": "Ząb ma koronę, szyjkę i korzeń. Trzy istoty twarde – szkliwo, zębina i kostniwo – otaczają komorę wypełnioną miazgą, a korzeń zawiesza w zębodole ozębna.",
+     "gdzie": "MODEL W PRZEKROJU (powiększony, poza łukiem albo scena tnij): trzonowiec dolny dwukorzeniowy w zębodole, przekrój podłużny przednio-tylny, widok od policzka (ryc. 25 i 59); plus siekacz jako ząb jednokorzeniowy.",
+     "nacz": {
+      "t": [
+       "t-zebodolowa-gorna-tylna",
+       "t-podoczodolowa",
+       "tt-zebodolowe-gorne-przednie",
+       "t-zebodolowa-dolna"
+      ],
+      "z": [
+       "z-zebodolowe-gorne",
+       "z-zebodolowa-dolna",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+      "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+      "s": "III 80–81; V 298–299"
+     },
+     "c": [
+      {
+       "id": "p-zb-korona",
+       "n": "korona zęba",
+       "la": "corona dentis",
+       "en": "Crown of tooth",
+       "typ": "czesc",
+       "s": "40",
+       "i": "Górny, najgrubszy odcinek zęba wystający ponad dziąsło, pokryty szkliwem. Ma pięć wolnych powierzchni.",
+       "gdzie": "Część modelu przekrojowego ponad dziąsłem; też obszar na każdym zębie w łuku."
+      },
+      {
+       "id": "p-zb-szyjka",
+       "n": "szyjka zęba",
+       "la": "collum dentis",
+       "en": "Neck of tooth",
+       "typ": "czesc",
+       "s": "40–41",
+       "i": "Lekkie zwężenie na granicy korony i korzenia, wystające ponad zębodół i objęte dziąsłem. Na starość, przy cofaniu dziąsła, staje się widoczna.",
+       "gdzie": "Pierścień na granicy szkliwa i kostniwa, na wysokości brzegu dziąsła."
+      },
+      {
+       "id": "p-zb-korzen",
+       "n": "korzeń zęba",
+       "la": "radix dentis",
+       "en": "Root of tooth",
+       "typ": "czesc",
+       "s": "40",
+       "i": "Najdłuższa część zęba, ukryta w zębodole i pokryta kostniwem. Jest pojedynczy albo rozdziela się na dwa lub trzy.",
+       "gdzie": "Wszystko poniżej szyjki (w szczęce – powyżej); w łuku widoczny po zdjęciu kości."
+      },
+      {
+       "id": "p-zb-wierzcholek-korzenia",
+       "n": "wierzchołek korzenia",
+       "la": "apex radicis dentis",
+       "en": "Root apex",
+       "typ": "czesc",
+       "s": "40",
+       "i": "Koniec korzenia, na którym otwiera się kanał. Wierzchołki korzeni trzonowców górnych leżą tuż przy zatoce szczękowej.",
+       "gdzie": "Koniec każdego korzenia."
+      },
+      {
+       "id": "p-zb-otwor-szczytowy",
+       "n": "otwór szczytowy",
+       "la": "foramen apicis dentis",
+       "en": "Apical foramen",
+       "typ": "otwor",
+       "s": "41",
+       "i": "Drobny otwór na wierzchołku korzenia, przez który do miazgi wchodzi zwykle jedna tętniczka i wychodzą żyły. Przy wierzchołku kanał może się dzielić na kilka ujść.",
+       "gdzie": "Otworek na końcu korzenia w modelu przekrojowym; wprowadzić naczynia."
+      },
+      {
+       "id": "p-zb-szkliwo",
+       "n": "szkliwo",
+       "la": "substantia adamantina",
+       "en": "Enamel",
+       "typ": "warstwa",
+       "s": "40–44, 52",
+       "i": "Pokrywa koronę i nadaje jej białą barwę. Najsilniej zmineralizowana i najtwardsza tkanka ustroju, najgrubsza na guzkach, zanikająca ku szyjce; starta nie odtwarza się.",
+       "gdzie": "Warstwa (bar szkliwo) nad zębiną korony, najgrubsza na guzkach, kończy się u szyjki."
+      },
+      {
+       "id": "p-zb-zebina",
+       "n": "zębina",
+       "la": "substantia eburnea",
+       "en": "Dentine",
+       "typ": "warstwa",
+       "s": "41, 52",
+       "i": "Gruba, jednolita istota twarda – odmiana tkanki kostnej – stanowiąca większość zęba i nadająca mu kształt. Twarda i bardzo sprężysta; po starciu szkliwa odsłania się jako brązowe pola.",
+       "gdzie": "Główna masa (bar zebina) pod szkliwem i kostniwem, wokół komory."
+      },
+      {
+       "id": "p-zb-kostniwo",
+       "n": "kostniwo",
+       "la": "substantia ossea",
+       "en": "Cement",
+       "typ": "warstwa",
+       "s": "41, 52",
+       "i": "Cienka żółtawa warstwa o budowie podobnej do kości, pokrywająca szyjkę i korzeń aż do otworu szczytowego. Wnikają w nią włókna ozębnej.",
+       "gdzie": "Cienka powłoka (bar cement) korzenia; styka się ze szkliwem u szyjki.",
+       "alias": [
+        "cementum"
+       ]
+      },
+      {
+       "id": "p-zb-komora",
+       "n": "komora zęba",
+       "la": "cavum dentis",
+       "en": "Pulp cavity",
+       "typ": "jama",
+       "s": "41",
+       "i": "Jama wewnątrz zęba, najszersza w koronie i górnej części korzenia, zwężająca się ku wierzchołkowi w kanał. Wypełnia ją miazga.",
+       "gdzie": "Jama w przekroju zęba, kształtem powtarza koronę.",
+       "alias": [
+        "cavum pulpae",
+        "komora miazgi"
+       ]
+      },
+      {
+       "id": "p-zb-uchylki-komory",
+       "n": "uchyłki komory zęba",
+       "en": "~Pulp horns",
+       "typ": "jama",
+       "s": "55–59",
+       "i": "Wypustki komory ku powierzchni żucia: tyle, ile guzków; w siekaczach trzy (ku krawędzi siecznej), w kłach jeden.",
+       "gdzie": "Rożki stropu komory pod guzkami modelu przekrojowego."
+      },
+      {
+       "id": "p-zb-kanal",
+       "n": "kanał korzenia",
+       "la": "canalis radicis dentis",
+       "en": "Root canal",
+       "typ": "przewod",
+       "s": "41",
+       "i": "Zwężona część komory w korzeniu; każdy korzeń ma własny kanał, a szerokie korzenie mogą mieć dwa, które łączą się lub rozszczepiają.",
+       "gdzie": "Wąski kanał w osi każdego korzenia, od komory do otworu szczytowego.",
+       "alias": [
+        "przewód korzeniowy"
+       ]
+      },
+      {
+       "id": "p-zb-miazga",
+       "n": "miazga zęba",
+       "la": "pulpa dentis",
+       "en": "Dental pulp",
+       "typ": "czesc",
+       "s": "41, 51",
+       "i": "Wiotka, silnie unaczyniona i unerwiona tkanka łączna wypełniająca komorę i kanały.",
+       "gdzie": "Wypełnienie komory i kanałów (bar miazga) z tętniczką i żyłkami od otworu szczytowego.",
+       "nacz": {
+        "t": [
+         "t-zebodolowa-gorna-tylna",
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie",
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "Przez otwór szczytowy wchodzi zwykle jedna tętniczka, która rozgałęzia się w gęstą sieć.",
+        "zt": "Jedna lub kilka żył wychodzi tą samą drogą i uchodzi do splotu skrzydłowego.",
+        "s": "III 51, 80–81"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p-zb-powierzchnie",
+     "n": "powierzchnie i cechy zębów",
+     "en": "~Surfaces of tooth",
+     "typ": "grupa",
+     "s": "52–54",
+     "i": "Korona ma sześć powierzchni: jedną łączącą się z korzeniem i pięć wolnych – żucia, zewnętrzną, wewnętrzną i dwie styczne. Kierunek ku linii pośrodkowej łuku to przyśrodkowy (mezialny), ku końcowi łuku – dalszy (dystalny).",
+     "gdzie": "Pokazać na jednym łuku dolnym i górnym z góry/dołu oraz na powiększonym siekaczu i trzonowcu; obszary kolorowane łatkami.",
+     "c": [
+      {
+       "id": "p-zb-pow-zucia",
+       "n": "powierzchnia żucia",
+       "la": "facies masticatoria",
+       "en": "Occlusal surface of tooth",
+       "typ": "powierzchnia",
+       "s": "52–53",
+       "i": "Zwrócona do zębów przeciwległych: z guzkami na przedtrzonowcach i trzonowcach, wierzchołkiem na kłach i krawędzią sieczną na siekaczach.",
+       "gdzie": "Górna strona koron dolnych, dolna górnych."
+      },
+      {
+       "id": "p-zb-krawedz-sieczna",
+       "n": "krawędź sieczna",
+       "en": "~Incisal edge",
+       "typ": "brzeg",
+       "s": "52, 54",
+       "i": "Wąska wolna krawędź siekaczy, którą odgryza się kęsy.",
+       "gdzie": "Linia na wolnym brzegu siekaczy."
+      },
+      {
+       "id": "p-zb-pow-zewnetrzna",
+       "n": "powierzchnia zewnętrzna",
+       "la": "facies externa",
+       "en": "Vestibular surface of tooth",
+       "typ": "powierzchnia",
+       "s": "52–53",
+       "i": "Zwrócona do przedsionka jamy ustnej; na siekaczach i kłach nazywa się wargową, na tylnych zębach policzkową.",
+       "gdzie": "Zewnętrzna strona całego łuku.",
+       "alias": [
+        "facies vestibularis"
+       ],
+       "c": [
+        {
+         "id": "p-zb-pow-wargowa",
+         "n": "powierzchnia wargowa",
+         "la": "facies labialis",
+         "en": "Labial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Zewnętrzna powierzchnia siekaczy i kłów, zwrócona do warg.",
+         "gdzie": "Przód koron zębów 1–3."
+        },
+        {
+         "id": "p-zb-pow-policzkowa",
+         "n": "powierzchnia policzkowa",
+         "la": "facies buccalis",
+         "en": "Buccal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Zewnętrzna powierzchnia przedtrzonowców i trzonowców, zwrócona do policzka.",
+         "gdzie": "Bok koron zębów 4–8 od zewnątrz."
+        }
+       ]
+      },
+      {
+       "id": "p-zb-pow-wewnetrzna",
+       "n": "powierzchnia wewnętrzna",
+       "la": "facies interna",
+       "en": "~Internal surface of tooth",
+       "typ": "powierzchnia",
+       "s": "52–53",
+       "i": "Zwrócona do jamy ustnej właściwej; na zębach górnych to powierzchnia podniebienna, na dolnych językowa.",
+       "gdzie": "Wewnętrzna strona obu łuków.",
+       "alias": [
+        "facies oralis"
+       ],
+       "c": [
+        {
+         "id": "p-zb-pow-podniebienna",
+         "n": "powierzchnia podniebienna",
+         "la": "facies palatina",
+         "en": "Palatal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Wewnętrzna powierzchnia zębów górnych, zwrócona do podniebienia.",
+         "gdzie": "Łuk górny od środka (widok od dołu i od tyłu)."
+        },
+        {
+         "id": "p-zb-pow-jezykowa",
+         "n": "powierzchnia językowa",
+         "la": "facies lingualis",
+         "en": "Lingual surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Wewnętrzna powierzchnia zębów dolnych, zwrócona do języka.",
+         "gdzie": "Łuk dolny od środka."
+        }
+       ]
+      },
+      {
+       "id": "p-zb-pow-styczne",
+       "n": "powierzchnie styczne",
+       "la": "facies contactus",
+       "en": "Approximal surface of tooth",
+       "typ": "powierzchnia",
+       "s": "52–53",
+       "i": "Dwie powierzchnie zwrócone do sąsiednich zębów; przy żuciu ścierają się w pólka tarcia.",
+       "gdzie": "Boki koron między sąsiadami; pokazać z rozsuniętym zębem.",
+       "c": [
+        {
+         "id": "p-zb-pow-przysrodkowa",
+         "n": "powierzchnia przyśrodkowa",
+         "la": "facies medialis",
+         "en": "Mesial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna siekaczy i kłów zwrócona ku linii pośrodkowej łuku. Na siekaczach przechodzi w krawędź sieczną prawie pod prostym kątem.",
+         "gdzie": "Siekacze i kły: bok ku linii pośrodkowej."
+        },
+        {
+         "id": "p-zb-pow-przednia",
+         "n": "powierzchnia przednia",
+         "la": "facies anterior",
+         "en": "Mesial surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku przodowi łuku.",
+         "gdzie": "Przedtrzonowce i trzonowce: przód korony."
+        },
+        {
+         "id": "p-zb-pow-boczna",
+         "n": "powierzchnia boczna",
+         "la": "facies lateralis",
+         "en": "Distal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna siekaczy i kłów zwrócona w bok, ku końcowi łuku. W krawędź sieczną przechodzi łagodnym, zaokrąglonym kątem.",
+         "gdzie": "Siekacze i kły: bok od linii pośrodkowej."
+        },
+        {
+         "id": "p-zb-pow-dalsza",
+         "n": "powierzchnia dalsza",
+         "la": "facies distalis",
+         "en": "Distal surface of tooth",
+         "typ": "powierzchnia",
+         "s": "52–53",
+         "i": "Powierzchnia styczna przedtrzonowców i trzonowców zwrócona ku końcowi łuku, zwana też tylną.",
+         "gdzie": "Przedtrzonowce i trzonowce: tył korony.",
+         "alias": [
+          "powierzchnia tylna",
+          "facies posterior"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p-zb-guzek-zebowy",
+       "n": "guzek zębowy",
+       "la": "tuberculum dentale",
+       "en": "~Dental tubercle",
+       "typ": "czesc",
+       "s": "54–57",
+       "i": "Tępe wzniesienie przy szyjce na powierzchni językowej siekaczy i kłów; bardzo silne na kle górnym, a na siekaczach mlecznych zawsze duże i niepodzielone. Może być pojedyncze albo podzielone na dwa lub trzy małe guzki.",
+       "gdzie": "Na powierzchni wewnętrznej kła i siekacza górnego, przy dziąśle."
+      },
+      {
+       "id": "p-zb-cecha-krzywizny",
+       "n": "cecha krzywizny",
+       "en": "~Sign of curvature",
+       "typ": "czesc",
+       "s": "53–54",
+       "i": "Zewnętrzna powierzchnia korony jest silniej wypukła przyśrodkowo (z przodu), a płaska bocznie (z tyłu) – pozwala odróżnić ząb prawy od lewego.",
+       "gdzie": "Schemat: przekrój poziomy siekacza górnego przyśrodkowego (ryc. 39) – linia obwodu na zębie."
+      },
+      {
+       "id": "p-zb-cecha-korzenia",
+       "n": "cecha korzenia",
+       "en": "~Sign of root",
+       "typ": "czesc",
+       "s": "54",
+       "i": "Korzeń nie jest prostym przedłużeniem korony: w zębach przednich odchyla się w bok, w tylnych ku tyłowi.",
+       "gdzie": "Oś korzenia kontra pionowa na siekaczu górnym od przodu (ryc. 40)."
+      },
+      {
+       "id": "p-zb-cecha-kata",
+       "n": "cecha kąta",
+       "en": "~Sign of angle",
+       "typ": "czesc",
+       "s": "54",
+       "i": "Krawędź sieczna (wierzchołek kła) przechodzi w powierzchnię styczną przyśrodkową pod kątem ostrzejszym, a w boczną łukiem.",
+       "gdzie": "Dwa kąty korony siekacza górnego przyśrodkowego od strony wargowej (ryc. 41)."
+      },
+      {
+       "id": "p-zb-rowki-korzenia",
+       "n": "rowki podłużne korzenia",
+       "en": "~Longitudinal grooves of root",
+       "typ": "bruzda",
+       "s": "54, 58",
+       "i": "Płytsze lub głębsze rowki na powierzchniach stycznych korzeni; w pierwszym przedtrzonowcu górnym mogą rozszczepić korzeń na dwa.",
+       "gdzie": "Linie na powierzchniach stycznych korzeni siekaczy, kłów i przedtrzonowców."
+      }
+     ]
+    },
+    {
+     "id": "p-zb-osadzenie",
+     "n": "osadzenie zębów",
+     "en": "~Attachment of teeth",
+     "typ": "grupa",
+     "s": "66–68",
+     "i": "Korzenie tkwią w nieco większych od siebie zębodołach. Ząb wisi tam na włóknach ozębnej, a szyjkę obejmuje napięte dziąsło z własnymi włóknami.",
+     "gdzie": "Przekrój podłużny zęba w zębodole (ryc. 59) i łuk z odsłoniętymi korzeniami (ryc. 63).",
+     "x": [
+      "p-dziasla",
+      "p-brodawki-miedzyzebowe"
+     ],
+     "nacz": {
+      "t": [
+       "t-zebodolowa-gorna-tylna",
+       "t-podoczodolowa",
+       "tt-zebodolowe-gorne-przednie",
+       "t-zebodolowa-dolna"
+      ],
+      "z": [
+       "z-zebodolowe-gorne",
+       "z-zebodolowa-dolna",
+       "z-splot-skrzydlowy"
+      ],
+      "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+      "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+      "s": "III 80–81; V 298–299"
+     },
+     "c": [
+      {
+       "id": "p-zb-wyrostek-zebodolowy",
+       "n": "wyrostek zębodołowy szczęki",
+       "la": "processus alveolaris maxillae",
+       "en": "Alveolar process",
+       "typ": "kosc",
+       "s": "38",
+       "i": "Łukowaty wyrostek obu szczęk z zębodołami dla zębów górnych.",
+       "gdzie": "Dolny brzeg szczęk (baza: maxilla, z poniżej ok. 1480) – szklisty, z zębodołami."
+      },
+      {
+       "id": "p-zb-czesc-zebodolowa",
+       "n": "część zębodołowa żuchwy",
+       "la": "pars alveolaris mandibulae",
+       "en": "Alveolar part of mandible",
+       "typ": "kosc",
+       "s": "38",
+       "i": "Górny brzeg trzonu żuchwy z zębodołami dla zębów dolnych.",
+       "gdzie": "Górny brzeg trzonu żuchwy (baza: mandible), szklisty."
+      },
+      {
+       "id": "p-zb-zebodol",
+       "n": "zębodół",
+       "en": "~Tooth socket",
+       "typ": "jama",
+       "s": "66",
+       "i": "Jamka w kości na korzeń, o kształcie odpowiadającym korzeniom i nieco od nich większa; między nią a korzeniem zostaje szczelina 0,1–0,3 mm.",
+       "gdzie": "Zagłębienia w wyrostku/części zębodołowej; w przekroju ścianka kostna wokół korzenia.",
+       "alias": [
+        "zębodoły"
+       ],
+       "nacz": {
+        "t": [
+         "t-zebodolowa-gorna-tylna",
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie",
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-zebodolowa-dolna"
+        ],
+        "tt": "Gałązki tętnic zębodołowych zaopatrują ściany zębodołów po drodze do zębów.",
+        "zt": "Do splotu skrzydłowego.",
+        "s": "III 81; V 298–299"
+       }
+      },
+      {
+       "id": "p-zb-wklinowanie",
+       "n": "wklinowanie",
+       "la": "gomphosis",
+       "en": "Gomphosis",
+       "typ": "czesc",
+       "s": "67",
+       "i": "Rodzaj więzozrostu, w którym korzeń jest umocowany w zębodole za pomocą ozębnej; ząb zachowuje minimalną ruchomość.",
+       "gdzie": "To połączenie korzeń–zębodół w przekroju; punkt przy szczelinie."
+      },
+      {
+       "id": "p-zb-ozebna",
+       "n": "ozębna",
+       "la": "periodontium",
+       "en": "Periodontium",
+       "typ": "blona",
+       "s": "41, 66–67",
+       "i": "Łącznotkankowa okostna zębodołu wypełniająca szczelinę między korzeniem a kością. Jej włókna wiążą kostniwo ze ścianą zębodołu i tłumią nacisk przy żuciu.",
+       "gdzie": "Cienka warstwa (przesadzona do ok. 1 mm modelu) między korzeniem a ścianą zębodołu w przekroju.",
+       "alias": [
+        "okostna zębodołowa",
+        "periosteum alveolare"
+       ],
+       "nacz": {
+        "t": [
+         "t-zebodolowa-gorna-tylna",
+         "t-podoczodolowa",
+         "tt-zebodolowe-gorne-przednie",
+         "t-zebodolowa-dolna"
+        ],
+        "z": [
+         "z-zebodolowe-gorne",
+         "z-zebodolowa-dolna",
+         "z-splot-skrzydlowy"
+        ],
+        "tt": "Wszystkie zęby zaopatrują gałęzie tętnicy szczękowej: górne tylne – t. zębodołowa górna tylna, górne przednie – tt. zębodołowe górne przednie od t. podoczodołowej, dolne – t. zębodołowa dolna biegnąca w kanale żuchwy. Gałązki idą do zębodołów, ozębnej, dziąseł i przez otwór szczytowy do miazgi.",
+        "zt": "Żyły towarzyszą tętnicom i uchodzą do splotu skrzydłowego.",
+        "s": "III 80–81; V 298–299"
+       }
+      },
+      {
+       "id": "p-zb-wiezadlo-zebodolowo-zebowe",
+       "n": "więzadło zębodołowo-zębowe",
+       "la": "ligamentum alveolodentale",
+       "en": "~Alveolodental ligament",
+       "typ": "wiezadlo",
+       "s": "67",
+       "i": "Zespół mocnych pęczków ozębnej: przy szyjce biegną od kości ku górze skośnie, niżej poziomo, a ku wierzchołkowi coraz stromiej w dół (opis dla zęba dolnego). Dzięki temu nacisk zamienia się w pociąganie kości i ząb jest sprężyście zawieszony.",
+       "gdzie": "Pasemka w przekroju ozębnej w trzech kierunkach (ryc. 59); wierzchołek prawie wolny od ucisku.",
+       "alias": [
+        "fibrae alveolodentales"
+       ]
+      },
+      {
+       "id": "p-zb-wlokna-okrezne",
+       "n": "włókna okrężne dziąsła",
+       "la": "fibrae gingivales circulares",
+       "en": "~Circular gingival fibres",
+       "typ": "wiezadlo",
+       "s": "67",
+       "i": "Włókna dziąsła obejmujące pierścieniem szyjkę zęba.",
+       "gdzie": "Pierścień wokół szyjki w modelu przekrojowym."
+      },
+      {
+       "id": "p-zb-wlokna-dziaslowo-zebowe",
+       "n": "włókna dziąsłowo-zębowe",
+       "la": "fibrae gingivodentales",
+       "en": "~Gingivodental fibres",
+       "typ": "wiezadlo",
+       "s": "67",
+       "i": "Biegną promieniście z dziąsła do szyjki zęba.",
+       "gdzie": "Pasemka od dziąsła do szyjki w przekroju."
+      },
+      {
+       "id": "p-zb-wlokna-miedzyzebowe",
+       "n": "włókna międzyzębowe",
+       "la": "fibrae interdentales",
+       "en": "~Interdental (transseptal) fibres",
+       "typ": "wiezadlo",
+       "s": "67",
+       "i": "Łączą szyjki sąsiednich zębów na ich powierzchniach stycznych.",
+       "gdzie": "Krótkie pasemka między szyjkami dwóch sąsiednich zębów."
+      }
+     ]
+    },
+    {
+     "id": "p-zb-zwarcie",
+     "n": "zwarcie zębów",
+     "la": "occlusio dentis",
+     "en": "~Dental occlusion",
+     "typ": "grupa",
+     "s": "72–74, 84",
+     "i": "Wzajemne ustawienie zetkniętych zębów w spoczynku (w ruchu, na przykład przy żuciu, mówi się o zgryzie). Zęby górne wystają na zewnątrz poza dolne i są przesunięte ku tyłowi o część zęba, więc każdy styka się z dwoma przeciwległymi (antagonistą głównym i wtórnym); wyjątek to górny ząb mądrości i dolny siekacz przyśrodkowy. Postacie zwarcia: nożycowate, obcęgowate i dachówkowate oraz nieprawidłowe: tyłozwarcie, przodozwarcie, zwarcie otwarte i krzyżowe.",
+     "gdzie": "Widok z boku i przekrój czołowy (ryc. 62–64): górne guzki policzkowe na zewnątrz dolnych, górne podniebienne w bruździe dolnych.",
+     "c": [
+      {
+       "id": "p-zb-zwarcie-nozycowate",
+       "n": "zwarcie nożycowate",
+       "la": "psalidodontia",
+       "en": "~Scissors bite",
+       "typ": "czesc",
+       "s": "73",
+       "i": "Najczęstsze prawidłowe zwarcie: siekacze górne przykrywają od przodu dolne na 1–3 mm.",
+       "gdzie": "Przekrój strzałkowy przez siekacze."
+      },
+      {
+       "id": "p-zb-zwarcie-obcegowate",
+       "n": "zwarcie obcęgowate",
+       "la": "labidontia",
+       "en": "~Edge-to-edge bite",
+       "typ": "czesc",
+       "s": "74",
+       "i": "Prawidłowe, rzadsze: siekacze stykają się krawędziami jak obcęgi.",
+       "gdzie": "Schemat obok nożycowatego (przekrój siekaczy)."
+      },
+      {
+       "id": "p-zb-zwarcie-dachowkowate",
+       "n": "zwarcie dachówkowate",
+       "la": "stegodontia",
+       "en": "~Roof-like overbite",
+       "typ": "czesc",
+       "s": "74",
+       "i": "Siekacze górne wychylają się płasko do przodu i przykrywają dolne jak dachówki. W Europie rzadkie, częstsze u Chińczyków i Japończyków (33%).",
+       "gdzie": "Przekrój siekaczy: górny wychylony do przodu."
+      },
+      {
+       "id": "p-zb-zgryz",
+       "n": "zgryz",
+       "la": "articulatio dentis",
+       "en": "~Articulation of teeth",
+       "typ": "obszar",
+       "s": "72",
+       "i": "Stosunek zębów szczęki i żuchwy w ruchu, na przykład podczas żucia; zwarcie jest stanem statycznym, zgryz dynamicznym. Na modelu zaznaczone są miejsca zębów dolnych, które przy żuciu trą o górne.",
+       "gdzie": "Pola styku na powierzchniach żucia zębów dolnych."
+      },
+      {
+       "id": "p-zb-antagonista-glowny",
+       "n": "antagonista główny",
+       "en": "~Principal antagonist",
+       "typ": "czesc",
+       "s": "73",
+       "i": "Ząb jednoimienny przeciwległej szczęki, z którym dany ząb styka się przy zwarciu. Na przykładzie kła górnego jest nim kieł dolny.",
+       "gdzie": "Kieł dolny pod kłem górnym.",
+       "alias": [
+        "antagonizm zębów"
+       ]
+      },
+      {
+       "id": "p-zb-antagonista-wtorny",
+       "n": "antagonista wtórny",
+       "en": "~Secondary antagonist",
+       "typ": "czesc",
+       "s": "73",
+       "i": "Trzeci ząb trójki współpracującej przy żuciu. Kieł górny leży między kłem dolnym a pierwszym przedtrzonowym dolnym, więc ten drugi jest jego antagonistą wtórnym. Tylko po jednym antagoniście mają górny ząb mądrości i dolny siekacz przyśrodkowy.",
+       "gdzie": "Pierwszy przedtrzonowy dolny."
+      },
+      {
+       "id": "p-zb-plaszczyzna-zucia",
+       "n": "płaszczyzna żucia",
+       "en": "~Occlusal plane",
+       "typ": "obszar",
+       "s": "73",
+       "i": "Płaszczyzna powierzchni żucia całego szeregu zębów górnych i dolnych; po obu stronach opada w kierunku języka.",
+       "gdzie": "Przezroczysta powierzchnia między łukami, scena czołowa."
+      },
+      {
+       "id": "p-zb-szczeliny-miedzyzebowe",
+       "n": "szczeliny międzyzębowe",
+       "la": "trema",
+       "en": "~Interdental spaces",
+       "typ": "obszar",
+       "s": "71",
+       "i": "Wąskie szczeliny między sąsiednimi koronami; pod nimi trójkątne przestrzenie wypełniają brodawki dziąsła. Uzębienie człowieka jest zamknięte – nie ma przerwy (diastemy).",
+       "gdzie": "Kreski między koronami od przodu."
+      }
+     ]
+    },
+    {
+     "id": "p-zb-wzor",
+     "n": "wzór zębowy",
+     "en": "~Dental formula",
+     "typ": "grupa",
+     "s": "42",
+     "i": "Zapis uzębienia literami łacińskimi i liczbami. Zęby stałe: I2 C1 P2 M3 (2-1-2-3) w każdej ćwiartce, razem 32; mleczne: id2 cd1 md2 (2-1-2), razem 20. W praktyce zęby numeruje się od 1 (siekacz przyśrodkowy) do 8.",
+     "gdzie": "Widok obu łuków od strony żucia z numerami 1–8 przy zębach; bez własnej bryły."
+    }
+   ]
+  },
+  {
+   "id": "p-slinianki",
+   "n": "gruczoły ślinowe",
+   "la": "glandulae salivales",
+   "en": "Salivary glands",
+   "typ": "grupa",
+   "s": "84, 98–99",
+   "i": "Do jamy ustnej uchodzą trzy pary dużych ślinianek – przyuszne, podszczękowe i podjęzykowe – oraz liczne małe (wargowe, policzkowe, trzonowe, językowe, podniebienne). Wydzielają 1–1,5 l śliny na dobę, która zwilża i zlepia kęsy, chroni błonę śluzową i rozpoczyna trawienie skrobi.",
+   "gdzie": "Widok z boku: trzy ślinianki z przewodami i ujściami; żuchwa szklista.",
+   "x": [
+    "p-gruczoly-wargowe",
+    "p-gruczoly-policzkowe",
+    "p-gruczoly-trzonowe",
+    "p-gruczoly-jezyka",
+    "p-gruczoly-podniebienne"
+   ],
+   "nacz": {
+    "t": [
+     "t-szyjna-zewnetrzna",
+     "gg-przyusznicze",
+     "t-skroniowa-powierzchowna",
+     "t-twarzowa",
+     "t-jezykowa",
+     "t-podjezykowa"
+    ],
+    "z": [
+     "z-zazuchwowa",
+     "z-jezykowa",
+     "z-twarzowa"
+    ],
+    "tt": "Przyusznica od t. szyjnej zewnętrznej i skroniowej powierzchownej, podszczękowa od t. twarzowej i językowej, podjęzykowa od t. podjęzykowej.",
+    "zt": "Z przyusznicy do ż. zażuchwowej, z dwóch pozostałych głównie do ż. językowej; ostatecznie do ż. szyjnej wewnętrznej.",
+    "s": "III 88–93"
+   },
+   "c": [
+    {
+     "id": "p-sl-przyuszna",
+     "n": "ślinianka przyuszna",
+     "la": "glandula parotis",
+     "en": "Parotid gland",
+     "typ": "gruczol",
+     "s": "84–88",
+     "i": "Największa ślinianka (20–30 g), szarożółta, miękka, o wydzielinie czysto surowiczej. Leży z boku głowy przed uchem i mięśniem mostkowo-obojczykowo-sutkowym: częścią powierzchowną na gałęzi żuchwy i mięśniu żwaczu, częścią głęboką w dole zażuchwowym. Przechodzą przez nią, od głębi: t. szyjna zewnętrzna, żyła zażuchwowa i nerw twarzowy.",
+     "gdzie": "BRAK W BAZIE (nie ma też żwacza ani m. policzkowego) – narysować: płat trójkątny na bocznej stronie gałęzi żuchwy i za nią (żuchwa w bazie: x do 53, y do −90, z 1422–1506), ok. x 45–62, y −120…−75; podstawa ku łukowi jarzmowemu (z ok. 1505), wierzchołek przy kącie żuchwy (z ok. 1445); widok z boku + przekrój poziomy (ryc. 74).",
+     "alias": [
+      "przyusznica"
+     ],
+     "nacz": {
+      "t": [
+       "t-szyjna-zewnetrzna",
+       "t-uszna-tylna",
+       "t-skroniowa-powierzchowna",
+       "gg-przyusznicze"
+      ],
+      "z": [
+       "z-przyusznicze",
+       "z-twarzowa--gg-przyusznicze",
+       "z-zazuchwowa",
+       "z-twarzowa",
+       "z-szyjna-wewnetrzna"
+      ],
+      "tt": "Gałązki t. szyjnej zewnętrznej, która przechodzi przez gruczoł, t. usznej tylnej (gałęzie gruczołowe) i t. skroniowej powierzchownej (gg. przyusznicze).",
+      "zt": "Do ż. zażuchwowej (twarzowej tylnej), która z ż. twarzową uchodzi do ż. szyjnej wewnętrznej.",
+      "s": "III 88; V 294–295, 478–479"
+     },
+     "c": [
+      {
+       "id": "p-sl-przy-powierzchowna",
+       "n": "część powierzchowna przyusznicy",
+       "la": "pars superficialis",
+       "en": "Superficial part of parotid gland",
+       "typ": "czesc",
+       "s": "84–85",
+       "i": "Spłaszczona, trójkątna, leży na gałęzi żuchwy i tylnym odcinku żwacza; podstawa sięga prawie do łuku jarzmowego.",
+       "gdzie": "Zewnętrzny płat na żwaczu i gałęzi żuchwy."
+      },
+      {
+       "id": "p-sl-przy-wyrostek-szyjny",
+       "n": "wyrostek szyjny przyusznicy",
+       "la": "processus cervicalis",
+       "en": "~Cervical process",
+       "typ": "czesc",
+       "s": "85",
+       "i": "Dolny wierzchołek części powierzchownej, schodzący do okolicy kąta żuchwy, gdzie nieraz styka się ze ślinianką podszczękową.",
+       "gdzie": "Dolny koniec płata przy kącie żuchwy."
+      },
+      {
+       "id": "p-sl-przy-gleboka",
+       "n": "część głęboka przyusznicy (wyrostek zażuchwowy)",
+       "la": "processus retromandibularis",
+       "en": "Deep part of parotid gland",
+       "typ": "czesc",
+       "s": "85",
+       "i": "Część ukryta w dole zażuchwowym, za gałęzią żuchwy. Przy otwieraniu ust kąt żuchwy uciska ją i jakby masuje.",
+       "gdzie": "Klin w głąb za tylnym brzegiem gałęzi żuchwy, do wyrostka rylcowatego."
+      },
+      {
+       "id": "p-sl-przy-wyrostek-gardlowy",
+       "n": "wyrostek przygardłowy przyusznicy",
+       "en": "~Pharyngeal process of parotid gland",
+       "typ": "czesc",
+       "s": "86",
+       "i": "Przyśrodkowa wypustka części głębokiej, często sięgająca prawie do bocznej ściany gardła w przestrzeni przygardłowej.",
+       "gdzie": "Języczek od części głębokiej przyśrodkowo, między wyrostkiem rylcowatym a m. skrzydłowym przyśrodkowym; widoczny w przekroju poziomym.",
+       "x": [
+        "p-przestrzen-przygardlowa"
+       ]
+      },
+      {
+       "id": "p-sl-dol-zazuchwowy",
+       "n": "dół zażuchwowy",
+       "la": "fossa retromandibularis",
+       "en": "~Retromandibular fossa",
+       "typ": "obszar",
+       "s": "85–86",
+       "i": "Zagłębienie mieszczące część głęboką przyusznicy: z przodu gałąź żuchwy i m. skrzydłowy przyśrodkowy, z tyłu wyrostek sutkowaty i m. mostkowo-obojczykowo-sutkowy, od góry przewód słuchowy zewnętrzny.",
+       "gdzie": "Obszar za gałęzią żuchwy pod uchem; pokazać po zdjęciu gruczołu."
+      },
+      {
+       "id": "p-sl-torebka",
+       "n": "torebka przyusznicy (powięź przyuszniczo-żwaczowa)",
+       "la": "fascia parotideomasseterica",
+       "en": "~Parotid fascia",
+       "typ": "blona",
+       "s": "86–87",
+       "i": "Dość mocna powięź obejmująca gruczoł i przechodząca ku przodowi na żwacz; wysyła przegrody dzielące go na zraziki. Przy przewodzie słuchowym jest bardzo cienka.",
+       "gdzie": "Szklista powłoka wokół gruczołu przechodząca na żwacz."
+      },
+      {
+       "id": "p-sl-komora",
+       "n": "komora przyusznicy",
+       "en": "~Parotid bed",
+       "typ": "obszar",
+       "s": "87",
+       "i": "Przestrzeń ograniczona torebką, w przekroju poziomym czworokątna: ściana przednia – żwacz, gałąź żuchwy i m. skrzydłowy przyśrodkowy; tylna – m. mostkowo-obojczykowo-sutkowy i tylny brzusiec dwubrzuścowego; przyśrodkowa – wyrostek rylcowaty z mięśniami; boczna – cienka powięź pod skórą. Od dołu przegroda oddziela ją od komory ślinianki podszczękowej.",
+       "gdzie": "Scena przekroju poziomego na wysokości z ok. 1480 (ryc. 74): cztery ściany, w środku gruczoł z t. szyjną zewnętrzną (najgłębiej), żyłą zażuchwową (bocznie) i nerwem twarzowym."
+      },
+      {
+       "id": "p-sl-splot-przyuszniczy",
+       "n": "splot przyuszniczy",
+       "la": "plexus parotideus",
+       "en": "Parotid plexus",
+       "typ": "czesc",
+       "s": "87",
+       "i": "Rozgałęzienia nerwu twarzowego w miąższu gruczołu, najbardziej powierzchowne; rozchodzą się od okolicy małżowiny, dlatego przyusznicy nie można usunąć bez ich uszkodzenia.",
+       "gdzie": "Kilka promienistych pasm od tyłu ku przodowi w gruczole; tylko po wybraniu."
+      },
+      {
+       "id": "p-sl-przewod-przyuszniczy",
+       "n": "przewód ślinianki przyusznej",
+       "la": "ductus parotideus",
+       "en": "Parotid duct",
+       "typ": "przewod",
+       "s": "87–88",
+       "i": "Przewód Stenona, 3–5 cm długości i 2–4 mm grubości. Z przedniego brzegu gruczołu biegnie po żwaczu ok. 1 cm pod łukiem jarzmowym, zagina się w głąb przed poduszeczką tłuszczową, przebija skośnie m. policzkowy i uchodzi w przedsionku na brodawce ślinowej górnej (papilla salivaris superior), na wysokości 2. zęba trzonowego górnego.",
+       "gdzie": "Rura r ok. 1,5 mm, oś zaczyna się w UJŚCIU: ok. (32, −140, 1467), policzkowo od p-zb-trzonowy-gorny-2 (przyjąć punkt p-brodawka-slinowa-gorna z pok/usta.json, gdy jest) → przez policzek na żwacz → przedni brzeg gruczołu, ok. 1 cm pod łukiem jarzmowym.",
+       "x": [
+        "p-brodawka-slinowa-gorna",
+        "p-m-policzkowy",
+        "p-poduszeczka-tluszczowa"
+       ],
+       "alias": [
+        "przewód przyuszniczy",
+        "przewód Stenona"
+       ],
+       "nacz": {
+        "t": [
+         "t-szyjna-zewnetrzna",
+         "t-uszna-tylna",
+         "t-skroniowa-powierzchowna",
+         "gg-przyusznicze"
+        ],
+        "z": [
+         "z-przyusznicze",
+         "z-twarzowa--gg-przyusznicze",
+         "z-zazuchwowa",
+         "z-twarzowa",
+         "z-szyjna-wewnetrzna"
+        ],
+        "tt": "Gałązki t. szyjnej zewnętrznej, która przechodzi przez gruczoł, t. usznej tylnej (gałęzie gruczołowe) i t. skroniowej powierzchownej (gg. przyusznicze).",
+        "zt": "Do ż. zażuchwowej (twarzowej tylnej), która z ż. twarzową uchodzi do ż. szyjnej wewnętrznej.",
+        "s": "III 88; V 294–295, 478–479"
+       }
+      },
+      {
+       "id": "p-sl-przyuszna-dodatkowa",
+       "n": "ślinianka przyuszna dodatkowa",
+       "la": "glandula parotis accessoria",
+       "en": "Accessory parotid gland",
+       "typ": "gruczol",
+       "s": "88",
+       "i": "Kilka–kilkanaście małych zrazików o budowie przyusznicy, leżących osobno przy przewodzie na żwaczu.",
+       "gdzie": "Mała grudka nad przewodem przyuszniczym na żwaczu, przed gruczołem."
+      }
+     ]
+    },
+    {
+     "id": "p-sl-podszczekowa",
+     "n": "ślinianka podszczękowa",
+     "la": "glandula submaxillaris",
+     "en": "Submandibular gland",
+     "typ": "gruczol",
+     "s": "88–92",
+     "i": "Ślinianka (10–15 g) o kształcie trójściennego graniastosłupa, twardsza od przyusznicy, wyczuwalna od skóry i z jamy ustnej; mieszana, głównie surowicza. Leży w tylnej części trójkąta podżuchwowego pod m. żuchwowo-gnykowym; wyrostek górny wraz z przewodem okrąża tylny brzeg tego mięśnia.",
+     "gdzie": "Baza: left submandibular gland x 14…30, y −142…−119, z 1438–1461. Widok od dołu-boku i od wewnątrz (ryc. 75); przekrój czołowy (ryc. 76).",
+     "alias": [
+      "ślinianka podżuchwowa",
+      "glandula submandibularis"
+     ],
+     "nacz": {
+      "t": [
+       "t-twarzowa",
+       "t-twarzowa--gg-gruczolowe",
+       "t-podbrodkowa",
+       "t-jezykowa"
+      ],
+      "z": [
+       "z-jezykowa",
+       "z-podbrodkowa",
+       "z-twarzowa"
+      ],
+      "tt": "Gałązki t. twarzowej (w t. III: szczękowej zewnętrznej; gg. gruczołowe, częściowo od t. podbródkowej) i t. językowej. T. twarzowa żłobi bruzdę na gruczole.",
+      "zt": "Głównie do ż. językowej na powierzchni przyśrodkowej; także do ż. podbródkowej i twarzowej.",
+      "s": "III 91; V 290, 478"
+     },
+     "x": [
+      "p-m-zuchwowo-gnykowy",
+      "p-brodawka-podjezykowa"
+     ],
+     "c": [
+      {
+       "id": "p-sl-pods-glowna",
+       "n": "część główna ślinianki podszczękowej",
+       "en": "~Superficial part of submandibular gland",
+       "typ": "czesc",
+       "s": "89, 91",
+       "i": "Większa część gruczołu, leżąca pod m. żuchwowo-gnykowym; duża może sięgać na tylny brzusiec dwubrzuścowego i róg większy kości gnykowej, do wyrostka szyjnego przyusznicy.",
+       "gdzie": "Bryła bazy poniżej m. żuchwowo-gnykowego."
+      },
+      {
+       "id": "p-sl-pods-wyrostek-gorny",
+       "n": "wyrostek górny ślinianki podszczękowej",
+       "en": "~Deep part of submandibular gland",
+       "typ": "czesc",
+       "s": "91",
+       "i": "Wypustka wnikająca nad m. żuchwowo-gnykowy do okolicy podjęzykowej; przylega do tylnego końca ślinianki podjęzykowej. Razem z nią tworzy masę w kształcie leżącej litery U wokół tylnego brzegu mięśnia.",
+       "gdzie": "Języczek od gruczołu zawinięty wokół tylnego brzegu m. żuchwowo-gnykowego ku przodowi, do tylnego końca podjęzykowej."
+      },
+      {
+       "id": "p-sl-pow-gorno-boczna",
+       "n": "powierzchnia górno-boczna",
+       "en": "~Superolateral surface",
+       "typ": "powierzchnia",
+       "s": "89–90",
+       "i": "Przylega wprost do żuchwy poniżej kresy żuchwowo-gnykowej i nie ma tu mocniejszej osłonki; t. twarzowa żłobi w niej bruzdę.",
+       "gdzie": "Łatka od strony żuchwy."
+      },
+      {
+       "id": "p-sl-pow-dolno-boczna",
+       "n": "powierzchnia dolno-boczna",
+       "en": "~Inferolateral surface",
+       "typ": "powierzchnia",
+       "s": "89–90",
+       "i": "Pokryta blaszką zewnętrzną powięzi szyi, m. szerokim szyi i skórą; zstępuje po niej ż. twarzowa.",
+       "gdzie": "Łatka od dołu i z boku."
+      },
+      {
+       "id": "p-sl-pow-przysrodkowa",
+       "n": "powierzchnia przyśrodkowa",
+       "en": "~Medial surface",
+       "typ": "powierzchnia",
+       "s": "90",
+       "i": "Przylega do m. żuchwowo-gnykowego i gnykowo-językowego; leży na niej zwykle ż. językowa. Wychodzi z niej przewód.",
+       "gdzie": "Łatka od strony dna jamy ustnej."
+      },
+      {
+       "id": "p-sl-trojkat-podzuchwowy",
+       "n": "trójkąt podżuchwowy",
+       "la": "trigonum submandibulare",
+       "en": "Submandibular triangle",
+       "typ": "obszar",
+       "s": "88–89",
+       "i": "Pole szyi między brzegiem żuchwy a oboma brzuścami m. dwubrzuścowego; w jego tylnej części leży ślinianka podszczękowa.",
+       "gdzie": "Obszar trójkątny pod żuchwą; widok od dołu."
+      },
+      {
+       "id": "p-sl-komora-podszczekowa",
+       "n": "komora ślinianki podszczękowej",
+       "en": "~Submandibular space",
+       "typ": "obszar",
+       "s": "90",
+       "i": "Komora kostno-włóknista: od góry i z boku trzon żuchwy, od dołu i przyśrodkowo dwie blaszki powięzi powierzchownej szyi, które tworzą torebkę gruczołu.",
+       "gdzie": "Przekrój czołowy (ryc. 76): żuchwa u góry, dwie blaszki powięzi schodzące do kości gnykowej."
+      },
+      {
+       "id": "p-sl-blaszka-zewnetrzna",
+       "n": "blaszka zewnętrzna powięzi szyi",
+       "la": "lamina externa fasciae colli superficialis",
+       "en": "~External layer of submandibular fascia",
+       "typ": "blona",
+       "s": "89–90",
+       "i": "Blaszka rozdwojonej nad kością gnykową powięzi powierzchownej, pokrywająca dolno-boczną powierzchnię ślinianki.",
+       "gdzie": "Cienka płachta od kości gnykowej do brzegu żuchwy, na zewnątrz gruczołu."
+      },
+      {
+       "id": "p-sl-blaszka-wewnetrzna",
+       "n": "blaszka wewnętrzna powięzi szyi",
+       "la": "lamina interna fasciae colli superficialis",
+       "en": "~Internal layer of submandibular fascia",
+       "typ": "blona",
+       "s": "90–91",
+       "i": "Druga, cienka blaszka wyścielająca przyśrodkową powierzchnię gruczołu; ma szczelinę na tylnym brzegu m. żuchwowo-gnykowego.",
+       "gdzie": "Płachta między gruczołem a mm. żuchwowo-gnykowym i gnykowo-językowym."
+      },
+      {
+       "id": "p-sl-szczelina-komory",
+       "n": "szczelina komory podszczękowej",
+       "en": "~Gap of submandibular space",
+       "typ": "otwor",
+       "s": "90–91",
+       "i": "Otwór w blaszce wewnętrznej między mm. żuchwowo-gnykowym i gnykowo-językowym, łączący komorę z okolicą podjęzykową; przechodzą nią wyrostek górny i przewód.",
+       "gdzie": "Przy tylnym brzegu m. żuchwowo-gnykowego, tam gdzie przewód przechodzi nad mięsień."
+      },
+      {
+       "id": "p-sl-dolek-podszczekowy",
+       "n": "dołek podszczękowy",
+       "la": "fovea submaxillaris",
+       "en": "Submandibular fossa",
+       "typ": "obszar",
+       "s": "90",
+       "i": "Płytki wycisk ślinianki na wewnętrznej powierzchni trzonu żuchwy, poniżej kresy żuchwowo-gnykowej.",
+       "gdzie": "Łatka na wewnętrznej ścianie żuchwy przy gruczole (od wewnątrz, żuchwa szklista)."
+      },
+      {
+       "id": "p-sl-przewod-podszczekowy",
+       "n": "przewód ślinianki podszczękowej",
+       "la": "ductus submaxillaris",
+       "en": "Submandibular duct",
+       "typ": "przewod",
+       "s": "91",
+       "i": "Przewód Whartona, 5–6 cm, o cienkiej ścianie. Z przyśrodkowej powierzchni gruczołu zagina się wokół tylnego brzegu m. żuchwowo-gnykowego, biegnie do przodu nad nim, przyśrodkowo od ślinianki podjęzykowej, i uchodzi na brodawce podjęzykowej, zwykle razem z przewodem podjęzykowym większym.",
+       "gdzie": "Rura r ok. 1 mm; oś od UJŚCIA na brodawce (ok. (3, −160, 1446), za siekaczem dolnym przyśrodkowym, obok wędzidełka języka; przyjąć punkt p-brodawka-podjezykowa z pok/usta.json, gdy jest) ku tyłowi i w bok, między podjęzykową a mm. języka, wokół mięśnia do gruczołu.",
+       "x": [
+        "p-brodawka-podjezykowa"
+       ],
+       "alias": [
+        "przewód Whartona"
+       ],
+       "nacz": {
+        "t": [
+         "t-twarzowa",
+         "t-twarzowa--gg-gruczolowe",
+         "t-podbrodkowa",
+         "t-jezykowa"
+        ],
+        "z": [
+         "z-jezykowa",
+         "z-podbrodkowa",
+         "z-twarzowa"
+        ],
+        "tt": "Gałązki t. twarzowej (w t. III: szczękowej zewnętrznej; gg. gruczołowe, częściowo od t. podbródkowej) i t. językowej. T. twarzowa żłobi bruzdę na gruczole.",
+        "zt": "Głównie do ż. językowej na powierzchni przyśrodkowej; także do ż. podbródkowej i twarzowej.",
+        "s": "III 91; V 290, 478"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p-sl-podjezykowa",
+     "n": "ślinianka podjęzykowa",
+     "la": "glandula sublingualis",
+     "en": "Sublingual gland",
+     "typ": "gruczol",
+     "s": "92–93",
+     "i": "Najmniejsza z dużych ślinianek (3–5 g), mieszana, głównie śluzowa. Leży pod błoną śluzową dna jamy ustnej na m. żuchwowo-gnykowym, przy trzonie żuchwy po obu stronach spojenia; wydłużona od przodu do tyłu, bez mocnej torebki. Jej górny brzeg unosi fałd podjęzykowy.",
+     "gdzie": "Baza: left sublingual gland x 7…20, y −164…−141, z 1441–1454. Widok od góry po uniesieniu języka i od wewnątrz.",
+     "nacz": {
+      "t": [
+       "t-jezykowa",
+       "t-podjezykowa"
+      ],
+      "z": [
+       "z-podjezykowa",
+       "z-jezykowa"
+      ],
+      "tt": "T. podjęzykowa od t. językowej.",
+      "zt": "Do ż. językowej; według t. V także przez ż. podbródkową do ż. twarzowej.",
+      "s": "III 93; V 288, 478, 485"
+     },
+     "x": [
+      "p-fald-podjezykowy",
+      "p-brodawka-podjezykowa",
+      "p-okolica-podjezykowa"
+     ],
+     "c": [
+      {
+       "id": "p-sl-podj-wieksza",
+       "n": "ślinianka podjęzykowa większa",
+       "la": "glandula sublingualis major",
+       "en": "~Major sublingual gland",
+       "typ": "gruczol",
+       "s": "92",
+       "i": "Główny gruczoł w przedniej części; tym większy, im mniej jest gruczołów małych. Ma jeden przewód większy.",
+       "gdzie": "Przednia większa bryła."
+      },
+      {
+       "id": "p-sl-podj-mniejsze",
+       "n": "ślinianki podjęzykowe mniejsze",
+       "la": "glandulae sublinguales minores",
+       "en": "~Minor sublingual glands",
+       "typ": "gruczol",
+       "s": "92",
+       "i": "5–20 małych, prawie czysto śluzowych gruczołków z własnymi przewodami, bocznie i ku tyłowi od większej.",
+       "gdzie": "Grudki w tylnej i bocznej części, pod fałdem."
+      },
+      {
+       "id": "p-sl-przewody-podj-mniejsze",
+       "n": "przewody podjęzykowe mniejsze",
+       "la": "ductus sublinguales minores",
+       "en": "Minor sublingual ducts",
+       "typ": "przewod",
+       "s": "93",
+       "i": "Krótkie przewody gruczołków, uchodzące szeregiem wzdłuż wolnego brzegu fałdu podjęzykowego.",
+       "gdzie": "Kilka krótkich rurek r 0,3 mm w górę z grudek do grzbietu fałdu (oś od ujścia).",
+       "x": [
+        "p-fald-podjezykowy"
+       ]
+      },
+      {
+       "id": "p-sl-przewod-podj-wiekszy",
+       "n": "przewód podjęzykowy większy",
+       "la": "ductus sublingualis major",
+       "en": "Major sublingual duct",
+       "typ": "przewod",
+       "s": "93",
+       "i": "Przewód Bartholina z gruczołu większego; uchodzi na brodawce podjęzykowej razem z przewodem podszczękowym albo tuż obok.",
+       "gdzie": "Rura r 0,6 mm od ujścia na brodawce (obok p-sl-przewod-podszczekowy) do przedniego gruczołu.",
+       "x": [
+        "p-brodawka-podjezykowa"
+       ]
+      },
+      {
+       "id": "p-sl-dolek-podjezykowy",
+       "n": "dołek podjęzykowy",
+       "la": "fovea sublingualis",
+       "en": "Sublingual fossa",
+       "typ": "obszar",
+       "s": "92",
+       "i": "Nieznaczne wgłębienie na wewnętrznej powierzchni trzonu żuchwy, w którym leży ślinianka podjęzykowa.",
+       "gdzie": "Łatka na żuchwie od wewnątrz, nad przednią częścią kresy żuchwowo-gnykowej."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

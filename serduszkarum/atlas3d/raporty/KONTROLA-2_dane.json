@@ -1,0 +1,52 @@
+[
+ {
+  "id": "t-podzebrowa",
+  "pole": "i",
+  "jest": "Ostatnia para tętnic odcinkowych: pod XII żebrem. Biegnie pod łukiem lędźwiowo-żebrowym bocznym przepony, potem przed m. czworobocznym lędźwi (prawa za okrężnicą wstępującą, lewa za zstępującą) do ściany brzucha, między m. poprzecznym a skośnym wewnętrznym brzucha.",
+  "ma_byc": "Ostatnia para tętnic odcinkowych: pod XII żebrem. Biegnie pod łukiem lędźwiowo-żebrowym bocznym przepony, potem przed m. czworobocznym lędźwi (prawa za okrężnicą wstępującą, lewa za zstępującą) do ściany brzucha, między m. poprzecznym a skośnym wewnętrznym brzucha. Oddaje gałąź grzbietową z gałęzią rdzeniową, jak tt. międzyżebrowe tylne.",
+  "strona": "364",
+  "ok": true
+ },
+ {
+  "id": "t-miedzyzebrowa-najwyzsza",
+  "pole": "i",
+  "jest": "Do przodu od szyjki I (często też II) żebra; do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej, w niej do przodu jak tt. międzyżebrowe tylne.",
+  "ma_byc": "Do przodu od szyjki I (często też II) żebra; do 1. i 2. (rzadziej tylko 1.) przestrzeni międzyżebrowej, w niej do przodu jak tt. międzyżebrowe tylne. Na początku oddaje gałęzie grzbietowe (do prostownika grzbietu i do kanału kręgowego).",
+  "strona": "318",
+  "ok": true
+ },
+ {
+  "id": "t-okalajaca-ramie-przednia",
+  "pole": "i",
+  "jest": "Słabsza od tylnej; pod m. kruczo-ramiennym i głową krótką m. dwugłowego obejmuje szyjkę chirurgiczną od przodu do bruzdy międzyguzkowej. Jedna gałąź wstępuje ze ścięgnem głowy długiej do stawu barkowego, druga zespala się z tylną.",
+  "ma_byc": "Słabsza od tylnej; pod m. kruczo-ramiennym i głową krótką m. dwugłowego obejmuje szyjkę chirurgiczną od przodu do bruzdy międzyguzkowej. Jedna gałąź wstępuje ze ścięgnem głowy długiej do stawu barkowego, druga zespala się z tylną. Odchodzi z bocznej ściany t. pachowej mniej więcej na tej samej wysokości co t. podłopatkowa.",
+  "strona": "326",
+  "ok": true
+ },
+ {
+  "id": "t-plucna-prawa",
+  "pole": "i",
+  "jest": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca prawego.",
+  "ma_byc": "Gałąź końcowa pnia płucnego. Prowadzi krew żylną do płuca prawego. Leży w bezpośrednim przedłużeniu spirali, którą pień płucny zatacza wokół aorty wstępującej.",
+  "strona": "238",
+  "ok": true
+ },
+ {
+  "id": "tt-grzbietowe-srodrecza",
+  "pole": "od",
+  "jest": "t-promieniowa--g-grzbietowa-nadgarstka",
+  "ma_byc": "t-lokciowa--g-grzbietowa-nadgarstka",
+  "strona": "352",
+  "ok": false,
+  "uwaga": "odrzucone: odchodzą z sieci grzbietowej, którą tworzą obie gałęzie; rodzic w drzewie zostaje, w 3D III i IV wychodzą z łokciowej części sieci"
+ },
+ {
+  "id": "g-grzbietowa",
+  "pole": "od",
+  "jest": "tt-miedzyzebrowe-tylne",
+  "ma_byc": "osobne węzły pod t-podzebrowa i t-miedzyzebrowa-najwyzsza",
+  "strona": "318, 364",
+  "ok": false,
+  "uwaga": "odrzucone: wystarczy jeden węzeł; w 3D gałęzie grzbietowe od obu tętnic są dorysowane jako kolejne egzemplarze tego id"
+ }
+]

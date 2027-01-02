@@ -1,0 +1,3 @@
+// strona próbna SWIAT-SLINIANKI: sama jama ustna i gardło (cudze, tylko czytane) + ślinianki; układ „J” jak w swiat/calosc.js
+import { gora } from '../swiat/gora.js'; import { calosc as pelna } from '../swiat/calosc.js'; import { zSliniankami } from '../swiat/calosc-slinianki.js';
+export function calosc(o) { const nn = o.naNowy, J = pelna({ ...o, naNowy: null }); J.gotowe = true; J.krok = () => true; J.dolacz = () => { }; J.otwarte = () => null; zSliniankami(J, { ...o, naNowy: null }); const t0 = performance.now(); let n = 0; const cz = []; while (!J.gotowe) { const t = performance.now(); J.krok(); cz.push(Math.round(performance.now() - t)); if (++n > 99) break } console.log('ślinianki: kroki [ms]', cz.join(' ')); for (const x of J.lista) nn?.(x); return J }

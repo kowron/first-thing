@@ -1,0 +1,2 @@
+import { atlas } from './atlas.js';
+const host = document.getElementById('atlas'), nic = host.querySelector('.wczytanie'); const q = new URLSearchParams(location.search); atlas(host, { dane: 'dane/', motyw: q.get('m') || 'dzien' }).then(async a => { window.A = a; if (nic) { nic.style.opacity = 0; setTimeout(() => nic.remove(), 450); } if (a.E.postac) await a.E.postac.pozniej; await document.fonts.ready; setTimeout(() => window.gotowe = 1, 200); });

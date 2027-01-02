@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Atlas układu nerwowego</title>
+<style>
+@font-face { font-family: "Atkinson"; src: url({{Atkinson-latin.woff2}}) format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Atkinson"; src: url({{Atkinson-latin-ext.woff2}}) format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Ysabeau"; src: url({{Ysabeau-latin.woff2}}) format("woff2"); font-weight: 200 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Ysabeau"; src: url({{Ysabeau-latin-ext.woff2}}) format("woff2"); font-weight: 200 700; font-display: swap; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Ysabeau"; font-style: italic; src: url({{Ysabeau-pochyly.woff2}}) format("woff2"); font-weight: 200 700; font-display: swap; }
+html, body { margin: 0; height: 100%; background: #EDE6F6; overscroll-behavior: none; }
+#scena { position: fixed; inset: 0; }
+</style>
+<link rel="stylesheet" href="atlas.css?v={{WERSJA}}">
+</head>
+<body>
+<div id="scena"></div>
+<script src="atlas.js?v={{WERSJA}}"></script>
+<script>
+// ustawienia z adresu, np. index.html?motyw=noc&wejscie=0&okolica=o-udo · ?wybrana=nerw-udowy · ?schemat=s-splot-ramienny&wybrana=nerw-promieniowy · ?miernik=1 · ?powloka=0 (samo płótno i napisy)
+const Q = new URLSearchParams(location.search), opcje = { baza: 'paczki/', wersja: '{{WERSJA}}', motyw: Q.get('motyw') || undefined, tryb: Q.get('tryb') || undefined, urzadzenie: Q.get('urz') || undefined, wejscie: Q.get('wejscie') === '0' || Q.get('okolica') || Q.get('wybrana') ? false : undefined, zachowaj: Q.get('zachowaj') === '1', powloka: Q.get('powloka') !== '0' };
+AtlasNerwowy.otworz(document.getElementById('scena'), opcje).then(async a => {
+  window.atlas = a; const o = Q.get('okolica'), w = Q.get('wybrana'), s = Q.get('schemat'); if (o && a.powloka?.oko.okolica(o)) await a.powloka.oko.otworz(w, w ? undefined : a.powloka.oko.okolica(o)[3]); else if (o) await a.lec(o, 1); if (s) { await a.powloka.schematy.wczytajSpis(); await a.powloka.schematy.otworz(s, w); } else if (w && !a.powloka.oko.otwarty) await a.powloka.pokazNaPostaci(w); document.documentElement.dataset.gotowe = '1';
+}, e => { window.__blad = e; console.error(e); });
+</script>
+</body>
+</html>

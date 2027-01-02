@@ -1,0 +1,712 @@
+{
+ "sprawdzone": 136,
+ "flagi": [
+  {
+   "id": "p-czcze-wnetrze",
+   "waga": "blad",
+   "co": "Opis: „tkanka limfatyczna tylko w postaci grudek samotnych”.",
+   "ksiazka": "„aparat limfatyczny występuje przeważnie w postaci małych grudek… samotnych; większe skupienia… rzadko tylko występują”; grudki skupione „rzadko tylko w dolnym odcinku jelita czczego”. Słowo „tylko” jest nieprawdą.",
+   "strona": "254, 262"
+  },
+  {
+   "id": "p-gruczoly-dna",
+   "waga": "blad",
+   "co": "Opis mówi o komórkach głównych i okładzinowych i ich wytworach (cytologia, poza zakresem pkt 4). W notatce zoladek.md gruczoły są tylko w wierszu „~” – zostawić najwyżej krótko, bez komórek.",
+   "ksiazka": "Komórki główne i okładzinowe to „budowa drobnowidowa”.",
+   "strona": "239–241"
+  },
+  {
+   "id": "p-przelyk-nn-bledne",
+   "waga": "podejrzane",
+   "co": "Węzeł i model nerwów błędnych – unerwienie jest poza zakresem (pkt 4). Uwaga: notatka przelyk.md wymienia te nerwy w sąsiedztwie przełyku, więc decyzja składającego: usunąć albo zostawić tylko jako sąsiada, bez opisu unerwienia.",
+   "ksiazka": "Książka: nerwy wsteczne i błędne przy przełyku (sąsiedztwo i unerwienie).",
+   "strona": "166"
+  },
+  {
+   "id": "p-n-bledny-lewy",
+   "waga": "podejrzane",
+   "co": "Węzeł i model nerwu błędnego lewego – unerwienie jest poza zakresem (pkt 4). Uwaga: notatka przelyk.md wymienia te nerwy w sąsiedztwie przełyku, więc decyzja składającego: usunąć albo zostawić tylko jako sąsiada, bez opisu unerwienia.",
+   "ksiazka": "Książka: nerwy wsteczne i błędne przy przełyku (sąsiedztwo i unerwienie).",
+   "strona": "166"
+  },
+  {
+   "id": "p-n-bledny-prawy",
+   "waga": "podejrzane",
+   "co": "Węzeł i model nerwu błędnego prawego – unerwienie jest poza zakresem (pkt 4). Uwaga: notatka przelyk.md wymienia te nerwy w sąsiedztwie przełyku, więc decyzja składającego: usunąć albo zostawić tylko jako sąsiada, bez opisu unerwienia.",
+   "ksiazka": "Książka: nerwy wsteczne i błędne przy przełyku (sąsiedztwo i unerwienie).",
+   "strona": "166"
+  },
+  {
+   "id": "p-przelyk-nn-wsteczne",
+   "waga": "podejrzane",
+   "co": "Węzeł i model nerwów krtaniowych wstecznych (na modelu prawy wychodzi łukiem w powietrze) – unerwienie jest poza zakresem (pkt 4). Uwaga: notatka przelyk.md wymienia te nerwy w sąsiedztwie przełyku, więc decyzja składającego: usunąć albo zostawić tylko jako sąsiada, bez opisu unerwienia.",
+   "ksiazka": "Książka: nerwy wsteczne i błędne przy przełyku (sąsiedztwo i unerwienie).",
+   "strona": "166"
+  },
+  {
+   "id": "p-przelyk-przewod-piersiowy",
+   "waga": "podejrzane",
+   "co": "Przewód piersiowy to układ chłonny (poza zakresem); jest w notatce przelyk.md jako sąsiad – zostawić najwyżej jako sąsiada, bez opisu ujścia do kąta żylnego.",
+   "ksiazka": "„Wzdłuż tylnej ściany przełyku… leży przewód piersiowy”.",
+   "strona": "166"
+  },
+  {
+   "id": "p-wezly-zoladka",
+   "waga": "podejrzane",
+   "co": "Grupa „węzły chłonne żołądka” z opisem spływu chłonki i przerzutów – chłonka poza zakresem; w Łacinie są tylko węzły trzewne, żołądkowe dolne i trzustkowo-śledzionowe.",
+   "ksiazka": "Trzy obszary chłonki, przerzuty raka.",
+   "strona": "243–244"
+  },
+  {
+   "id": "p-wezly-zoladkowe-gorne",
+   "waga": "podejrzane",
+   "co": "Węzeł chłonny nieobecny w Łacinie Brzuszka; w notatce zoladek.md tylko w wierszu „~” o chłonce. Według pkt 4 raczej do usunięcia (decyzja składającego).",
+   "ksiazka": "Lymphonodi gastrici superiores.",
+   "strona": "243"
+  },
+  {
+   "id": "p-wezly-krezkowe",
+   "waga": "podejrzane",
+   "co": "Węzły chłonne krezki nieobecne w Łacinie; w notatce jelito-cienkie.md tylko w wierszu „~” o naczyniach chłonnych. Według pkt 4 raczej do usunięcia (z drzewa i modelu).",
+   "ksiazka": "„prowadzą do węzłów położonych w krezce… w liczbie 100—200”.",
+   "strona": "265"
+  },
+  {
+   "id": "p-wezly-zoladkowe-dolne",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-wezly-trzustkowo-sledzionowe",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-wezly-trzewne",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-naczynia-mleczowe",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-pien-jelitowy",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-grudki-samotne",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-grudki-skupione",
+   "waga": "wyglad",
+   "co": "Chłonka – zostaje tylko dlatego, że nazwa jest w Łacinie Brzuszka; opis ma być tak krótki jak tam (dziś są dodatki o spływie, liczbach, odporności).",
+   "ksiazka": "Wyjątek z pkt 4.",
+   "strona": "243–244, 253–254, 261–265"
+  },
+  {
+   "id": "p-przelyk-blaszka-miesniowa",
+   "waga": "podejrzane",
+   "co": "Budowa mikroskopowa (blaszka mięśniowa błony śluzowej, szpilka/ostre przedmioty) – poza zakresem, jeśli nie liczyć wzmianki w notatce przelyk.md. Podana strona 161–162 jest zła.",
+   "ksiazka": "Opis blaszki jest na s. 163 (s. 162 to rycina).",
+   "strona": "163"
+  },
+  {
+   "id": "p-jelito-blaszka-miesniowa",
+   "waga": "podejrzane",
+   "co": "Budowa mikroskopowa (blaszka mięśniowa, włókna do kosmków) – poza zakresem; nazwy nie ma w Łacinie.",
+   "ksiazka": "„Blaszka mięśniowa… tworzy dwie warstwy” w dziale „Budowa drobnowidowa”.",
+   "strona": "259, 263"
+  },
+  {
+   "id": "p-gruczoly-jelitowe",
+   "waga": "podejrzane",
+   "co": "Gruczoły mikroskopowe (cewki Lieberkühna), nie ma ich w Łacinie (w notatce jelito-cienkie co najwyżej wzmianka) – poza zakresem albo skrócić do jednego zdania. Dodatkowo zła strona (261–262).",
+   "ksiazka": "Opis w „Budowie drobnowidowej” na s. 263.",
+   "strona": "263"
+  },
+  {
+   "id": "p-gruczoly-dwunastnicze",
+   "waga": "podejrzane",
+   "co": "Gruczoły mikroskopowe; są w notatce jelito-cienkie (s. 95 pliku), więc mogą zostać tylko krótko. Na modelu żółte grudki rozsiane po ścianie – sprawdzić, czy nie schodzą poniżej brodawki większej.",
+   "ksiazka": "„występują głównie w górnym odcinku dwunastnicy aż do ujścia przewodów”.",
+   "strona": "252"
+  },
+  {
+   "id": "p-linia-zabkowana",
+   "waga": "wyglad",
+   "co": "Opis podaje typy nabłonka (histologia). Wystarczy barwa śluzówki i ząbkowana linia.",
+   "ksiazka": "„Granica… ostra… widoczna gołym okiem w postaci linii ząbkowanej”.",
+   "strona": "161, 235–236"
+  },
+  {
+   "id": "p-przewod-blona-sluzowa",
+   "waga": "podejrzane",
+   "co": "Opis to histologia (rodzaje nabłonka, blaszka właściwa).",
+   "ksiazka": "Nabłonek wielowarstwowy/jednowarstwowy – budowa ogólna ściany.",
+   "strona": "13–15"
+  },
+  {
+   "id": "p-przewod-tkanka-podsluzowa",
+   "waga": "wyglad",
+   "co": "Wzmianka o splocie nerwowym – unerwienie poza zakresem.",
+   "ksiazka": "„Zawiera ona splot nerwowy”.",
+   "strona": "15"
+  },
+  {
+   "id": "p-krezka-jelita",
+   "waga": "wyglad",
+   "co": "W opisie wymienione nerwy i węzły – poza zakresem.",
+   "ksiazka": "„naczynia i węzły chłonne, nerwy”.",
+   "strona": "255"
+  },
+  {
+   "id": "p-przelyk-czesc-szyjna",
+   "waga": "wyglad",
+   "co": "Wzmianka o nerwach wstecznych w opisie części szyjnej.",
+   "ksiazka": "s. 166 – sąsiedztwo; unerwienie poza zakresem.",
+   "strona": "166"
+  },
+  {
+   "id": "p-rozwor-przelykowy",
+   "waga": "wyglad",
+   "co": "Opis „przełyk i oba nn. błędne wchodzą do jamy brzusznej” – nerwy; do decyzji razem z węzłami nerwów.",
+   "ksiazka": "„Nerw błędny prawy… przechodzi przez rozwór przełykowy”.",
+   "strona": "166"
+  },
+  {
+   "id": "p-kosmki-jelitowe",
+   "waga": "wyglad",
+   "co": "Wnętrze kosmka (naczynie chłonne, tętniczki, włókna, pompa) – mikroskopia; skrócić do tego, co widać (wysokość, liczba, kształt).",
+   "ksiazka": "Kosmki są w Łacinie, szczegóły budowy to s. 260.",
+   "strona": "259–261"
+  },
+  {
+   "id": "p-uchylek-kretniczy",
+   "waga": "wyglad",
+   "co": "Pozycja typu „odmiana” (zmienność poza zakresem); zostaje, bo jest w notatce jelito-cienkie – skrócić jak tam.",
+   "ksiazka": "„zachowuje się mniej więcej w 2% przypadków”.",
+   "strona": "256"
+  },
+  {
+   "id": "p-dwunastnica",
+   "waga": "wyglad",
+   "co": "„głowę trzustki (L1–L3 w położeniu na grzbiecie)”.",
+   "ksiazka": "„W pozycji leżącej dwunastnica obejmuje więc 1 i 2 kręg lędźwiowy” (zgięcie dolne i część pozioma na L3).",
+   "strona": "248"
+  },
+  {
+   "id": "p-brodawka-dwunastnicy-mniejsza",
+   "waga": "podejrzane",
+   "co": "Opis przedstawia brodawkę mniejszą jako stałą.",
+   "ksiazka": "„bardzo często druga podobna brodawka… mniejsza”; „powyżej i nieco do przodu”.",
+   "strona": "252"
+  },
+  {
+   "id": "p-jelito-cienkie-sciana",
+   "waga": "podejrzane",
+   "co": "„Fałd okrężny to śluzówka z tkanką podśluzową, bez mięśniówki” – student może zrozumieć, że także bez blaszki mięśniowej.",
+   "ksiazka": "„W wytwarzaniu tych fałdów bierze udział blaszka mięśniowa błony śluzowej” (nie wchodzi błona mięśniowa).",
+   "strona": "259"
+  },
+  {
+   "id": "p-wlokna-skosne",
+   "waga": "podejrzane",
+   "co": "„obejmują wcięcie wpustowe jak siodło i schodzą po obu ścianach trzonu” – nie znalazłem tego w dostępnych stronach; s. 232–233 brak w skanie (t3.pdf: arkusz 122 = s. 230–231, 123 = s. 234–235), więc nie da się zweryfikować.",
+   "ksiazka": "s. 234: „Szersze pasmo… wzdłuż krzywizny mniejszej nie zawiera włókien skośnych”; pogłębiają wcięcie wpustowe.",
+   "strona": "234, 245"
+  },
+  {
+   "id": "p-zoladek-blona-miesniowa",
+   "waga": "wyglad",
+   "co": "Pole s. podaje „232–234”, choć s. 232–233 nie ma w źródłach (nikt ich nie czytał).",
+   "ksiazka": "Trzy warstwy – streszczenie s. 245.",
+   "strona": "234, 245"
+  },
+  {
+   "id": "p-m-oplucnowo-przelykowy",
+   "waga": "wyglad",
+   "co": "„od opłucnej śródpiersiowej lewej do bocznej ściany” (analogicznie przeponowy „od brzegu rozworu”) – strony i przyczepów książka nie podaje.",
+   "ksiazka": "„kierują się one do opłucnej (m. pleurooesophageus)… i do przepony (m. phrenicooesophageus)”.",
+   "strona": "164–165"
+  },
+  {
+   "id": "p-przelyk-faldy-podluzne",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „159, 161”.",
+   "ksiazka": "Powinno być 159, 163: gwiazdkowate światło opisane na s. 163.",
+   "strona": "159, 163"
+  },
+  {
+   "id": "p-wpust",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „223, 229”.",
+   "ksiazka": "Powinno być 223, 228, 234: Th10/Th11 na s. 228, brak zwieracza na s. 234.",
+   "strona": "223, 228, 234"
+  },
+  {
+   "id": "p-zoladek-czesc-wpustowa",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „224”.",
+   "ksiazka": "Powinno być 223: „Niewielka część… przylegająca do wpustu” jest na s. 223.",
+   "strona": "223"
+  },
+  {
+   "id": "p-biegun-dolny",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „224, 229”.",
+   "ksiazka": "Powinno być 224, 228: L2 i L3–L4 są na s. 228.",
+   "strona": "224, 228"
+  },
+  {
+   "id": "p-pole-nerkowe",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „230”.",
+   "ksiazka": "Powinno być 230–231: nerka i nadnercze kończą zdanie na s. 231.",
+   "strona": "230–231"
+  },
+  {
+   "id": "p-pole-sledzionowe",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „230”.",
+   "ksiazka": "Powinno być 231: „żołądek styka się 5) ze śledzioną” – s. 231.",
+   "strona": "231"
+  },
+  {
+   "id": "p-brzeg-krezkowy",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „252”.",
+   "ksiazka": "Powinno być 253: nazwa brzegu krezkowego pada na s. 253.",
+   "strona": "253"
+  },
+  {
+   "id": "p-brzeg-wolny",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „252–254”.",
+   "ksiazka": "Powinno być 253–254: brzeg wolny – s. 253.",
+   "strona": "253–254"
+  },
+  {
+   "id": "p-jelito-tkanka-podsluzowa",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „257”.",
+   "ksiazka": "Powinno być 258: akapit „Tkanka podśluzowa” jest na s. 258.",
+   "strona": "258"
+  },
+  {
+   "id": "p-grudki-samotne",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „253–254”.",
+   "ksiazka": "Powinno być 254, 261–262: opis na s. 261; na s. 253 nic o grudkach.",
+   "strona": "254, 261–262"
+  },
+  {
+   "id": "p-grudki-skupione",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „253–254”.",
+   "ksiazka": "Powinno być 254, 261–262: liczby 25–50, 1–2 × 3–4 cm są na s. 261–262.",
+   "strona": "254, 261–262"
+  },
+  {
+   "id": "p-gruczoly-odzwiernikowe",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „237–238”.",
+   "ksiazka": "Powinno być 239: „Gruczoły odźwiernikowe… 10%” – s. 239.",
+   "strona": "239"
+  },
+  {
+   "id": "p-gruczoly-zoladkowe",
+   "waga": "wyglad",
+   "co": "Zła strona: jest „237–238”.",
+   "ksiazka": "Powinno być 237, 239, 241: trzy rodzaje s. 239, podpuszczka i lipaza s. 241.",
+   "strona": "237, 239, 241"
+  },
+  {
+   "id": "p-jelito-czcze",
+   "waga": "podejrzane",
+   "co": "nacz.tt: „12–20 tętnic (w t. V: 10–18)… 3–5 pięter arkad” – nawias o tomie w tekście dla studenta; liczba pięter tylko z t. III.",
+   "ksiazka": "t. III: 12–20 tętnic, 3–5 arkad; t. V: 10–18 tętnic, łuki w 2–5 piętrach.",
+   "strona": "III 264; V 380–382"
+  },
+  {
+   "id": "p-jelito-krete",
+   "waga": "podejrzane",
+   "co": "nacz.tt: „12–20 tętnic (w t. V: 10–18)… 3–5 pięter arkad” – nawias o tomie w tekście dla studenta; liczba pięter tylko z t. III.",
+   "ksiazka": "t. III: 12–20 tętnic, 3–5 arkad; t. V: 10–18 tętnic, łuki w 2–5 piętrach.",
+   "strona": "III 264; V 380–382"
+  },
+  {
+   "id": "p-krezka-jelita",
+   "waga": "podejrzane",
+   "co": "nacz.tt: „12–20 tętnic (w t. V: 10–18)… 3–5 pięter arkad” – nawias o tomie w tekście dla studenta; liczba pięter tylko z t. III.",
+   "ksiazka": "t. III: 12–20 tętnic, 3–5 arkad; t. V: 10–18 tętnic, łuki w 2–5 piętrach.",
+   "strona": "III 264; V 380–382"
+  },
+  {
+   "id": "p-przelyk",
+   "waga": "wyglad",
+   "co": "nacz.tt i zt zawierają odsyłacze „w t. III 4–5, w t. V 4–7” – żargon źródłowy w tekście dla studenta (podobnie „według t. V” przy p-przelyk-sploty-zylne).",
+   "ksiazka": "III s. 166: 4–5 gałązek; V s. 360: 4–7.",
+   "strona": "III 166; V 360"
+  },
+  {
+   "id": "p-zoladek-czesc-odzwiernikowa",
+   "waga": "blad",
+   "co": "Model: zaznaczona tylko krótka końcówka przy odźwierniku – prawie to samo co „jama odźwiernika” (78% tych samych wierzchołków). Wcięcie kątowe leży ok. 4 cm od odźwiernika na krzywiźnie mniejszej długości 12 cm.",
+   "ksiazka": "Część odźwiernikowa to całe krótsze, wstępujące ramię od kolana/wcięcia kątowego; jama odźwiernika to tylko jej końcowy odcinek.",
+   "strona": "223–224, 234"
+  },
+  {
+   "id": "p-wciecie-katowe",
+   "waga": "blad",
+   "co": "Na modelu nie widać wcięcia na krzywiźnie mniejszej; znacznik (kreska) stoi blisko odźwiernika, na końcu żołądka, nie na granicy trzonu i części odźwiernikowej.",
+   "ksiazka": "„często głębokie wcięcie kątowe, na granicy trzonu i części odźwiernikowej”, naprzeciw kolana.",
+   "strona": "224"
+  },
+  {
+   "id": "p-zoladek-czesc-zstepujaca",
+   "waga": "blad",
+   "co": "Podświetlenie obejmuje niemal cały żołądek z kolanem i poziomym odcinkiem aż pod jamę odźwiernika.",
+   "ksiazka": "Część zstępująca = ramię zstępujące (dno i trzon); po kolanie zaczyna się część odźwiernikowa.",
+   "strona": "223–225"
+  },
+  {
+   "id": "p-gruczoly-odzwiernikowe",
+   "waga": "podejrzane",
+   "co": "Obszar tylko na krótkim odcinku przy odźwierniku (skutek za bliskiego wcięcia kątowego).",
+   "ksiazka": "„od odźwiernika do wcięcia kątowego, wzdłuż krzywizny większej nieco niżej”.",
+   "strona": "239"
+  },
+  {
+   "id": "p-gruczoly-wpustowe",
+   "waga": "blad",
+   "co": "Po wyborze podpis „gruczoły odźwiernikowe” stoi przy WPUŚCIE; podświetlenie to poszarpane strzępy, nie pas wokół wpustu.",
+   "ksiazka": "Wpustowe: pas 5–30 mm przy wpuście; odźwiernikowe: przy odźwierniku.",
+   "strona": "239"
+  },
+  {
+   "id": "p-gruczoly-zoladkowe",
+   "waga": "blad",
+   "co": "Widok: mały klocek ściany w rogu, a podpisy „gruczoły wpustowe”, „dna”, „odźwiernikowe” wskazują puste miejsce (kręgosłup, żebra).",
+   "ksiazka": "Trzy pola gruczołów na błonie śluzowej żołądka.",
+   "strona": "239"
+  },
+  {
+   "id": "p-gruczoly-dna",
+   "waga": "wyglad",
+   "co": "Podświetlony obszar postrzępiony, z licznymi różowymi dziurami.",
+   "ksiazka": "„Przeważającą większość błony śluzowej zajmują gruczoły dna”.",
+   "strona": "239"
+  },
+  {
+   "id": "p-zoladek-blona-surowicza",
+   "waga": "blad",
+   "co": "Biała powłoka przebita dziesiątkami pomarańczowych łat (prześwituje ściana pod spodem); podpis „tkanka podśluzowa” wskazuje na tę zewnętrzną powierzchnię.",
+   "ksiazka": "Błona surowicza „gładka i lśniąca”.",
+   "strona": "231"
+  },
+  {
+   "id": "p-zoladek-warstwa-podluzna",
+   "waga": "blad",
+   "co": "Po wyborze warstwy nic się nie wyróżnia (trzy widoki wyglądają tak samo, jedna barwa); brzegi powłok postrzępione; podpisy warstw skaczą między miejscami (np. „warstwa okrężna” na brzegu przy krzywiźnie większej). Włókna skośne mają poziomą „jodełkę” zamiast pasm obejmujących wcięcie wpustowe.",
+   "ksiazka": "Warstwa zewnętrzna podłużna (głównie wzdłuż krzywizn), środkowa okrężna, wewnętrzna skośna; skośne pogłębiają wcięcie wpustowe.",
+   "strona": "234, 245"
+  },
+  {
+   "id": "p-zoladek-warstwa-okrezna",
+   "waga": "blad",
+   "co": "Po wyborze warstwy nic się nie wyróżnia (trzy widoki wyglądają tak samo, jedna barwa); brzegi powłok postrzępione; podpisy warstw skaczą między miejscami (np. „warstwa okrężna” na brzegu przy krzywiźnie większej). Włókna skośne mają poziomą „jodełkę” zamiast pasm obejmujących wcięcie wpustowe.",
+   "ksiazka": "Warstwa zewnętrzna podłużna (głównie wzdłuż krzywizn), środkowa okrężna, wewnętrzna skośna; skośne pogłębiają wcięcie wpustowe.",
+   "strona": "234, 245"
+  },
+  {
+   "id": "p-wlokna-skosne",
+   "waga": "blad",
+   "co": "Po wyborze warstwy nic się nie wyróżnia (trzy widoki wyglądają tak samo, jedna barwa); brzegi powłok postrzępione; podpisy warstw skaczą między miejscami (np. „warstwa okrężna” na brzegu przy krzywiźnie większej). Włókna skośne mają poziomą „jodełkę” zamiast pasm obejmujących wcięcie wpustowe.",
+   "ksiazka": "Warstwa zewnętrzna podłużna (głównie wzdłuż krzywizn), środkowa okrężna, wewnętrzna skośna; skośne pogłębiają wcięcie wpustowe.",
+   "strona": "234, 245"
+  },
+  {
+   "id": "p-polka-zoladkowe",
+   "waga": "podejrzane",
+   "co": "Wybrana część nie jest podświetlona – widok klocka ściany jest taki sam jak przy sąsiednich pozycjach; student nie wie, co ma oglądać.",
+   "ksiazka": "Pólka 1–6 mm, dołeczki ok. 0,2 mm, tkanka podśluzowa.",
+   "strona": "235–237"
+  },
+  {
+   "id": "p-doleczki-zoladkowe",
+   "waga": "podejrzane",
+   "co": "Wybrana część nie jest podświetlona – widok klocka ściany jest taki sam jak przy sąsiednich pozycjach; student nie wie, co ma oglądać.",
+   "ksiazka": "Pólka 1–6 mm, dołeczki ok. 0,2 mm, tkanka podśluzowa.",
+   "strona": "235–237"
+  },
+  {
+   "id": "p-zoladek-tkanka-podsluzowa",
+   "waga": "podejrzane",
+   "co": "Wybrana część nie jest podświetlona – widok klocka ściany jest taki sam jak przy sąsiednich pozycjach; student nie wie, co ma oglądać.",
+   "ksiazka": "Pólka 1–6 mm, dołeczki ok. 0,2 mm, tkanka podśluzowa.",
+   "strona": "235–237"
+  },
+  {
+   "id": "p-zoladek",
+   "waga": "wyglad",
+   "co": "Po wyborze podpisy „przełyk” i „trzustka” wskazują puste miejsce na kręgosłupie (narządy wygaszone). Przy przybliżeniu „zoladek” żołądek wisi bez przełyku i dwunastnicy.",
+   "ksiazka": "Żołądek łączy się z końcem przełyku i początkiem jelita cienkiego.",
+   "strona": "222"
+  },
+  {
+   "id": "p-wpust",
+   "waga": "wyglad",
+   "co": "Obrączki (wpust, wcięcie wpustowe) i żółty zygzak sterczą na zewnątrz żołądka, obok siebie, bez przełyku – wygląda jak sprężynka i kółka, a „wcięcie” nie wygląda jak wcięcie; zygzak jest linią wewnętrzną śluzówki.",
+   "ksiazka": "Linia ząbkowana to granica błony śluzowej; wcięcie wpustowe to dość głębokie wcięcie między przełykiem a dnem.",
+   "strona": "223, 235–236"
+  },
+  {
+   "id": "p-wciecie-wpustowe",
+   "waga": "wyglad",
+   "co": "Obrączki (wpust, wcięcie wpustowe) i żółty zygzak sterczą na zewnątrz żołądka, obok siebie, bez przełyku – wygląda jak sprężynka i kółka, a „wcięcie” nie wygląda jak wcięcie; zygzak jest linią wewnętrzną śluzówki.",
+   "ksiazka": "Linia ząbkowana to granica błony śluzowej; wcięcie wpustowe to dość głębokie wcięcie między przełykiem a dnem.",
+   "strona": "223, 235–236"
+  },
+  {
+   "id": "p-linia-zabkowana",
+   "waga": "wyglad",
+   "co": "Obrączki (wpust, wcięcie wpustowe) i żółty zygzak sterczą na zewnątrz żołądka, obok siebie, bez przełyku – wygląda jak sprężynka i kółka, a „wcięcie” nie wygląda jak wcięcie; zygzak jest linią wewnętrzną śluzówki.",
+   "ksiazka": "Linia ząbkowana to granica błony śluzowej; wcięcie wpustowe to dość głębokie wcięcie między przełykiem a dnem.",
+   "strona": "223, 235–236"
+  },
+  {
+   "id": "p-bruzda-posrednia",
+   "waga": "wyglad",
+   "co": "Żółta obręcz częściowo odstaje od powierzchni i jest przerwana.",
+   "ksiazka": "Bruzda pośrednia odgranicza jamę odźwiernika.",
+   "strona": "234"
+  },
+  {
+   "id": "p-pole-watrobowe",
+   "waga": "wyglad",
+   "co": "Brzegi pola styczności schodkowane/postrzępione.",
+   "ksiazka": "„pola styczne są wyraźnie zaznaczone”.",
+   "strona": "229–231"
+  },
+  {
+   "id": "p-pole-trzustkowe",
+   "waga": "wyglad",
+   "co": "Brzegi pola styczności schodkowane/postrzępione.",
+   "ksiazka": "„pola styczne są wyraźnie zaznaczone”.",
+   "strona": "229–231"
+  },
+  {
+   "id": "p-pole-nerkowe",
+   "waga": "wyglad",
+   "co": "Brzegi pola styczności schodkowane/postrzępione.",
+   "ksiazka": "„pola styczne są wyraźnie zaznaczone”.",
+   "strona": "229–231"
+  },
+  {
+   "id": "p-pole-sledzionowe",
+   "waga": "wyglad",
+   "co": "Brzegi pola styczności schodkowane/postrzępione.",
+   "ksiazka": "„pola styczne są wyraźnie zaznaczone”.",
+   "strona": "229–231"
+  },
+  {
+   "id": "p-banka-powietrzna",
+   "waga": "wyglad",
+   "co": "Bańka to turkusowa bryła z kolczastym dolnym brzegiem – wygląda jak błąd siatki.",
+   "ksiazka": "„jasne, okrągławe miejsce”.",
+   "strona": "223"
+  },
+  {
+   "id": "p-wezly-trzustkowo-sledzionowe",
+   "waga": "blad",
+   "co": "Po wyborze węzłów nie widać wcale – zasłania je żołądek; podpis leży na ścianie żołądka.",
+   "ksiazka": "Wzdłuż t. śledzionowej, przy wnęce śledziony.",
+   "strona": "244"
+  },
+  {
+   "id": "p-wezly-zoladkowe-dolne",
+   "waga": "wyglad",
+   "co": "Grudki wiszą w powietrzu 1–2 cm od krzywizny większej.",
+   "ksiazka": "„ułożone wzdłuż krzywizny większej i ku tyłowi od odźwiernika”.",
+   "strona": "243"
+  },
+  {
+   "id": "p-krezka-jelita",
+   "waga": "blad",
+   "co": "Krezka wygląda jak pognieciona, podarta płachta (ostre płaty, dziury), jelito znika, więc nie widać przyczepu jelitowego ani kształtu wachlarza. To samo tło przy naczyniach mleczowych i węzłach.",
+   "ksiazka": "Dwie blaszki od nasady 15–17 cm do brzegu jelita, układające się w fałdy, szerokość do 20–25 cm.",
+   "strona": "255–256"
+  },
+  {
+   "id": "p-brzeg-krezkowy",
+   "waga": "podejrzane",
+   "co": "Jelito prawie znika, zostaje plątanina świecących linii – nie da się odczytać, który brzeg której pętli jest wskazany.",
+   "ksiazka": "Brzeg, wzdłuż którego przyczepia się krezka, i przeciwległy.",
+   "strona": "253"
+  },
+  {
+   "id": "p-brzeg-wolny",
+   "waga": "podejrzane",
+   "co": "Jelito prawie znika, zostaje plątanina świecących linii – nie da się odczytać, który brzeg której pętli jest wskazany.",
+   "ksiazka": "Brzeg, wzdłuż którego przyczepia się krezka, i przeciwległy.",
+   "strona": "253"
+  },
+  {
+   "id": "p-jelito-blona-sluzowa",
+   "waga": "blad",
+   "co": "Po wyborze kamera zostaje daleko: klocek ściany to drobny kwadrat pośrodku miednicy, z okrężnicą w tle (inne warstwy kadrują się z bliska).",
+   "ksiazka": "Błona śluzowa: fałdy i kosmki.",
+   "strona": "258–260"
+  },
+  {
+   "id": "p-jelito-warstwa-podluzna",
+   "waga": "wyglad",
+   "co": "Wybrana warstwa nie jest wyróżniona barwą – tylko kropka podpisu na cienkim brzegu klocka.",
+   "ksiazka": "Cieńsza podłużna na zewnątrz, grubsza okrężna wewnątrz.",
+   "strona": "257"
+  },
+  {
+   "id": "p-jelito-warstwa-okrezna",
+   "waga": "wyglad",
+   "co": "Wybrana warstwa nie jest wyróżniona barwą – tylko kropka podpisu na cienkim brzegu klocka.",
+   "ksiazka": "Cieńsza podłużna na zewnątrz, grubsza okrężna wewnątrz.",
+   "strona": "257"
+  },
+  {
+   "id": "p-jelito-blona-surowicza",
+   "waga": "wyglad",
+   "co": "Wybrana warstwa nie jest wyróżniona barwą – tylko kropka podpisu na cienkim brzegu klocka.",
+   "ksiazka": "Cieńsza podłużna na zewnątrz, grubsza okrężna wewnątrz.",
+   "strona": "257"
+  },
+  {
+   "id": "p-przelyk-blona-miesniowa",
+   "waga": "wyglad",
+   "co": "W warstwowym modelu przełyku wybrana warstwa prawie nie różni się od sąsiednich (dotyczy też okrężnej i podłużnej).",
+   "ksiazka": "Warstwa zewnętrzna podłużna, wewnętrzna okrężna.",
+   "strona": "164"
+  },
+  {
+   "id": "p-przewod-blona-sluzowa",
+   "waga": "podejrzane",
+   "co": "Na modelu warstw błona śluzowa to prawie przezroczysta rurka – po wyborze właściwie jej nie widać.",
+   "ksiazka": "Warstwa od światła.",
+   "strona": "13"
+  },
+  {
+   "id": "p-sciana-przewodu",
+   "waga": "wyglad",
+   "co": "Pętle jelita kończą się płaskimi, wielokątnymi zaślepkami (tak samo przy jelicie czczym i jego wnętrzu, dwunastnicy) – wyglądają na ucięte.",
+   "ksiazka": "Jelito czcze przechodzi w kręte bez granicy.",
+   "strona": "252"
+  },
+  {
+   "id": "p-dwunastnica-czesc-wstepujaca",
+   "waga": "wyglad",
+   "co": "Na końcu przy zgięciu dwunastniczo-jelitowym postrzępione wcięcie i różowa łata na siatce; brodawka większa i fałd podłużny też mają poszarpane podświetlenie.",
+   "ksiazka": "Ostre przejście w jelito czcze.",
+   "strona": "247"
+  },
+  {
+   "id": "p-m-wieszadlowy-dwunastnicy",
+   "waga": "podejrzane",
+   "co": "Na modelu to gruby, długi pas (porównywalny grubością z połową dwunastnicy), z odciętym dolnym brzegiem.",
+   "ksiazka": "„mały, trójkątny, płaski mięsień”.",
+   "strona": "247"
+  },
+  {
+   "id": "p-m-oskrzelowo-przelykowy",
+   "waga": "wyglad",
+   "co": "Pasma to patyczki sterczące z przełyku w powietrze – bez oskrzela/opłucnej drugi koniec nic nie łączy.",
+   "ksiazka": "Kierują się do lewego oskrzela / opłucnej.",
+   "strona": "164"
+  },
+  {
+   "id": "p-m-oplucnowo-przelykowy",
+   "waga": "wyglad",
+   "co": "Pasma to patyczki sterczące z przełyku w powietrze – bez oskrzela/opłucnej drugi koniec nic nie łączy.",
+   "ksiazka": "Kierują się do lewego oskrzela / opłucnej.",
+   "strona": "164"
+  },
+  {
+   "id": "p-rozwor-przelykowy",
+   "waga": "wyglad",
+   "co": "Rozwór to oderwany krążek przepony z żółtą obręczą na przełyku.",
+   "ksiazka": "Rozwór przełykowy przepony.",
+   "strona": "157, 161"
+  },
+  {
+   "id": "p-dwunastnica",
+   "waga": "wyglad",
+   "co": "Na modelu oś dwunastnicy ma ok. 19 cm (i jelito krezkowe 2,1 m), a opis mówi 25–30 cm (4–5 m); na karcie nie ma o tym słowa.",
+   "ksiazka": "Długości 25–30 cm; 4–5 m u żywego.",
+   "strona": "246"
+  },
+  {
+   "id": "p-jelito-cienkie-sciana",
+   "waga": "wyglad",
+   "co": "Modele powiększone (wycinki ściany żołądka i jelita ok. 10×) nie mają pola pow – karta nie mówi, że to powiększenie.",
+   "ksiazka": "–",
+   "strona": "257"
+  }
+ ],
+ "braki": [
+  {
+   "n": "1",
+   "strona": "229",
+   "opis": "Przestrzeń półksiężycowata (pole styczne) Traubego – nazwana struktura topograficzna, brak węzła i miejsca na modelu (granice: wątroba, śledziona, okrężnica poprzeczna, płuco lewe)."
+  },
+  {
+   "n": "2",
+   "strona": "228",
+   "opis": "Komora żołądka (przestrzeń zajmowana przez żołądek) – brak węzła i nazwy."
+  },
+  {
+   "n": "3",
+   "strona": "231",
+   "opis": "Łoże żołądka – jest tylko słowem w opisie ściany tylnej; brak własnej pozycji (wyszukiwarka/alias)."
+  },
+  {
+   "n": "4",
+   "strona": "165",
+   "opis": "Zachyłek śródpiersiowo-kręgosłupowy (recessus mediastinovertebralis) przy przełyku – brak."
+  },
+  {
+   "n": "5",
+   "strona": "165",
+   "opis": "Torebka podsercowa (bursa infracardiaca), po prawej stronie przełyku nad przeponą; rzadko u dorosłych – brak (do decyzji, bo pozostałość rozwojowa)."
+  },
+  {
+   "n": "6",
+   "strona": "229",
+   "opis": "Granice pola żołądkowego (linia pozioma między końcami 10. żeber i linia skośna; 2. segment m. prostego) – brak w opisie pola wolnego i na modelu; alias „pole żołądkowe” warto dodać."
+  },
+  {
+   "n": "7",
+   "strona": "160, 224, 253",
+   "opis": "Aliasy: „impressio aortica” (ucisk aorty na przełyku), „jelito krezkowe/ruchome – intestinum mesenteriale/mobile”, „ramię zstępujące/wstępujące”, „v. pylorica Mayo”."
+  },
+  {
+   "n": "8",
+   "strona": "231",
+   "opis": "Więzadła żołądka z Łaciny (wątrobno-, przeponowo-, żołądkowo-śledzionowe, żołądkowo-okrężnicze): węzły i geometria należą do regionu otrzewna; pok/otrzewna.json pojawił się w trakcie tej kontroli i nie był tu oglądany – po sklejeniu sprawdzić, czy odsyłacze z p-zoladek prowadzą do widocznych więzadeł."
+  }
+ ]
+}

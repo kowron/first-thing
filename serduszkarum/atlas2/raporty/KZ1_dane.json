@@ -1,0 +1,862 @@
+[
+ {
+  "id": "z-oczna-gorna",
+  "pole": "i",
+  "jest": "Silniejszy pień oczodołu, w przybliżeniu odpowiada t. ocznej. Od przyśrodkowego kąta oczodołu ku tyłowi; od góry krzyżuje n. wzrokowy; przez szczelinę oczodołową górną do zatoki jamistej. Bez zastawek.",
+  "ma_byc": "Silniejszy pień oczodołu, w przybliżeniu odpowiada t. ocznej. Od przyśrodkowego kąta oczodołu (ż. nosowo-czołowa) ku tyłowi na granicy ściany przyśrodkowej i górnej; od góry krzyżuje n. wzrokowy, między nim a m. prostym górnym; przez szczelinę oczodołową górną, bocznie od pierścienia ścięgnistego wspólnego i nad nim, do zatoki jamistej. Bez zastawek.",
+  "strona": "473",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-oczna-dolna",
+  "pole": "i",
+  "jest": "Słabsza; z sieci przedniej części dna oczodołu. Gałąź górna przez szczelinę oczodołową górną do zatoki jamistej, dolna przez szczelinę oczodołową dolną do splotu skrzydłowego.",
+  "ma_byc": "Słabsza; z sieci żylnej w przedniej części dna i ściany bocznej oczodołu, biegnie w jego dolnej części. Gałąź górna przez szczelinę oczodołową górną do zatoki jamistej (samodzielnie albo z ż. oczną górną), dolna przez szczelinę oczodołową dolną do splotu skrzydłowego. Przyjmuje żż. mięśniowe i żyły gałki ocznej.",
+  "strona": "473, 474",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-srodkowa-siatkowki",
+  "pole": "i",
+  "jest": "Wychodzi z n. wzrokowego; przeważnie samodzielnie do zatoki jamistej.",
+  "ma_byc": "Wychodzi z n. wzrokowego zwykle nieco do przodu od t. środkowej siatkówki; przeważnie samodzielnie do zatoki jamistej. Liczne zespolenia z obiema żż. ocznymi.",
+  "strona": "474",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-sploty-kregowe-zewnetrzne",
+  "pole": "i",
+  "jest": "Na powierzchni kręgosłupa; przedni słabszy, tylny silniejszy (zwłaszcza na szyi). Bez zastawek.",
+  "ma_byc": "Na powierzchni zewnętrznej kręgosłupa. Przedni (słabszy) obejmuje przednią powierzchnię trzonów, silniejszy tylko na szyi; tylny (silniejszy) leży na łukach, wyrostkach i więzadłach kręgów oraz między krótkimi mięśniami grzbietu. Łączą się ze splotami wewnętrznymi przez żż. trzonów i otwory w więzadłach żółtych. Bez zastawek.",
+  "strona": "509, 510",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-sploty-kregowe-wewnetrzne",
+  "pole": "i",
+  "jest": "W kanale kręgowym między oponą twardą a okostną; przedni i tylny, po 2 pasma; od otworu wielkiego do kości krzyżowej; pierścienie żylne. Bez zastawek.",
+  "ma_byc": "W kanale kręgowym między oponą twardą a okostną; od otworu wielkiego prawie do wierzchołka kości krzyżowej. Przedni (obfitszy) na tylnej powierzchni trzonów, tylny na przedniej powierzchni łuków i więzadeł żółtych; każdy tworzy dwa podłużne pasma połączone poprzecznie w pierścienie żylne. Bez zastawek; odpowiadają położeniem zatokom opony twardej.",
+  "strona": "510–512",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-trzonow-kregow",
+  "pole": "i",
+  "jest": "W kanałach istoty gąbczastej trzonów; do splotu wewnętrznego przedniego.",
+  "ma_byc": "W kanałach istoty gąbczastej trzonów (jak żż. śródkościa); promienisto z obwodu trzonu do środka jego tylnej powierzchni, do poprzecznych połączeń splotu wewnętrznego przedniego. Do przodu zespalają się ze splotem zewnętrznym przednim.",
+  "strona": "511, 512",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-miedzykregowe",
+  "pole": "i",
+  "jest": "W otworach międzykręgowych przy nerwach rdzeniowych; zastawki.",
+  "ma_byc": "W otworach międzykręgowych, przeważnie jako sploty po przedniej stronie nerwów rdzeniowych. Przyjmują żż. rdzeniowe i sploty wewnętrzne; z zastawkami. Jako gałęzie rdzeniowe uchodzą na szyi do żż. kręgowych, na tułowiu do żż. międzyżebrowych tylnych, lędźwiowych lub krzyżowych bocznych.",
+  "strona": "512",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-skalista-gorna",
+  "pole": "i",
+  "jest": "Tylny górny odpływ zatoki jamistej; wzdłuż górnej krawędzi części skalistej w przyczepie namiotu; do początku zatoki esowatej. Łączy grupę dolną zatok z górną.",
+  "ma_byc": "Tylny górny odpływ zatoki jamistej; wzdłuż górnej krawędzi części skalistej w przyczepie namiotu móżdżku; do początku zatoki esowatej, czasem do poprzecznej. Łączy grupę dolną zatok z górną.",
+  "strona": "472",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-potyliczna",
+  "pole": "i",
+  "jest": "Mała; w umocowanym brzegu sierpa móżdżku od spływu zatok ku otworowi wielkiemu; zatoki brzeżne obejmują otwór wielki i uchodzą do opuszki górnej. Łączy się ze splotem podstawnym i splotami kręgowymi.",
+  "ma_byc": "Mała, nieparzysta lub parzysta; w umocowanym brzegu sierpa móżdżku wzdłuż grzebienia potylicznego wewnętrznego, od spływu zatok ku otworowi wielkiemu. Przed nim dzieli się na dwie zatoki brzeżne, które obejmują otwór i uchodzą do opuszki górnej ż. szyjnej wewnętrznej wprost albo przez zatokę esowatą.",
+  "strona": "470",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-podniebienna-zewnetrzna",
+  "pole": "i",
+  "jest": "Z podniebienia miękkiego ku migdałkowi.",
+  "ma_byc": "Zaczyna się w podniebieniu miękkim, kieruje się do migdałka podniebiennego; uchodzi do ż. twarzowej lub innej żyły tej okolicy.",
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowa-srodkowa",
+  "pole": "i",
+  "jest": "Poprzecznie w m. skroniowym, nie towarzyszy tętnicy; przebija powięź nad nasadą łuku jarzmowego.",
+  "ma_byc": "Poprzecznie w m. skroniowym, nie towarzyszy tętnicy; przebija powięź nad nasadą łuku jarzmowego. Z przodu zespala się z powierzchownymi odgałęzieniami ż. twarzowej, w samym mięśniu z ż. skroniową głęboką. Zastawki.",
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-rylcowo-sutkowa",
+  "pole": "i",
+  "jest": "Z otworu rylcowo-sutkowego; odpowiada tętnicy.",
+  "ma_byc": "Z otworu rylcowo-sutkowego; odpowiada tętnicy. Zespala się z żż. oponowymi środkowymi.",
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-stawowe-zuchwy",
+  "pole": "i",
+  "jest": "Ze splotu wokół stawu skroniowo-żuchwowego; przyjmują żż. bębenkowe.",
+  "ma_byc": "Ze splotu żylnego oplatającego staw skroniowo-żuchwowy; splot przyjmuje też żż. bębenkowe (przez szczelinę skalisto-bębenkową) oraz żyły przewodu słuchowego zewnętrznego i bębenka; łączy się ze splotem skrzydłowym.",
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-skrzydlowy",
+  "pole": "i",
+  "jest": "Od dołu skrzydłowo-podniebiennego do szyjki żuchwy, między m. skroniowym a skrzydłowym bocznym. Ruchy żuchwy działają jak pompa. Odpływ: żż. szczękowe i ż. głęboka twarzy.",
+  "ma_byc": "Od dołu skrzydłowo-podniebiennego do szyjki żuchwy, między m. skroniowym a skrzydłowym bocznym, częściowo między obu mm. skrzydłowymi; przylega do trąbki słuchowej. Ruchy żuchwy działają jak pompa. Odpływ: żż. szczękowe i ż. głęboka twarzy. Łączy się z ż. oczną dolną i (przez sploty żylne otworu owalnego i t. szyjnej wewnętrznej) z zatoką jamistą.",
+  "strona": "481",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-podbrodkowa",
+  "pole": "i",
+  "jest": "Ze ślinianki podjęzykowej i podżuchwowej; do ż. twarzowej na dolnym brzegu żuchwy.",
+  "ma_byc": "Dopływy ze ślinianki podjęzykowej, często też podżuchwowej; na dolnym brzegu żuchwy uchodzi do ż. twarzowej. Przez m. żuchwowo-gnykowy zespala się z ż. towarzyszącą nerwowi podjęzykowemu.",
+  "strona": "478, 485",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-krtaniowa-gorna",
+  "pole": "i",
+  "jest": "Z krtani przez błonę tarczowo-gnykową.",
+  "ma_byc": "Z krtani przez błonę tarczowo-gnykową. Uchodzi przeważnie do górnej z obu żż. tarczowych górnych, czasem samodzielnie do ż. szyjnej wewnętrznej.",
+  "strona": "486",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-mostkowo-obojczykowo-sutkowe",
+  "pole": "i",
+  "jest": "Towarzyszą gałęzi tętniczej tejże nazwy.",
+  "ma_byc": "Towarzyszą gałęzi tętniczej tejże nazwy. Uchodzą do górnej z obu żż. tarczowych górnych.",
+  "strona": "486",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-grzbietowe-jezyka",
+  "pole": "i",
+  "jest": "Z sieci podśluzowej nasady języka.",
+  "ma_byc": "Z sieci podśluzowej nasady języka. Łączą się z żyłami krtani.",
+  "strona": "485",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-gardlowe",
+  "pole": "i",
+  "jest": "Ze splotu gardłowego na tylnej i bocznych ścianach gardła; na wysokości kości gnykowej do ż. szyjnej wewnętrznej. Bez zastawek.",
+  "ma_byc": "Ze splotu gardłowego na tylnej i bocznych ścianach gardła; na wysokości kości gnykowej do ż. szyjnej wewnętrznej. Bez zastawek. Splot przyjmuje też gałęzie z trąbki słuchowej i podniebienia miękkiego; łączy się ze splotem skrzydłowym i splotami kręgowymi.",
+  "strona": "485",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-gleboka",
+  "pole": "i",
+  "jest": "Ze splotu podpotylicznego; między mm. półkolcowymi z tętnicą; pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową. Para zastawek w ujściu.",
+  "ma_byc": "Ze splotu podpotylicznego; między mm. półkolcowymi z tętnicą; pod wyrostkiem poprzecznym C7 łączy się z ż. kręgową. Para zastawek w ujściu. Grubsza od ż. kręgowej; uchodzi z nią wspólnym pniem do ż. ramienno-głowowej, rzadziej do podobojczykowej, często samodzielnie.",
+  "strona": "482",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-tarczowa-dolna",
+  "pole": "i",
+  "jest": "Pojedyncza, nie towarzyszy tętnicy; ze splotu tarczowego nieparzystego; lewa do ż. ramienno-głowowej lewej, prawa do kąta połączenia żż. ramienno-głowowych.",
+  "ma_byc": "Pojedyncza, nie towarzyszy tętnicy; ze splotu tarczowego nieparzystego; lewa do ż. ramienno-głowowej lewej, prawa do kąta połączenia żż. ramienno-głowowych. Może też uchodzić do ż. szyjnej wewnętrznej.",
+  "strona": "487",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-luk-zylny-szyi",
+  "pole": "i",
+  "jest": "Silne poprzeczne zespolenie obu żż. szyjnych przednich 1–3 cm nad mostkiem, w przestrzeni nadmostkowej.",
+  "ma_byc": "Silne poprzeczne zespolenie obu żż. szyjnych przednich 1–3 cm nad mostkiem, w przestrzeni nadmostkowej. Brzegiem górnym (wklęsłym) przyjmuje gałązki tarczowe.",
+  "strona": "480",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-klinowo-podniebienna",
+  "pole": "i",
+  "jest": "Z jamy nosowej przez otwór klinowo-podniebienny.",
+  "ma_byc": "Z tylnej i dolnej części jamy nosowej (ściana boczna ze splotami jamistymi małżowin, przegroda) przez otwór klinowo-podniebienny do splotu skrzydłowego; z części przedniej i górnej krew płynie żż. sitowymi do ż. ocznej górnej.",
+  "strona": "t. V 481; t. IV 21, 23",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-zazuchwowa",
+  "pole": "s",
+  "jest": "478",
+  "ma_byc": "476, 478–479",
+  "strona": "476, 478–479",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-wielka-mozgu",
+  "pole": "i",
+  "jest": "Nieparzysta; zbiera żyły głębokie mózgu. Żyły mózgowia nie towarzyszą tętnicom, nie mają zastawek.",
+  "ma_byc": "Nieparzysta; zbiera żyły głębokie mózgu. Żyły mózgowia nie towarzyszą tętnicom, nie mają zastawek. Z zatoką strzałkową dolną daje początek zatoce prostej.",
+  "strona": "463, 469",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-wielka-mozgu",
+  "pole": "s",
+  "jest": "463",
+  "ma_byc": "463, 469",
+  "strona": "463, 469",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-skalista-dolna",
+  "pole": "s",
+  "jest": "473",
+  "ma_byc": "473, 485",
+  "strona": "473, 485",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-esowata",
+  "pole": "i",
+  "jest": "Parzysta; przedłużenie zatoki poprzecznej w bruździe zatoki esowatej kości skroniowej; uchodzi do opuszki górnej ż. szyjnej wewnętrznej. Sąsiaduje z jamą sutkową. Prawa zwykle silniejsza.",
+  "ma_byc": "Parzysta; przedłużenie zatoki poprzecznej w bruździe zatoki esowatej kości skroniowej; uchodzi do opuszki górnej ż. szyjnej wewnętrznej. Sąsiaduje z jamą sutkową. Prawa zwykle silniejsza. Z żyłami zewnętrznymi łączy ją u początku ż. wypustowa sutkowa, u końca kłykciowa.",
+  "strona": "470",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoki-miedzyjamiste",
+  "pole": "i",
+  "jest": "Przednia i tylna; łączą obie zatoki jamiste – pierścień żylny wokół przysadki.",
+  "ma_byc": "Przednia i tylna; łączą obie zatoki jamiste – pierścień żylny wokół przysadki. Przednia przeważnie obszerniejsza; jednej z nich może brakować.",
+  "strona": "472",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-splot-t-szyjnej",
+  "pole": "i",
+  "jest": "Oplata t. szyjną wewnętrzną w kanale tętnicy szyjnej; łączy zatokę jamistą ze splotem skrzydłowym.",
+  "ma_byc": "Oplata t. szyjną wewnętrzną w kanale tętnicy szyjnej; łączy zatokę jamistą ze splotem skrzydłowym. Przyjmuje też żyły jamy bębenkowej.",
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-jezykowa",
+  "pole": "i",
+  "jest": "Krótki pień krzyżuje od przodu t. szyjną zewnętrzną; przeważnie wspólnym pniem z ż. twarzową lub tarczową górną na wysokości rogu większego kości gnykowej. Zastawki.",
+  "ma_byc": "Krótki pień krzyżuje od przodu t. szyjną zewnętrzną; przeważnie wspólnym pniem z ż. twarzową lub tarczową górną na wysokości rogu większego kości gnykowej. Zastawki. Zespala się z żż. gardłowymi i ż. krtaniową górną.",
+  "strona": "485, 486",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-tarczowe-gorne",
+  "pole": "i",
+  "jest": "Z górnego bieguna płata bocznego tarczycy prawie poprzecznie do ż. szyjnej wewnętrznej; dwie żyły towarzyszące t. tarczowej górnej.",
+  "ma_byc": "Z górnego bieguna płata bocznego tarczycy prawie poprzecznie do ż. szyjnej wewnętrznej; dwie żyły towarzyszące t. tarczowej górnej. Uchodzą samodzielnie albo wspólnym pniem z ż. językową.",
+  "strona": "486",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-splot-tarczowy",
+  "pole": "i",
+  "jest": "Na tarczycy i przedniej powierzchni tchawicy; przyjmuje żż. tchawicze i przełykowe.",
+  "ma_byc": "Na tarczycy i przedniej powierzchni tchawicy; przyjmuje żż. tchawicze i przełykowe. Łączy się z żż. tarczowymi górnymi.",
+  "strona": "487",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-zewnetrzna",
+  "pole": "i",
+  "jest": "Korzeń przedni od ż. zażuchwowej, tylny z ż. potylicznej i usznej tylnej. Linia kąt żuchwy – połowa obojczyka; pod m. szerokim szyi krzyżuje od przodu m. mostkowo-obojczykowo-sutkowy; nad obojczykiem przebija powięź. Do ż. podobojczykowej, często do ż. szyjnej wewnętrznej lub ramienno-głowowej. 2 pary zastawek.",
+  "ma_byc": "Korzeń przedni od ż. zażuchwowej, tylny z ż. potylicznej i usznej tylnej. Linia kąt żuchwy – połowa obojczyka; pod m. szerokim szyi krzyżuje od przodu m. mostkowo-obojczykowo-sutkowy; nad obojczykiem przebija powięź i bocznie lub do przodu od m. pochyłego przedniego uchodzi do ż. podobojczykowej, często do ż. szyjnej wewnętrznej lub ramienno-głowowej. 2 pary zastawek.",
+  "strona": "479",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-kregowa",
+  "pole": "i",
+  "jest": "Ze splotu żylnego podpotylicznego; podwójnie z t. kręgową, poniżej C6 jeden pień; samotnie przez otwór wyrostka poprzecznego C7; często z ż. szyjną głęboką do ż. ramienno-głowowej. Zastawki tylko w ujściu.",
+  "ma_byc": "Ze splotu żylnego podpotylicznego; podwójnie z t. kręgową, poniżej C6 jeden pień; samotnie przez otwór wyrostka poprzecznego C7; często z ż. szyjną głęboką do ż. ramienno-głowowej lub podobojczykowej; ujście bywa samodzielne. Zastawki tylko w ujściu.",
+  "strona": "481, 482",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-wewnetrzna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-szyjna-przednia"
+  ],
+  "strona": "480",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-splyw-zatok",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-zatoka-potyliczna"
+  ],
+  "strona": "470",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-wypustowa-potyliczna",
+  "pole": "zesp",
+  "jest": [
+   "z-potyliczna"
+  ],
+  "ma_byc": [
+   "z-potyliczna",
+   "z-potyliczna-srodkoscia"
+  ],
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-potyliczna-srodkoscia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-wypustowa-potyliczna"
+  ],
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowa-tylna-srodkoscia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-wypustowa-sutkowa"
+  ],
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-wypustowa-sutkowa",
+  "pole": "zesp",
+  "jest": [
+   "z-uszna-tylna"
+  ],
+  "ma_byc": [
+   "z-uszna-tylna",
+   "z-potyliczna",
+   "z-skroniowa-tylna-srodkoscia"
+  ],
+  "strona": "464",
+  "zrodlo": "Z1+KZ1",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ },
+ {
+  "id": "z-wypustowa-klykciowa",
+  "pole": "zesp",
+  "jest": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne",
+   "z-kregowa"
+  ],
+  "strona": "464, 482",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-potyliczna",
+  "pole": "zesp",
+  "jest": [
+   "z-splyw-zatok",
+   "z-sploty-kregowe-wewnetrzne"
+  ],
+  "ma_byc": [
+   "z-splyw-zatok",
+   "z-sploty-kregowe-wewnetrzne",
+   "z-splot-podstawny"
+  ],
+  "strona": "470",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-zatoka-jamista",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-zatoka-skalista-gorna",
+   "z-splot-podstawny"
+  ],
+  "strona": "472, 473",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowa-przednia-srodkoscia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-skroniowe-glebokie"
+  ],
+  "strona": "464",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-oczna-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-oczna-dolna",
+   "z-srodkowa-siatkowki"
+  ],
+  "strona": "474",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-oczna-dolna",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-skrzydlowy"
+  ],
+  "ma_byc": [
+   "z-splot-skrzydlowy",
+   "z-oczna-gorna",
+   "z-srodkowa-siatkowki"
+  ],
+  "strona": "474",
+  "zrodlo": "Z1+KZ1",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ },
+ {
+  "id": "z-srodkowa-siatkowki",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-oczna-gorna",
+   "z-oczna-dolna"
+  ],
+  "strona": "474",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-splot-podstawny",
+  "pole": "zesp",
+  "jest": [
+   "z-sploty-kregowe-wewnetrzne"
+  ],
+  "ma_byc": [
+   "z-sploty-kregowe-wewnetrzne",
+   "z-zatoka-jamista",
+   "z-zatoka-potyliczna"
+  ],
+  "strona": "473, 470",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-splot-kanalu-podjezykowego",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-sploty-kregowe-wewnetrzne"
+  ],
+  "strona": "464",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-twarzowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-szyjna-przednia"
+  ],
+  "strona": "480",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-nadoczodolowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-skroniowe-powierzchowne",
+   "z-czolowa-srodkoscia"
+  ],
+  "strona": "478, 464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-gleboka-twarzy",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-skrzydlowy"
+  ],
+  "ma_byc": [
+   "z-splot-skrzydlowy",
+   "z-zazuchwowa"
+  ],
+  "strona": "478",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-podbrodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-towarzyszaca-n-podjezykowemu"
+  ],
+  "strona": "485",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-zazuchwowa",
+  "pole": "zesp",
+  "jest": [
+   "z-szyjna-zewnetrzna"
+  ],
+  "ma_byc": [
+   "z-szyjna-zewnetrzna",
+   "z-gleboka-twarzy"
+  ],
+  "strona": "478",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowe-powierzchowne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-wypustowa-ciemieniowa",
+   "z-nadoczodolowa"
+  ],
+  "strona": "464, 478",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowa-srodkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-skroniowe-glebokie"
+  ],
+  "strona": "478, 481",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-stawowe-zuchwy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-skrzydlowy"
+  ],
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-rylcowo-sutkowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-oponowe-srodkowe"
+  ],
+  "strona": "478",
+  "zrodlo": "Z2",
+  "ok": true
+ },
+ {
+  "id": "z-splot-skrzydlowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-oczna-dolna",
+   "z-splot-otworu-owalnego",
+   "z-splot-t-szyjnej",
+   "z-gleboka-twarzy",
+   "z-stawowe-zuchwy",
+   "z-gardlowe"
+  ],
+  "strona": "474, 464, 478, 485",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-oponowe-srodkowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-rylcowo-sutkowa"
+  ],
+  "strona": "478",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-skroniowe-glebokie",
+  "pole": "zesp",
+  "jest": [
+   "z-skroniowa-srodkowa"
+  ],
+  "ma_byc": [
+   "z-skroniowa-srodkowa",
+   "z-skroniowa-przednia-srodkoscia"
+  ],
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-gardlowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-skrzydlowy",
+   "z-jezykowa"
+  ],
+  "strona": "485, 486",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-jezykowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-gardlowe",
+   "z-krtaniowa-gorna"
+  ],
+  "strona": "486",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-towarzyszaca-n-podjezykowemu",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-podbrodkowa"
+  ],
+  "strona": "485",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-tarczowe-gorne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-splot-tarczowy"
+  ],
+  "strona": "487",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-krtaniowa-gorna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-jezykowa"
+  ],
+  "strona": "486",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-zewnetrzna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-zazuchwowa"
+  ],
+  "strona": "478",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-uszna-tylna",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-wypustowa-sutkowa"
+  ],
+  "strona": "464",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-potyliczna",
+  "pole": "zesp",
+  "jest": [
+   "z-kregowa"
+  ],
+  "ma_byc": [
+   "z-kregowa",
+   "z-sploty-kregowe-zewnetrzne",
+   "z-wypustowa-potyliczna",
+   "z-wypustowa-sutkowa"
+  ],
+  "strona": "480",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-przednia",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-szyjna-wewnetrzna",
+   "z-twarzowa"
+  ],
+  "strona": "480",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-kregowa",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-szyjna-gleboka",
+   "z-wypustowa-klykciowa",
+   "z-potyliczna",
+   "z-sploty-kregowe-wewnetrzne",
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "482, 464, 480, 511, 510",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-szyjna-gleboka",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-kregowa",
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "482, 510",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-splot-tarczowy",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-tarczowe-gorne"
+  ],
+  "strona": "487",
+  "zrodlo": "KZ1",
+  "ok": true
+ },
+ {
+  "id": "z-miedzykregowe",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "512",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-sploty-kregowe-wewnetrzne",
+  "pole": "zesp",
+  "jest": [
+   "z-splot-podstawny",
+   "z-zatoka-potyliczna"
+  ],
+  "ma_byc": [
+   "z-splot-podstawny",
+   "z-zatoka-potyliczna",
+   "z-splot-kanalu-podjezykowego",
+   "z-kregowa",
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "511, 510",
+  "zrodlo": "Z1+KZ1",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ },
+ {
+  "id": "z-trzonow-kregow",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-sploty-kregowe-zewnetrzne"
+  ],
+  "strona": "512",
+  "zrodlo": "Z1",
+  "ok": true
+ },
+ {
+  "id": "z-sploty-kregowe-zewnetrzne",
+  "pole": "zesp",
+  "jest": null,
+  "ma_byc": [
+   "z-sploty-kregowe-wewnetrzne",
+   "z-kregowa",
+   "z-szyjna-gleboka",
+   "z-potyliczna",
+   "z-wypustowa-klykciowa",
+   "z-miedzykregowe",
+   "z-trzonow-kregow"
+  ],
+  "strona": "510, 464, 482, 512",
+  "zrodlo": "Z1+KZ1",
+  "ok": true,
+  "uwaga": "wpis rysownika potwierdzony i uzupełniony (drugi koniec zespolenia / książka)"
+ }
+]

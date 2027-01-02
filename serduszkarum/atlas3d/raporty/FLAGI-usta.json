@@ -1,0 +1,438 @@
+{
+ "sprawdzone": 181,
+ "flagi": [
+  {
+   "id": "p-policzki",
+   "waga": "blad",
+   "co": "nacz.zt: „Krew spływa do żyły twarzowej, a przez żyłę głęboką twarzy także do splotu skrzydłowego” – odwrócony kierunek przepływu.",
+   "ksiazka": "Splot skrzydłowy odpływa przez żż. szczękowe „oraz ż. głęboką twarzy do ż. twarzowej”; ż. głęboka twarzy biegnie „od tyłu do przodu” i łączy ż. twarzową ze splotem.",
+   "strona": "V 478, 481"
+  },
+  {
+   "id": "p-warga-gorna",
+   "waga": "blad",
+   "co": "[silnik] Po wyborze część się niczym nie wyróżnia (ta sama barwa co otoczenie, widać tylko kropkę podpisu). Tak samo: warga dolna, czerwień wargi, języczek, łuk językowo-podniebienny, łuk gardłowo-podniebienny, wędzidełko języka, fałdy strzępiaste, wargi/fałdy ujścia trąbki (bryły bar „warga”/„droga” z lt – samo rozjaśnienie 0,16 jest niewidoczne).",
+   "ksiazka": "Każda nazwana struktura ma być pokazana na modelu.",
+   "strona": "III 34, 104, 123–124, 139"
+  },
+  {
+   "id": "p-fald-trojkatny",
+   "waga": "blad",
+   "co": "[silnik] Kropka „fałd trójkątny” stoi na gładkiej powierzchni migdałka, a na płatku fałdu (z przodu migdałka) stoi kropka „dołki migdałkowe”; fałd się nie podświetla.",
+   "ksiazka": "„Do przodu migdałek ograniczony jest cienkim trójkątnym fałdem… ku dołowi przyczepia się szeroko na bocznym brzegu języka”.",
+   "strona": "III 125"
+  },
+  {
+   "id": "p-dolki-migdalkowe",
+   "waga": "blad",
+   "co": "[silnik] Dołki narysowane jako wypukłe żółte romby sterczące NAD powierzchnią migdałka (bryła bar „nerw” – barwa nerwów), a nie jako zagłębienia.",
+   "ksiazka": "„10–20 małych, zwykle szczelinowatych otworków… wiodą do dołków migdałkowych” (wpuklenia).",
+   "strona": "III 126"
+  },
+  {
+   "id": "p-fald-nalewkowo-naglosniowy",
+   "waga": "blad",
+   "co": "[silnik] Fałd to osobna „kiełbaska” biegnąca skośnie przez wejście do krtani, z wolnym dolnym końcem, nie na brzegu wejścia; kropka podpisu leży na śluzówce poniżej, poza bryłą.",
+   "ksiazka": "Fałdy nalewkowo-nagłośniowe ograniczają wejście do krtani z boków (od brzegu nagłośni do chrząstek nalewkowatych).",
+   "strona": "III 142"
+  },
+  {
+   "id": "p-fald-miedzynalewkowy",
+   "waga": "blad",
+   "co": "[silnik] Fałd to małe żółte „V” zawieszone wyraźnie poniżej dolnego brzegu wejścia do krtani (nie zamyka go od tyłu).",
+   "ksiazka": "„wejście do krtani ograniczone… fałdami nalewkowo-nagłośniowymi i fałdem błony śluzowej rozpiętym między obiema chrząstkami nalewkowatymi”.",
+   "strona": "III 142"
+  },
+  {
+   "id": "p-fald-gardlowo-naglosniowy",
+   "waga": "blad",
+   "co": "[silnik] Podświetlony kawałek leży na zewnątrz ściany gardła, na przekroju kości gnykowej (kropka przy kości); w świetle tylko drobny kolec – nie wygląda na poprzeczny fałd od brzegu nagłośni.",
+   "ksiazka": "„Z brzegów bocznych nagłośni biegnie poprzecznie z prawej i lewej strony niski fałd gardłowo-nagłośniowy”.",
+   "strona": "III 142"
+  },
+  {
+   "id": "p-blona-gardlowo-podstawna",
+   "waga": "blad",
+   "co": "[silnik] Na błonie prześwitują różowe trójkątne łaty (dwie powierzchnie w jednym miejscu) – poszarpane; to samo w scenach linii przyczepu i guzka gardłowego.",
+   "ksiazka": "Błona gardłowo-podstawna: szczególnie gruba, jednolita, na górze sama tworzy ścianę.",
+   "strona": "III 143"
+  },
+  {
+   "id": "p-zwieracz-gorny",
+   "waga": "blad",
+   "co": "[silnik] Po wyborze części zwieraczy (skrzydłowo-, policzkowo-, żuchwowo-, językowo-, tarczowo-, chrząstkowo- i rożkowo-gardłowy) podświetlenie ma postrzępione, zębate granice, z dziurami i odstającymi kawałkami (najgorzej żuchwowo- i policzkowo-gardłowy).",
+   "ksiazka": "Cztery części zwieracza górnego, po dwie środkowego i dolnego – kolejne pasma o równych brzegach (ryc. 111–112).",
+   "strona": "III 145–149"
+  },
+  {
+   "id": "p-dziaslo-powierzchnia-jezykowa",
+   "waga": "blad",
+   "co": "[silnik] Widok z góry/dołu: dziąsło z wielkimi otworami, postrzępionymi brzegami i luźnymi żółtymi okruchami unoszącymi się obok (dwa przy końcach łuku, jeden w zębodole).",
+   "ksiazka": "Dziąsło ściśle zrośnięte z okostną, powierzchnia językowa – ciągła.",
+   "strona": "III 37"
+  },
+  {
+   "id": "p-wargi",
+   "waga": "blad",
+   "co": "[silnik] Po wyborze „wargi” nic warg nie podświetla (świecą tylko bruzdy i pierścienie w kątach), a w widokach „Tętnice/Żyły” wargi w ogóle nie są widoczne – naczynia leżą nad zębami i dziąsłami (znane z testy_pok).",
+   "ksiazka": "Wargi – dwa fałdy tworzące przednią ścianę jamy ustnej; unaczynienie z tt. i żż. wargowych.",
+   "strona": "III 33–35"
+  },
+  {
+   "id": "p-dziaslo-gorne",
+   "waga": "podejrzane",
+   "co": "nacz.zt i z: dla samego dziąsła GÓRNEGO powtórzone „przednie częściowo do żyły językowej” (a w z nie ma z-jezykowa, więc lista i zdanie się nie zgadzają).",
+   "ksiazka": "„Tylne żyły uchodzą do splotu skrzydłowego; przednie – częściowo do żyły językowej, częściowo do żyły twarzowej przedniej” – powiedziane o dziąsłach łącznie, bez podziału na górne i dolne; dla dziąsła górnego żyła językowa nie ma sensu.",
+   "strona": "III 38"
+  },
+  {
+   "id": "p-bukiet-riolana",
+   "waga": "podejrzane",
+   "co": "Opis mówi, że wszystkie trzy mięśnie (także rylcowo-gnykowy) biegną ku dołowi, do przodu i przyśrodkowo między t. szyjną zewnętrzną a wewnętrzną.",
+   "ksiazka": "Między tętnicami szyjnymi Bochenek umieszcza tylko rylcowo-językowy (s. 114) i górną część rylcowo-gardłowego (s. 150); o rylcowo-gnykowym tego nie mówi (anatomicznie leży bocznie od t. szyjnej zewnętrznej). Zdanie przeniesione na całą trójkę.",
+   "strona": "III 114, 150"
+  },
+  {
+   "id": "p-nasada-jezyka",
+   "waga": "podejrzane",
+   "co": "„ustawiona pionowo, przodem do gardła” – mylące (nasada zwrócona ku tyłowi, do gardła).",
+   "ksiazka": "Nasada „skierowana jest do gardła i ustawiona pionowo, mniej więcej równolegle do długiej osi ciała”.",
+   "strona": "III 102"
+  },
+  {
+   "id": "p-warga-czesc-posrednia",
+   "waga": "podejrzane",
+   "co": "Zakres (pkt 4): opis histologiczny – „nabłonek jest cienki i leży na wysokich, bogato unaczynionych brodawkach”. Słowa „cienki” w książce nie ma.",
+   "ksiazka": "Histologia: nabłonek „traci warstwę zrogowaciałą i barwnik… spoczywa na podkładzie tkanki łącznej o bardzo wysokich i bogato unaczynionych brodawkach”.",
+   "strona": "III 34–35"
+  },
+  {
+   "id": "p-przysadka-gardlowa",
+   "waga": "podejrzane",
+   "co": "Opis pomija, że to pasmo opisane „u dziecka” – czytelnik uzna je za stałą budowę dorosłego. Treść jest też histologiczna (skład jak przysadki), zostaje ze względu na Łacinę.",
+   "ksiazka": "„istnieje u dziecka krótsze lub dłuższe nieparzyste pasmo komórkowe (długości około 5 mm)”.",
+   "strona": "III 141–142"
+  },
+  {
+   "id": "p-migdalek-podniebienny",
+   "waga": "podejrzane",
+   "co": "nacz.zt: „część krwi zbiera splot gardłowy” – przy migdałku Bochenek tego nie mówi.",
+   "ksiazka": "T. III s. 128 żył migdałka nie opisuje; V 478: ż. podniebienna zewnętrzna „kieruje się do migdałka”; V 485: splot gardłowy przyjmuje gałęzie z trąbki i podniebienia miękkiego (migdałek niewymieniony).",
+   "strona": "III 128; V 478, 485"
+  },
+  {
+   "id": "p-przepona-jamy-ustnej",
+   "waga": "podejrzane",
+   "co": "„Sięga ku tyłowi do zębów mądrości i przedniego brzegu m. skrzydłowego wewnętrznego” przypisane przeponie.",
+   "ksiazka": "Zdanie „Ku tyłowi sięga ona do zębów mądrości…” stoi po opisie OKOLICY podjęzykowej (zaraz po zdaniu o przeponie) – „ona” to najpewniej okolica; następne zdanie mówi, że jama ustna sięga dalej ku tyłowi niż przepona.",
+   "strona": "III 119"
+  },
+  {
+   "id": "p-gardlo-czesc-krtaniowa",
+   "waga": "podejrzane",
+   "co": "[silnik] W scenach części krtaniowej (zachyłek gruszkowaty, fałd nerwu, fałd międzynalewkowy, sploty żylne) u dołu światła leży ukośna płaska różowa „deska” – wygląda na artefakt (niepodpisana, nie należy do żadnego opisu).",
+   "ksiazka": "Ściana przednia i tylna części krtaniowej przylegają do siebie; nie ma tam poprzecznej płytki.",
+   "strona": "III 135, 143"
+  },
+  {
+   "id": "p-ujscie-trabki",
+   "waga": "podejrzane",
+   "co": "[silnik] Na bocznej ścianie części nosowej pod ujściem ostre ciemne szczeliny/kolce (poszarpana siatka), w samym ujściu prześwieca błękitny trójkąt. To widać we wszystkich scenach wałów i fałdów trąbki.",
+   "ksiazka": "Ujście: wydłużony trójkąt ok. 6 mm, od przodu, góry i tyłu objęty podkowiastą wyniosłością.",
+   "strona": "III 138–139"
+  },
+  {
+   "id": "p-dziaslo-gorne",
+   "waga": "podejrzane",
+   "co": "[silnik] Korzenie zębów sterczą ponad dziąsłem górnym i pod dziąsłem dolnym (kość przezroczysta) – wygląda jak obnażone korzenie.",
+   "ksiazka": "„Dziąsła… otaczają szyjkę zęba”; błona śluzowa zrośnięta z okostną wyrostków zębodołowych (korzeni nie widać).",
+   "strona": "III 37–38"
+  },
+  {
+   "id": "p-podniebienie-miekkie",
+   "waga": "podejrzane",
+   "co": "[silnik] Podniebienie miękkie to sztywny prostokąt o prostych krawędziach (widać to szczególnie przy powierzchni przedniej i w unaczynieniu); łuki językowo-podniebienne przy ukrytym języku kończą się w powietrzu kikutami.",
+   "ksiazka": "Kształt nieregularnego czworoboku; brzegi boczne bez wyraźnej granicy przechodzą w dziąsła i ścianę boczną gardła; łuk przedni dochodzi do języka.",
+   "strona": "III 123–124"
+  },
+  {
+   "id": "p-bruzda-jezykowa-boczna",
+   "waga": "podejrzane",
+   "co": "[silnik] Bruzda to prosty żółty pręt wystający przed mięśnie, nie w rowku między mięśniami (także w widoku „mięśnie języka”).",
+   "ksiazka": "„W rowku (sulcus lingualis lateralis) między m. gnykowo-językowym a bródkowo-językowym (dno – m. podłużny dolny)”.",
+   "strona": "III 114"
+  },
+  {
+   "id": "p-przegroda-jezyka",
+   "waga": "podejrzane",
+   "co": "[silnik] Przegroda jest niewidoczna: po wyborze widać dwa mm. bródkowo-językowe, a kropka stoi na białym brzegu rozcięgna; sama blaszka pośrodkowa się nie wyróżnia.",
+   "ksiazka": "„Mała, wąska… blaszka… prostopadle do rozcięgna w płaszczyźnie pośrodkowej, otoczona mięśniówką”.",
+   "strona": "III 112"
+  },
+  {
+   "id": "p-m-brodkowo-jezykowy",
+   "waga": "podejrzane",
+   "co": "[silnik] Wybrany mięsień się nie wyróżnia wśród pozostałych mięśni języka (tak samo gnykowo-, rylcowo-językowy, podłużne); kropka bródkowo-językowego stoi u góry języka, na innym paśmie.",
+   "ksiazka": "M. bródkowo-językowy: od kolca bródkowego wachlarzem do grzbietu.",
+   "strona": "III 112"
+  },
+  {
+   "id": "p-brodawki-lisciaste",
+   "waga": "podejrzane",
+   "co": "[silnik] Brodawki liściaste częściowo zasłonięte łukiem językowo-podniebiennym i szklaną rurą naczynia; bez podświetlenia.",
+   "ksiazka": "Leżą na brzegach języka do przodu od podstawy łuku językowo-podniebiennego.",
+   "strona": "III 108"
+  },
+  {
+   "id": "p-fald-jezykowo-naglosniowy-posrodkowy",
+   "waga": "podejrzane",
+   "co": "[silnik] Fałd pośrodkowy prawie cały schowany za nagłośnią (wystaje drobny kikut); nagłośnia wygląda jak osobny krążek, dołek nagłośniowy – jak wypukły kubełek zamiast zagłębienia.",
+   "ksiazka": "Trzy fałdy łączą nasadę z nagłośnią; dołek – zagłębienie między nimi.",
+   "strona": "III 110"
+  },
+  {
+   "id": "p-migdalek-gardlowy",
+   "waga": "podejrzane",
+   "co": "[silnik] Migdałek gardłowy to gładka płytka – bez fałdów listewkowych i bruzd.",
+   "ksiazka": "„powiększa swą powierzchnię wytwarzając fałdy w kształcie listewek poprzedzielanych małymi bruzdami”.",
+   "strona": "III 141"
+  },
+  {
+   "id": "p-przestrzen-pozagardlowa",
+   "waga": "podejrzane",
+   "co": "[silnik] Przestrzeń to żółty pręt, którego góra wchodzi w kość podstawy czaszki, a dół w trzon kręgu (ok. z = 1388, zgłaszał też PLANSZE-P).",
+   "ksiazka": "Luźna tkanka między gardłem a powięzią przedkręgową (przed kręgosłupem).",
+   "strona": "III 153"
+  },
+  {
+   "id": "p-migdalek-podniebienny",
+   "waga": "podejrzane",
+   "co": "[silnik] Widok „Żyły”: żadna żyła nie dochodzi do migdałka (wisi sam między naczyniami). Widok „Tętnice”: kadr tak blisko, że migdałka nie widać za naczyniami.",
+   "ksiazka": "„Ż. podniebienna zewnętrzna… kieruje się do migdałka podniebiennego”.",
+   "strona": "V 478; III 128"
+  },
+  {
+   "id": "p-podniebienie-twarde",
+   "waga": "podejrzane",
+   "co": "[silnik] Widok „Żyły”: na podniebieniu twardym nie ma ani jednej żyły (splot skrzydłowy stoi z boków z tyłu), choć tętnice są rozrysowane.",
+   "ksiazka": "„Żyły przebiegają z tętnicami i uchodzą do splotu skrzydłowego”.",
+   "strona": "III 133"
+  },
+  {
+   "id": "p-policzki",
+   "waga": "wyglad",
+   "co": "nacz.z zawiera z-poprzeczna-twarzy, a zdanie o żyłach jej nie wymienia.",
+   "ksiazka": "„Ż. poprzeczna twarzy odpowiada tętnicy tejże nazwy” (dopływ ż. zażuchwowej). T. III s. 37 żył policzka nie opisuje.",
+   "strona": "V 478"
+  },
+  {
+   "id": "p-warga-czesc-kosmkowata",
+   "waga": "wyglad",
+   "co": "Zakres (pkt 4): cecha noworodka (rozwój). Zostaje tylko dlatego, że nazwa jest w Łacinie – do decyzji, czy skrócić.",
+   "ksiazka": "„Czerwień wargi noworodka wykazuje dwa pasma…”; „pod koniec wieku oseska brodawki te zanikają”.",
+   "strona": "III 35"
+  },
+  {
+   "id": "p-wedzidelko-wargi-dolnej",
+   "waga": "wyglad",
+   "co": "„słabszy od górnego” – nie ma tego wprost; ostatnie zdanie o niestałych fałdach to zmienność (poza zakresem). Podobnie „Większe z dwóch wędzidełek” przy p-wedzidelko-wargi-gornej.",
+   "ksiazka": "„Wędzidełka, szczególnie górne, są łatwo wyczuwalne… mogą powstawać inne, niestałe, pionowe fałdy”.",
+   "strona": "III 33"
+  },
+  {
+   "id": "p-dziasla",
+   "waga": "wyglad",
+   "co": "Zakres: zmiany z wiekiem („u młodych zachodzą na koronę, u starszych cofają się ku szyjce”).",
+   "ksiazka": "„U osób młodych i w sile wieku dziąsła wznoszą się znacznie wyżej… u osób starszych dziąsło cofa się”.",
+   "strona": "III 38"
+  },
+  {
+   "id": "p-wedzidelko-jezyka",
+   "waga": "wyglad",
+   "co": "Zakres: zmienność/wada („Bardzo krótkie przeszkadza w wysuwaniu języka i wtedy się je przecina”).",
+   "ksiazka": "„W wyjątkowych przypadkach wędzidełko jest bardzo krótkie…”.",
+   "strona": "III 104"
+  },
+  {
+   "id": "p-faldy-strzepiaste",
+   "waga": "wyglad",
+   "co": "Zakres: porównanie wiekowe („U dziecka są znacznie wyraźniejsze niż u dorosłego”).",
+   "ksiazka": "„znacznie silniej rozwinięte u dziecka niż u dorosłego”.",
+   "strona": "III 104–105"
+  },
+  {
+   "id": "p-otwor-slepy",
+   "waga": "wyglad",
+   "co": "Zakres (pkt 4, rozwój): „Ślad ujścia przewodu tarczowo-językowego”.",
+   "ksiazka": "„w życiu zarodkowym jest on ujściem przewodu tarczowo-językowego” (embriologia; notatka/Łacina wymagają tylko otworu).",
+   "strona": "III 103"
+  },
+  {
+   "id": "p-migdalek-gardlowy",
+   "waga": "wyglad",
+   "co": "Zakres: „Największy w 13.–14. roku życia, potem zanika” (zmiany z wiekiem). Tak samo p-migdalek-podniebienny („Największy jest do 5.–6. roku życia”). Liczby zgadzają się z notatką/książką – do decyzji.",
+   "ksiazka": "Migdałek gardłowy „w 13–14 roku życia osiąga swój największy rozwój” (OCR: „138–14”); podniebienny „do 5–6 roku życia… największy”.",
+   "strona": "III 126, 139–141"
+  },
+  {
+   "id": "p-przysadka-gardlowa",
+   "waga": "wyglad",
+   "co": "„pasmo ok. 5 mm w błonie śluzowej” – książka: pasmo KOMÓRKOWE „krótsze lub dłuższe… (długości około 5 mm)”; kaletka obok też zmienna (u dorosłych tylko jako odmiana – w opisie kaletki tego nie ma).",
+   "ksiazka": "„u dorosłych występuje tylko jako odmiana” (kaletka).",
+   "strona": "III 141–142"
+  },
+  {
+   "id": "p-gardlo",
+   "waga": "wyglad",
+   "co": "nacz.zt: „żyłami gardłowymi do szyjnej wewnętrznej, często na wysokości kości gnykowej” – przestawione „często”.",
+   "ksiazka": "Żż. gardłowe „mniej więcej na wysokości kości gnykowej często SAMODZIELNIE uchodzą do ż. szyjnej wewnętrznej, często łączą się z innymi” żyłami.",
+   "strona": "V 485"
+  },
+  {
+   "id": "p-gardlo",
+   "waga": "wyglad",
+   "co": "Pole s „134–157” – s. 157 to już początek przełyku; gardło i pierścień kończą się na s. 156.",
+   "ksiazka": "Rozdział PRZEŁYK zaczyna się na s. 157.",
+   "strona": "III 157"
+  },
+  {
+   "id": "p-warga-gorna",
+   "waga": "wyglad",
+   "co": "Warga górna i dolna (większe części z własnymi tętnicami) nie mają pola nacz; tak samo trzon i nasada języka (różne tętnice). Brief: unaczynienie przy każdym narządzie i większej części.",
+   "ksiazka": "T. wargowa górna i dolna; trzon – t. głęboka języka, nasada – gałęzie grzbietowe.",
+   "strona": "III 35, 117–118; V 288–290"
+  },
+  {
+   "id": "p-przedsionek-ust",
+   "waga": "wyglad",
+   "co": "Numeracja nr w obrębie rodzica ma dziury: p-przedsionek-ust bez nr (dzieci p-jama-ustna: 1, –, 3); w języku brak 6, 8, 9 (10–12 przy rozcięgnie, przegrodzie, mięśniach); mm. proste nr 14 przed gruczołami nr 13; błona włóknista: guzek nr 4 przed powięzią sprężystą nr 3.",
+   "ksiazka": "– (porządek listy)",
+   "strona": "–"
+  },
+  {
+   "id": "p-wal-trabkowy",
+   "waga": "wyglad",
+   "co": "[silnik] Wał trąbkowy, warga przednia, fałdy trąbkowo-podniebienny i dźwigacza to gładkie rurki przyklejone przed ścianą, pojawiające się dopiero po wyborze; bez wyboru nie ma podkowiastej wyniosłości dokoła ujścia.",
+   "ksiazka": "„Ujście gardłowe trąbki… objęte jest podkowiastą wyniosłością błony śluzowej”.",
+   "strona": "III 139"
+  },
+  {
+   "id": "p-podniebienie",
+   "waga": "wyglad",
+   "co": "[silnik] W scenach podniebienia (zęby ukryte) dziąsło górne wygląda jak podziurawiona koronka (otwory po zębach); w poprzek podniebienia twardego widać dwie szare szklane rury.",
+   "ksiazka": "Podniebienie twarde do przodu i bocznie przechodzi w dziąsła.",
+   "strona": "III 121"
+  },
+  {
+   "id": "p-wargi",
+   "waga": "wyglad",
+   "co": "[silnik] Wargi to kanciasta, zaokrąglona płyta („poduszka”) odstająca od twarzy; bruzdy nosowo-wargowe wiszą w powietrzu obok niej.",
+   "ksiazka": "Warga górna sięga do podstawy nosa i bruzd nosowo-wargowych.",
+   "strona": "III 34"
+  },
+  {
+   "id": "p-policzki",
+   "waga": "wyglad",
+   "co": "[silnik] Warstwy policzka to płaskie prostokąty (skóra, tłuszcz, powięź, śluzówka) ułożone schodkami, bez kształtu policzka; skóra po wyborze nie różni się od reszty.",
+   "ksiazka": "Policzek od kąta ust do ucha i od łuku jarzmowego do brzegu żuchwy.",
+   "strona": "III 36"
+  },
+  {
+   "id": "p-gruczoly-gardlowe",
+   "waga": "wyglad",
+   "co": "[silnik] Gruczoły jako luźne kanciaste kostki w powietrzu, bez podłoża: gardłowe (połowa poza widoczną śluzówką), wargowe (dolne poniżej mięśnia), policzkowe po przeciwnej stronie (bez błony śluzowej).",
+   "ksiazka": "Gruczoły leżą w błonie śluzowej / tkance podśluzowej.",
+   "strona": "III 35–36, 143"
+  },
+  {
+   "id": "p-sploty-zylne-gardla",
+   "waga": "wyglad",
+   "co": "[silnik] Sploty to drabinka niebieskich rurek przed śluzówką, w świetle gardła.",
+   "ksiazka": "Sploty leżą POD błoną śluzową i mogą ją wypuklać.",
+   "strona": "III 143"
+  },
+  {
+   "id": "p-zyla-gleboka-jezyka",
+   "waga": "wyglad",
+   "co": "[silnik] Pasmo żyły to szeroka, płaska niebieska listwa leżąca na wierzchu powierzchni dolnej – nie wygląda na żyłę przeświecającą przez błonę śluzową.",
+   "ksiazka": "„Po obu stronach linii pośrodkowej niebieskawo prześwieca żyła głęboka języka”.",
+   "strona": "III 104"
+  },
+  {
+   "id": "p-migdalek-jezykowy",
+   "waga": "wyglad",
+   "co": "[silnik] Obszar migdałka to prostokątna łata o ostrych, prostych brzegach; mieszki bez otworków.",
+   "ksiazka": "„Mały otworek prowadzi do krótkiego ślepo kończącego się przewodu” (zatoki).",
+   "strona": "III 110"
+  },
+  {
+   "id": "p-wal-kolisty",
+   "waga": "wyglad",
+   "co": "[silnik] Rowek brodawek okolonych to czarne, przerywane półksiężyce (wygląda na poszarpane).",
+   "ksiazka": "Brodawka otoczona wałem oddzielonym kolistym rowkiem.",
+   "strona": "III 107"
+  },
+  {
+   "id": "p-migdalek-trabkowy",
+   "waga": "wyglad",
+   "co": "[silnik] Migdałek trąbkowy to duża bulwa przykrywająca cały wał i część ujścia.",
+   "ksiazka": "Małe skupienie na wale trąbkowym.",
+   "strona": "III 139, 142"
+  },
+  {
+   "id": "p-nozdrza-tylne",
+   "waga": "wyglad",
+   "co": "[silnik] Pierścień nozdrza nie pokrywa się z widocznym brzegiem otworu: góra wychodzi na powierzchnię cięcia sklepienia (kropka migdałka gardłowego w środku pierścienia).",
+   "ksiazka": "Nozdrza tylne – otwory w przedniej ścianie części nosowej.",
+   "strona": "III 134"
+  },
+  {
+   "id": "p-wal-passavanta",
+   "waga": "wyglad",
+   "co": "[silnik] Wał w przekroju to sterczący kołek, nie półkolisty wał.",
+   "ksiazka": "„poziomy, półkolisty wał”.",
+   "strona": "III 149"
+  },
+  {
+   "id": "p-gardlo",
+   "waga": "wyglad",
+   "co": "[silnik] Model: gardło ok. 3,7 cm szerokości i 12 cm długości przy opisie „ok. 5 cm / 13 cm”; po wyborze w przekroju ściana gardła nie jest niczym wyróżniona.",
+   "ksiazka": "Największa szerokość ok. 5 cm, długość ok. 13 cm.",
+   "strona": "III 135"
+  },
+  {
+   "id": "p-jezyk",
+   "waga": "wyglad",
+   "co": "[silnik] Po wyborze kadr za daleki (język, mięśnie języka, przedsionek, okolica podjęzykowa zajmują mały ułamek ekranu, zwłaszcza na telefonie) – prośba o poprawkę lotDoO z 13:00 nie została wprowadzona w odd.js.",
+   "ksiazka": "– (sposób oglądania)",
+   "strona": "–"
+  }
+ ],
+ "braki": [
+  {
+   "n": "koło tętnicze szpary ust (circulus arteriosus rimae oris)",
+   "strona": "V 290",
+   "opis": "Nazwane u Bochenka i w notatce jama-ustna; brak własnego węzła/podpisu (jest tylko wzmianka w zdaniu nacz warg)."
+  },
+  {
+   "n": "część gardłowo-podniebienna i tarczowo-podniebienna m. gardłowo-podniebiennego (pars pharyngopalatina, pars thyreopalatina)",
+   "strona": "III 132",
+   "opis": "Dwie nazwane części mięśnia – brak węzłów i aliasów."
+  },
+  {
+   "n": "splot gardłowy (plexus pharyngeus)",
+   "strona": "III 154; V 485",
+   "opis": "Nazwany w t. V i w notatkach; w atlasie tylko „żż. gardłowe” (splot w opisie), brak własnej pozycji/rysunku splotu na ścianie gardła (do sprawdzenia przez NACZYNIA)."
+  },
+  {
+   "n": "okołomigdałkowy łańcuch tętniczy",
+   "strona": "V 288",
+   "opis": "Nazwany w t. V i w notatce podniebienie; brak pozycji."
+  },
+  {
+   "n": "otwór podniebienny większy, otwory podniebienne mniejsze, kanał i dół przysieczny (foramen palatinum majus, foramina palatina minora, canalis incisivus)",
+   "strona": "III 122, 133; V 299",
+   "opis": "Drogi naczyń podniebienia, wymieniane w opisach; nie mają pozycji ani podpisu na podłożu kostnym. Drobne – do decyzji."
+  }
+ ]
+}

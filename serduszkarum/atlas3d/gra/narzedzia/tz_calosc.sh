@@ -1,0 +1,3 @@
+#!/bin/bash
+# tz_calosc.sh – buduje całą grę z trzustką i śliniankami (trzustka_calosc.out.js); potem: BEZ=1 STRONA=trzustka_calosc bash tz.sh …
+cd "$(dirname "$0")/.." && export NODE_PATH=$(npm root -g); node narzedzia/tz_karty.mjs >/dev/null; python3 narzedzia/tz_silnik.py; node narzedzia/tz_buduj.mjs --calosc --czytelny

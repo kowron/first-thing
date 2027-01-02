@@ -1,0 +1,2 @@
+// Zrobione przez malarz/drogi.py – nie poprawiać ręcznie (Allen Human Reference Atlas – 3D, CC BY 4.0; rdzeń kręgowy dorysowany).
+export default { id: "pien-z-boku", zdjecie: { g: [-231.0, -267.0, 447.0, 439.0] }, bezOdbicia: 1, mm: 6, sylw: [[[44,-64],[36,-56],[32,-45],[25,-42],[20,-37],[10,-45],[-2,-46],[-20,-39],[-23,-33],[-24,-25],[-37,-30],[-36,43],[72,42],[72,-55]]], pole: [-231.0, -267.0, 447.0, 439.0], drogi: {}, pola: [] };

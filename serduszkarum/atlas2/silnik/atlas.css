@@ -1,0 +1,65 @@
+/* ATLAS 2 – rdzeń: tablica, naczynia, napisy (powłoka: app.css) */
+.at2{--tlo:#fbf6ea;--pole:#f6eedd;--kr:#dccdb4;--tk:#3d2b20;--ci:#7b6655;--ak:#a81f2b;--zl:#e9a93a;--kar:#fffaf0;display:flex;flex-direction:column;height:100%;min-height:0;background:var(--tlo);color:var(--tk);font-size:15px;line-height:1.45;-webkit-tap-highlight-color:transparent}
+.at2 *{box-sizing:border-box}.at2 button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.at2 button:focus-visible,.at2-pole.klaw:focus-visible{outline:2.5px solid var(--zl);outline-offset:-2px}
+.at2-gora{flex:none;border-bottom:1px solid var(--kr);background:var(--kar)}
+.at2-okr{display:flex;align-items:center;gap:2px;height:46px;padding:0 14px;white-space:nowrap;overflow:hidden}
+.at2-tyt{font-weight:700;font-size:17px}.at2-pod{color:var(--ci);margin-left:10px;font-size:14px}
+.at2-pole{flex:1;min-width:0;min-height:0;position:relative;overflow:hidden;touch-action:none;cursor:grab;outline:0;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:var(--pole);container-type:inline-size;contain:strict}
+.at2-pole.nad{cursor:pointer}.at2-pole.ciag,.at2-pole.ciag *{cursor:grabbing!important}
+.at2-scena{position:absolute;left:0;top:0;transform-origin:0 0}.at2-scena.ruch{will-change:transform}
+.at2-scena.nowa{animation:at2-nowa .22s ease-out}@keyframes at2-nowa{from{opacity:.25}to{opacity:1}}
+.at2-tlo,.at2-nacz,.at2-mgla{position:absolute;left:0;top:0;width:100%;height:100%;display:block;pointer-events:none;max-width:none}
+.at2 .at2-mgla{left:-150%;top:-150%;width:400%;height:400%;background:var(--tlo);opacity:0;transition:opacity .18s}.at2 .at2-mgla.w{opacity:.42}
+/* podkład bez widocznej krawędzi: brzegi rozpływają się w kolorze pola */
+.at2-brzeg{position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(90deg,var(--pole),transparent) 0 0/3.5% 100% no-repeat,linear-gradient(270deg,var(--pole),transparent) 100% 0/3.5% 100% no-repeat,linear-gradient(180deg,var(--pole),transparent) 0 0/100% 2.5% no-repeat,linear-gradient(0deg,var(--pole),transparent) 0 100%/100% 2.5% no-repeat}
+/* naczynia: cień, obrys, ściana w cieniu, ściana, światło */
+.at2-nacz .ci{fill:#4a2212;opacity:.17;transform:translate(24px,38px)}
+.at2-nacz .ob{fill:none;stroke-width:16;stroke-linejoin:round;stroke:#4d0f15}
+.at2-nacz .sr0.a0{fill:#8e1c27}.at2-nacz .sr1.a0{fill:#c5333a}.at2-nacz .sw.a0{fill:#f4a795;opacity:.85}
+.at2-nacz .sr0.a1{fill:#6d1722}.at2-nacz .sr1.a1{fill:#9d2c37}.at2-nacz .sw.a1{fill:#d58a83;opacity:.7}.at2-nacz .ob.a1{stroke:#40101a}
+.at2-nacz .sr0.a2{fill:#7d3038}.at2-nacz .sr1.a2{fill:#a35158}.at2-nacz .sw.a2{fill:#dba8a2;opacity:.6}.at2-nacz .ob.a2{stroke:#5a262b;stroke-width:9}
+.at2-nacz .sr0.v0{fill:#22466f}.at2-nacz .sr1.v0{fill:#3b6a9b}.at2-nacz .sw.v0{fill:#a9c8e4;opacity:.8}.at2-nacz .ob[class*=" v"]{stroke:#152c47}
+.at2-nacz .sr0.v1,.at2-nacz .sr0.v2{fill:#2a4460}.at2-nacz .sr1.v1,.at2-nacz .sr1.v2{fill:#4d6f91}.at2-nacz .sw.v1,.at2-nacz .sw.v2{fill:#a9c1d6;opacity:.65}
+.at2-nacz .ob.cie{stroke-width:7}
+.at2-nacz .zk{fill:#a82a34;fill-opacity:.16;stroke:#a82a34;stroke-width:13;stroke-opacity:.75;stroke-dasharray:46 34}.at2-nacz .zk[class*=" v"]{fill:#33618f;stroke:#33618f}
+.at2-nacz .tl{opacity:.6}.at2-nacz .pr .sc{fill:#e07a6c;stroke:#4d0f15;stroke-width:9}.at2-nacz .pr .lu{fill:#8a1822}.at2-nacz .pr[class*=" v"] .sc{fill:#a9c9e6;stroke:#152c47}.at2-nacz .pr[class*=" v"] .lu{fill:#1d3b5d}
+.at2-nacz .tl{opacity:1}.at2-nacz .ci.tl{opacity:.1}.at2-nacz .ob.tl{stroke:#7d3f3f}.at2-nacz .sr0.a0.tl{fill:#a4484c}.at2-nacz .sr1.a0.tl{fill:#cb6563}.at2-nacz .sw.a0.tl{fill:#f0b3a3}.at2-nacz .sr0.a1.tl{fill:#8d4a50}.at2-nacz .sr1.a1.tl{fill:#b0666a}.at2-nacz .zk.tl{opacity:.6}
+.at2-nacz .ob[class*=" v"].tl{stroke:#5d7690}.at2-nacz .sr0[class*=" v"].tl{fill:#7f9cb8}.at2-nacz .sr1[class*=" v"].tl{fill:#a9c1d6}.at2-nacz .sw[class*=" v"].tl{fill:#dfeaf4}
+.at2-nacz{transition:opacity .18s}.at2-nacz.wyb{opacity:.27}.at2-nacz .dr3{opacity:0}.at2-nacz.blisko .dr3{opacity:1}.at2-nacz .uk{display:none}
+.at2-wyb .gal{opacity:.55}.at2-wyb .tl{opacity:.85}
+.at2-droga path{fill:none;stroke-linecap:round;stroke-linejoin:round}.at2-droga .blask{stroke:#ffd366;opacity:.75}.at2-droga .blask.ak{stroke:#ffbf2e;opacity:.9}.at2-droga .nurt{stroke:#fff3cf;stroke-width:2;opacity:.95}
+.at2-naj path{fill:none;stroke:#ffc53d;opacity:.55;stroke-linecap:round;stroke-linejoin:round}
+.at2-pola rect{fill:#ffcf5c;fill-opacity:0;stroke:#c98a1c;stroke-opacity:0;stroke-width:3;transition:fill-opacity .15s,stroke-opacity .15s}.at2-pola rect.w{fill-opacity:.24;stroke-opacity:.55}
+/* tryb Żyły: tętnice blade w tle */
+.at2-nacz .bl.ob{stroke:#b9867c;stroke-width:11}.at2-nacz .bl.sr0{fill:#d9a79c}.at2-nacz .bl.sr1{fill:#e6beb2}.at2-nacz .pr.bl .sc{fill:#e6beb2;stroke:#b9867c}.at2-nacz .pr.bl .lu{fill:#cd9489}
+/* oskrzela i inne rurki układu oddechowego */
+.at2-nacz .ob[class*=" o"]{stroke:#6d5a3c}.at2-nacz .sr0[class*=" o"]{fill:#c9a97a}.at2-nacz .sr1[class*=" o"]{fill:#e6cfa2}.at2-nacz .sw[class*=" o"]{fill:#fff6dd;opacity:.85}.at2-nacz .sr0.o1,.at2-nacz .sr0.o2{fill:#b3966c}.at2-nacz .sr1.o1,.at2-nacz .sr1.o2{fill:#cfb78c}.at2-nacz .zk[class*=" o"]{fill:#9a7b4a;stroke:#9a7b4a}.at2-nacz .pr[class*=" o"] .sc{fill:#f3e2bd;stroke:#6d5a3c}.at2-nacz .pr[class*=" o"] .lu{fill:#7d5b3a}
+/* obszary, linie, punkty: złota obwódka i lekkie wypełnienie */
+.at2-stale path{fill:none;stroke-linecap:round;stroke-linejoin:round}.at2-stale.wyb{opacity:.45}
+.at2-obsz .mg{fill:var(--tlo);opacity:.34}.at2-obsz .ks{fill:#ffd65c;fill-opacity:.13;stroke:#e79a12;stroke-width:34;stroke-linejoin:round}.at2-obsz .ks.pod{fill:none;stroke:#fffaf0;stroke-width:62;stroke-opacity:.75}
+.at2-obsz .kl{fill:none;stroke:#e79a12;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.at2-obsz .kl.pod{stroke:#fffaf0;stroke-width:10;stroke-opacity:.8}.at2-obsz .kp{fill:#ffc62e;fill-opacity:.35;stroke:#e79a12;stroke-width:3.5}.at2-obsz .kp.pod{fill:none;stroke:#fffaf0;stroke-width:7;stroke-opacity:.8}
+.at2-naj .ks{fill:#ffc53d;fill-opacity:.30;stroke-width:22}.at2-naj .kl{stroke-width:7}.at2-naj circle{fill:#ffc53d;fill-opacity:.35;stroke:#ffc53d;stroke-width:3}
+/* napisy */
+.at2-odn{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.at2-odn .l{display:none}.at2-odn .l.w{display:inline}
+.at2-odn .p0{stroke:var(--kar);stroke-width:3;opacity:.7}.at2-odn .p1{stroke:#5b4435;stroke-width:1;opacity:.8}.at2-odn circle{fill:#5b4435;stroke:var(--kar);stroke-width:1}.at2-odn .tl .p1{opacity:.45}.at2-odn .tl circle{r:1.6px;opacity:.6}.at2-odn .po .p1{opacity:.35}.at2-odn .po circle{opacity:.5}
+.at2-nap{position:absolute;inset:0;pointer-events:none}
+.at2 .at2-n{position:absolute;left:0;top:0;visibility:hidden;width:max-content;max-width:128px;text-wrap:balance;font-size:13px;line-height:1.18;text-align:left;text-shadow:0 0 3px var(--kar),0 0 3px var(--kar),0 0 5px var(--kar),0 0 7px var(--kar);cursor:inherit}
+.at2 .at2-n.w{visibility:visible}.at2 .at2-n.nn{pointer-events:auto;color:#7c1a23;font-weight:650;padding:3px 2px;cursor:pointer}.at2 .at2-n.nn.v{color:#1f4a78}.at2 .at2-n.nn.o{color:#5a3d1a}
+@media (hover:hover){.at2 .at2-n.nn:not(.num):not(.qz):hover span{text-decoration:underline}}
+.at2 .at2-n.p{text-align:right}.at2 .at2-n.s{text-align:center}
+.at2 .at2-n.nn.v.akt{--ak:#24507f}.at2 .at2-n.nn.o.akt{--ak:#7a5117}.at2 .at2-n.nn.akt{max-width:165px;background:var(--ak);color:var(--kar);text-shadow:none;border-radius:7px;padding:3px 7px}
+.at2 .at2-n.tl{color:#6c5a49;font-size:12.5px;font-style:italic}.at2 .at2-n.wi{font-weight:700;font-size:15px;color:#5b4435;max-width:180px;text-wrap:wrap}.at2 .at2-n.wi small{display:block;font-weight:400;font-size:12.5px;color:var(--ci)}
+.at2 .at2-n.pj,.at2 .at2-n.po{white-space:nowrap;max-width:none;pointer-events:auto;cursor:pointer;background:var(--kar);border:1px solid var(--c5,#c9a98c);border-radius:999px;font-size:12.5px;padding:4px 10px;text-shadow:none;font-weight:600;color:var(--c1,#7a2a2c);box-shadow:0 1px 4px #4a22121f}
+.at2 .at2-n.po{font-size:14px;padding:0 15px;height:var(--po,40px);line-height:calc(var(--po,40px) - 2px)}
+.at2 .at2-n.num,.at2 .at2-n.qz{min-width:22px;height:22px;padding:0 5px;border-radius:11px;background:var(--kar);border:1.5px solid #9d2c37;color:#7c1a23;font-size:12px;line-height:19px;text-align:center;text-shadow:none}
+.at2 .at2-n.qz{min-width:26px;height:26px;border-radius:13px;line-height:23px;font-size:15px;background:var(--ak);border-color:var(--kar);color:var(--kar);box-shadow:0 1px 4px #4a221255}
+.at2-dym{position:absolute;left:0;top:0;display:none;pointer-events:none;background:#3d2b20;color:var(--kar);font-size:12.5px;padding:4px 9px;border-radius:7px;white-space:nowrap}.at2-dym.w{display:block}
+.at2-wid{position:absolute;left:10px;bottom:10px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;max-width:calc(100% - 20px)}
+.at2 .at2-cw{min-height:44px;padding:0 13px;border-radius:12px;background:#fffaf0f2;border:1px solid var(--kr);font-size:13px;color:#6b4a38;white-space:nowrap}
+.at2.waski .at2-wid{height:52px;padding:4px 10px;align-items:center;background:var(--kar);border-top:1px solid var(--kr);z-index:2}
+.at2-pas{position:absolute;left:0;right:0;bottom:0;height:44px;display:none;align-items:center;gap:6px;padding:0 10px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x;background:var(--kar);border-top:1px solid var(--kr);z-index:2}.at2-pas::-webkit-scrollbar{display:none}.at2-pas.w{display:flex}
+.at2 .at2-pas .at2-cw{min-height:34px;padding:0 12px;border-radius:999px;flex:none;font-size:13px;font-weight:600;color:var(--c1,#7a2a2c);background:var(--kar);border-color:var(--c5,#c9a98c);position:relative}.at2 .at2-pas .at2-cw::after{content:"";position:absolute;inset:-6px -2px}
+@media (hover:hover){.at2 .at2-cw:hover,.at2 .at2-n.pj:hover,.at2 .at2-n.po:hover{background:#f5e7d5}}
+@container (max-width:719px){.at2 .at2-n{font-size:11.5px;max-width:114px}.at2 .at2-n.pj{padding:4px 9px}.at2 .at2-n.po{font-size:13px;padding:0 11px}.at2 .at2-n.nn.akt{max-width:150px}.at2 .at2-n.wi{font-size:13px;max-width:120px}.at2 .at2-n.wi small{font-size:11px}.at2 .at2-n.tl{font-size:11.5px}.at2-wid{left:0;right:0;bottom:0;padding:8px 10px;max-width:none;flex-direction:row;overflow-x:auto;scrollbar-width:none}.at2 .at2-cw{padding:0 11px;font-size:12.5px;flex:none}}
+@media (prefers-reduced-motion:reduce){.at2 *,.at2{transition:none!important;animation:none!important}}
