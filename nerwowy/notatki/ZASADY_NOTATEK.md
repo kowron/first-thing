@@ -41,4 +41,5 @@ Zestawienia, których książka nie ma, są dozwolone, gdy każda komórka pocho
 - Nic przed wyjaśnieniem.
 - Dwie wielkości czcionki: zwykła – rzeczy ważne i podstawy; mała – topografia (położenie, sąsiedztwo) i rzeczy „do poczytania”.
 - Ryciny: co najmniej 1,45 na 1000 słów, ok. 60% plansz i schematów z atlasu, reszta nowe; każda przypisana do podrozdziałów; podpis po obejrzeniu planszy.
+- Nowe ryciny to rysunki w stylu rycin Brzuszka (zatwierdzony przez właściciela 2 stycznia, wzór: `wizja/ryciny-proba.jpg`), nie zdjęcia atlasu. Zlecenie: `ZLECENIE_RYCIN.md`.
 - Powtórzenia tylko mądre (zestawienie na końcu, odnośnik), nigdy ta sama lista dwa razy.
