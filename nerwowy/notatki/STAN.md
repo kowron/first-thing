@@ -18,7 +18,8 @@ Zakładka „Notatki” jest na stronie roboczej od ósmej wysyłki: 13 rozdzia�
 Dziewiąta wysyłka NIE poszła: budowa z commitu `c78b067` (14 rozdziałów) przeszła wszystkie bramki poza jedną – próba „każdy rozdział na telefonie” nie zmieściła się w czasie na rozdziale 38 (ryciny poza ekranem zostają w stanie „zmienia” po szybkim przewinięciu; wygląda na cechę próby, nieudowodnione). Przed następną wysyłką: wyjaśnić to na rozdziale 38, przebudować paczki schematów atlasu (`schematy/wyjscie/` nie ma jeszcze poprawionych schematów), zbudować z czubka gałęzi. Kontrola tekstu z progiem 8 słów: 13 zdań (było 141), w tym kilka zwykłych zdań w rozdziałach 20, 26, 34 – do przepisania przez mocnego pomocnika.
 
 ## Atlas
-`nerwowy/atlas/POPRAWKI_Z_NOTATEK.md`: 46 niezgodności atlasu z książką zgłoszonych przy notatkach. Część 1 (9 błędów rzeczowych) zrobiona: 8 poprawionych, 1 zgłoszenie błędne. Część 2 (braki podpisów) – stany w spisie. Część 3 (drobiazgi) czeka.
+`nerwowy/atlas/POPRAWKI_Z_NOTATEK.md`: 46 niezgodności atlasu z książką zgłoszonych przy notatkach. Część 1 (9 błędów rzeczowych): 8 poprawionych, 1 zgłoszenie błędne. Część 2 (16 braków podpisu lub elementu): 13 poprawionych, 1 częściowo, 2 zgłoszenia błędne; opisy siedmiu zatok w rejestrze napisane własnymi słowami. Część 3 (drobiazgi) czeka; kropka bruzdy środkowej na widoku płatów wymaga zmiany w silniku.
+Przed następną wysyłką obejrzeć ryciny notatek w rozdziałach 16, 22, 32, 34, 36, 40: korzystają ze zmienionych widoków i schematów (płaty móżdżku, jądra podstawne, wyjścia nerwów), a podpisy uprzedzające o brakach atlasu mogą być nieaktualne.
 
 ## Wnioski z nocy
 - Pierwsza instrukcja dla piszących kazała układać podrozdziały jako odpowiedzi na pytania z bazy i pozwalała pisać z rozpoznanego tekstu – wbrew zasadom Brzuszka. Poprawione.
