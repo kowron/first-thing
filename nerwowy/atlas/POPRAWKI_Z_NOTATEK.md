@@ -1,6 +1,6 @@
 # Niezgodności atlasu z książką znalezione przy notatkach
 
-Zebrane z `notatki/kontrola/K2–K5` i z notatek roboczych autorów rozdziałów. Część 1 (pozycje 1–9) jest już sprawdzona z książką i załatwiona – wynik w wierszu „Stan”; arkusz `wizja/poprawki-z-notatek-1.jpg`. Części 2 i 3 to same zgłoszenia, **niesprawdzone ponownie na planszach ani na stronach**. Strony to miejsce w książce, którego dotyczy rzecz (gdzie zgłoszenie jej nie podało – zakres podrozdziału). Powtórzenia połączone.
+Zebrane z `notatki/kontrola/K2–K5` i z notatek roboczych autorów rozdziałów. Część 1 (pozycje 1–9) jest już sprawdzona z książką i załatwiona – wynik w wierszu „Stan”; arkusz `wizja/poprawki-z-notatek-1.jpg`. Część 2 (pozycje 10–25) też jest sprawdzona i załatwiona, arkusz `wizja/poprawki-z-notatek-2.jpg`. Część 3 to same zgłoszenia, **niesprawdzone ponownie na planszach ani na stronach**. Strony to miejsce w książce, którego dotyczy rzecz (gdzie zgłoszenie jej nie podało – zakres podrozdziału). Powtórzenia połączone.
 
 Razem **46**: błędy rzeczowe 9, brak podpisu lub elementu 16, drobiazgi 21.
 
@@ -78,96 +78,112 @@ Rozdział 40 nie miał w chwili spisu raportu kontrolera; zgłoszenia o nim poch
 - **Jest:** Brak podpisów ciała migdałowatego, jąder przednich wzgórza i przegrody (mimo podania w `nazwy`).
 - **Powinno być:** Podpisać je (ośrodki podkorowe układu).
 - **Książka:** IV, s. 360–361, 375 · **zgłosił:** K4, autor T08
+- **Stan:** częściowo poprawione (`d919a48`) – s. 361 i 375, ryc. 221: podpisana przegroda przezroczysta i pole podspoidłowe (to drugie na tablecie). Ciała migdałowatego w tym ujęciu nie widać (leży głębiej niż kora przyśrodkowa; podpisuje je sąsiedni widok „hipokamp i sklepienie”). Jądra przednie wzgórza: wymaga nowej bryły w tej okolicy (dziś są tylko polem przekroju wzgórza).
 
 ### 11. `s-wechomozgowie`
 
 - **Jest:** Zakręt półksiężycowaty bez podpisu.
 - **Powinno być:** Podpisać; w książce stoi przed okalającym.
 - **Książka:** IV, s. 361–366 · **zgłosił:** K4, autor T08
+- **Stan:** sprawdzone: atlas zgodny – zakręt półksiężycowaty jest podpisany, na tablecie i telefonie (s. 366); podpisu nie ma okalający, bo według książki jest ukryty głębiej i widać go dopiero po odciągnięciu haka.
 
 ### 12. `s-jadra-nerwu-okoruchowego`
 
 - **Jest:** Brak podpisu jądra środkowego.
 - **Powinno być:** Jest jednym z czterech jąder nerwu III.
 - **Książka:** IV, s. 255–258 · **zgłosił:** K3
+- **Stan:** sprawdzone: atlas zgodny – jądro środkowe jest podpisane, na tablecie i telefonie (s. 256–257).
 
 ### 13. `s-torebka-wewnetrzna-czesci`
 
 - **Jest:** Brak części nadsoczewkowej, zasoczewkowej i podsoczewkowej.
 - **Powinno być:** Dodać; do tego czasu pokaże je nowa `torebka-drogi`.
 - **Książka:** IV, s. 388–394 · **zgłosił:** K4, autor T09
+- **Stan:** poprawione (`d919a48`) – s. 388–389, ryc. 240: części nadsoczewkowa i podsoczewkowa podpisane w widoku „przekrój czołowy”, zasoczewkowa w „przekroju poziomym” tej samej okolicy (tablet; na telefonie limit ośmiu nazw je pomija). W widoku z boku są zasłonięte.
 
 ### 14. `s-torebka-somatotopia`
 
 - **Jest:** W panelu nie ma podpisów części ciała, choć mówi o nich tytuł.
 - **Powinno być:** Podpisać części ciała.
 - **Książka:** IV, s. 390–392 · **zgłosił:** K4, autor T09
+- **Stan:** poprawione (`d919a48`) – s. 390–391, ryc. 242: pięć grup części ciała wzdłuż kolana i odnogi tylnej, w kolejności z książki.
 
 ### 15. `s-peczki-kojarzeniowe`
 
 - **Jest:** Brak obręczy i pęczka podspoidłowego.
 - **Powinno być:** Dodać (podpis w notatkach o tym uprzedza).
 - **Książka:** IV, s. 396–398 · **zgłosił:** K4, autor T09
+- **Stan:** poprawione (`d919a48`) – s. 396–398, ryc. 246: nowy widok „pęczki od środka” z obręczą i pęczkiem podspoidłowym (z boku ich nie widać).
 
 ### 16. `o-jadra-podstawne`, widok `calosc` z suwakiem
 
 - **Jest:** Nie podpisuje przedmurza ani torebki wewnętrznej; dokłada poduszkę, hipokamp i istotę czarną; jądra małe, `kadr` nie działa.
 - **Powinno być:** Podpisać przedmurze i torebkę, zbędne nazwy usunąć, powiększyć.
 - **Książka:** IV, s. 375–385 · **zgłosił:** K4, autor T09
+- **Stan:** poprawione (`d919a48`) – s. 375, 388: podpisane przedmurze (przezroczyste, nie zasłania skorupy) i odnogi z kolanem torebki, bryły większe, hipokamp i istota czarna zdjęte; poduszka zostaje jako część wzgórza.
 
 ### 17. `s-gdzie-krzyzuja-sie-drogi`
 
 - **Jest:** Pierwszy przekrój (półkule) nie ma żadnego oznaczenia.
 - **Powinno być:** Podpisać, co to za piętro.
 - **Książka:** IV, s. 412–414 · **zgłosił:** K4
+- **Stan:** poprawione (`d919a48`) – s. 402, 413: pierwszy przekrój nazwany (półkule: wzgórze i torebka wewnętrzna), zaznaczone drogi korowo-rdzeniowe i jądro brzuszne tylno-boczne.
 
 ### 18. `s-platy-mozdzku` (`o-mozdzek`)
 
 - **Jest:** Widok atlasu nie pokazuje płata tylnego ani grudkowo-kłaczkowego (notatki ratują to własnym `kadr`).
 - **Powinno być:** Ujęcie, w którym widać wszystkie płaty.
 - **Książka:** IV, s. 202–204 · **zgłosił:** K2
+- **Stan:** poprawione (`d919a48`) – s. 202–204, ryc. 134–135: ujęcie od przodu i dołu, podpisane wszystkie cztery płaty.
 
 ### 19. `s-wyjscia-z-mozgowia`
 
 - **Jest:** Kropki nazw stoją w dalszym przebiegu nerwów (np. VI, X), a nerw II się nie mieści.
 - **Powinno być:** Kropki w miejscu wyjścia z mózgowia; zmieścić II.
 - **Książka:** IV, s. 126–127 · **zgłosił:** K2
+- **Stan:** poprawione (`d919a48`) – s. 126–127: zostają same korzenie, kropki stoją w miejscu wyjścia, II się mieści. Na tablecie wszystkie dwanaście par (XI przez korzenie rdzeniowe), na telefonie osiem nazw (limit).
 
 ### 20. `s-kora-nowa-stara-dawna`
 
 - **Jest:** Hipokamp bez podpisu; zbędny podpis „szczelina podłużna”.
 - **Powinno być:** Podpisać hipokamp.
 - **Książka:** IV, s. 345, 350 · **zgłosił:** autor T08
+- **Stan:** poprawione (`d919a48`) – s. 350: hipokamp odsłonięty i podpisany, szczeliny podłużnej nie ma.
 
 ### 21. `s-mapa-pol`
 
 - **Jest:** Nie widać okolicy wyspowej i limbicznej.
 - **Powinno być:** Pokazać, bo należą do okolic kory.
 - **Książka:** IV, s. 352 · **zgłosił:** autor T08
+- **Stan:** poprawione (`d919a48`) – s. 352: dwa nowe widoki, „okolice od środka” (limbiczna) i „okolica wyspowa” (bruzda boczna otwarta).
 
 ### 22. `s-wypustki-opony-twardej`
 
 - **Jest:** Brak sierpa móżdżku.
 - **Powinno być:** Dodać (jedna z czterech wypustek); notatki mają zamiast tego nową rycinę.
 - **Książka:** IV, s. 455–458 · **zgłosił:** autor T11
+- **Stan:** poprawione (`d919a48`) – s. 455–458: sierp móżdżku był narysowany, ale zasłonięty namiotem; nowy widok „sierp móżdżku” pokazuje go od dołu.
 
 ### 23. dno komory bocznej `s-dno-komory-bocznej` (rozdz. 30, jeszcze nie w repo)
 
 - **Jest:** Nie podpisuje prążka krańcowego ani blaszki przytwierdzonej.
 - **Powinno być:** Podpisać.
 - **Książka:** zakres rozdz. 28/30: IV, s. 312–341 · **zgłosił:** autor T07
+- **Stan:** poprawione (`d919a48`) – oba podpisy dodane (na telefonie mieści się prążek krańcowy).
 
 ### 24. widok rogu dolnego `rog-dolny` (rozdz. 30)
 
 - **Jest:** Brak podpisu strzępka hipokampa.
 - **Powinno być:** Podpisać.
 - **Książka:** IV, s. 312–341 · **zgłosił:** autor T07
+- **Stan:** poprawione (`d919a48`) – strzępek hipokampa pokazany i podpisany.
 
 ### 25. `s-powierzchnie-i-brzegi` (rozdz. 28)
 
 - **Jest:** Bieguny bez podpisów.
 - **Powinno być:** Podpisać bieguny.
 - **Książka:** IV, s. 312–341 · **zgłosił:** autor T07
+- **Stan:** poprawione (`d919a48`) – podpisane trzy bieguny.
 
 ## 3. Drobiazgi
 
