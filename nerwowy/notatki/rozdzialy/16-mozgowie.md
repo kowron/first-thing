@@ -70,6 +70,9 @@ Do **podwzgórza** (*hypothalamus*) należą z tych tworów ciała suteczkowate,
 
 W środkowym dole czaszki, bardziej z boku niż wszystkie te twory, leży jeszcze parzysty **płat skroniowy** (*lobus temporalis*) półkuli mózgu.
 
+@rycina podstawa-numery-b | Część środkowa podstawy mózgowia (*encephalon*) z bliska, od dołu; przysadka odchylona na bok. Numery jak w tabeli.
+  rodzaj: obraz
+
 ### Część przednia (s. 126) {#podstawa-przednia}
 W części przedniej widać prawy i lewy **płat czołowy** (*lobi frontales*), a między nimi **szczelinę podłużną mózgu** (*fissura longitudinalis cerebri*). Po obu jej stronach leży **pasmo węchowe** (*tractus olfactorius*). Jego przednie rozszerzenie to **opuszka węchowa** (*bulbus olfactorius*), a tylne przedłużenie – **trójkąt węchowy** (*trigonum olfactorium*). Tuż za trójkątem leży pole, w którym jest wiele otworków – **istota dziurkowana przednia** (*substantia perforata anterior*).
 
@@ -106,9 +109,9 @@ Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opi
 | > 24. trójkąt węchowy | *trigonum olfactorium* | w niego przechodzi pasmo ku tyłowi |
 | **25. istota dziurkowana przednia** | *substantia perforata anterior* | pole z licznymi otworkami, bezpośrednio za trójkątem węchowym |
 
-@rycina podstawa-numery | Powierzchnia podstawna mózgowia (*encephalon*) widziana od dołu, podzielona na część tylną, środkową i przednią. Numery jak w tabeli.
+@rycina podstawa-numery-a | Powierzchnia podstawna mózgowia (*encephalon*) widziana od dołu, podzielona na część tylną, środkową i przednią. Numery jak w tabeli.
   rodzaj: obraz
-  nalezy: podstawa, podstawa-tylna, podstawa-srodkowa
+  nalezy: podstawa, podstawa-tylna
 
 ## Miejsca wyjścia nerwów czaszkowych (s. 126–127) {#wyjscia}
 @baza 08-61

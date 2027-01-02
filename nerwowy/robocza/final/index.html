@@ -1828,7 +1828,7 @@ html.lac-cwiczy .strona, html.lac-cwiczy .scena { visibility: hidden; }     /* z
 .nt-scena, .nt-odbitka { border-radius: 0; } .nt-pole .an { position: absolute; } .nt-scena { transition: opacity .18s; } .nt-pole.zmienia .nt-scena { opacity: .35; } .nt-odbitka canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* pod rysunkiem pasek na znak powiększenia, żeby nie wchodził na legendę */
 .nt-ryc:not(.pelna) .nt-okno.rys .nt-pole { margin-bottom: 26px; } .nt-ryc:not(.pelna) .nt-okno.rys .nt-obraz { padding-bottom: 2px; } .nt-ryc:not(.pelna) .nt-okno.rys .nt-powieksz::after { bottom: 0; width: 28px; height: 28px; }
-.nt-pole.jasna { background: #FBF9FE; }
+.nt-pole.jasna { background: #FBF9FE; } .nt-noc .nt-obraz svg[style*=background] { filter: brightness(.87); }      /* jasna kartka rysunku nie razi w nocy */
 .nt-obraz { display: grid; place-items: center; padding: 10px; } .nt-obraz :is(svg, img) { width: 100%; height: 100%; min-height: 0; object-fit: contain; fill: #000; stroke: none; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: miter; font-family: var(--tekst); }
 .nt-nie-ma { padding: 18px 24px; border-radius: 16px; font: 500 17px/1.3 var(--tytuly); color: var(--wrzos); box-shadow: inset 0 0 0 2px var(--nitka); }
 .nt-sch { background: var(--n-rycina); contain: none !important; } .nt-sch .an-schemat { position: absolute; } .nt-ryc:not(.pelna) .sch-ster { display: none; }
