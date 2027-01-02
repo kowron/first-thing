@@ -23,7 +23,7 @@ for x, y in [(4., -151.5+2.6*i) for i in range(5)]+[(2.1, -150.2+2.6*i) for i in
 O.nerw('nerw trójdzielny', [(19, -76, 1516.5), (20.2, -81, 1518), ZT], r=(2.3, 2.1), poziom=1, wlokna='rc', s_='180–184', seg='V', zr='bp43', omin=False, skr='n. trójdzielny (V)')
 O.nerw('zwój troisty', [(20.6, -83.5, 1518), ZT, (22.3, -92.5, 1515.5)], od=('nerw trójdzielny', None), r=(1.8, 3.1, 3.5, 2.6), poziom=2, wlokna='c', s_='181–182', seg='V', rodzaj='zwoj', zr='bp43', omin=False)
 # ——— widoki (ujęcia z listy w plikach scen) ———
-O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', gleb=False, trwaly=1, zostan=['kora', 'mozdzek', 'pien'], naturalne=1, az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145)
+O.dodaj_widok('s-wyjscia-z-mozgowia', 'mózg od spodu', gleb=False, trwaly=1, zostan=['kora', 'mozdzek', 'pien'], naturalne=1, az=0, el=-84, cel=(0, -86, 1515), szer=130, wys=145, napisow=12, tlo={**{q: 'brak' for q in CZN if q not in ('nerw-wzrokowy', 'nerwy-wechowe')}, **{q: 'pelny' for q in ('korzenie-nerwu-podjezykowego', 'korzenie-nerwu-ix', 'korzenie-nerwu-x', 'korzenie-nerwu-iii', 'korzen-nerwu-iv', 'korzenie-nerwu-vi', 'korzen-nerwu-vii', 'korzen-nerwu-viii', 'korzen-nerwu-v', 'korzenie-czaszkowe-nerwu-dodatkowego', 'korzenie-rdzeniowe-nerwu-dodatkowego')}})          # same ucięte korzenie: kropka nazwy stoi tam, gdzie nerw wychodzi z mózgowia
 # ——— otwory podstawy czaszki (s. 163–165, 244–246) i otwór szyjny z bliska (s. 222, 227–229, 238). Kości złożone w jedną bryłę z odpiłowanym sklepieniem: _obwod_robocze/licz_czaszka.py ———
 WO, WS = 's-otwory-podstawy-czaszki', 's-otwor-szyjny'
 dodaj(O, None, 'cz-pod-kosc', wczytaj_tk('obw_czaszka')['podstawa'], 'tkanka', '#E2D3BA', [WO, WS], 'cz-pod', '#D8BDA0', grupa='cz-pod', strona='S')
