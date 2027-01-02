@@ -7,7 +7,7 @@
 @baza-tez 08-53 08-36
 Każdą z dróg opisują rozdziały o tych częściach układu nerwowego, przez które ona przechodzi. Tutaj te same drogi stoją obok siebie, tylko w zasadniczym przebiegu: najpierw czuciowe, potem ruchowe. Drogę węchową opisuje [rozdział o korze i węchomózgowiu](32-kora-limbiczny#droga-wechowa), a wzrokową i słuchową dział o narządach zmysłów.
 
-**Drogi czucia powierzchniowego i głębokiego** (somatosensoryczne) przewodzą do kory mózgu impulsy z receptorów, które leżą głównie w skórze i w narządach ruchu. Mają **co najmniej trzy neurony**. Pierwszy, obwodowy, leży poza ośrodkowym układem nerwowym. Drugi i trzeci leżą wewnątrz niego. Włókna neuronu drugiego przechodzą na drugą stronę, dlatego impulsy trafiają głównie do przeciwległej półkuli.
+**Drogi czucia powierzchniowego i głębokiego** (somatosensoryczne) doprowadzają do kory mózgu impulsy z receptorów, które leżą głównie w skórze i w narządach ruchu. Mają **co najmniej trzy neurony**. Pierwszy, obwodowy, leży poza ośrodkowym układem nerwowym. Drugi i trzeci leżą wewnątrz niego. Włókna neuronu drugiego przechodzą na drugą stronę, dlatego impulsy trafiają głównie do przeciwległej półkuli.
 
 Z obszarów, które unerwiają nerwy rdzeniowe, prowadzą dwie drogi. Jedną biegnie czucie temperatury i bólu, a także dotyku i ucisku, określane razem jako [czucie protopatyczne](14-drogi-rdzenia#epikrytyczne). Drugą biegnie czucie głębokie, a razem z nim czucie dotyku i ucisku zwane epikrytycznym. Z obszarów nerwów czaszkowych, a dokładniej **nerwu trójdzielnego**, prowadzi jedna droga dla czucia powierzchniowego i głębokiego.
 

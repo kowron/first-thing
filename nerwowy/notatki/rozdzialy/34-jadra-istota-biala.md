@@ -134,7 +134,7 @@ Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Wi�
 **Drogi doprowadzające** pochodzą:
 
 1. **z prążkowia** – większość włókien;
-2. **ze wzgórza** – z tych samych jąder, które wysyłają włókna do prążkowia;
+2. **ze wzgórza** – z tych samych jąder, od których dostaje włókna prążkowie;
 3. **z jądra niskowzgórzowego**;
 4. **z istoty czarnej**;
 5. **z kory mózgu** (*tractus corticopallidalis*).
@@ -143,7 +143,7 @@ Prążkowie zbiera impulsy głównie ze wzgórza, z kory i z istoty czarnej. Wi�
 
 1. **do wzgórza** – znaczna część włókien. Dochodzą głównie do jądra brzusznego przedniego (i pośredniego);
 2. **do jądra niskowzgórzowego** – **pęczek niskowzgórzowy** (*fasciculus subthalamicus*), który przebija torebkę wewnętrzną;
-3. **do śródmózgowia** – włókna zstępujące, które kończą się przeważnie w istocie czarnej (*tractus pallidonigralis*). Ich przekaźnikiem jest prawdopodobnie kwas gamma-aminomasłowy (GABA), są to więc włókna **gabaminergiczne**. Razem z drogami z prążkowia do gałki i do istoty czarnej tworzą układ, przez który prążkowie wpływa na neurony istoty czarnej;
+3. **do śródmózgowia** – włókna zstępujące; przeważnie dochodzą one do istoty czarnej i tam się kończą (*tractus pallidonigralis*). Ich przekaźnikiem jest prawdopodobnie kwas gamma-aminomasłowy (GABA), są to więc włókna **gabaminergiczne**. Razem z drogami z prążkowia do gałki i do istoty czarnej tworzą układ, przez który prążkowie wpływa na neurony istoty czarnej;
 4. **do jąder uzdeczki** (*tractus pallidohabenularis*).
 
 ~ Włókna do wzgórza idą dwiema drogami. Większość biegnie najpierw wzdłuż dolnej powierzchni gałki bladej, a potem od dołu okrąża torebkę wewnętrzną i przód odnogi mózgu jako **pętla soczewkowa** (*ansa lenticularis*). Pozostałe przebijają torebkę wewnętrzną i w [polu H₂](26-miedzymozgowie#niskowzgorze) tworzą **pęczek soczewkowy** (*fasciculus lenticularis*). Jedne i drugie łączą się w polu H. Stąd zaginają się ku górze i w bok, i biegną w polu H₁, między dolną powierzchnią wzgórza a warstwą niepewną, jako **pęczek wzgórzowy** (*fasciculus thalamicus*).

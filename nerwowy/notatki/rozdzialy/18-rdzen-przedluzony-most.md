@@ -234,11 +234,11 @@ Powyżej skrzyżowania wszystkie włókna korowo-rdzeniowe biegną podłużnie i
 ### Róg przedni i róg tylny (s. 148–149) {#rpd-rogi}
 Zmiana przebiegu włókien piramidowych odbija się na kształcie istoty szarej, a szczególnie **rogu przedniego**. Krzyżujące się włókna piramidowe odcinają jego główną część, boczną, od mniejszej, przyśrodkowej.
 
-W części bocznej leżą dwa jądra. Z **jądra nadrdzeniowego** (*nucleus supraspinatus*) wychodzą włókna ruchowe do pierwszego nerwu szyjnego i prawdopodobnie do korzeni rdzeniowych nerwu dodatkowego. W **jądrze dwuznacznym** (*nucleus ambiguus*) zaczynają się przypuszczalnie jego korzenie czaszkowe. ~~(Niektórzy uważają, że w odcinku podoliwkowym leży tylko dolne przedłużenie jądra dwuznacznego, o innej budowie.)~~ Wyżej część boczna stopniowo się rozdrabnia i wchodzi w skład tworu siatkowatego, który coraz bardziej się powiększa.
+W części bocznej leżą dwa jądra. **Jądro nadrdzeniowe** (*nucleus supraspinatus*) wysyła włókna ruchowe do pierwszego nerwu szyjnego i prawdopodobnie do korzeni rdzeniowych nerwu dodatkowego. W **jądrze dwuznacznym** (*nucleus ambiguus*) zaczynają się przypuszczalnie jego korzenie czaszkowe. ~~(Niektórzy uważają, że w odcinku podoliwkowym leży tylko dolne przedłużenie jądra dwuznacznego, o innej budowie.)~~ Wyżej część boczna stopniowo się rozdrabnia i wchodzi w skład tworu siatkowatego, który coraz bardziej się powiększa.
 
 Część przyśrodkowa włącza się do **istoty szarej środkowej** (*substantia grisea centralis*). Pojawiają się w niej zaczątki trzech jąder nerwów czaszkowych: jądra nerwu podjęzykowego (*nucleus n. hypoglossi*), jądra grzbietowego nerwu błędnego (*nucleus dorsalis n. vagi*) i jądra pasma samotnego (*nucleus tractus solitarii*).
 
-**Róg tylny** jest silnie zagięty w bok, podobnie jak w górnych segmentach rdzenia. Jego szyjka zwęża się i wchodzi w skład tworu siatkowatego. Głowa razem z istotą galaretowatą jest natomiast dość duża. Jej komórki tworzą **jądro pasma rdzeniowego nerwu trójdzielnego** (*nucleus tractus spinalis n. trigemini*). Kończą się w nim włókna czuciowe głównie z obszaru twarzy. Schodzą one bardziej powierzchownie, w warstwie brzeżnej, jako **pasmo rdzeniowe nerwu trójdzielnego** (*tractus spinalis n. trigemini*).
+**Róg tylny** jest silnie zagięty w bok, podobnie jak w górnych segmentach rdzenia. Jego szyjka zwęża się i wchodzi w skład tworu siatkowatego. Głowa razem z istotą galaretowatą jest natomiast dość duża. Jej komórki tworzą **jądro pasma rdzeniowego nerwu trójdzielnego** (*nucleus tractus spinalis n. trigemini*). Kończą się w nim włókna czuciowe głównie z obszaru twarzy. Ich droga w dół leży bardziej powierzchownie: w warstwie brzeżnej tworzą **pasmo rdzeniowe nerwu trójdzielnego** (*tractus spinalis n. trigemini*).
 
 ### Pęczki sznura tylnego i ich jądra (s. 149–151) {#rpd-jadra}
 @baza-tez 08-12
@@ -410,7 +410,7 @@ Bardziej z tyłu biegnie pasmo rdzeniowe nerwu trójdzielnego, tuż przy swoim j
 
 **Jądro klinowate dodatkowe** (*nucleus cuneatus accessorius*) pojawia się na poziomie skrzyżowania wstęg lub nieco wyżej, zwykle z boku od jądra klinowatego. Największe jest w połowie odcinka oliwkowego, czyli tam, gdzie kończą się jądra smukłe i klinowate. Jego włókna biegną konarem dolnym do móżdżku.
 
-~ Leży bocznie od jądra przedsionkowego przyśrodkowego i ku tyłowi od jądra pasma rdzeniowego nerwu trójdzielnego. Kończy się na wysokości dolnego brzegu zachyłka bocznego komory czwartej i przechodzi w jądro przedsionkowe dolne.
+~ Po stronie przyśrodkowej ma jądro przedsionkowe przyśrodkowe, a przed sobą jądro pasma rdzeniowego nerwu trójdzielnego. Kończy się na wysokości dolnego brzegu zachyłka bocznego komory czwartej i przechodzi w jądro przedsionkowe dolne.
 
 Przy konarze dolnym leżą też [jądra nerwu przedsionkowo-ślimakowego](20-jadra-pnia#jadra-viii). Cztery **jądra przedsionkowe** (*nuclei vestibulares*) są po jego stronie przyśrodkowej i przedłużają ku górze jądra sznura tylnego. Dwa **jądra ślimakowe** (*nuclei cochleares*) są po jego stronie zewnętrznej.
 

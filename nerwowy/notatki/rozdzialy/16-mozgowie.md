@@ -113,7 +113,7 @@ Zakręty i bruzdy, które widać od spodu na płacie czołowym i skroniowym, opi
 @baza 08-61
 Nerwów czaszkowych jest 12 par. Miejsca wyjścia większości z nich widać na powierzchni podstawnej mózgowia. Jedynym wyjątkiem jest nerw bloczkowy, który zaczyna się po stronie tylnej, czyli grzbietowej.
 
-**I. Nerwy węchowe** (*nn. olfactorii*) są wieloma cienkimi nićmi, które wchodzą do opuszki węchowej. Razem z nimi biegnie do jamy czaszki **nerw krańcowy** (*n. terminalis*). Nie łączy się on jednak z opuszką, tylko podąża dalej ku tyłowi i wnika do mózgowia przyśrodkowo od trójkąta węchowego.
+**I. Nerwy węchowe** (*nn. olfactorii*) są wieloma cienkimi nićmi, które wchodzą do opuszki węchowej. Razem z nimi biegnie do jamy czaszki **nerw krańcowy** (*n. terminalis*). Z opuszką jednak się nie łączy, tylko podąża dalej ku tyłowi i wnika do mózgowia przyśrodkowo od trójkąta węchowego.
 
 **II. Nerw wzrokowy** (*n. opticus*) właściwie nie jest nerwem obwodowym. To wypustka mózgowia, należąca do ośrodkowego układu nerwowego. Jego koniec mózgowy leży w skrzyżowaniu wzrokowym; za nim włókna nerwu biegną dalej w obu pasmach wzrokowych.
 

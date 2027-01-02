@@ -39,7 +39,7 @@ Największa z przednich to **tętnica korzeniowa wielka** (*a. radicularis magna
 ### Tętnice rdzeniowe (s. 416–418) {#tetnice-rdzeniowe}
 **Tętnice rdzeniowe** (*aa. spinales*) są drugim źródłem krwi dla rdzenia. Odchodzą od tętnicy kręgowej. Wyróżnia się przednią i tylną.
 
-**Tętnica rdzeniowa przednia** (*a. spinalis anterior*) zaczyna się nieco poniżej początku tętnicy podstawnej. Schodzi skośnie po przedniej powierzchni rdzenia przedłużonego. Po krótkim przebiegu prawa i lewa łączą się w **jedno, nieparzyste naczynie**. Schodzi ono wzdłuż szczeliny pośrodkowej przedniej rdzenia, ale nie wchodzi do środka.
+**Tętnica rdzeniowa przednia** (*a. spinalis anterior*) zaczyna się nieco poniżej początku tętnicy podstawnej. Schodzi skośnie z przodu rdzenia przedłużonego, po jego powierzchni. Po krótkim przebiegu prawa i lewa łączą się w **jedno, nieparzyste naczynie**. Schodzi ono wzdłuż szczeliny pośrodkowej przedniej rdzenia, ale nie wchodzi do środka.
 
 **Tętnica rdzeniowa tylna** (*a. spinalis posterior*) bierze początek z tętnicy kręgowej, trochę poniżej miejsca odejścia przedniej. Przechodzi na tylną powierzchnię rdzenia przedłużonego, a potem schodzi w kanale kręgowym. Pozostaje **parzysta**. W górnych segmentach szyjnych biegnie po obu stronach na powierzchni sznura tylnego. Niżej miejscami dzieli się na dwie gałęzie, między którymi wchodzą korzenie grzbietowe:
 
@@ -499,7 +499,7 @@ Do większych żył mózgowia należą:
 Na powierzchni mózgu są cztery rodzaje żył: **górne**, **dolne**, **zespalające** i **podstawna**. Zbierają krew nie tylko z kory, ale też z istoty białej półkuli i częściowo z jąder podkorowych.
 
 ### Żyły górne, dolne i zespalające (s. 440–442) {#gorne-dolne}
-**Żyły górne mózgu** (*vv. cerebri superiores*) nazywa się też wstępującymi, bo tak przebiegają. Biegną w bruzdach i na powierzchni zakrętów. Uchodzą do **zatoki strzałkowej górnej**. Boczne, grubsze i liczniejsze, leżą na powierzchni górno-bocznej półkuli. Przyśrodkowe są drobniejsze i zbierają krew z powierzchni przyśrodkowej. U dorosłych większość przyśrodkowych łączy się z bocznymi w krótkie, wspólne pnie.
+**Żyły górne mózgu** (*vv. cerebri superiores*) nazywa się też wstępującymi, bo tak przebiegają. Biegną w bruzdach i na powierzchni zakrętów. Uchodzą do **zatoki strzałkowej górnej**. Boczne są grubsze i liczniejsze; zajmują powierzchnię górno-boczną półkuli. Przyśrodkowe są drobniejsze i zbierają krew z powierzchni przyśrodkowej. U dorosłych większość przyśrodkowych łączy się z bocznymi w krótkie, wspólne pnie.
 
 **Żyły dolne mózgu** (*vv. cerebri inferiores*) odprowadzają krew z dolnej powierzchni półkuli oraz z dolnych partii jej powierzchni przyśrodkowej i wypukłej. Wpadają do zatok opony twardej wprost albo przez żyłę podstawną i żyłę wielką mózgu. Dzielą się na grupę przednią, środkową i tylną.
 

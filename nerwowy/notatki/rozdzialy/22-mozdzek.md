@@ -5,7 +5,7 @@
 ## Kształt, powierzchnie, robak i półkule (s. 195–197) {#ksztalt}
 @baza 08-38
 ### ~ Położenie (s. 195) {#polozenie-mozdzku}
-**Móżdżek** (*cerebellum*) zajmuje większą część tylnego dołu czaszki. Leży ku tyłowi od rdzenia przedłużonego, mostu i śródmózgowia. Z góry przykrywa go wypustka opony twardej – [namiot móżdżku](40-opony-plyn#wypustki).
+**Móżdżek** (*cerebellum*) zajmuje większą część tylnego dołu czaszki. Przed nim leżą rdzeń przedłużony, most i śródmózgowie. Z góry przykrywa go wypustka opony twardej – [namiot móżdżku](40-opony-plyn#wypustki).
 
 ### Kształt, powierzchnie i brzegi (s. 195–196) {#powierzchnie-mozdzku}
 Móżdżek przypomina kształtem elipsoidę spłaszczoną od góry ku dołowi. Jej dłuższa oś biegnie poprzecznie. Odróżnia się w nim powierzchnię górną i dolną.
@@ -91,7 +91,7 @@ Płaciki robaka trudno rozróżnić na powierzchni. Łatwiej zrobić to na przek
 1. **Języczek** ma tylko kilka poprzecznych zakrętów. Z przodu przylega do zasłony rdzeniowej górnej, z tyłu do płacika środkowego.
 2. **Płacik środkowy** też jest dość mały.
 3. **Czub** to największy płacik górnej powierzchni robaka i jej najwyższe wzniesienie. Dochodzi aż do wcięcia przedniego i przykrywa od tyłu płacik środkowy.
-4. **Spadzistość** jest zwykle nieco mniejsza od czuba. Zgodnie z nazwą opada stopniowo ku tyłowi, w stronę wcięcia tylnego.
+4. **Spadzistość** ma zwykle nieco mniejsze rozmiary niż czub. Zgodnie z nazwą opada stopniowo ku tyłowi, w stronę wcięcia tylnego.
 5. **Liść robaka** jest bardzo mały i niestały. Zwykle wygląda, jakby był przyczepiony do spadzistości albo guza.
 6. **Guz robaka** leży przy tylnym końcu dolinki, poniżej spadzistości i liścia. Od niego zaczyna się robak dolny.
 7. **Piramida** ma trójkątny zarys, bo jej zakręty wydłużają się od guza ku czopkowi.
@@ -103,7 +103,7 @@ Płaciki robaka trudno rozróżnić na powierzchni. Łatwiej zrobić to na przek
 2. **Skrzydło płacika środkowego** przedłuża płacik środkowy na półkulę. Samo albo razem z przewiązką przykrywa od tyłu konar górny móżdżku.
 3. **Płacik czworokątny**, zwany też czworobocznym, łączy się z czubem. Razem ograniczają wcięcie przednie.
 4. **Płacik prosty** nazywa się też częścią tylną płacika czworokątnego. Łączy się ze spadzistością. Szczelina górna tylna za nim jest w półkuli dość głęboka, a w robaku zupełnie płytka lub zanika.
-5. **Płacik półksiężycowaty górny** zajmuje tylno-boczną część powierzchni górnej i trochę przechodzi na dolną.
+5. **Płacik półksiężycowaty górny** zajmuje powierzchnię górną w jej części tylno-bocznej i trochę przechodzi na dolną.
 6. **Płacik półksiężycowaty dolny** leży prawie cały na powierzchni dolnej. Od guza i piramidy wyraźnie oddziela go bruzda przypośrodkowa.
 7. **Płacik dwubrzuścowy** jest szerszy, ale krótszy od półksiężycowatego dolnego, który otacza go z tyłu i z boku. Część przyśrodkowa łączy się z piramidą, boczna dochodzi do szczeliny poziomej. Płacik smukły, który leży między nimi, zwykle uważa się za część jednego z sąsiednich.
 8. **Migdałek** uwypukla się z boku od czopka, ale jego zakręty nie łączą się z zakrętami czopka. Oba migdałki dużą częścią powierzchni przylegają do rdzenia przedłużonego i do otworu wielkiego.
@@ -174,7 +174,7 @@ W głębi ciała rdzennego istota szara tworzy cztery parzyste skupienia – **j
   nalezy: jadra-opis, jadra-kora
 
 ### Opis jąder (s. 215–217) {#jadra-opis}
-**Jądro zębate** (*nucleus dentatus*) leży w przyśrodkowej części ciała rdzennego półkuli, za tylną ścianą komory czwartej. Uwypukla ją powyżej zachyłka bocznego. Budową przypomina [jądro oliwki](18-rdzen-przedluzony-most#rpg-oliwka): ma kształt silnie pofałdowanego woreczka. Otwór woreczka to **wnęka jądra zębatego** (*hilus nuclei dentati*), skierowana przyśrodkowo i częściowo ku przodowi. Aksony komórek jądra biegną przeważnie poza móżdżek, przez konar górny.
+**Jądro zębate** (*nucleus dentatus*) leży w ciele rdzennym półkuli, w jego części przyśrodkowej, za tylną ścianą komory czwartej. Uwypukla ją powyżej zachyłka bocznego. Budową przypomina [jądro oliwki](18-rdzen-przedluzony-most#rpg-oliwka): ma kształt silnie pofałdowanego woreczka. Otwór woreczka to **wnęka jądra zębatego** (*hilus nuclei dentati*), skierowana przyśrodkowo i częściowo ku przodowi. Aksony komórek jądra biegną przeważnie poza móżdżek, przez konar górny.
 
 ~ Jądro zębate ma dwie blaszki: górno-boczną, skierowaną ku górnej powierzchni móżdżku, i dolno-przyśrodkową, skierowaną ku dolnej. Blaszka górno-boczna ma na ogół wyższe fałdy. Jądro zawiera dużo żelaza, najwięcej w części przednio-bocznej, którą uważa się za młodszą.
 
@@ -202,7 +202,7 @@ Każde jądro dostaje włókna przeważnie z jednego pola kory. Do **jądra wier
 | podłużny pas na pograniczu robaka i półkuli | jądro czopowate i kulkowate |
 | półkula | jądro zębate |
 
-Kora działa na jądra **hamująco**. Jednocześnie dochodzą do jąder bocznice długich dróg, które biegną z innych części mózgowia do kory móżdżku. W jądrach łączą się więc pobudzenia z różnych okolic mózgowia i hamowanie z kory móżdżku.
+Kora działa na jądra **hamująco**. Jednocześnie dochodzą do jąder bocznice długich dróg, które z innych części mózgowia zdążają do kory móżdżku. W jądrach łączą się więc pobudzenia z różnych okolic mózgowia i hamowanie z kory móżdżku.
 
 ~ Nie można wykluczyć, że każde jądro dostaje też trochę włókien z innych okolic kory.
 

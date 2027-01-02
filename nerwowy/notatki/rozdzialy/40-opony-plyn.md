@@ -374,7 +374,7 @@ Zatoka prosta leży w linii, w której sierp mózgu łączy się z namiotem mó�
 @baza 08-78
 **Zatoka jamista** (*sinus cavernosus*) jest parzysta. Leży po obu stronach siodła tureckiego i opiera się na podstawie skrzydła większego kości klinowej. Ciągnie się od szczeliny oczodołowej górnej do szczytu części skalistej kości skroniowej.
 
-Jest dość obszerna. Przenikają ją liczne grubsze i cieńsze beleczki z tkanki łącznej, dlatego na przekroju bardzo często wygląda jak gąbka – stąd jej nazwa. Kiedyś były to oddzielne żyły, większe i mniejsze. Zlały się, ich ściany zanikły, a beleczki są tych ścian resztkami.
+Jest dość obszerna. Przechodzi przez nią wiele beleczek z tkanki łącznej, grubszych i cieńszych, dlatego na przekroju bardzo często wygląda jak gąbka – stąd jej nazwa. Kiedyś były to oddzielne żyły, większe i mniejsze. Zlały się, ich ściany zanikły, a beleczki są tych ścian resztkami.
 
 Na przekroju czołowym zatoka ma kształt zbliżony do trójkąta. Ściana przyśrodkowa i boczna spotykają się u dołu.
 
@@ -577,7 +577,7 @@ Więzadło rozdziela korzenie nerwów rdzeniowych: przednie leżą do przodu od 
 ~ **Przegroda tylna** (*septum posterius*), inaczej *septum subarachnoideale dorsale* albo przegroda Schwalbego, powstaje z zagęszczonych beleczek jamy podpajęczynówkowej. Łączy oponę miękką z twardą, biegnie z tyłu w linii pośrodkowej i dzieli tę część jamy na połowę prawą i lewą. W górnej części szyjnej jest znacznie słabsza niż w dolnej i w części grzbietowo-lędźwiowej.
 
 ### Opona miękka mózgowia (s. 470–471) {#miekka-mozgowia}
-**Opona miękka mózgowia** (*pia mater encephali*) ciasno do niego przylega i wchodzi do każdego zagłębienia, szczeliny i bruzdy. Pokrywa nawet miejsca schowane w głębi i zasłonięte przez inne części mózgowia. Przykładem jest powierzchnia wzgórza między [taśmą wzgórza](26-miedzymozgowie#strop) (*tenia thalami*) a brzegiem blaszki przytwierdzonej (*lamina affixa*).
+**Opona miękka mózgowia** (*pia mater encephali*) ciasno do niego przylega i wchodzi do każdego zagłębienia, szczeliny i bruzdy. Pokrywa nawet miejsca schowane w głębi i zasłonięte przez inne części mózgowia. Przykładem jest powierzchnia wzgórza od [taśmy wzgórza](26-miedzymozgowie#strop) (*tenia thalami*) po brzeg blaszki przytwierdzonej (*lamina affixa*).
 
 @tabela Co tworzy opona miękka oprócz samej osłony
 | Twór | Gdzie i co robi |

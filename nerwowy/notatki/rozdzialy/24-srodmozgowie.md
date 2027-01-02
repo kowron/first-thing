@@ -22,7 +22,7 @@
 Granice zewnętrzne są wyraźne u płodu. Z wiekiem trochę się zacierają i stają się faliste.
 
 - **Dolna**, z tyłomózgowiem, ma kształt elipsy. Z przodu biegnie wzdłuż górnego brzegu mostu, z tyłu wkracza na [trójkąt wstęgi](#grzbietowa), a jej koniec leży poniżej wzgórków dolnych. Odpowiada to w przybliżeniu miejscu wyjścia nerwów bloczkowych.
-- **Górna**, z międzymózgowiem, okrąża od tyłu ciało suteczkowate i dalej trzyma się brzegu pasma wzrokowego aż do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#grzbietowa). Omija je łukiem od dołu. Stąd kieruje się przyśrodkowo, między wzgórzem a ramieniem wzgórka górnego, i przechodzi za tylną ścianą komory trzeciej, ku przodowi od wzgórków górnych.
+- **Górna**, z międzymózgowiem, okrąża od tyłu ciało suteczkowate i dalej, wzdłuż brzegu pasma wzrokowego, dochodzi aż do [ciała kolankowatego przyśrodkowego](26-miedzymozgowie#grzbietowa). Omija je łukiem od dołu. Stąd kieruje się przyśrodkowo, między wzgórzem a ramieniem wzgórka górnego, i przechodzi za tylną ścianą komory trzeciej, ku przodowi od wzgórków górnych.
 
 ## Powierzchnia brzuszna i grzbietowa (s. 233–237) {#powierzchnie}
 @baza-tez 08-1 08-24
@@ -54,7 +54,7 @@ Na powierzchnię grzbietową składają się trzy twory. Dwa pierwsze należą d
   widok: od-tylu
   nalezy: powierzchnie, granice
 
-**Blaszka pokrywy**, inaczej blaszka czworacza (*lamina quadrigemina*), ma cztery charakterystyczne uwypuklenia – wzgórki. Leżą one parami po obu stronach płaszczyzny pośrodkowej. **Wzgórki górne** (*colliculi superiores*) są nieco owalne, a ich długa oś biegnie skośnie, w bok i ku górze. **Wzgórki dolne** (*colliculi inferiores*) są mniejsze i bardziej wypukłe. Kształtem przypominają wycinek kuli.
+**Blaszka pokrywy**, inaczej blaszka czworacza (*lamina quadrigemina*), ma cztery charakterystyczne uwypuklenia – wzgórki. Leżą one parami po obu stronach płaszczyzny pośrodkowej. **Wzgórki górne** (*colliculi superiores*) są nieco owalne, a ich długa oś biegnie skośnie, w bok i ku górze. **Wzgórki dolne** (*colliculi inferiores*) są od nich mniejsze i bardziej wypukłe. Kształtem przypominają wycinek kuli.
 
 Prawe wzgórki oddziela od lewych płytka, ale szeroka bruzda podłużna. W jej rozszerzony dolny koniec wchodzi wędzidełko [zasłony rdzeniowej górnej](22-mozdzek#strop-gorny). Między wzgórkami górnymi a dolnymi biegnie bruzda poprzeczna. ~~(Miejsce, gdzie obie bruzdy się krzyżują, to pole kwadratowe blaszki pokrywy.)~~
 
@@ -212,7 +212,7 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 
 ## Odnogi mózgu (s. 238–240) {#odnogi}
 @baza-tez 08-13 08-48
-**Odnoga mózgu** (*crus cerebri*) jest parzysta i na przekroju poprzecznym ma kształt półksiężyca. Zbudowana jest z włókien, które zaczynają się w korze mózgu. Większość przechodzi tędy z torebki wewnętrznej do części brzusznej mostu. Kończą się one w czterech miejscach i według tego dzieli się je na cztery drogi: korowo-rdzeniową, korowo-jądrową, korowo-mostową i korowo-siatkową.
+**Odnoga mózgu** (*crus cerebri*) jest parzysta i na przekroju poprzecznym ma kształt półksiężyca. Zbudowana jest z włókien, które zaczynają się w korze mózgu. Większość wychodzi z torebki wewnętrznej i przechodzi tędy do brzusznej części mostu. Kończą się one w czterech miejscach i według tego dzieli się je na cztery drogi: korowo-rdzeniową, korowo-jądrową, korowo-mostową i korowo-siatkową.
 
 @rycina odnoga-drogi | Odnoga mózgu (*crus cerebri*) w przekroju poprzecznym: drogi korowo-mostowe na obu końcach, korowo-rdzeniowa w środku. Przód jest na dole, strona przyśrodkowa po lewej.
   rodzaj: schemat
@@ -298,7 +298,7 @@ W jej przedniej części leżą [jądra dwóch nerwów czaszkowych](#jadra-iii-i
 
 Pozostałe komórki są na ogół małe lub średnie i przypominają komórki układu autonomicznego. Tworzą szereg jąder. Najbardziej znane są dwa:
 
-- **jądro Darkszewicza** – leży w górnym odcinku śródmózgowia, grzbietowo-bocznie od jąder nerwu okoruchowego i grzbietowo od pęczka podłużnego przyśrodkowego. Przypuszcza się, że większość jego włókien biegnie do spoidła tylnego;
+- **jądro Darkszewicza** – leży w śródmózgowiu, w jego górnym odcinku. Względem jąder nerwu okoruchowego jest położone grzbietowo-bocznie, a względem pęczka podłużnego przyśrodkowego – grzbietowo. Przypuszcza się, że większość jego włókien biegnie do spoidła tylnego;
 - **jądro grzbietowe szwu** (*nucleus dorsalis raphes*) – w części brzusznej istoty szarej środkowej, w górnym odcinku mostu i dolnym śródmózgowia. To jedno z największych skupisk komórek bogatych w serotoninę. Ich wstępujące aksony dochodzą do dużych obszarów przodomózgowia.
 
 ~ Powyżej skrzyżowania konarów górnych móżdżku jądro grzbietowe szwu przechodzi w nieco inne komórki, które leżą w tworze siatkowatym blisko płaszczyzny pośrodkowej. Niektórzy nazywają jedne i drugie razem jądrem nadbloczkowym (*nucleus supratrochlearis*), bo tak są położone względem jądra nerwu bloczkowego.
@@ -354,7 +354,7 @@ Blaszki włókien dzielą część drobnokomórkową na trzy części: dolną, g
 **Czynność.** To jeden z ośrodków [układu pozapiramidowego](34-jadra-istota-biala#pozapiramidowy). Działa pod silnym wpływem móżdżku, bo z niego dostaje najwięcej włókien.
 
 ### ~ Jądro międzykonarowe (s. 247) {#miedzykonarowe}
-**Jądro międzykonarowe** (*nucleus interpeduncularis*) to nieparzyste skupisko komórek w dolnym odcinku nakrywki, przyśrodkowo od istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#pojecia). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
+**Jądro międzykonarowe** (*nucleus interpeduncularis*) to nieparzyste skupisko komórek. Leży w nakrywce, w jej dolnym odcinku, przyśrodkowo od istoty czarnej. U człowieka jest niewielkie. Ze względu na połączenia bywa zaliczane do [układu limbicznego](32-kora-limbiczny#pojecia). Inne nazwy: jądro międzyodnogowe (*nucleus intercruralis*), zwój międzykonarowy (*ganglion interpedunculare*).
 
 - **Doprowadzają** włókna głównie z międzymózgowia dwie drogi:
   - droga suteczkowo-międzykonarowa (*tractus mamillointerpeduncularis*) – z jąder ciała suteczkowatego;

@@ -199,7 +199,7 @@ W ścięgnach są zakończenia kłębkowate i drzewkowate, a oprócz nich wrzeci
 
 **Trzewa, naczynia i pnie nerwowe.** W tchawicy, oskrzelach, przełyku i kanale odbytniczym są receptory typu ciałek Ruffiniego, ale bez torebki. Naczyniom, zwłaszcza tętnicom, towarzyszą sploty nerwowe; mają one także włókna czuciowe, które należą do czucia głębokiego. W ścianie tętnic szyjnych płodu i noworodka znaleziono ciałka podobne do blaszkowatych i buławkowatych. Na małych pniach nerwowych często spotyka się ciałka blaszkowate.
 
-~ Czynność receptorów torebki stawowej nie jest wyjaśniona. Zakończenia wolne są przypuszczalnie receptorami bólu, a otorbione – receptorami mechanicznymi. Odrębną budowę mają zakończenia w zatoce tętnicy szyjnej, które reagują na zmianę ciśnienia krwi, oraz w kłębku szyjnym, które reagują także na jej skład chemiczny.
+~ Czynność receptorów torebki stawowej nie jest wyjaśniona. Zakończenia wolne są przypuszczalnie receptorami bólu, a otorbione – receptorami mechanicznymi. Odrębną budowę mają zakończenia w zatoce tętnicy szyjnej, wrażliwe na zmiany ciśnienia krwi, oraz w kłębku szyjnym, które reagują także na jej skład chemiczny.
 
 @rycina czucie-glebokie | Receptory czucia głębokiego w mięśniu, ścięgnie, stawie i okostnej; w mięśniu wrzeciono (*corpusculum musculonervosum*).
   rodzaj: schemat
@@ -317,7 +317,7 @@ Włókna obu pęczków na całym przebiegu, w rdzeniu kręgowym i przedłużonym
 | **II** | jądro smukłe, klinowate i klinowate dodatkowe | jako wstęga przyśrodkowa przez rdzeń przedłużony, most i nakrywkę śródmózgowia do wzgórza | tak, większość włókien; w rdzeniu przedłużonym |
 | **III** | wzgórze, jądro brzuszne tylno-boczne | do kory mózgu | nie |
 
-~ W sznurze tylnym są też krótsze włókna wstępujące, które do rdzenia przedłużonego nie dochodzą. W pęczku klinowatym według badań dochodzi tam tylko 20% włókien, a reszta kończy się w rdzeniu kręgowym. Włókna długie leżą przeważnie bardziej z tyłu, bliżej powierzchni, a krótsze głównie z przodu, przy istocie szarej. Jedne i drugie oddają po drodze liczne bocznice do istoty szarej, zwłaszcza do jądra piersiowego. Przez nie pęczki łączą się z drogami rdzeniowo-móżdżkowymi i z komórkami ruchowymi rogów przednich.
+~ W sznurze tylnym są też krótsze włókna wstępujące, które do rdzenia przedłużonego nie dochodzą. W pęczku klinowatym według badań dochodzi tam tylko 20% włókien, a reszta kończy się w rdzeniu kręgowym. Włókna długie zajmują przeważnie miejsce bardziej z tyłu i bliżej powierzchni, a krótsze głównie z przodu, przy istocie szarej. Jedne i drugie oddają po drodze liczne bocznice do istoty szarej, zwłaszcza do jądra piersiowego. Przez nie pęczki łączą się z drogami rdzeniowo-móżdżkowymi i z komórkami ruchowymi rogów przednich.
 
 ### Co przewodzą (s. 99–100, 122) {#rdz-op-czucie}
 Oba pęczki przewodzą przede wszystkim **czucie głębokie**. Pozwala ono rozpoznać, jak ułożone są względem siebie części ciała i jak to ułożenie się zmienia. Przewodzą też czucie wibracji oraz złożone, dokładne formy dotyku i ucisku.

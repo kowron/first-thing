@@ -154,7 +154,7 @@ Podział na pola architektoniczne opiera się na budowie kory. Od dawna przypusz
 6. **kora węchowa** – w obrębie [węchomózgowia](#kora-wechowa).
 
 @pojecie pola kojarzeniowe | pól kojarzeniowych, polami kojarzeniowymi, kora asocjacyjna, kory asocjacyjnej
-Pola rzutowe zajmują tylko około 20% kory. Pozostałe obszary głównie scalają czynności różnych pól odbierających bodźce. Tradycyjnie nazywa się je **polami kojarzeniowymi**, czyli **asocjacyjnymi**. Należą do nich jednak także wtórne pola czuciowe i pola, z których wychodzą drogi projekcyjne.
+Pola rzutowe zajmują tylko około 20% kory. Pozostałe obszary głównie scalają czynności różnych pól odbierających bodźce. Tradycyjnie nazywa się je **polami kojarzeniowymi**, czyli **asocjacyjnymi**. Należą do nich jednak także wtórne pola czuciowe oraz te, w których zaczynają się drogi projekcyjne.
 
 @rycina osrodki-mapa | Ośrodki korowe na powierzchni górno-bocznej i przyśrodkowej półkuli (*hemispherium cerebri*). Numery jak w zestawieniu ośrodków, w nawiasach numery pól.
   rodzaj: obraz
@@ -292,7 +292,7 @@ Osobno opisuje się [korę wyspy](28-polkule#wyspa) (*cortex insularis*).
 ### Ośrodki mowy (s. 356, 359) {#mowa}
 @baza 08-63
 @pojecie półkula dominująca | półkuli dominującej, półkulę dominującą
-Pola kojarzeniowe są u człowieka o wiele silniej rozwinięte niż u innych ssaków. Wiąże się to z bardziej złożoną psychiką i z wykształceniem mowy. Szczególne znaczenie mają przy tym niektóre pola **półkuli dominującej**, którą u ludzi praworęcznych jest półkula **lewa**. Są to dwa ośrodki, połączone ze sobą drogami nerwowymi:
+Pola kojarzeniowe są u człowieka o wiele silniej rozwinięte niż u innych ssaków. Wiąże się to z bardziej złożoną psychiką i z wykształceniem mowy. Szczególnie ważne są tu niektóre pola **półkuli dominującej**, którą u ludzi praworęcznych jest półkula **lewa**. Są to dwa ośrodki, połączone ze sobą drogami nerwowymi:
 
 - **ośrodek ruchowy mowy**, czyli **ośrodek Broca** – w tylnej części zakrętu czołowego dolnego; pole 44, częściowo też 45;
 - **ośrodek czuciowy mowy**, czyli **ośrodek Wernickego** – w tylnej części zakrętów skroniowych górnego i środkowego.
@@ -401,7 +401,7 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
   okolica: o-podstawa-mozgowia
   widok: s-wechomozgowie
 
-**4. Istota dziurkowana przednia** (*substantia perforata anterior*) leży na dolnej powierzchni półkuli, ku tyłowi od trójkąta węchowego. Nazwa pochodzi od licznych otworków, którymi naczynia krwionośne wchodzą do mózgowia. Ma dwie części:
+**4. Istota dziurkowana przednia** (*substantia perforata anterior*) leży ku tyłowi od trójkąta węchowego, na dolnej powierzchni półkuli. Nazwa pochodzi od licznych otworków, którymi naczynia krwionośne wchodzą do mózgowia. Ma dwie części:
 
 - przednią – **zakręt dziurkowany** (*gyrus perforatus*);
 - tylną – **zakręt przekątny** (*gyrus diagonalis*). Jest on jaśniejszy i ma mniej otworków. Wzdłuż przyśrodkowego brzegu półkuli przechodzi w zakręt przykrańcowy.
@@ -477,7 +477,7 @@ U naczelnych, zwłaszcza u człowieka, rozwój kory nowej i ciała modzelowatego
 - **brzeg przednio-dolny** schodzi wzdłuż **dzioba ciała modzelowatego** i blaszki dziobowej do **spoidła przedniego**;
 - **brzeg tylno-dolny** jest zrośnięty z przednią ścianą [zachyłka trójkątnego](26-miedzymozgowie#zachylki) komory trzeciej. Dalej biegnie ku górze wzdłuż **słupów sklepienia** i przedniego odcinka jego **trzonu**.
 
-Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pellucidi*). Odpowiadają one przyśrodkowym ścianom półkul mózgu. Między nimi jest wąska **jama przegrody przezroczystej** (*cavum septi pellucidi*). Jama jest zamknięta: nie ma połączenia z komorami ani ze szczeliną podłużną mózgu. Od tej szczeliny dzieli ją ciało modzelowate. ~~(Blaszki przeważnie się ze sobą zrastają, ale przebiega to bardzo różnie. Dlatego wielkość jamy jest u różnych osób różna.)~~
+Przegroda składa się z dwóch symetrycznych **blaszek** (*laminae septi pellucidi*). Odpowiadają one przyśrodkowym ścianom półkul mózgu. Między nimi jest wąska **jama przegrody przezroczystej** (*cavum septi pellucidi*). Jama jest zamknięta: nie prowadzi ani do komór, ani do szczeliny podłużnej mózgu. Od tej szczeliny dzieli ją ciało modzelowate. ~~(Blaszki przeważnie się ze sobą zrastają, ale przebiega to bardzo różnie. Dlatego wielkość jamy jest u różnych osób różna.)~~
 
 ### Zakręt przykrańcowy (s. 368) {#przykrancowy}
 **Zakręt przykrańcowy** (*gyrus paraterminalis*), zwany też zakrętem podspoidłowym (*gyrus subcallosus*), leży na powierzchni przyśrodkowej półkuli, poniżej dzioba ciała modzelowatego i przed blaszką krańcową. Z przodu **bruzda przywęchowa tylna** (*sulcus parolfactorius posterior*) oddziela go od pola podspoidłowego. Ku dołowi przechodzi w zakręt przekątny istoty dziurkowanej przedniej.
@@ -585,7 +585,7 @@ Główne połączenia hipokampa są cztery:
 1. **sklepienie** (*fornix*) – prowadzi włókna między hipokampem a trzema miejscami: podwzgórzem, przegrodą i jądrami przednimi wzgórza;
 2. **spoidło sklepienia** (*commissura fornicis*) – jego włókna spoidłowe łączą ze sobą oba hipokampy;
 3. **obręcz** (*cingulum*) – biegną w niej włókna, które zaczynają się głównie w zakręcie obręczy. Duża część z nich dociera do podkładki i do hipokampa;
-4. **włókna z zakrętu hipokampa** – dochodzą do kory hipokampa w dużej liczbie. Jedne biegną przez koryto, a inne, **włókna przeszywające**, docierają do jej warstwy drobinowej.
+4. **włókna z zakrętu hipokampa** – w dużej liczbie docierają do kory hipokampa. Jedne biegną przez koryto, a inne, **włókna przeszywające**, dochodzą do jej warstwy drobinowej.
 
 @rycina polaczenia-hipokampa | Połączenia hipokampa (*hippocampus*) od strony przyśrodkowej, przód po lewej: sklepienie, spoidło sklepienia, obręcz i włókna z zakrętu hipokampa.
   rodzaj: schemat
@@ -593,7 +593,7 @@ Główne połączenia hipokampa są cztery:
 
 ## Ośrodki podkorowe i czynność układu limbicznego (s. 375) {#podkorowe}
 @baza-tez 08-22
-Największym ośrodkiem podkorowym układu limbicznego jest **ciało migdałowate**. Oprócz niego zalicza się tu niektóre inne skupiska istoty szarej przodomózgowia:
+Wśród ośrodków podkorowych układu limbicznego największe jest **ciało migdałowate**. Oprócz niego zalicza się tu niektóre inne skupiska istoty szarej przodomózgowia:
 
 1. [ciało migdałowate](34-jadra-istota-biala#migdalowate) (*corpus amygdaloideum*);
 2. **jądro półleżące** (*nucleus accumbens*), które odpowiada, przynajmniej częściowo, [dnu prążkowia](34-jadra-istota-biala#skorupa-galka);

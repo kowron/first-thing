@@ -63,7 +63,7 @@ Rdzeń powtarza wygięcia kręgosłupa. Ma dwie krzywizny: górną **szyjną** (
 
 ### Bruzdy i sznury (s. 62–64) {#bruzdy}
 @pojecie sznur | sznura, sznury, sznurów, sznurze, sznurem, sznurach
-Wzdłuż rdzenia biegną bruzdy, które dzielą jego powierzchnię na sześć **sznurów**, po trzy w każdej połowie. Sznury ciągną się od rdzenia przedłużonego aż do stożka.
+Wzdłuż rdzenia biegną bruzdy, które dzielą jego powierzchnię na sześć **sznurów**, po trzy z prawej i z lewej. Sznury ciągną się od rdzenia przedłużonego aż do stożka.
 
 **Z przodu** biegnie nieparzysta, wąska i głęboka **szczelina pośrodkowa przednia** (*fissura mediana anterior*). Wypełnia ją opona miękka. U dołu szczelina spłyca się i częściowo przechodzi na nić końcową, u góry łączy się z taką samą szczeliną rdzenia przedłużonego.
 
@@ -413,7 +413,7 @@ Zwoje te leżą w pniu współczulnym, w splotach nerwowych albo w tkankach narz
 
 **Ośrodki przywspółczulne** leżą głównie, a może wyłącznie, w części krzyżowej. Najsilniej rozwinięte są w segmentach S2–S4. Zaopatrują końcową część przewodu pokarmowego, pęcherz moczowy i cewkę moczową oraz narządy płciowe.
 
-**Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży w istocie szarej pośredniej, między komórkami rogu przedniego a tylnego. Od strony przyśrodkowej przylega do kanału środkowego. W górnym odcinku przesuwa się do rogu przedniego, obok jego ściany przyśrodkowej. Aksony wychodzą przez korzenie brzuszne nerwów krzyżowych i przez nerwy trzewne miedniczne dochodzą do splotów autonomicznych miednicy.
+**Jądro krzyżowe przywspółczulne** (*nucleus sacralis parasympathicus*) leży w istocie szarej pośredniej, między komórkami rogu przedniego a tylnego. Przyśrodkowo przylega do kanału środkowego. W górnym odcinku przesuwa się do rogu przedniego, obok jego ściany przyśrodkowej. Aksony wychodzą przez korzenie brzuszne nerwów krzyżowych i przez nerwy trzewne miedniczne dochodzą do splotów autonomicznych miednicy.
 
 Część przywspółczulna działa na pęcherz przeciwnie niż współczulna: wywołuje skurcz m. wypieracza moczu, a zwiotczenie m. zwieracza pęcherza, dzięki czemu można oddać mocz. Przy wzwodzie rozszerza naczynia prącia, a krew wypełnia ciało gąbczaste i ciała jamiste. Dlatego nerwy przywspółczulne z części krzyżowej nazywa się też **nerwami prostującymi** albo **wzwodowymi** (*nervi erigentes*).
 

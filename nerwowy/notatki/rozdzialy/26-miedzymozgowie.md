@@ -124,7 +124,7 @@ Po obu stronach komory trzeciej leży wzgórze, a poniżej jego tylnej części 
 ## Komora trzecia (s. 268–272) {#komora3}
 @baza 08-8
 @baza-tez 08-9
-**Komora trzecia** (*ventriculus tertius*) to wąska, czworoboczna szczelina, ustawiona strzałkowo w płaszczyźnie pośrodkowej. Łączy się:
+**Komora trzecia** (*ventriculus tertius*) to szczelina wąska i czworoboczna. Leży w płaszczyźnie pośrodkowej i jest ustawiona strzałkowo. Łączy się:
 
 - **z przodu z komorami bocznymi** – parzystym **otworem międzykomorowym** (*foramen interventriculare*, inaczej *foramen Monroi*);
 - **z tyłu z wodociągiem mózgu** – w miejscu, które nazywa się **wejściem do wodociągu mózgu** (*aditus ad aqueductum cerebri*).
@@ -295,7 +295,7 @@ Wydaje się, że jest tu wyraźna **lokalizacja somatotopowa**. Do jądra tylno-
 - **Włókna z oka** dochodzą korzeniem bocznym pasma wzrokowego, skrzyżowane i nieskrzyżowane. Każda warstwa dostaje je tylko z jednej gałki ocznej: warstwy 2, 3 i 5 ze swojej strony, a 1, 4 i 6 z przeciwległej.
 - **Do kory wzrokowej** impulsy idą dalej przez torebkę wewnętrzną. To ostatni odcinek drogi wzrokowej. Kora odsyła do tego jądra dużo włókien zwrotnych.
 
-~ Jądro główne leży bocznie od poduszki i od jądra ciała kolankowatego przyśrodkowego. Nad jego przednią częścią znajduje się blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
+~ Jądro główne ma po stronie przyśrodkowej poduszkę i jądro ciała kolankowatego przyśrodkowego. Nad jego przednią częścią znajduje się blaszka istoty szarej – **jądro dodatkowe ciała kolankowatego bocznego** (*nucleus accessorius corporis geniculati lateralis*), inaczej przedkolankowe (*nucleus pregeniculatus*). Z boku łączy się ono z [warstwą niepewną](#niskowzgorze). Korzeń przyśrodkowy pasma wzrokowego zawiera między innymi włókna spoideł nadwzrokowych.
 
 ### Jądra pośrodkowe, śródblaszkowe i siatkowate (s. 282) {#jadra-srodek}
 **Jądra pośrodkowe** (*nuclei mediani*) leżą w istocie szarej środkowej, która wyściela boczną ścianę komory trzeciej. Jądro przytaśmowe znajduje się poniżej prążka rdzennego wzgórza, a jądro łączące tworzy zrost międzywzgórzowy. U człowieka są stosunkowo niewielkie. Łączą się z tworem siatkowatym, jądrami podwzgórza i niektórymi ośrodkami układu limbicznego: ciałem migdałowatym i korą płata gruszkowatego.
@@ -437,7 +437,7 @@ Szczelina między blaszkami to [zachyłek szyszynkowy](#zachylki).
 
 ~ Szyszynka spoczywa na trójkącie podszyszynkowym, pomiędzy obydwoma wzgórkami górnymi. Od góry w znacznym stopniu przykrywa ją tkanka naczyniówkowa. Dochodzą do niej włókna z sąsiednich części mózgowia, między innymi z jądra uzdeczki, oraz włókna współczulne ze zwoju szyjnego górnego. Bardzo często widać w niej drobne żółtawe ziarenka – **piasek mózgu** (*acervulus cerebri*), zbudowane głównie z fosforanów i węglanów wapnia. Występują też w spoidle uzdeczek i w tkance naczyniówkowej.
 
-**Czynność.** Szyszynka jest zbudowana inaczej niż tkanka nerwowa i należy do gruczołów wydzielania wewnętrznego. W dzieciństwie jej hormon ma **hamować wytwarzanie hormonów gonadotropowych przysadki** i w ten sposób opóźniać dojrzewanie płciowe. Dlatego nazywano ją hamulcem wewnątrzwydzielniczym albo „gruczołem niewinności”, czynnym tylko w wieku dziecięcym. Mimo to wciąż jest narządem mało poznanym.
+**Czynność.** Szyszynka jest zbudowana inaczej niż tkanka nerwowa i należy do gruczołów wydzielania wewnętrznego. W dzieciństwie jej hormon ma **hamować wytwarzanie hormonów gonadotropowych przysadki** i tak opóźniać dojrzewanie płciowe. Dlatego nazywano ją hamulcem wewnątrzwydzielniczym albo „gruczołem niewinności”, czynnym tylko w wieku dziecięcym. Mimo to wciąż jest narządem mało poznanym.
 
 ## Podwzgórze – położenie, części, jądra (s. 286–292, 298) {#podwzgorze}
 @baza 08-3
@@ -454,7 +454,7 @@ Nie ma jednego, powszechnie przyjętego podziału podwzgórza. Gołym okiem wyod
 
 W każdej z trzech części leży jedna grupa jąder. Przeważnie nie są one wyraźnie odgraniczone.
 
-**Grupa przednia** leży w części wzrokowej. Wyróżniają się w niej dwa jądra o bardzo charakterystycznej budowie: nadwzrokowe i przykomorowe. **Grupa środkowa** leży w guzie popielatym. W jego części przyśrodkowej są kolejno od dołu ku górze jądro lejka, brzuszno-przyśrodkowe i grzbietowo-przyśrodkowe. Część boczną zajmuje pole boczne, a w nim jądro guzowo-suteczkowe i jądra boczne guza. **Grupę tylną** tworzą: jądra ciała suteczkowatego; w części przyśrodkowej jądra przedsuteczkowe i pole tylne; w części bocznej pole boczne z tylną częścią jądra guzowo-suteczkowego.
+**Grupa przednia** leży w części wzrokowej. Wyróżniają się w niej dwa jądra o bardzo charakterystycznej budowie: nadwzrokowe i przykomorowe. **Grupa środkowa** leży w guzie popielatym. W jego części przyśrodkowej są kolejno od dołu ku górze jądro lejka, brzuszno-przyśrodkowe i grzbietowo-przyśrodkowe. Część boczną zajmuje pole boczne, a w nim jądro guzowo-suteczkowe i jądra boczne guza. **Grupę tylną** tworzą: jądra ciała suteczkowatego; w części przyśrodkowej jądra przedsuteczkowe oraz pole tylne; w części bocznej pole boczne z tylną częścią jądra guzowo-suteczkowego.
 
 @pojecie jądra neurosekrecyjne | jąder neurosekrecyjnych, jądrem neurosekrecyjnym, jądro neurosekrecyjne, jądrach neurosekrecyjnych
 **Jądra neurosekrecyjne** to takie, w których komórki nerwowe wydzielają hormony. Samo zjawisko nazywa się **neurosekrecją**.
@@ -501,7 +501,7 @@ Ku przodowi jądro przednie przechodzi w **pole przedwzrokowe przyśrodkowe** (*
 
 **2. Połączenia ze wzgórza** też są dość liczne. Biegną w strefie przykomorowej i w pęczku suteczkowo-wzgórzowym.
 
-**3. Połączenia z układu limbicznego** to największa grupa. Zaczynają się w korze węchomózgowia, przegrodzie, zakręcie przykrańcowym, ciele migdałowatym i hipokampie. Najważniejsze są trzy drogi:
+**3. Połączenia z układu limbicznego** to największa grupa. Zaczynają się w korze węchomózgowia, w przegrodzie, w zakręcie przykrańcowym, w ciele migdałowatym i w hipokampie. Najważniejsze są trzy drogi:
 
 - **sklepienie** (*fornix*) – głównie z [hipokampa](32-kora-limbiczny#hipokamp) do ciała suteczkowatego, częściowo do innych jąder podwzgórza i okolicy przedwzrokowej;
 - **prążek krańcowy** (*stria terminalis*) – między innymi z ciała migdałowatego do pola przedwzrokowego i podwzgórza;
@@ -524,7 +524,7 @@ Impulsy dochodzą wprost albo pośrednio do przywspółczulnych i ruchowych jąd
 
 **3. Drogi podwzgórzowo-wzgórzowe** (*tractus hypothalamothalamici*) to liczne rozsiane włókna i jeden pęczek widoczny gołym okiem – **pęczek suteczkowo-wzgórzowy** (*fasciculus mamillothalamicus*). Wychodzi on z ciała suteczkowatego razem z suteczkowo-nakrywkowym. Ich wspólny początkowy odcinek, który biegnie ku górze, to **pęczek suteczkowy główny** (*fasciculus mamillaris princeps*). Potem suteczkowo-nakrywkowy odchodzi ku tyłowi do śródmózgowia. Suteczkowo-wzgórzowy biegnie dalej ku górze przez tylną część podwzgórza i kończy się w jądrach przednich wzgórza.
 
-**4. Połączenia z układem limbicznym** biegną w kierunku przeciwnym niż drogi, które z tego układu dochodzą do podwzgórza. Dochodzą głównie do ciała migdałowatego, którego czynność jest ściśle powiązana z czynnością podwzgórza. Poza tym sięgają przegrody (zakrętu przykrańcowego) i niektórych obszarów kory limbicznej.
+**4. Połączenia z układem limbicznym** biegną w kierunku przeciwnym niż drogi, które z tego układu dochodzą do podwzgórza. Dochodzą głównie do ciała migdałowatego, którego czynność jest ściśle powiązana z czynnością podwzgórza. Poza tym sięgają przegrody, czyli zakrętu przykrańcowego, a w korze limbicznej niektórych jej obszarów.
 
 @tabela Drogi podwzgórza
 | Droga | Skąd | Dokąd |
