@@ -14,7 +14,8 @@ Jedna nadrzędna lista: `ZASADY_NOTATEK.md` (jak notatki Brzuszka + nowe uwagi; 
 Około 80 tys. słów, ponad 160 tabel, 157 rycin (z tego 44 nowe do narysowania – `ryciny/ZAMOWIENIE.md`, z aktualną numeracją).
 
 ## Strona robocza (prywatna)
-Zakładka „Notatki” jest na stronie roboczej. Ósma wysyłka: 13 rozdziałów, stan sprzed ostatnich poprawek. Dziewiąta wysyłka (14 rozdziałów, po kontrolach i poprawkach wyglądu) – zobacz wiersz w `nerwowy/atlas/STAN.md`; jeśli go nie ma, nie zdążyła.
+Zakładka „Notatki” jest na stronie roboczej od ósmej wysyłki: 13 rozdziałów (bez 40), stan sprzed ostatnich poprawek treści i wyglądu.
+Dziewiąta wysyłka NIE poszła: budowa z commitu `c78b067` (14 rozdziałów) przeszła wszystkie bramki poza jedną – próba „każdy rozdział na telefonie” nie zmieściła się w czasie na rozdziale 38 (ryciny poza ekranem zostają w stanie „zmienia” po szybkim przewinięciu; wygląda na cechę próby, nieudowodnione). Przed następną wysyłką: wyjaśnić to na rozdziale 38, przebudować paczki schematów atlasu (`schematy/wyjscie/` nie ma jeszcze poprawionych schematów), zbudować z czubka gałęzi. Kontrola tekstu z progiem 8 słów: 13 zdań (było 141), w tym kilka zwykłych zdań w rozdziałach 20, 26, 34 – do przepisania przez mocnego pomocnika.
 
 ## Atlas
 `nerwowy/atlas/POPRAWKI_Z_NOTATEK.md`: 46 niezgodności atlasu z książką zgłoszonych przy notatkach. Część 1 (9 błędów rzeczowych) zrobiona: 8 poprawionych, 1 zgłoszenie błędne. Część 2 (braki podpisów) – stany w spisie. Część 3 (drobiazgi) czeka.
