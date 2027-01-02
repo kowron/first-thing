@@ -214,7 +214,7 @@ Wodociąg ma też dwa niewielkie uwypuklenia, zwykle widoczne dopiero pod lupą:
 @baza-tez 08-13 08-48
 **Odnoga mózgu** (*crus cerebri*) jest parzysta i na przekroju poprzecznym ma kształt półksiężyca. Zbudowana jest z włókien, które zaczynają się w korze mózgu. Większość wychodzi z torebki wewnętrznej i przechodzi tędy do brzusznej części mostu. Kończą się one w czterech miejscach i według tego dzieli się je na cztery drogi: korowo-rdzeniową, korowo-jądrową, korowo-mostową i korowo-siatkową.
 
-@rycina odnoga-drogi | Odnoga mózgu (*crus cerebri*) w przekroju poprzecznym: drogi korowo-mostowe na obu końcach, korowo-rdzeniowa w środku. Przód jest na dole, strona przyśrodkowa po lewej.
+@rycina odnoga-drogi | Odnoga mózgu (*crus cerebri*) w przekroju, przód na dole, strona przyśrodkowa po lewej: w środku drogi korowo-rdzeniowe, po bokach korowo-mostowe, na końcu przyśrodkowym korowo-jądrowa przyśrodkowa.
   rodzaj: schemat
   schemat: s-odnoga-mozgu
 
@@ -575,11 +575,12 @@ W śródmózgowiu leżą jądra trzech nerwów czaszkowych: jądro pasma śródm
 | **3. ogonowe środkowe**, inaczej jądro Tschidy | *nucleus caudalis centralis n. oculomotorii* | poniżej środkowego, między dolnymi odcinkami jąder głównych | |
 | **4. dodatkowe**, czyli autonomiczne, inaczej jądro Westphala-Edingera | *nucleus accessorius s. autonomicus n. oculomotorii* | grzbietowo od środkowego; przyśrodkowo lub grzbietowo od głównego | uważane za ośrodek mięśni wewnętrznych gałki ocznej: zwieracza źrenicy i mięśnia rzęskowego |
 
-@rycina jadra-okoruchowego | Jądra nerwu okoruchowego (*nuclei n. oculomotorii*) w pniu mózgu, od tyłu: grupy jądra głównego, jądro dodatkowe, ogonowe środkowe i pośrodkowe przednie. Niżej jądro nerwu bloczkowego.
+@rycina jadra-okoruchowego | Jądra nerwu okoruchowego (*nuclei n. oculomotorii*) w pniu mózgu, od tyłu: grupy jądra głównego, jądro dodatkowe, środkowe, ogonowe środkowe i pośrodkowe przednie. Niżej jądro nerwu bloczkowego.
   rodzaj: plansza
   okolica: o-jadra-nerwow-czaszkowych
   widok: s-jadra-nerwu-okoruchowego
-  nazwy: grupy-komorek-jadra-glownego-nerwu-okoruchowego, jadro-dodatkowe-nerwu-okoruchowego, jadro-ogonowe-srodkowe-nerwu-okoruchowego, jadro-posrodkowe-przednie, jadro-nerwu-bloczkowego, wlokna-korzeniowe-nerwu-okoruchowego
+  nazwy: grupy-komorek-jadra-glownego-nerwu-okoruchowego, jadro-dodatkowe-nerwu-okoruchowego, jadro-srodkowe-nerwu-okoruchowego, jadro-ogonowe-srodkowe-nerwu-okoruchowego, jadro-posrodkowe-przednie, jadro-nerwu-bloczkowego, wlokna-korzeniowe-nerwu-okoruchowego
+  kadr: szer=46 wys=32
   nalezy: jadra-iii-iv
 
 **1. Jądro główne** jest pasem istoty szarej. W dolnej części prawe i lewe biegną równolegle do siebie, a między nimi leży jądro ogonowe środkowe. Wyżej rozdzielają je jądro środkowe i jądra autonomiczne. W górnej części jądro środkowe zanika i oba jądra główne się do siebie zbliżają. ~~(Czasem jądro główne dzieli się na grzbietowo-boczne, *nucleus dorsolateralis*, i brzuszno-przyśrodkowe, *nucleus ventromedialis*.)~~

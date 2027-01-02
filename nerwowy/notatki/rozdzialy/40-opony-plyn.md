@@ -21,7 +21,7 @@ Pajęczynówkę i oponę miękką, obie cienkie, obejmuje się też wspólną na
 | **2. pajęczynówka** (*arachnoidea*) | cienka, delikatna, przezroczysta | powtarza kształt opony twardej; przechodzi ponad bruzdami i zagłębieniami | nie ma naczyń ani nerwów |
 | **3. opona miękka** (*pia mater*) | cienka, lecz mocna | przylega wprost do mózgowia i rdzenia; wchodzi do wszystkich bruzd aż do dna | silnie unaczyniona i obficie unerwiona |
 
-@rycina opony-mozgowia | Opony mózgowia (*meninges*) na przekroju czołowym przez sklepienie czaszki: od skóry i kości do kory. Pośrodku sierp mózgu z zatoką strzałkową górną.
+@rycina opony-mozgowia | Opony mózgowia (*meninges*) na przekroju czołowym przez sklepienie czaszki: od skóry i kości do kory. Pośrodku sierp mózgu z zatoką strzałkową górną. Listki opony twardej to jej blaszki.
   rodzaj: schemat
   schemat: s-opony-mozgowia-przekroj
   nalezy: przestrzenie, t-mozgowia, pajeczynowka, paj-mozgowia, miekka
@@ -222,11 +222,13 @@ Opona twarda nie tylko wyściela czaszkę, ale też chroni i podpiera mózgowie.
 | **3. sierp móżdżku** (*falx cerebelli*) | półkule móżdżku, od tyłu | grzebień potyliczny wewnętrzny; u góry krawędź namiotu | w przyczepie: [potyliczna](#gorna) |
 | **4. przepona siodła** (*diaphragma sellae*) | dół przysadki od reszty jamy czaszki | od guzka siodła do górnego brzegu grzbietu siodła i między wyrostkami pochyłymi | tworzy górną ścianę [zatoki jamistej](#jamista) |
 
-@rycina wypustki | Sierp mózgu (*falx cerebri*) i namiot móżdżku (*tentorium cerebelli*) w otwartej czaszce, z lewej i od góry; przód po lewej. We wcięciu namiotu śródmózgowie.
+@rycina wypustki | Sierp mózgu (*falx cerebri*) i namiot móżdżku (*tentorium cerebelli*) w otwartej czaszce, przód po lewej. Suwak pokazuje wypustki od dołu: pod namiotem sierp móżdżku (*falx cerebelli*).
   rodzaj: plansza
   okolica: o-zatoki-i-wypustki
   widok: s-wypustki-opony-twardej
-  nalezy: sierp, namiot, zatoki, prosta
+  suwak: warstwy
+  kroki: s-wypustki-opony-twardej/ „z góry”; wypustki-od-dolu/ „od dołu”
+  nalezy: sierp, namiot, przepona, zatoki, prosta
 
 ### Sierp mózgu (s. 455–456) {#sierp}
 **Sierp mózgu** to sierpowata płyta ustawiona pośrodkowo, która wchodzi między półkule mózgu. Zaczyna się z przodu na grzebieniu kogucim. Biegnie łukiem wzdłuż całego sklepienia, przyczepiony w linii pośrodkowej najpierw do grzebienia czołowego, a potem do brzegów bruzdy zatoki strzałkowej górnej. Kończy się na guzowatości potylicznej wewnętrznej.
@@ -328,7 +330,7 @@ Krew w zatokach płynie na ogół od przodu i góry ku tyłowi i dołowi. Tylko 
   - zatoka skalista dolna do żyły szyjnej wewnętrznej,
   - wzdłuż stoku splot podstawny, także do żyły szyjnej wewnętrznej; łączy się on też ze splotami żylnymi kręgowymi wewnętrznymi.
 
-@rycina zatoki-uklad | Zatoki opony twardej (*sinus durae matris*) jako drzewko dopływów żyły szyjnej wewnętrznej. To schemat połączeń, a nie położenia.
+@rycina zatoki-uklad | Zatoki opony twardej (*sinus durae matris*) jako drzewko dopływów żyły szyjnej wewnętrznej. To schemat połączeń, a nie położenia, dlatego splot podstawny i zatoka jamista stoją na nim dwa razy.
   rodzaj: schemat
   schemat: s-zatoki-uklad
   nalezy: zatoki, podzial-zatok, polaczenia-zatok
@@ -665,7 +667,7 @@ Z jamy podpajęczynówkowej płyn wraca przypuszczalnie kilkoma drogami:
 2. **przez [ziarnistości pajęczynówki](#ziarnistosci) do krwi żylnej zatok** – tej drogi nie przyjmują wszyscy autorzy. W kanale kręgowym podobną rolę mają przypuszczalnie drobne wypustki pajęczynówki rdzenia;
 3. **wzdłuż nerwów** – nerwom czaszkowym i rdzeniowym towarzyszą przy wyjściu pajęczynówka i wypustki jamy podpajęczynówkowej. Pajęczynówka przechodzi wkrótce w onerwie, a jama łączy się ze szczelinami osłonek nerwowych, więc płyn może do nich odpływać. Pewną rolę mają tu przypuszczalnie nerwy węchowe, wzdłuż których płyn dochodzi aż do błony śluzowej jamy nosowej.
 
-@rycina odplyw-plynu | Trzy drogi odpływu płynu mózgowo-rdzeniowego (*liquor cerebrospinalis*): do naczyń opony miękkiej, przez ziarnistości do zatoki i wzdłuż nerwów.
+@rycina odplyw-plynu | Trzy drogi odpływu płynu mózgowo-rdzeniowego (*liquor cerebrospinalis*): do naczyń opony miękkiej, przez ziarnistości do zatoki i wzdłuż nerwów, tu na przykładzie węchowych.
   rodzaj: schemat
   schemat: s-odplyw-plynu
   nalezy: ziarnistosci

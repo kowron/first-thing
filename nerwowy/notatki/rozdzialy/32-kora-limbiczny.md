@@ -40,7 +40,6 @@ W korze mózgu rozróżnia się trzy części, które różnią się pochodzenie
   rodzaj: plansza
   okolica: o-osrodki-korowe
   widok: s-kora-nowa-stara-dawna
-  nazwy: kora-nowa, kora-stara, kora-dawna, hipokamp, zakret-hipokampa, cialo-modzelowate
 
 ### ~ Sześć warstw kory nowej (s. 346–349) {#szesc-warstw}
 Warstwy kory nowej nazywa się też blaszkami. Liczy się je od powierzchni w głąb i oznacza cyframi rzymskimi.
@@ -133,10 +132,12 @@ Sąsiednie pola o wspólnych cechach łączy się w większe jednostki – **oko
 | **8. wyspowa** | *regio insularis* | 13, 14 |
 | **9. limbiczna** | *regio limbica* | 23, 23/⁠24, 24/32, 25, 31, 31/32 |
 
-@rycina mapa-pol | Okolice kory nowej (*regiones*) na lewej półkuli z boku. Nie widać stąd okolicy wyspowej i limbicznej.
+@rycina mapa-pol | Okolice kory nowej (*regiones*), każda w innej barwie. Suwak: lewa półkula z boku, potem od strony przyśrodkowej z okolicą limbiczną, na końcu rozchylona bruzda boczna z okolicą wyspową.
   rodzaj: plansza
   okolica: o-osrodki-korowe
   widok: s-mapa-pol
+  suwak: warstwy
+  kroki: s-mapa-pol/ „z boku”; mapa-pol-od-srodka/ „od środka”; mapa-pol-wyspa/ „wyspa”
   nalezy: pola
 
 ## Ośrodki korowe – lokalizacja czynności (s. 353–360) {#osrodki}
@@ -351,11 +352,11 @@ Te ośrodki, czyli korę limbiczną i niektóre jądra podkorowe, objęto nazwą
 4. [ciało migdałowate](#podkorowe);
 5. [niektóre inne jądra](#podkorowe) przodomózgowia.
 
-@rycina uklad-limbiczny | Układ limbiczny: zakręt obręczy i zakręt hipokampa (*gyrus cinguli, gyrus parahippocampalis*), hipokamp, sklepienie i ciała suteczkowate. Strona przyśrodkowa półkuli, przód po prawej.
+@rycina uklad-limbiczny | Układ limbiczny: zakręt obręczy i zakręt hipokampa (*gyrus cinguli, gyrus parahippocampalis*), hipokamp, sklepienie, ciała suteczkowate i przegroda przezroczysta. Strona przyśrodkowa półkuli, przód po prawej.
   rodzaj: plansza
   okolica: o-uklad-limbiczny
   widok: s-uklad-limbiczny
-  nazwy: zakret-obreczy, zakret-hipokampa, hipokamp, sklepienie, ciala-suteczkowate
+  nazwy: zakret-obreczy, zakret-hipokampa, hipokamp, sklepienie, ciala-suteczkowate, przegroda-przezroczysta, pole-podspoidlowe
   nalezy: podkorowe, lim-czynnosc
 
 ## Węchomózgowie (s. 361–366, 411–412) {#wechomozgowie}

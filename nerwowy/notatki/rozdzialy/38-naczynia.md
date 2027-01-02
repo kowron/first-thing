@@ -106,7 +106,7 @@ Krew żylna płynie zazwyczaj od kanału kręgowego na zewnątrz. Gdy rośnie ci
 @baza-tez 08-14
 **Tętnice mózgowia** są gałęziami tętnicy szyjnej wewnętrznej i tętnicy kręgowej. Biegną na powierzchni mózgowia, w oponie miękkiej i w jamie (przestrzeni) podpajęczynówkowej, a także w jego wnętrzu. W różnych miejscach łączą się ze sobą.
 
-@rycina tetnice-mozgowia | Tętnice mózgowia: co odchodzi od szyjnej wewnętrznej (*a. carotis interna*), a co od kręgowej (*a. vertebralis*). Kolejność odejścia podają tabele.
+@rycina tetnice-mozgowia | Tętnice mózgowia: co odchodzi od szyjnej wewnętrznej (*a. carotis interna*), a co od kręgowej (*a. vertebralis*). Kolejność odejścia podają tabele. Tętnica błędnika stoi dwa razy, bo może zaczynać się w dwóch miejscach.
   rodzaj: schemat
   schemat: s-tetnice-mozgowia-drzewko
   nalezy: dwa-zrodla

@@ -66,6 +66,7 @@ Przyśrodkowo od bruzdy pośredniej tylnej leży **pęczek smukły** (*fasciculu
   rodzaj: plansza
   okolica: o-pien-mozgu
   widok: s-pien-od-tylu
+  nazwy: guzek-jadra-smuklego, guzek-jadra-klinowatego, dol-rownolegloboczny, konar-gorny-mozdzku, konar-srodkowy-mozdzku, konar-dolny-mozdzku, wzgorki-dolne, wzgorki-gorne
   nalezy: most-grzbietowa
 
 Ku górze bruzda pośrednia tylna zanika. Miejsce pęczków sznura tylnego zajmuje z każdej strony **konar dolny móżdżku** (*pedunculus cerebellaris inferior*), zwany też ciałem powrózkowatym (*corpus restiforme*). Konary prawy i lewy oddalają się od siebie pod kątem. W ten sposób ograniczają od boków komorę czwartą w jej dolnej części.
@@ -134,6 +135,13 @@ Między nerwem twarzowym a przedsionkowo-ślimakowym widać **nerw pośredni** (
 | **twarzowy (VII)** | *n. facialis* | na styku mostu, konaru środkowego móżdżku i rdzenia przedłużonego |
 | > pośredni | *n. intermedius* | między nerwem VII a VIII; jego połączenie z nerwem twarzowym następuje w kości skroniowej |
 | **przedsionkowo-ślimakowy (VIII)** | *n. vestibulocochlearis* | z boku od nerwu twarzowego, powyżej językowo-gardłowego, tuż pod konarem środkowym móżdżku |
+
+@rycina nerwy-przy-moscie | Nerwy na pograniczu mostu: trójdzielny, odwodzący, twarzowy i przedsionkowo-ślimakowy (*nn. trigeminus, abducens, facialis, vestibulocochlearis*). Pień mózgu od przodu i nieco z boku.
+  rodzaj: plansza
+  okolica: o-pien-mozgu
+  widok: nerwy
+  nazwy: nerw-trojdzielny, nerw-odwodzacy, nerw-twarzowy, nerw-przedsionkowo-slimakowy, nerw-posredni, nerw-jezykowo-gardlowy, most, konar-srodkowy-mozdzku, oliwka
+  nalezy: most-powierzchnie, most-brzuszna
 
 ### Powierzchnia grzbietowa (s. 143) {#most-grzbietowa}
 Powierzchnia grzbietowa mostu jest przednią, większą częścią [dołu równoległobocznego](#dol). Jej pola opisano tam razem z polami rdzenia przedłużonego.
@@ -212,6 +220,7 @@ W górnej części dołu, w sąsiedztwie dołka górnego, widać niewyraźnie od
   rodzaj: plansza
   okolica: o-dol-rownolegloboczny
   widok: s-dol-co-pod-spodem
+  nazwy: kolano-nerwu-twarzowego, jadro-nerwu-odwodzacego, jadra-przedsionkowe, jadro-nerwu-podjezykowego, jadro-grzbietowe-nerwu-blednego, jadro-pasma-samotnego, jadro-miejsca-sinawego
   nalezy: dol
 
 ## Wnętrze rdzenia przedłużonego – odcinek podoliwkowy (s. 146–152) {#rp-dolny}

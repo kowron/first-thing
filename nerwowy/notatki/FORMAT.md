@@ -131,7 +131,7 @@ Panel pokazuje ustawiony widok, z nazwami; nie da się go obracać.
 | `warstwa` | węzeł nici głębokości, np. `szara`; bez pola – początkowy |
 | `nazwy` | id struktur do podpisania, w kolejności ważności; bez pola – te, które atlas podpisuje sam. W panelu mieści się 6–9 |
 | `wyroznij` | id struktury zaznaczonej na złoto, reszta przygasa |
-| `kadr` | poprawka ujęcia: `az=200 el=10 szer=60` (stopnie, mm); tylko gdy gotowe ujęcie nie wystarcza |
+| `kadr` | poprawka ujęcia: `az=200 el=10 szer=60` (stopnie, mm); zbliżenie podaje się parą `szer=90 wys=74`, bo samo `szer` zwykle nic nie zmienia (rządzi mniejszy z dwóch wymiarów); tylko gdy gotowe ujęcie nie wystarcza |
 | `suwak` | co robi suwak pod planszą – najwyżej jeden, patrz niżej |
 
 Suwak, trzy odmiany:

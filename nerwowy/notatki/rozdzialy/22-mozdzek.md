@@ -134,12 +134,12 @@ Podział na płaciki ma znaczenie tylko topograficzne. Dlatego na podstawie rozw
 | **3. tylny** (*lobus posterior*) | piramida, czopek | | słabo rozwinięty; od środkowego oddzielają go po bokach bruzdy przypośrodkowe, a z tyłu szczelina zapiramidowa |
 | **4. grudkowo-kłaczkowy** (*lobus nodulofloccularis*) | grudka | kłaczek | mała, przednia część powierzchni dolnej; od płata tylnego i środkowego oddziela go szczelina tylno-boczna |
 
-@rycina platy-mozdzku | Cztery płaty móżdżku (*lobi cerebelli*) od przodu, każdy w innej barwie. Jasne pola po bokach to przecięte konary.
+@rycina platy-mozdzku | Cztery płaty móżdżku (*lobi cerebelli*) od przodu i dołu, nieco z boku, każdy w innej barwie. Jasne pola to przecięte konary.
   rodzaj: plansza
   okolica: o-mozdzek
   widok: s-platy-mozdzku
   nazwy: plat-przedni-mozdzku, plat-srodkowy-mozdzku, plat-tylny-mozdzku, plat-grudkowo-klaczkowy, szczelina-pierwsza, szczelina-tylno-boczna
-  kadr: az=0 el=-12
+  kadr: szer=125 wys=80
 
 ~ Podział ten nie jest powszechnie przyjęty. Różnie rozumie się zwłaszcza nazwę „płat tylny”. Jedni zaliczają do niego także płat środkowy i dzielą trzon tylko na płat przedni i tylny. Inni łączą płat środkowy z tylnym pod nazwą środkowego, a płatem tylnym nazywają grudkowo-kłaczkowy. U człowieka zamiast „przedni” i „tylny” właściwsze byłyby nazwy „górny” i „dolny”.
 

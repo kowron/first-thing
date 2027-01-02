@@ -44,7 +44,8 @@ Płat czołowy oddziela od ciemieniowego **bruzda środkowa** (*sulcus centralis
   rodzaj: plansza
   okolica: o-polkule-z-zewnatrz
   widok: s-platy-i-granice
-  nazwy: plat-czolowy, plat-ciemieniowy, plat-skroniowy, plat-potyliczny, bruzda-srodkowa, bruzda-boczna-mozgu, bruzda-ciemieniowo-potyliczna, wciecie-przedpotyliczne
+  nazwy: plat-czolowy, plat-ciemieniowy, plat-skroniowy, plat-potyliczny, bruzda-srodkowa, bruzda-boczna-mozgu, wciecie-przedpotyliczne, bruzda-ciemieniowo-potyliczna
+  kadr: szer=200 wys=130
   nalezy: czesci
 
 ## Powierzchnia podstawna (dolna) mózgowia (s. 123–126) {#podstawa}
@@ -155,11 +156,19 @@ Nerw dodatkowy tworzą nie tylko korzenie czaszkowe, ale także **korzenie rdzen
 | > korzenie rdzeniowe | *radices spinales n. accessorii* | zaczynają się w części szyjnej rdzenia kręgowego |
 | **XII. nerw podjęzykowy** | *n. hypoglossus* | rdzeń przedłużony, bruzda boczna przednia – między piramidą a oliwką |
 
-@rycina wyjscia-nerwow | Miejsca wyjścia nerwów czaszkowych (*nervi craniales*) na powierzchni podstawnej mózgowia, od dołu.
+@rycina wyjscia-nerwow | Miejsca wyjścia nerwów czaszkowych (*nervi craniales*) od I do VI na powierzchni podstawnej mózgowia, od dołu, przód u góry.
   rodzaj: plansza
   okolica: o-podstawa-czaszki
   widok: s-wyjscia-z-mozgowia
-  nazwy: nerw-okoruchowy, nerw-trojdzielny, nerw-odwodzacy, nerw-twarzowy, nerw-przedsionkowo-slimakowy, nerw-jezykowo-gardlowy, nerw-bledny, nerw-podjezykowy, nerw-wzrokowy
+  nazwy: nerwy-wechowe, nerw-wzrokowy, nerw-okoruchowy, nerw-bloczkowy, nerw-trojdzielny, nerw-odwodzacy
+  kadr: szer=110 wys=100
+
+@rycina wyjscia-nerwow-tyl | Miejsca wyjścia nerwów czaszkowych (*nervi craniales*) od VII do XII, z bliska. Nerwy IX, X i XI stoją w jednym szeregu z boku od oliwki, XII między nią a piramidą.
+  rodzaj: plansza
+  okolica: o-podstawa-czaszki
+  widok: s-wyjscia-z-mozgowia
+  nazwy: nerw-twarzowy, nerw-przedsionkowo-slimakowy, nerw-jezykowo-gardlowy, nerw-bledny, korzenie-rdzeniowe-nerwu-dodatkowego, nerw-podjezykowy
+  kadr: szer=70 wys=56
 
 ## Mózgowie przecięte w płaszczyźnie pośrodkowej (s. 127–130) {#posrodkowy}
 Przekrój pośrodkowy najlepiej pokazuje, jak części mózgowia leżą względem siebie i jak układają się jego komory, czyli jamy wypełnione płynem. Opis zaczyna się najniżej, od rdzenia przedłużonego, i idzie ku górze, a potem ku przodowi.

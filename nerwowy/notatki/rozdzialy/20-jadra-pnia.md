@@ -101,6 +101,11 @@ Twór siatkowaty rdzenia przedłużonego i mostu łączy się z bardzo wieloma c
 2. **Drogi zstępujące**, czyli siatkowo-rdzeniowe, zaczynają się głównie w górnej części mostu i w jądrze olbrzymiokomórkowym. Z mostu biegnie **droga siatkowo-rdzeniowa przednia**, głównie nieskrzyżowana. Z rdzenia przedłużonego biegnie **boczna**, która ma włókna skrzyżowane i nieskrzyżowane. ~~(W opisie [dróg rdzenia kręgowego](14-drogi-rdzenia#z-tylomozgowia) droga z mostu nosi nazwę przyśrodkowej.)~~ Obie wpływają na motorykę i napięcie mięśni. Niektóre włókna siatkowo-rdzeniowe kontrolują też czynności autonomiczne rdzenia i przewodzenie czucia.
 3. **Drogi domóżdżkowe** pochodzą z różnych części tworu siatkowatego. Najwięcej wychodzi ich z jądra bocznego i z górnej części mostu.
 
+@rycina siatkowaty-polaczenia | Połączenia tworu siatkowatego (*formatio reticularis*): drogi z kory mózgu, rdzenia kręgowego i móżdżku oraz drogi do rdzenia, móżdżku i – przez wzgórze i niskowzgórze – do kory.
+  rodzaj: schemat
+  schemat: s-twor-siatkowaty-polaczenia
+  nalezy: siat-pobudzajacy
+
 ### Czynność tworu siatkowatego (s. 169–171) {#siat-czynnosc}
 Twór siatkowaty dostaje informacje ze wszystkich głównych części ośrodkowego układu nerwowego i sam na nie wpływa. Uczestniczy więc w niemal wszystkich czynnościach układu nerwowego, chociaż dokładne mechanizmy nie są poznane. Najwyraźniej wpływa na:
 

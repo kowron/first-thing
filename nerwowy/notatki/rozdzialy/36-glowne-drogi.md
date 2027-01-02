@@ -102,6 +102,6 @@ Komórki **neuronu II drogi korowo-jądrowej** leżą na różnych piętrach pni
 @rycina drogi-obok-siebie | Cztery drogi jako pionowe linie przez te same piętra, od kory mózgu (*cortex cerebri*) do rdzenia kręgowego (*medulla spinalis*). Zaznaczone komórki neuronów i skrzyżowania.
   rodzaj: obraz
 
-@rycina gdzie-skrzyzowania | Miejsca, w których drogi przechodzą na drugą stronę (*decussatio*), zebrane na jednym schemacie.
+@rycina gdzie-skrzyzowania | Miejsca, w których drogi przechodzą na drugą stronę (*decussatio*), na kolejnych przekrojach. Pierwszy, przez półkule, pokazuje te same drogi już po skrzyżowaniu (czucie) albo jeszcze przed nim (ruch).
   rodzaj: schemat
   schemat: s-gdzie-krzyzuja-sie-drogi

@@ -30,7 +30,8 @@ Skorupa należy do jądra soczewkowatego, ale wewnątrz jest zbudowana tak samo 
   rodzaj: plansza
   okolica: o-jadra-podstawne
   widok: calosc
-  nazwy: jadro-ogoniaste, skorupa, galka-blada, przedmurze, cialo-migdalowate, wzgorze, torebka-wewnetrzna
+  nazwy: jadro-ogoniaste, skorupa, galka-blada, przedmurze, cialo-migdalowate, wzgorze, odnoga-przednia-torebki-wewnetrznej, odnoga-tylna-torebki-wewnetrznej
+  kadr: szer=150 wys=105
   suwak: rozsun
   nalezy: prazkowie
 
@@ -294,6 +295,22 @@ Na przekroju poziomym torebka jest pasmem wydłużonym od przodu ku tyłowi. Ma 
   nazwy: odnoga-przednia-torebki-wewnetrznej, kolano-torebki-wewnetrznej, odnoga-tylna-torebki-wewnetrznej, glowa-jadra-ogoniastego, wzgorze
   nalezy: torebka
 
+@rycina torebka-czolowo | Torebka wewnętrzna (*capsula interna*) na przekroju czołowym: odnoga tylna, a nad jądrem soczewkowatym i pod nim część nadsoczewkowa i podsoczewkowa (*pars supralentiformis, pars sublentiformis*).
+  rodzaj: plansza
+  okolica: o-jadra-podstawne
+  widok: przekroj-czolowy
+  nazwy: czesc-nadsoczewkowa-torebki-wewnetrznej, czesc-podsoczewkowa-torebki-wewnetrznej, odnoga-tylna-torebki-wewnetrznej, skorupa, galka-blada, wzgorze, glowa-jadra-ogoniastego, ogon-jadra-ogoniastego
+  kadr: szer=130 wys=88
+  nalezy: torebka
+
+@rycina torebka-poziomo | Torebka wewnętrzna na przekroju poziomym, przód u góry: odnoga przednia, kolano, odnoga tylna i za nią część zasoczewkowa (*pars retrolentiformis*).
+  rodzaj: plansza
+  okolica: o-jadra-podstawne
+  widok: przekroj-poziomy
+  nazwy: odnoga-przednia-torebki-wewnetrznej, kolano-torebki-wewnetrznej, odnoga-tylna-torebki-wewnetrznej, czesc-zasoczewkowa-torebki-wewnetrznej, skorupa, galka-blada, wzgorze, glowa-jadra-ogoniastego
+  kadr: szer=130 wys=88
+  nalezy: torebka
+
 ### Torebka zewnętrzna i torebka ostatnia (s. 389) {#torebka-zewn}
 **Torebka zewnętrzna** (*capsula externa*) to cienka warstwa włókien między skorupą a przedmurzem.
 
@@ -427,6 +444,8 @@ Włókna, które przechodzą z jednej półkuli do drugiej, tworzą trzy spoidł
   rodzaj: plansza
   okolica: o-wlokna-polkul
   widok: s-spoidla
+  nazwy: spoidlo-sklepienia, czesc-przednia-spoidla-przedniego, czesc-tylna-spoidla-przedniego, plat-ciala-modzelowatego, kleszcze-mniejsze, kleszcze-wieksze, pien-ciala-modzelowatego, kolano-ciala-modzelowatego, promienistosc-ciala-modzelowatego
+  kadr: szer=140 wys=92
   nalezy: spoidlo-przednie, spoidlo-sklepienia
 
 ### Spoidło przednie (s. 312, 394–395) {#spoidlo-przednie}
@@ -507,8 +526,10 @@ Jego włókna łączą istotę szarą [hipokampa](32-kora-limbiczny#hipokamp) pr
 
 ~ Dawniej przypuszczano, że pęczki te składają się prawie wyłącznie z długich włókien kojarzeniowych. Później znaleziono w nich także dużo włókien krótkich i rzutowych.
 
-@rycina kojarzeniowe | Długie pęczki kojarzeniowe (*fasciculi*) odsłonięte od strony bocznej, przód po lewej. Nie widać stąd obręczy i pęczka podspoidłowego.
+@rycina kojarzeniowe | Długie pęczki kojarzeniowe (*fasciculi*): najpierw od strony bocznej, przód po lewej; suwak przechodzi na stronę przyśrodkową, gdzie widać obręcz (*cingulum*) i pęczek podspoidłowy.
   rodzaj: plansza
   okolica: o-wlokna-polkul
   widok: s-peczki-kojarzeniowe
   nazwy: peczek-haczykowaty-mozgu, peczek-podluzny-gorny, peczek-podluzny-dolny, peczek-potyliczny-pionowy
+  suwak: warstwy
+  kroki: s-peczki-kojarzeniowe/ „z boku”; peczki-od-srodka/ „od środka”

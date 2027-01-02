@@ -1,14 +1,6 @@
 # Zakładka „Notatki” – opis techniczny
 
-Jak pisać źródła: `FORMAT.md`. Wymagania właściciela: `../U
-| Co | Kiedy | Ile |
-|---|---|---|
-| tekst rozdziału z rycinami SVG | otwarcie rozdziału | 7–20 KB |
-| schematy: kod i pierwszy rysunek | pierwszy schemat | ok. 660 KB, następne tylko swój rysunek |
-| silnik, lekkie ciało i pierwsza okolica | pierwsza plansza | ok. 2,3 MB |
-| następna okolica | pierwszy raz w niej | ok. 1–1,2 MB; kolejna rycina z tej samej okolicy nic |
-
-Zdjęcia przekrojów pobierają się tylko dla widoków, których rycina używa. Powtórnie otwarta okolica bierze pliki z pamięci przeglądarki._DO_NOTATEK.md`, `DECYZJE.md`. Wygląd: `wizja/zakladka-notatki.jpg`.
+Jak pisać źródła: `FORMAT.md`. Wymagania właściciela: `../UWAGI_DO_NOTATEK.md`, `DECYZJE.md`. Wygląd: `wizja/zakladka-notatki.jpg`.
 
 ## 1. Pliki i składanie
 
@@ -22,6 +14,7 @@ Zdjęcia przekrojów pobierają się tylko dla widoków, których rycina używa.
 | `../robocza/final/src/notatki_rycina.js` | okienko ryciny: obraz, schemat, plansza; jedna scena 3D |
 | `../atlas/silnik/src/pamiec.js` | `atlas.oproznij(trójkąty)` – oddawanie paczek, których okolica nie potrzebuje |
 | `proby/zakladka.mjs` | próba całej zakładki na czterech ekranach i pamięci |
+| `proby/rozdzialy.mjs` | każdy rozdział na tablecie i telefonie: tabele, surowe znaki, szerokość, konsola, każda rycina na ekranie narysowana |
 | `proby/ryciny.mjs` | arkusz wszystkich rycin rozdziału tak, jak widać je w panelu – do kontroli treści |
 
 Kolejność: `python3 notatki/zbuduj.py` → `python3 robocza/final/zbuduj.py` → `python3 atlas/narzedzia/zbuduj.py wydanie` (bierze także katalog `notatki/`). Po zmianie samej treści wystarczy pierwsze polecenie i podmiana katalogu `notatki/`.
@@ -70,7 +63,7 @@ Noc (księżyc przy tematach) dotyczy tylko tej zakładki – reszta strony robo
 - Jedna scena (`powloka: false`) na całą zakładkę. Nie dostaje zdarzeń dotyku, więc nie da się jej obrócić. Powstaje przy pierwszej planszy; gdy przez 40 s nie ma planszy na ekranie albo wychodzi się z zakładki, znika razem z pamięcią karty graficznej.
 - Po ustawieniu okolicy `oproznij(700 tys. trójkątów)` oddaje paczki, których ta okolica nie używa. Potrzebne dla bieżącej okolicy zostają, nawet gdy jest ich więcej.
 - Pola `nazwy`, `rozsun` zmieniają opis okolicy tylko w tej scenie i tylko na czas ryciny. `nazwy` mają pierwszeństwo; gdy zostaje miejsce, atlas dopisuje własne.
-- Telefon: scena wędruje do planszy najbliższej środka ekranu, gdy przewijanie stanie; w opuszczonej zostaje nieruchomy obraz.
+- Telefon: scena wędruje do planszy najbliższej środka ekranu, gdy przewijanie stanie; w opuszczonej zostaje nieruchomy obraz. Plansza przewinięta w trakcie wczytywania nie zostawia niepełnego obrazu. Gdy na ekranie są dwie plansze naraz, scena po pierwszej zachodzi na chwilę do drugiej (`druga()` w `notatki.js`).
 - Schematy nie potrzebują silnika: `schematy.js`, `atlas.css` i paczka rysunków. W panelu używają układu na wąski tablet, lekko pomniejszonego; osiem schematów-wież (drogi przez piętra) ma jeden układ i w panelu drobniejsze napisy.
 - Ekran „Oko” (`o-galka-oczna`, `o-miesnie-oka`) ma w atlasie osobny silnik. Format go jeszcze nie przyjmuje – do dorobienia przed zmysłami.
 
@@ -98,6 +91,8 @@ Ostatni przebieg (Chromium bez karty graficznej, więc czasy tylko do porównań
 | pamięć po 20, 40 i 60 zmianach plansz (20 okolic w kółko) | 86, 84, 83 MB; 836 tys. trójkątów, 12 paczek – bez wzrostu |
 
 Starsze próby strony działu i atlasu przed i po: bez różnic (`wym`, `lac`, `skoki`, `odslon`, `wszedzie`, `osadzenie`, `nazwiska`). `baza.js`, `baza2.js` i `osadzenie.mjs` kończą się przedwcześnie także na starej stronie – opisują dawny wygląd zakładki Atlas.
+
+Wszystkie rozdziały: `node notatki/proby/rozdzialy.mjs WYDANIE [zrzuty] [rozdział …]` (`EKRAN=tablet|telefon`, `LIMIT` sekund na rozdział). Rozdziały próbne nie są potrzebne. Przelatuje rozdział w dół i w górę, więc wykrywa też plansze, których wczytywanie przerwano.
 
 ## 7. Ograniczenia
 
