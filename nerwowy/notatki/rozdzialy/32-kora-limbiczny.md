@@ -136,6 +136,7 @@ Sąsiednie pola o wspólnych cechach łączy się w większe jednostki – **oko
   rodzaj: plansza
   okolica: o-osrodki-korowe
   widok: s-mapa-pol
+  nazwy: okolica-czolowa-kory, okolica-przedsrodkowa-kory, okolica-zasrodkowa-kory, okolica-ciemieniowa-gorna-kory, okolica-ciemieniowa-dolna-kory, okolica-skroniowa-kory, okolica-potyliczna-kory
   suwak: warstwy
   kroki: s-mapa-pol/ „z boku”; mapa-pol-od-srodka/ „od środka”; mapa-pol-wyspa/ „wyspa”
   nalezy: pola

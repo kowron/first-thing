@@ -2,7 +2,7 @@
 // Każdy rozdział na tablecie i telefonie: czytelnik przelatuje rozdział w dół i w górę, a potem staje przy każdej rycinie.
 //   node rozdzialy.mjs KATALOG_WYDANIA [zrzuty] [rozdział …]      EKRAN=tablet|telefon – tylko jeden; LIMIT=240 – sekundy na rozdział
 // Sprawdza: konsolę i zapytania na zewnątrz, tabele (niepuste, mieszczą się albo przewijają we własnym polu), stronę w bok, surowe znaki formatu („>”, „**”, „~~”, „@…”),
-// i to, że każda rycina, którą widać na ekranie, jest narysowana (w planszy 3D liczą się punkty obrazu), a po przejściu rozdziału nic nie wisi w stanie wczytywania. Kod wyjścia 1, gdy coś jest źle.
+// odnośniki do podrozdziałów, których nie ma, i to, że każda rycina, którą widać na ekranie, jest narysowana (w planszy 3D liczą się punkty obrazu), a po przejściu rozdziału nic nie wisi w stanie wczytywania. Kod wyjścia 1, gdy coś jest źle.
 import fs from 'fs'; import http from 'http'; import path from 'path'; import { createRequire } from 'module';
 const { chromium } = createRequire('/opt/node22/lib/node_modules/')('playwright'), D = path.resolve(process.argv[2]), ZRZ = process.argv[3], wyb = process.argv.slice(4), LIMIT = (+process.env.LIMIT || 240) * 1000, NA_RYCINE = 30000; if (ZRZ) fs.mkdirSync(ZRZ, { recursive: true });
 const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.webp': 'image/webp' };
@@ -24,7 +24,8 @@ const niegotowe = () => {
 const tresc = () => {
   const T = document.querySelector('.nt-tekst'), surowe = [], W = document.createTreeWalker(T, 4); while (W.nextNode()) { const n = W.currentNode; if (/[<>]|\*\*|~~|(^|\s)@\p{L}|\{#/u.test(n.data) && !n.parentElement.closest('svg, script, style')) surowe.push(n.data.trim().slice(0, 50)); }
   const tab = [...T.querySelectorAll('.nt-tab')], zleT = tab.filter(t => { const q = t.querySelector('.nt-tabp table'), p = t.querySelector('.nt-tabp'); return !q || q.tBodies[0].rows.length < 1 || q.offsetHeight < 30 || ![...q.tBodies[0].rows].every(r => r.textContent.trim()) || t.getBoundingClientRect().right > innerWidth + 1 || (q.offsetWidth > p.clientWidth + 1 && !/auto|scroll/.test(getComputedStyle(p).overflowX)); }).map(t => (t.querySelector('.nt-tabt') || t).textContent.slice(0, 50));
-  return { sek: T.querySelectorAll('.nt-sek').length, tab: tab.length, zleT, surowe, bok: document.documentElement.scrollWidth - innerWidth, probna: !!document.querySelector('.nt-proba') };
+  const tu = document.querySelector('.nt-rozdz.tu > button').dataset.rozdz, odn = [...T.querySelectorAll('[data-do]')], donikad = odn.filter(a => { const [r, s] = a.dataset.do.split('#'), R = NOTATKI_SPIS.r.find(x => x.id === (r || tu)); return !R || (s && !R.sek.some(x => x.id === s)); }).map(a => a.dataset.do);
+  return { odn: odn.length, donikad, sek: T.querySelectorAll('.nt-sek').length, tab: tab.length, zleT, surowe, bok: document.documentElement.scrollWidth - innerWidth, probna: !!document.querySelector('.nt-proba') };
 };
 
 for (const [n, [w, h]] of Object.entries(EKR)) {
@@ -36,7 +37,7 @@ for (const [n, [w, h]] of Object.entries(EKR)) {
     if (wyb.length && !wyb.includes(id)) continue; const Z = [], t0 = Date.now(); let q = null, ryc = 0, zasl = 0;
     const praca = (async () => {
       await p.evaluate(id => NotatkiDzialu.otworz(id), id); await p.waitForTimeout(400); q = await p.evaluate(tresc);
-      if (!q.sek) Z.push('brak tekstu'); if (q.zleT.length) Z.push('tabele: ' + q.zleT.join(' | ')); if (q.surowe.length) Z.push('surowe znaki: ' + q.surowe.slice(0, 5).join(' | ')); if (q.bok > 0) Z.push(`strona szersza o ${q.bok} px`); if (q.probna && id[0] !== '_') Z.push('treść próbna');
+      if (!q.sek) Z.push('brak tekstu'); if (q.zleT.length) Z.push('tabele: ' + q.zleT.join(' | ')); if (q.surowe.length) Z.push('surowe znaki: ' + q.surowe.slice(0, 5).join(' | ')); if (q.donikad.length) Z.push('odnośniki donikąd: ' + q.donikad.join(' ')); if (q.bok > 0) Z.push(`strona szersza o ${q.bok} px`); if (q.probna && id[0] !== '_') Z.push('treść próbna');
       // przelot w dół i w górę z krótkimi postojami: plansze zaczynają się wczytywać i są porzucane w połowie
       const H = await p.evaluate(() => document.documentElement.scrollHeight), skok = h * .9, ile = Math.ceil(H / skok); for (let i = 0; i < 2 * ile; i++) { await p.evaluate(y => scrollTo(0, y), (i < ile ? i : 2 * ile - i) * skok); await p.waitForTimeout(i % 5 ? 20 : 240); }
       const czekaj = async () => { const t = Date.now(); let z; do { await p.waitForTimeout(120); z = await p.evaluate(niegotowe); } while (z.length && Date.now() - t < NA_RYCINE); Z.push(...z); return !z.length; };
@@ -47,11 +48,11 @@ for (const [n, [w, h]] of Object.entries(EKR)) {
         const kol = await p.evaluate(() => { for (;;) { const b = document.querySelector('.nt-lewa [data-ryc="-1"]'); if (b.disabled) break; b.click(); } return NotatkiDzialu.stan().kol; });
         for (let i = 0; i < kol.length; i++) { await p.waitForTimeout(160); if (await czekaj()) ryc++; if (await p.evaluate(() => !!document.querySelector('.nt-lewa .nt-nie-ma'))) zasl++; const s = await p.evaluate(() => NotatkiDzialu.stan().widac); if (s !== kol[i]) Z.push(`w panelu ${s} zamiast ${kol[i]}`); if (i < kol.length - 1) await p.evaluate(() => document.querySelector('.nt-lewa [data-ryc="1"]').click()); }
       }
-      if (ryc < await p.evaluate(() => NotatkiDzialu.stan().kol.length)) Z.push('nie wszystkie ryciny'); const wisi = await p.evaluate(() => document.querySelectorAll('#p-notatki .zmienia, #p-notatki .nt-czeka').length); if (wisi) Z.push('w stanie wczytywania zostało: ' + wisi); if (ZRZ) await p.screenshot({ path: `${ZRZ}/${n}-${id}.png` });
+      if (ryc < await p.evaluate(() => NotatkiDzialu.stan().kol.length)) Z.push('nie wszystkie ryciny'); if (!await p.waitForFunction(() => !document.querySelector('#p-notatki .zmienia, #p-notatki .nt-czeka'), null, { timeout: 15000 }).then(() => 1, () => 0)) Z.push('w stanie wczytywania zostało: ' + await p.evaluate(() => document.querySelectorAll('#p-notatki .zmienia, #p-notatki .nt-czeka').length)); if (ZRZ) await p.screenshot({ path: `${ZRZ}/${n}-${id}.png` });
     })();
     let zegar; const wCzas = await Promise.race([praca.then(() => true, e => { Z.push('próba przerwana: ' + e.message.split('\n')[0]); return true; }), new Promise(r => { zegar = setTimeout(r, LIMIT, false); })]); clearTimeout(zegar); if (!wCzas) Z.push(`ponad ${LIMIT / 1000} s`);
     if (bl.length) Z.push('konsola: ' + [...new Set(bl)].slice(0, 4).join(' | ')); if (zew.length) Z.push('na zewnątrz: ' + [...new Set(zew)].slice(0, 4).join(' ')); bl.length = zew.length = 0;
-    console.log(`${Z.length ? 'ŹLE ' : 'ok  '} ${id}: tabel ${q ? q.tab : '?'}, rycin ${ryc}${zasl ? ` (w tym ${zasl} jeszcze nienarysowanych)` : ''}, ${Math.round((Date.now() - t0) / 1000)} s${Z.map(z => '\n       ' + z).join('')}`); R.tab += q ? q.tab : 0; R.ryc += ryc; R.zasl += zasl; if (Z.length) R.zle++;
+    console.log(`${Z.length ? 'ŹLE ' : 'ok  '} ${id}: tabel ${q ? q.tab : '?'}, odnośników ${q ? q.odn : '?'}, rycin ${ryc}${zasl ? ` (w tym ${zasl} jeszcze nienarysowanych)` : ''}, ${Math.round((Date.now() - t0) / 1000)} s${Z.map(z => '\n       ' + z).join('')}`); R.tab += q ? q.tab : 0; R.ryc += ryc; R.zasl += zasl; if (Z.length) R.zle++;
     if (!wCzas) { await p.close(); await praca.catch(() => 0); await otworz(); }
   }
   console.log(`razem: tabel ${R.tab}, rycin ${R.ryc} (w tym ${R.zasl} nienarysowanych), rozdziałów źle ${R.zle}`); zleRazem += R.zle; await br.close();

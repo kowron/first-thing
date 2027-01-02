@@ -53,7 +53,8 @@ window.NERWOWY_RYCINY = (function () {
     /** telefon: w opuszczanym okienku zostaje nieruchomy obraz tego, co w nim było; przewinięta w trakcie wczytywania nie zostawia niepełnego obrazu (ani nie zastępuje nim wcześniejszego, dobrego) */
     zostawObraz() {
       const A = this.A, host = this.czyja; if (!A || !host || !host.dataset.zostaw || A.ukryty || A.utrata || !this.teraz || this.gotowa !== this.teraz) return; host.querySelectorAll('.nt-odbitka').forEach(e => e.remove());
-      try { A.rysuj(); const k = h('canvas'); const s = Math.min(1, 900 / A.plotno.width); k.width = Math.round(A.plotno.width * s); k.height = Math.round(A.plotno.height * s); k.getContext('2d').drawImage(A.plotno, 0, 0, k.width, k.height); const o = h('div', 'nt-odbitka an an-' + A.mot); o.append(k, A.napisy.el.cloneNode(true)); host.append(o); } catch (e) { /* bez obrazka */ }
+      try { A.rysuj(); const k = h('canvas'); const s = Math.min(1, 900 / A.plotno.width); k.width = Math.round(A.plotno.width * s); k.height = Math.round(A.plotno.height * s); k.getContext('2d').drawImage(A.plotno, 0, 0, k.width, k.height); const o = h('div', 'nt-odbitka an an-' + A.mot); for (const v of A.el.style) if (v.startsWith('--an-')) o.style.setProperty(v, A.el.style.getPropertyValue(v));      // wielkość i barwa nazw
+        o.append(k, A.napisy.el.cloneNode(true)); host.append(o); } catch (e) { /* bez obrazka */ }
     },
     /** okienko przestało pokazywać planszę: scena zasypia, a po chwili znika z pamięci */
     odloz(host) { if (this.czyja !== host) return; this.zostawObraz(); this.moja = null; this.teraz = null; this.czyja = null; if (this.A) this.A.uspij(true); if (this.el) this.el.remove(); clearTimeout(this.tSen); this.tSen = setTimeout(() => this.zwolnij(), SEN); },
