@@ -5050,7 +5050,7 @@ window.NERWOWY_RYCINY = (function () {
   let kolejka = 0;
   async function druga(W, P, moj, byly = [W]) {
     const wolno = () => moj === kolejka && uklad === 'tel' && czynna && !pelna, widac = o => { const b = o.kot.getBoundingClientRect(); return b.top < innerHeight - 110 && b.bottom > 110; }, D = wolno() && P.find(o => !byly.includes(o) && !o.okno.odbitka && widac(o)); if (!D || !widac(W)) return;
-    W.okno.schowaj(); const jest = await D.okno.pokaz(D.r); if (!wolno()) return; if (jest) D.okno.schowaj(); if (await W.okno.pokaz(W.r) && jest && wolno()) druga(W, P, moj, [...byly, D]);
+    W.okno.schowaj(); const jest = await D.okno.pokaz(D.r); if (jest) await new Promise(ok => setTimeout(ok, 500)); /* nazwy dochodzą na miejsca */ if (!wolno()) return; if (jest) D.okno.schowaj(); if (await W.okno.pokaz(W.r) && jest && wolno()) druga(W, P, moj, [...byly, D]);
   }
   addEventListener('scroll', () => { if (czynna && uklad === 'tel') plansze(); }, { passive: true });
 
