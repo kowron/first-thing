@@ -22,7 +22,7 @@ window.NERWOWY_RYCINY = (function () {
         if (nr !== this.nr) { A.zwolnij(); throw Error('zamknięta'); } clearTimeout(A.tZap); return (this.A = A);      // tZap: atlas w wolnej chwili dociąga resztę nerwów – tu niepotrzebne
       })().finally(() => { this.wToku = null; }));
     },
-    nr: 0,
+    nr: 0, gotowa: null,      // gotowa: rycina, której okolica jest już cała na ekranie
     /** wstawia scenę do okienka i ustawia rycinę; false – w międzyczasie ktoś poprosił o inną */
     async ustaw(host, r, motyw) {
       clearTimeout(this.tSen); if (this.czyja && this.czyja !== host) this.zostawObraz();
@@ -36,9 +36,9 @@ window.NERWOWY_RYCINY = (function () {
       }
       // zdjęcia przekrojów bierzemy tylko dla widoków tej ryciny (atlas dociągnąłby w tle wszystkie z okolicy); zdjZle – lista, której silnik nie pobiera
       const widoki = [r.wid || ((q.widoki || [])[0] || {}).id, ...((r.su && r.su.k) || []).map(k => k.wid)], chce = new Set((q.widoki || []).filter(w => widoki.includes(w.id)).map(w => w.zdj).concat(q.obraz)); A.zdjZle = new Set(Object.keys(A.D.spis.paczki).filter(n => A.D.spis.paczki[n].typ === 'zdjecie' && !chce.has(n)));
-      A.warstwy = {}; if (A.okol) A.ustOkolice(null); this.teraz = r; this.war = null; this.wid = r.wid || null; A.napisy.ustJezyk && A.napisy.ustJezyk('pl'); this.kadr(); if (r.war) A.glebokosc(r.war); if (r.su) this.suwak(r, 0, true);
+      A.warstwy = {}; if (A.okol) A.ustOkolice(null); this.teraz = r; this.gotowa = null; this.war = null; this.wid = r.wid || null; A.napisy.ustJezyk && A.napisy.ustJezyk('pl'); this.kadr(); if (r.war) A.glebokosc(r.war); if (r.su) this.suwak(r, 0, true);
       if (!await this.cisza(A, moja)) return false; if (r.wyb) { await A.wybierz(r.wyb, { lot: false, cicho: true, skad: 'model' }); if (!await this.cisza(A, moja)) return false; }
-      A.oproznij(BUDZET); return true;
+      A.oproznij(BUDZET); this.gotowa = r; return true;
     },
     /** czeka, aż okolica ma wszystkie swoje paczki, a obraz stanie */
     async cisza(A, moja) { const t = performance.now(); let n = 0; while (n < 2 && performance.now() - t < 20000) { await klatka(); if (this.moja !== moja || A !== this.A) return false; n = A.wToku.size || (A.ukryty === false && !A.klatek) ? 0 : n + 1; } return true; },
@@ -50,9 +50,9 @@ window.NERWOWY_RYCINY = (function () {
       else if (s.r === 'krycie') { if (!start || k) { const z = {}; for (const b of s.b) z[b] = k < .02 ? null : k > .97 ? 'brak' : +(1 - k).toFixed(3); A.tloCiala(z); } }
       else { const p = s.k[k]; if (p.wid && A.widokTeraz() && A.widokTeraz().id !== p.wid) { this.wid = p.wid; if (start) this.kadr(); else A.ustWidok(p.wid, { czas: 700 }); } if (p.war) { this.war = p.war; A.glebokosc(p.war); } }
     },
-    /** telefon: w opuszczanym okienku zostaje nieruchomy obraz tego, co w nim było */
+    /** telefon: w opuszczanym okienku zostaje nieruchomy obraz tego, co w nim było; przewinięta w trakcie wczytywania nie zostawia niepełnego obrazu (ani nie zastępuje nim wcześniejszego, dobrego) */
     zostawObraz() {
-      const A = this.A, host = this.czyja; if (!A || !host || !host.dataset.zostaw || A.ukryty || A.utrata || !this.teraz) return; host.querySelectorAll('.nt-odbitka').forEach(e => e.remove());
+      const A = this.A, host = this.czyja; if (!A || !host || !host.dataset.zostaw || A.ukryty || A.utrata || !this.teraz || this.gotowa !== this.teraz) return; host.querySelectorAll('.nt-odbitka').forEach(e => e.remove());
       try { A.rysuj(); const k = h('canvas'); const s = Math.min(1, 900 / A.plotno.width); k.width = Math.round(A.plotno.width * s); k.height = Math.round(A.plotno.height * s); k.getContext('2d').drawImage(A.plotno, 0, 0, k.width, k.height); const o = h('div', 'nt-odbitka an an-' + A.mot); o.append(k, A.napisy.el.cloneNode(true)); host.append(o); } catch (e) { /* bez obrazka */ }
     },
     /** okienko przestało pokazywać planszę: scena zasypia, a po chwili znika z pamięci */
@@ -85,8 +85,9 @@ window.NERWOWY_RYCINY = (function () {
       const napisy = h('div', 'nt-przystanki' + (war ? ' wiele' : '')); (war ? s.k.map(k => k.n) : s.n).forEach((t, i) => { const b = h('button', '', t); b.type = 'button'; b.addEventListener('click', () => doc(i)); napisy.append(b); }); suw.append(p, napisy); opis();
     }
     const czekaj = (tak, tekst) => { pole.querySelectorAll('.nt-czeka').forEach(e => e.remove()); if (tak) pole.append(h('div', 'nt-czeka', tekst ? `<p>${tekst}</p>` : CZEKA)); };
-    async function pokaz(r) {
-      if (akt === r) return true; const moj = ++nr, byla = akt; akt = r; narysujSuwak(r); pole.dataset.rodzaj = r.r; el.classList.toggle('rys', r.r !== 'plansza'); pole.classList.toggle('jasna', !!r.jasna); const t = setTimeout(() => moj === nr && czekaj(true), 140);
+    let trwa = true; const pokaz = async r => (akt === r ? trwa : (trwa = wczytaj(r)));      // ta sama rycina jeszcze raz: czeka się na to samo wczytywanie
+    async function wczytaj(r) {
+      const moj = ++nr, byla = akt; akt = r; narysujSuwak(r); pole.dataset.rodzaj = r.r; el.classList.toggle('rys', r.r !== 'plansza'); pole.classList.toggle('jasna', !!r.jasna); const t = setTimeout(() => moj === nr && czekaj(true), 140);
       if (r.r !== 'plansza' && byla && byla.r === 'plansza') Scena.odloz(pole);
       try {
         if (r.r === 'plansza') { sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch').forEach(e => e.remove()); pole.classList.add('zmienia'); const jest = await Scena.ustaw(pole, r, motyw); if (!jest || moj !== nr) return false; pole.querySelectorAll('.nt-odbitka').forEach(e => e.remove()); }
@@ -104,10 +105,10 @@ window.NERWOWY_RYCINY = (function () {
     const ob = new ResizeObserver(rozmiar); ob.observe(pole);
     return {
       pokaz, rozmiar, przygotuj: narysujSuwak,      // przygotuj: suwak ma swoje miejsce, zanim rycina się wczyta
-       get teraz() { return akt; }, pole,
+       get teraz() { return akt; }, get odbitka() { return !!pole.querySelector('.nt-odbitka'); }, pole,
       pelna(t) { pelna = t; rozmiar(); },
       motyw(m) { motyw = m; if (sch) { sch.x.motyw && sch.x.motyw(m); const e = pole.querySelector('.nt-sch'); e.classList.toggle('an-noc', m === 'noc'); e.classList.toggle('an-dzien', m !== 'noc'); } if (Scena.czyja === pole && Scena.A) Scena.A.motyw(m); },
-      schowaj() { nr++; if (akt && akt.r === 'plansza') Scena.odloz(pole); sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch, .nt-czeka').forEach(e => e.remove()); akt = null; },
+      schowaj() { nr++; pole.classList.remove('zmienia'); /* przerwane wczytywanie już tego nie zrobi: jego numer jest nieaktualny */ if (akt && akt.r === 'plansza') Scena.odloz(pole); sprzatnij(); pole.querySelectorAll('.nt-obraz, .nt-sch, .nt-czeka').forEach(e => e.remove()); akt = null; },
       zwolnij() { nr++; ob.disconnect(); sprzatnij(); if (Scena.czyja === pole) Scena.odloz(pole); },
     };
   }

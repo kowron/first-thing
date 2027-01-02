@@ -166,7 +166,13 @@
     // rysunki wczytują się tuż przed wejściem na ekran; scena 3D jest jedna, więc dostaje ją plansza najbliżej środka ekranu, gdy przewijanie stanie
     ogladane = new IntersectionObserver(W => { for (const w of W) { const o = okna.find(x => x.kot === w.target); o.blisko = w.isIntersecting; if (o.r.r !== 'plansza') { if (o.blisko) o.okno.pokaz(o.r); else if (o.r.r === 'schemat') o.okno.schowaj(); } } plansze(); }, { rootMargin: '300px 0px' }); okna.forEach(o => ogladane.observe(o.kot));
   }
-  function plansze() { clearTimeout(stoi); stoi = setTimeout(() => { if (uklad !== 'tel' || !czynna || pelna) return; const s = innerHeight / 2, d = o => { const b = o.kot.getBoundingClientRect(); return Math.abs(b.top + b.height / 2 - s); }, P = okna.filter(o => o.r.r === 'plansza'), W = P.filter(o => o.blisko).sort((a, b) => d(a) - d(b))[0]; for (const o of P) if (o !== W && o.okno.teraz) o.okno.schowaj(); if (W) W.okno.pokaz(W.r); }, 160); }
+  function plansze() { clearTimeout(stoi); kolejka++; stoi = setTimeout(() => { if (uklad !== 'tel' || !czynna || pelna) return; const s = innerHeight / 2, d = o => { const b = o.kot.getBoundingClientRect(); return Math.abs(b.top + b.height / 2 - s); }, P = okna.filter(o => o.r.r === 'plansza'), W = P.filter(o => o.blisko).sort((a, b) => d(a) - d(b))[0]; for (const o of P) if (o !== W && o.okno.teraz) o.okno.schowaj(); if (W) { const moj = ++kolejka; W.okno.pokaz(W.r).then(jest => jest && druga(W, P, moj)); } }, 160); }
+  /** dwie plansze na jednym ekranie: scena jest jedna, więc gdy pierwsza jest gotowa, zachodzi na chwilę do drugiej, zostawia w niej obraz i wraca. Przewinięcie albo powiększenie przerywa */
+  let kolejka = 0;
+  async function druga(W, P, moj, byly = [W]) {
+    const wolno = () => moj === kolejka && uklad === 'tel' && czynna && !pelna, widac = o => { const b = o.kot.getBoundingClientRect(); return b.top < innerHeight - 110 && b.bottom > 110; }, D = wolno() && P.find(o => !byly.includes(o) && !o.okno.odbitka && widac(o)); if (!D || !widac(W)) return;
+    W.okno.schowaj(); const jest = await D.okno.pokaz(D.r); if (!wolno()) return; if (jest) D.okno.schowaj(); if (await W.okno.pokaz(W.r) && jest && wolno()) druga(W, P, moj, [...byly, D]);
+  }
   addEventListener('scroll', () => { if (czynna && uklad === 'tel') plansze(); }, { passive: true });
 
   /* ==== dotknięcia ==== */
